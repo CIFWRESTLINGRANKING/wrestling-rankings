@@ -36,7 +36,13 @@ RATING (one Glicko-2 rating period per event, two passes)
   1500/350. sigma = 0.06 for all (rankings.json does not persist volatility).
   No RD aging (consistent with the CAUSAW/Fargo ingests).
   Pass 1: every participant updated simultaneously from pre-event snapshots.
-          Non-board entrants keep their pass-1 result.
+          Non-board entrants start at 1500/350, or 1500/200 when carank lists
+          a prior season for them (tournaments/known_history.txt; exact full
+          name, carank weight within 2 classes; Jeff, 2026-12-01).
+          Non-board entrants also take their PASS-2 result (Jeff, 2026-12-01).
+          Before this, entrants kept pass 1, so every win over another unknown
+          was scored as a win over a 1500 kid even after that kid proved good
+          or bad (Tonella 190: 1938 under pass 1, 1904 under pass 2).
   Pass 2: board wrestlers re-updated, using non-board opponents' PASS-1
           ratings/RDs instead of the 1500/350 prior, so beating an unknown kid
           who turned out to be good counts as beating a good kid.
@@ -73,6 +79,13 @@ from collections import Counter, defaultdict
 from wrestling_rating_engine import SCALE, BASE_RATING, Config, Wrestler, _update_one
 
 BASE_RD = 350.0
+# Entrants carank already knows from a prior season (tournaments/known_history.txt)
+# start at 1500 with this RD instead of BASE_RD (Jeff, 2026-12-01). An established
+# varsity wrestler is not a blank; RD 350 let 15 fall bouts carry Tonella (190)
+# from 5th CCS to #2 in the state. Rank order is never taken from carank.
+KNOWN_RD = 200.0
+KNOWN_MAX_CLASS_GAP = 2   # carank weight vs. weight wrestled, in boys classes
+BOYS_CLASSES = [106, 113, 120, 126, 132, 138, 144, 150, 157, 165, 175, 190, 215, 285]
 SIGMA = 0.06
 RESULT_WEIGHT = {"D": 1.00, "M": 1.15, "T": 1.30, "F": 1.30, "DQ": 1.00}
 NON_CONTESTED = {"FF", "MF", "INJ"}
@@ -192,6 +205,41 @@ def _load_distinct(folder):
                 if a:
                     out.add((" ".join(_tokens(a)), _norm_team(b)))
     return out
+
+
+def _load_known(folder):
+    """tournaments/known_history.txt: boys carank lists with a prior-season
+    result, grouped under '# <weight>' headers. Returns full-name key -> set of
+    carank weights."""
+    path = os.path.join(folder, "known_history.txt")
+    out, wt = defaultdict(set), None
+    if os.path.exists(path):
+        for l in open(path, encoding="utf-8"):
+            l = l.strip()
+            m = re.match(r"#\s*(\d{3})\s*$", l)
+            if m:
+                wt = int(m.group(1))
+                continue
+            if not l or l.startswith("#") or wt is None:
+                continue
+            out[" ".join(_tokens(l))].add(wt)
+    return out
+
+
+def _is_known(known, gender, first, last, weight):
+    """Exact full-name match (no fuzzy) at a carank weight within
+    KNOWN_MAX_CLASS_GAP classes of the weight wrestled. Boys only."""
+    if gender != "boys" or not known:
+        return False
+    try:
+        wi = BOYS_CLASSES.index(int(weight))
+    except (ValueError, TypeError):
+        return False
+    for k in name_keys(first, last)[:1]:
+        for cw in known.get(k, ()):
+            if abs(BOYS_CLASSES.index(cw) - wi) <= KNOWN_MAX_CLASS_GAP:
+                return True
+    return False
 
 
 def _manual_weight(gender, name):
@@ -392,6 +440,9 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
                                                    + OFFSEASON_RD_C ** 2)))
     log(f"OFFSEASON: board RDs widened by C={OFFSEASON_RD_C:g} (cap {BASE_RD:g})")
 
+    known = _load_known(folder)
+    log(f"KNOWN HISTORY: {sum(len(v) for v in known.values())} carank prior-season "
+        f"entries loaded (entrant start RD {KNOWN_RD:g} instead of {BASE_RD:g})")
     entrants = {}            # eid -> dict(state, wins_over_board, weights Counter, ...)
     touched = set()
     h2h = {}                 # (id(winner_row), id(loser_row)) -> (date, result)
@@ -415,8 +466,15 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
             key = (g, (name_keys(first, last) or [f"{first} {last}".lower()])[0])
             i = ("E",) + key
             if i not in entrants:
+                # a confirmed different person (distinct_wrestlers.txt) never
+                # inherits the same-named carank wrestler's history
+                known_hist = ((" ".join(_tokens(f"{first} {last}")), _norm_team(team))
+                              not in res.distinct
+                              and _is_known(known, g, first, last, wt))
                 entrants[i] = {"gender": g, "first": first, "last": last,
-                               "team": team, "rating": BASE_RATING, "rd": BASE_RD,
+                               "team": team, "rating": BASE_RATING,
+                               "rd": KNOWN_RD if known_hist else BASE_RD,
+                               "known_history": known_hist,
                                "w": 0, "l": 0, "board_wins": [],
                                "weights": Counter()}
             entrants[i]["weights"][wt] += 1
@@ -464,6 +522,7 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
             touched.add((g, wt))
             n_board += 1
         for i, (r, d) in ent_p1.items():
+            r, d = p2.get(i, (r, d))          # entrants keep pass 2, like board rows
             entrants[i]["rating"], entrants[i]["rd"] = r, d
 
         # records + H2H + board wins
