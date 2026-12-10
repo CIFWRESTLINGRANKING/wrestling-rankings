@@ -253,6 +253,41 @@ def _manual_weight(gender, name):
     return None
 
 
+# Entrants are keyed by name. Two different kids with the same name (e.g. a
+# 106 and a 190) must not be merged into one record, so an entrant is reused
+# only if he has wrestled within ENTRANT_SAME_BAND classes of this bout's
+# weight; otherwise a new entrant with the same name is started.
+ENTRANT_SAME_BAND = 2
+_CLASSES = {"boys": [106, 113, 120, 126, 132, 138, 144, 150, 157, 165, 175, 190, 215, 285],
+            "girls": [100, 105, 110, 115, 120, 125, 130, 135, 140, 145, 155, 170, 190, 235]}
+
+
+def _class_idx(g, wt):
+    try:
+        return _CLASSES[g].index(int(wt))
+    except (KeyError, ValueError, TypeError):
+        return None              # unknown/0 weight (e.g. Fargo/CAUSAW rows): no band info
+
+
+def _entrant_key(entrants, base, g, wt):
+    k = _class_idx(g, wt)
+    cands = [base] + [i for i in entrants if i[:3] == base and len(i) == 4]
+    cands = [i for i in cands if i in entrants]
+    if not cands:
+        return base
+    if k is None:
+        return max(cands, key=lambda i: sum(entrants[i]["weights"].values()))
+    ok = []
+    for i in cands:
+        idx = [_class_idx(g, w) for w in entrants[i]["weights"]]
+        idx = [x for x in idx if x is not None]
+        if not idx or any(abs(x - k) <= ENTRANT_SAME_BAND for x in idx):
+            ok.append(i)
+    if ok:
+        return max(ok, key=lambda i: sum(entrants[i]["weights"].values()))
+    return base + (len(cands) + 1,)
+
+
 def _norm_team(t):
     return " ".join(_ascii(t or "").lower().split())
 
@@ -464,7 +499,7 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
                 states.setdefault(i, (float(row["rating"]), float(row["rd"])))
                 return i
             key = (g, (name_keys(first, last) or [f"{first} {last}".lower()])[0])
-            i = ("E",) + key
+            i = _entrant_key(entrants, ("E",) + key, g, wt)
             if i not in entrants:
                 # a confirmed different person (distinct_wrestlers.txt) never
                 # inherits the same-named carank wrestler's history
