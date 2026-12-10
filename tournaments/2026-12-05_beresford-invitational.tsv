@@ -1,0 +1,228 @@
+# event: Beresford Invitational (Rim of the World HS)
+# date: 2026-12-05
+# source: flowrestling event-hub 16481055, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	T	18-3	Ashton	Pippin	Aliso Niguel	Nathan	Terrell	Yucca Valley
+boys	106	2	Champ. Round 1	0	D	8-1	Gabriel	Burton	Yucca Valley	Enzio	Sanchez	Schurr
+boys	113	3	Champ. Round 1	0	D	7-1	Ezekiel	Paul	Brea Olinda	Noah	Vartanian	Simi Valley High School
+boys	113	4	Champ. Round 1	0	M	14-1	Logan	Musgrave	Rim Of The World	Carter	Hatzman	Aliso Niguel
+boys	113	5	Champ. Round 1	0	D	13-6	Nathaniel	Citragata	Brea Olinda	Octavio	Castellanos	Banning
+boys	113	6	Champ. Round 1	0	F	9-4	Justin	Joseph	Yucca Valley	Cameron	Bogaski	La Costa Canyon
+boys	120	7	Champ. Round 1	0	D	4-3	Kai	Buonomo	La Costa Canyon	Nathan	Monjaraz	Brea Olinda
+boys	120	8	Champ. Round 1	0	F	0-0	Jayden	Malouf	Rim Of The World	Sebastian	Resendiz	Schurr
+boys	120	9	Champ. Round 1	0	F	8-3	Liam	Jackson	Aliso Niguel	Liam	Beck	Yucca Valley
+boys	120	10	Champ. Round 1	0	F	3-0	Tristan	Diaz	Schurr	Tang	Yang	Banning
+boys	120	11	Champ. Round 1	0	F	9-8	Talen	Mulvey	Brea Olinda	Zach	Sklov	Simi Valley High School
+boys	120	12	Champ. Round 1	0	D	12-7	Brayden	Sanders	Aliso Niguel	Sebastain	Lopez	Rim Of The World
+boys	138	13	Champ. Round 1	0	M	21-9	Brandon	Orechio	Rim Of The World	Noah	Chung	Brea Olinda
+boys	138	14	Champ. Round 1	0	F	3-0	Ethan	Sanchez	La Costa Canyon	Ashton	Phillips	Yucca Valley
+boys	138	16	Champ. Round 1	0	F	3-0	Davin	Hughen	La Costa Canyon	Jedediah	Munoz	Rim Of The World
+boys	138	17	Champ. Round 1	0	F	13-1	Ryder	Montes	Schurr	Ma`kyris	Jones	Banning
+boys	144	18	Champ. Round 1	0	F	3-0	Elijah	Blancarte	Schurr	Kai	Kaliterna	Dana Hills
+boys	144	19	Champ. Round 1	0	F	3-0	Michael	Kasaboski	Rim Of The World	Isaiah	Pratt	Yucca Valley
+boys	144	20	Champ. Round 1	0	D	21-16	Ben	Basmechi	Aliso Niguel	Parker	Valterria	Rim Of The World
+boys	157	21	Champ. Round 1	0	F	3-0	Konnor	Du	Brea Olinda	Ulysses	Gonzalez	Schurr
+boys	157	22	Champ. Round 1	0	F	3-0	Elijah	Voce	Rim Of The World	Eduardo	Casasola	Dana Hills
+boys	175	23	Champ. Round 1	0	F	20-8	Brennan	Murphy	Brea Olinda	Richard	Faris	Dana Hills
+boys	175	24	Champ. Round 1	0	F	7-0	Steven	Kizer	Rim Of The World	Ray	Shepherd	Banning
+boys	175	25	Champ. Round 1	0	F	3-0	Roberto	Perez	Schurr	Parsa	Shafiei	Aliso Niguel
+boys	175	26	Champ. Round 1	0	F	3-0	Connor	Duel	Simi Valley High School	Dominic	Wilhelms	La Costa Canyon
+boys	175	27	Champ. Round 1	0	F	7-1	Jeremiah	Stallings	Banning	Ashton	Utz	Yucca Valley
+boys	175	28	Champ. Round 1	0	F	3-0	Christopher	Minsky	Yucca Valley	Ivan	Banuelos	Schurr
+boys	190	29	Champ. Round 1	0	F	6-1	Jack	Grant	Aliso Niguel	Nathan	Hernandez	Rim Of The World
+boys	190	30	Champ. Round 1	0	F	3-0	Nathan	Maness	Banning	Cole	Rich	Yucca Valley
+boys	190	31	Champ. Round 1	0	F	3-0	Rowan	Whittle	Aliso Niguel	Maximialano	Mayoral	Banning
+boys	215	32	Champ. Round 1	0	F	3-0	Dallas	Andrade	La Costa Canyon	Alexander	Orona	Banning
+boys	106	33	Quarterfinal	0	F	11-0	Luke	Terrell	Yucca Valley	Ashton	Pippin	Aliso Niguel
+boys	106	34	Quarterfinal	0	F	10-0	Emmon	Chen	Aliso Niguel	Noah	Juarez	La Costa Canyon
+boys	106	35	Quarterfinal	0	F	13-2	Jax	Jamison	La Costa Canyon	Kaiden	Smith	Yucca Valley
+boys	106	36	Quarterfinal	0	F	3-0	Cameron	Jingo	Simi Valley High School	Gabriel	Burton	Yucca Valley
+boys	113	37	Quarterfinal	0	F	12-2	Michael	Tennison	Yucca Valley	Ezekiel	Paul	Brea Olinda
+boys	113	38	Quarterfinal	0	F	3-0	Logan	Musgrave	Rim Of The World	Daniel	Duel	Simi Valley High School
+boys	113	39	Quarterfinal	0	F	5-0	Nathaniel	Citragata	Brea Olinda	Jack	Beard	Brea Olinda
+boys	120	40	Quarterfinal	0	F	3-0	Luke	Brand	Simi Valley High School	Kai	Buonomo	La Costa Canyon
+boys	120	41	Quarterfinal	0	F	3-0	Liam	Jackson	Aliso Niguel	Jayden	Malouf	Rim Of The World
+boys	120	42	Quarterfinal	0	F	13-1	Tristan	Diaz	Schurr	Talen	Mulvey	Brea Olinda
+boys	120	43	Quarterfinal	0	T	16-0	Brad	Fleming	La Costa Canyon	Brayden	Sanders	Aliso Niguel
+boys	120	44	Cons. Round 1	1	F	11-1	Liam	Beck	Yucca Valley	Sebastian	Resendiz	Schurr
+boys	120	45	Cons. Round 1	1	F	4-0	Zach	Sklov	Simi Valley High School	Tang	Yang	Banning
+boys	126	46	Quarterfinal	0	F	12-2	Mariano	Ramirez	Yucca Valley	Aiden	Pasamonte	La Costa Canyon
+boys	126	47	Quarterfinal	0	F	4-1	Gerry	Stalker	Simi Valley High School	Cael	Astudillo	Brea Olinda
+boys	126	48	Quarterfinal	0	F	3-0	Elias	Gonzalez	Schurr	Garret	Leonard	Banning
+boys	126	49	Quarterfinal	0	F	14-1	Matt	Han	Aliso Niguel	Thomas	Smith	Rim Of The World
+boys	132	50	Quarterfinal	0	F	10-6	Briton	Brown	Aliso Niguel	Daniel	Avila	Brea Olinda
+boys	132	51	Quarterfinal	0	F	7-10	Michael	Decker	Banning	Gunner	Holst	Brea Olinda
+boys	132	52	Quarterfinal	0	F	6-1	Dominic	Garcia	Schurr	Sava	Bojicic	La Costa Canyon
+boys	132	53	Quarterfinal	0	F	6-0	Rivaan	Balyan	Simi Valley High School	Ivan	Garcia	Dana Hills
+boys	138	54	Quarterfinal	0	T	20-5	Mukhammad	Madzhidov	Aliso Niguel	Brandon	Orechio	Rim Of The World
+boys	138	55	Quarterfinal	0	F	6-1	Nick	Busher	La Costa Canyon	Ethan	Sanchez	La Costa Canyon
+boys	138	56	Quarterfinal	0	F	5-2	Davin	Hughen	La Costa Canyon	Sean	Meeker	Simi Valley High School
+boys	138	57	Quarterfinal	0	F	3-0	Ryder	Montes	Schurr	Charlie	Jamison	La Costa Canyon
+boys	144	59	Quarterfinal	0	T	18-3	Evan	Krunchev	La Costa Canyon	Elijah	Blancarte	Schurr
+boys	144	60	Quarterfinal	0	F	13-5	Michael	Kasaboski	Rim Of The World	Daniel	Alvarez	Banning
+boys	144	61	Quarterfinal	0	F	15-2	Logan	Edgett	La Costa Canyon	Ben	Basmechi	Aliso Niguel
+boys	144	62	Quarterfinal	0	F	3-0	Arthur	Paulino	Yucca Valley	Trevor	Berlanga	Rim Of The World
+boys	150	63	Quarterfinal	0	F	3-0	Ace	Gibson	Simi Valley High School	Agustin	Valencia	Yucca Valley
+boys	150	64	Quarterfinal	0	F	3-0	David	Teasley	La Costa Canyon	Lucas	Eriksen	Dana Hills
+boys	150	65	Quarterfinal	0	T	16-0	Nathan	Reyes	La Costa Canyon	Aiden	Combs	Yucca Valley
+boys	150	66	Quarterfinal	0	F	11-0	Luke	Bruno Cook	Aliso Niguel	Wyatt	Fowler	Yucca Valley
+boys	157	67	Quarterfinal	0	F	6-1	Trey	Thomas	La Costa Canyon	Konnor	Du	Brea Olinda
+boys	157	68	Quarterfinal	0	F	3-0	Matt	Hayes	Aliso Niguel	Nolyn	Miller	Aliso Niguel
+boys	157	69	Quarterfinal	0	F	3-0	Brayden	Brown	Aliso Niguel	Jayden	Salgado	Banning
+boys	157	70	Quarterfinal	0	F	5-7	Elijah	Voce	Rim Of The World	Miles	Lane	La Costa Canyon
+boys	165	71	Quarterfinal	0	F	12-8	Ben	Aceves	Brea Olinda	Jerimiah	Johnson	Banning
+boys	165	72	Quarterfinal	0	F	15-3	Jakub`	Hordejuk	La Costa Canyon	Iuliano	Fonoti	Yucca Valley
+boys	165	73	Quarterfinal	0	F	6-1	Roy	Bronola	Aliso Niguel	Ethan	Ghaffery	Simi Valley High School
+boys	175	74	Quarterfinal	0	F	9-2	Skylar	Groke	La Costa Canyon	Brennan	Murphy	Brea Olinda
+boys	175	75	Quarterfinal	0	T	15-0	Roberto	Perez	Schurr	Steven	Kizer	Rim Of The World
+boys	175	76	Quarterfinal	0	F	3-0	Connor	Duel	Simi Valley High School	Jeremiah	Stallings	Banning
+boys	175	77	Quarterfinal	0	F	7-0	Dane	Loya	Rim Of The World	Christopher	Minsky	Yucca Valley
+boys	175	78	Cons. Round 1	1	F	8-10	Ray	Shepherd	Banning	Parsa	Shafiei	Aliso Niguel
+boys	175	79	Cons. Round 1	1	F	5-7	Dominic	Wilhelms	La Costa Canyon	Ashton	Utz	Yucca Valley
+boys	190	80	Quarterfinal	0	T	17-2	Dylan	Sprinkles	Simi Valley High School	Jack	Grant	Aliso Niguel
+boys	190	81	Quarterfinal	0	F	3-0	Stephen	Wisniewski	Banning	Ulises	Lozano	Brea Olinda
+boys	190	82	Quarterfinal	0	F	3-0	Daniel	Beling	Dana Hills	Nathan	Maness	Banning
+boys	190	83	Quarterfinal	0	F	6-1	Dane	Blair	La Costa Canyon	Rowan	Whittle	Aliso Niguel
+boys	215	84	Quarterfinal	0	F	5-0	Noah	Yasko	Simi Valley High School	Dallas	Andrade	La Costa Canyon
+boys	215	85	Quarterfinal	0	F	2-3	Xander	Espinoza	Banning	Angel	Velez	Schurr
+boys	215	86	Quarterfinal	0	F	7-0	Juan	Mena	Schurr	Austin	Hanson	Dana Hills
+boys	215	87	Quarterfinal	0	F	3-0	Eros	Castaneda	Yucca Valley	Christopher	Hagedorn	Yucca Valley
+boys	285	88	Quarterfinal	0	F	13-2	Arian	Hamedany	Aliso Niguel	Cyrus	Vasquez	Rim Of The World
+boys	285	89	Quarterfinal	0	F	4-1	Bryce	Whittaker	Simi Valley High School	Adam	Santoyo	Schurr
+boys	106	90	Cons. Round 2	1	T	15-0	Nathan	Terrell	Yucca Valley	Gabriel	Burton	Yucca Valley
+boys	106	91	Cons. Round 2	1	F	6-1	Ashton	Pippin	Aliso Niguel	Enzio	Sanchez	Schurr
+boys	113	93	Cons. Round 2	1	F	3-0	Carter	Hatzman	Aliso Niguel	Jack	Beard	Brea Olinda
+boys	113	94	Cons. Round 2	1	F	5-7	Daniel	Duel	Simi Valley High School	Octavio	Castellanos	Banning
+boys	113	95	Cons. Round 2	1	F	8-2	Ezekiel	Paul	Brea Olinda	Cameron	Bogaski	La Costa Canyon
+boys	120	96	Cons. Round 2	1	D	10-9	Nathan	Monjaraz	Brea Olinda	Brayden	Sanders	Aliso Niguel
+boys	120	97	Cons. Round 2	1	F	3-0	Talen	Mulvey	Brea Olinda	Liam	Beck	Yucca Valley
+boys	120	98	Cons. Round 2	1	F	2-0	Zach	Sklov	Simi Valley High School	Jayden	Malouf	Rim Of The World
+boys	120	99	Cons. Round 2	1	F	15-4	Sebastain	Lopez	Rim Of The World	Kai	Buonomo	La Costa Canyon
+boys	138	100	Cons. Round 2	1	F	6-1	Charlie	Jamison	La Costa Canyon	Noah	Chung	Brea Olinda
+boys	138	101	Cons. Round 2	1	F	3-0	Sean	Meeker	Simi Valley High School	Ashton	Phillips	Yucca Valley
+boys	138	102	Cons. Round 2	1	F	3-0	Jedediah	Munoz	Rim Of The World	Ethan	Sanchez	La Costa Canyon
+boys	138	103	Cons. Round 2	1	F	3-0	Brandon	Orechio	Rim Of The World	Ma`kyris	Jones	Banning
+boys	144	104	Cons. Round 2	1	F	3-1	Trevor	Berlanga	Rim Of The World	Kai	Kaliterna	Dana Hills
+boys	144	105	Cons. Round 2	1	F	3-0	Ben	Basmechi	Aliso Niguel	Isaiah	Pratt	Yucca Valley
+boys	144	106	Cons. Round 2	1	F	3-0	Parker	Valterria	Rim Of The World	Daniel	Alvarez	Banning
+boys	157	107	Cons. Round 2	1	F	9-2	Miles	Lane	La Costa Canyon	Ulysses	Gonzalez	Schurr
+boys	157	108	Cons. Round 2	1	F	3-0	Konnor	Du	Brea Olinda	Eduardo	Casasola	Dana Hills
+boys	175	109	Cons. Round 2	1	MF	0-0	Richard	Faris	Dana Hills	Christopher	Minsky	Yucca Valley
+boys	175	110	Cons. Round 2	1	F	3-0	Jeremiah	Stallings	Banning	Ray	Shepherd	Banning
+boys	175	111	Cons. Round 2	1	F	1-9	Dominic	Wilhelms	La Costa Canyon	Steven	Kizer	Rim Of The World
+boys	175	112	Cons. Round 2	1	F	3-0	Brennan	Murphy	Brea Olinda	Ivan	Banuelos	Schurr
+boys	190	113	Cons. Round 2	1	T	18-0	Rowan	Whittle	Aliso Niguel	Nathan	Hernandez	Rim Of The World
+boys	190	114	Cons. Round 2	1	F	3-0	Ulises	Lozano	Brea Olinda	Cole	Rich	Yucca Valley
+boys	190	115	Cons. Round 2	1	F	3-0	Jack	Grant	Aliso Niguel	Maximialano	Mayoral	Banning
+boys	215	116	Cons. Round 2	1	F	3-0	Alexander	Orona	Banning	Christopher	Hagedorn	Yucca Valley
+boys	106	117	Semifinal	0	F	7-0	Luke	Terrell	Yucca Valley	Emmon	Chen	Aliso Niguel
+boys	106	118	Semifinal	0	F	4-6	Jax	Jamison	La Costa Canyon	Cameron	Jingo	Simi Valley High School
+boys	106	119	Cons. Round 3	1	F	7-0	Nathan	Terrell	Yucca Valley	Kaiden	Smith	Yucca Valley
+boys	106	120	Cons. Round 3	1	F	11-1	Ashton	Pippin	Aliso Niguel	Noah	Juarez	La Costa Canyon
+boys	113	121	Semifinal	0	F	6-8	Logan	Musgrave	Rim Of The World	Michael	Tennison	Yucca Valley
+boys	113	122	Semifinal	0	F	3-0	Nathaniel	Citragata	Brea Olinda	Justin	Joseph	Yucca Valley
+boys	113	123	Cons. Round 3	1	F	6-1	Carter	Hatzman	Aliso Niguel	Noah	Vartanian	Simi Valley High School
+boys	113	124	Cons. Round 3	1	F	7-4	Ezekiel	Paul	Brea Olinda	Daniel	Duel	Simi Valley High School
+boys	120	125	Semifinal	0	F	3-0	Luke	Brand	Simi Valley High School	Liam	Jackson	Aliso Niguel
+boys	120	126	Semifinal	0	F	5-0	Tristan	Diaz	Schurr	Brad	Fleming	La Costa Canyon
+boys	120	127	Cons. Round 3	1	F	7-0	Talen	Mulvey	Brea Olinda	Nathan	Monjaraz	Brea Olinda
+boys	120	128	Cons. Round 3	1	F	7-6	Zach	Sklov	Simi Valley High School	Sebastain	Lopez	Rim Of The World
+boys	126	129	Semifinal	0	T	15-0	Mariano	Ramirez	Yucca Valley	Gerry	Stalker	Simi Valley High School
+boys	126	130	Semifinal	0	F	6-1	Matt	Han	Aliso Niguel	Elias	Gonzalez	Schurr
+boys	126	131	Cons. Round 1	1	F	3-0	Aiden	Pasamonte	La Costa Canyon	Cael	Astudillo	Brea Olinda
+boys	126	132	Cons. Round 1	1	F	3-0	Garret	Leonard	Banning	Thomas	Smith	Rim Of The World
+boys	132	133	Semifinal	0	F	3-0	Briton	Brown	Aliso Niguel	Michael	Decker	Banning
+boys	132	134	Semifinal	0	F	3-0	Rivaan	Balyan	Simi Valley High School	Dominic	Garcia	Schurr
+boys	132	135	Cons. Round 1	1	MF	0-0	Gunner	Holst	Brea Olinda	Daniel	Avila	Brea Olinda
+boys	132	136	Cons. Round 1	1	F	3-0	Sava	Bojicic	La Costa Canyon	Ivan	Garcia	Dana Hills
+boys	138	137	Semifinal	0	T	24-9	Mukhammad	Madzhidov	Aliso Niguel	Nick	Busher	La Costa Canyon
+boys	138	138	Semifinal	0	T	20-2	Ryder	Montes	Schurr	Davin	Hughen	La Costa Canyon
+boys	138	139	Cons. Round 3	1	M	11-0	Charlie	Jamison	La Costa Canyon	Sean	Meeker	Simi Valley High School
+boys	138	140	Cons. Round 3	1	F	7-0	Brandon	Orechio	Rim Of The World	Jedediah	Munoz	Rim Of The World
+boys	144	141	Semifinal	0	F	6-0	Evan	Krunchev	La Costa Canyon	Michael	Kasaboski	Rim Of The World
+boys	144	142	Semifinal	0	T	20-5	Arthur	Paulino	Yucca Valley	Logan	Edgett	La Costa Canyon
+boys	144	143	Cons. Round 3	1	F	8-0	Ben	Basmechi	Aliso Niguel	Trevor	Berlanga	Rim Of The World
+boys	144	144	Cons. Round 3	1	F	10-1	Parker	Valterria	Rim Of The World	Elijah	Blancarte	Schurr
+boys	150	145	Semifinal	0	F	10-1	Ace	Gibson	Simi Valley High School	David	Teasley	La Costa Canyon
+boys	150	146	Semifinal	0	F	3-1	Luke	Bruno Cook	Aliso Niguel	Nathan	Reyes	La Costa Canyon
+boys	150	147	Cons. Round 1	1	F	3-0	Lucas	Eriksen	Dana Hills	Agustin	Valencia	Yucca Valley
+boys	150	148	Cons. Round 1	1	F	15-3	Wyatt	Fowler	Yucca Valley	Aiden	Combs	Yucca Valley
+boys	157	149	Semifinal	0	F	3-0	Trey	Thomas	La Costa Canyon	Matt	Hayes	Aliso Niguel
+boys	157	150	Semifinal	0	F	8-6	Elijah	Voce	Rim Of The World	Brayden	Brown	Aliso Niguel
+boys	157	151	Cons. Round 3	1	F	3-0	Miles	Lane	La Costa Canyon	Jayden	Salgado	Banning
+boys	157	152	Cons. Round 3	1	F	5-6	Konnor	Du	Brea Olinda	Nolyn	Miller	Aliso Niguel
+boys	165	153	Semifinal	0	F	3-0	Alex	Andre	Simi Valley High School	Ben	Aceves	Brea Olinda
+boys	165	154	Semifinal	0	T	17-2	Roy	Bronola	Aliso Niguel	Jakub`	Hordejuk	La Costa Canyon
+boys	165	155	Cons. Round 1	1	F	3-0	Ethan	Ghaffery	Simi Valley High School	Iuliano	Fonoti	Yucca Valley
+boys	175	156	Semifinal	0	F	9-0	Skylar	Groke	La Costa Canyon	Roberto	Perez	Schurr
+boys	175	157	Semifinal	0	F	6-3	Dane	Loya	Rim Of The World	Connor	Duel	Simi Valley High School
+boys	175	158	Cons. Round 3	1	F	0-5	Jeremiah	Stallings	Banning	Richard	Faris	Dana Hills
+boys	175	159	Cons. Round 3	1	F	3-0	Dominic	Wilhelms	La Costa Canyon	Brennan	Murphy	Brea Olinda
+boys	190	160	Semifinal	0	F	4-3	Stephen	Wisniewski	Banning	Dylan	Sprinkles	Simi Valley High School
+boys	190	161	Semifinal	0	F	9-1	Dane	Blair	La Costa Canyon	Daniel	Beling	Dana Hills
+boys	190	162	Cons. Round 3	1	M	15-3	Rowan	Whittle	Aliso Niguel	Nathan	Maness	Banning
+boys	190	163	Cons. Round 3	1	F	6-0	Jack	Grant	Aliso Niguel	Ulises	Lozano	Brea Olinda
+boys	215	164	Semifinal	0	F	10-0	Noah	Yasko	Simi Valley High School	Xander	Espinoza	Banning
+boys	215	165	Semifinal	0	D	6-1	Eros	Castaneda	Yucca Valley	Juan	Mena	Schurr
+boys	215	166	Cons. Round 3	1	F	3-0	Austin	Hanson	Dana Hills	Alexander	Orona	Banning
+boys	215	167	Cons. Round 3	1	F	3-0	Dallas	Andrade	La Costa Canyon	Angel	Velez	Schurr
+boys	285	168	Semifinal	0	D	5-4	Arian	Hamedany	Aliso Niguel	Kingston	Decker	Banning
+boys	285	169	Semifinal	0	F	7-0	Zen	Wissler	Dana Hills	Bryce	Whittaker	Simi Valley High School
+boys	106	170	Cons. Semi	1	F	6-6	Emmon	Chen	Aliso Niguel	Nathan	Terrell	Yucca Valley
+boys	106	171	Cons. Semi	1	F	4-3	Ashton	Pippin	Aliso Niguel	Cameron	Jingo	Simi Valley High School
+boys	113	172	Cons. Semi	1	F	3-0	Carter	Hatzman	Aliso Niguel	Michael	Tennison	Yucca Valley
+boys	113	173	Cons. Semi	1	F	13-2	Ezekiel	Paul	Brea Olinda	Justin	Joseph	Yucca Valley
+boys	120	174	Cons. Semi	1	F	0-3	Talen	Mulvey	Brea Olinda	Liam	Jackson	Aliso Niguel
+boys	120	175	Cons. Semi	1	F	14-7	Zach	Sklov	Simi Valley High School	Brad	Fleming	La Costa Canyon
+boys	126	176	Cons. Semi	1	F	2-6	Elias	Gonzalez	Schurr	Aiden	Pasamonte	La Costa Canyon
+boys	126	177	Cons. Semi	1	F	3-0	Gerry	Stalker	Simi Valley High School	Garret	Leonard	Banning
+boys	132	178	Cons. Semi	1	F	5-0	Dominic	Garcia	Schurr	Gunner	Holst	Brea Olinda
+boys	132	179	Cons. Semi	1	T	15-0	Sava	Bojicic	La Costa Canyon	Michael	Decker	Banning
+boys	138	180	Cons. Semi	1	F	6-4	Nick	Busher	La Costa Canyon	Charlie	Jamison	La Costa Canyon
+boys	138	181	Cons. Semi	1	F	3-0	Brandon	Orechio	Rim Of The World	Davin	Hughen	La Costa Canyon
+boys	144	182	Cons. Semi	1	T	20-4	Ben	Basmechi	Aliso Niguel	Michael	Kasaboski	Rim Of The World
+boys	144	183	Cons. Semi	1	F	3-6	Logan	Edgett	La Costa Canyon	Parker	Valterria	Rim Of The World
+boys	150	184	Cons. Semi	1	M	14-2	Nathan	Reyes	La Costa Canyon	Lucas	Eriksen	Dana Hills
+boys	150	185	Cons. Semi	1	T	16-0	David	Teasley	La Costa Canyon	Wyatt	Fowler	Yucca Valley
+boys	157	186	Cons. Semi	1	F	4-0	Matt	Hayes	Aliso Niguel	Miles	Lane	La Costa Canyon
+boys	157	187	Cons. Semi	1	M	16-4	Brayden	Brown	Aliso Niguel	Konnor	Du	Brea Olinda
+boys	165	188	Cons. Semi	1	D	4-0	Jakub`	Hordejuk	La Costa Canyon	Jerimiah	Johnson	Banning
+boys	165	189	Cons. Semi	1	F	5-1	Ben	Aceves	Brea Olinda	Ethan	Ghaffery	Simi Valley High School
+boys	175	190	Cons. Semi	1	F	3-0	Roberto	Perez	Schurr	Jeremiah	Stallings	Banning
+boys	175	191	Cons. Semi	1	F	9-2	Connor	Duel	Simi Valley High School	Dominic	Wilhelms	La Costa Canyon
+boys	190	192	Cons. Semi	1	F	5-0	Dylan	Sprinkles	Simi Valley High School	Rowan	Whittle	Aliso Niguel
+boys	190	193	Cons. Semi	1	F	5-3	Daniel	Beling	Dana Hills	Jack	Grant	Aliso Niguel
+boys	215	194	Cons. Semi	1	F	6-1	Austin	Hanson	Dana Hills	Xander	Espinoza	Banning
+boys	215	195	Cons. Semi	1	F	5-3	Dallas	Andrade	La Costa Canyon	Juan	Mena	Schurr
+boys	285	196	Cons. Semi	1	F	3-0	Bryce	Whittaker	Simi Valley High School	Cyrus	Vasquez	Rim Of The World
+boys	285	197	Cons. Semi	1	F	7-3	Kingston	Decker	Banning	Adam	Santoyo	Schurr
+boys	106	198	1st Place Match	0	F	3-0	Luke	Terrell	Yucca Valley	Jax	Jamison	La Costa Canyon
+boys	106	199	3rd Place Match	1	F	9-1	Ashton	Pippin	Aliso Niguel	Emmon	Chen	Aliso Niguel
+boys	113	200	1st Place Match	0	M	11-1	Logan	Musgrave	Rim Of The World	Nathaniel	Citragata	Brea Olinda
+boys	113	201	3rd Place Match	1	F	13-1	Carter	Hatzman	Aliso Niguel	Ezekiel	Paul	Brea Olinda
+boys	120	202	1st Place Match	0	F	6-8	Tristan	Diaz	Schurr	Luke	Brand	Simi Valley High School
+boys	120	203	3rd Place Match	1	M	11-3	Zach	Sklov	Simi Valley High School	Talen	Mulvey	Brea Olinda
+boys	126	204	1st Place Match	0	F	3-7	Matt	Han	Aliso Niguel	Mariano	Ramirez	Yucca Valley
+boys	126	205	3rd Place Match	1	F	2-7	Elias	Gonzalez	Schurr	Gerry	Stalker	Simi Valley High School
+boys	132	206	1st Place Match	0	F	3-0	Briton	Brown	Aliso Niguel	Rivaan	Balyan	Simi Valley High School
+boys	132	207	3rd Place Match	1	T	18-1	Dominic	Garcia	Schurr	Sava	Bojicic	La Costa Canyon
+boys	138	208	1st Place Match	0	T	20-5	Mukhammad	Madzhidov	Aliso Niguel	Ryder	Montes	Schurr
+boys	138	209	3rd Place Match	1	F	3-0	Nick	Busher	La Costa Canyon	Brandon	Orechio	Rim Of The World
+boys	144	210	1st Place Match	0	M	10-0	Arthur	Paulino	Yucca Valley	Evan	Krunchev	La Costa Canyon
+boys	144	211	3rd Place Match	1	F	10-3	Logan	Edgett	La Costa Canyon	Ben	Basmechi	Aliso Niguel
+boys	150	212	1st Place Match	0	F	3-0	Ace	Gibson	Simi Valley High School	Luke	Bruno Cook	Aliso Niguel
+boys	150	213	3rd Place Match	1	D	7-2	David	Teasley	La Costa Canyon	Nathan	Reyes	La Costa Canyon
+boys	157	214	1st Place Match	0	D	7-2	Trey	Thomas	La Costa Canyon	Elijah	Voce	Rim Of The World
+boys	157	215	3rd Place Match	1	F	3-0	Matt	Hayes	Aliso Niguel	Brayden	Brown	Aliso Niguel
+boys	165	216	1st Place Match	0	F	3-0	Alex	Andre	Simi Valley High School	Roy	Bronola	Aliso Niguel
+boys	165	217	3rd Place Match	1	F	3-0	Ben	Aceves	Brea Olinda	Jakub`	Hordejuk	La Costa Canyon
+boys	175	218	1st Place Match	0	T	17-1	Skylar	Groke	La Costa Canyon	Dane	Loya	Rim Of The World
+boys	175	219	3rd Place Match	1	F	6-1	Roberto	Perez	Schurr	Connor	Duel	Simi Valley High School
+boys	190	220	1st Place Match	0	F	6-1	Dane	Blair	La Costa Canyon	Stephen	Wisniewski	Banning
+boys	190	221	3rd Place Match	1	F	10-1	Dylan	Sprinkles	Simi Valley High School	Daniel	Beling	Dana Hills
+boys	215	222	1st Place Match	0	F	8-1	Noah	Yasko	Simi Valley High School	Eros	Castaneda	Yucca Valley
+boys	215	223	3rd Place Match	1	F	6-1	Austin	Hanson	Dana Hills	Dallas	Andrade	La Costa Canyon
+boys	285	224	1st Place Match	0	F	3-0	Zen	Wissler	Dana Hills	Arian	Hamedany	Aliso Niguel
+boys	285	225	3rd Place Match	1	F	0-1	Bryce	Whittaker	Simi Valley High School	Kingston	Decker	Banning

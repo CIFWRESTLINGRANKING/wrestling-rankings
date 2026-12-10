@@ -1,0 +1,958 @@
+# event: Walnut Girls Invitational (Walnut HS)
+# date: 2026-12-04
+# source: flowrestling event-hub 16277638, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	F	3-0	Jazmine	Cantrell-Reyes	Hesperia	Jailen	Coquelet	Whittier
+girls	100	2	Champ. Round 1	0	F	3-3	Skyler	Winik	King, Martin Luther Jr	Samara	Nájera	Beaumont
+girls	100	3	Champ. Round 1	0	T	23-6	Sofia	McNeal	Canyon (Anheim)	Marissa	Ampude	Cabrillo/Long Beach
+girls	100	4	Champ. Round 1	0	F	0-7	Mia	Navarrette	Esperanza	Mikayla	Governale	Colony
+girls	100	5	Champ. Round 1	0	T	15-0	Alina	Rivera	Villa Park	Dylan	Rangel	Long Beach Poly
+girls	100	6	Champ. Round 1	0	F	3-0	Sophia	Garcia	Citrus Valley	Ariana	Molina	Riverside Poly
+girls	100	7	Champ. Round 1	0	F	7-0	Alexis	Thompson	Norco	Madelin	Mendez	Bell Gardens
+girls	105	8	Champ. Round 1	0	F	12-10	Jazile	Ortiz	Canyon (Anheim)	Mileena	Alvarez	Patriot
+girls	105	9	Champ. Round 1	0	F	3-1	Xochitl	Saenz	San Clemente	Priscilla	Tapia	Warren
+girls	105	10	Champ. Round 1	0	T	22-5	Xitlali	Hurd	Riverside Poly	Cheyenne	Kelly	Diamond Ranch
+girls	105	11	Champ. Round 1	0	F	7-0	Violet	Lomeli	Downey	Liberty	Ramirez	Bonita
+girls	105	12	Champ. Round 1	0	F	7-0	Victoria	Cervantes	Santiago (Corona)	Kaylim	Ancheta	Beaumont
+girls	105	13	Champ. Round 1	0	F	9-13	Amya	Funches	Mayfair	Maleya	Maglanoc	Centennial (Corona)
+girls	105	14	Champ. Round 1	0	F	5-0	Sophia	Zarate	King, Martin Luther Jr	Alyssa	Del Real	Valley View Hs
+girls	105	15	Champ. Round 1	0	F	3-0	Maritza	Ruiz-Paniagua	Trabuco Hills	Athena	Benoit	Diamond Ranch
+girls	105	16	Champ. Round 1	0	F	12-5	Arayah	Suchil	Citrus Valley	Maile	Anantasin	Mark Keppel
+girls	105	17	Champ. Round 1	0	F	7-0	Jacqueline	Flores	San Clemente	Kaylen	Dixon	Esperanza
+girls	105	18	Champ. Round 1	0	F	7-0	Makayla	Gominsky	El Dorado HS (Placentia)	Jocelyn	Salas	Beaumont
+girls	105	19	Champ. Round 1	0	F	11-2	Emilia	Arellano	Alta Loma	Josephine	Lopez	La Habra
+girls	105	20	Champ. Round 1	0	F	3-0	Sarai	Escamilla	Corona Senior	Star	Chu	Citrus Valley
+girls	110	21	Champ. Round 1	0	F	9-2	Jaylissa	Boutchee	Hesperia	Kha	Mi Nguyen	King, Martin Luther Jr
+girls	110	22	Champ. Round 1	0	F	11-3	Aliyah	Martin	Valley View Hs	Annaleigh	Miller	Paloma Valley
+girls	110	23	Champ. Round 1	0	F	6-1	Makenzie	White	Trabuco Hills	Amelia	Vuong	Mark Keppel
+girls	110	24	Champ. Round 1	0	D	5-2	Ava	Kahau	Patriot	Noriko	Alvarez	Walnut
+girls	110	25	Champ. Round 1	0	F	15-2	Chloe	Ferras	La Serna	Eva	Benson	Ventura
+girls	115	26	Champ. Round 1	0	F	12-3	Anaya	Guiling	Yorba Linda	Lizabeth	Ortiz Ojeda	Beaumont
+girls	115	27	Champ. Round 1	0	T	15-0	Olivia	Garcia	Orange Lutheran	Cora	Lowe	Canyon Springs
+girls	115	28	Champ. Round 1	0	F	5-6	Ila	Shermak	Corona Senior	Tania	Ramirez Villalabos	Paramount
+girls	115	29	Champ. Round 1	0	F	3-0	Samantha	J Moscoso	Hillcrest	Soraya	Camacho	Whittier
+girls	115	30	Champ. Round 1	0	F	6-1	Audrey	Acevedo	West Covina	Lisa	Suruy	Citrus Valley
+girls	115	31	Champ. Round 1	0	F	10-1	Gianna	Tompkins	San Clemente	Marian	Hanna	Warren
+girls	115	32	Champ. Round 1	0	F	3-0	Destiny	Castillo	Buena Park	Romie	Semaan	Diamond Ranch
+girls	115	33	Champ. Round 1	0	F	3-0	Natalee	Lopez	Alta Loma	Norina	Saita	Santa Monica
+girls	115	34	Champ. Round 1	0	F	3-0	Anissa	Jacobo	Valley View Hs	Victoria	Alvarez	Don Antonio Lugo
+girls	115	35	Champ. Round 1	0	F	7-9	Mia	Vasquez	Walnut	Charlee	Zuniga	Trabuco Hills
+girls	115	36	Champ. Round 1	0	F	7-0	Azalia	Esteves	Centennial (Corona)	Healane	Phornsovann	Long Beach Poly
+girls	115	37	Champ. Round 1	0	F	3-1	D`Ariah	Guity	Hesperia	Daphne	Guillen	Paloma Valley
+girls	115	38	Champ. Round 1	0	F	7-2	Valentina	Ixtacop	Mayfair	Audrianna	Aguilar	West Covina
+girls	115	39	Champ. Round 1	0	F	10-0	Zya	Guidry	Beaumont	Maya	Marquez	Walnut
+girls	115	40	Champ. Round 1	0	F	3-0	Samantha	Hernandez	Paramount	Danielle	Martinez	Don Antonio Lugo
+girls	115	41	Champ. Round 1	0	F	14-0	Olivia	Duran	Esperanza	Dulce	Lugo	Cerritos
+girls	115	42	Champ. Round 1	0	F	6-1	Layla	Frye	Murrieta Valley	Lauren	Burkley	Santiago (Corona)
+girls	115	43	Champ. Round 1	0	T	18-0	Presli	Morris	San Clemente	Catherine	Sanchez	Eisenhower
+girls	115	44	Champ. Round 1	0	F	3-0	Ciara	Sand	Citrus Valley	Valerie	Guzman	Beaumont
+girls	115	45	Champ. Round 1	0	F	11-1	Sienna	Salaheddine	Orange Lutheran	Kylie	Dang	El Dorado HS (Placentia)
+girls	115	46	Champ. Round 1	0	F	6-0	Makenna	Clark	Diamond Ranch	Dalia	Sabeh	Canyon (Anheim)
+girls	115	47	Champ. Round 1	0	F	3-0	Julia	Perez	Downey	Shanti	Paz	El Modena
+girls	115	48	Champ. Round 1	0	F	3-0	Isabella	Hillier	Santa Monica	Victoria	Sanchez	Don Antonio Lugo
+girls	115	49	Champ. Round 1	0	F	11-0	Norah	Georgie	Trabuco Hills	Aleah	Gutierrez	Temescal Canyon Asb
+girls	120	50	Champ. Round 1	0	F	3-0	Kanani	Urquidez	Corona Senior	Keyla	Pompa	Beaumont
+girls	120	51	Champ. Round 1	0	F	3-0	Alexa	Ramirez	Downey	Faith	Brand	Los Alamitos
+girls	120	52	Champ. Round 1	0	F	3-0	Breanna	A Moscoso	Hillcrest	Allison	Ruiz	Alta Loma
+girls	120	53	Champ. Round 1	0	F	3-0	Chloe	Shi	Mark Keppel	Valentina	Romero	King, Martin Luther Jr
+girls	120	54	Champ. Round 1	0	F	2-11	Khloe	Solano	Don Antonio Lugo	Ariana	Gonzalez	Beaumont
+girls	120	55	Champ. Round 1	0	T	17-0	Kimberly	Pena	Temescal Canyon Asb	Malvina	Borgelt	El Dorado HS (Placentia)
+girls	120	56	Champ. Round 1	0	T	17-1	Mikomay	Grubbs	Coastal Academy	Aaliyah	Hamad	Santiago (Corona)
+girls	120	57	Champ. Round 1	0	F	10-4	Malia	Anacleto	Los Alamitos	Eva	Nunez	Alta Loma
+girls	120	58	Champ. Round 1	0	F	4-0	Ella	Payne	San Clemente	Bibiana	Mexia	El Modena
+girls	120	59	Champ. Round 1	0	F	3-0	Payton	Guiterrez	Don Antonio Lugo	Arabel	Herzog	King, Martin Luther Jr
+girls	120	60	Champ. Round 1	0	F	10-0	Madeline	Malas	La Habra	Adrienne	Garcia	Beaumont
+girls	120	61	Champ. Round 1	0	F	7-6	Jazmine	Kuznkowski	Yucca Valley	Alexis	Rojas	Patriot
+girls	125	62	Champ. Round 1	0	F	5-0	Izara	Anguiano	Bonita	Aubrey	Salas	Warren
+girls	125	63	Champ. Round 1	0	F	3-0	Katarina	Dristsopoulos	Mater Dei	Darla	Sanchez	Downey
+girls	125	64	Champ. Round 1	0	F	9-1	Emma	Johnson	Temescal Canyon Asb	Sofia	Quintana	Glendora
+girls	125	65	Champ. Round 1	0	F	3-0	Taylor	McMahon	Ventura	MaryJane	Stewart	Riverside Poly
+girls	125	66	Champ. Round 1	0	F	2-3	Savannah	Crouch	Murrieta Valley	Mellanie	Roman	Beaumont
+girls	130	67	Champ. Round 1	0	F	6-0	June	Taylor	Yucca Valley	Vanessa	Gutierrez	Walnut
+girls	130	68	Champ. Round 1	0	F	2-3	Isabella	Bredwick	Yucca Valley	Ianna	Suarez	Indio
+girls	130	69	Champ. Round 1	0	F	11-6	Samantha	Reynoso	Beaumont	Natalie	Moreno	Ventura
+girls	130	70	Champ. Round 1	0	F	7-0	Tia	Poti	Temescal Canyon Asb	Kennedy	Bobbette	Santiago (Corona)
+girls	130	71	Champ. Round 1	0	F	3-0	Lia	Flores	Trabuco Hills	Cali	Zarate	Esperanza
+girls	135	72	Champ. Round 1	0	F	3-0	Catalina	Medina	Temescal Canyon Asb	Maxine	Guzman	Riverside Poly
+girls	135	73	Champ. Round 1	0	FF	0-0	Emily	Aranda	Warren	Khloe	Jaragui	Norco
+girls	135	74	Champ. Round 1	0	F	5-2	Frida	Rojas	Whittier	Olivia	Alamillo	Beaumont
+girls	135	75	Champ. Round 1	0	F	2-5	Emma	Miller	Canyon (Anheim)	Marely	Pati	Long Beach Poly
+girls	135	76	Champ. Round 1	0	T	16-1	Scarlett	Barraza	Canyon Springs	Carrie	Balderrama	Patriot
+girls	135	77	Champ. Round 1	0	F	9-0	Bayan	Alhenn	Yorba Linda	Eden	Calleja	Centennial (Corona)
+girls	135	78	Champ. Round 1	0	F	3-0	Charlesetta	Hannan-Tena	Serrano	Cameron	Felix	Warren
+girls	135	79	Champ. Round 1	0	F	2-3	Aubrey	Winter	Los Alamitos	Giselle	Paxton	Santiago (Corona)
+girls	135	80	Champ. Round 1	0	F	19-5	Olivia	Betancourt	La Serna	Magdalena	Gonzalez	Patriot
+girls	135	81	Champ. Round 1	0	F	10-0	Amerie	Samia	Citrus Valley	Thuy	Lan Nguyen-Crawford	Long Beach Poly
+girls	155	82	Champ. Round 1	0	T	17-0	Layla	Guzman	La Serna	Izabella	Quiroz	King, Martin Luther Jr
+girls	100	83	Champ. Round 2	0	T	17-2	Mia	Hernandez	Colony	Jazmine	Cantrell-Reyes	Hesperia
+girls	100	84	Champ. Round 2	0	F	3-0	Valentina	Martinez	Corona Senior	Summer	Do	Walnut
+girls	100	85	Champ. Round 2	0	D	5-3	Mariah	Mayorga	Eisenhower	Azella	Stirdivant	Orange Lutheran
+girls	100	86	Champ. Round 2	0	F	7-0	Malaya	Trinidad	Mayfair	Hanna	Turkus	Los Alamitos
+girls	100	87	Champ. Round 2	0	T	20-5	Mia	Ibarra	Riverside Poly	Skyler	Winik	King, Martin Luther Jr
+girls	100	88	Champ. Round 2	0	D	8-5	Arleth	Leon	Glendora	Ruhaf	Fattouh	Santiago (Corona)
+girls	100	89	Champ. Round 2	0	F	3-0	Gabriella	Islas	Serrano	Evelin	Gonzales	Temescal Canyon Asb
+girls	100	90	Champ. Round 2	0	T	17-1	Maverick	Allen	Cerritos	Sofia	McNeal	Canyon (Anheim)
+girls	100	91	Champ. Round 2	0	F	3-0	Juliah	Lee	El Dorado HS (Placentia)	Mia	Navarrette	Esperanza
+girls	100	92	Champ. Round 2	0	F	10-2	Maria	Ortiz	Paramount	Geovanna	Martinez	Warren
+girls	100	93	Champ. Round 2	0	INJ	3-0	Camila	Alfaro Orozco	Downey	Ryder	Kirk	Ventura
+girls	100	94	Champ. Round 2	0	F	3-0	Malia	S. Quirante	Walnut	Alina	Rivera	Villa Park
+girls	100	95	Champ. Round 2	0	T	16-1	Bella	Sepulveda	Corona Senior	Sophia	Garcia	Citrus Valley
+girls	100	96	Champ. Round 2	0	F	7-9	Avery	Serrano	Fullerton	Isabella	Antunez	Don Antonio Lugo
+girls	100	97	Champ. Round 2	0	F	3-0	Katerina	Y Mejicanos	Hillcrest	Brooklyn	Lodichand	Beaumont
+girls	100	98	Champ. Round 2	0	F	3-0	Isabella	Millan	Grand Terrace	Alexis	Thompson	Norco
+girls	105	99	Champ. Round 2	0	F	11-0	Kiem-Ai	Pham	Corona Senior	Jazile	Ortiz	Canyon (Anheim)
+girls	105	100	Champ. Round 2	0	F	9-3	Bayley	Cialone	Canyon Springs	Alexis	Girard	Temescal Canyon Asb
+girls	105	101	Champ. Round 2	0	T	16-1	Melanie	Bermudez	Orange	Xochitl	Saenz	San Clemente
+girls	105	102	Champ. Round 2	0	D	10-5	Xitlali	Hurd	Riverside Poly	Monica	Gomez	Mater Dei
+girls	105	103	Champ. Round 2	0	F	3-0	Suheily	Chavez	Citrus Valley	Violet	Lomeli	Downey
+girls	105	104	Champ. Round 2	0	F	8-5	Camila	Robles Alcazar	Colony	Victoria	Cervantes	Santiago (Corona)
+girls	105	105	Champ. Round 2	0	F	3-0	Aliana	Babauta	Hillcrest	Amya	Funches	Mayfair
+girls	105	106	Champ. Round 2	0	F	3-0	Riley	Pestanas	Long Beach Poly	Sophia	Zarate	King, Martin Luther Jr
+girls	105	107	Champ. Round 2	0	F	3-0	Paige	Peters	Ventura	Maritza	Ruiz-Paniagua	Trabuco Hills
+girls	105	108	Champ. Round 2	0	F	9-0	Aliya	Serrato	Mater Dei	Natasha	Persuad	Canyon (Anheim)
+girls	105	109	Champ. Round 2	0	F	3-0	Michelle	Rialmo	Yucca Valley	Arayah	Suchil	Citrus Valley
+girls	105	110	Champ. Round 2	0	T	19-4	Jacelyn	Casas	Norco	Jacqueline	Flores	San Clemente
+girls	105	111	Champ. Round 2	0	F	3-1	Juliana	Reyes	Cabrillo/Long Beach	Makayla	Gominsky	El Dorado HS (Placentia)
+girls	105	112	Champ. Round 2	0	F	3-0	Esmeralda	Clavel	Grand Terrace	Emilia	Arellano	Alta Loma
+girls	105	113	Champ. Round 2	0	F	8-0	Raygan	Rushing	Yorba Linda	Cindy	Rivera	Paramount
+girls	105	114	Champ. Round 2	0	F	3-0	Hayden	Yanagisawa	Mayfair	Sarai	Escamilla	Corona Senior
+girls	110	115	Champ. Round 2	0	F	3-0	Olive	Martinez	Corona Senior	Jaylissa	Boutchee	Hesperia
+girls	110	116	Champ. Round 2	0	F	3-0	Sawyer	Storm	San Clemente	Regina	Hernandez	Warren
+girls	110	117	Champ. Round 2	0	F	6-1	Olivia	Attanasio	Walnut	Marissa	Morelos	Downey
+girls	110	118	Champ. Round 2	0	D	5-0	Mia	Najera	Norco	Viviana	Betancourt	La Serna
+girls	110	119	Champ. Round 2	0	F	5-0	Jocelyn	Torres	Eisenhower	Aliyah	Martin	Valley View Hs
+girls	110	120	Champ. Round 2	0	F	7-0	Brenda	Hernandez	Colony	Brooklyn	Fattaruso	El Modena
+girls	110	121	Champ. Round 2	0	F	3-0	Isabella	Blumschein Eap	Santiago (Corona)	Abby	Nunez	Alta Loma
+girls	110	122	Champ. Round 2	0	F	3-0	Carly	Castro	Mater Dei	Makenzie	White	Trabuco Hills
+girls	110	123	Champ. Round 2	0	F	3-0	Rachel	Sierra	Canyon Springs	Ava	Kahau	Patriot
+girls	110	124	Champ. Round 2	0	F	3-0	Breylene	Bautista	Temescal Canyon Asb	Maya	Luque-De Lira	King, Martin Luther Jr
+girls	110	125	Champ. Round 2	0	F	3-0	Leylah	Ruiz	Trabuco Hills	Ashley	Santamaria	Diamond Ranch
+girls	110	126	Champ. Round 2	0	F	7-0	Dylan	Marin	Centennial (Corona)	Allara	Pettitt	Citrus Valley
+girls	110	127	Champ. Round 2	0	F	3-0	Princess	Nicole Comia	Long Beach Poly	Hayliy	Herrera Rosas	Mayfair
+girls	110	128	Champ. Round 2	0	F	4-3	Sienna	Guzman	Bonita	Hannah	Park	Yorba Linda
+girls	110	129	Champ. Round 2	0	F	6-0	Stella	Garcia	Warren	Callie	McNabb	Beaumont
+girls	110	130	Champ. Round 2	0	T	15-0	Jayden	Z Murillo	Hillcrest	Chloe	Ferras	La Serna
+girls	115	131	Champ. Round 2	0	F	3-0	Alethia	Tolentino	Coastal Academy	Anaya	Guiling	Yorba Linda
+girls	115	132	Champ. Round 2	0	T	19-3	Olivia	Garcia	Orange Lutheran	Ila	Shermak	Corona Senior
+girls	115	133	Champ. Round 2	0	F	3-0	Samantha	J Moscoso	Hillcrest	Audrey	Acevedo	West Covina
+girls	115	134	Champ. Round 2	0	F	9-3	Gianna	Tompkins	San Clemente	Alyssa	Ramos	Ventura
+girls	115	135	Champ. Round 2	0	F	5-0	Lynn	Garcia	Bonita	Destiny	Castillo	Buena Park
+girls	115	136	Champ. Round 2	0	F	7-0	Anissa	Jacobo	Valley View Hs	Natalee	Lopez	Alta Loma
+girls	115	137	Champ. Round 2	0	F	0-3	Mia	Vasquez	Walnut	Azalia	Esteves	Centennial (Corona)
+girls	115	138	Champ. Round 2	0	F	4-3	Amanda	Miranda	Yucca Valley	D`Ariah	Guity	Hesperia
+girls	115	139	Champ. Round 2	0	F	3-0	Valentina	Medina	Mater Dei	Valentina	Ixtacop	Mayfair
+girls	115	140	Champ. Round 2	0	F	2-3	Zya	Guidry	Beaumont	Samantha	Hernandez	Paramount
+girls	115	141	Champ. Round 2	0	F	13-1	Layla	Frye	Murrieta Valley	Olivia	Duran	Esperanza
+girls	115	142	Champ. Round 2	0	F	0-0	Mackenzie	Quevedo	Warren	Presli	Morris	San Clemente
+girls	115	143	Champ. Round 2	0	F	4-3	Ciara	Sand	Citrus Valley	Alyssa	White	Coastal Academy
+girls	115	144	Champ. Round 2	0	T	17-2	Sienna	Salaheddine	Orange Lutheran	Makenna	Clark	Diamond Ranch
+girls	115	145	Champ. Round 2	0	D	14-11	Julia	Perez	Downey	Isabella	Hillier	Santa Monica
+girls	115	146	Champ. Round 2	0	T	15-0	Amaiah	Williams	Corona Senior	Norah	Georgie	Trabuco Hills
+girls	115	147	Cons. Round 1	1	D	6-2	Cora	Lowe	Canyon Springs	Tania	Ramirez Villalabos	Paramount
+girls	115	148	Cons. Round 1	1	MF	0-0	Lisa	Suruy	Citrus Valley	Soraya	Camacho	Whittier
+girls	115	149	Cons. Round 1	1	F	5-0	Norina	Saita	Santa Monica	Victoria	Alvarez	Don Antonio Lugo
+girls	115	150	Cons. Round 1	1	F	6-0	Charlee	Zuniga	Trabuco Hills	Healane	Phornsovann	Long Beach Poly
+girls	115	151	Cons. Round 1	1	F	2-4	Maya	Marquez	Walnut	Danielle	Martinez	Don Antonio Lugo
+girls	115	152	Cons. Round 1	1	F	0-0	Dulce	Lugo	Cerritos	Lauren	Burkley	Santiago (Corona)
+girls	115	153	Cons. Round 1	1	F	7-5	Dalia	Sabeh	Canyon (Anheim)	Kylie	Dang	El Dorado HS (Placentia)
+girls	115	154	Cons. Round 1	1	F	3-3	Shanti	Paz	El Modena	Victoria	Sanchez	Don Antonio Lugo
+girls	120	155	Champ. Round 2	0	F	3-0	Noemi	Cordero	Poway	Kanani	Urquidez	Corona Senior
+girls	120	156	Champ. Round 2	0	M	14-3	Cheyenne	Swift	Norco	Jasmine	M. Jimenez	Citrus Valley
+girls	120	157	Champ. Round 2	0	D	7-4	Addison	Chaires	Bonita	Alexa	Ramirez	Downey
+girls	120	158	Champ. Round 2	0	F	3-0	Meah	Martinez	Ventura	Breanna	A Moscoso	Hillcrest
+girls	120	159	Champ. Round 2	0	T	17-1	Alana	Garcia	Poway	Chloe	Shi	Mark Keppel
+girls	120	160	Champ. Round 2	0	F	3-0	Ingrid	Velazquez	Villa Park	Khloe	Solano	Don Antonio Lugo
+girls	120	161	Champ. Round 2	0	M	14-5	Randi	DeGracia	Riverside Poly	Kimberly	Pena	Temescal Canyon Asb
+girls	120	162	Champ. Round 2	0	F	3-0	Irini	Poka	San Clemente	Mikomay	Grubbs	Coastal Academy
+girls	120	163	Champ. Round 2	0	F	11-2	Cheyenne	Stepanian	Hesperia	Ella	Camacho-Mosher	Beaumont
+girls	120	164	Champ. Round 2	0	F	3-0	Katerina	Kosmitis	Warren	Alana	Macias	Colony
+girls	120	165	Champ. Round 2	0	F	10-0	Sophie	Shermak	Corona Senior	Malia	Anacleto	Los Alamitos
+girls	120	166	Champ. Round 2	0	D	6-3	Ella	Payne	San Clemente	Olivia	Warren	Granada
+girls	120	167	Champ. Round 2	0	F	5-0	Olivia	Valenzuela	Esperanza	Payton	Guiterrez	Don Antonio Lugo
+girls	120	168	Champ. Round 2	0	F	3-0	Rochelle	Coomes	Cerritos	Madeline	Malas	La Habra
+girls	120	169	Champ. Round 2	0	F	3-0	Romina	Castillo	Mayfair	Aubrie	Ramirez	Citrus Valley
+girls	120	170	Champ. Round 2	0	F	16-2	Azyah	Rice	Eisenhower	Jazmine	Kuznkowski	Yucca Valley
+girls	125	171	Champ. Round 2	0	F	7-1	Kenslie	Watts	San Clemente	Izara	Anguiano	Bonita
+girls	125	172	Champ. Round 2	0	F	16-3	Linda	Hernandez	Colony	Angela	Moreno	Whittier
+girls	125	173	Champ. Round 2	0	F	3-0	Desteny	Ramirez	Grand Terrace	Maribella	Claustro	Patriot
+girls	125	174	Champ. Round 2	0	T	18-3	Sierra	Earl	Hillcrest	Madelyn	Hild	Santiago (Corona)
+girls	125	175	Champ. Round 2	0	T	16-1	Divana	Sandoval	Orange Lutheran	Katarina	Dristsopoulos	Mater Dei
+girls	125	176	Champ. Round 2	0	F	3-0	Viktoriya	Zviagentseva	King, Martin Luther Jr	Heidi	Cruz-Resendiz	Esperanza
+girls	125	177	Champ. Round 2	0	F	7-0	Brianna	Vazquez	El Modena	Maria	Urena	Bell Gardens
+girls	125	178	Champ. Round 2	0	F	3-0	Alice	Gomez	Corona Senior	Emma	Johnson	Temescal Canyon Asb
+girls	125	179	Champ. Round 2	0	T	23-3	Sapphire	Shafer	Colony	Taylor	McMahon	Ventura
+girls	125	180	Champ. Round 2	0	F	3-0	Ava	Mendez	Mayfair	Audrina	Meza	Centennial (Corona)
+girls	125	181	Champ. Round 2	0	F	0-0	Hayle	Romero	Paramount	Victoria	Gonzalez	Eisenhower
+girls	125	182	Champ. Round 2	0	T	16-0	Leann	Rocha	Yucca Valley	Samiah	Abraham	Rancho Cucamonga
+girls	125	183	Champ. Round 2	0	F	3-0	Sophia	Granillo	Villa Park	Saniya	Sohal	Los Alamitos
+girls	125	184	Champ. Round 2	0	F	3-1	Samara	Gaffino-Vayda	Esperanza	Aletvia	Olmos	El Modena
+girls	125	185	Champ. Round 2	0	F	3-0	Sofie	Garcia	Temescal Canyon Asb	Samantha	Rodriguez	Don Antonio Lugo
+girls	125	186	Champ. Round 2	0	F	11-0	Gianna	Mottola	Paloma Valley	Savannah	Crouch	Murrieta Valley
+girls	130	187	Champ. Round 2	0	F	3-0	Sophia	Garcia	Orange Lutheran	June	Taylor	Yucca Valley
+girls	130	188	Champ. Round 2	0	F	3-0	Tehani	Gacuma	Poway	Marilyn	Maravillo	Norco
+girls	130	189	Champ. Round 2	0	F	3-0	Savanna	Earl	Hillcrest	Aliyah	Lear	San Clemente
+girls	130	190	Champ. Round 2	0	F	9-2	Kaylee	Rodriguez Sambrano	La Habra	Giselle	Cruz	Downey
+girls	130	191	Champ. Round 2	0	M	15-4	Victoria	Melgoza	King, Martin Luther Jr	Isabella	Bredwick	Yucca Valley
+girls	130	192	Champ. Round 2	0	F	3-4	Anahi	Varela	Corona Senior	Alma	Avina	Alta Loma
+girls	130	193	Champ. Round 2	0	F	3-0	Nicole	Edwards	Long Beach Poly	Olivia	Guzman	Valley View Hs
+girls	130	194	Champ. Round 2	0	F	13-2	Tatiana	Alvarado	West Covina	Samantha	Reynoso	Beaumont
+girls	130	195	Champ. Round 2	0	F	3-0	Yasmin	Iribe	Paramount	Tia	Poti	Temescal Canyon Asb
+girls	130	196	Champ. Round 2	0	F	3-0	Dahlia.	Garcia	Don Antonio Lugo	Valentina	Ramos	Citrus Valley
+girls	130	197	Champ. Round 2	0	D	18-11	Sophie	Alvarez	Patriot	Keily	Romero	Riverside Poly
+girls	130	198	Champ. Round 2	0	D	8-7	Emma	Quepons	Walnut	Briseis	Ayala	Warren
+girls	130	199	Champ. Round 2	0	F	3-0	Myla	Stiteler	Bonita	Adriana	Brown	Murrieta Valley
+girls	130	200	Champ. Round 2	0	F	3-0	Meghan	Olson	Yucca Valley	Tarynn	Fields	Mayfair
+girls	130	201	Champ. Round 2	0	F	6-0	Ava	Marcher	La Serna	Perla	Peralta	Centennial (Corona)
+girls	130	202	Champ. Round 2	0	F	11-0	Lilly	Bartlett	Corona Senior	Lia	Flores	Trabuco Hills
+girls	135	203	Champ. Round 2	0	F	7-0	Kaitlyn	Krenz	Poway	Catalina	Medina	Temescal Canyon Asb
+girls	135	204	Champ. Round 2	0	F	2-3	Natalie	Camerino	Patriot	Scarlette	Alexander	Los Alamitos
+girls	135	205	Champ. Round 2	0	F	6-3	Jadeyn	Montgomery	Rancho Cucamonga	Emily	Aranda	Warren
+girls	135	206	Champ. Round 2	0	F	7-0	Zhaylee	Yamanashi	Cerritos	Frida	Rojas	Whittier
+girls	135	207	Champ. Round 2	0	F	3-0	Jazmine	Abanobi	Fullerton	Emma	Miller	Canyon (Anheim)
+girls	135	208	Champ. Round 2	0	D	5-0	Mia	Arceo	Hillcrest	Esmeralda	Morales	Valley View Hs
+girls	135	209	Champ. Round 2	0	F	3-4	Sophia	Saenz	King, Martin Luther Jr	Sofia	Tovar	Murrieta Valley
+girls	135	210	Champ. Round 2	0	M	17-5	Sophia	Miranda	Esperanza	Scarlett	Barraza	Canyon Springs
+girls	135	211	Champ. Round 2	0	F	3-0	Katelynn	Lee	Corona Senior	Bayan	Alhenn	Yorba Linda
+girls	135	212	Champ. Round 2	0	F	3-0	Melanie	Ledesma	Cabrillo/Long Beach	Amor	Bluitt	Temescal Canyon Asb
+girls	135	213	Champ. Round 2	0	F	3-0	Olivia	Cervantes	Bonita	Kathren	Sandoval	Downey
+girls	135	214	Champ. Round 2	0	F	6-1	Alison	Chavez	Walnut	Charlesetta	Hannan-Tena	Serrano
+girls	135	215	Champ. Round 2	0	F	3-0	Mylie	Cabrera	Ventura	Aubrey	Winter	Los Alamitos
+girls	135	216	Champ. Round 2	0	M	12-1	Olivia	Betancourt	La Serna	Sophia	Gheddissi	San Clemente
+girls	135	217	Champ. Round 2	0	F	11-1	Delaney	McGowwan	Alta Loma	Cloe	Phung	Mark Keppel
+girls	135	218	Champ. Round 2	0	T	16-1	Bryleigh	Delis	Paloma Valley	Amerie	Samia	Citrus Valley
+girls	140	219	Champ. Round 1	0	F	3-0	Chantal	Mariscal	Paramount	Leeah	Herrera	Santiago (Corona)
+girls	140	220	Champ. Round 1	0	F	3-0	Prabhpreet	Kaur	Walnut	Chelsie	Ramos	Ventura
+girls	140	221	Champ. Round 1	0	F	3-1	Emily	Martinez	Temescal Canyon Asb	Lilly	Costante	Alta Loma
+girls	140	222	Champ. Round 1	0	F	13-2	Solano	Alana	Alta Loma	Faith	Salazar	Beaumont
+girls	140	223	Champ. Round 1	0	F	7-0	Samantha	Abraham	Rancho Cucamonga	Ayla	Lair	San Clemente
+girls	140	224	Champ. Round 1	0	F	3-0	Jazmin	Garcia	Whittier	Kaydence	Smith	Patriot
+girls	140	225	Champ. Round 1	0	F	3-0	Iris	Allman	Buena Park	Destiny	Ramos	Don Antonio Lugo
+girls	140	226	Champ. Round 1	0	F	3-0	Adriana	Ramirez Basurto	Granada	Lily	Solis	Downey
+girls	140	227	Champ. Round 1	0	F	5-0	Aubrey	Laviolette	Paloma Valley	Madison	Lovato	La Habra
+girls	140	228	Champ. Round 1	0	F	3-0	Aliya	Rocha	Yucca Valley	Addison	Patlan	Patriot
+girls	140	229	Champ. Round 1	0	F	3-0	Isabella	Partida	Citrus Valley	Melanie	Uriostegui	Centennial (Corona)
+girls	140	230	Champ. Round 1	0	F	3-0	Taylor	Hardcastle	Canyon Springs	Leilani	Eller	Hesperia
+girls	140	231	Champ. Round 1	0	F	1-6	Destiny	Pena	Los Alamitos	Isabella	Rosas	Valley View Hs
+girls	140	232	Champ. Round 1	0	F	5-0	Lillian	Matteson	Serrano	Alani	Alvarez	Hillcrest
+girls	145	233	Champ. Round 1	0	F	3-0	Jessica	Tirado	Downey	Alyssa	Mateo	Patriot
+girls	145	234	Champ. Round 1	0	D	12-5	Juliana	Chavez	Citrus Valley	Jayden	Quintanar	Los Alamitos
+girls	145	235	Champ. Round 1	0	T	19-3	Savannah	Spitale	Temescal Canyon Asb	Lailah	Herrera	Santiago (Corona)
+girls	145	236	Champ. Round 1	0	F	6-1	Aniya	Wells	Riverside Poly	Joanny	Robles	Valley View Hs
+girls	145	237	Champ. Round 1	0	F	3-0	Danika	Dangerink	Poway	Audrey	Cho	Diamond Ranch
+girls	145	238	Champ. Round 1	0	F	7-0	Mia	De La Cruz	Fullerton	Jayden	Garcia	La Habra
+girls	145	239	Champ. Round 1	0	F	3-0	Keira	Gilders	Centennial (Corona)	Angelita	Lopez	Yucca Valley
+girls	145	240	Champ. Round 1	0	F	9-8	Natalia	Duran	El Modena	Emeli	Garcia	Whittier
+girls	155	241	Champ. Round 2	0	T	19-3	Aurora	Oswald	Colony	Layla	Guzman	La Serna
+girls	155	242	Champ. Round 2	0	F	6-1	Demi	Campbell	Valley View Hs	Belle	Dubief	Glendora
+girls	155	243	Champ. Round 2	0	F	10-2	Sara	Gonzalez	Esperanza	Lo	Reigelman	Ventura
+girls	155	244	Champ. Round 2	0	D	5-2	Phoenix	Bayles	Yucca Valley	Marina	Valdes	Mayfair
+girls	155	245	Champ. Round 2	0	F	5-4	Valery	Camacho	Downey	Alexis	Burgos	Mayfair
+girls	155	246	Champ. Round 2	0	F	10-4	Soleil	Montano	Whittier	Verena	Bebawy	Riverside Poly
+girls	155	247	Champ. Round 2	0	D	10-7	Jacqueline	Marquez	Warren	Valerie	Maseulita`afua	Beaumont
+girls	155	248	Champ. Round 2	0	F	3-0	Daniela	Tapia	Paramount	Jasmine	Soto Suarez	Centennial (Corona)
+girls	155	249	Champ. Round 2	0	MF	0-0	Elena	Nguyen Schertzer	Granada	Samara	Yahinian	Yorba Linda
+girls	155	250	Champ. Round 2	0	F	3-0	Bailey	Richards	Trabuco Hills	Ilisabeti	Pulu-Suliafu	Diamond Ranch
+girls	155	251	Champ. Round 2	0	F	4-4	Taylee	Bollinger	San Clemente	Andrea	Ledesma	Beaumont
+girls	155	252	Champ. Round 2	0	F	3-3	Sarya	Williams	Serrano	Valery	Romero	Villa Park
+girls	155	253	Champ. Round 2	0	F	3-0	Tobi	Malomo	El Modena	Jimena	Sandoval	La Serna
+girls	155	254	Champ. Round 2	0	F	2-3	Ashley	Hernandez	Valley View Hs	Alana	Ortega	Hillcrest
+girls	155	255	Champ. Round 2	0	F	3-0	BellaSue	Bragg	Poway	Kaysi	Diaz	Glendora
+girls	155	256	Champ. Round 2	0	F	3-0	Gwenna	Mitchell	Temescal Canyon Asb	Layla	Soto	Esperanza
+girls	170	257	Champ. Round 1	0	F	3-0	Sarina	Urquidez	Corona Senior	Charlee	Michel	Whittier
+girls	170	258	Champ. Round 1	0	F	3-0	Rosemary	Rualo	Long Beach Poly	Ruth	Vivas	Bonita
+girls	170	259	Champ. Round 1	0	F	0-0	Julieahnna	Cruz	Warren	Alynah	A Candia	Hillcrest
+girls	170	260	Champ. Round 1	0	F	3-0	June	Finch	San Clemente	Elaine	Rosier	Beaumont
+girls	170	261	Champ. Round 1	0	D	8-2	Emily	Garcia	Paloma Valley	Elena	Schneider	Alta Loma
+girls	170	262	Champ. Round 1	0	F	7-1	Payton	Nordell	Norco	Icia	Silva	Don Antonio Lugo
+girls	170	263	Champ. Round 1	0	F	3-0	Ailaoa	Pati	Long Beach Poly	Jillian	Jones	Citrus Valley
+girls	170	264	Champ. Round 1	0	F	6-0	Valentina	Palma	Villa Park	Danielle	Teng	Canyon (Anheim)
+girls	170	265	Champ. Round 1	0	F	1-0	Gianna	Kelleher	Los Alamitos	Desi	Gonzales	Warren
+girls	190	266	Champ. Round 1	0	F	3-0	Cassidy	Cryer	Norco	Samantha	Bedolla	Beaumont
+girls	190	267	Champ. Round 1	0	M	13-0	Evana	Akel	Poway	Camila	Alvarado	Fullerton
+girls	190	268	Champ. Round 1	0	F	3-0	Cassidy	Inzunza	Hillcrest	Leila	Kalani Dumandan	Mayfair
+girls	190	269	Champ. Round 1	0	F	3-1	Amonnie	Odom	Los Alamitos	Isabella	Mosely	Whittier
+girls	190	270	Champ. Round 1	0	F	3-0	Maritza	Villanueva	Patriot	Adamari	Aguilar	Mark Keppel
+girls	190	271	Champ. Round 1	0	F	6-0	Gabreilla	Cervantes	Hillcrest	Ahandra	Ramirez-Andrade	Long Beach Poly
+girls	190	272	Champ. Round 1	0	F	3-0	Evalynh	Garcia	Grand Terrace	Ruby	Tsosie	Beaumont
+girls	235	273	Champ. Round 1	0	F	4-1	Emily	Deweerd	Yorba Linda	Nayeli	Rhodas-Hochen	Alta Loma
+girls	235	274	Champ. Round 1	0	F	4-17	Audrey	Alcudia	Whittier	Saniyah	Dowls	Downey
+girls	100	275	Cons. Round 2	1	F	7-0	Alexis	Thompson	Norco	Jailen	Coquelet	Whittier
+girls	100	276	Cons. Round 2	1	F	14-0	Alina	Rivera	Villa Park	Samara	Nájera	Beaumont
+girls	100	277	Cons. Round 2	1	F	3-6	Marissa	Ampude	Cabrillo/Long Beach	Mia	Navarrette	Esperanza
+girls	100	278	Cons. Round 2	1	MF	0-0	Sofia	McNeal	Canyon (Anheim)	Mikayla	Governale	Colony
+girls	100	279	Cons. Round 2	1	F	9-2	Dylan	Rangel	Long Beach Poly	Skyler	Winik	King, Martin Luther Jr
+girls	100	280	Cons. Round 2	1	F	6-0	Ariana	Molina	Riverside Poly	Hanna	Turkus	Los Alamitos
+girls	100	281	Cons. Round 2	1	F	9-3	Jazmine	Cantrell-Reyes	Hesperia	Madelin	Mendez	Bell Gardens
+girls	105	282	Cons. Round 2	1	T	16-0	Sarai	Escamilla	Corona Senior	Mileena	Alvarez	Patriot
+girls	105	283	Cons. Round 2	1	D	4-1	Emilia	Arellano	Alta Loma	Priscilla	Tapia	Warren
+girls	105	284	Cons. Round 2	1	D	7-1	Makayla	Gominsky	El Dorado HS (Placentia)	Cheyenne	Kelly	Diamond Ranch
+girls	105	285	Cons. Round 2	1	F	15-1	Jacqueline	Flores	San Clemente	Liberty	Ramirez	Bonita
+girls	105	286	Cons. Round 2	1	F	10-2	Arayah	Suchil	Citrus Valley	Kaylim	Ancheta	Beaumont
+girls	105	287	Cons. Round 2	1	F	6-0	Maleya	Maglanoc	Centennial (Corona)	Natasha	Persuad	Canyon (Anheim)
+girls	105	288	Cons. Round 2	1	F	4-3	Maritza	Ruiz-Paniagua	Trabuco Hills	Alyssa	Del Real	Valley View Hs
+girls	105	289	Cons. Round 2	1	F	4-0	Sophia	Zarate	King, Martin Luther Jr	Athena	Benoit	Diamond Ranch
+girls	105	290	Cons. Round 2	1	F	6-0	Victoria	Cervantes	Santiago (Corona)	Maile	Anantasin	Mark Keppel
+girls	105	291	Cons. Round 2	1	T	16-0	Violet	Lomeli	Downey	Kaylen	Dixon	Esperanza
+girls	105	292	Cons. Round 2	1	F	14-0	Monica	Gomez	Mater Dei	Jocelyn	Salas	Beaumont
+girls	105	293	Cons. Round 2	1	F	3-0	Xochitl	Saenz	San Clemente	Josephine	Lopez	La Habra
+girls	105	294	Cons. Round 2	1	M	14-0	Jazile	Ortiz	Canyon (Anheim)	Star	Chu	Citrus Valley
+girls	110	295	Cons. Round 2	1	F	3-0	Chloe	Ferras	La Serna	Kha	Mi Nguyen	King, Martin Luther Jr
+girls	110	296	Cons. Round 2	1	F	3-0	Annaleigh	Miller	Paloma Valley	Allara	Pettitt	Citrus Valley
+girls	110	297	Cons. Round 2	1	F	12-4	Ava	Kahau	Patriot	Amelia	Vuong	Mark Keppel
+girls	110	298	Cons. Round 2	1	F	5-0	Makenzie	White	Trabuco Hills	Noriko	Alvarez	Walnut
+girls	110	299	Cons. Round 2	1	F	9-1	Eva	Benson	Ventura	Jaylissa	Boutchee	Hesperia
+girls	115	300	Cons. Round 2	1	F	3-0	Norah	Georgie	Trabuco Hills	Lizabeth	Ortiz Ojeda	Beaumont
+girls	115	301	Cons. Round 2	1	D	9-2	Cora	Lowe	Canyon Springs	Isabella	Hillier	Santa Monica
+girls	115	302	Cons. Round 2	1	F	3-0	Makenna	Clark	Diamond Ranch	Lisa	Suruy	Citrus Valley
+girls	115	303	Cons. Round 2	1	F	7-0	Marian	Hanna	Warren	Alyssa	White	Coastal Academy
+girls	115	304	Cons. Round 2	1	F	15-3	Presli	Morris	San Clemente	Romie	Semaan	Diamond Ranch
+girls	115	305	Cons. Round 2	1	F	1-0	Olivia	Duran	Esperanza	Norina	Saita	Santa Monica
+girls	115	306	Cons. Round 2	1	F	3-3	Charlee	Zuniga	Trabuco Hills	Samantha	Hernandez	Paramount
+girls	115	307	Cons. Round 2	1	F	6-0	Valentina	Ixtacop	Mayfair	Daphne	Guillen	Paloma Valley
+girls	115	308	Cons. Round 2	1	M	15-7	D`Ariah	Guity	Hesperia	Audrianna	Aguilar	West Covina
+girls	115	309	Cons. Round 2	1	F	3-0	Azalia	Esteves	Centennial (Corona)	Maya	Marquez	Walnut
+girls	115	310	Cons. Round 2	1	F	14-0	Dulce	Lugo	Cerritos	Natalee	Lopez	Alta Loma
+girls	115	311	Cons. Round 2	1	F	10-0	Catherine	Sanchez	Eisenhower	Destiny	Castillo	Buena Park
+girls	115	312	Cons. Round 2	1	FF	0-0	Valerie	Guzman	Beaumont	Alyssa	Ramos	Ventura
+girls	115	313	Cons. Round 2	1	F	13-0	Dalia	Sabeh	Canyon (Anheim)	Audrey	Acevedo	West Covina
+girls	115	314	Cons. Round 2	1	F	3-0	Ila	Shermak	Corona Senior	Shanti	Paz	El Modena
+girls	115	315	Cons. Round 2	1	T	18-1	Anaya	Guiling	Yorba Linda	Aleah	Gutierrez	Temescal Canyon Asb
+girls	120	316	Cons. Round 2	1	F	3-0	Jazmine	Kuznkowski	Yucca Valley	Keyla	Pompa	Beaumont
+girls	120	317	Cons. Round 2	1	F	13-16	Madeline	Malas	La Habra	Faith	Brand	Los Alamitos
+girls	120	318	Cons. Round 2	1	F	3-0	Payton	Guiterrez	Don Antonio Lugo	Allison	Ruiz	Alta Loma
+girls	120	319	Cons. Round 2	1	F	6-0	Olivia	Warren	Granada	Valentina	Romero	King, Martin Luther Jr
+girls	120	320	Cons. Round 2	1	F	9-1	Malia	Anacleto	Los Alamitos	Ariana	Gonzalez	Beaumont
+girls	120	321	Cons. Round 2	1	F	6-10	Malvina	Borgelt	El Dorado HS (Placentia)	Alana	Macias	Colony
+girls	120	322	Cons. Round 2	1	F	3-3	Aaliyah	Hamad	Santiago (Corona)	Ella	Camacho-Mosher	Beaumont
+girls	120	323	Cons. Round 2	1	F	4-3	Eva	Nunez	Alta Loma	Khloe	Solano	Don Antonio Lugo
+girls	120	324	Cons. Round 2	1	MF	0-0	Chloe	Shi	Mark Keppel	Bibiana	Mexia	El Modena
+girls	120	325	Cons. Round 2	1	F	2-3	Breanna	A Moscoso	Hillcrest	Arabel	Herzog	King, Martin Luther Jr
+girls	120	326	Cons. Round 2	1	F	3-0	Alexa	Ramirez	Downey	Adrienne	Garcia	Beaumont
+girls	120	327	Cons. Round 2	1	F	3-0	Kanani	Urquidez	Corona Senior	Alexis	Rojas	Patriot
+girls	125	328	Cons. Round 2	1	F	3-0	Aubrey	Salas	Warren	Savannah	Crouch	Murrieta Valley
+girls	125	329	Cons. Round 2	1	F	0-10	Samiah	Abraham	Rancho Cucamonga	Darla	Sanchez	Downey
+girls	125	330	Cons. Round 2	1	F	3-0	Taylor	McMahon	Ventura	Sofia	Quintana	Glendora
+girls	125	331	Cons. Round 2	1	M	10-0	MaryJane	Stewart	Riverside Poly	Emma	Johnson	Temescal Canyon Asb
+girls	125	332	Cons. Round 2	1	F	3-0	Izara	Anguiano	Bonita	Mellanie	Roman	Beaumont
+girls	130	333	Cons. Round 2	1	F	3-0	Lia	Flores	Trabuco Hills	Vanessa	Gutierrez	Walnut
+girls	130	334	Cons. Round 2	1	F	3-0	Briseis	Ayala	Warren	Ianna	Suarez	Indio
+girls	130	335	Cons. Round 2	1	F	3-0	Tia	Poti	Temescal Canyon Asb	Natalie	Moreno	Ventura
+girls	130	336	Cons. Round 2	1	F	3-0	Kennedy	Bobbette	Santiago (Corona)	Samantha	Reynoso	Beaumont
+girls	130	337	Cons. Round 2	1	F	0-0	June	Taylor	Yucca Valley	Cali	Zarate	Esperanza
+girls	135	338	Cons. Round 2	1	F	6-0	Amerie	Samia	Citrus Valley	Maxine	Guzman	Riverside Poly
+girls	135	339	Cons. Round 2	1	MF	0-0	Sophia	Gheddissi	San Clemente	Khloe	Jaragui	Norco
+girls	135	340	Cons. Round 2	1	F	0-0	Aubrey	Winter	Los Alamitos	Olivia	Alamillo	Beaumont
+girls	135	341	Cons. Round 2	1	F	3-0	Charlesetta	Hannan-Tena	Serrano	Marely	Pati	Long Beach Poly
+girls	135	342	Cons. Round 2	1	F	3-3	Bayan	Alhenn	Yorba Linda	Carrie	Balderrama	Patriot
+girls	135	343	Cons. Round 2	1	F	3-0	Eden	Calleja	Centennial (Corona)	Scarlett	Barraza	Canyon Springs
+girls	135	344	Cons. Round 2	1	F	4-0	Emma	Miller	Canyon (Anheim)	Cameron	Felix	Warren
+girls	135	345	Cons. Round 2	1	MF	0-0	Frida	Rojas	Whittier	Giselle	Paxton	Santiago (Corona)
+girls	135	346	Cons. Round 2	1	M	15-5	Emily	Aranda	Warren	Magdalena	Gonzalez	Patriot
+girls	135	347	Cons. Round 2	1	F	9-3	Catalina	Medina	Temescal Canyon Asb	Thuy	Lan Nguyen-Crawford	Long Beach Poly
+girls	155	348	Cons. Round 2	1	F	16-4	Layla	Soto	Esperanza	Izabella	Quiroz	King, Martin Luther Jr
+girls	100	349	Champ. Round 3	0	T	18-3	Mia	Hernandez	Colony	Valentina	Martinez	Corona Senior
+girls	100	350	Champ. Round 3	0	F	6-1	Mariah	Mayorga	Eisenhower	Malaya	Trinidad	Mayfair
+girls	100	351	Champ. Round 3	0	MF	0-0	Mia	Ibarra	Riverside Poly	Arleth	Leon	Glendora
+girls	100	352	Champ. Round 3	0	T	20-5	Maverick	Allen	Cerritos	Gabriella	Islas	Serrano
+girls	100	353	Champ. Round 3	0	F	13-6	Juliah	Lee	El Dorado HS (Placentia)	Maria	Ortiz	Paramount
+girls	100	354	Champ. Round 3	0	F	3-0	Malia	S. Quirante	Walnut	Camila	Alfaro Orozco	Downey
+girls	100	355	Champ. Round 3	0	F	3-0	Bella	Sepulveda	Corona Senior	Avery	Serrano	Fullerton
+girls	100	356	Champ. Round 3	0	F	3-0	Isabella	Millan	Grand Terrace	Katerina	Y Mejicanos	Hillcrest
+girls	100	357	Cons. Round 3	1	F	3-0	Alexis	Thompson	Norco	Brooklyn	Lodichand	Beaumont
+girls	100	358	Cons. Round 3	1	F	6-0	Sophia	Garcia	Citrus Valley	Isabella	Antunez	Don Antonio Lugo
+girls	100	359	Cons. Round 3	1	MF	0-0	Alina	Rivera	Villa Park	Ryder	Kirk	Ventura
+girls	100	360	Cons. Round 3	1	F	6-0	Geovanna	Martinez	Warren	Marissa	Ampude	Cabrillo/Long Beach
+girls	100	361	Cons. Round 3	1	F	3-0	Sofia	McNeal	Canyon (Anheim)	Evelin	Gonzales	Temescal Canyon Asb
+girls	100	362	Cons. Round 3	1	F	7-3	Dylan	Rangel	Long Beach Poly	Ruhaf	Fattouh	Santiago (Corona)
+girls	100	363	Cons. Round 3	1	T	18-0	Azella	Stirdivant	Orange Lutheran	Ariana	Molina	Riverside Poly
+girls	100	364	Cons. Round 3	1	D	11-5	Jazmine	Cantrell-Reyes	Hesperia	Summer	Do	Walnut
+girls	105	365	Champ. Round 3	0	F	3-0	Kiem-Ai	Pham	Corona Senior	Bayley	Cialone	Canyon Springs
+girls	105	366	Champ. Round 3	0	F	7-12	Melanie	Bermudez	Orange	Xitlali	Hurd	Riverside Poly
+girls	105	367	Champ. Round 3	0	F	14-1	Suheily	Chavez	Citrus Valley	Camila	Robles Alcazar	Colony
+girls	105	368	Champ. Round 3	0	F	3-0	Riley	Pestanas	Long Beach Poly	Aliana	Babauta	Hillcrest
+girls	105	369	Champ. Round 3	0	F	12-2	Paige	Peters	Ventura	Aliya	Serrato	Mater Dei
+girls	105	370	Champ. Round 3	0	F	4-10	Jacelyn	Casas	Norco	Michelle	Rialmo	Yucca Valley
+girls	105	371	Champ. Round 3	0	F	6-1	Juliana	Reyes	Cabrillo/Long Beach	Esmeralda	Clavel	Grand Terrace
+girls	105	372	Champ. Round 3	0	F	7-0	Hayden	Yanagisawa	Mayfair	Raygan	Rushing	Yorba Linda
+girls	105	373	Cons. Round 3	1	T	19-4	Sarai	Escamilla	Corona Senior	Cindy	Rivera	Paramount
+girls	105	374	Cons. Round 3	1	F	0-0	Makayla	Gominsky	El Dorado HS (Placentia)	Emilia	Arellano	Alta Loma
+girls	105	375	Cons. Round 3	1	F	3-3	Jacqueline	Flores	San Clemente	Arayah	Suchil	Citrus Valley
+girls	105	376	Cons. Round 3	1	F	0-3	Maritza	Ruiz-Paniagua	Trabuco Hills	Maleya	Maglanoc	Centennial (Corona)
+girls	105	377	Cons. Round 3	1	F	5-7	Sophia	Zarate	King, Martin Luther Jr	Amya	Funches	Mayfair
+girls	105	378	Cons. Round 3	1	D	9-2	Violet	Lomeli	Downey	Victoria	Cervantes	Santiago (Corona)
+girls	105	379	Cons. Round 3	1	M	10-0	Monica	Gomez	Mater Dei	Xochitl	Saenz	San Clemente
+girls	105	380	Cons. Round 3	1	F	6-0	Jazile	Ortiz	Canyon (Anheim)	Alexis	Girard	Temescal Canyon Asb
+girls	110	381	Champ. Round 3	0	F	3-0	Olive	Martinez	Corona Senior	Sawyer	Storm	San Clemente
+girls	110	382	Champ. Round 3	0	F	3-0	Olivia	Attanasio	Walnut	Mia	Najera	Norco
+girls	110	383	Champ. Round 3	0	F	7-0	Jocelyn	Torres	Eisenhower	Brenda	Hernandez	Colony
+girls	110	384	Champ. Round 3	0	F	3-0	Carly	Castro	Mater Dei	Isabella	Blumschein Eap	Santiago (Corona)
+girls	110	385	Champ. Round 3	0	F	10-0	Rachel	Sierra	Canyon Springs	Breylene	Bautista	Temescal Canyon Asb
+girls	110	386	Champ. Round 3	0	F	7-0	Dylan	Marin	Centennial (Corona)	Leylah	Ruiz	Trabuco Hills
+girls	110	387	Champ. Round 3	0	F	3-0	Princess	Nicole Comia	Long Beach Poly	Sienna	Guzman	Bonita
+girls	110	388	Champ. Round 3	0	F	14-1	Jayden	Z Murillo	Hillcrest	Stella	Garcia	Warren
+girls	110	389	Cons. Round 3	1	F	3-0	Chloe	Ferras	La Serna	Callie	McNabb	Beaumont
+girls	110	390	Cons. Round 3	1	F	5-0	Hayliy	Herrera Rosas	Mayfair	Hannah	Park	Yorba Linda
+girls	110	391	Cons. Round 3	1	F	3-0	Annaleigh	Miller	Paloma Valley	Ashley	Santamaria	Diamond Ranch
+girls	110	392	Cons. Round 3	1	F	6-6	Ava	Kahau	Patriot	Maya	Luque-De Lira	King, Martin Luther Jr
+girls	110	393	Cons. Round 3	1	F	7-0	Makenzie	White	Trabuco Hills	Abby	Nunez	Alta Loma
+girls	110	394	Cons. Round 3	1	F	3-0	Aliyah	Martin	Valley View Hs	Brooklyn	Fattaruso	El Modena
+girls	110	395	Cons. Round 3	1	D	7-4	Viviana	Betancourt	La Serna	Marissa	Morelos	Downey
+girls	110	396	Cons. Round 3	1	F	3-0	Eva	Benson	Ventura	Regina	Hernandez	Warren
+girls	115	397	Champ. Round 3	0	F	3-0	Alethia	Tolentino	Coastal Academy	Olivia	Garcia	Orange Lutheran
+girls	115	398	Champ. Round 3	0	M	12-3	Gianna	Tompkins	San Clemente	Samantha	J Moscoso	Hillcrest
+girls	115	399	Champ. Round 3	0	F	9-12	Lynn	Garcia	Bonita	Anissa	Jacobo	Valley View Hs
+girls	115	400	Champ. Round 3	0	F	2-3	Amanda	Miranda	Yucca Valley	Mia	Vasquez	Walnut
+girls	115	401	Champ. Round 3	0	F	4-3	Valentina	Medina	Mater Dei	Zya	Guidry	Beaumont
+girls	115	402	Champ. Round 3	0	F	3-0	Mackenzie	Quevedo	Warren	Layla	Frye	Murrieta Valley
+girls	115	403	Champ. Round 3	0	F	3-0	Sienna	Salaheddine	Orange Lutheran	Ciara	Sand	Citrus Valley
+girls	115	404	Champ. Round 3	0	F	3-0	Amaiah	Williams	Corona Senior	Julia	Perez	Downey
+girls	115	405	Cons. Round 3	1	M	8-0	Norah	Georgie	Trabuco Hills	Cora	Lowe	Canyon Springs
+girls	115	406	Cons. Round 3	1	F	13-2	Makenna	Clark	Diamond Ranch	Marian	Hanna	Warren
+girls	115	407	Cons. Round 3	1	F	12-3	Presli	Morris	San Clemente	Olivia	Duran	Esperanza
+girls	115	408	Cons. Round 3	1	M	17-3	Charlee	Zuniga	Trabuco Hills	Valentina	Ixtacop	Mayfair
+girls	115	409	Cons. Round 3	1	MF	2-0	D`Ariah	Guity	Hesperia	Azalia	Esteves	Centennial (Corona)
+girls	115	410	Cons. Round 3	1	D	7-0	Dulce	Lugo	Cerritos	Catherine	Sanchez	Eisenhower
+girls	115	411	Cons. Round 3	1	F	3-0	Dalia	Sabeh	Canyon (Anheim)	Valerie	Guzman	Beaumont
+girls	115	412	Cons. Round 3	1	M	12-1	Anaya	Guiling	Yorba Linda	Ila	Shermak	Corona Senior
+girls	120	413	Champ. Round 3	0	F	3-0	Noemi	Cordero	Poway	Cheyenne	Swift	Norco
+girls	120	414	Champ. Round 3	0	F	10-1	Meah	Martinez	Ventura	Addison	Chaires	Bonita
+girls	120	415	Champ. Round 3	0	F	14-1	Alana	Garcia	Poway	Ingrid	Velazquez	Villa Park
+girls	120	416	Champ. Round 3	0	T	20-4	Irini	Poka	San Clemente	Randi	DeGracia	Riverside Poly
+girls	120	417	Champ. Round 3	0	F	8-0	Cheyenne	Stepanian	Hesperia	Katerina	Kosmitis	Warren
+girls	120	418	Champ. Round 3	0	D	11-9	Ella	Payne	San Clemente	Sophie	Shermak	Corona Senior
+girls	120	419	Champ. Round 3	0	F	3-0	Olivia	Valenzuela	Esperanza	Rochelle	Coomes	Cerritos
+girls	120	420	Champ. Round 3	0	F	7-0	Azyah	Rice	Eisenhower	Romina	Castillo	Mayfair
+girls	120	421	Cons. Round 3	1	D	6-3	Jazmine	Kuznkowski	Yucca Valley	Aubrie	Ramirez	Citrus Valley
+girls	120	422	Cons. Round 3	1	F	3-0	Payton	Guiterrez	Don Antonio Lugo	Madeline	Malas	La Habra
+girls	120	423	Cons. Round 3	1	F	3-0	Olivia	Warren	Granada	Malia	Anacleto	Los Alamitos
+girls	120	424	Cons. Round 3	1	T	15-0	Malvina	Borgelt	El Dorado HS (Placentia)	Aaliyah	Hamad	Santiago (Corona)
+girls	120	425	Cons. Round 3	1	F	14-0	Mikomay	Grubbs	Coastal Academy	Kimberly	Pena	Temescal Canyon Asb
+girls	120	426	Cons. Round 3	1	F	0-0	Chloe	Shi	Mark Keppel	Eva	Nunez	Alta Loma
+girls	120	427	Cons. Round 3	1	F	3-6	Alexa	Ramirez	Downey	Breanna	A Moscoso	Hillcrest
+girls	120	428	Cons. Round 3	1	D	7-2	Kanani	Urquidez	Corona Senior	Jasmine	M. Jimenez	Citrus Valley
+girls	125	429	Champ. Round 3	0	F	3-0	Kenslie	Watts	San Clemente	Linda	Hernandez	Colony
+girls	125	430	Champ. Round 3	0	F	6-0	Sierra	Earl	Hillcrest	Desteny	Ramirez	Grand Terrace
+girls	125	431	Champ. Round 3	0	F	2-5	Viktoriya	Zviagentseva	King, Martin Luther Jr	Divana	Sandoval	Orange Lutheran
+girls	125	432	Champ. Round 3	0	F	3-0	Alice	Gomez	Corona Senior	Brianna	Vazquez	El Modena
+girls	125	433	Champ. Round 3	0	T	18-3	Sapphire	Shafer	Colony	Ava	Mendez	Mayfair
+girls	125	434	Champ. Round 3	0	F	8-7	Hayle	Romero	Paramount	Leann	Rocha	Yucca Valley
+girls	125	435	Champ. Round 3	0	M	17-3	Sophia	Granillo	Villa Park	Samara	Gaffino-Vayda	Esperanza
+girls	125	436	Champ. Round 3	0	F	10-1	Gianna	Mottola	Paloma Valley	Sofie	Garcia	Temescal Canyon Asb
+girls	125	437	Cons. Round 3	1	F	3-0	Aubrey	Salas	Warren	Samantha	Rodriguez	Don Antonio Lugo
+girls	125	438	Cons. Round 3	1	T	17-2	Saniya	Sohal	Los Alamitos	Aletvia	Olmos	El Modena
+girls	125	439	Cons. Round 3	1	F	6-10	Samiah	Abraham	Rancho Cucamonga	Victoria	Gonzalez	Eisenhower
+girls	125	440	Cons. Round 3	1	F	7-4	Taylor	McMahon	Ventura	Audrina	Meza	Centennial (Corona)
+girls	125	441	Cons. Round 3	1	F	8-2	MaryJane	Stewart	Riverside Poly	Maria	Urena	Bell Gardens
+girls	125	442	Cons. Round 3	1	F	3-0	Katarina	Dristsopoulos	Mater Dei	Heidi	Cruz-Resendiz	Esperanza
+girls	125	443	Cons. Round 3	1	F	8-1	Maribella	Claustro	Patriot	Madelyn	Hild	Santiago (Corona)
+girls	125	444	Cons. Round 3	1	F	12-0	Izara	Anguiano	Bonita	Angela	Moreno	Whittier
+girls	130	445	Champ. Round 3	0	D	6-0	Sophia	Garcia	Orange Lutheran	Tehani	Gacuma	Poway
+girls	130	446	Champ. Round 3	0	F	5-0	Kaylee	Rodriguez Sambrano	La Habra	Savanna	Earl	Hillcrest
+girls	130	447	Champ. Round 3	0	F	7-3	Victoria	Melgoza	King, Martin Luther Jr	Anahi	Varela	Corona Senior
+girls	130	448	Champ. Round 3	0	F	3-0	Tatiana	Alvarado	West Covina	Nicole	Edwards	Long Beach Poly
+girls	130	449	Champ. Round 3	0	F	3-0	Yasmin	Iribe	Paramount	Dahlia.	Garcia	Don Antonio Lugo
+girls	130	450	Champ. Round 3	0	F	3-0	Emma	Quepons	Walnut	Sophie	Alvarez	Patriot
+girls	130	451	Champ. Round 3	0	F	6-7	Myla	Stiteler	Bonita	Meghan	Olson	Yucca Valley
+girls	130	452	Champ. Round 3	0	F	3-0	Lilly	Bartlett	Corona Senior	Ava	Marcher	La Serna
+girls	130	453	Cons. Round 3	1	T	18-1	Lia	Flores	Trabuco Hills	Perla	Peralta	Centennial (Corona)
+girls	130	454	Cons. Round 3	1	F	8-1	Adriana	Brown	Murrieta Valley	Tarynn	Fields	Mayfair
+girls	130	455	Cons. Round 3	1	F	8-0	Briseis	Ayala	Warren	Keily	Romero	Riverside Poly
+girls	130	456	Cons. Round 3	1	F	3-0	Tia	Poti	Temescal Canyon Asb	Valentina	Ramos	Citrus Valley
+girls	130	457	Cons. Round 3	1	F	3-0	Kennedy	Bobbette	Santiago (Corona)	Olivia	Guzman	Valley View Hs
+girls	130	458	Cons. Round 3	1	F	11-0	Isabella	Bredwick	Yucca Valley	Alma	Avina	Alta Loma
+girls	130	459	Cons. Round 3	1	F	6-0	Giselle	Cruz	Downey	Aliyah	Lear	San Clemente
+girls	130	460	Cons. Round 3	1	F	2-3	June	Taylor	Yucca Valley	Marilyn	Maravillo	Norco
+girls	135	461	Champ. Round 3	0	F	11-0	Kaitlyn	Krenz	Poway	Natalie	Camerino	Patriot
+girls	135	462	Champ. Round 3	0	F	6-1	Zhaylee	Yamanashi	Cerritos	Jadeyn	Montgomery	Rancho Cucamonga
+girls	135	463	Champ. Round 3	0	F	12-3	Jazmine	Abanobi	Fullerton	Mia	Arceo	Hillcrest
+girls	135	464	Champ. Round 3	0	F	10-0	Sophia	Miranda	Esperanza	Sophia	Saenz	King, Martin Luther Jr
+girls	135	465	Champ. Round 3	0	F	6-0	Katelynn	Lee	Corona Senior	Melanie	Ledesma	Cabrillo/Long Beach
+girls	135	466	Champ. Round 3	0	F	10-1	Alison	Chavez	Walnut	Olivia	Cervantes	Bonita
+girls	135	467	Champ. Round 3	0	F	7-4	Mylie	Cabrera	Ventura	Olivia	Betancourt	La Serna
+girls	135	468	Champ. Round 3	0	T	17-1	Bryleigh	Delis	Paloma Valley	Delaney	McGowwan	Alta Loma
+girls	135	469	Cons. Round 3	1	F	3-0	Amerie	Samia	Citrus Valley	Cloe	Phung	Mark Keppel
+girls	135	470	Cons. Round 3	1	F	2-0	Sophia	Gheddissi	San Clemente	Aubrey	Winter	Los Alamitos
+girls	135	471	Cons. Round 3	1	F	3-0	Charlesetta	Hannan-Tena	Serrano	Kathren	Sandoval	Downey
+girls	135	472	Cons. Round 3	1	F	3-0	Bayan	Alhenn	Yorba Linda	Amor	Bluitt	Temescal Canyon Asb
+girls	135	473	Cons. Round 3	1	F	3-0	Eden	Calleja	Centennial (Corona)	Sofia	Tovar	Murrieta Valley
+girls	135	474	Cons. Round 3	1	F	6-1	Esmeralda	Morales	Valley View Hs	Emma	Miller	Canyon (Anheim)
+girls	135	475	Cons. Round 3	1	F	6-2	Emily	Aranda	Warren	Frida	Rojas	Whittier
+girls	135	476	Cons. Round 3	1	F	3-0	Catalina	Medina	Temescal Canyon Asb	Scarlette	Alexander	Los Alamitos
+girls	140	477	Champ. Round 2	0	F	3-0	Devyn	Kripp	Long Beach Poly	Chantal	Mariscal	Paramount
+girls	140	478	Champ. Round 2	0	F	3-0	Emily	Martinez	Temescal Canyon Asb	Prabhpreet	Kaur	Walnut
+girls	140	479	Champ. Round 2	0	F	3-0	Solano	Alana	Alta Loma	Samantha	Abraham	Rancho Cucamonga
+girls	140	480	Champ. Round 2	0	F	8-1	Jazmin	Garcia	Whittier	Iris	Allman	Buena Park
+girls	140	481	Champ. Round 2	0	F	3-0	Adriana	Ramirez Basurto	Granada	Aubrey	Laviolette	Paloma Valley
+girls	140	482	Champ. Round 2	0	F	5-0	Isabella	Partida	Citrus Valley	Aliya	Rocha	Yucca Valley
+girls	140	483	Champ. Round 2	0	M	14-5	Destiny	Pena	Los Alamitos	Taylor	Hardcastle	Canyon Springs
+girls	140	484	Champ. Round 2	0	F	3-0	Abigail	Gomez	Corona Senior	Lillian	Matteson	Serrano
+girls	140	485	Cons. Round 1	1	F	0-3	Lilly	Costante	Alta Loma	Chelsie	Ramos	Ventura
+girls	140	486	Cons. Round 1	1	F	3-0	Faith	Salazar	Beaumont	Ayla	Lair	San Clemente
+girls	140	487	Cons. Round 1	1	F	7-0	Kaydence	Smith	Patriot	Destiny	Ramos	Don Antonio Lugo
+girls	140	488	Cons. Round 1	1	F	10-0	Lily	Solis	Downey	Madison	Lovato	La Habra
+girls	140	489	Cons. Round 1	1	F	5-1	Melanie	Uriostegui	Centennial (Corona)	Addison	Patlan	Patriot
+girls	140	490	Cons. Round 1	1	F	6-0	Isabella	Rosas	Valley View Hs	Leilani	Eller	Hesperia
+girls	145	491	Champ. Round 2	0	F	0-0	Leslie	Fermin	Bell Gardens	Jessica	Tirado	Downey
+girls	145	492	Champ. Round 2	0	F	5-0	Juliana	Chavez	Citrus Valley	Milly	Grubb	Ventura
+girls	145	493	Champ. Round 2	0	M	10-1	Leilani	Reyes	Glendora	Savannah	Spitale	Temescal Canyon Asb
+girls	145	494	Champ. Round 2	0	F	3-0	Serenity	Hernandez	Rancho Cucamonga	Aniya	Wells	Riverside Poly
+girls	145	495	Champ. Round 2	0	F	3-7	Danika	Dangerink	Poway	Isabelle	M Herrera	Hillcrest
+girls	145	496	Champ. Round 2	0	F	3-0	Jasmine	Mejia	Paloma Valley	Mia	De La Cruz	Fullerton
+girls	145	497	Champ. Round 2	0	D	5-2	Keira	Gilders	Centennial (Corona)	Eva	Ardron	Long Beach Poly
+girls	145	498	Champ. Round 2	0	F	3-0	Serena	Navarro	Grand Terrace	Natalia	Duran	El Modena
+girls	155	499	Champ. Round 3	0	F	16-4	Aurora	Oswald	Colony	Demi	Campbell	Valley View Hs
+girls	155	500	Champ. Round 3	0	F	0-0	Phoenix	Bayles	Yucca Valley	Sara	Gonzalez	Esperanza
+girls	155	501	Champ. Round 3	0	F	3-0	Valery	Camacho	Downey	Soleil	Montano	Whittier
+girls	155	502	Champ. Round 3	0	F	2-3	Daniela	Tapia	Paramount	Jacqueline	Marquez	Warren
+girls	155	503	Champ. Round 3	0	F	7-1	Elena	Nguyen Schertzer	Granada	Bailey	Richards	Trabuco Hills
+girls	155	504	Champ. Round 3	0	F	10-2	Sarya	Williams	Serrano	Taylee	Bollinger	San Clemente
+girls	155	505	Champ. Round 3	0	F	11-0	Tobi	Malomo	El Modena	Ashley	Hernandez	Valley View Hs
+girls	155	506	Champ. Round 3	0	F	5-3	Gwenna	Mitchell	Temescal Canyon Asb	BellaSue	Bragg	Poway
+girls	155	507	Cons. Round 3	1	F	0-0	Kaysi	Diaz	Glendora	Layla	Soto	Esperanza
+girls	155	508	Cons. Round 3	1	F	3-0	Jimena	Sandoval	La Serna	Alana	Ortega	Hillcrest
+girls	155	509	Cons. Round 3	1	MF	0-0	Valery	Romero	Villa Park	Andrea	Ledesma	Beaumont
+girls	155	510	Cons. Round 3	1	FF	0-0	Ilisabeti	Pulu-Suliafu	Diamond Ranch	Samara	Yahinian	Yorba Linda
+girls	155	511	Cons. Round 3	1	F	6-0	Valerie	Maseulita`afua	Beaumont	Jasmine	Soto Suarez	Centennial (Corona)
+girls	155	512	Cons. Round 3	1	F	3-0	Alexis	Burgos	Mayfair	Verena	Bebawy	Riverside Poly
+girls	155	513	Cons. Round 3	1	F	3-0	Marina	Valdes	Mayfair	Lo	Reigelman	Ventura
+girls	155	514	Cons. Round 3	1	F	4-7	Belle	Dubief	Glendora	Layla	Guzman	La Serna
+girls	170	515	Champ. Round 2	0	F	6-1	Ivana	Cuellar	Downey	Sarina	Urquidez	Corona Senior
+girls	170	516	Champ. Round 2	0	F	0-6	Julieahnna	Cruz	Warren	Rosemary	Rualo	Long Beach Poly
+girls	170	517	Champ. Round 2	0	F	5-0	June	Finch	San Clemente	Isabella	Tovar	Granada
+girls	170	518	Champ. Round 2	0	F	3-0	Ashley	Toledo	Santiago (Corona)	Emily	Garcia	Paloma Valley
+girls	170	519	Champ. Round 2	0	F	3-0	Alannah	Fuiava	Mayfair	Payton	Nordell	Norco
+girls	170	520	Champ. Round 2	0	F	6-1	Helena-Lee	Acuna	West Covina	Ailaoa	Pati	Long Beach Poly
+girls	170	521	Champ. Round 2	0	F	3-0	Valentina	Palma	Villa Park	Victoria	Perez	Grand Terrace
+girls	170	522	Champ. Round 2	0	F	3-0	EmmyJane	Bragg	Poway	Gianna	Kelleher	Los Alamitos
+girls	170	523	Cons. Round 1	1	F	6-0	Alynah	A Candia	Hillcrest	Ruth	Vivas	Bonita
+girls	190	524	Champ. Round 2	0	F	6-1	Estefany	Caballero	Orange	Cassidy	Cryer	Norco
+girls	190	525	Champ. Round 2	0	M	11-0	Ruby	Perez	Corona Senior	Savahnna	Mussa	Canyon Springs
+girls	190	526	Champ. Round 2	0	F	3-0	Blessings	Iosia	Long Beach Poly	Evana	Akel	Poway
+girls	190	527	Champ. Round 2	0	F	3-0	Alexis	Streeter	Paloma Valley	Cassidy	Inzunza	Hillcrest
+girls	190	528	Champ. Round 2	0	F	3-0	Fernanda	Solis	Walnut	Amonnie	Odom	Los Alamitos
+girls	190	529	Champ. Round 2	0	F	3-0	Janice	Soto	Downey	Maritza	Villanueva	Patriot
+girls	190	530	Champ. Round 2	0	F	7-0	Gabreilla	Cervantes	Hillcrest	Graesyn	Lee	Ventura
+girls	190	531	Champ. Round 2	0	F	3-0	Annalese	Arroyo	Norco	Evalynh	Garcia	Grand Terrace
+girls	235	532	Champ. Round 2	0	T	19-3	Ny?Kierra	Jackson	Cerritos	Emily	Deweerd	Yorba Linda
+girls	235	533	Champ. Round 2	0	F	2-3	Evelyn	Magueyal	Riverside Poly	Athena	Gillum	Valley View Hs
+girls	235	534	Champ. Round 2	0	F	3-0	Natalie	Fuentes	West Covina	Alexxa	Santana	Centennial (Corona)
+girls	235	535	Champ. Round 2	0	F	0-0	Hailey	Hernandez	Hesperia	Iris	Perez	Serrano
+girls	235	536	Champ. Round 2	0	F	3-0	Alize	Hernandez	Ventura	Leila	Guerrero	San Clemente
+girls	235	537	Champ. Round 2	0	F	3-0	Lacey	Hernandez	Walnut	Abigal	Meza	Hillcrest
+girls	235	538	Champ. Round 2	0	FF	0-0	Kristal	Ann Solis	Long Beach Poly	Isabella	Murrle-Long	Los Alamitos
+girls	235	539	Champ. Round 2	0	F	3-0	Ailish	Nawawieh	Buena Park	Audrey	Alcudia	Whittier
+girls	100	540	Cons. Round 4	1	MF	0-0	Alexis	Thompson	Norco	Arleth	Leon	Glendora
+girls	100	541	Cons. Round 4	1	F	3-0	Gabriella	Islas	Serrano	Sophia	Garcia	Citrus Valley
+girls	100	542	Cons. Round 4	1	F	11-1	Valentina	Martinez	Corona Senior	Alina	Rivera	Villa Park
+girls	100	543	Cons. Round 4	1	D	7-4	Geovanna	Martinez	Warren	Malaya	Trinidad	Mayfair
+girls	100	544	Cons. Round 4	1	F	9-1	Sofia	McNeal	Canyon (Anheim)	Avery	Serrano	Fullerton
+girls	100	545	Cons. Round 4	1	D	10-7	Katerina	Y Mejicanos	Hillcrest	Dylan	Rangel	Long Beach Poly
+girls	100	546	Cons. Round 4	1	F	14-0	Azella	Stirdivant	Orange Lutheran	Maria	Ortiz	Paramount
+girls	100	547	Cons. Round 4	1	F	3-3	Jazmine	Cantrell-Reyes	Hesperia	Camila	Alfaro Orozco	Downey
+girls	105	548	Cons. Round 4	1	F	6-0	Camila	Robles Alcazar	Colony	Sarai	Escamilla	Corona Senior
+girls	105	549	Cons. Round 4	1	F	3-0	Aliana	Babauta	Hillcrest	Makayla	Gominsky	El Dorado HS (Placentia)
+girls	105	550	Cons. Round 4	1	F	3-0	Jacqueline	Flores	San Clemente	Bayley	Cialone	Canyon Springs
+girls	105	551	Cons. Round 4	1	F	12-3	Xitlali	Hurd	Riverside Poly	Maritza	Ruiz-Paniagua	Trabuco Hills
+girls	105	552	Cons. Round 4	1	T	18-0	Esmeralda	Clavel	Grand Terrace	Sophia	Zarate	King, Martin Luther Jr
+girls	105	553	Cons. Round 4	1	F	8-3	Raygan	Rushing	Yorba Linda	Violet	Lomeli	Downey
+girls	105	554	Cons. Round 4	1	D	9-3	Monica	Gomez	Mater Dei	Aliya	Serrato	Mater Dei
+girls	105	555	Cons. Round 4	1	F	3-0	Michelle	Rialmo	Yucca Valley	Jazile	Ortiz	Canyon (Anheim)
+girls	110	556	Cons. Round 4	1	F	3-0	Chloe	Ferras	La Serna	Brenda	Hernandez	Colony
+girls	110	557	Cons. Round 4	1	F	7-0	Hayliy	Herrera Rosas	Mayfair	Isabella	Blumschein Eap	Santiago (Corona)
+girls	110	558	Cons. Round 4	1	D	10-3	Sawyer	Storm	San Clemente	Annaleigh	Miller	Paloma Valley
+girls	110	559	Cons. Round 4	1	T	17-1	Mia	Najera	Norco	Ava	Kahau	Patriot
+girls	110	560	Cons. Round 4	1	F	9-0	Sienna	Guzman	Bonita	Makenzie	White	Trabuco Hills
+girls	110	561	Cons. Round 4	1	F	3-0	Stella	Garcia	Warren	Aliyah	Martin	Valley View Hs
+girls	110	562	Cons. Round 4	1	M	8-0	Viviana	Betancourt	La Serna	Breylene	Bautista	Temescal Canyon Asb
+girls	110	563	Cons. Round 4	1	F	10-0	Leylah	Ruiz	Trabuco Hills	Eva	Benson	Ventura
+girls	115	564	Cons. Round 4	1	F	4-3	Norah	Georgie	Trabuco Hills	Anissa	Jacobo	Valley View Hs
+girls	115	565	Cons. Round 4	1	F	3-0	Makenna	Clark	Diamond Ranch	Mia	Vasquez	Walnut
+girls	115	566	Cons. Round 4	1	T	18-2	Olivia	Garcia	Orange Lutheran	Presli	Morris	San Clemente
+girls	115	567	Cons. Round 4	1	D	8-6	Samantha	J Moscoso	Hillcrest	Charlee	Zuniga	Trabuco Hills
+girls	115	568	Cons. Round 4	1	F	3-0	Ciara	Sand	Citrus Valley	D`Ariah	Guity	Hesperia
+girls	115	569	Cons. Round 4	1	F	8-6	Dulce	Lugo	Cerritos	Julia	Perez	Downey
+girls	115	570	Cons. Round 4	1	F	9-2	Zya	Guidry	Beaumont	Dalia	Sabeh	Canyon (Anheim)
+girls	115	571	Cons. Round 4	1	F	5-1	Anaya	Guiling	Yorba Linda	Layla	Frye	Murrieta Valley
+girls	120	572	Cons. Round 4	1	F	6-0	Ingrid	Velazquez	Villa Park	Jazmine	Kuznkowski	Yucca Valley
+girls	120	573	Cons. Round 4	1	T	21-4	Randi	DeGracia	Riverside Poly	Payton	Guiterrez	Don Antonio Lugo
+girls	120	574	Cons. Round 4	1	F	10-0	Olivia	Warren	Granada	Cheyenne	Swift	Norco
+girls	120	575	Cons. Round 4	1	F	3-7	Malvina	Borgelt	El Dorado HS (Placentia)	Addison	Chaires	Bonita
+girls	120	576	Cons. Round 4	1	F	6-4	Mikomay	Grubbs	Coastal Academy	Rochelle	Coomes	Cerritos
+girls	120	577	Cons. Round 4	1	F	7-0	Romina	Castillo	Mayfair	Chloe	Shi	Mark Keppel
+girls	120	578	Cons. Round 4	1	D	11-9	Katerina	Kosmitis	Warren	Alexa	Ramirez	Downey
+girls	120	579	Cons. Round 4	1	D	9-4	Sophie	Shermak	Corona Senior	Kanani	Urquidez	Corona Senior
+girls	125	580	Cons. Round 4	1	F	7-0	Divana	Sandoval	Orange Lutheran	Aubrey	Salas	Warren
+girls	125	581	Cons. Round 4	1	F	4-3	Brianna	Vazquez	El Modena	Saniya	Sohal	Los Alamitos
+girls	125	582	Cons. Round 4	1	F	4-1	Samiah	Abraham	Rancho Cucamonga	Linda	Hernandez	Colony
+girls	125	583	Cons. Round 4	1	F	5-0	Desteny	Ramirez	Grand Terrace	Taylor	McMahon	Ventura
+girls	125	584	Cons. Round 4	1	D	7-1	Samara	Gaffino-Vayda	Esperanza	MaryJane	Stewart	Riverside Poly
+girls	125	585	Cons. Round 4	1	F	6-0	Katarina	Dristsopoulos	Mater Dei	Sofie	Garcia	Temescal Canyon Asb
+girls	125	586	Cons. Round 4	1	F	3-1	Ava	Mendez	Mayfair	Maribella	Claustro	Patriot
+girls	125	587	Cons. Round 4	1	F	10-1	Izara	Anguiano	Bonita	Leann	Rocha	Yucca Valley
+girls	130	588	Cons. Round 4	1	F	12-1	Anahi	Varela	Corona Senior	Lia	Flores	Trabuco Hills
+girls	130	589	Cons. Round 4	1	F	13-1	Nicole	Edwards	Long Beach Poly	Adriana	Brown	Murrieta Valley
+girls	130	590	Cons. Round 4	1	D	12-6	Tehani	Gacuma	Poway	Briseis	Ayala	Warren
+girls	130	591	Cons. Round 4	1	F	3-0	Tia	Poti	Temescal Canyon Asb	Savanna	Earl	Hillcrest
+girls	130	592	Cons. Round 4	1	F	7-0	Meghan	Olson	Yucca Valley	Kennedy	Bobbette	Santiago (Corona)
+girls	130	593	Cons. Round 4	1	F	9-7	Isabella	Bredwick	Yucca Valley	Ava	Marcher	La Serna
+girls	130	594	Cons. Round 4	1	F	8-3	Dahlia.	Garcia	Don Antonio Lugo	Giselle	Cruz	Downey
+girls	130	595	Cons. Round 4	1	F	0-3	Sophie	Alvarez	Patriot	June	Taylor	Yucca Valley
+girls	135	596	Cons. Round 4	1	F	5-0	Amerie	Samia	Citrus Valley	Mia	Arceo	Hillcrest
+girls	135	597	Cons. Round 4	1	F	3-0	Sophia	Gheddissi	San Clemente	Sophia	Saenz	King, Martin Luther Jr
+girls	135	598	Cons. Round 4	1	F	8-0	Charlesetta	Hannan-Tena	Serrano	Natalie	Camerino	Patriot
+girls	135	599	Cons. Round 4	1	F	3-4	Jadeyn	Montgomery	Rancho Cucamonga	Bayan	Alhenn	Yorba Linda
+girls	135	600	Cons. Round 4	1	F	10-0	Olivia	Betancourt	La Serna	Eden	Calleja	Centennial (Corona)
+girls	135	601	Cons. Round 4	1	D	4-0	Delaney	McGowwan	Alta Loma	Esmeralda	Morales	Valley View Hs
+girls	135	602	Cons. Round 4	1	F	12-4	Emily	Aranda	Warren	Melanie	Ledesma	Cabrillo/Long Beach
+girls	135	603	Cons. Round 4	1	D	7-0	Olivia	Cervantes	Bonita	Catalina	Medina	Temescal Canyon Asb
+girls	140	604	Cons. Round 2	1	F	5-4	Leeah	Herrera	Santiago (Corona)	Lillian	Matteson	Serrano
+girls	140	605	Cons. Round 2	1	F	12-11	Taylor	Hardcastle	Canyon Springs	Lilly	Costante	Alta Loma
+girls	140	606	Cons. Round 2	1	F	3-0	Faith	Salazar	Beaumont	Aliya	Rocha	Yucca Valley
+girls	140	607	Cons. Round 2	1	F	4-3	Aubrey	Laviolette	Paloma Valley	Kaydence	Smith	Patriot
+girls	140	608	Cons. Round 2	1	F	5-11	Iris	Allman	Buena Park	Lily	Solis	Downey
+girls	140	609	Cons. Round 2	1	F	11-0	Samantha	Abraham	Rancho Cucamonga	Melanie	Uriostegui	Centennial (Corona)
+girls	140	610	Cons. Round 2	1	D	1-0	Prabhpreet	Kaur	Walnut	Isabella	Rosas	Valley View Hs
+girls	140	611	Cons. Round 2	1	F	11-5	Chantal	Mariscal	Paramount	Alani	Alvarez	Hillcrest
+girls	145	612	Cons. Round 2	1	F	3-0	Natalia	Duran	El Modena	Alyssa	Mateo	Patriot
+girls	145	613	Cons. Round 2	1	F	11-2	Eva	Ardron	Long Beach Poly	Jayden	Quintanar	Los Alamitos
+girls	145	614	Cons. Round 2	1	F	7-0	Lailah	Herrera	Santiago (Corona)	Mia	De La Cruz	Fullerton
+girls	145	615	Cons. Round 2	1	F	0-0	Isabelle	M Herrera	Hillcrest	Joanny	Robles	Valley View Hs
+girls	145	616	Cons. Round 2	1	F	6-2	Aniya	Wells	Riverside Poly	Audrey	Cho	Diamond Ranch
+girls	145	617	Cons. Round 2	1	F	3-0	Savannah	Spitale	Temescal Canyon Asb	Jayden	Garcia	La Habra
+girls	145	618	Cons. Round 2	1	F	5-0	Milly	Grubb	Ventura	Angelita	Lopez	Yucca Valley
+girls	145	619	Cons. Round 2	1	F	3-0	Jessica	Tirado	Downey	Emeli	Garcia	Whittier
+girls	155	620	Cons. Round 4	1	F	13-2	Kaysi	Diaz	Glendora	Soleil	Montano	Whittier
+girls	155	621	Cons. Round 4	1	F	10-1	Jimena	Sandoval	La Serna	Jacqueline	Marquez	Warren
+girls	155	622	Cons. Round 4	1	F	0-0	Valery	Romero	Villa Park	Demi	Campbell	Valley View Hs
+girls	155	623	Cons. Round 4	1	MF	0-0	Sara	Gonzalez	Esperanza	Ilisabeti	Pulu-Suliafu	Diamond Ranch
+girls	155	624	Cons. Round 4	1	F	3-3	Ashley	Hernandez	Valley View Hs	Valerie	Maseulita`afua	Beaumont
+girls	155	625	Cons. Round 4	1	F	9-6	BellaSue	Bragg	Poway	Alexis	Burgos	Mayfair
+girls	155	626	Cons. Round 4	1	F	5-4	Marina	Valdes	Mayfair	Bailey	Richards	Trabuco Hills
+girls	155	627	Cons. Round 4	1	F	0-0	Taylee	Bollinger	San Clemente	Belle	Dubief	Glendora
+girls	170	628	Cons. Round 2	1	F	2-3	Gianna	Kelleher	Los Alamitos	Charlee	Michel	Whittier
+girls	170	629	Cons. Round 2	1	F	0-0	Alynah	A Candia	Hillcrest	Victoria	Perez	Grand Terrace
+girls	170	630	Cons. Round 2	1	F	3-0	Ailaoa	Pati	Long Beach Poly	Elaine	Rosier	Beaumont
+girls	170	631	Cons. Round 2	1	F	3-1	Payton	Nordell	Norco	Elena	Schneider	Alta Loma
+girls	170	632	Cons. Round 2	1	F	7-8	Icia	Silva	Don Antonio Lugo	Emily	Garcia	Paloma Valley
+girls	170	633	Cons. Round 2	1	F	3-0	Isabella	Tovar	Granada	Jillian	Jones	Citrus Valley
+girls	170	634	Cons. Round 2	1	F	3-5	Danielle	Teng	Canyon (Anheim)	Rosemary	Rualo	Long Beach Poly
+girls	170	635	Cons. Round 2	1	F	2-3	Sarina	Urquidez	Corona Senior	Desi	Gonzales	Warren
+girls	190	636	Cons. Round 2	1	F	6-0	Evalynh	Garcia	Grand Terrace	Samantha	Bedolla	Beaumont
+girls	190	637	Cons. Round 2	1	F	3-0	Maritza	Villanueva	Patriot	Camila	Alvarado	Fullerton
+girls	190	638	Cons. Round 2	1	F	0-3	Leila	Kalani Dumandan	Mayfair	Amonnie	Odom	Los Alamitos
+girls	190	639	Cons. Round 2	1	F	7-0	Cassidy	Inzunza	Hillcrest	Isabella	Mosely	Whittier
+girls	190	640	Cons. Round 2	1	F	5-1	Evana	Akel	Poway	Adamari	Aguilar	Mark Keppel
+girls	190	641	Cons. Round 2	1	F	3-0	Savahnna	Mussa	Canyon Springs	Ahandra	Ramirez-Andrade	Long Beach Poly
+girls	190	642	Cons. Round 2	1	F	11-5	Cassidy	Cryer	Norco	Ruby	Tsosie	Beaumont
+girls	235	643	Cons. Round 2	1	F	7-0	Audrey	Alcudia	Whittier	Nayeli	Rhodas-Hochen	Alta Loma
+girls	235	644	Cons. Round 2	1	F	4-0	Emily	Deweerd	Yorba Linda	Saniyah	Dowls	Downey
+girls	100	645	Quarterfinal	0	F	15-5	Mia	Hernandez	Colony	Mariah	Mayorga	Eisenhower
+girls	100	646	Quarterfinal	0	DQ	6-9	Maverick	Allen	Cerritos	Mia	Ibarra	Riverside Poly
+girls	100	647	Quarterfinal	0	F	3-0	Malia	S. Quirante	Walnut	Juliah	Lee	El Dorado HS (Placentia)
+girls	100	648	Quarterfinal	0	F	0-3	Bella	Sepulveda	Corona Senior	Isabella	Millan	Grand Terrace
+girls	100	649	Cons. Round 5	1	T	17-1	Gabriella	Islas	Serrano	Alexis	Thompson	Norco
+girls	100	650	Cons. Round 5	1	F	3-0	Valentina	Martinez	Corona Senior	Geovanna	Martinez	Warren
+girls	100	651	Cons. Round 5	1	D	5-3	Katerina	Y Mejicanos	Hillcrest	Sofia	McNeal	Canyon (Anheim)
+girls	100	652	Cons. Round 5	1	F	13-4	Azella	Stirdivant	Orange Lutheran	Jazmine	Cantrell-Reyes	Hesperia
+girls	105	653	Quarterfinal	0	F	9-1	Kiem-Ai	Pham	Corona Senior	Melanie	Bermudez	Orange
+girls	105	654	Quarterfinal	0	D	4-1	Riley	Pestanas	Long Beach Poly	Suheily	Chavez	Citrus Valley
+girls	105	655	Quarterfinal	0	F	15-3	Paige	Peters	Ventura	Jacelyn	Casas	Norco
+girls	105	656	Quarterfinal	0	M	8-0	Hayden	Yanagisawa	Mayfair	Juliana	Reyes	Cabrillo/Long Beach
+girls	105	657	Cons. Round 5	1	F	3-0	Camila	Robles Alcazar	Colony	Aliana	Babauta	Hillcrest
+girls	105	658	Cons. Round 5	1	F	4-3	Jacqueline	Flores	San Clemente	Xitlali	Hurd	Riverside Poly
+girls	105	659	Cons. Round 5	1	F	7-0	Esmeralda	Clavel	Grand Terrace	Raygan	Rushing	Yorba Linda
+girls	105	660	Cons. Round 5	1	F	6-1	Michelle	Rialmo	Yucca Valley	Monica	Gomez	Mater Dei
+girls	110	661	Quarterfinal	0	F	4-4	Olive	Martinez	Corona Senior	Olivia	Attanasio	Walnut
+girls	110	662	Quarterfinal	0	M	8-0	Carly	Castro	Mater Dei	Jocelyn	Torres	Eisenhower
+girls	110	663	Quarterfinal	0	D	6-4	Dylan	Marin	Centennial (Corona)	Rachel	Sierra	Canyon Springs
+girls	110	664	Quarterfinal	0	F	3-0	Jayden	Z Murillo	Hillcrest	Princess	Nicole Comia	Long Beach Poly
+girls	110	665	Cons. Round 5	1	F	3-3	Chloe	Ferras	La Serna	Hayliy	Herrera Rosas	Mayfair
+girls	110	666	Cons. Round 5	1	F	2-0	Mia	Najera	Norco	Sawyer	Storm	San Clemente
+girls	110	667	Cons. Round 5	1	F	3-0	Stella	Garcia	Warren	Sienna	Guzman	Bonita
+girls	110	668	Cons. Round 5	1	D	9-7	Viviana	Betancourt	La Serna	Leylah	Ruiz	Trabuco Hills
+girls	115	669	Quarterfinal	0	F	3-0	Alethia	Tolentino	Coastal Academy	Gianna	Tompkins	San Clemente
+girls	115	670	Quarterfinal	0	F	6-7	Amanda	Miranda	Yucca Valley	Lynn	Garcia	Bonita
+girls	115	671	Quarterfinal	0	D	12-7	Valentina	Medina	Mater Dei	Mackenzie	Quevedo	Warren
+girls	115	672	Quarterfinal	0	D	1-0	Sienna	Salaheddine	Orange Lutheran	Amaiah	Williams	Corona Senior
+girls	115	673	Cons. Round 5	1	F	10-0	Makenna	Clark	Diamond Ranch	Norah	Georgie	Trabuco Hills
+girls	115	674	Cons. Round 5	1	T	19-3	Olivia	Garcia	Orange Lutheran	Samantha	J Moscoso	Hillcrest
+girls	115	675	Cons. Round 5	1	F	3-0	Ciara	Sand	Citrus Valley	Dulce	Lugo	Cerritos
+girls	115	676	Cons. Round 5	1	F	3-0	Anaya	Guiling	Yorba Linda	Zya	Guidry	Beaumont
+girls	120	677	Quarterfinal	0	F	3-0	Noemi	Cordero	Poway	Meah	Martinez	Ventura
+girls	120	678	Quarterfinal	0	D	12-8	Irini	Poka	San Clemente	Alana	Garcia	Poway
+girls	120	679	Quarterfinal	0	F	3-0	Cheyenne	Stepanian	Hesperia	Ella	Payne	San Clemente
+girls	120	680	Quarterfinal	0	F	6-1	Azyah	Rice	Eisenhower	Olivia	Valenzuela	Esperanza
+girls	120	681	Cons. Round 5	1	F	6-1	Randi	DeGracia	Riverside Poly	Ingrid	Velazquez	Villa Park
+girls	120	682	Cons. Round 5	1	F	5-0	Olivia	Warren	Granada	Malvina	Borgelt	El Dorado HS (Placentia)
+girls	120	683	Cons. Round 5	1	F	9-2	Mikomay	Grubbs	Coastal Academy	Romina	Castillo	Mayfair
+girls	120	684	Cons. Round 5	1	F	0-0	Sophie	Shermak	Corona Senior	Katerina	Kosmitis	Warren
+girls	125	685	Quarterfinal	0	F	9-3	Kenslie	Watts	San Clemente	Sierra	Earl	Hillcrest
+girls	125	686	Quarterfinal	0	F	3-0	Alice	Gomez	Corona Senior	Viktoriya	Zviagentseva	King, Martin Luther Jr
+girls	125	687	Quarterfinal	0	T	23-4	Sapphire	Shafer	Colony	Hayle	Romero	Paramount
+girls	125	688	Quarterfinal	0	D	6-3	Gianna	Mottola	Paloma Valley	Sophia	Granillo	Villa Park
+girls	125	689	Cons. Round 5	1	M	17-4	Divana	Sandoval	Orange Lutheran	Brianna	Vazquez	El Modena
+girls	125	690	Cons. Round 5	1	F	6-9	Samiah	Abraham	Rancho Cucamonga	Desteny	Ramirez	Grand Terrace
+girls	125	691	Cons. Round 5	1	F	6-1	Katarina	Dristsopoulos	Mater Dei	Samara	Gaffino-Vayda	Esperanza
+girls	125	692	Cons. Round 5	1	F	5-0	Izara	Anguiano	Bonita	Ava	Mendez	Mayfair
+girls	130	693	Quarterfinal	0	F	6-0	Sophia	Garcia	Orange Lutheran	Kaylee	Rodriguez Sambrano	La Habra
+girls	130	694	Quarterfinal	0	F	7-0	Victoria	Melgoza	King, Martin Luther Jr	Tatiana	Alvarado	West Covina
+girls	130	695	Quarterfinal	0	F	6-1	Yasmin	Iribe	Paramount	Emma	Quepons	Walnut
+girls	130	696	Quarterfinal	0	F	7-2	Lilly	Bartlett	Corona Senior	Myla	Stiteler	Bonita
+girls	130	697	Cons. Round 5	1	F	3-0	Nicole	Edwards	Long Beach Poly	Anahi	Varela	Corona Senior
+girls	130	698	Cons. Round 5	1	F	3-0	Tehani	Gacuma	Poway	Tia	Poti	Temescal Canyon Asb
+girls	130	699	Cons. Round 5	1	F	7-0	Meghan	Olson	Yucca Valley	Isabella	Bredwick	Yucca Valley
+girls	130	700	Cons. Round 5	1	F	5-3	Dahlia.	Garcia	Don Antonio Lugo	Sophie	Alvarez	Patriot
+girls	135	701	Quarterfinal	0	F	3-0	Kaitlyn	Krenz	Poway	Zhaylee	Yamanashi	Cerritos
+girls	135	702	Quarterfinal	0	F	6-0	Jazmine	Abanobi	Fullerton	Sophia	Miranda	Esperanza
+girls	135	703	Quarterfinal	0	F	6-0	Alison	Chavez	Walnut	Katelynn	Lee	Corona Senior
+girls	135	704	Quarterfinal	0	T	18-3	Bryleigh	Delis	Paloma Valley	Mylie	Cabrera	Ventura
+girls	135	705	Cons. Round 5	1	F	13-1	Sophia	Gheddissi	San Clemente	Amerie	Samia	Citrus Valley
+girls	135	706	Cons. Round 5	1	F	3-0	Jadeyn	Montgomery	Rancho Cucamonga	Charlesetta	Hannan-Tena	Serrano
+girls	135	707	Cons. Round 5	1	D	5-0	Delaney	McGowwan	Alta Loma	Olivia	Betancourt	La Serna
+girls	135	708	Cons. Round 5	1	F	0-0	Olivia	Cervantes	Bonita	Emily	Aranda	Warren
+girls	140	709	Quarterfinal	0	F	3-0	Devyn	Kripp	Long Beach Poly	Emily	Martinez	Temescal Canyon Asb
+girls	140	710	Quarterfinal	0	F	5-9	Jazmin	Garcia	Whittier	Solano	Alana	Alta Loma
+girls	140	711	Quarterfinal	0	D	8-4	Adriana	Ramirez Basurto	Granada	Isabella	Partida	Citrus Valley
+girls	140	712	Quarterfinal	0	F	3-0	Abigail	Gomez	Corona Senior	Destiny	Pena	Los Alamitos
+girls	140	713	Cons. Round 3	1	F	5-0	Taylor	Hardcastle	Canyon Springs	Leeah	Herrera	Santiago (Corona)
+girls	140	714	Cons. Round 3	1	M	10-1	Aubrey	Laviolette	Paloma Valley	Faith	Salazar	Beaumont
+girls	140	715	Cons. Round 3	1	T	16-0	Samantha	Abraham	Rancho Cucamonga	Iris	Allman	Buena Park
+girls	140	716	Cons. Round 3	1	F	11-0	Prabhpreet	Kaur	Walnut	Chantal	Mariscal	Paramount
+girls	145	717	Quarterfinal	0	F	6-1	Leslie	Fermin	Bell Gardens	Juliana	Chavez	Citrus Valley
+girls	145	718	Quarterfinal	0	F	7-0	Serenity	Hernandez	Rancho Cucamonga	Leilani	Reyes	Glendora
+girls	145	719	Quarterfinal	0	F	3-0	Danika	Dangerink	Poway	Jasmine	Mejia	Paloma Valley
+girls	145	720	Quarterfinal	0	F	5-3	Keira	Gilders	Centennial (Corona)	Serena	Navarro	Grand Terrace
+girls	145	721	Cons. Round 3	1	F	8-0	Eva	Ardron	Long Beach Poly	Natalia	Duran	El Modena
+girls	145	722	Cons. Round 3	1	F	2-0	Isabelle	M Herrera	Hillcrest	Lailah	Herrera	Santiago (Corona)
+girls	145	723	Cons. Round 3	1	F	6-0	Savannah	Spitale	Temescal Canyon Asb	Aniya	Wells	Riverside Poly
+girls	145	724	Cons. Round 3	1	F	6-0	Jessica	Tirado	Downey	Milly	Grubb	Ventura
+girls	155	725	Quarterfinal	0	F	9-2	Aurora	Oswald	Colony	Phoenix	Bayles	Yucca Valley
+girls	155	726	Quarterfinal	0	F	3-0	Daniela	Tapia	Paramount	Valery	Camacho	Downey
+girls	155	727	Quarterfinal	0	F	9-2	Elena	Nguyen Schertzer	Granada	Sarya	Williams	Serrano
+girls	155	728	Quarterfinal	0	F	7-0	Gwenna	Mitchell	Temescal Canyon Asb	Tobi	Malomo	El Modena
+girls	155	729	Cons. Round 5	1	F	6-1	Jimena	Sandoval	La Serna	Kaysi	Diaz	Glendora
+girls	155	730	Cons. Round 5	1	F	0-3	Valery	Romero	Villa Park	Sara	Gonzalez	Esperanza
+girls	155	731	Cons. Round 5	1	F	7-8	BellaSue	Bragg	Poway	Ashley	Hernandez	Valley View Hs
+girls	155	732	Cons. Round 5	1	F	10-7	Marina	Valdes	Mayfair	Taylee	Bollinger	San Clemente
+girls	170	733	Quarterfinal	0	T	19-4	Ivana	Cuellar	Downey	Julieahnna	Cruz	Warren
+girls	170	734	Quarterfinal	0	F	3-0	Ashley	Toledo	Santiago (Corona)	June	Finch	San Clemente
+girls	170	735	Quarterfinal	0	T	15-0	Helena-Lee	Acuna	West Covina	Alannah	Fuiava	Mayfair
+girls	170	736	Quarterfinal	0	F	8-1	EmmyJane	Bragg	Poway	Valentina	Palma	Villa Park
+girls	170	737	Cons. Round 3	1	F	10-1	Alynah	A Candia	Hillcrest	Gianna	Kelleher	Los Alamitos
+girls	170	738	Cons. Round 3	1	F	3-0	Payton	Nordell	Norco	Ailaoa	Pati	Long Beach Poly
+girls	170	739	Cons. Round 3	1	F	3-0	Isabella	Tovar	Granada	Icia	Silva	Don Antonio Lugo
+girls	170	740	Cons. Round 3	1	F	9-0	Sarina	Urquidez	Corona Senior	Danielle	Teng	Canyon (Anheim)
+girls	190	741	Quarterfinal	0	F	1-0	Estefany	Caballero	Orange	Ruby	Perez	Corona Senior
+girls	190	742	Quarterfinal	0	T	17-1	Blessings	Iosia	Long Beach Poly	Alexis	Streeter	Paloma Valley
+girls	190	743	Quarterfinal	0	F	7-0	Fernanda	Solis	Walnut	Janice	Soto	Downey
+girls	190	744	Quarterfinal	0	F	8-0	Annalese	Arroyo	Norco	Gabreilla	Cervantes	Hillcrest
+girls	190	745	Cons. Round 3	1	F	3-0	Graesyn	Lee	Ventura	Evalynh	Garcia	Grand Terrace
+girls	190	746	Cons. Round 3	1	F	4-7	Maritza	Villanueva	Patriot	Leila	Kalani Dumandan	Mayfair
+girls	190	747	Cons. Round 3	1	F	2-0	Evana	Akel	Poway	Cassidy	Inzunza	Hillcrest
+girls	190	748	Cons. Round 3	1	F	3-0	Savahnna	Mussa	Canyon Springs	Cassidy	Cryer	Norco
+girls	235	749	Quarterfinal	0	F	3-0	Ny?Kierra	Jackson	Cerritos	Evelyn	Magueyal	Riverside Poly
+girls	235	750	Quarterfinal	0	F	3-0	Hailey	Hernandez	Hesperia	Natalie	Fuentes	West Covina
+girls	235	751	Quarterfinal	0	F	0-0	Alize	Hernandez	Ventura	Lacey	Hernandez	Walnut
+girls	235	752	Quarterfinal	0	F	3-0	Ailish	Nawawieh	Buena Park	Kristal	Ann Solis	Long Beach Poly
+girls	235	753	Cons. Round 3	1	MF	0-0	Audrey	Alcudia	Whittier	Isabella	Murrle-Long	Los Alamitos
+girls	235	754	Cons. Round 3	1	F	3-0	Abigal	Meza	Hillcrest	Leila	Guerrero	San Clemente
+girls	235	755	Cons. Round 3	1	F	3-0	Iris	Perez	Serrano	Alexxa	Santana	Centennial (Corona)
+girls	235	756	Cons. Round 3	1	F	3-3	Emily	Deweerd	Yorba Linda	Athena	Gillum	Valley View Hs
+girls	100	757	Cons. Round 6	1	F	6-5	Gabriella	Islas	Serrano	Juliah	Lee	El Dorado HS (Placentia)
+girls	100	758	Cons. Round 6	1	F	6-0	Isabella	Millan	Grand Terrace	Valentina	Martinez	Corona Senior
+girls	100	759	Cons. Round 6	1	F	3-0	Mariah	Mayorga	Eisenhower	Katerina	Y Mejicanos	Hillcrest
+girls	100	760	Cons. Round 6	1	F	10-0	Mia	Ibarra	Riverside Poly	Azella	Stirdivant	Orange Lutheran
+girls	105	761	Cons. Round 6	1	T	17-0	Jacelyn	Casas	Norco	Camila	Robles Alcazar	Colony
+girls	105	762	Cons. Round 6	1	F	3-0	Juliana	Reyes	Cabrillo/Long Beach	Jacqueline	Flores	San Clemente
+girls	105	763	Cons. Round 6	1	F	3-0	Melanie	Bermudez	Orange	Esmeralda	Clavel	Grand Terrace
+girls	105	764	Cons. Round 6	1	F	3-3	Michelle	Rialmo	Yucca Valley	Suheily	Chavez	Citrus Valley
+girls	110	765	Cons. Round 6	1	T	15-0	Rachel	Sierra	Canyon Springs	Chloe	Ferras	La Serna
+girls	110	766	Cons. Round 6	1	D	3-2	Princess	Nicole Comia	Long Beach Poly	Mia	Najera	Norco
+girls	110	767	Cons. Round 6	1	F	9-1	Olivia	Attanasio	Walnut	Stella	Garcia	Warren
+girls	110	768	Cons. Round 6	1	D	12-10	Jocelyn	Torres	Eisenhower	Viviana	Betancourt	La Serna
+girls	115	769	Cons. Round 6	1	F	9-5	Mackenzie	Quevedo	Warren	Makenna	Clark	Diamond Ranch
+girls	115	770	Cons. Round 6	1	D	4-1	Olivia	Garcia	Orange Lutheran	Amaiah	Williams	Corona Senior
+girls	115	771	Cons. Round 6	1	T	17-0	Gianna	Tompkins	San Clemente	Ciara	Sand	Citrus Valley
+girls	115	772	Cons. Round 6	1	F	3-0	Anaya	Guiling	Yorba Linda	Lynn	Garcia	Bonita
+girls	120	773	Cons. Round 6	1	F	10-4	Randi	DeGracia	Riverside Poly	Ella	Payne	San Clemente
+girls	120	774	Cons. Round 6	1	F	3-0	Olivia	Warren	Granada	Olivia	Valenzuela	Esperanza
+girls	120	775	Cons. Round 6	1	F	13-3	Mikomay	Grubbs	Coastal Academy	Meah	Martinez	Ventura
+girls	120	776	Cons. Round 6	1	F	3-1	Alana	Garcia	Poway	Sophie	Shermak	Corona Senior
+girls	125	777	Cons. Round 6	1	F	8-0	Divana	Sandoval	Orange Lutheran	Hayle	Romero	Paramount
+girls	125	778	Cons. Round 6	1	M	11-0	Sophia	Granillo	Villa Park	Samiah	Abraham	Rancho Cucamonga
+girls	125	779	Cons. Round 6	1	F	7-0	Sierra	Earl	Hillcrest	Katarina	Dristsopoulos	Mater Dei
+girls	125	780	Cons. Round 6	1	F	9-9	Izara	Anguiano	Bonita	Viktoriya	Zviagentseva	King, Martin Luther Jr
+girls	130	781	Cons. Round 6	1	MF	0-0	Emma	Quepons	Walnut	Nicole	Edwards	Long Beach Poly
+girls	130	782	Cons. Round 6	1	F	3-0	Tehani	Gacuma	Poway	Myla	Stiteler	Bonita
+girls	130	783	Cons. Round 6	1	FF	0-0	Meghan	Olson	Yucca Valley	Kaylee	Rodriguez Sambrano	La Habra
+girls	130	784	Cons. Round 6	1	MF	0-0	Dahlia.	Garcia	Don Antonio Lugo	Tatiana	Alvarado	West Covina
+girls	135	785	Cons. Round 6	1	D	7-0	Katelynn	Lee	Corona Senior	Sophia	Gheddissi	San Clemente
+girls	135	786	Cons. Round 6	1	F	3-0	Jadeyn	Montgomery	Rancho Cucamonga	Mylie	Cabrera	Ventura
+girls	135	787	Cons. Round 6	1	F	6-1	Zhaylee	Yamanashi	Cerritos	Delaney	McGowwan	Alta Loma
+girls	135	788	Cons. Round 6	1	D	5-2	Olivia	Cervantes	Bonita	Sophia	Miranda	Esperanza
+girls	140	789	Cons. Round 4	1	F	9-2	Solano	Alana	Alta Loma	Taylor	Hardcastle	Canyon Springs
+girls	140	790	Cons. Round 4	1	FF	0-0	Emily	Martinez	Temescal Canyon Asb	Aubrey	Laviolette	Paloma Valley
+girls	140	791	Cons. Round 4	1	F	5-0	Destiny	Pena	Los Alamitos	Samantha	Abraham	Rancho Cucamonga
+girls	140	792	Cons. Round 4	1	F	2-0	Prabhpreet	Kaur	Walnut	Isabella	Partida	Citrus Valley
+girls	145	793	Cons. Round 4	1	F	0-6	Eva	Ardron	Long Beach Poly	Leilani	Reyes	Glendora
+girls	145	794	Cons. Round 4	1	F	3-0	Isabelle	M Herrera	Hillcrest	Juliana	Chavez	Citrus Valley
+girls	145	795	Cons. Round 4	1	F	3-0	Serena	Navarro	Grand Terrace	Savannah	Spitale	Temescal Canyon Asb
+girls	145	796	Cons. Round 4	1	F	3-5	Jasmine	Mejia	Paloma Valley	Jessica	Tirado	Downey
+girls	155	797	Cons. Round 6	1	F	3-0	Sarya	Williams	Serrano	Jimena	Sandoval	La Serna
+girls	155	798	Cons. Round 6	1	D	3-0	Tobi	Malomo	El Modena	Valery	Romero	Villa Park
+girls	155	799	Cons. Round 6	1	F	7-0	BellaSue	Bragg	Poway	Phoenix	Bayles	Yucca Valley
+girls	155	800	Cons. Round 6	1	D	10-7	Marina	Valdes	Mayfair	Valery	Camacho	Downey
+girls	170	801	Cons. Round 4	1	F	10-0	June	Finch	San Clemente	Alynah	A Candia	Hillcrest
+girls	170	802	Cons. Round 4	1	F	3-1	Julieahnna	Cruz	Warren	Payton	Nordell	Norco
+girls	170	803	Cons. Round 4	1	F	0-0	Valentina	Palma	Villa Park	Isabella	Tovar	Granada
+girls	170	804	Cons. Round 4	1	T	16-1	Alannah	Fuiava	Mayfair	Sarina	Urquidez	Corona Senior
+girls	190	805	Cons. Round 4	1	F	5-0	Alexis	Streeter	Paloma Valley	Graesyn	Lee	Ventura
+girls	190	806	Cons. Round 4	1	F	4-0	Ruby	Perez	Corona Senior	Maritza	Villanueva	Patriot
+girls	190	807	Cons. Round 4	1	D	4-1	Gabreilla	Cervantes	Hillcrest	Evana	Akel	Poway
+girls	190	808	Cons. Round 4	1	F	0-5	Savahnna	Mussa	Canyon Springs	Janice	Soto	Downey
+girls	235	809	Cons. Round 4	1	F	11-3	Natalie	Fuentes	West Covina	Audrey	Alcudia	Whittier
+girls	235	810	Cons. Round 4	1	F	3-0	Abigal	Meza	Hillcrest	Evelyn	Magueyal	Riverside Poly
+girls	235	811	Cons. Round 4	1	F	8-3	Kristal	Ann Solis	Long Beach Poly	Iris	Perez	Serrano
+girls	235	812	Cons. Round 4	1	F	3-0	Lacey	Hernandez	Walnut	Emily	Deweerd	Yorba Linda
+girls	100	813	Semifinal	0	F	13-3	Mia	Hernandez	Colony	Maverick	Allen	Cerritos
+girls	100	814	Semifinal	0	F	12-2	Malia	S. Quirante	Walnut	Bella	Sepulveda	Corona Senior
+girls	100	815	Cons. Round 7	1	F	3-0	Isabella	Millan	Grand Terrace	Gabriella	Islas	Serrano
+girls	100	816	Cons. Round 7	1	F	7-7	Mia	Ibarra	Riverside Poly	Mariah	Mayorga	Eisenhower
+girls	105	817	Semifinal	0	D	7-1	Kiem-Ai	Pham	Corona Senior	Riley	Pestanas	Long Beach Poly
+girls	105	818	Semifinal	0	F	3-0	Hayden	Yanagisawa	Mayfair	Paige	Peters	Ventura
+girls	105	819	Cons. Round 7	1	F	7-7	Jacelyn	Casas	Norco	Juliana	Reyes	Cabrillo/Long Beach
+girls	105	820	Cons. Round 7	1	T	18-2	Michelle	Rialmo	Yucca Valley	Melanie	Bermudez	Orange
+girls	110	821	Semifinal	0	D	11-6	Olive	Martinez	Corona Senior	Carly	Castro	Mater Dei
+girls	110	822	Semifinal	0	M	16-5	Jayden	Z Murillo	Hillcrest	Dylan	Marin	Centennial (Corona)
+girls	110	823	Cons. Round 7	1	D	12-8	Rachel	Sierra	Canyon Springs	Princess	Nicole Comia	Long Beach Poly
+girls	110	824	Cons. Round 7	1	F	0-0	Olivia	Attanasio	Walnut	Jocelyn	Torres	Eisenhower
+girls	115	825	Semifinal	0	F	7-0	Alethia	Tolentino	Coastal Academy	Amanda	Miranda	Yucca Valley
+girls	115	826	Semifinal	0	F	12-1	Sienna	Salaheddine	Orange Lutheran	Valentina	Medina	Mater Dei
+girls	115	827	Cons. Round 7	1	F	3-0	Olivia	Garcia	Orange Lutheran	Mackenzie	Quevedo	Warren
+girls	115	828	Cons. Round 7	1	F	9-3	Gianna	Tompkins	San Clemente	Anaya	Guiling	Yorba Linda
+girls	120	829	Semifinal	0	D	6-0	Irini	Poka	San Clemente	Noemi	Cordero	Poway
+girls	120	830	Semifinal	0	F	17-3	Azyah	Rice	Eisenhower	Cheyenne	Stepanian	Hesperia
+girls	120	831	Cons. Round 7	1	D	7-6	Randi	DeGracia	Riverside Poly	Olivia	Warren	Granada
+girls	120	832	Cons. Round 7	1	F	9-1	Alana	Garcia	Poway	Mikomay	Grubbs	Coastal Academy
+girls	125	833	Semifinal	0	INJ	5-0	Kenslie	Watts	San Clemente	Alice	Gomez	Corona Senior
+girls	125	834	Semifinal	0	D	4-1	Sapphire	Shafer	Colony	Gianna	Mottola	Paloma Valley
+girls	125	835	Cons. Round 7	1	D	4-1	Divana	Sandoval	Orange Lutheran	Sophia	Granillo	Villa Park
+girls	125	836	Cons. Round 7	1	F	9-1	Sierra	Earl	Hillcrest	Izara	Anguiano	Bonita
+girls	130	837	Semifinal	0	F	3-0	Sophia	Garcia	Orange Lutheran	Victoria	Melgoza	King, Martin Luther Jr
+girls	130	838	Semifinal	0	M	12-1	Lilly	Bartlett	Corona Senior	Yasmin	Iribe	Paramount
+girls	130	839	Cons. Round 7	1	F	6-0	Tehani	Gacuma	Poway	Emma	Quepons	Walnut
+girls	130	840	Cons. Round 7	1	F	6-0	Meghan	Olson	Yucca Valley	Dahlia.	Garcia	Don Antonio Lugo
+girls	135	841	Semifinal	0	F	3-3	Kaitlyn	Krenz	Poway	Jazmine	Abanobi	Fullerton
+girls	135	842	Semifinal	0	D	9-4	Alison	Chavez	Walnut	Bryleigh	Delis	Paloma Valley
+girls	135	843	Cons. Round 7	1	D	4-0	Jadeyn	Montgomery	Rancho Cucamonga	Katelynn	Lee	Corona Senior
+girls	135	844	Cons. Round 7	1	F	3-0	Zhaylee	Yamanashi	Cerritos	Olivia	Cervantes	Bonita
+girls	140	845	Semifinal	0	F	9-0	Devyn	Kripp	Long Beach Poly	Jazmin	Garcia	Whittier
+girls	140	846	Semifinal	0	T	18-0	Abigail	Gomez	Corona Senior	Adriana	Ramirez Basurto	Granada
+girls	140	847	Cons. Round 5	1	F	6-0	Solano	Alana	Alta Loma	Emily	Martinez	Temescal Canyon Asb
+girls	140	848	Cons. Round 5	1	M	8-0	Destiny	Pena	Los Alamitos	Prabhpreet	Kaur	Walnut
+girls	145	849	Semifinal	0	D	10-3	Serenity	Hernandez	Rancho Cucamonga	Leslie	Fermin	Bell Gardens
+girls	145	850	Semifinal	0	F	0-0	Keira	Gilders	Centennial (Corona)	Danika	Dangerink	Poway
+girls	145	851	Cons. Round 5	1	F	2-0	Isabelle	M Herrera	Hillcrest	Eva	Ardron	Long Beach Poly
+girls	145	852	Cons. Round 5	1	F	3-0	Serena	Navarro	Grand Terrace	Jasmine	Mejia	Paloma Valley
+girls	155	853	Semifinal	0	F	4-0	Aurora	Oswald	Colony	Daniela	Tapia	Paramount
+girls	155	854	Semifinal	0	F	3-0	Elena	Nguyen Schertzer	Granada	Gwenna	Mitchell	Temescal Canyon Asb
+girls	155	855	Cons. Round 7	1	F	0-0	Sarya	Williams	Serrano	Tobi	Malomo	El Modena
+girls	155	856	Cons. Round 7	1	F	3-0	BellaSue	Bragg	Poway	Marina	Valdes	Mayfair
+girls	170	857	Semifinal	0	F	6-1	Ivana	Cuellar	Downey	Ashley	Toledo	Santiago (Corona)
+girls	170	858	Semifinal	0	F	8-7	Helena-Lee	Acuna	West Covina	EmmyJane	Bragg	Poway
+girls	170	859	Cons. Round 5	1	F	0-0	Julieahnna	Cruz	Warren	June	Finch	San Clemente
+girls	170	860	Cons. Round 5	1	F	6-1	Alannah	Fuiava	Mayfair	Valentina	Palma	Villa Park
+girls	190	861	Semifinal	0	F	4-0	Estefany	Caballero	Orange	Blessings	Iosia	Long Beach Poly
+girls	190	862	Semifinal	0	D	4-1	Annalese	Arroyo	Norco	Fernanda	Solis	Walnut
+girls	190	863	Cons. Round 5	1	D	1-0	Ruby	Perez	Corona Senior	Alexis	Streeter	Paloma Valley
+girls	190	864	Cons. Round 5	1	F	0-0	Savahnna	Mussa	Canyon Springs	Gabreilla	Cervantes	Hillcrest
+girls	235	865	Semifinal	0	F	3-0	Ny?Kierra	Jackson	Cerritos	Hailey	Hernandez	Hesperia
+girls	235	866	Semifinal	0	F	8-1	Ailish	Nawawieh	Buena Park	Alize	Hernandez	Ventura
+girls	235	867	Cons. Round 5	1	F	7-0	Natalie	Fuentes	West Covina	Abigal	Meza	Hillcrest
+girls	235	868	Cons. Round 5	1	F	0-0	Kristal	Ann Solis	Long Beach Poly	Lacey	Hernandez	Walnut
+girls	100	869	Cons. Semi	1	MF	0-0	Maverick	Allen	Cerritos	Isabella	Millan	Grand Terrace
+girls	100	870	Cons. Semi	1	T	27-7	Mia	Ibarra	Riverside Poly	Bella	Sepulveda	Corona Senior
+girls	105	871	Cons. Semi	1	D	4-0	Riley	Pestanas	Long Beach Poly	Jacelyn	Casas	Norco
+girls	105	872	Cons. Semi	1	F	3-0	Paige	Peters	Ventura	Michelle	Rialmo	Yucca Valley
+girls	110	873	Cons. Semi	1	F	3-0	Rachel	Sierra	Canyon Springs	Carly	Castro	Mater Dei
+girls	110	874	Cons. Semi	1	F	3-0	Olivia	Attanasio	Walnut	Dylan	Marin	Centennial (Corona)
+girls	115	875	Cons. Semi	1	T	15-0	Olivia	Garcia	Orange Lutheran	Amanda	Miranda	Yucca Valley
+girls	115	876	Cons. Semi	1	F	10-1	Valentina	Medina	Mater Dei	Gianna	Tompkins	San Clemente
+girls	120	877	Cons. Semi	1	F	3-1	Noemi	Cordero	Poway	Randi	DeGracia	Riverside Poly
+girls	120	878	Cons. Semi	1	F	7-0	Alana	Garcia	Poway	Cheyenne	Stepanian	Hesperia
+girls	125	879	Cons. Semi	1	MF	0-0	Divana	Sandoval	Orange Lutheran	Alice	Gomez	Corona Senior
+girls	125	880	Cons. Semi	1	INJ	2-0	Sierra	Earl	Hillcrest	Gianna	Mottola	Paloma Valley
+girls	130	881	Cons. Semi	1	F	6-0	Tehani	Gacuma	Poway	Victoria	Melgoza	King, Martin Luther Jr
+girls	130	882	Cons. Semi	1	F	3-3	Yasmin	Iribe	Paramount	Meghan	Olson	Yucca Valley
+girls	135	883	Cons. Semi	1	F	6-0	Jazmine	Abanobi	Fullerton	Jadeyn	Montgomery	Rancho Cucamonga
+girls	135	884	Cons. Semi	1	F	5-0	Bryleigh	Delis	Paloma Valley	Zhaylee	Yamanashi	Cerritos
+girls	140	885	Cons. Semi	1	D	8-2	Solano	Alana	Alta Loma	Adriana	Ramirez Basurto	Granada
+girls	140	886	Cons. Semi	1	D	9-8	Jazmin	Garcia	Whittier	Destiny	Pena	Los Alamitos
+girls	145	887	Cons. Semi	1	F	8-6	Isabelle	M Herrera	Hillcrest	Danika	Dangerink	Poway
+girls	145	888	Cons. Semi	1	T	16-1	Leslie	Fermin	Bell Gardens	Serena	Navarro	Grand Terrace
+girls	155	889	Cons. Semi	1	F	3-4	Sarya	Williams	Serrano	Daniela	Tapia	Paramount
+girls	155	890	Cons. Semi	1	F	6-0	Gwenna	Mitchell	Temescal Canyon Asb	BellaSue	Bragg	Poway
+girls	170	891	Cons. Semi	1	F	3-0	EmmyJane	Bragg	Poway	Julieahnna	Cruz	Warren
+girls	170	892	Cons. Semi	1	F	7-3	Ashley	Toledo	Santiago (Corona)	Alannah	Fuiava	Mayfair
+girls	190	893	Cons. Semi	1	D	1-0	Ruby	Perez	Corona Senior	Fernanda	Solis	Walnut
+girls	190	894	Cons. Semi	1	F	3-0	Blessings	Iosia	Long Beach Poly	Savahnna	Mussa	Canyon Springs
+girls	235	895	Cons. Semi	1	F	8-0	Alize	Hernandez	Ventura	Natalie	Fuentes	West Covina
+girls	235	896	Cons. Semi	1	F	3-0	Kristal	Ann Solis	Long Beach Poly	Hailey	Hernandez	Hesperia
+girls	100	897	1st Place Match	0	F	5-0	Mia	Hernandez	Colony	Malia	S. Quirante	Walnut
+girls	100	898	3rd Place Match	1	F	0-7	Maverick	Allen	Cerritos	Mia	Ibarra	Riverside Poly
+girls	100	899	5th Place Match	1	F	5-0	Isabella	Millan	Grand Terrace	Bella	Sepulveda	Corona Senior
+girls	100	900	7th Place Match	1	M	17-5	Gabriella	Islas	Serrano	Mariah	Mayorga	Eisenhower
+girls	105	901	1st Place Match	0	D	1-0	Hayden	Yanagisawa	Mayfair	Kiem-Ai	Pham	Corona Senior
+girls	105	902	3rd Place Match	1	F	0-0	Riley	Pestanas	Long Beach Poly	Paige	Peters	Ventura
+girls	105	903	5th Place Match	1	D	9-4	Jacelyn	Casas	Norco	Michelle	Rialmo	Yucca Valley
+girls	105	904	7th Place Match	1	F	14-0	Juliana	Reyes	Cabrillo/Long Beach	Melanie	Bermudez	Orange
+girls	110	905	1st Place Match	0	D	7-1	Jayden	Z Murillo	Hillcrest	Olive	Martinez	Corona Senior
+girls	110	906	3rd Place Match	1	F	3-3	Rachel	Sierra	Canyon Springs	Olivia	Attanasio	Walnut
+girls	110	907	5th Place Match	1	D	9-4	Dylan	Marin	Centennial (Corona)	Carly	Castro	Mater Dei
+girls	110	908	7th Place Match	1	F	6-0	Jocelyn	Torres	Eisenhower	Princess	Nicole Comia	Long Beach Poly
+girls	115	909	1st Place Match	0	M	11-2	Sienna	Salaheddine	Orange Lutheran	Alethia	Tolentino	Coastal Academy
+girls	115	910	3rd Place Match	1	T	20-3	Olivia	Garcia	Orange Lutheran	Valentina	Medina	Mater Dei
+girls	115	911	5th Place Match	1	F	8-0	Gianna	Tompkins	San Clemente	Amanda	Miranda	Yucca Valley
+girls	115	912	7th Place Match	1	F	3-0	Mackenzie	Quevedo	Warren	Anaya	Guiling	Yorba Linda
+girls	120	913	1st Place Match	0	F	3-0	Azyah	Rice	Eisenhower	Irini	Poka	San Clemente
+girls	120	914	3rd Place Match	1	F	3-0	Noemi	Cordero	Poway	Alana	Garcia	Poway
+girls	120	915	5th Place Match	1	F	3-0	Cheyenne	Stepanian	Hesperia	Randi	DeGracia	Riverside Poly
+girls	120	916	7th Place Match	1	F	9-1	Mikomay	Grubbs	Coastal Academy	Olivia	Warren	Granada
+girls	125	917	1st Place Match	0	F	0-0	Kenslie	Watts	San Clemente	Sapphire	Shafer	Colony
+girls	125	918	3rd Place Match	1	F	4-0	Sierra	Earl	Hillcrest	Divana	Sandoval	Orange Lutheran
+girls	125	919	5th Place Match	1	MF	0-0	Gianna	Mottola	Paloma Valley	Alice	Gomez	Corona Senior
+girls	125	920	7th Place Match	1	F	4-0	Sophia	Granillo	Villa Park	Izara	Anguiano	Bonita
+girls	130	921	1st Place Match	0	D	5-2	Sophia	Garcia	Orange Lutheran	Lilly	Bartlett	Corona Senior
+girls	130	922	3rd Place Match	1	T	17-2	Tehani	Gacuma	Poway	Yasmin	Iribe	Paramount
+girls	130	923	5th Place Match	1	F	12-1	Victoria	Melgoza	King, Martin Luther Jr	Meghan	Olson	Yucca Valley
+girls	130	924	7th Place Match	1	F	7-0	Emma	Quepons	Walnut	Dahlia.	Garcia	Don Antonio Lugo
+girls	135	925	1st Place Match	0	F	3-0	Alison	Chavez	Walnut	Kaitlyn	Krenz	Poway
+girls	135	926	3rd Place Match	1	F	2-14	Bryleigh	Delis	Paloma Valley	Jazmine	Abanobi	Fullerton
+girls	135	927	5th Place Match	1	F	1-9	Jadeyn	Montgomery	Rancho Cucamonga	Zhaylee	Yamanashi	Cerritos
+girls	135	928	7th Place Match	1	M	11-0	Katelynn	Lee	Corona Senior	Olivia	Cervantes	Bonita
+girls	140	929	1st Place Match	0	F	3-3	Devyn	Kripp	Long Beach Poly	Abigail	Gomez	Corona Senior
+girls	140	930	3rd Place Match	1	T	17-1	Solano	Alana	Alta Loma	Jazmin	Garcia	Whittier
+girls	140	931	5th Place Match	1	M	10-1	Adriana	Ramirez Basurto	Granada	Destiny	Pena	Los Alamitos
+girls	140	932	7th Place Match	1	F	7-0	Emily	Martinez	Temescal Canyon Asb	Prabhpreet	Kaur	Walnut
+girls	145	933	1st Place Match	0	F	0-3	Serenity	Hernandez	Rancho Cucamonga	Keira	Gilders	Centennial (Corona)
+girls	145	934	3rd Place Match	1	M	20-8	Leslie	Fermin	Bell Gardens	Isabelle	M Herrera	Hillcrest
+girls	145	935	5th Place Match	1	F	0-8	Serena	Navarro	Grand Terrace	Danika	Dangerink	Poway
+girls	145	936	7th Place Match	1	D	11-5	Jasmine	Mejia	Paloma Valley	Eva	Ardron	Long Beach Poly
+girls	155	937	1st Place Match	0	F	16-2	Aurora	Oswald	Colony	Elena	Nguyen Schertzer	Granada
+girls	155	938	3rd Place Match	1	F	9-0	Sarya	Williams	Serrano	Gwenna	Mitchell	Temescal Canyon Asb
+girls	155	939	5th Place Match	1	F	14-0	BellaSue	Bragg	Poway	Daniela	Tapia	Paramount
+girls	155	940	7th Place Match	1	F	3-0	Tobi	Malomo	El Modena	Marina	Valdes	Mayfair
+girls	170	941	1st Place Match	0	F	6-0	Ivana	Cuellar	Downey	Helena-Lee	Acuna	West Covina
+girls	170	942	3rd Place Match	1	F	8-4	EmmyJane	Bragg	Poway	Ashley	Toledo	Santiago (Corona)
+girls	170	943	5th Place Match	1	F	3-0	Alannah	Fuiava	Mayfair	Julieahnna	Cruz	Warren
+girls	170	944	7th Place Match	1	F	8-1	Valentina	Palma	Villa Park	June	Finch	San Clemente
+girls	190	945	1st Place Match	0	F	3-0	Estefany	Caballero	Orange	Annalese	Arroyo	Norco
+girls	190	946	3rd Place Match	1	F	2-4	Blessings	Iosia	Long Beach Poly	Ruby	Perez	Corona Senior
+girls	190	947	5th Place Match	1	F	3-0	Fernanda	Solis	Walnut	Savahnna	Mussa	Canyon Springs
+girls	190	948	7th Place Match	1	D	4-1	Alexis	Streeter	Paloma Valley	Gabreilla	Cervantes	Hillcrest
+girls	235	949	1st Place Match	0	T	19-3	Ny?Kierra	Jackson	Cerritos	Ailish	Nawawieh	Buena Park
+girls	235	950	3rd Place Match	1	F	2-0	Kristal	Ann Solis	Long Beach Poly	Alize	Hernandez	Ventura
+girls	235	951	5th Place Match	1	F	0-7	Hailey	Hernandez	Hesperia	Natalie	Fuentes	West Covina
+girls	235	952	7th Place Match	1	F	3-8	Lacey	Hernandez	Walnut	Abigal	Meza	Hillcrest

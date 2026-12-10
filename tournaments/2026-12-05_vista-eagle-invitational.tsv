@@ -1,0 +1,377 @@
+# event: Vista Eagle Varsity Invitational (Vista del Lago HS, Folsom)
+# date: 2026-12-05
+# source: flowrestling event-hub 16483649, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+# note: Flo weight classes carry a growth allowance; mapped to the standard class (122->120, 134->132, 140->138, 146->144, 159->157, 167->165, 115->113, 128->126, 152->150, 177->175, 192->190, 217->215, 287->285, 108->106).
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	113	1	Champ. Round 1	0	T	16-1	Arjun	Mediwala	Reno	Clayton	Miller	Del Oro
+boys	113	2	Champ. Round 1	0	T	17-1	Enzo	Ramirez	Liberty	Cruz	Banuelos	Lincoln (Stockton)
+boys	113	3	Champ. Round 1	0	T	15-0	Mustafa	Mohammadi	Highland (North Highlands)	ARCHER	FERGUSON	Reno
+boys	113	4	Champ. Round 1	0	F	3-0	Logan	Her	Lincoln (Stockton)	Bradley	Zamora	Oak Ridge
+boys	126	5	Champ. Round 1	0	F	22-5	Declan	Leonard	Del Oro	Bryan	Kayson	Wheatland High School
+boys	126	6	Champ. Round 1	0	F	6-13	Karim	Akhtiamov	Inderkum	Jack	Giroux	Reno
+boys	126	7	Champ. Round 1	0	F	7-0	Brady	Silva	Folsom	Matteo	Vitale	El Dorado HS (Placerville)
+boys	126	8	Champ. Round 1	0	F	8-3	Tristan	Bartonico	Liberty	Zaiden	Davis	Vista del Lago
+boys	126	9	Champ. Round 1	0	F	16-4	Preston	Sieghried	Folsom	COLSEN	CAMILLI	Las Plumas
+boys	126	10	Champ. Round 1	0	F	6-1	Brandon	Feng	Oak Ridge	Hudson	Cirelli	Vista del Lago
+boys	126	11	Champ. Round 1	0	D	17-14	Giovanni	Del Monte	Liberty	Austin	Villasenor	El Dorado HS (Placerville)
+boys	126	12	Champ. Round 1	0	D	6-4	Wyatt	Valice	Del Oro	Darien	Respicio	Lincoln (Stockton)
+boys	150	13	Champ. Round 1	0	F	6-0	Declan	Shea	Sutter	Fulton	Scott	Bret Harte Union
+boys	150	14	Champ. Round 1	0	T	15-0	Liam	Broughan	Del Oro	Jayden	Parks	Liberty
+boys	150	15	Champ. Round 1	0	F	6-1	Cruz	Becerra	Vista del Lago	Santino	Masse	Reno
+boys	150	16	Champ. Round 1	0	T	17-1	Luke	Broadhurst	Del Oro	Zavien	Eaves	Las Plumas
+boys	150	17	Champ. Round 1	0	T	15-0	Everett	Jones	El Dorado HS (Placerville)	Roman	Dionida	Oak Ridge
+boys	150	18	Champ. Round 1	0	F	8-0	RYKER	PAGENKOPP	Las Plumas	Andrew	Gerber	Waterford
+boys	175	19	Champ. Round 1	0	F	3-0	Chase	Young	Del Oro	Charles	Reece	Bret Harte Union
+boys	175	20	Champ. Round 1	0	F	9-0	Noah	Gleichenhaus	Oak Ridge	Guy	Leven	Vista del Lago
+boys	175	21	Champ. Round 1	0	F	14-7	Linkoln	Sanborn	Reno	SILAS	MIX	Las Plumas
+boys	175	22	Champ. Round 1	0	F	9-2	Dennis	Warden	El Dorado HS (Placerville)	Anthony	Peil	Bret Harte Union
+boys	190	23	Champ. Round 1	0	F	3-0	Kyle	Munoz	Lincoln (Stockton)	Drew	Woodhams	Bret Harte Union
+boys	190	24	Champ. Round 1	0	D	12-7	Brandon	Chung	Vista del Lago	ELIJAH	LLAMAS	Las Plumas
+boys	190	25	Champ. Round 1	0	F	3-4	Joshua	Soroka	Oak Ridge	Eli	Fogel	Liberty
+boys	190	26	Champ. Round 1	0	D	4-1	Maximus	Duggins	Wheatland High School	Illia	Grynishyn	Futures
+boys	215	27	Champ. Round 1	0	T	19-3	Dominic	Vitale	El Dorado HS (Placerville)	CONNOR	SAFLEY	Las Plumas
+boys	215	28	Champ. Round 1	0	D	11-4	Tobias	Siegler	Bret Harte Union	Mason	Munoz	Waterford
+boys	215	29	Champ. Round 1	0	F	3-0	CAMERON	FRYER	Las Plumas	Itzae	Valdrez	Futures
+boys	285	30	Champ. Round 1	0	F	3-0	CONNER	FRYER	Las Plumas	Davian	Martinez Bejarano	El Camino (South San Francisco)
+boys	285	31	Champ. Round 1	0	F	3-0	Logan	Houck	Liberty	Marcos	Padilla	Highland (North Highlands)
+boys	285	32	Champ. Round 1	0	F	3-0	Austin	Girardin	El Dorado HS (Placerville)	Jakeb	Jennings	Oak Ridge
+boys	285	33	Champ. Round 1	0	F	4-0	Samuel	Weaver	Reno	Gavin	Holland	Liberty
+boys	120	34	Champ. Round 1	0	F	3-0	Jordan	Yi-Berg	Folsom	Wesley	Case	El Dorado HS (Placerville)
+boys	132	35	Champ. Round 1	0	F	3-0	Eli	Berry	Del Oro	Harrison	Hasegawa	Reno
+boys	138	36	Champ. Round 1	0	F	9-2	Nate	Mitchell	Del Oro	Jaxson	Schooler	Vista del Lago
+boys	138	37	Champ. Round 1	0	F	13-0	Phoenix	Clarke	Sutter	Gael	Mercado	Waterford
+boys	138	38	Champ. Round 1	0	D	11-4	Felipe	Avalos	Reno	Collin	Camilosa	Liberty
+boys	138	39	Champ. Round 1	0	F	3-0	Phoenix	Leyva	Lincoln (Stockton)	Jacob	Pierson	Benicia
+boys	144	40	Champ. Round 1	0	F	3-0	CARLOS	TELLY	Las Plumas	James	Lord	Liberty
+boys	144	41	Champ. Round 1	0	F	10-0	Luke	Gentilcore	Vista del Lago	Jaxton	Murillo	Inderkum
+boys	144	42	Champ. Round 1	0	F	3-0	Ayan	Pahwa	Folsom	Luke	Womack	Sutter
+boys	144	43	Champ. Round 1	0	F	3-0	Jordan	Mica	Folsom	Jonathan	Burns	Wheatland High School
+boys	144	44	Champ. Round 1	0	D	6-5	Carter	Camilosa	Liberty	Hayden	Foster	Sutter
+boys	144	45	Champ. Round 1	0	F	10-0	Xavier	Lopez	Inderkum	Gabriel	Rivera	Highland (North Highlands)
+boys	144	46	Champ. Round 1	0	F	3-0	Drake	Singthavilay	Rio Linda	Phoenix	Hogan	Del Oro
+boys	157	47	Champ. Round 1	0	F	16-3	Orion	Hill	Folsom	Mauricio	Carillo	Inderkum
+boys	157	48	Champ. Round 1	0	F	6-1	Cooper	Sheesley	Del Oro	Jason	Barnett	Inderkum
+boys	165	49	Champ. Round 1	0	F	3-0	Brody	Romness	Sutter	Destin	Hesler	Bret Harte Union
+boys	165	50	Champ. Round 1	0	F	14-11	NATHAN	COLOMBO	Las Plumas	Cash	Day	Bret Harte Union
+boys	120	51	Champ. Round 2	0	T	18-0	Jordan	Yi-Berg	Folsom	Heston	Burrow	Wheatland High School
+boys	120	52	Champ. Round 2	0	T	18-2	Ricky	Maki	Del Oro	Koen	Bautista	Benicia
+boys	120	53	Champ. Round 2	0	F	3-0	Ryan	Pejsa	Las Plumas	Jacob	Lanchinebre	Vista del Lago
+boys	120	54	Champ. Round 2	0	F	7-0	Murtaza	Mohammadi	Highland (North Highlands)	Brandon	Bolanos	Liberty
+boys	120	55	Champ. Round 2	0	F	10-0	MAVERICK	SHAMBLIN	Las Plumas	Issac	Desouza	Rio Linda
+boys	120	56	Champ. Round 2	0	F	3-3	Enrique	Suarez-Ojedas	Vista del Lago	Zachary	Lorrian	Reno
+boys	120	57	Champ. Round 2	0	F	4-3	Salim	Shami	Oak Ridge	Noah	Forget	Inderkum
+boys	120	58	Champ. Round 2	0	F	8-1	Jayson	Sanchez	Liberty	Kendall	Navarrette	El Dorado HS (Placerville)
+boys	132	59	Champ. Round 2	0	F	3-0	Eli	Berry	Del Oro	Eli	Mora	El Dorado HS (Placerville)
+boys	132	60	Champ. Round 2	0	F	12-3	Alex	Hawj	Rio Linda	Andrew	Herrera	Liberty
+boys	132	61	Champ. Round 2	0	M	16-6	Miguel	Cabrera	Waterford	Maximillian	Boozer	Vista del Lago
+boys	132	62	Champ. Round 2	0	T	18-0	Suhrab	Quraishi	Folsom	Jace	Ramirez	Sutter
+boys	132	63	Champ. Round 2	0	D	4-1	Tyson	Jones	Folsom	baylon	Austin	Del Oro
+boys	132	64	Champ. Round 2	0	D	15-14	Jack	Carpenter	Oak Ridge	Jace	Robinson	Sutter
+boys	132	65	Champ. Round 2	0	F	8-9	Antonio	Mabutas	Liberty	Gage	Fraga	Wheatland High School
+boys	132	66	Champ. Round 2	0	D	6-5	Braxton	Unson	Benicia	William	Allen	Lincoln (Stockton)
+boys	138	67	Champ. Round 2	0	F	7-0	Nate	Mitchell	Del Oro	Cole	Millan	Liberty
+boys	138	68	Champ. Round 2	0	T	15-0	Jalen	Leal	Inderkum	Max	Olsen	Folsom
+boys	138	69	Champ. Round 2	0	T	15-0	Lucas	Van Velzer	Oak Ridge	Nolan	Skrzyniarz	Vista del Lago
+boys	138	70	Champ. Round 2	0	T	16-0	Phoenix	Clarke	Sutter	Sylace	Martin	Las Plumas
+boys	138	71	Champ. Round 2	0	F	8-4	Zach	Clark	Del Oro	Felipe	Avalos	Reno
+boys	138	72	Champ. Round 2	0	F	8-0	Gavin	Emmitt	El Dorado HS (Placerville)	BRAEDEN	KNIGHT	Las Plumas
+boys	138	73	Champ. Round 2	0	F	10-1	Benson	Tanner	Del Oro	Juan	Puac	Folsom
+boys	138	74	Champ. Round 2	0	T	17-2	Phoenix	Leyva	Lincoln (Stockton)	Aiden	Marunde	Vista del Lago
+boys	144	75	Champ. Round 2	0	T	17-1	CARLOS	TELLY	Las Plumas	Apevat	Komthongpane	Waterford
+boys	144	76	Champ. Round 2	0	F	5-3	Troy	Canares	Lincoln (Stockton)	Edison	Rubio Hernendez	Reno
+boys	144	77	Champ. Round 2	0	F	6-1	Mateo	Medina	Del Oro	Luke	Gentilcore	Vista del Lago
+boys	144	78	Champ. Round 2	0	F	9-3	Rylan	Bryant	Lincoln (Stockton)	Ayan	Pahwa	Folsom
+boys	144	79	Champ. Round 2	0	F	12-14	Logan	Ohlmeyer	Oak Ridge	Jordan	Mica	Folsom
+boys	144	80	Champ. Round 2	0	F	8-7	Carter	Camilosa	Liberty	Cole	Hauser	Reno
+boys	144	81	Champ. Round 2	0	FF	0-0	Drake	Singthavilay	Rio Linda	Seamus	Rodriguez	Vista del Lago
+boys	157	82	Champ. Round 2	0	T	20-2	Orion	Hill	Folsom	Quinton	Zanotto	Liberty
+boys	157	83	Champ. Round 2	0	F	14-3	Cole	Vickers	Del Oro	CHARLES	VANG	Las Plumas
+boys	157	84	Champ. Round 2	0	F	15-1	James	Newton-Busalacchi	El Camino (South San Francisco)	Antonio	Rodriquez	Futures
+boys	157	85	Champ. Round 2	0	F	16-1	Bryce	Birkett	Oak Ridge	Rocky	Chestnut	Benicia
+boys	157	86	Champ. Round 2	0	F	10-1	Gage	Clark	Highland (North Highlands)	Stanley	Womack	Sutter
+boys	157	87	Champ. Round 2	0	F	3-0	Bridger	Stephens	Bret Harte Union	Phineas	Andrus	Reno
+boys	157	88	Champ. Round 2	0	F	11-1	Riley	Farley	Wheatland High School	Lukas	Arzate-Altman	Liberty
+boys	157	89	Champ. Round 2	0	F	7-0	Cooper	Sheesley	Del Oro	Ryan	Lew	Lincoln (Stockton)
+boys	165	90	Champ. Round 2	0	F	13-0	Santino	Rossi	Oak Ridge	Brody	Romness	Sutter
+boys	165	91	Champ. Round 2	0	F	3-0	Phuc	Nguyen	Folsom	Matthew	Owen	Reno
+boys	165	92	Champ. Round 2	0	F	3-0	Grayson	Gaspar	Inderkum	Allan	Jackson	Liberty
+boys	165	93	Champ. Round 2	0	F	11-0	Isaak	Villasenor	El Dorado HS (Placerville)	Jediah	Gonzales	Lincoln (Stockton)
+boys	165	94	Champ. Round 2	0	F	6-2	Luke	McKeown	Vista del Lago	Mark	Morgan	El Dorado HS (Placerville)
+boys	165	95	Champ. Round 2	0	T	17-2	Lucas	Valdez	El Camino (South San Francisco)	Joseph	Wheatley	Reno
+boys	165	96	Champ. Round 2	0	F	18-9	Lamar	Smith	Lincoln (Stockton)	Tylor	Statzer	Waterford
+boys	165	97	Champ. Round 2	0	F	4-3	NATHAN	COLOMBO	Las Plumas	Jackson	Fullmore	Del Oro
+boys	106	98	Quarterfinal	0	F	14-0	Lennox	Cruzat	Folsom	Sam	Kugelman	Sutter
+boys	106	99	Quarterfinal	0	M	14-3	Callahan	Lee	Del Oro	Colton	Chan	Vista del Lago
+boys	106	100	Quarterfinal	0	F	3-0	Austin	Miller	Del Oro	James	Valdez	Inderkum
+boys	106	101	Quarterfinal	0	F	14-1	Angelo	Cruz	Folsom	Gunner	Farlow	Oak Ridge
+boys	113	102	Quarterfinal	0	F	3-0	Arjun	Mediwala	Reno	Mateo	Gonzalez	Rio Linda
+boys	113	103	Quarterfinal	0	F	9-0	Enzo	Ramirez	Liberty	Brandon	Ho	Vista del Lago
+boys	113	104	Quarterfinal	0	T	17-0	Mustafa	Mohammadi	Highland (North Highlands)	Logan	Hoang	Vista del Lago
+boys	113	105	Quarterfinal	0	T	16-0	Logan	Her	Lincoln (Stockton)	Duy	Anh Nguyen	Inderkum
+boys	126	106	Quarterfinal	0	F	6-1	Declan	Leonard	Del Oro	Karim	Akhtiamov	Inderkum
+boys	126	107	Quarterfinal	0	F	19-5	Brady	Silva	Folsom	Tristan	Bartonico	Liberty
+boys	126	108	Quarterfinal	0	D	10-7	Brandon	Feng	Oak Ridge	Preston	Sieghried	Folsom
+boys	126	109	Quarterfinal	0	F	6-0	Wyatt	Valice	Del Oro	Giovanni	Del Monte	Liberty
+boys	126	110	Cons. Round 1	1	F	0-12	Jack	Giroux	Reno	Bryan	Kayson	Wheatland High School
+boys	126	111	Cons. Round 1	1	F	11-4	Matteo	Vitale	El Dorado HS (Placerville)	Zaiden	Davis	Vista del Lago
+boys	126	112	Cons. Round 1	1	F	3-0	COLSEN	CAMILLI	Las Plumas	Hudson	Cirelli	Vista del Lago
+boys	126	113	Cons. Round 1	1	F	11-0	Darien	Respicio	Lincoln (Stockton)	Austin	Villasenor	El Dorado HS (Placerville)
+boys	150	114	Quarterfinal	0	T	15-0	Declan	Shea	Sutter	Noah	Pena	Waterford
+boys	150	115	Quarterfinal	0	F	3-0	Cruz	Becerra	Vista del Lago	Liam	Broughan	Del Oro
+boys	150	116	Quarterfinal	0	D	11-9	Luke	Broadhurst	Del Oro	Everett	Jones	El Dorado HS (Placerville)
+boys	150	117	Quarterfinal	0	F	9-2	RYKER	PAGENKOPP	Las Plumas	Cooper	Stuart	Vista del Lago
+boys	150	118	Cons. Round 1	1	D	13-10	Santino	Masse	Reno	Jayden	Parks	Liberty
+boys	150	119	Cons. Round 1	1	F	6-0	Zavien	Eaves	Las Plumas	Roman	Dionida	Oak Ridge
+boys	175	120	Quarterfinal	0	F	7-0	Chase	Young	Del Oro	Gabriel	Alire	Lincoln (Stockton)
+boys	175	121	Quarterfinal	0	F	0-8	Noah	Gleichenhaus	Oak Ridge	Tegan	Smith-Jones	Folsom
+boys	175	122	Quarterfinal	0	F	5-0	Linkoln	Sanborn	Reno	Raymond	Louvier	Sutter
+boys	175	123	Quarterfinal	0	F	3-0	Dennis	Warden	El Dorado HS (Placerville)	Kenneth	Vega	Waterford
+boys	190	124	Quarterfinal	0	D	5-4	Kyle	Munoz	Lincoln (Stockton)	Sam	Clement	Del Oro
+boys	190	125	Quarterfinal	0	F	3-0	Max	Camacho	Waterford	Brandon	Chung	Vista del Lago
+boys	190	126	Quarterfinal	0	D	14-13	Joshua	Soroka	Oak Ridge	Nathaniel	Trujillo	Benicia
+boys	190	127	Quarterfinal	0	T	17-1	Maximus	Duggins	Wheatland High School	Harrison	Thurman	Inderkum
+boys	215	128	Quarterfinal	0	F	5-0	Dominic	Vitale	El Dorado HS (Placerville)	Anthony	Coggins	Wheatland High School
+boys	215	129	Quarterfinal	0	F	3-0	Evan	Eggeman	Del Oro	Humberto	Barraza	Liberty
+boys	215	130	Quarterfinal	0	F	8-0	Tobias	Siegler	Bret Harte Union	ANDREW	JENKS	Reno
+boys	215	131	Quarterfinal	0	F	11-1	CAMERON	FRYER	Las Plumas	Daniel	Saifi	Folsom
+boys	285	132	Quarterfinal	0	F	11-4	Jase	Gervacio	Del Oro	CONNER	FRYER	Las Plumas
+boys	285	133	Quarterfinal	0	F	7-0	Logan	Houck	Liberty	Zeus	Velazquez	Inderkum
+boys	285	134	Quarterfinal	0	F	3-0	Austin	Girardin	El Dorado HS (Placerville)	Knox	Barr	Wheatland High School
+boys	285	135	Quarterfinal	0	F	7-0	Samuel	Weaver	Reno	Michael	Acevas	Highland (North Highlands)
+boys	120	136	Quarterfinal	0	F	5-0	Jordan	Yi-Berg	Folsom	Ricky	Maki	Del Oro
+boys	120	137	Quarterfinal	0	F	9-6	Murtaza	Mohammadi	Highland (North Highlands)	Ryan	Pejsa	Las Plumas
+boys	120	138	Quarterfinal	0	F	9-1	MAVERICK	SHAMBLIN	Las Plumas	Enrique	Suarez-Ojedas	Vista del Lago
+boys	120	139	Quarterfinal	0	M	17-4	Jayson	Sanchez	Liberty	Salim	Shami	Oak Ridge
+boys	120	140	Cons. Round 2	1	F	6-1	Wesley	Case	El Dorado HS (Placerville)	Kendall	Navarrette	El Dorado HS (Placerville)
+boys	132	141	Quarterfinal	0	F	7-0	Eli	Berry	Del Oro	Alex	Hawj	Rio Linda
+boys	132	142	Quarterfinal	0	T	16-1	Suhrab	Quraishi	Folsom	Miguel	Cabrera	Waterford
+boys	132	143	Quarterfinal	0	T	15-0	Tyson	Jones	Folsom	Jack	Carpenter	Oak Ridge
+boys	132	144	Quarterfinal	0	F	3-0	Braxton	Unson	Benicia	Antonio	Mabutas	Liberty
+boys	132	145	Cons. Round 2	1	T	17-0	William	Allen	Lincoln (Stockton)	Harrison	Hasegawa	Reno
+boys	138	146	Quarterfinal	0	F	10-0	Nate	Mitchell	Del Oro	Jalen	Leal	Inderkum
+boys	138	147	Quarterfinal	0	M	16-8	Lucas	Van Velzer	Oak Ridge	Phoenix	Clarke	Sutter
+boys	138	148	Quarterfinal	0	F	3-0	Zach	Clark	Del Oro	Gavin	Emmitt	El Dorado HS (Placerville)
+boys	138	149	Quarterfinal	0	F	7-0	Benson	Tanner	Del Oro	Phoenix	Leyva	Lincoln (Stockton)
+boys	138	150	Cons. Round 2	1	F	3-3	Aiden	Marunde	Vista del Lago	Jaxson	Schooler	Vista del Lago
+boys	138	151	Cons. Round 2	1	F	17-4	Felipe	Avalos	Reno	Gael	Mercado	Waterford
+boys	138	152	Cons. Round 2	1	F	3-0	Collin	Camilosa	Liberty	Sylace	Martin	Las Plumas
+boys	138	153	Cons. Round 2	1	F	14-0	Cole	Millan	Liberty	Jacob	Pierson	Benicia
+boys	144	154	Quarterfinal	0	F	3-0	CARLOS	TELLY	Las Plumas	Troy	Canares	Lincoln (Stockton)
+boys	144	155	Quarterfinal	0	T	23-8	Mateo	Medina	Del Oro	Rylan	Bryant	Lincoln (Stockton)
+boys	144	156	Quarterfinal	0	F	4-9	Carter	Camilosa	Liberty	Logan	Ohlmeyer	Oak Ridge
+boys	144	157	Quarterfinal	0	F	16-2	Xavier	Lopez	Inderkum	Drake	Singthavilay	Rio Linda
+boys	144	158	Cons. Round 2	1	FF	0-0	James	Lord	Liberty	Seamus	Rodriguez	Vista del Lago
+boys	144	159	Cons. Round 2	1	F	3-0	Cole	Hauser	Reno	Jaxton	Murillo	Inderkum
+boys	144	160	Cons. Round 2	1	T	15-0	Jordan	Mica	Folsom	Luke	Womack	Sutter
+boys	144	161	Cons. Round 2	1	F	10-6	Ayan	Pahwa	Folsom	Jonathan	Burns	Wheatland High School
+boys	144	162	Cons. Round 2	1	F	3-0	Hayden	Foster	Sutter	Luke	Gentilcore	Vista del Lago
+boys	144	163	Cons. Round 2	1	F	9-0	Edison	Rubio Hernendez	Reno	Gabriel	Rivera	Highland (North Highlands)
+boys	144	164	Cons. Round 2	1	F	8-0	Phoenix	Hogan	Del Oro	Apevat	Komthongpane	Waterford
+boys	157	165	Quarterfinal	0	F	3-0	Orion	Hill	Folsom	Cole	Vickers	Del Oro
+boys	157	166	Quarterfinal	0	F	19-9	Bryce	Birkett	Oak Ridge	James	Newton-Busalacchi	El Camino (South San Francisco)
+boys	157	167	Quarterfinal	0	F	6-6	Gage	Clark	Highland (North Highlands)	Bridger	Stephens	Bret Harte Union
+boys	157	168	Quarterfinal	0	F	6-1	Cooper	Sheesley	Del Oro	Riley	Farley	Wheatland High School
+boys	157	169	Cons. Round 2	1	F	3-0	Ryan	Lew	Lincoln (Stockton)	Mauricio	Carillo	Inderkum
+boys	157	170	Cons. Round 2	1	F	3-10	Quinton	Zanotto	Liberty	Jason	Barnett	Inderkum
+boys	165	171	Quarterfinal	0	D	6-1	Santino	Rossi	Oak Ridge	Phuc	Nguyen	Folsom
+boys	165	172	Quarterfinal	0	D	9-3	Isaak	Villasenor	El Dorado HS (Placerville)	Grayson	Gaspar	Inderkum
+boys	165	173	Quarterfinal	0	F	8-0	Luke	McKeown	Vista del Lago	Lucas	Valdez	El Camino (South San Francisco)
+boys	165	174	Quarterfinal	0	F	10-6	NATHAN	COLOMBO	Las Plumas	Lamar	Smith	Lincoln (Stockton)
+boys	165	175	Cons. Round 2	1	F	2-3	Destin	Hesler	Bret Harte Union	Jackson	Fullmore	Del Oro
+boys	165	176	Cons. Round 2	1	F	7-0	Cash	Day	Bret Harte Union	Brody	Romness	Sutter
+boys	113	177	Cons. Round 2	1	F	8-0	Clayton	Miller	Del Oro	Duy	Anh Nguyen	Inderkum
+boys	113	178	Cons. Round 2	1	F	13-3	Logan	Hoang	Vista del Lago	Cruz	Banuelos	Lincoln (Stockton)
+boys	113	179	Cons. Round 2	1	F	3-0	Brandon	Ho	Vista del Lago	ARCHER	FERGUSON	Reno
+boys	113	180	Cons. Round 2	1	T	20-3	Bradley	Zamora	Oak Ridge	Mateo	Gonzalez	Rio Linda
+boys	126	181	Cons. Round 2	1	F	18-3	Giovanni	Del Monte	Liberty	Jack	Giroux	Reno
+boys	126	182	Cons. Round 2	1	D	11-5	Preston	Sieghried	Folsom	Matteo	Vitale	El Dorado HS (Placerville)
+boys	126	183	Cons. Round 2	1	FF	0-0	COLSEN	CAMILLI	Las Plumas	Tristan	Bartonico	Liberty
+boys	126	184	Cons. Round 2	1	F	3-0	Darien	Respicio	Lincoln (Stockton)	Karim	Akhtiamov	Inderkum
+boys	150	185	Cons. Round 2	1	F	7-0	Fulton	Scott	Bret Harte Union	Cooper	Stuart	Vista del Lago
+boys	150	186	Cons. Round 2	1	F	10-0	Everett	Jones	El Dorado HS (Placerville)	Santino	Masse	Reno
+boys	150	187	Cons. Round 2	1	T	16-1	Liam	Broughan	Del Oro	Zavien	Eaves	Las Plumas
+boys	150	188	Cons. Round 2	1	T	19-3	Noah	Pena	Waterford	Andrew	Gerber	Waterford
+boys	175	189	Cons. Round 2	1	D	6-0	Kenneth	Vega	Waterford	Charles	Reece	Bret Harte Union
+boys	175	190	Cons. Round 2	1	M	15-1	Guy	Leven	Vista del Lago	Raymond	Louvier	Sutter
+boys	175	191	Cons. Round 2	1	F	6-1	Tegan	Smith-Jones	Folsom	SILAS	MIX	Las Plumas
+boys	175	192	Cons. Round 2	1	F	12-3	Gabriel	Alire	Lincoln (Stockton)	Anthony	Peil	Bret Harte Union
+boys	190	193	Cons. Round 2	1	F	3-1	Harrison	Thurman	Inderkum	Drew	Woodhams	Bret Harte Union
+boys	190	194	Cons. Round 2	1	F	14-0	Nathaniel	Trujillo	Benicia	ELIJAH	LLAMAS	Las Plumas
+boys	190	195	Cons. Round 2	1	F	4-0	Eli	Fogel	Liberty	Brandon	Chung	Vista del Lago
+boys	190	196	Cons. Round 2	1	F	4-3	Sam	Clement	Del Oro	Illia	Grynishyn	Futures
+boys	215	197	Cons. Round 2	1	F	3-6	Daniel	Saifi	Folsom	CONNOR	SAFLEY	Las Plumas
+boys	215	198	Cons. Round 2	1	D	14-10	Mason	Munoz	Waterford	Humberto	Barraza	Liberty
+boys	215	199	Cons. Round 2	1	F	7-1	Anthony	Coggins	Wheatland High School	Itzae	Valdrez	Futures
+boys	285	200	Cons. Round 2	1	F	5-0	Davian	Martinez Bejarano	El Camino (South San Francisco)	Michael	Acevas	Highland (North Highlands)
+boys	285	201	Cons. Round 2	1	F	10-0	Knox	Barr	Wheatland High School	Marcos	Padilla	Highland (North Highlands)
+boys	285	202	Cons. Round 2	1	F	3-4	Jakeb	Jennings	Oak Ridge	Zeus	Velazquez	Inderkum
+boys	285	203	Cons. Round 2	1	D	3-0	Gavin	Holland	Liberty	CONNER	FRYER	Las Plumas
+boys	106	204	Semifinal	0	F	4-0	Lennox	Cruzat	Folsom	Callahan	Lee	Del Oro
+boys	106	205	Semifinal	0	T	18-1	Angelo	Cruz	Folsom	Austin	Miller	Del Oro
+boys	106	206	Cons. Round 1	1	F	10-0	Colton	Chan	Vista del Lago	Sam	Kugelman	Sutter
+boys	106	207	Cons. Round 1	1	D	11-4	James	Valdez	Inderkum	Gunner	Farlow	Oak Ridge
+boys	120	208	Semifinal	0	F	2-3	Jordan	Yi-Berg	Folsom	Murtaza	Mohammadi	Highland (North Highlands)
+boys	120	209	Semifinal	0	T	17-0	Jayson	Sanchez	Liberty	MAVERICK	SHAMBLIN	Las Plumas
+boys	120	210	Cons. Round 3	1	T	16-1	Ricky	Maki	Del Oro	Ryan	Pejsa	Las Plumas
+boys	120	211	Cons. Round 3	1	F	7-0	Salim	Shami	Oak Ridge	Enrique	Suarez-Ojedas	Vista del Lago
+boys	120	212	Cons. Round 3	1	T	23-8	Wesley	Case	El Dorado HS (Placerville)	Noah	Forget	Inderkum
+boys	120	213	Cons. Round 3	1	T	18-0	Zachary	Lorrian	Reno	Issac	Desouza	Rio Linda
+boys	120	214	Cons. Round 3	1	D	7-3	Jacob	Lanchinebre	Vista del Lago	Brandon	Bolanos	Liberty
+boys	120	215	Cons. Round 3	1	D	7-3	Heston	Burrow	Wheatland High School	Koen	Bautista	Benicia
+boys	132	216	Semifinal	0	D	6-3	Eli	Berry	Del Oro	Suhrab	Quraishi	Folsom
+boys	132	217	Semifinal	0	T	16-1	Tyson	Jones	Folsom	Braxton	Unson	Benicia
+boys	132	218	Cons. Round 3	1	F	0-3	Miguel	Cabrera	Waterford	Alex	Hawj	Rio Linda
+boys	132	219	Cons. Round 3	1	T	16-0	Jack	Carpenter	Oak Ridge	Antonio	Mabutas	Liberty
+boys	132	220	Cons. Round 3	1	T	18-0	William	Allen	Lincoln (Stockton)	Gage	Fraga	Wheatland High School
+boys	132	221	Cons. Round 3	1	T	21-3	baylon	Austin	Del Oro	Jace	Robinson	Sutter
+boys	132	222	Cons. Round 3	1	T	16-0	Jace	Ramirez	Sutter	Maximillian	Boozer	Vista del Lago
+boys	132	223	Cons. Round 3	1	F	0-1	Eli	Mora	El Dorado HS (Placerville)	Andrew	Herrera	Liberty
+boys	138	224	Semifinal	0	F	3-0	Nate	Mitchell	Del Oro	Lucas	Van Velzer	Oak Ridge
+boys	138	225	Semifinal	0	T	15-0	Benson	Tanner	Del Oro	Zach	Clark	Del Oro
+boys	138	226	Cons. Round 3	1	D	10-6	Jalen	Leal	Inderkum	Phoenix	Clarke	Sutter
+boys	138	227	Cons. Round 3	1	F	6-1	Phoenix	Leyva	Lincoln (Stockton)	Gavin	Emmitt	El Dorado HS (Placerville)
+boys	138	228	Cons. Round 3	1	F	2-7	Aiden	Marunde	Vista del Lago	Juan	Puac	Folsom
+boys	138	229	Cons. Round 3	1	F	7-0	Felipe	Avalos	Reno	BRAEDEN	KNIGHT	Las Plumas
+boys	138	230	Cons. Round 3	1	D	12-6	Nolan	Skrzyniarz	Vista del Lago	Collin	Camilosa	Liberty
+boys	138	231	Cons. Round 3	1	T	17-0	Cole	Millan	Liberty	Max	Olsen	Folsom
+boys	144	232	Semifinal	0	T	16-1	CARLOS	TELLY	Las Plumas	Mateo	Medina	Del Oro
+boys	144	233	Semifinal	0	M	18-7	Xavier	Lopez	Inderkum	Carter	Camilosa	Liberty
+boys	144	234	Cons. Round 3	1	F	3-0	Troy	Canares	Lincoln (Stockton)	Rylan	Bryant	Lincoln (Stockton)
+boys	144	235	Cons. Round 3	1	M	21-10	Logan	Ohlmeyer	Oak Ridge	Drake	Singthavilay	Rio Linda
+boys	144	237	Cons. Round 3	1	M	19-7	Cole	Hauser	Reno	Jordan	Mica	Folsom
+boys	144	238	Cons. Round 3	1	F	4-3	Hayden	Foster	Sutter	Ayan	Pahwa	Folsom
+boys	144	239	Cons. Round 3	1	F	3-0	Phoenix	Hogan	Del Oro	Edison	Rubio Hernendez	Reno
+boys	157	240	Semifinal	0	F	13-2	Orion	Hill	Folsom	Bryce	Birkett	Oak Ridge
+boys	157	241	Semifinal	0	M	13-5	Cooper	Sheesley	Del Oro	Gage	Clark	Highland (North Highlands)
+boys	157	242	Cons. Round 3	1	D	9-3	James	Newton-Busalacchi	El Camino (South San Francisco)	Cole	Vickers	Del Oro
+boys	157	243	Cons. Round 3	1	INJ	3-3	Bridger	Stephens	Bret Harte Union	Riley	Farley	Wheatland High School
+boys	157	244	Cons. Round 3	1	F	6-0	Ryan	Lew	Lincoln (Stockton)	Lukas	Arzate-Altman	Liberty
+boys	157	245	Cons. Round 3	1	F	11-0	Phineas	Andrus	Reno	Stanley	Womack	Sutter
+boys	157	246	Cons. Round 3	1	F	3-0	Rocky	Chestnut	Benicia	Antonio	Rodriquez	Futures
+boys	157	247	Cons. Round 3	1	D	18-12	Quinton	Zanotto	Liberty	CHARLES	VANG	Las Plumas
+boys	165	248	Semifinal	0	M	10-2	Isaak	Villasenor	El Dorado HS (Placerville)	Santino	Rossi	Oak Ridge
+boys	165	249	Semifinal	0	F	8-0	Luke	McKeown	Vista del Lago	NATHAN	COLOMBO	Las Plumas
+boys	165	250	Cons. Round 3	1	F	5-4	Grayson	Gaspar	Inderkum	Phuc	Nguyen	Folsom
+boys	165	251	Cons. Round 3	1	T	19-3	Lucas	Valdez	El Camino (South San Francisco)	Lamar	Smith	Lincoln (Stockton)
+boys	165	252	Cons. Round 3	1	D	17-12	Tylor	Statzer	Waterford	Destin	Hesler	Bret Harte Union
+boys	165	253	Cons. Round 3	1	F	11-0	Mark	Morgan	El Dorado HS (Placerville)	Joseph	Wheatley	Reno
+boys	165	254	Cons. Round 3	1	M	9-0	Allan	Jackson	Liberty	Jediah	Gonzales	Lincoln (Stockton)
+boys	165	255	Cons. Round 3	1	F	4-0	Matthew	Owen	Reno	Cash	Day	Bret Harte Union
+boys	113	256	Semifinal	0	D	5-3	Arjun	Mediwala	Reno	Enzo	Ramirez	Liberty
+boys	113	257	Semifinal	0	F	7-0	Mustafa	Mohammadi	Highland (North Highlands)	Logan	Her	Lincoln (Stockton)
+boys	113	258	Cons. Round 3	1	D	8-4	Logan	Hoang	Vista del Lago	Clayton	Miller	Del Oro
+boys	113	259	Cons. Round 3	1	M	10-0	Bradley	Zamora	Oak Ridge	Brandon	Ho	Vista del Lago
+boys	126	260	Semifinal	0	T	15-0	Declan	Leonard	Del Oro	Brady	Silva	Folsom
+boys	126	261	Semifinal	0	D	3-2	Brandon	Feng	Oak Ridge	Wyatt	Valice	Del Oro
+boys	126	262	Cons. Round 3	1	T	18-0	Preston	Sieghried	Folsom	Giovanni	Del Monte	Liberty
+boys	126	263	Cons. Round 3	1	F	3-0	Darien	Respicio	Lincoln (Stockton)	COLSEN	CAMILLI	Las Plumas
+boys	150	264	Semifinal	0	T	15-0	Declan	Shea	Sutter	Cruz	Becerra	Vista del Lago
+boys	150	265	Semifinal	0	T	20-2	Luke	Broadhurst	Del Oro	RYKER	PAGENKOPP	Las Plumas
+boys	150	266	Cons. Round 3	1	F	13-0	Everett	Jones	El Dorado HS (Placerville)	Fulton	Scott	Bret Harte Union
+boys	150	267	Cons. Round 3	1	F	8-5	Noah	Pena	Waterford	Liam	Broughan	Del Oro
+boys	175	268	Semifinal	0	F	3-0	Chase	Young	Del Oro	Noah	Gleichenhaus	Oak Ridge
+boys	175	269	Semifinal	0	F	8-1	Dennis	Warden	El Dorado HS (Placerville)	Linkoln	Sanborn	Reno
+boys	175	270	Cons. Round 3	1	M	19-5	Guy	Leven	Vista del Lago	Kenneth	Vega	Waterford
+boys	175	271	Cons. Round 3	1	D	12-10	Gabriel	Alire	Lincoln (Stockton)	Tegan	Smith-Jones	Folsom
+boys	190	272	Semifinal	0	F	7-2	Kyle	Munoz	Lincoln (Stockton)	Max	Camacho	Waterford
+boys	190	273	Semifinal	0	D	7-0	Maximus	Duggins	Wheatland High School	Joshua	Soroka	Oak Ridge
+boys	190	274	Cons. Round 3	1	INJ	0-0	Nathaniel	Trujillo	Benicia	Harrison	Thurman	Inderkum
+boys	190	275	Cons. Round 3	1	T	17-0	Sam	Clement	Del Oro	Eli	Fogel	Liberty
+boys	215	276	Semifinal	0	F	3-0	Dominic	Vitale	El Dorado HS (Placerville)	Evan	Eggeman	Del Oro
+boys	215	277	Semifinal	0	F	4-3	Tobias	Siegler	Bret Harte Union	CAMERON	FRYER	Las Plumas
+boys	215	278	Cons. Round 3	1	F	4-0	ANDREW	JENKS	Reno	Daniel	Saifi	Folsom
+boys	215	279	Cons. Round 3	1	F	11-5	Mason	Munoz	Waterford	Anthony	Coggins	Wheatland High School
+boys	285	280	Semifinal	0	F	7-0	Logan	Houck	Liberty	Jase	Gervacio	Del Oro
+boys	285	281	Semifinal	0	D	2-1	Samuel	Weaver	Reno	Austin	Girardin	El Dorado HS (Placerville)
+boys	285	282	Cons. Round 3	1	F	6-0	Davian	Martinez Bejarano	El Camino (South San Francisco)	Knox	Barr	Wheatland High School
+boys	285	283	Cons. Round 3	1	F	7-0	Gavin	Holland	Liberty	Jakeb	Jennings	Oak Ridge
+boys	106	284	Cons. Semi	1	T	15-0	Austin	Miller	Del Oro	Colton	Chan	Vista del Lago
+boys	106	285	Cons. Semi	1	F	9-0	Callahan	Lee	Del Oro	James	Valdez	Inderkum
+boys	120	286	Cons. Round 4	1	D	7-3	MAVERICK	SHAMBLIN	Las Plumas	Ricky	Maki	Del Oro
+boys	120	287	Cons. Round 4	1	M	13-3	Murtaza	Mohammadi	Highland (North Highlands)	Salim	Shami	Oak Ridge
+boys	120	288	Cons. Round 4	1	F	9-0	Wesley	Case	El Dorado HS (Placerville)	Zachary	Lorrian	Reno
+boys	120	289	Cons. Round 4	1	D	8-6	Jacob	Lanchinebre	Vista del Lago	Heston	Burrow	Wheatland High School
+boys	132	290	Cons. Round 4	1	F	13-0	Braxton	Unson	Benicia	Miguel	Cabrera	Waterford
+boys	132	291	Cons. Round 4	1	M	10-0	Jack	Carpenter	Oak Ridge	Suhrab	Quraishi	Folsom
+boys	132	292	Cons. Round 4	1	T	17-1	baylon	Austin	Del Oro	William	Allen	Lincoln (Stockton)
+boys	132	293	Cons. Round 4	1	D	7-4	Jace	Ramirez	Sutter	Eli	Mora	El Dorado HS (Placerville)
+boys	138	294	Cons. Round 4	1	T	15-0	Jalen	Leal	Inderkum	Zach	Clark	Del Oro
+boys	138	295	Cons. Round 4	1	T	19-1	Lucas	Van Velzer	Oak Ridge	Phoenix	Leyva	Lincoln (Stockton)
+boys	138	296	Cons. Round 4	1	M	12-0	Felipe	Avalos	Reno	Aiden	Marunde	Vista del Lago
+boys	138	297	Cons. Round 4	1	T	17-2	Cole	Millan	Liberty	Nolan	Skrzyniarz	Vista del Lago
+boys	144	298	Cons. Round 4	1	T	22-4	Troy	Canares	Lincoln (Stockton)	Carter	Camilosa	Liberty
+boys	144	299	Cons. Round 4	1	F	13-0	Mateo	Medina	Del Oro	Logan	Ohlmeyer	Oak Ridge
+boys	144	300	Cons. Round 4	1	T	15-0	James	Lord	Liberty	Cole	Hauser	Reno
+boys	144	301	Cons. Round 4	1	F	2-5	Hayden	Foster	Sutter	Phoenix	Hogan	Del Oro
+boys	157	302	Cons. Round 4	1	F	8-0	Gage	Clark	Highland (North Highlands)	James	Newton-Busalacchi	El Camino (South San Francisco)
+boys	157	303	Cons. Round 4	1	M	16-7	Bryce	Birkett	Oak Ridge	Bridger	Stephens	Bret Harte Union
+boys	157	304	Cons. Round 4	1	F	3-0	Ryan	Lew	Lincoln (Stockton)	Phineas	Andrus	Reno
+boys	157	305	Cons. Round 4	1	F	7-0	Rocky	Chestnut	Benicia	Quinton	Zanotto	Liberty
+boys	165	306	Cons. Round 4	1	F	7-0	Grayson	Gaspar	Inderkum	NATHAN	COLOMBO	Las Plumas
+boys	165	307	Cons. Round 4	1	D	1-0	Lucas	Valdez	El Camino (South San Francisco)	Santino	Rossi	Oak Ridge
+boys	165	308	Cons. Round 4	1	F	14-1	Mark	Morgan	El Dorado HS (Placerville)	Tylor	Statzer	Waterford
+boys	165	309	Cons. Round 4	1	F	3-0	Matthew	Owen	Reno	Allan	Jackson	Liberty
+boys	113	310	Cons. Semi	1	F	10-0	Enzo	Ramirez	Liberty	Logan	Hoang	Vista del Lago
+boys	113	311	Cons. Semi	1	M	9-1	Logan	Her	Lincoln (Stockton)	Bradley	Zamora	Oak Ridge
+boys	126	312	Cons. Semi	1	FF	0-0	Brady	Silva	Folsom	Preston	Sieghried	Folsom
+boys	126	313	Cons. Semi	1	D	5-0	Darien	Respicio	Lincoln (Stockton)	Wyatt	Valice	Del Oro
+boys	150	314	Cons. Semi	1	T	17-0	Everett	Jones	El Dorado HS (Placerville)	Cruz	Becerra	Vista del Lago
+boys	150	315	Cons. Semi	1	M	15-2	Noah	Pena	Waterford	RYKER	PAGENKOPP	Las Plumas
+boys	175	316	Cons. Semi	1	F	5-0	Noah	Gleichenhaus	Oak Ridge	Guy	Leven	Vista del Lago
+boys	175	317	Cons. Semi	1	F	3-0	Gabriel	Alire	Lincoln (Stockton)	Linkoln	Sanborn	Reno
+boys	190	318	Cons. Semi	1	F	11-5	Max	Camacho	Waterford	Nathaniel	Trujillo	Benicia
+boys	190	319	Cons. Semi	1	D	7-0	Sam	Clement	Del Oro	Joshua	Soroka	Oak Ridge
+boys	215	320	Cons. Semi	1	D	9-6	ANDREW	JENKS	Reno	Evan	Eggeman	Del Oro
+boys	215	321	Cons. Semi	1	F	15-4	Mason	Munoz	Waterford	CAMERON	FRYER	Las Plumas
+boys	285	322	Cons. Semi	1	F	4-1	Jase	Gervacio	Del Oro	Davian	Martinez Bejarano	El Camino (South San Francisco)
+boys	285	323	Cons. Semi	1	F	5-4	Austin	Girardin	El Dorado HS (Placerville)	Gavin	Holland	Liberty
+boys	106	324	1st Place Match	0	F	6-0	Lennox	Cruzat	Folsom	Angelo	Cruz	Folsom
+boys	106	325	3rd Place Match	1	F	3-0	Austin	Miller	Del Oro	Callahan	Lee	Del Oro
+boys	106	326	5th Place Match	1	D	8-4	Colton	Chan	Vista del Lago	James	Valdez	Inderkum
+boys	120	327	1st Place Match	0	F	3-0	Jordan	Yi-Berg	Folsom	Jayson	Sanchez	Liberty
+boys	120	328	3rd Place Match	1	D	4-2	Murtaza	Mohammadi	Highland (North Highlands)	MAVERICK	SHAMBLIN	Las Plumas
+boys	120	329	5th Place Match	1	M	13-1	Ricky	Maki	Del Oro	Salim	Shami	Oak Ridge
+boys	120	330	Consolation 1st	1	F	10-1	Wesley	Case	El Dorado HS (Placerville)	Jacob	Lanchinebre	Vista del Lago
+boys	132	331	1st Place Match	0	M	12-1	Tyson	Jones	Folsom	Eli	Berry	Del Oro
+boys	132	332	3rd Place Match	1	T	24-7	Jack	Carpenter	Oak Ridge	Braxton	Unson	Benicia
+boys	132	333	5th Place Match	1	T	18-0	Suhrab	Quraishi	Folsom	Miguel	Cabrera	Waterford
+boys	132	334	Consolation 1st	1	T	16-1	baylon	Austin	Del Oro	Jace	Ramirez	Sutter
+boys	138	335	1st Place Match	0	T	16-0	Nate	Mitchell	Del Oro	Benson	Tanner	Del Oro
+boys	138	336	3rd Place Match	1	F	11-0	Lucas	Van Velzer	Oak Ridge	Jalen	Leal	Inderkum
+boys	138	337	5th Place Match	1	FF	0-0	Zach	Clark	Del Oro	Phoenix	Leyva	Lincoln (Stockton)
+boys	138	338	Consolation 1st	1	T	17-0	Cole	Millan	Liberty	Felipe	Avalos	Reno
+boys	144	339	1st Place Match	0	F	5-0	CARLOS	TELLY	Las Plumas	Xavier	Lopez	Inderkum
+boys	144	340	3rd Place Match	1	T	21-0	Troy	Canares	Lincoln (Stockton)	Mateo	Medina	Del Oro
+boys	144	341	5th Place Match	1	D	11-6	Logan	Ohlmeyer	Oak Ridge	Carter	Camilosa	Liberty
+boys	144	342	Consolation 1st	1	F	7-0	James	Lord	Liberty	Hayden	Foster	Sutter
+boys	157	343	1st Place Match	0	F	3-0	Orion	Hill	Folsom	Cooper	Sheesley	Del Oro
+boys	157	344	3rd Place Match	1	F	8-10	Gage	Clark	Highland (North Highlands)	Bryce	Birkett	Oak Ridge
+boys	157	345	5th Place Match	1	F	6-0	Bridger	Stephens	Bret Harte Union	James	Newton-Busalacchi	El Camino (South San Francisco)
+boys	157	346	Consolation 1st	1	F	6-0	Ryan	Lew	Lincoln (Stockton)	Rocky	Chestnut	Benicia
+boys	165	347	1st Place Match	0	D	10-3	Luke	McKeown	Vista del Lago	Isaak	Villasenor	El Dorado HS (Placerville)
+boys	165	348	3rd Place Match	1	D	11-4	Grayson	Gaspar	Inderkum	Lucas	Valdez	El Camino (South San Francisco)
+boys	165	349	5th Place Match	1	F	2-0	Santino	Rossi	Oak Ridge	NATHAN	COLOMBO	Las Plumas
+boys	165	350	Consolation 1st	1	F	2-7	Mark	Morgan	El Dorado HS (Placerville)	Matthew	Owen	Reno
+boys	113	351	1st Place Match	0	D	9-5	Arjun	Mediwala	Reno	Mustafa	Mohammadi	Highland (North Highlands)
+boys	113	352	3rd Place Match	1	M	10-1	Enzo	Ramirez	Liberty	Logan	Her	Lincoln (Stockton)
+boys	113	353	5th Place Match	1	F	16-1	Logan	Hoang	Vista del Lago	Bradley	Zamora	Oak Ridge
+boys	126	354	1st Place Match	0	F	3-0	Declan	Leonard	Del Oro	Brandon	Feng	Oak Ridge
+boys	126	355	3rd Place Match	1	M	12-0	Darien	Respicio	Lincoln (Stockton)	Brady	Silva	Folsom
+boys	126	356	5th Place Match	1	F	2-5	Wyatt	Valice	Del Oro	Preston	Sieghried	Folsom
+boys	150	357	1st Place Match	0	T	15-0	Declan	Shea	Sutter	Luke	Broadhurst	Del Oro
+boys	150	358	3rd Place Match	1	T	15-0	Everett	Jones	El Dorado HS (Placerville)	Noah	Pena	Waterford
+boys	150	359	5th Place Match	1	D	15-12	RYKER	PAGENKOPP	Las Plumas	Cruz	Becerra	Vista del Lago
+boys	175	360	1st Place Match	0	T	16-1	Chase	Young	Del Oro	Dennis	Warden	El Dorado HS (Placerville)
+boys	175	361	3rd Place Match	1	F	7-0	Noah	Gleichenhaus	Oak Ridge	Gabriel	Alire	Lincoln (Stockton)
+boys	175	362	5th Place Match	1	F	6-1	Guy	Leven	Vista del Lago	Linkoln	Sanborn	Reno
+boys	190	363	1st Place Match	0	D	3-2	Kyle	Munoz	Lincoln (Stockton)	Maximus	Duggins	Wheatland High School
+boys	190	364	3rd Place Match	1	F	6-0	Sam	Clement	Del Oro	Max	Camacho	Waterford
+boys	190	365	5th Place Match	1	F	3-1	Joshua	Soroka	Oak Ridge	Nathaniel	Trujillo	Benicia
+boys	215	366	1st Place Match	0	F	3-0	Tobias	Siegler	Bret Harte Union	Dominic	Vitale	El Dorado HS (Placerville)
+boys	215	367	3rd Place Match	1	F	5-1	ANDREW	JENKS	Reno	Mason	Munoz	Waterford
+boys	215	368	5th Place Match	1	F	2-7	CAMERON	FRYER	Las Plumas	Evan	Eggeman	Del Oro
+boys	285	369	1st Place Match	0	F	0-0	Samuel	Weaver	Reno	Logan	Houck	Liberty
+boys	285	370	3rd Place Match	1	F	0-3	Austin	Girardin	El Dorado HS (Placerville)	Jase	Gervacio	Del Oro
+boys	285	371	5th Place Match	1	F	4-1	Davian	Martinez Bejarano	El Camino (South San Francisco)	Gavin	Holland	Liberty

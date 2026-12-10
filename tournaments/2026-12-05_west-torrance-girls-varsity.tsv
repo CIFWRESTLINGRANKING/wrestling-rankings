@@ -1,0 +1,118 @@
+# event: West Torrance Girls Varsity Invite
+# date: 2026-12-05
+# source: flowrestling event-hub 16449806, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+# note: divisions excluded (not varsity): JV Boys.
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	120	1	Champ. Round 1	0	M	22-8	Juliana	Montoto	La Canada	Betsy	Bolous	Laguna Hills
+girls	100	25	Quarterfinal	0	F	3-0	Layla	Rose Rebullar	Gahr	Jana	Al Achkar	Torrance
+girls	100	26	Quarterfinal	0	M	20-7	Arianna	Acosta Bautista	North Torrance	Brooke	Geselbracht	La Canada
+girls	100	27	Quarterfinal	0	F	13-0	Taylor	Linse	La Sierra	Lanai	Garcia	Gahr
+girls	105	28	Quarterfinal	0	F	5-11	Valerie	Nunez	North Torrance	Arra	Cho	La Canada
+girls	110	29	Quarterfinal	0	F	3-0	Ynez	Bice	La Canada	Natalia	Pena	Redondo Union
+girls	110	30	Quarterfinal	0	F	8-2	Sabrina	Koki	Redondo Union	Isabel	Avalos	Lawndale
+girls	115	31	Quarterfinal	0	F	7-0	Jessica	Strassburg	La Canada	Dannet	Perez Alavez	Lawndale
+girls	115	32	Quarterfinal	0	F	8-2	Yasiri	Samaraweera	North Torrance	Isabella	Morales	Laguna Hills
+girls	115	33	Quarterfinal	0	F	10-0	Lily	Garcia	Torrance	Anyelli	Velasquez	Laguna Hills
+girls	115	34	Quarterfinal	0	F	5-4	Audrianna	Foor	La Canada	Natalia	Calamateos	Gahr
+girls	120	35	Quarterfinal	0	F	6-1	Hannah	Lydle	Laguna Hills	Addison	Aoki	North Torrance
+girls	120	36	Quarterfinal	0	F	3-0	Alexandria	Skelton	La Canada	Allison	Garcia	West Torrance
+girls	120	37	Quarterfinal	0	F	3-0	Juliana	Montoto	La Canada	Stella	Paniagua	Torrance
+girls	120	38	Quarterfinal	0	F	3-0	Laurrel	Ann Rebullar	Gahr	Adriana	Lopez	Laguna Hills
+girls	125	39	Quarterfinal	0	T	19-2	Audrey	Sandoval	West Torrance	Isabelle	Gomez	Torrance
+girls	125	40	Quarterfinal	0	INJ	3-4	Hailyn	Rangel	Lawndale	Dalilah	Villasenor	Torrance
+girls	130	41	Quarterfinal	0	F	11-5	Maya	Whitesides	La Canada	April	Mayhew	Redondo Union
+girls	135	42	Quarterfinal	0	F	14-6	Aliah	Contreras	Gahr	Nayela	Ruiz	Laguna Hills
+girls	140	43	Quarterfinal	0	F	6-2	Katherine	Marquez	Lawndale	Lola	Kaufman	Redondo Union
+girls	140	44	Quarterfinal	0	F	3-0	Zahira	Martinez	Lawndale	Leah	Bermudez	Gahr
+girls	145	45	Quarterfinal	0	F	4-0	Mia	Clark	Santa Rosa Academy	Lulu	Jing Chin	North Torrance
+girls	145	46	Quarterfinal	0	F	7-6	Layla	Nye	Redondo Union	Daniela	Arellano	Laguna Hills
+girls	155	47	Quarterfinal	0	F	13-1	Keegan	Dillon	La Canada	Nancy	Thoma	Gahr
+girls	155	48	Quarterfinal	0	F	3-0	Ashley	Garcia	Laguna Hills	Alanna	Kemp	Redondo Union
+girls	155	49	Quarterfinal	0	F	3-1	Josseline	Chavez	Lawndale	Maya	Flores	Gahr
+girls	170	50	Round 1	0	F	3-0	Corinne	Gutierrez	Lawndale	Akemmy	Cordova	Lawndale
+girls	190	51	Round 1	0	F	3-0	Jazmin	Taylor	Gahr	Hannah	Ildefonso	La Canada
+girls	190	52	Round 1	0	F	3-1	Elora	Gourley	North Torrance	Samantha	Villareal	Torrance
+girls	235	53	Quarterfinal	0	F	3-0	Layla	Hosley	Redondo Union	Justice	Jones	Lawndale
+girls	120	107	Cons. Round 2	1	F	6-0	Betsy	Bolous	Laguna Hills	Allison	Garcia	West Torrance
+girls	100	128	Semifinal	0	F	10-1	Layla	Rose Rebullar	Gahr	Arianna	Acosta Bautista	North Torrance
+girls	100	129	Cons. Round 1	1	D	7-2	Jana	Al Achkar	Torrance	Brooke	Geselbracht	La Canada
+girls	100	130	Semifinal	0	F	3-2	Lana	Alsharif	West Torrance	Taylor	Linse	La Sierra
+girls	105	131	Semifinal	0	F	5-2	Nevaeh	Lansang	Gahr	Orianna	Acevedo	La Sierra
+girls	105	132	Semifinal	0	F	2-3	Isabel	Bain	Torrance	Valerie	Nunez	North Torrance
+girls	110	133	Semifinal	0	F	3-0	Ynez	Bice	La Canada	Shandra	Dyer	Torrance
+girls	110	134	Semifinal	0	F	3-0	Kendra	Galvez	Torrance	Sabrina	Koki	Redondo Union
+girls	115	135	Semifinal	0	F	3-0	Jessica	Strassburg	La Canada	Yasiri	Samaraweera	North Torrance
+girls	115	136	Cons. Round 1	1	F	9-0	Isabella	Morales	Laguna Hills	Dannet	Perez Alavez	Lawndale
+girls	115	137	Semifinal	0	F	3-0	Lily	Garcia	Torrance	Audrianna	Foor	La Canada
+girls	115	138	Cons. Round 1	1	F	8-0	Natalia	Calamateos	Gahr	Anyelli	Velasquez	Laguna Hills
+girls	120	139	Semifinal	0	T	17-0	Hannah	Lydle	Laguna Hills	Alexandria	Skelton	La Canada
+girls	120	140	Semifinal	0	MF	14-5	Laurrel	Ann Rebullar	Gahr	Juliana	Montoto	La Canada
+girls	120	141	Cons. Round 3	1	F	3-0	Adriana	Lopez	Laguna Hills	Stella	Paniagua	Torrance
+girls	120	142	Cons. Round 3	1	F	4-6	Addison	Aoki	North Torrance	Betsy	Bolous	Laguna Hills
+girls	125	143	Semifinal	0	F	8-3	Audrey	Sandoval	West Torrance	Melody	Ojeda	Redondo Union
+girls	125	144	Semifinal	0	F	7-0	Giuliana	Cordeiro	Santa Rosa Academy	Hailyn	Rangel	Lawndale
+girls	130	145	Semifinal	0	F	5-5	Faith	Pangan	Gahr	Maya	Whitesides	La Canada
+girls	130	146	Semifinal	0	F	3-0	Genesis	Hernandez	Lawndale	Jocelyn	Kim	La Canada
+girls	135	147	Semifinal	0	F	3-0	Aliah	Contreras	Gahr	Julia	Lee	La Canada
+girls	135	148	Semifinal	0	F	4-1	Paola	Saldana	La Sierra	Nya	Linares	Gahr
+girls	140	149	Semifinal	0	F	12-2	Isabella	Jamison	Gahr	Katherine	Marquez	Lawndale
+girls	140	150	Semifinal	0	F	1-6	Zahira	Martinez	Lawndale	Alexa	Raya	Laguna Hills
+girls	145	151	Semifinal	0	F	3-0	Mia	Clark	Santa Rosa Academy	Pamu	Sherpa	Redondo Union
+girls	145	152	Semifinal	0	F	3-0	Stelliani	Loukatos	West Torrance	Layla	Nye	Redondo Union
+girls	155	153	Semifinal	0	F	10-1	Keegan	Dillon	La Canada	Ashley	Garcia	Laguna Hills
+girls	155	154	Cons. Round 1	1	F	12-0	Nancy	Thoma	Gahr	Alanna	Kemp	Redondo Union
+girls	155	155	Semifinal	0	F	3-0	Josseline	Chavez	Lawndale	Raelynn	Vidaca	North Torrance
+girls	170	156	Round 2	0	F	3-0	Violet	Szuder	La Canada	Akemmy	Cordova	Lawndale
+girls	190	157	Round 2	0	F	3-0	Jazmin	Taylor	Gahr	Samantha	Villareal	Torrance
+girls	190	158	Round 2	0	F	2-3	Elora	Gourley	North Torrance	Hannah	Ildefonso	La Canada
+girls	235	159	Semifinal	0	F	3-0	Rosa	Perez	Laguna Hills	Layla	Hosley	Redondo Union
+girls	235	160	Semifinal	0	F	3-0	Olivia	Folsom	West Torrance	Allison	China	Gahr
+girls	100	212	Cons. Semi	1	T	17-0	Taylor	Linse	La Sierra	Jana	Al Achkar	Torrance
+girls	100	213	Cons. Semi	1	M	13-2	Arianna	Acosta Bautista	North Torrance	Lanai	Garcia	Gahr
+girls	105	214	Cons. Semi	1	M	24-14	Orianna	Acevedo	La Sierra	Arra	Cho	La Canada
+girls	110	215	Cons. Semi	1	F	6-6	Sabrina	Koki	Redondo Union	Natalia	Pena	Redondo Union
+girls	110	216	Cons. Semi	1	F	6-1	Isabel	Avalos	Lawndale	Shandra	Dyer	Torrance
+girls	115	217	Cons. Semi	1	F	6-0	Audrianna	Foor	La Canada	Isabella	Morales	Laguna Hills
+girls	115	218	Cons. Semi	1	F	3-1	Yasiri	Samaraweera	North Torrance	Natalia	Calamateos	Gahr
+girls	120	219	Cons. Semi	1	F	5-0	Adriana	Lopez	Laguna Hills	Alexandria	Skelton	La Canada
+girls	120	220	Cons. Semi	1	FF	0-0	Addison	Aoki	North Torrance	Juliana	Montoto	La Canada
+girls	125	221	Cons. Semi	1	T	17-2	Isabelle	Gomez	Torrance	Hailyn	Rangel	Lawndale
+girls	125	222	Cons. Semi	1	MF	0-0	Melody	Ojeda	Redondo Union	Dalilah	Villasenor	Torrance
+girls	130	223	Cons. Semi	1	INJ	0-0	Jocelyn	Kim	La Canada	April	Mayhew	Redondo Union
+girls	135	224	Cons. Semi	1	F	3-0	Nayela	Ruiz	Laguna Hills	Nya	Linares	Gahr
+girls	140	225	Cons. Semi	1	F	2-3	Alexa	Raya	Laguna Hills	Lola	Kaufman	Redondo Union
+girls	140	226	Cons. Semi	1	F	0-0	Katherine	Marquez	Lawndale	Leah	Bermudez	Gahr
+girls	145	227	Cons. Semi	1	F	8-7	Lulu	Jing Chin	North Torrance	Layla	Nye	Redondo Union
+girls	145	228	Cons. Semi	1	F	8-0	Daniela	Arellano	Laguna Hills	Pamu	Sherpa	Redondo Union
+girls	155	229	Cons. Semi	1	F	7-0	Nancy	Thoma	Gahr	Raelynn	Vidaca	North Torrance
+girls	155	230	Cons. Semi	1	F	3-0	Maya	Flores	Gahr	Ashley	Garcia	Laguna Hills
+girls	170	231	Round 3	0	F	3-0	Violet	Szuder	La Canada	Corinne	Gutierrez	Lawndale
+girls	190	232	Round 3	0	F	13-0	Jazmin	Taylor	Gahr	Elora	Gourley	North Torrance
+girls	190	233	Round 3	0	FF	0-0	Samantha	Villareal	Torrance	Hannah	Ildefonso	La Canada
+girls	235	234	Cons. Semi	1	FF	0-0	Justice	Jones	Lawndale	Allison	China	Gahr
+girls	100	262	1st Place Match	0	T	17-0	Layla	Rose Rebullar	Gahr	Lana	Alsharif	West Torrance
+girls	100	263	3rd Place Match	1	D	6-1	Arianna	Acosta Bautista	North Torrance	Taylor	Linse	La Sierra
+girls	105	264	1st Place Match	0	F	12-3	Nevaeh	Lansang	Gahr	Isabel	Bain	Torrance
+girls	105	265	3rd Place Match	1	T	22-7	Valerie	Nunez	North Torrance	Orianna	Acevedo	La Sierra
+girls	110	266	1st Place Match	0	F	12-8	Kendra	Galvez	Torrance	Ynez	Bice	La Canada
+girls	110	267	3rd Place Match	1	F	5-0	Sabrina	Koki	Redondo Union	Isabel	Avalos	Lawndale
+girls	115	268	1st Place Match	0	F	3-0	Jessica	Strassburg	La Canada	Lily	Garcia	Torrance
+girls	115	269	3rd Place Match	1	F	3-0	Audrianna	Foor	La Canada	Yasiri	Samaraweera	North Torrance
+girls	120	270	1st Place Match	0	F	12-1	Hannah	Lydle	Laguna Hills	Laurrel	Ann Rebullar	Gahr
+girls	120	271	3rd Place Match	1	F	3-7	Addison	Aoki	North Torrance	Adriana	Lopez	Laguna Hills
+girls	125	272	1st Place Match	0	F	7-1	Audrey	Sandoval	West Torrance	Giuliana	Cordeiro	Santa Rosa Academy
+girls	125	273	3rd Place Match	1	F	3-0	Isabelle	Gomez	Torrance	Melody	Ojeda	Redondo Union
+girls	130	274	1st Place Match	0	F	8-2	Genesis	Hernandez	Lawndale	Faith	Pangan	Gahr
+girls	130	275	3rd Place Match	1	T	18-3	Maya	Whitesides	La Canada	Jocelyn	Kim	La Canada
+girls	135	276	1st Place Match	0	F	9-4	Aliah	Contreras	Gahr	Paola	Saldana	La Sierra
+girls	135	277	3rd Place Match	1	F	3-1	Julia	Lee	La Canada	Nayela	Ruiz	Laguna Hills
+girls	140	278	1st Place Match	0	F	12-5	Isabella	Jamison	Gahr	Zahira	Martinez	Lawndale
+girls	140	279	3rd Place Match	1	F	3-0	Katherine	Marquez	Lawndale	Alexa	Raya	Laguna Hills
+girls	145	280	1st Place Match	0	M	10-2	Mia	Clark	Santa Rosa Academy	Stelliani	Loukatos	West Torrance
+girls	145	281	3rd Place Match	1	F	12-3	Lulu	Jing Chin	North Torrance	Daniela	Arellano	Laguna Hills
+girls	155	282	1st Place Match	0	F	4-3	Keegan	Dillon	La Canada	Josseline	Chavez	Lawndale
+girls	155	283	3rd Place Match	1	F	7-7	Nancy	Thoma	Gahr	Maya	Flores	Gahr
+girls	235	284	1st Place Match	0	F	3-0	Rosa	Perez	Laguna Hills	Olivia	Folsom	West Torrance
+girls	235	285	3rd Place Match	1	F	3-1	Layla	Hosley	Redondo Union	Justice	Jones	Lawndale
