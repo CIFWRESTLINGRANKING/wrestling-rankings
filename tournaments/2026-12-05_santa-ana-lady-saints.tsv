@@ -1,0 +1,388 @@
+# event: Santa Ana Lady Saints Varsity Tournament
+# date: 2026-12-05
+# source: flowrestling event-hub 16449527, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	F	3-0	Chheaning	Hok	Artesia	Briana	Madrueno	Canoga Park
+girls	100	2	Champ. Round 1	0	D	11-8	Lilah	Steinberg	Aliso Niguel	Myah	Coble	Santa Ana
+girls	100	3	Champ. Round 1	0	M	21-11	Rosaline	Hernandez Corrales	Palm Desert	Selma	Biam	Steele Canyon
+girls	100	4	Champ. Round 1	0	F	4-3	Jelisa	Chan	Ayala	Delilah	Sanchez	Canoga Park
+girls	105	5	Champ. Round 1	0	F	6-1	Angelica	Serratos	Santa Ana	Lilah	Vasquez	Highland (Palmdale)
+girls	105	6	Champ. Round 1	0	F	3-0	Naomi	Razo	Victor Valley	Aliyah	Carpio	Katella
+girls	105	7	Champ. Round 1	0	F	3-0	Kiara	Fernandez	Santa Fe	Jazmin	Hernandez	Tustin
+girls	105	8	Champ. Round 1	0	F	10-0	Hayley	Pascua	Aliso Niguel	Roxanne	Carrillo	La Mirada
+girls	105	9	Champ. Round 1	0	F	3-0	Avery	Lin	Mission Viejo	Kennedy	Hall	Steele Canyon
+girls	105	10	Champ. Round 1	0	F	3-0	Sophia	Zubia	Ayala	Giulia	Greco	Northwood
+girls	105	11	Champ. Round 1	0	F	3-0	Valeria	Miranda	Canoga Park	Sidney	Tran	North Torrance
+girls	110	12	Champ. Round 1	0	F	3-0	Juana	Rodriguez	Katella	Emily	Prince	Irvine
+girls	110	13	Champ. Round 1	0	F	5-2	Jocelyn	Laman	North Torrance	Princess	Bogoy	Palm Desert
+girls	110	14	Champ. Round 1	0	F	3-0	Kaiya	Rodriguez	Santa Fe	Leila	Delmundo	Capistrano Valley H S
+girls	110	15	Champ. Round 1	0	F	3-0	Destiny	Sifuentes	Palm Desert	Hazel	Leyva	Santa Ana
+girls	110	16	Champ. Round 1	0	F	3-2	Kayden	Malchow	Huntington Beach	Chelsee	Guttierez	Segerstrom
+girls	115	17	Champ. Round 1	0	M	10-0	Melany	Ahumada	Palm Desert	Isabelle	Sadowski	El Toro
+girls	115	18	Champ. Round 1	0	M	18-9	Yuridia	Torralba	Rio Mesa	Marina	Erickson	Marina
+girls	115	19	Champ. Round 1	0	F	6-1	Billi	Readinger	Mission Vista	Jade	Cornejo	Katella
+girls	115	20	Champ. Round 1	0	F	9-2	Mia	Alejo	Clairemont	Yeva	Tam	Irvine
+girls	115	21	Champ. Round 1	0	F	12-3	Bella	Mora	Huntington Beach	Elizabeth	Park	Northwood
+girls	115	22	Champ. Round 1	0	F	9-2	Victoria	Romero	Santa Fe	Kate	Cardenas	Costa Mesa
+girls	115	23	Champ. Round 1	0	F	3-0	Sarah	Hoble	La Mirada	Sofia	Chavez Garcia	Highland (Palmdale)
+girls	115	24	Champ. Round 1	0	F	12-3	Anabelle	Serratos	Santa Ana	Sadie	Tandy	Aliso Niguel
+girls	120	25	Champ. Round 1	0	INJ	12-0	Jayden	Ybarra	Victor Valley	Haylie	Porter	Steele Canyon
+girls	120	26	Champ. Round 1	0	F	3-0	Kilee	Velasco	North Torrance	Vilma	Torres	Santa Ana
+girls	125	27	Champ. Round 1	0	F	9-0	Alexia	Hernandez	Rio Mesa	Emma	Anderson	Palm Desert
+girls	125	28	Champ. Round 1	0	F	4-3	Haylo	Vizcarra	Marina	Anabel	Murillo	Katella
+girls	125	29	Champ. Round 1	0	M	16-2	Kenya	Vazquez	Panorama	Susana	Espinoza	Northwood
+girls	125	30	Champ. Round 1	0	F	3-0	Alice	Kim	Cypress	Jacqueline	Barajas	Steele Canyon
+girls	125	31	Champ. Round 1	0	F	9-2	Valeria	Bravo	Santiago (Garden Grove)	Fnu	Heena Nasreen	Irvine
+girls	125	32	Champ. Round 1	0	T	19-2	Leah	Munguia	Huntington Beach	Camila	Zaragoza	Segerstrom
+girls	125	33	Champ. Round 1	0	F	3-3	Anabelle	Sadowski	El Toro	Shenen	O`Neil	Marina
+girls	125	34	Champ. Round 1	0	F	7-0	Dylan	Yamada	Santa Ana	Melanie	Magana	Santa Fe
+girls	130	35	Champ. Round 1	0	T	15-0	Savannah	Miller	El Toro	Makayla	Munguia	Huntington Beach
+girls	130	36	Champ. Round 1	0	D	12-9	Abigail	Sanchez	Santa Fe	Sofia	Nunez	Segerstrom
+girls	130	37	Champ. Round 1	0	F	3-1	Isabella	Acho	Steele Canyon	Trinity	Rodriguez	Santiago (Garden Grove)
+girls	130	38	Champ. Round 1	0	F	3-0	Mia	Gonzalez	Victor Valley	Camilla	Cruz	Katella
+girls	130	39	Champ. Round 1	0	F	8-3	Sommer	Aossey	Aliso Niguel	Frida	Villagran	La Mirada
+girls	130	40	Champ. Round 1	0	F	9-2	Erin	Lee	Northwood	Makenzie	Mccowan	Cypress
+girls	130	41	Champ. Round 1	0	F	3-0	Yeva	Frolova	Palm Desert	Brenda	Trejo	Tustin
+girls	130	42	Champ. Round 1	0	T	20-4	Ainiya	Davis	Irvine	Mia	Munoz	Rio Mesa
+girls	135	43	Champ. Round 1	0	F	12-2	Marley	Nelson	Santa Ana	Onnie	Santana	Santiago (Garden Grove)
+girls	135	44	Champ. Round 1	0	F	3-0	Angelina	Dawson	La Mirada	Autumn	Lentz	Northwood
+girls	135	45	Champ. Round 1	0	F	2-3	Zoey	Myers	North Torrance	Jamila	Payne	Highland (Palmdale)
+girls	140	46	Champ. Round 1	0	F	3-0	Bella	Lyrse	Cypress	Aleksa	Fuentes	Panorama
+girls	140	47	Champ. Round 1	0	F	3-0	Valentina	Franco	Steele Canyon	Hazel	Gameros	Santa Fe
+girls	140	48	Champ. Round 1	0	F	3-0	Victoria	Zavala	Magnolia	Gabriela	Pereyra	Highland (Palmdale)
+girls	140	49	Champ. Round 1	0	F	8-1	Jazmin	Ramos	El Toro	Sofia	Townsley	Palisades Charter
+girls	140	50	Champ. Round 1	0	F	7-0	Yahira	Marmolejo	Santa Ana	Samarah	Vega	La Mirada
+girls	140	51	Champ. Round 1	0	F	0-3	Azlyn	Rivas	Mission Viejo	Azul	Ramirez	Katella
+girls	145	52	Champ. Round 1	0	F	8-4	Katherine	Ponce	Highland (Palmdale)	Juliana	`jj` Thiel	Steele Canyon
+girls	145	53	Champ. Round 1	0	M	13-0	Sandra	Hernandez	Santa Ana	Jazleen	Ramos	Victor Valley
+girls	145	54	Champ. Round 1	0	F	3-0	Emma	Bolch	Palisades Charter	Luisa	Valencia	Tustin
+girls	145	55	Champ. Round 1	0	F	2-3	Kami	Zavaleta	Aliso Niguel	Nahla	McKoy	Santa Fe
+girls	145	56	Champ. Round 1	0	F	0-0	Bobbi	Yoneda	Capistrano Valley H S	Mariela	Avina Rameriz	Rio Mesa
+girls	155	57	Champ. Round 1	0	F	3-0	Katherine	Perez-Patron	Ayala	Aliyah	Soto	Costa Mesa
+girls	155	58	Champ. Round 1	0	F	7-3	Ashley	Diaz	Santa Ana	Sofia	Buenrostro	Palisades Charter
+girls	155	59	Champ. Round 1	0	T	17-1	Nancy	Nguyen	Cypress	Roxanne	Serrato	Santa Fe
+girls	155	60	Champ. Round 1	0	F	4-3	Marian	Carlson	Tustin	Kayliana	Cruz	La Mirada
+girls	155	61	Champ. Round 1	0	F	3-0	Natalie	Vasquez	Victor Valley	Edith	Garcia	Rio Mesa
+girls	155	62	Champ. Round 1	0	F	6-0	Yasmeen	Aossey	Aliso Niguel	Jamie	Curiel	El Toro
+girls	170	63	Champ. Round 1	0	F	7-2	Kalya	Sales	Tustin	Jazmin	Lam	Magnolia
+girls	170	64	Champ. Round 1	0	F	6-1	Alyssa	Gaxiola	Steele Canyon	Emily	Gonzalez	Victor Valley
+girls	190	65	Champ. Round 1	0	F	3-0	Cassandra	Sotelo-Romero	Katella	Samantha	Chavez	Steele Canyon
+girls	100	66	Champ. Round 2	0	F	6-1	Eva	Salas	Santa Fe	Chheaning	Hok	Artesia
+girls	100	67	Champ. Round 2	0	F	5-3	Mia	Silva	Highland (Palmdale)	Nicole	Pacheco	Victor Valley
+girls	100	68	Champ. Round 2	0	F	3-0	Ivana	Rueda	North Torrance	Alondra	Moreno	Capistrano Valley H S
+girls	100	69	Champ. Round 2	0	F	3-0	Lilah	Steinberg	Aliso Niguel	Kaelynn	Hitt	Palm Desert
+girls	100	70	Champ. Round 2	0	F	3-0	Valeria	Rodriguez	Santiago (Garden Grove)	Kayla	Cheung	Northwood
+girls	100	71	Champ. Round 2	0	F	3-0	Allison	Hernandez	Santa Ana	Rosaline	Hernandez Corrales	Palm Desert
+girls	100	72	Champ. Round 2	0	M	14-3	Jelisa	Chan	Ayala	Ally	Baltazar	Katella
+girls	100	73	Champ. Round 2	0	F	13-1	Lydia	Guzman	Santa Ana	Hattie	Laubach	Palisades Charter
+girls	105	74	Quarterfinal	0	F	6-1	Angelica	Serratos	Santa Ana	Naomi	Razo	Victor Valley
+girls	105	75	Quarterfinal	0	D	6-5	Hayley	Pascua	Aliso Niguel	Kiara	Fernandez	Santa Fe
+girls	105	76	Quarterfinal	0	F	7-0	Sophia	Zubia	Ayala	Avery	Lin	Mission Viejo
+girls	105	77	Quarterfinal	0	F	14-0	Valeria	Miranda	Canoga Park	Ariel	Romero	Clairemont
+girls	105	78	Cons. Round 1	1	F	3-0	Lilah	Vasquez	Highland (Palmdale)	Aliyah	Carpio	Katella
+girls	105	79	Cons. Round 1	1	F	3-0	Roxanne	Carrillo	La Mirada	Jazmin	Hernandez	Tustin
+girls	105	80	Cons. Round 1	1	F	14-2	Kennedy	Hall	Steele Canyon	Giulia	Greco	Northwood
+girls	110	81	Champ. Round 2	0	F	13-2	Nohea	Booth	Marina	Alizee	Garcia Arrieta	Aliso Niguel
+girls	110	82	Champ. Round 2	0	F	3-0	Selene	Lapiad	Rio Mesa	Juana	Rodriguez	Katella
+girls	110	83	Champ. Round 2	0	F	3-0	Kiki	Chaisawasdi	El Toro	Giana	Townsley	Palisades Charter
+girls	110	84	Champ. Round 2	0	F	3-0	Jocelyn	Laman	North Torrance	Monica	Cifuentes	Steele Canyon
+girls	110	85	Champ. Round 2	0	F	3-0	Elayna	Leal	Highland (Palmdale)	Kaiya	Rodriguez	Santa Fe
+girls	110	86	Champ. Round 2	0	F	3-1	Destiny	Sifuentes	Palm Desert	Jenise	Chan	Ayala
+girls	110	87	Champ. Round 2	0	F	16-7	Gisel	Ordaz	Northwood	Marwa	Nuristani	Tustin
+girls	110	88	Champ. Round 2	0	F	3-0	Ellie	Myer	Victor Valley	Kayden	Malchow	Huntington Beach
+girls	115	89	Champ. Round 2	0	F	3-0	Melany	Ahumada	Palm Desert	Illya	Luna	La Mirada
+girls	115	90	Champ. Round 2	0	F	3-0	Jaylyn	Gonzales	Ayala	Yuridia	Torralba	Rio Mesa
+girls	115	91	Champ. Round 2	0	F	3-0	Billi	Readinger	Mission Vista	Isabel	Martinez	Victor Valley
+girls	115	92	Champ. Round 2	0	F	6-1	Mia	Alejo	Clairemont	Zada	Castro	Mission Viejo
+girls	115	93	Champ. Round 2	0	F	13-2	Bella	Mora	Huntington Beach	Ghina	Almshat	Steele Canyon
+girls	115	94	Champ. Round 2	0	F	6-1	Victoria	Romero	Santa Fe	Natalie	Hue	Capistrano Valley H S
+girls	115	95	Champ. Round 2	0	D	3-0	Esmeralda	Vega	North Torrance	Sarah	Hoble	La Mirada
+girls	115	96	Champ. Round 2	0	F	13-2	Anabelle	Serratos	Santa Ana	Yasmin	Morin	Tustin
+girls	120	97	Champ. Round 2	0	F	3-0	Jayden	Ybarra	Victor Valley	Aruay	Arstan	Capistrano Valley H S
+girls	120	98	Champ. Round 2	0	F	3-0	Jocelyn	Chacon	Mission Viejo	Rose	Patrick	Tustin
+girls	120	99	Champ. Round 2	0	F	10-10	Mikaela	Mobassery	Palisades Charter	Emma	Trevino	Aliso Niguel
+girls	120	100	Champ. Round 2	0	F	3-0	Isabella	Ochoa	Santa Fe	Destiny	Monteverde	North Torrance
+girls	120	101	Champ. Round 2	0	T	18-0	Ashley	Chiang	Irvine	Isabelle	Bazulto	Ayala
+girls	120	102	Champ. Round 2	0	F	3-0	Roxanna	Medina	Santiago (Garden Grove)	Maria	Gonzalez	Rio Mesa
+girls	120	103	Champ. Round 2	0	F	0-7	Gloria	Gallardo	Xavier College Preparatory	Aslin	Rodriguez	Katella
+girls	120	104	Champ. Round 2	0	F	3-0	Kilee	Velasco	North Torrance	Jacqueline	Villa	Capistrano Valley H S
+girls	125	105	Quarterfinal	0	F	3-0	Alexia	Hernandez	Rio Mesa	Haylo	Vizcarra	Marina
+girls	125	106	Quarterfinal	0	F	11-0	Alice	Kim	Cypress	Kenya	Vazquez	Panorama
+girls	125	107	Quarterfinal	0	F	6-1	Leah	Munguia	Huntington Beach	Valeria	Bravo	Santiago (Garden Grove)
+girls	125	108	Quarterfinal	0	F	3-0	Dylan	Yamada	Santa Ana	Anabelle	Sadowski	El Toro
+girls	125	109	Cons. Round 1	1	F	3-0	Emma	Anderson	Palm Desert	Anabel	Murillo	Katella
+girls	125	110	Cons. Round 1	1	F	3-0	Jacqueline	Barajas	Steele Canyon	Susana	Espinoza	Northwood
+girls	125	111	Cons. Round 1	1	F	3-0	Camila	Zaragoza	Segerstrom	Fnu	Heena Nasreen	Irvine
+girls	125	112	Cons. Round 1	1	F	3-0	Shenen	O`Neil	Marina	Melanie	Magana	Santa Fe
+girls	130	113	Quarterfinal	0	F	3-0	Savannah	Miller	El Toro	Abigail	Sanchez	Santa Fe
+girls	130	114	Quarterfinal	0	F	6-1	Mia	Gonzalez	Victor Valley	Isabella	Acho	Steele Canyon
+girls	130	115	Quarterfinal	0	F	10-8	Sommer	Aossey	Aliso Niguel	Erin	Lee	Northwood
+girls	130	116	Quarterfinal	0	D	7-3	Yeva	Frolova	Palm Desert	Ainiya	Davis	Irvine
+girls	130	117	Cons. Round 1	1	F	15-4	Makayla	Munguia	Huntington Beach	Sofia	Nunez	Segerstrom
+girls	130	118	Cons. Round 1	1	T	15-0	Trinity	Rodriguez	Santiago (Garden Grove)	Camilla	Cruz	Katella
+girls	130	119	Cons. Round 1	1	F	5-0	Frida	Villagran	La Mirada	Makenzie	Mccowan	Cypress
+girls	130	120	Cons. Round 1	1	F	3-0	Mia	Munoz	Rio Mesa	Brenda	Trejo	Tustin
+girls	135	121	Champ. Round 2	0	F	3-0	Marley	Nelson	Santa Ana	Andrea	Montejano Salas	Palm Desert
+girls	135	122	Champ. Round 2	0	F	3-0	Isabel	Garcia	Steele Canyon	Saige	Souza	Cypress
+girls	135	123	Champ. Round 2	0	F	3-0	Isabel	Noyola	El Toro	Angelina	Dawson	La Mirada
+girls	135	124	Champ. Round 2	0	F	9-2	Emma	Kanazawa-Wood	Irvine	Katie`	Sernas	Segerstrom
+girls	135	125	Champ. Round 2	0	F	3-0	Isabella	Garcia Sanchez	Santa Ana	Lauren	Espinosa	Palm Desert
+girls	135	126	Champ. Round 2	0	M	14-0	Zoey	Myers	North Torrance	Samantha	Godinez	Santa Fe
+girls	135	127	Champ. Round 2	0	F	10-2	Vienna	Meshkati	Aliso Niguel	Alondra	Guevara	Magnolia
+girls	135	128	Champ. Round 2	0	F	3-0	Ruby	Jasso	Panorama	Amber	Ko	Ayala
+girls	140	129	Quarterfinal	0	F	3-0	Bella	Lyrse	Cypress	Valentina	Franco	Steele Canyon
+girls	140	130	Quarterfinal	0	F	3-0	Victoria	Zavala	Magnolia	Danna	Marquez	Aliso Niguel
+girls	140	131	Quarterfinal	0	F	3-0	Yahira	Marmolejo	Santa Ana	Jazmin	Ramos	El Toro
+girls	140	132	Quarterfinal	0	F	0-3	Anika	Bittner	Rio Mesa	Azlyn	Rivas	Mission Viejo
+girls	140	133	Cons. Round 1	1	F	6-6	Aleksa	Fuentes	Panorama	Hazel	Gameros	Santa Fe
+girls	140	134	Cons. Round 1	1	F	6-0	Samarah	Vega	La Mirada	Sofia	Townsley	Palisades Charter
+girls	145	135	Quarterfinal	0	F	9-2	Frankie	Weaver	Huntington Beach	Katherine	Ponce	Highland (Palmdale)
+girls	145	136	Quarterfinal	0	F	12-0	Mia	Gil	Marina	Sandra	Hernandez	Santa Ana
+girls	145	137	Quarterfinal	0	F	3-0	Kami	Zavaleta	Aliso Niguel	Emma	Bolch	Palisades Charter
+girls	145	138	Quarterfinal	0	M	14-2	Bobbi	Yoneda	Capistrano Valley H S	Gisselle	Navarro	North Torrance
+girls	145	139	Cons. Round 1	1	F	3-0	Nahla	McKoy	Santa Fe	Luisa	Valencia	Tustin
+girls	155	140	Quarterfinal	0	F	6-1	Katherine	Perez-Patron	Ayala	Ashley	Diaz	Santa Ana
+girls	155	141	Quarterfinal	0	F	5-1	Nancy	Nguyen	Cypress	Cadence	`Cadie` Twamley	Steele Canyon
+girls	155	142	Quarterfinal	0	F	3-0	Marian	Carlson	Tustin	Natalie	Vasquez	Victor Valley
+girls	155	143	Quarterfinal	0	F	3-0	Yasmeen	Aossey	Aliso Niguel	Valeria	Lugo	Santa Ana
+girls	155	144	Cons. Round 1	1	F	3-1	Sofia	Buenrostro	Palisades Charter	Aliyah	Soto	Costa Mesa
+girls	155	145	Cons. Round 1	1	F	6-0	Kayliana	Cruz	La Mirada	Edith	Garcia	Rio Mesa
+girls	170	146	Quarterfinal	0	F	3-0	Hanna	Morales	Mission Viejo	Kalya	Sales	Tustin
+girls	170	147	Quarterfinal	0	F	3-0	Sarah	Torres	La Mirada	Merelyn	Flores	El Toro
+girls	170	148	Quarterfinal	0	F	3-0	Alyssa	Gaxiola	Steele Canyon	Amelia	Hernandez	Katella
+girls	170	149	Quarterfinal	0	F	7-1	Rosemary	Rezaislas	Capistrano Valley H S	Olivia	Hartley	Aliso Niguel
+girls	190	150	Quarterfinal	0	F	3-0	Madeline	Loza	Artesia	Izabella	Diaz	Santa Fe
+girls	190	151	Quarterfinal	0	F	3-0	Michelle	Rodriguez	Rio Mesa	Salome	Jimenez	Xavier College Preparatory
+girls	190	152	Quarterfinal	0	F	9-2	Lauralynn	Garcia	Costa Mesa	Cassandra	Sotelo-Romero	Katella
+girls	190	153	Quarterfinal	0	F	4-7	Desiree	Najarro	Victor Valley	Yajaira	Rodriguez	El Toro
+girls	100	154	Quarterfinal	0	F	3-0	Eva	Salas	Santa Fe	Mia	Silva	Highland (Palmdale)
+girls	100	155	Quarterfinal	0	F	15-2	Lilah	Steinberg	Aliso Niguel	Ivana	Rueda	North Torrance
+girls	100	156	Quarterfinal	0	F	9-3	Valeria	Rodriguez	Santiago (Garden Grove)	Allison	Hernandez	Santa Ana
+girls	100	157	Quarterfinal	0	F	3-0	Lydia	Guzman	Santa Ana	Jelisa	Chan	Ayala
+girls	100	158	Cons. Round 2	1	D	10-6	Briana	Madrueno	Canoga Park	Hattie	Laubach	Palisades Charter
+girls	100	159	Cons. Round 2	1	F	3-6	Myah	Coble	Santa Ana	Kayla	Cheung	Northwood
+girls	100	160	Cons. Round 2	1	F	4-3	Selma	Biam	Steele Canyon	Alondra	Moreno	Capistrano Valley H S
+girls	100	161	Cons. Round 2	1	F	9-3	Delilah	Sanchez	Canoga Park	Nicole	Pacheco	Victor Valley
+girls	105	162	Cons. Round 2	1	F	10-1	Ariel	Romero	Clairemont	Lilah	Vasquez	Highland (Palmdale)
+girls	105	163	Cons. Round 2	1	F	3-0	Avery	Lin	Mission Viejo	Roxanne	Carrillo	La Mirada
+girls	105	164	Cons. Round 2	1	F	3-0	Kiara	Fernandez	Santa Fe	Kennedy	Hall	Steele Canyon
+girls	105	165	Cons. Round 2	1	F	6-3	Naomi	Razo	Victor Valley	Sidney	Tran	North Torrance
+girls	110	166	Quarterfinal	0	F	5-0	Nohea	Booth	Marina	Selene	Lapiad	Rio Mesa
+girls	110	167	Quarterfinal	0	F	3-0	Jocelyn	Laman	North Torrance	Kiki	Chaisawasdi	El Toro
+girls	110	168	Quarterfinal	0	F	4-6	Elayna	Leal	Highland (Palmdale)	Destiny	Sifuentes	Palm Desert
+girls	110	169	Quarterfinal	0	F	7-0	Ellie	Myer	Victor Valley	Gisel	Ordaz	Northwood
+girls	110	170	Cons. Round 2	1	F	9-2	Emily	Prince	Irvine	Marwa	Nuristani	Tustin
+girls	110	171	Cons. Round 2	1	F	6-1	Princess	Bogoy	Palm Desert	Kaiya	Rodriguez	Santa Fe
+girls	110	172	Cons. Round 2	1	F	7-1	Monica	Cifuentes	Steele Canyon	Leila	Delmundo	Capistrano Valley H S
+girls	110	173	Cons. Round 2	1	F	3-0	Hazel	Leyva	Santa Ana	Giana	Townsley	Palisades Charter
+girls	110	174	Cons. Round 2	1	F	3-0	Alizee	Garcia Arrieta	Aliso Niguel	Chelsee	Guttierez	Segerstrom
+girls	115	175	Quarterfinal	0	F	3-0	Melany	Ahumada	Palm Desert	Jaylyn	Gonzales	Ayala
+girls	115	176	Quarterfinal	0	D	5-2	Mia	Alejo	Clairemont	Billi	Readinger	Mission Vista
+girls	115	177	Quarterfinal	0	F	0-3	Bella	Mora	Huntington Beach	Victoria	Romero	Santa Fe
+girls	115	178	Quarterfinal	0	F	3-0	Anabelle	Serratos	Santa Ana	Esmeralda	Vega	North Torrance
+girls	115	179	Cons. Round 2	1	F	7-0	Isabelle	Sadowski	El Toro	Yasmin	Morin	Tustin
+girls	115	180	Cons. Round 2	1	F	3-0	Sarah	Hoble	La Mirada	Marina	Erickson	Marina
+girls	115	181	Cons. Round 2	1	F	3-3	Natalie	Hue	Capistrano Valley H S	Jade	Cornejo	Katella
+girls	115	182	Cons. Round 2	1	F	13-1	Ghina	Almshat	Steele Canyon	Yeva	Tam	Irvine
+girls	115	183	Cons. Round 2	1	F	6-0	Zada	Castro	Mission Viejo	Elizabeth	Park	Northwood
+girls	115	184	Cons. Round 2	1	F	2-3	Isabel	Martinez	Victor Valley	Kate	Cardenas	Costa Mesa
+girls	115	185	Cons. Round 2	1	F	10-0	Sofia	Chavez Garcia	Highland (Palmdale)	Yuridia	Torralba	Rio Mesa
+girls	115	186	Cons. Round 2	1	D	6-0	Sadie	Tandy	Aliso Niguel	Illya	Luna	La Mirada
+girls	120	187	Quarterfinal	0	F	5-0	Jayden	Ybarra	Victor Valley	Jocelyn	Chacon	Mission Viejo
+girls	120	188	Quarterfinal	0	F	3-3	Isabella	Ochoa	Santa Fe	Mikaela	Mobassery	Palisades Charter
+girls	120	189	Quarterfinal	0	F	3-0	Ashley	Chiang	Irvine	Roxanna	Medina	Santiago (Garden Grove)
+girls	120	190	Quarterfinal	0	F	9-0	Kilee	Velasco	North Torrance	Gloria	Gallardo	Xavier College Preparatory
+girls	120	191	Cons. Round 2	1	M	16-2	Jacqueline	Villa	Capistrano Valley H S	Haylie	Porter	Steele Canyon
+girls	120	192	Cons. Round 2	1	F	3-0	Vilma	Torres	Santa Ana	Aruay	Arstan	Capistrano Valley H S
+girls	125	193	Cons. Round 2	1	F	3-1	Emma	Anderson	Palm Desert	Anabelle	Sadowski	El Toro
+girls	125	194	Cons. Round 2	1	F	4-3	Valeria	Bravo	Santiago (Garden Grove)	Jacqueline	Barajas	Steele Canyon
+girls	125	195	Cons. Round 2	1	M	10-1	Camila	Zaragoza	Segerstrom	Kenya	Vazquez	Panorama
+girls	125	196	Cons. Round 2	1	F	3-0	Shenen	O`Neil	Marina	Haylo	Vizcarra	Marina
+girls	130	197	Cons. Round 2	1	D	9-3	Ainiya	Davis	Irvine	Makayla	Munguia	Huntington Beach
+girls	130	198	Cons. Round 2	1	F	4-1	Erin	Lee	Northwood	Trinity	Rodriguez	Santiago (Garden Grove)
+girls	130	199	Cons. Round 2	1	F	11-5	Frida	Villagran	La Mirada	Isabella	Acho	Steele Canyon
+girls	130	200	Cons. Round 2	1	F	6-0	Mia	Munoz	Rio Mesa	Abigail	Sanchez	Santa Fe
+girls	135	201	Quarterfinal	0	F	3-0	Marley	Nelson	Santa Ana	Isabel	Garcia	Steele Canyon
+girls	135	202	Quarterfinal	0	F	3-0	Isabel	Noyola	El Toro	Emma	Kanazawa-Wood	Irvine
+girls	135	203	Quarterfinal	0	F	3-0	Isabella	Garcia Sanchez	Santa Ana	Zoey	Myers	North Torrance
+girls	135	204	Quarterfinal	0	F	3-0	Ruby	Jasso	Panorama	Vienna	Meshkati	Aliso Niguel
+girls	135	205	Cons. Round 2	1	F	9-1	Onnie	Santana	Santiago (Garden Grove)	Amber	Ko	Ayala
+girls	135	206	Cons. Round 2	1	F	3-0	Samantha	Godinez	Santa Fe	Autumn	Lentz	Northwood
+girls	135	207	Cons. Round 2	1	F	3-0	Angelina	Dawson	La Mirada	Jamila	Payne	Highland (Palmdale)
+girls	140	208	Cons. Round 2	1	F	3-1	Azlyn	Rivas	Mission Viejo	Aleksa	Fuentes	Panorama
+girls	140	209	Cons. Round 2	1	F	3-6	Gabriela	Pereyra	Highland (Palmdale)	Jazmin	Ramos	El Toro
+girls	140	210	Cons. Round 2	1	F	6-0	Samarah	Vega	La Mirada	Danna	Marquez	Aliso Niguel
+girls	140	211	Cons. Round 2	1	F	3-0	Valentina	Franco	Steele Canyon	Azul	Ramirez	Katella
+girls	145	212	Cons. Round 2	1	F	4-13	Juliana	`jj` Thiel	Steele Canyon	Gisselle	Navarro	North Torrance
+girls	145	213	Cons. Round 2	1	F	15-8	Jazleen	Ramos	Victor Valley	Emma	Bolch	Palisades Charter
+girls	145	214	Cons. Round 2	1	D	6-5	Sandra	Hernandez	Santa Ana	Nahla	McKoy	Santa Fe
+girls	145	215	Cons. Round 2	1	F	3-3	Katherine	Ponce	Highland (Palmdale)	Mariela	Avina Rameriz	Rio Mesa
+girls	155	216	Cons. Round 2	1	F	5-7	Sofia	Buenrostro	Palisades Charter	Valeria	Lugo	Santa Ana
+girls	155	217	Cons. Round 2	1	F	3-0	Roxanne	Serrato	Santa Fe	Natalie	Vasquez	Victor Valley
+girls	155	218	Cons. Round 2	1	FF	0-0	Kayliana	Cruz	La Mirada	Cadence	`Cadie` Twamley	Steele Canyon
+girls	155	219	Cons. Round 2	1	D	7-0	Ashley	Diaz	Santa Ana	Jamie	Curiel	El Toro
+girls	170	220	Cons. Round 2	1	F	7-0	Olivia	Hartley	Aliso Niguel	Jazmin	Lam	Magnolia
+girls	170	221	Cons. Round 2	1	D	5-0	Emily	Gonzalez	Victor Valley	Merelyn	Flores	El Toro
+girls	190	222	Cons. Round 2	1	F	3-0	Salome	Jimenez	Xavier College Preparatory	Samantha	Chavez	Steele Canyon
+girls	235	223	Quarterfinal	0	F	3-0	Mariana	Virgen	Santiago (Garden Grove)	Kaylani	Lilio	Victor Valley
+girls	235	224	Quarterfinal	0	F	5-0	Emma	Hines	Cypress	Ximena	Meza	Capistrano Valley H S
+girls	100	225	Semifinal	0	F	7-0	Lilah	Steinberg	Aliso Niguel	Eva	Salas	Santa Fe
+girls	100	226	Semifinal	0	F	8-1	Valeria	Rodriguez	Santiago (Garden Grove)	Lydia	Guzman	Santa Ana
+girls	100	227	Cons. Round 3	1	F	6-0	Ivana	Rueda	North Torrance	Mia	Silva	Highland (Palmdale)
+girls	100	228	Cons. Round 3	1	T	17-2	Jelisa	Chan	Ayala	Allison	Hernandez	Santa Ana
+girls	100	229	Cons. Round 3	1	F	3-1	Ally	Baltazar	Katella	Briana	Madrueno	Canoga Park
+girls	100	230	Cons. Round 3	1	F	3-0	Myah	Coble	Santa Ana	Rosaline	Hernandez Corrales	Palm Desert
+girls	100	231	Cons. Round 3	1	F	3-0	Kaelynn	Hitt	Palm Desert	Selma	Biam	Steele Canyon
+girls	100	232	Cons. Round 3	1	M	13-5	Chheaning	Hok	Artesia	Delilah	Sanchez	Canoga Park
+girls	105	233	Semifinal	0	F	3-0	Angelica	Serratos	Santa Ana	Hayley	Pascua	Aliso Niguel
+girls	105	234	Semifinal	0	F	4-4	Valeria	Miranda	Canoga Park	Sophia	Zubia	Ayala
+girls	105	235	Cons. Round 3	1	F	6-0	Avery	Lin	Mission Viejo	Ariel	Romero	Clairemont
+girls	105	236	Cons. Round 3	1	M	12-0	Kiara	Fernandez	Santa Fe	Naomi	Razo	Victor Valley
+girls	110	237	Semifinal	0	F	3-0	Nohea	Booth	Marina	Jocelyn	Laman	North Torrance
+girls	110	238	Semifinal	0	F	6-1	Ellie	Myer	Victor Valley	Elayna	Leal	Highland (Palmdale)
+girls	110	239	Cons. Round 3	1	M	10-0	Selene	Lapiad	Rio Mesa	Kiki	Chaisawasdi	El Toro
+girls	110	240	Cons. Round 3	1	F	10-0	Destiny	Sifuentes	Palm Desert	Gisel	Ordaz	Northwood
+girls	110	241	Cons. Round 3	1	F	3-0	Kayden	Malchow	Huntington Beach	Emily	Prince	Irvine
+girls	110	242	Cons. Round 3	1	F	2-3	Jenise	Chan	Ayala	Princess	Bogoy	Palm Desert
+girls	110	243	Cons. Round 3	1	F	3-0	Hazel	Leyva	Santa Ana	Monica	Cifuentes	Steele Canyon
+girls	110	244	Cons. Round 3	1	M	21-11	Alizee	Garcia Arrieta	Aliso Niguel	Juana	Rodriguez	Katella
+girls	115	245	Semifinal	0	F	6-1	Melany	Ahumada	Palm Desert	Mia	Alejo	Clairemont
+girls	115	246	Semifinal	0	T	15-0	Anabelle	Serratos	Santa Ana	Bella	Mora	Huntington Beach
+girls	115	247	Cons. Round 3	1	D	15-8	Billi	Readinger	Mission Vista	Jaylyn	Gonzales	Ayala
+girls	115	248	Cons. Round 3	1	M	10-2	Victoria	Romero	Santa Fe	Esmeralda	Vega	North Torrance
+girls	115	249	Cons. Round 3	1	F	2-0	Isabelle	Sadowski	El Toro	Sarah	Hoble	La Mirada
+girls	115	250	Cons. Round 3	1	F	13-3	Natalie	Hue	Capistrano Valley H S	Ghina	Almshat	Steele Canyon
+girls	115	251	Cons. Round 3	1	F	3-0	Zada	Castro	Mission Viejo	Isabel	Martinez	Victor Valley
+girls	115	252	Cons. Round 3	1	D	13-6	Sofia	Chavez Garcia	Highland (Palmdale)	Sadie	Tandy	Aliso Niguel
+girls	120	253	Semifinal	0	F	6-0	Jayden	Ybarra	Victor Valley	Isabella	Ochoa	Santa Fe
+girls	120	254	Semifinal	0	F	3-0	Kilee	Velasco	North Torrance	Ashley	Chiang	Irvine
+girls	120	255	Cons. Round 3	1	F	3-0	Jocelyn	Chacon	Mission Viejo	Mikaela	Mobassery	Palisades Charter
+girls	120	256	Cons. Round 3	1	F	8-1	Roxanna	Medina	Santiago (Garden Grove)	Gloria	Gallardo	Xavier College Preparatory
+girls	120	257	Cons. Round 3	1	F	7-0	Jacqueline	Villa	Capistrano Valley H S	Aslin	Rodriguez	Katella
+girls	120	258	Cons. Round 3	1	F	4-0	Isabelle	Bazulto	Ayala	Maria	Gonzalez	Rio Mesa
+girls	120	259	Cons. Round 3	1	F	7-0	Destiny	Monteverde	North Torrance	Emma	Trevino	Aliso Niguel
+girls	120	260	Cons. Round 3	1	F	4-0	Vilma	Torres	Santa Ana	Rose	Patrick	Tustin
+girls	125	261	Semifinal	0	F	3-0	Alexia	Hernandez	Rio Mesa	Alice	Kim	Cypress
+girls	125	262	Semifinal	0	MF	5-4	Dylan	Yamada	Santa Ana	Leah	Munguia	Huntington Beach
+girls	125	263	Cons. Round 3	1	F	3-0	Emma	Anderson	Palm Desert	Valeria	Bravo	Santiago (Garden Grove)
+girls	125	264	Cons. Round 3	1	F	0-3	Shenen	O`Neil	Marina	Camila	Zaragoza	Segerstrom
+girls	130	265	Semifinal	0	T	18-2	Savannah	Miller	El Toro	Mia	Gonzalez	Victor Valley
+girls	130	266	Semifinal	0	M	14-6	Yeva	Frolova	Palm Desert	Sommer	Aossey	Aliso Niguel
+girls	130	267	Cons. Round 3	1	F	10-0	Ainiya	Davis	Irvine	Erin	Lee	Northwood
+girls	130	268	Cons. Round 3	1	F	9-3	Frida	Villagran	La Mirada	Mia	Munoz	Rio Mesa
+girls	135	269	Semifinal	0	F	3-0	Marley	Nelson	Santa Ana	Isabel	Noyola	El Toro
+girls	135	270	Semifinal	0	F	3-0	Isabella	Garcia Sanchez	Santa Ana	Ruby	Jasso	Panorama
+girls	135	271	Cons. Round 3	1	D	13-10	Emma	Kanazawa-Wood	Irvine	Isabel	Garcia	Steele Canyon
+girls	135	272	Cons. Round 3	1	D	6-1	Zoey	Myers	North Torrance	Vienna	Meshkati	Aliso Niguel
+girls	135	273	Cons. Round 3	1	F	2-0	Onnie	Santana	Santiago (Garden Grove)	Alondra	Guevara	Magnolia
+girls	135	274	Cons. Round 3	1	F	5-1	Lauren	Espinosa	Palm Desert	Samantha	Godinez	Santa Fe
+girls	135	275	Cons. Round 3	1	F	3-0	Angelina	Dawson	La Mirada	Katie`	Sernas	Segerstrom
+girls	135	276	Cons. Round 3	1	F	3-0	Andrea	Montejano Salas	Palm Desert	Saige	Souza	Cypress
+girls	140	277	Semifinal	0	F	6-0	Bella	Lyrse	Cypress	Victoria	Zavala	Magnolia
+girls	140	278	Semifinal	0	F	6-0	Anika	Bittner	Rio Mesa	Yahira	Marmolejo	Santa Ana
+girls	140	279	Cons. Round 3	1	F	4-4	Azlyn	Rivas	Mission Viejo	Gabriela	Pereyra	Highland (Palmdale)
+girls	140	280	Cons. Round 3	1	D	6-0	Valentina	Franco	Steele Canyon	Samarah	Vega	La Mirada
+girls	145	281	Semifinal	0	D	6-3	Frankie	Weaver	Huntington Beach	Mia	Gil	Marina
+girls	145	282	Semifinal	0	F	9-1	Bobbi	Yoneda	Capistrano Valley H S	Kami	Zavaleta	Aliso Niguel
+girls	145	283	Cons. Round 3	1	D	3-1	Juliana	`jj` Thiel	Steele Canyon	Jazleen	Ramos	Victor Valley
+girls	145	284	Cons. Round 3	1	D	3-1	Sandra	Hernandez	Santa Ana	Katherine	Ponce	Highland (Palmdale)
+girls	155	285	Semifinal	0	F	7-0	Katherine	Perez-Patron	Ayala	Nancy	Nguyen	Cypress
+girls	155	286	Semifinal	0	F	2-7	Yasmeen	Aossey	Aliso Niguel	Marian	Carlson	Tustin
+girls	155	287	Cons. Round 3	1	F	10-3	Sofia	Buenrostro	Palisades Charter	Roxanne	Serrato	Santa Fe
+girls	155	288	Cons. Round 3	1	D	9-6	Kayliana	Cruz	La Mirada	Ashley	Diaz	Santa Ana
+girls	170	289	Semifinal	0	F	12-0	Hanna	Morales	Mission Viejo	Sarah	Torres	La Mirada
+girls	170	290	Semifinal	0	M	14-1	Rosemary	Rezaislas	Capistrano Valley H S	Alyssa	Gaxiola	Steele Canyon
+girls	170	291	Cons. Round 3	1	F	3-0	Olivia	Hartley	Aliso Niguel	Amelia	Hernandez	Katella
+girls	170	292	Cons. Round 3	1	F	3-0	Emily	Gonzalez	Victor Valley	Kalya	Sales	Tustin
+girls	190	293	Semifinal	0	F	3-0	Michelle	Rodriguez	Rio Mesa	Madeline	Loza	Artesia
+girls	190	294	Semifinal	0	F	7-0	Lauralynn	Garcia	Costa Mesa	Desiree	Najarro	Victor Valley
+girls	190	295	Cons. Round 3	1	F	3-0	Yajaira	Rodriguez	El Toro	Cassandra	Sotelo-Romero	Katella
+girls	190	296	Cons. Round 3	1	F	0-0	Izabella	Diaz	Santa Fe	Salome	Jimenez	Xavier College Preparatory
+girls	235	297	Semifinal	0	F	3-0	Alexis	Luna	Santa Fe	Mariana	Virgen	Santiago (Garden Grove)
+girls	235	298	Semifinal	0	F	3-0	Iris	Laureano	Palm Desert	Emma	Hines	Cypress
+girls	100	299	Cons. Round 4	1	F	13-1	Lydia	Guzman	Santa Ana	Ivana	Rueda	North Torrance
+girls	100	300	Cons. Round 4	1	D	7-4	Jelisa	Chan	Ayala	Eva	Salas	Santa Fe
+girls	100	301	Cons. Round 4	1	F	8-2	Myah	Coble	Santa Ana	Ally	Baltazar	Katella
+girls	100	302	Cons. Round 4	1	F	3-0	Chheaning	Hok	Artesia	Kaelynn	Hitt	Palm Desert
+girls	105	303	Cons. Semi	1	M	14-3	Avery	Lin	Mission Viejo	Hayley	Pascua	Aliso Niguel
+girls	105	304	Cons. Semi	1	D	10-3	Kiara	Fernandez	Santa Fe	Sophia	Zubia	Ayala
+girls	110	305	Cons. Round 4	1	M	13-2	Elayna	Leal	Highland (Palmdale)	Selene	Lapiad	Rio Mesa
+girls	110	306	Cons. Round 4	1	F	3-0	Destiny	Sifuentes	Palm Desert	Jocelyn	Laman	North Torrance
+girls	110	307	Cons. Round 4	1	F	7-3	Jenise	Chan	Ayala	Kayden	Malchow	Huntington Beach
+girls	110	308	Cons. Round 4	1	F	8-5	Hazel	Leyva	Santa Ana	Alizee	Garcia Arrieta	Aliso Niguel
+girls	115	309	Cons. Round 4	1	D	4-1	Bella	Mora	Huntington Beach	Billi	Readinger	Mission Vista
+girls	115	310	Cons. Round 4	1	D	5-3	Mia	Alejo	Clairemont	Victoria	Romero	Santa Fe
+girls	115	311	Cons. Round 4	1	F	0-3	Isabelle	Sadowski	El Toro	Natalie	Hue	Capistrano Valley H S
+girls	115	312	Cons. Round 4	1	D	4-1	Zada	Castro	Mission Viejo	Sofia	Chavez Garcia	Highland (Palmdale)
+girls	120	313	Cons. Round 4	1	F	2-10	Jocelyn	Chacon	Mission Viejo	Ashley	Chiang	Irvine
+girls	120	314	Cons. Round 4	1	F	6-1	Isabella	Ochoa	Santa Fe	Roxanna	Medina	Santiago (Garden Grove)
+girls	120	315	Cons. Round 4	1	D	17-10	Isabelle	Bazulto	Ayala	Jacqueline	Villa	Capistrano Valley H S
+girls	120	316	Cons. Round 4	1	D	3-0	Vilma	Torres	Santa Ana	Destiny	Monteverde	North Torrance
+girls	125	317	Cons. Semi	1	D	8-6	Emma	Anderson	Palm Desert	Alice	Kim	Cypress
+girls	125	318	Cons. Semi	1	MF	0-0	Shenen	O`Neil	Marina	Leah	Munguia	Huntington Beach
+girls	130	319	Cons. Semi	1	F	3-1	Mia	Gonzalez	Victor Valley	Ainiya	Davis	Irvine
+girls	130	320	Cons. Semi	1	F	9-0	Frida	Villagran	La Mirada	Sommer	Aossey	Aliso Niguel
+girls	135	321	Cons. Round 4	1	F	9-3	Emma	Kanazawa-Wood	Irvine	Ruby	Jasso	Panorama
+girls	135	322	Cons. Round 4	1	F	6-0	Isabel	Noyola	El Toro	Zoey	Myers	North Torrance
+girls	135	323	Cons. Round 4	1	F	3-0	Lauren	Espinosa	Palm Desert	Onnie	Santana	Santiago (Garden Grove)
+girls	135	324	Cons. Round 4	1	F	3-0	Angelina	Dawson	La Mirada	Andrea	Montejano Salas	Palm Desert
+girls	140	325	Cons. Semi	1	F	5-2	Victoria	Zavala	Magnolia	Azlyn	Rivas	Mission Viejo
+girls	140	326	Cons. Semi	1	F	6-2	Yahira	Marmolejo	Santa Ana	Valentina	Franco	Steele Canyon
+girls	145	327	Cons. Semi	1	F	12-2	Mia	Gil	Marina	Juliana	`jj` Thiel	Steele Canyon
+girls	145	328	Cons. Semi	1	D	7-2	Sandra	Hernandez	Santa Ana	Kami	Zavaleta	Aliso Niguel
+girls	155	329	Cons. Semi	1	F	10-1	Sofia	Buenrostro	Palisades Charter	Nancy	Nguyen	Cypress
+girls	155	330	Cons. Semi	1	F	8-0	Marian	Carlson	Tustin	Kayliana	Cruz	La Mirada
+girls	170	331	Cons. Semi	1	F	3-0	Sarah	Torres	La Mirada	Olivia	Hartley	Aliso Niguel
+girls	170	332	Cons. Semi	1	MF	0-0	Emily	Gonzalez	Victor Valley	Alyssa	Gaxiola	Steele Canyon
+girls	190	333	Cons. Semi	1	F	2-1	Madeline	Loza	Artesia	Yajaira	Rodriguez	El Toro
+girls	190	334	Cons. Semi	1	F	0-10	Desiree	Najarro	Victor Valley	Izabella	Diaz	Santa Fe
+girls	235	335	Cons. Semi	1	F	3-0	Emma	Hines	Cypress	Kaylani	Lilio	Victor Valley
+girls	235	336	Cons. Semi	1	F	0-0	Mariana	Virgen	Santiago (Garden Grove)	Ximena	Meza	Capistrano Valley H S
+girls	100	337	1st Place Match	0	F	6-0	Valeria	Rodriguez	Santiago (Garden Grove)	Lilah	Steinberg	Aliso Niguel
+girls	100	338	3rd Place Match	1	F	6-0	Lydia	Guzman	Santa Ana	Jelisa	Chan	Ayala
+girls	100	339	5th Place Match	1	F	6-0	Eva	Salas	Santa Fe	Ivana	Rueda	North Torrance
+girls	100	340	Consolation 1st	1	D	10-7	Myah	Coble	Santa Ana	Chheaning	Hok	Artesia
+girls	105	341	1st Place Match	0	T	17-2	Angelica	Serratos	Santa Ana	Valeria	Miranda	Canoga Park
+girls	105	342	3rd Place Match	1	D	7-0	Avery	Lin	Mission Viejo	Kiara	Fernandez	Santa Fe
+girls	105	343	5th Place Match	1	D	8-2	Sophia	Zubia	Ayala	Hayley	Pascua	Aliso Niguel
+girls	110	344	1st Place Match	0	D	7-1	Nohea	Booth	Marina	Ellie	Myer	Victor Valley
+girls	110	345	3rd Place Match	1	M	16-5	Destiny	Sifuentes	Palm Desert	Elayna	Leal	Highland (Palmdale)
+girls	110	346	5th Place Match	1	D	7-2	Jocelyn	Laman	North Torrance	Selene	Lapiad	Rio Mesa
+girls	110	347	Consolation 1st	1	F	3-4	Jenise	Chan	Ayala	Hazel	Leyva	Santa Ana
+girls	115	348	1st Place Match	0	D	7-5	Melany	Ahumada	Palm Desert	Anabelle	Serratos	Santa Ana
+girls	115	349	3rd Place Match	1	D	4-2	Mia	Alejo	Clairemont	Bella	Mora	Huntington Beach
+girls	115	350	5th Place Match	1	F	3-0	Billi	Readinger	Mission Vista	Victoria	Romero	Santa Fe
+girls	115	351	Consolation 1st	1	F	3-0	Isabelle	Sadowski	El Toro	Zada	Castro	Mission Viejo
+girls	120	352	1st Place Match	0	D	12-6	Jayden	Ybarra	Victor Valley	Kilee	Velasco	North Torrance
+girls	120	353	3rd Place Match	1	F	6-0	Jocelyn	Chacon	Mission Viejo	Isabella	Ochoa	Santa Fe
+girls	120	354	5th Place Match	1	D	16-15	Ashley	Chiang	Irvine	Roxanna	Medina	Santiago (Garden Grove)
+girls	120	355	Consolation 1st	1	F	2-0	Isabelle	Bazulto	Ayala	Vilma	Torres	Santa Ana
+girls	125	356	1st Place Match	0	F	10-4	Alexia	Hernandez	Rio Mesa	Dylan	Yamada	Santa Ana
+girls	125	357	3rd Place Match	1	F	7-4	Emma	Anderson	Palm Desert	Shenen	O`Neil	Marina
+girls	125	358	5th Place Match	1	MF	0-0	Alice	Kim	Cypress	Leah	Munguia	Huntington Beach
+girls	130	359	1st Place Match	0	F	9-1	Savannah	Miller	El Toro	Yeva	Frolova	Palm Desert
+girls	130	360	3rd Place Match	1	F	6-1	Frida	Villagran	La Mirada	Mia	Gonzalez	Victor Valley
+girls	130	361	5th Place Match	1	T	19-3	Ainiya	Davis	Irvine	Sommer	Aossey	Aliso Niguel
+girls	135	363	3rd Place Match	1	F	3-0	Isabel	Noyola	El Toro	Emma	Kanazawa-Wood	Irvine
+girls	135	364	5th Place Match	1	M	12-4	Zoey	Myers	North Torrance	Ruby	Jasso	Panorama
+girls	135	365	Consolation 1st	1	F	7-0	Lauren	Espinosa	Palm Desert	Angelina	Dawson	La Mirada
+girls	140	366	1st Place Match	0	D	7-1	Bella	Lyrse	Cypress	Anika	Bittner	Rio Mesa
+girls	140	367	3rd Place Match	1	F	1-3	Victoria	Zavala	Magnolia	Yahira	Marmolejo	Santa Ana
+girls	140	368	5th Place Match	1	F	0-0	Valentina	Franco	Steele Canyon	Azlyn	Rivas	Mission Viejo
+girls	145	369	1st Place Match	0	F	6-1	Frankie	Weaver	Huntington Beach	Bobbi	Yoneda	Capistrano Valley H S
+girls	145	370	3rd Place Match	1	F	5-1	Mia	Gil	Marina	Sandra	Hernandez	Santa Ana
+girls	145	371	5th Place Match	1	F	4-3	Kami	Zavaleta	Aliso Niguel	Juliana	`jj` Thiel	Steele Canyon
+girls	155	372	1st Place Match	0	F	10-0	Katherine	Perez-Patron	Ayala	Yasmeen	Aossey	Aliso Niguel
+girls	155	373	3rd Place Match	1	F	3-0	Marian	Carlson	Tustin	Sofia	Buenrostro	Palisades Charter
+girls	155	374	5th Place Match	1	F	5-3	Nancy	Nguyen	Cypress	Kayliana	Cruz	La Mirada
+girls	170	375	1st Place Match	0	D	2-1	Hanna	Morales	Mission Viejo	Rosemary	Rezaislas	Capistrano Valley H S
+girls	170	376	3rd Place Match	1	F	3-2	Sarah	Torres	La Mirada	Emily	Gonzalez	Victor Valley
+girls	170	377	5th Place Match	1	MF	0-0	Olivia	Hartley	Aliso Niguel	Alyssa	Gaxiola	Steele Canyon
+girls	190	378	1st Place Match	0	F	2-0	Michelle	Rodriguez	Rio Mesa	Lauralynn	Garcia	Costa Mesa
+girls	190	379	3rd Place Match	1	F	3-0	Madeline	Loza	Artesia	Desiree	Najarro	Victor Valley
+girls	190	380	5th Place Match	1	D	8-1	Izabella	Diaz	Santa Fe	Yajaira	Rodriguez	El Toro
+girls	235	381	1st Place Match	0	F	2-3	Alexis	Luna	Santa Fe	Iris	Laureano	Palm Desert
+girls	235	382	3rd Place Match	1	F	5-0	Mariana	Virgen	Santiago (Garden Grove)	Emma	Hines	Cypress
+girls	235	383	5th Place Match	1	F	3-0	Kaylani	Lilio	Victor Valley	Ximena	Meza	Capistrano Valley H S

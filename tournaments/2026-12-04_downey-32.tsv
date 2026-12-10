@@ -1,0 +1,763 @@
+# event: Downey 32 (Downey HS)
+# date: 2026-12-04
+# source: flowrestling event-hub 16277649, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	M	15-3	Nathaniel	Hunt	La Mirada	Dashawn	Cooksey	San Dimas
+boys	106	2	Champ. Round 1	0	F	8-0	Patrick	Krajeski	Santa Fe	Christian	Carrera	Diamond Ranch
+boys	106	3	Champ. Round 1	0	F	7-0	Kevin	Camargo	Coachella Valley	Matthew	Meas	Poly Technic (Long Beach)
+boys	106	4	Champ. Round 1	0	F	11-0	Roldan	Martinez	Rio Mesa	Mathew	Calderwood	Temescal Canyon Asb
+boys	106	5	Champ. Round 1	0	F	12-0	Tristan	Nettles	Ventura	Sebastian	Rico	California (Whittier)
+boys	106	6	Champ. Round 1	0	F	7-0	Aaron	Hernandez	Warren	Omar	Martinez-Silva	Wilson (Long Beach)
+boys	106	7	Champ. Round 1	0	F	13-6	Alexandro	Cruz-Quintero	Shadow Hills	Anthony	Luna	Oak Hills
+boys	106	8	Champ. Round 1	0	F	11-1	Phillip	Bonshire	South Hills Hs	Jayden	Garcia	La Serna
+boys	113	9	Champ. Round 1	0	F	3-0	Ayden	Chaidez	Warren	Caliden	Kobayashi	San Dimas
+boys	113	10	Champ. Round 1	0	F	3-0	Brian	Luna	La Mirada	Logan	Blankenship	El Dorado HS (Placentia)
+boys	113	11	Champ. Round 1	0	F	3-0	Ian	Gonzalez	California (Whittier)	Damon	Kim	South Torrance
+boys	113	12	Champ. Round 1	0	F	10-0	John	Assaf	Bonita	Brantsen	O`brien	Temescal Canyon Asb
+boys	113	13	Champ. Round 1	0	F	12-2	Lorenzo	Castillo	Calvary Chapel (Santa Ana)	Jacob	Simonian	South Hills Hs
+boys	113	14	Champ. Round 1	0	F	6-0	Brendan	Krieger	San Dimas	Armando	Rojas	Paramount
+boys	113	15	Champ. Round 1	0	T	17-2	Jacob	Truong	La Mirada	Dominic	Cortez	Wilson (Long Beach)
+boys	113	16	Champ. Round 1	0	T	21-3	Maddyn	Peou	Poly Technic (Long Beach)	Jason	Knight	Bonita
+boys	120	17	Champ. Round 1	0	T	19-4	Matthew	Cisneros	Santa Fe	Dominic	Hernandez	San Dimas
+boys	120	18	Champ. Round 1	0	F	3-0	Joshua	Heard	Chaparral	Bentley	Stevens	Temescal Canyon Asb
+boys	120	19	Champ. Round 1	0	D	9-8	Enrique	Martinez	Bell Gardens	Daniel	Asiss	Beverly Hills
+boys	120	20	Champ. Round 1	0	F	3-0	David	Bravo	Carson	Aiden	Oropeza	Bonita
+boys	120	21	Champ. Round 1	0	F	11-0	Johan	Shim	Western	Alexander	Castro	Wilson (Long Beach)
+boys	120	22	Champ. Round 1	0	F	12-4	Diego	Arias	La Mirada	Rylan	Fernandez	West Torrance
+boys	120	23	Champ. Round 1	0	F	7-0	Sebastian	Velasquez	Santa Fe	Shizhuo	Zhang	Diamond Ranch
+boys	120	24	Champ. Round 1	0	F	3-3	Gregory	Vargas	Warren	Anthony	Covarrubias	Downey
+boys	120	25	Champ. Round 1	0	F	3-0	Angel	Cruz- Quintero	Shadow Hills	Reef	Walters	Ventura
+boys	120	26	Champ. Round 1	0	F	11-0	Elijah	Lopez	Bonita	Adam	Simon	Paramount
+boys	120	27	Champ. Round 1	0	T	19-2	Austin	Au	San Dimas	Damian	Martinez	Temescal Canyon Asb
+boys	120	28	Champ. Round 1	0	F	8-7	Jayden	Hanna	Oak Hills	Jaden	Riemer	El Dorado HS (Placentia)
+boys	126	29	Champ. Round 1	0	F	14-6	Knox	Espinoza	Poly Technic (Long Beach)	Nodin	Verdugo	La Serna
+boys	126	30	Champ. Round 1	0	D	8-1	Ayden	Aguilar	Western	Bin	Boc	Santa Fe
+boys	126	31	Champ. Round 1	0	F	11-1	Christopher	Jimenez	Downey	Fernando	Cazares	Warren
+boys	126	32	Champ. Round 1	0	D	5-4	Urijah	Chavez	South Hills Hs	Ethan	Santos	South Torrance
+boys	126	33	Champ. Round 1	0	F	3-0	Abel	Angulo	Coachella Valley	Gabriel	Rodriguez	Santa Fe
+boys	126	34	Champ. Round 1	0	T	18-3	Bronson	Mendez	La Mirada	James	Weitzel	Bonita
+boys	126	35	Champ. Round 1	0	F	10-1	Evan	Schmidt	California (Whittier)	Brayden	Adams	Temescal Canyon Asb
+boys	126	36	Champ. Round 1	0	T	18-0	Jacob	Hernandez	Ventura	Royal	Hunter	Chaparral
+boys	126	37	Champ. Round 1	0	F	3-0	Isaac	Tessier	South Hills Hs	Aaron	Galvez	La Serna
+boys	126	38	Champ. Round 1	0	T	17-1	Michael	De Rosa	Savanna	Jackson	Lussier	El Dorado HS (Placentia)
+boys	126	39	Champ. Round 1	0	F	14-0	Nicholas	Matsuoka	West Torrance	Maison	Mendoza	Shadow Hills
+boys	126	40	Champ. Round 1	0	F	3-0	Sawyer	Ross	South Torrance	Adrian	Vera	Wilson (Long Beach)
+boys	126	41	Champ. Round 1	0	M	18-4	Miguel	Solorzano	Temescal Canyon Asb	Rey	Perla	Downey
+boys	126	42	Champ. Round 1	0	M	18-8	Ace	Hermogino	Chaparral	Damian	Palad	La Mirada
+boys	126	43	Champ. Round 1	0	D	7-4	Andrew	Rodriguez	Paramount	Barron	Luna	Arroyo (El Monte)
+boys	126	44	Champ. Round 1	0	F	7-0	Raymond	Carbajal	Santa Fe	Linkin	Lagaso	San Dimas
+boys	132	45	Champ. Round 1	0	F	6-1	Antonio	Montes	El Dorado HS (Placentia)	Waylan	Romero	Oak Hills
+boys	132	46	Champ. Round 1	0	F	16-3	Noah	Vazquez	Bonita	Emmanuel	Jimenez	Downey
+boys	132	47	Champ. Round 1	0	M	12-1	Elias	Michel	Santa Fe	Luis	Chavez Lopez	Warren
+boys	132	48	Champ. Round 1	0	MF	0-0	Alton	Rodriguez	Chaparral	Pedro	Lucas De Souza Assen	West Torrance
+boys	132	49	Champ. Round 1	0	F	10-5	Jayden	Rodriguez	Shadow Hills	Elijah	Henandez	Montebello
+boys	132	50	Champ. Round 1	0	D	6-4	Alexander	Flores	Temescal Canyon Asb	Royal	Campoverde	Diamond Ranch
+boys	132	51	Champ. Round 1	0	F	3-0	Adrian	Enciso	California (Whittier)	Juaquin	Rodgriguez	Paramount
+boys	132	52	Champ. Round 1	0	F	4-3	Daniel	Venegas	San Dimas	David	Jaimes-Garcia	Diamond Ranch
+boys	132	53	Champ. Round 1	0	F	3-0	Michael	Sweida	La Serna	Marshall	Powers	California (Whittier)
+boys	132	54	Champ. Round 1	0	F	3-0	Bentley	Lozano	Downey	Matthew	Cass	South Hills Hs
+boys	132	55	Champ. Round 1	0	F	10-14	Adam	Garcia	Oak Hills	Adrien	Ruiz	Bell Gardens
+boys	132	56	Champ. Round 1	0	T	20-2	Miles	Christensen	Ventura	Jonathan	McCann	Temescal Canyon Asb
+boys	132	57	Champ. Round 1	0	D	10-3	Victor	Sanchez	Coachella Valley	Mattheus	Miso	Western
+boys	138	58	Champ. Round 1	0	T	19-3	Peter	Gonzalez	Western	Andrew	Estrada-Calderon	South Hills Hs
+boys	138	59	Champ. Round 1	0	F	12-3	Aiden	Southerland	Temescal Canyon Asb	Ivan	Rodriguez	Arroyo (El Monte)
+boys	138	60	Champ. Round 1	0	T	18-3	Richard	Rojas	Warren	Dean	Martinez	San Dimas
+boys	138	61	Champ. Round 1	0	T	19-3	Hector	Frausto	Shadow Hills	Beren	Bortolin	Ventura
+boys	138	62	Champ. Round 1	0	F	3-0	William	Travi	Montebello	Christopher	Galsim	Wilson (Long Beach)
+boys	138	63	Champ. Round 1	0	T	15-0	Mason	Sparks	El Dorado HS (Placentia)	Andre	Herrera	California (Whittier)
+boys	138	64	Champ. Round 1	0	T	18-1	Adolfo	Oropeza	Coachella Valley	Eduardo	Lara	Paramount
+boys	138	65	Champ. Round 1	0	F	9-0	Jake	Garcia	Santa Fe	Alejandro	Trujillo	Chaparral
+boys	138	66	Champ. Round 1	0	T	18-2	Jonathan	Sanabria	Diamond Ranch	Howard	Tran	Savanna
+boys	144	67	Champ. Round 1	0	T	16-1	Chase	Scanlon	El Dorado HS (Placentia)	Sawyer	Moiseshyn	Downey
+boys	144	68	Champ. Round 1	0	F	6-0	Roman	Martin-Aguilar	South Hills Hs	Angel	Rosales	Coachella Valley
+boys	144	69	Champ. Round 1	0	F	16-6	Troy	Buckland	Chaparral	Cole	Bunch	South Torrance
+boys	144	70	Champ. Round 1	0	F	13-2	Noah	De La Cueva	Calvary Chapel (Santa Ana)	Jesus	Moreno	Shadow Hills
+boys	144	71	Champ. Round 1	0	D	21-14	Alessandro	Rodriguez	Western	Maximous	Villalta-Castillo	Diamond Ranch
+boys	144	72	Champ. Round 1	0	T	21-5	Lucas	Angulo	La Mirada	Jeremiah	Leija	La Serna
+boys	144	73	Champ. Round 1	0	F	17-6	Josmar	Morales	Rio Mesa	Macalla	Kobayashi	San Dimas
+boys	144	74	Champ. Round 1	0	F	8-3	John	Paul De Leon	West Torrance	Jonathan	Cisneros	Poly Technic (Long Beach)
+boys	144	75	Champ. Round 1	0	T	15-0	Bayley	Warren	South Torrance	Emilio	Moran	Diamond Ranch
+boys	144	76	Champ. Round 1	0	F	3-0	Aedan	Hougland	Chaparral	Nicholas	Bastidas	Paramount
+boys	144	77	Champ. Round 1	0	F	3-6	Daniel	Valdez	Poly Technic (Long Beach)	Merric	Carnes	Temescal Canyon Asb
+boys	144	78	Champ. Round 1	0	M	12-4	Carlos	Gonzalez	Arroyo (El Monte)	Asher	Martinez	Ventura
+boys	144	79	Champ. Round 1	0	F	4-3	Ryan	Cardenas	Bonita	Dylan	Devries	La Mirada
+boys	144	80	Champ. Round 1	0	D	11-7	Sam	De Fazio	Oak Hills	Cesar	Zetina	Savanna
+boys	144	81	Champ. Round 1	0	D	5-3	Ruben	Martinez	California (Whittier)	Eduardo	Trujillo	Montebello
+boys	144	82	Champ. Round 1	0	M	17-8	Ronnie	Quiroa	Warren	Adrian	Gasca	Downey
+boys	150	83	Champ. Round 1	0	F	18-4	Jeremiah	Fuentes	Calvary Chapel (Santa Ana)	Evan	Bahn	West Torrance
+boys	150	84	Champ. Round 1	0	T	21-4	Arlo	Ainsworth	Ventura	Isaac	Moulton-Sanchez	South Torrance
+boys	150	85	Champ. Round 1	0	T	20-3	Saif	Abdul-Kadhim	Western	Aaron	Silva	Paramount
+boys	150	86	Champ. Round 1	0	F	5-4	Thiago	Ramirez	El Dorado HS (Placentia)	Daniel	Espitia	South Hills Hs
+boys	150	87	Champ. Round 1	0	T	18-3	Daniel	Southerland	Temescal Canyon Asb	Miguel	Canela	Arroyo (El Monte)
+boys	150	88	Champ. Round 1	0	F	3-0	Leonardo	Limon	Warren	Jeffrey	Alfaro	San Dimas
+boys	150	89	Champ. Round 1	0	F	12-1	Khale	Alston	Oak Hills	Steven	Hernandez	California (Whittier)
+boys	150	90	Champ. Round 1	0	F	8-0	Jaicob	Trimble	Chaparral	Moises	Medina	La Serna
+boys	150	91	Champ. Round 1	0	D	5-0	Aiden	Nguyen	Temescal Canyon Asb	Bobby	Granados	Savanna
+boys	150	92	Champ. Round 1	0	T	17-1	Evann	Ruiz	Chaparral	Skyler	Rivera	Coachella Valley
+boys	150	93	Champ. Round 1	0	T	15-0	Gauge	Morris	Ventura	Arlo	Vasquez	Santa Fe
+boys	150	94	Champ. Round 1	0	F	3-0	Charles	Ross	Poly Technic (Long Beach)	Noah	Castro	Downey
+boys	150	95	Champ. Round 1	0	F	3-0	Elben	Rodriguez	La Mirada	Frank	Olivas	Shadow Hills
+boys	150	96	Champ. Round 1	0	F	3-0	Gustavo	Reyes	Diamond Ranch	Keanu	Kubo	Wilson (Long Beach)
+boys	157	97	Champ. Round 1	0	T	22-7	Ivan	Bon	Arroyo (El Monte)	Christian	Villapando	South Hills Hs
+boys	157	98	Champ. Round 1	0	F	9-1	Owen	Sarver	Bonita	Kash	Shayegh	Temescal Canyon Asb
+boys	157	99	Champ. Round 1	0	F	3-0	Julian	Rojas	Downey	Vicente	Murillo	Diamond Ranch
+boys	157	100	Champ. Round 1	0	T	15-0	Ivan	Rivas	El Dorado HS (Placentia)	Carlos	R. Medina	Santa Fe
+boys	157	101	Champ. Round 1	0	F	2-3	Manuel	Hernandez	Shadow Hills	Samer	Sahli	South Torrance
+boys	157	102	Champ. Round 1	0	F	3-0	Daniel	Gladly	Western	Jesus	Ayala	Montebello
+boys	157	103	Champ. Round 1	0	T	17-0	Noah	Legesse	Chaparral	Matthew	Torres	La Mirada
+boys	157	104	Champ. Round 1	0	F	7-0	Justin	Polanco	Bell Gardens	Octavious	Belmonte	Wilson (Long Beach)
+boys	157	105	Champ. Round 1	0	F	3-0	Josiah	Vivas	Bonita	Colyn	Chanthavong	Chaparral
+boys	157	106	Champ. Round 1	0	F	3-0	Philip	Cabral	La Mirada	Juan	Ixta	Calvary Chapel (Santa Ana)
+boys	157	107	Champ. Round 1	0	T	16-0	Jacob	Fickes	Western	Jose	Ochoa Franco	Warren
+boys	157	108	Champ. Round 1	0	T	17-0	Adrian	Martinez	Oak Hills	Samuel	Barajas	South Hills Hs
+boys	157	109	Champ. Round 1	0	F	13-6	Logan	Hurtado	Ventura	Luciano	Edda	Beverly Hills
+boys	157	110	Champ. Round 1	0	F	12-1	Damon	Sepulveda	Temescal Canyon Asb	Ethan	Aguilar	California (Whittier)
+boys	157	111	Champ. Round 1	0	T	20-2	Colton	McEnroe	West Torrance	Brian	Nguyen	Arroyo (El Monte)
+boys	165	112	Champ. Round 1	0	F	5-6	Abel	Chavez	La Serna	Jadrien	Moreno	Santa Fe
+boys	165	113	Champ. Round 1	0	F	8-3	Colton	Seitz	Chaparral	Nathan	Trejo	Western
+boys	165	114	Champ. Round 1	0	F	20-7	Roberto	Solorio	Bell Gardens	Carlos	Perez	Rio Mesa
+boys	165	115	Champ. Round 1	0	F	6-0	Nicholas	Linton	Oak Hills	Kyler	Boonlua	Wilson (Long Beach)
+boys	165	116	Champ. Round 1	0	F	8-8	Sebastian	Nieto	El Dorado HS (Placentia)	Jacob	Lomeli	Downey
+boys	165	117	Champ. Round 1	0	F	7-0	Jacob	Pulliam	Temescal Canyon Asb	David	Valentine	West Torrance
+boys	165	118	Champ. Round 1	0	F	16-4	Alex	Lachance	Ventura	Giran	Matteo	Calvary Chapel (Santa Ana)
+boys	165	119	Champ. Round 1	0	F	8-1	Norbert	Lofe	La Mirada	Juan	De Dios Rocha	Coachella Valley
+boys	165	120	Champ. Round 1	0	F	3-0	Ryu	Juarez	Montebello	Israel	Escobedo	Temescal Canyon Asb
+boys	165	121	Champ. Round 1	0	F	19-15	Julian	Abundis	Arroyo (El Monte)	Alian	Ramos	Warren
+boys	165	122	Champ. Round 1	0	F	8-1	Darian	De La Torre	Poly Technic (Long Beach)	Ezekiel	DeLeon Nicdao	Beverly Hills
+boys	165	123	Champ. Round 1	0	F	7-0	Kyros	Kelaidis	South Torrance	Grant	Nast	Chaparral
+boys	175	124	Champ. Round 1	0	F	10-1	Ehren	Thompson	Chaparral	Geovani	Robles	Savanna
+boys	175	125	Champ. Round 1	0	F	3-0	Samuel	Almanza	Warren	Diego	Martinez	Arroyo (El Monte)
+boys	175	126	Champ. Round 1	0	F	12-2	Mario	Vanlizzen	Wilson (Long Beach)	Malachi	Ioimo	South Torrance
+boys	175	127	Champ. Round 1	0	F	18-4	Logan	Duldulao	West Torrance	Luz	Valdivia	La Serna
+boys	175	128	Champ. Round 1	0	F	3-0	Matthew	Meza	Bonita	Justin	Telles	California (Whittier)
+boys	175	129	Champ. Round 1	0	F	6-0	Omar	Pineda	Downey	Damian	Gonzalez	Temescal Canyon Asb
+boys	175	130	Champ. Round 1	0	F	9-0	Jose	Macias	Coachella Valley	Mario	Martinez	Bell Gardens
+boys	175	131	Champ. Round 1	0	F	3-0	Micah	Cavalluzzi	El Dorado HS (Placentia)	Wade	Russo	Oak Hills
+boys	175	132	Champ. Round 1	0	T	19-4	Joaquin	Almendariz	Arroyo (El Monte)	Ricardo	Alonso	Downey
+boys	175	133	Champ. Round 1	0	F	3-0	Joseph	Oblea	Santa Fe	Liam	Weigel	Shadow Hills
+boys	175	134	Champ. Round 1	0	F	8-5	Ben	Cox	Calvary Chapel (Santa Ana)	Devin	Morales	Bell Gardens
+boys	175	135	Champ. Round 1	0	F	3-0	Trystan	Escobar	Western	Vincent	Gonzalez	Savanna
+boys	175	136	Champ. Round 1	0	F	9-3	Cameron	Lovett	Ventura	Amir	Amraei	South Torrance
+boys	175	137	Champ. Round 1	0	T	17-0	Braxton	Chung	Poly Technic (Long Beach)	Adrienn	Coyners	Rio Mesa
+boys	175	138	Champ. Round 1	0	F	0-3	Zander	Laduke	Chaparral	Leonardo	Gaytan	Temescal Canyon Asb
+boys	175	139	Champ. Round 1	0	F	12-2	Rex	Topete	South Hills Hs	Zach	Cooprider	Bonita
+boys	190	140	Champ. Round 1	0	F	10-0	Daniel	Monge	San Dimas	Adam	Ransoh	Coachella Valley
+boys	190	141	Champ. Round 1	0	F	3-0	Mason	Bagley	Temescal Canyon Asb	Brock	Russell	Calvary Chapel (Santa Ana)
+boys	190	142	Champ. Round 1	0	F	5-4	Rio	Dumont	Wilson (Long Beach)	George	Alvarez	Paramount
+boys	190	143	Champ. Round 1	0	FF	0-0	Daniel	A Sanchez	Santa Fe	Joseph	Marquez	La Mirada
+boys	190	144	Champ. Round 1	0	D	10-8	Jorge	Hernandez	Ventura	Jayden	Scott	El Dorado HS (Placentia)
+boys	190	145	Champ. Round 1	0	F	3-0	Jacob	Mendoza	Temescal Canyon Asb	Ismael	Carrillo	Savanna
+boys	190	146	Champ. Round 1	0	F	3-0	Angello	Tinajero	Paramount	Santiago	Parra	Montebello
+boys	190	147	Champ. Round 1	0	F	9-2	Julian	Zamora	Warren	Gabriel	Gonzales	San Dimas
+boys	190	148	Champ. Round 1	0	F	18-4	Victor	Rincon	Downey	Deangelo	Maulion-Andrade	Poly Technic (Long Beach)
+boys	190	149	Champ. Round 1	0	F	6-0	Jahaziel	Sanchez	Oak Hills	Michael	Heredia	Arroyo (El Monte)
+boys	215	150	Champ. Round 1	0	F	9-2	Julian	Del Toro	Downey	Ever	Hernandez	Wilson (Long Beach)
+boys	215	151	Champ. Round 1	0	F	3-0	Salvador	Santos	Ventura	Jacob	Ortega	Montebello
+boys	215	152	Champ. Round 1	0	D	17-12	Aaron	Rivas	Arroyo (El Monte)	Jeremy	Juarez	Bonita
+boys	215	153	Champ. Round 1	0	F	3-0	Jayden	Gomez	La Serna	Jake	Baum	Chaparral
+boys	215	154	Champ. Round 1	0	F	3-10	Damian	Alvarez	Rio Mesa	Rocco	Cruz	Bonita
+boys	215	155	Champ. Round 1	0	D	5-1	Raymond	Najera	Western	Carlos	Barreras	Shadow Hills
+boys	215	156	Champ. Round 1	0	F	3-0	Jorge	Castro	Temescal Canyon Asb	George	Rodarte	Coachella Valley
+boys	215	157	Champ. Round 1	0	F	6-1	Jose	Hurtado	La Mirada	Victor	Romo	San Dimas
+boys	215	158	Champ. Round 1	0	F	8-1	Vince	Rodarte	South Hills Hs	Gabriel	Orozco	La Serna
+boys	215	159	Champ. Round 1	0	D	11-5	Bryen	Serrano	California (Whittier)	Phillip	Battle	Paramount
+boys	215	160	Champ. Round 1	0	F	3-0	Max	Bustamante	El Dorado HS (Placentia)	Michael	Whitson	Warren
+boys	215	161	Champ. Round 1	0	F	8-2	Elijah	Calvo	Temescal Canyon Asb	Max	Cortes	West Torrance
+boys	215	162	Champ. Round 1	0	F	9-3	Jeremy	Martinez	Bonita	Johnny	Nieto	Savanna
+boys	285	163	Champ. Round 1	0	F	3-0	Emiliano	Castellanos	Warren	Nicholas	Ceballos	Savanna
+boys	285	164	Champ. Round 1	0	F	4-4	Ryan	Sierra	Arroyo (El Monte)	Evan	Garcia	Shadow Hills
+boys	285	165	Champ. Round 1	0	F	3-0	Nehemiah	Morgan	Temescal Canyon Asb	Sean	Ponce	Bonita
+boys	285	166	Champ. Round 1	0	F	3-0	Shane	Chufo	El Dorado HS (Placentia)	Wyatt	Smith	Calvary Chapel (Santa Ana)
+boys	285	167	Champ. Round 1	0	F	7-1	David	Rodriguez Iii	Poly Technic (Long Beach)	Hunter	Bagley	Temescal Canyon Asb
+boys	285	168	Champ. Round 1	0	F	9-1	Siale	Sitani	La Mirada	Idaho	Williams	Wilson (Long Beach)
+boys	285	169	Champ. Round 1	0	F	1-3	Fernando	Lopez Cisneros	Paramount	Christian	Partida	Rio Mesa
+boys	106	170	Champ. Round 2	0	F	16-2	Kevin	Martinez	Western	Nathaniel	Hunt	La Mirada
+boys	106	171	Champ. Round 2	0	D	6-3	Diego	Perez	Downey	Patrick	Krajeski	Santa Fe
+boys	106	172	Champ. Round 2	0	F	3-0	Axel	Beltran	Santa Fe	Kevin	Camargo	Coachella Valley
+boys	106	173	Champ. Round 2	0	M	14-2	Ishmael	Mendez	South Torrance	Roldan	Martinez	Rio Mesa
+boys	106	174	Champ. Round 2	0	F	3-0	Samuel	Barajas	Downey	Tristan	Nettles	Ventura
+boys	106	175	Champ. Round 2	0	F	0-0	Madden	Gonzalez	Chaparral	Aaron	Hernandez	Warren
+boys	106	176	Champ. Round 2	0	T	20-4	Blake	Goco	Western	Alexandro	Cruz-Quintero	Shadow Hills
+boys	106	177	Champ. Round 2	0	T	24-7	Kayne	Dadivas	West Torrance	Phillip	Bonshire	South Hills Hs
+boys	113	178	Champ. Round 2	0	F	3-0	Julian	Bigueur	Chaparral	Ayden	Chaidez	Warren
+boys	113	179	Champ. Round 2	0	D	11-6	Ernesto	Delgadillo	Chaparral	Brian	Luna	La Mirada
+boys	113	180	Champ. Round 2	0	F	10-3	Martin	Ornelas	Poly Technic (Long Beach)	Ian	Gonzalez	California (Whittier)
+boys	113	181	Champ. Round 2	0	T	17-1	Ace	That	Downey	John	Assaf	Bonita
+boys	113	182	Champ. Round 2	0	D	10-4	Josiah	Vasquez	Downey	Lorenzo	Castillo	Calvary Chapel (Santa Ana)
+boys	113	183	Champ. Round 2	0	F	1-1	Brendan	Krieger	San Dimas	Josiah	Matthews	Oak Hills
+boys	113	184	Champ. Round 2	0	F	3-0	Jacob	Truong	La Mirada	Ethan	Rivera	Chaparral
+boys	113	185	Champ. Round 2	0	D	17-12	Issa	Saito	West Torrance	Maddyn	Peou	Poly Technic (Long Beach)
+boys	120	186	Champ. Round 2	0	M	14-3	Ivan	Angulo	Coachella Valley	Matthew	Cisneros	Santa Fe
+boys	120	187	Champ. Round 2	0	F	6-0	Enrique	Martinez	Bell Gardens	Joshua	Heard	Chaparral
+boys	120	188	Champ. Round 2	0	F	4-3	David	Bravo	Carson	Johan	Shim	Western
+boys	120	189	Champ. Round 2	0	F	8-5	Diego	Arias	La Mirada	Rickey	Orsborn	Chaparral
+boys	120	190	Champ. Round 2	0	F	7-0	John	Paredes	South Hills Hs	Sebastian	Velasquez	Santa Fe
+boys	120	191	Champ. Round 2	0	D	6-3	Angel	Cruz- Quintero	Shadow Hills	Gregory	Vargas	Warren
+boys	120	192	Champ. Round 2	0	F	5-4	Elijah	Lopez	Bonita	Austin	Au	San Dimas
+boys	120	193	Champ. Round 2	0	F	17-5	Julian	Lopez	Arroyo (El Monte)	Jayden	Hanna	Oak Hills
+boys	120	194	Cons. Round 1	1	F	8-0	Daniel	Asiss	Beverly Hills	Bentley	Stevens	Temescal Canyon Asb
+boys	120	195	Cons. Round 1	1	F	7-1	Aiden	Oropeza	Bonita	Alexander	Castro	Wilson (Long Beach)
+boys	120	196	Cons. Round 1	1	D	10-3	Reef	Walters	Ventura	Anthony	Covarrubias	Downey
+boys	120	197	Cons. Round 1	1	F	11-4	Damian	Martinez	Temescal Canyon Asb	Adam	Simon	Paramount
+boys	126	198	Champ. Round 2	0	F	3-0	Knox	Espinoza	Poly Technic (Long Beach)	Ayden	Aguilar	Western
+boys	126	199	Champ. Round 2	0	F	6-1	Christopher	Jimenez	Downey	Urijah	Chavez	South Hills Hs
+boys	126	200	Champ. Round 2	0	F	5-2	Abel	Angulo	Coachella Valley	Bronson	Mendez	La Mirada
+boys	126	201	Champ. Round 2	0	F	6-0	Jacob	Hernandez	Ventura	Evan	Schmidt	California (Whittier)
+boys	126	202	Champ. Round 2	0	F	6-0	Isaac	Tessier	South Hills Hs	Michael	De Rosa	Savanna
+boys	126	203	Champ. Round 2	0	F	6-0	Sawyer	Ross	South Torrance	Nicholas	Matsuoka	West Torrance
+boys	126	204	Champ. Round 2	0	F	15-0	Miguel	Solorzano	Temescal Canyon Asb	Ace	Hermogino	Chaparral
+boys	126	205	Champ. Round 2	0	F	6-0	Raymond	Carbajal	Santa Fe	Andrew	Rodriguez	Paramount
+boys	126	206	Cons. Round 1	1	F	11-0	Nodin	Verdugo	La Serna	Bin	Boc	Santa Fe
+boys	126	207	Cons. Round 1	1	F	7-0	Fernando	Cazares	Warren	Ethan	Santos	South Torrance
+boys	126	208	Cons. Round 1	1	F	5-0	James	Weitzel	Bonita	Gabriel	Rodriguez	Santa Fe
+boys	126	209	Cons. Round 1	1	T	18-1	Royal	Hunter	Chaparral	Brayden	Adams	Temescal Canyon Asb
+boys	126	210	Cons. Round 1	1	F	3-0	Jackson	Lussier	El Dorado HS (Placentia)	Aaron	Galvez	La Serna
+boys	126	211	Cons. Round 1	1	T	15-0	Adrian	Vera	Wilson (Long Beach)	Maison	Mendoza	Shadow Hills
+boys	126	212	Cons. Round 1	1	D	12-5	Damian	Palad	La Mirada	Rey	Perla	Downey
+boys	126	213	Cons. Round 1	1	M	15-4	Barron	Luna	Arroyo (El Monte)	Linkin	Lagaso	San Dimas
+boys	132	214	Champ. Round 2	0	T	17-2	Caden	Garriott	South Torrance	Antonio	Montes	El Dorado HS (Placentia)
+boys	132	215	Champ. Round 2	0	F	6-3	Noah	Vazquez	Bonita	Elias	Michel	Santa Fe
+boys	132	216	Champ. Round 2	0	F	3-0	Jayden	Rodriguez	Shadow Hills	Alton	Rodriguez	Chaparral
+boys	132	217	Champ. Round 2	0	T	20-4	Adrian	Enciso	California (Whittier)	Alexander	Flores	Temescal Canyon Asb
+boys	132	218	Champ. Round 2	0	F	6-1	Max	Besneatte	Chaparral	Daniel	Venegas	San Dimas
+boys	132	219	Champ. Round 2	0	F	8-0	Bentley	Lozano	Downey	Michael	Sweida	La Serna
+boys	132	220	Champ. Round 2	0	F	5-11	Adam	Garcia	Oak Hills	Miles	Christensen	Ventura
+boys	132	221	Champ. Round 2	0	F	3-0	Kevin	Evangelista	Paramount	Victor	Sanchez	Coachella Valley
+boys	132	222	Cons. Round 1	1	T	17-1	Emmanuel	Jimenez	Downey	Luis	Chavez Lopez	Warren
+boys	132	223	Cons. Round 1	1	MF	0-0	Elijah	Henandez	Montebello	Pedro	Lucas De Souza Assen	West Torrance
+boys	132	224	Cons. Round 1	1	F	12-2	Royal	Campoverde	Diamond Ranch	Juaquin	Rodgriguez	Paramount
+boys	132	225	Cons. Round 1	1	F	3-0	Matthew	Cass	South Hills Hs	Marshall	Powers	California (Whittier)
+boys	132	226	Cons. Round 1	1	F	3-0	Adrien	Ruiz	Bell Gardens	Jonathan	McCann	Temescal Canyon Asb
+boys	138	227	Champ. Round 2	0	F	16-3	Santos	Montoya	Oak Hills	Peter	Gonzalez	Western
+boys	138	228	Champ. Round 2	0	D	3-0	Richard	Rojas	Warren	Aiden	Southerland	Temescal Canyon Asb
+boys	138	229	Champ. Round 2	0	F	0-0	Kiran	King	South Torrance	Hector	Frausto	Shadow Hills
+boys	138	230	Champ. Round 2	0	F	6-1	William	Travi	Montebello	Braden	Mendez-Grondin	Chaparral
+boys	138	231	Champ. Round 2	0	D	16-9	Mason	Sparks	El Dorado HS (Placentia)	Malakhy	Rodriguez	Downey
+boys	138	232	Champ. Round 2	0	F	12-4	Mason	Peralta	Poly Technic (Long Beach)	Adolfo	Oropeza	Coachella Valley
+boys	138	233	Champ. Round 2	0	F	6-0	Jake	Garcia	Santa Fe	Kobie	Pena	La Serna
+boys	138	234	Champ. Round 2	0	F	3-0	Tyler	Franco	Bonita	Jonathan	Sanabria	Diamond Ranch
+boys	138	235	Cons. Round 1	1	F	13-0	Ivan	Rodriguez	Arroyo (El Monte)	Dean	Martinez	San Dimas
+boys	144	236	Champ. Round 2	0	F	3-0	Chase	Scanlon	El Dorado HS (Placentia)	Roman	Martin-Aguilar	South Hills Hs
+boys	144	237	Champ. Round 2	0	F	9-2	Noah	De La Cueva	Calvary Chapel (Santa Ana)	Troy	Buckland	Chaparral
+boys	144	238	Champ. Round 2	0	F	7-11	Alessandro	Rodriguez	Western	Lucas	Angulo	La Mirada
+boys	144	239	Champ. Round 2	0	F	6-1	Josmar	Morales	Rio Mesa	John	Paul De Leon	West Torrance
+boys	144	240	Champ. Round 2	0	D	10-6	Bayley	Warren	South Torrance	Aedan	Hougland	Chaparral
+boys	144	241	Champ. Round 2	0	F	11-0	Carlos	Gonzalez	Arroyo (El Monte)	Daniel	Valdez	Poly Technic (Long Beach)
+boys	144	242	Champ. Round 2	0	F	6-1	Ryan	Cardenas	Bonita	Sam	De Fazio	Oak Hills
+boys	144	243	Champ. Round 2	0	T	15-0	Ronnie	Quiroa	Warren	Ruben	Martinez	California (Whittier)
+boys	144	244	Cons. Round 1	1	F	9-0	Sawyer	Moiseshyn	Downey	Angel	Rosales	Coachella Valley
+boys	144	245	Cons. Round 1	1	M	15-3	Cole	Bunch	South Torrance	Jesus	Moreno	Shadow Hills
+boys	144	246	Cons. Round 1	1	F	4-0	Maximous	Villalta-Castillo	Diamond Ranch	Jeremiah	Leija	La Serna
+boys	144	247	Cons. Round 1	1	M	8-0	Macalla	Kobayashi	San Dimas	Jonathan	Cisneros	Poly Technic (Long Beach)
+boys	144	248	Cons. Round 1	1	F	3-3	Emilio	Moran	Diamond Ranch	Nicholas	Bastidas	Paramount
+boys	144	249	Cons. Round 1	1	D	5-1	Merric	Carnes	Temescal Canyon Asb	Asher	Martinez	Ventura
+boys	144	250	Cons. Round 1	1	D	6-0	Dylan	Devries	La Mirada	Cesar	Zetina	Savanna
+boys	144	251	Cons. Round 1	1	F	3-0	Adrian	Gasca	Downey	Eduardo	Trujillo	Montebello
+boys	150	252	Champ. Round 2	0	F	11-0	Jacob	Fernandez	Bonita	Jeremiah	Fuentes	Calvary Chapel (Santa Ana)
+boys	150	253	Champ. Round 2	0	M	19-6	Saif	Abdul-Kadhim	Western	Arlo	Ainsworth	Ventura
+boys	150	254	Champ. Round 2	0	D	19-14	Daniel	Southerland	Temescal Canyon Asb	Thiago	Ramirez	El Dorado HS (Placentia)
+boys	150	255	Champ. Round 2	0	F	2-3	Khale	Alston	Oak Hills	Leonardo	Limon	Warren
+boys	150	256	Champ. Round 2	0	F	7-0	Jaicob	Trimble	Chaparral	Aiden	Nguyen	Temescal Canyon Asb
+boys	150	257	Champ. Round 2	0	D	10-3	Evann	Ruiz	Chaparral	Gauge	Morris	Ventura
+boys	150	258	Champ. Round 2	0	F	3-0	Elben	Rodriguez	La Mirada	Charles	Ross	Poly Technic (Long Beach)
+boys	150	259	Champ. Round 2	0	F	3-0	Marcus	Kuo	Arroyo (El Monte)	Gustavo	Reyes	Diamond Ranch
+boys	150	260	Cons. Round 1	1	F	8-1	Aaron	Silva	Paramount	Isaac	Moulton-Sanchez	South Torrance
+boys	150	261	Cons. Round 1	1	D	14-7	Daniel	Espitia	South Hills Hs	Miguel	Canela	Arroyo (El Monte)
+boys	150	262	Cons. Round 1	1	F	10-2	Steven	Hernandez	California (Whittier)	Jeffrey	Alfaro	San Dimas
+boys	150	263	Cons. Round 1	1	F	9-0	Moises	Medina	La Serna	Bobby	Granados	Savanna
+boys	150	264	Cons. Round 1	1	T	15-0	Arlo	Vasquez	Santa Fe	Skyler	Rivera	Coachella Valley
+boys	150	265	Cons. Round 1	1	F	12-1	Noah	Castro	Downey	Frank	Olivas	Shadow Hills
+boys	157	266	Champ. Round 2	0	F	10-5	Nery	Larin	Downey	Ivan	Bon	Arroyo (El Monte)
+boys	157	267	Champ. Round 2	0	M	13-3	Owen	Sarver	Bonita	Julian	Rojas	Downey
+boys	157	268	Champ. Round 2	0	F	6-0	Ivan	Rivas	El Dorado HS (Placentia)	Manuel	Hernandez	Shadow Hills
+boys	157	269	Champ. Round 2	0	F	3-0	Noah	Legesse	Chaparral	Daniel	Gladly	Western
+boys	157	270	Champ. Round 2	0	M	8-0	Justin	Polanco	Bell Gardens	Josiah	Vivas	Bonita
+boys	157	271	Champ. Round 2	0	F	3-0	Philip	Cabral	La Mirada	Jacob	Fickes	Western
+boys	157	272	Champ. Round 2	0	T	18-2	Adrian	Martinez	Oak Hills	Logan	Hurtado	Ventura
+boys	157	273	Champ. Round 2	0	M	12-0	Colton	McEnroe	West Torrance	Damon	Sepulveda	Temescal Canyon Asb
+boys	157	274	Cons. Round 1	1	F	10-0	Kash	Shayegh	Temescal Canyon Asb	Vicente	Murillo	Diamond Ranch
+boys	157	275	Cons. Round 1	1	T	19-3	Samer	Sahli	South Torrance	Carlos	R. Medina	Santa Fe
+boys	157	276	Cons. Round 1	1	F	13-1	Matthew	Torres	La Mirada	Jesus	Ayala	Montebello
+boys	157	277	Cons. Round 1	1	T	16-0	Colyn	Chanthavong	Chaparral	Octavious	Belmonte	Wilson (Long Beach)
+boys	157	278	Cons. Round 1	1	F	6-4	Juan	Ixta	Calvary Chapel (Santa Ana)	Jose	Ochoa Franco	Warren
+boys	157	279	Cons. Round 1	1	M	13-0	Luciano	Edda	Beverly Hills	Samuel	Barajas	South Hills Hs
+boys	157	280	Cons. Round 1	1	F	9-9	Brian	Nguyen	Arroyo (El Monte)	Ethan	Aguilar	California (Whittier)
+boys	165	281	Champ. Round 2	0	F	3-0	Thomas	Jimenez	Bonita	Abel	Chavez	La Serna
+boys	165	282	Champ. Round 2	0	F	0-0	Colton	Seitz	Chaparral	Roberto	Solorio	Bell Gardens
+boys	165	283	Champ. Round 2	0	F	11-1	Sebastian	Nieto	El Dorado HS (Placentia)	Nicholas	Linton	Oak Hills
+boys	165	284	Champ. Round 2	0	F	6-1	Brian	Battulga	South Torrance	Jacob	Pulliam	Temescal Canyon Asb
+boys	165	285	Champ. Round 2	0	D	3-1	Alex	Lachance	Ventura	Jorge	Soria	Downey
+boys	165	286	Champ. Round 2	0	F	9-6	Norbert	Lofe	La Mirada	Ryu	Juarez	Montebello
+boys	165	287	Champ. Round 2	0	T	24-8	Darian	De La Torre	Poly Technic (Long Beach)	Julian	Abundis	Arroyo (El Monte)
+boys	165	288	Champ. Round 2	0	M	13-3	Dario	Ruiz	South Hills Hs	Kyros	Kelaidis	South Torrance
+boys	165	289	Cons. Round 1	1	F	9-3	Nathan	Trejo	Western	Carlos	Perez	Rio Mesa
+boys	165	290	Cons. Round 1	1	F	3-0	Jacob	Lomeli	Downey	Kyler	Boonlua	Wilson (Long Beach)
+boys	165	291	Cons. Round 1	1	F	9-3	Israel	Escobedo	Temescal Canyon Asb	Juan	De Dios Rocha	Coachella Valley
+boys	165	292	Cons. Round 1	1	F	9-1	Alian	Ramos	Warren	Ezekiel	DeLeon Nicdao	Beverly Hills
+boys	175	293	Champ. Round 2	0	T	16-1	Ehren	Thompson	Chaparral	Samuel	Almanza	Warren
+boys	175	294	Champ. Round 2	0	F	12-5	Mario	Vanlizzen	Wilson (Long Beach)	Logan	Duldulao	West Torrance
+boys	175	295	Champ. Round 2	0	D	18-11	Matthew	Meza	Bonita	Omar	Pineda	Downey
+boys	175	296	Champ. Round 2	0	F	6-2	Micah	Cavalluzzi	El Dorado HS (Placentia)	Jose	Macias	Coachella Valley
+boys	175	297	Champ. Round 2	0	T	18-3	Joaquin	Almendariz	Arroyo (El Monte)	Joseph	Oblea	Santa Fe
+boys	175	298	Champ. Round 2	0	F	5-3	Ben	Cox	Calvary Chapel (Santa Ana)	Trystan	Escobar	Western
+boys	175	299	Champ. Round 2	0	D	8-6	Cameron	Lovett	Ventura	Braxton	Chung	Poly Technic (Long Beach)
+boys	175	300	Champ. Round 2	0	F	10-1	Rex	Topete	South Hills Hs	Zander	Laduke	Chaparral
+boys	175	301	Cons. Round 1	1	F	3-0	Geovani	Robles	Savanna	Diego	Martinez	Arroyo (El Monte)
+boys	175	302	Cons. Round 1	1	T	21-2	Malachi	Ioimo	South Torrance	Luz	Valdivia	La Serna
+boys	175	303	Cons. Round 1	1	F	3-0	Damian	Gonzalez	Temescal Canyon Asb	Justin	Telles	California (Whittier)
+boys	175	304	Cons. Round 1	1	INJ	0-0	Wade	Russo	Oak Hills	Mario	Martinez	Bell Gardens
+boys	175	305	Cons. Round 1	1	F	9-0	Ricardo	Alonso	Downey	Liam	Weigel	Shadow Hills
+boys	175	306	Cons. Round 1	1	D	5-1	Vincent	Gonzalez	Savanna	Devin	Morales	Bell Gardens
+boys	175	307	Cons. Round 1	1	F	13-2	Amir	Amraei	South Torrance	Adrienn	Coyners	Rio Mesa
+boys	175	308	Cons. Round 1	1	M	12-1	Leonardo	Gaytan	Temescal Canyon Asb	Zach	Cooprider	Bonita
+boys	190	309	Champ. Round 2	0	F	12-2	Melvin	Cartagena	South Torrance	Daniel	Monge	San Dimas
+boys	190	310	Champ. Round 2	0	F	2-3	Mason	Bagley	Temescal Canyon Asb	Rio	Dumont	Wilson (Long Beach)
+boys	190	311	Champ. Round 2	0	F	5-0	Daniel	A Sanchez	Santa Fe	Angel	Banda	Western
+boys	190	312	Champ. Round 2	0	F	3-0	Harrison	Santos	Bonita	Jorge	Hernandez	Ventura
+boys	190	313	Champ. Round 2	0	T	21-6	Daniel	Nafeh	Beverly Hills	Jacob	Mendoza	Temescal Canyon Asb
+boys	190	314	Champ. Round 2	0	F	7-1	Diego	Mescia	Chaparral	Angello	Tinajero	Paramount
+boys	190	315	Champ. Round 2	0	F	10-9	Julian	Zamora	Warren	Victor	Rincon	Downey
+boys	190	316	Champ. Round 2	0	F	3-0	Nolan	Steinkellner	Chaparral	Jahaziel	Sanchez	Oak Hills
+boys	190	317	Cons. Round 1	1	M	10-2	George	Alvarez	Paramount	Brock	Russell	Calvary Chapel (Santa Ana)
+boys	190	318	Cons. Round 1	1	F	5-1	Gabriel	Gonzales	San Dimas	Deangelo	Maulion-Andrade	Poly Technic (Long Beach)
+boys	215	319	Champ. Round 2	0	F	3-0	Liam	Taylor	Chaparral	Julian	Del Toro	Downey
+boys	215	320	Champ. Round 2	0	F	3-0	Salvador	Santos	Ventura	Aaron	Rivas	Arroyo (El Monte)
+boys	215	321	Champ. Round 2	0	F	3-0	Jayden	Gomez	La Serna	Damian	Alvarez	Rio Mesa
+boys	215	322	Champ. Round 2	0	F	7-0	Jorge	Castro	Temescal Canyon Asb	Raymond	Najera	Western
+boys	215	323	Champ. Round 2	0	F	3-0	Xavier	Ramos	Oak Hills	Jose	Hurtado	La Mirada
+boys	215	324	Champ. Round 2	0	F	0-0	Bryen	Serrano	California (Whittier)	Vince	Rodarte	South Hills Hs
+boys	215	325	Champ. Round 2	0	F	3-0	Max	Bustamante	El Dorado HS (Placentia)	Elijah	Calvo	Temescal Canyon Asb
+boys	215	326	Champ. Round 2	0	D	12-5	Aidan	Tovar	Downey	Jeremy	Martinez	Bonita
+boys	215	327	Cons. Round 1	1	F	4-3	Jeremy	Juarez	Bonita	Jacob	Ortega	Montebello
+boys	215	328	Cons. Round 1	1	D	12-10	Rocco	Cruz	Bonita	Jake	Baum	Chaparral
+boys	215	329	Cons. Round 1	1	F	3-0	Carlos	Barreras	Shadow Hills	George	Rodarte	Coachella Valley
+boys	215	330	Cons. Round 1	1	F	12-3	Phillip	Battle	Paramount	Gabriel	Orozco	La Serna
+boys	215	331	Cons. Round 1	1	F	6-0	Michael	Whitson	Warren	Max	Cortes	West Torrance
+boys	285	332	Champ. Round 2	0	T	19-4	Brian	Haas	Bell Gardens	Emiliano	Castellanos	Warren
+boys	285	333	Champ. Round 2	0	F	10-1	Jesus	Morales-Ruiz	Western	Alexander	Guzman	California (Whittier)
+boys	285	334	Champ. Round 2	0	FF	0-0	Paul	Granillo	Oak Hills	Ryan	Sierra	Arroyo (El Monte)
+boys	285	335	Champ. Round 2	0	D	11-4	Nehemiah	Morgan	Temescal Canyon Asb	Jason	Rodriguez	Chaparral
+boys	285	336	Champ. Round 2	0	F	3-0	Ernest	Jones	Chaparral	Shane	Chufo	El Dorado HS (Placentia)
+boys	285	337	Champ. Round 2	0	INJ	3-0	Aaron	Casco	Coachella Valley	David	Rodriguez Iii	Poly Technic (Long Beach)
+boys	285	338	Champ. Round 2	0	F	4-3	Siale	Sitani	La Mirada	Adam	Abdrabo	West Torrance
+boys	285	339	Champ. Round 2	0	F	3-0	Noah	Lopez	South Hills Hs	Fernando	Lopez Cisneros	Paramount
+boys	106	340	Cons. Round 2	1	T	18-0	Phillip	Bonshire	South Hills Hs	Dashawn	Cooksey	San Dimas
+boys	106	341	Cons. Round 2	1	M	12-2	Alexandro	Cruz-Quintero	Shadow Hills	Christian	Carrera	Diamond Ranch
+boys	106	342	Cons. Round 2	1	F	4-0	Aaron	Hernandez	Warren	Matthew	Meas	Poly Technic (Long Beach)
+boys	106	343	Cons. Round 2	1	M	16-6	Tristan	Nettles	Ventura	Mathew	Calderwood	Temescal Canyon Asb
+boys	106	344	Cons. Round 2	1	M	15-4	Roldan	Martinez	Rio Mesa	Sebastian	Rico	California (Whittier)
+boys	106	345	Cons. Round 2	1	D	5-3	Kevin	Camargo	Coachella Valley	Omar	Martinez-Silva	Wilson (Long Beach)
+boys	106	346	Cons. Round 2	1	F	3-0	Patrick	Krajeski	Santa Fe	Anthony	Luna	Oak Hills
+boys	106	347	Cons. Round 2	1	D	10-3	Jayden	Garcia	La Serna	Nathaniel	Hunt	La Mirada
+boys	113	348	Cons. Round 2	1	F	8-3	Maddyn	Peou	Poly Technic (Long Beach)	Caliden	Kobayashi	San Dimas
+boys	113	349	Cons. Round 2	1	D	14-8	Ethan	Rivera	Chaparral	Logan	Blankenship	El Dorado HS (Placentia)
+boys	113	350	Cons. Round 2	1	T	17-0	Josiah	Matthews	Oak Hills	Damon	Kim	South Torrance
+boys	113	351	Cons. Round 2	1	T	20-2	Lorenzo	Castillo	Calvary Chapel (Santa Ana)	Brantsen	O`brien	Temescal Canyon Asb
+boys	113	352	Cons. Round 2	1	F	11-1	John	Assaf	Bonita	Jacob	Simonian	South Hills Hs
+boys	113	353	Cons. Round 2	1	F	7-3	Armando	Rojas	Paramount	Ian	Gonzalez	California (Whittier)
+boys	113	354	Cons. Round 2	1	D	6-4	Brian	Luna	La Mirada	Dominic	Cortez	Wilson (Long Beach)
+boys	113	355	Cons. Round 2	1	F	5-3	Ayden	Chaidez	Warren	Jason	Knight	Bonita
+boys	120	356	Cons. Round 2	1	F	6-1	Jayden	Hanna	Oak Hills	Dominic	Hernandez	San Dimas
+boys	120	357	Cons. Round 2	1	M	11-0	Daniel	Asiss	Beverly Hills	Austin	Au	San Dimas
+boys	120	358	Cons. Round 2	1	F	3-0	Gregory	Vargas	Warren	Aiden	Oropeza	Bonita
+boys	120	359	Cons. Round 2	1	D	7-2	Sebastian	Velasquez	Santa Fe	Rylan	Fernandez	West Torrance
+boys	120	360	Cons. Round 2	1	F	12-1	Rickey	Orsborn	Chaparral	Shizhuo	Zhang	Diamond Ranch
+boys	120	361	Cons. Round 2	1	F	3-15	Reef	Walters	Ventura	Johan	Shim	Western
+boys	120	362	Cons. Round 2	1	M	18-10	Joshua	Heard	Chaparral	Damian	Martinez	Temescal Canyon Asb
+boys	120	363	Cons. Round 2	1	M	15-6	Matthew	Cisneros	Santa Fe	Jaden	Riemer	El Dorado HS (Placentia)
+boys	126	364	Cons. Round 2	1	F	4-0	Andrew	Rodriguez	Paramount	Nodin	Verdugo	La Serna
+boys	126	365	Cons. Round 2	1	F	6-0	Fernando	Cazares	Warren	Ace	Hermogino	Chaparral
+boys	126	366	Cons. Round 2	1	F	7-6	James	Weitzel	Bonita	Nicholas	Matsuoka	West Torrance
+boys	126	367	Cons. Round 2	1	F	6-0	Michael	De Rosa	Savanna	Royal	Hunter	Chaparral
+boys	126	368	Cons. Round 2	1	T	20-5	Evan	Schmidt	California (Whittier)	Jackson	Lussier	El Dorado HS (Placentia)
+boys	126	369	Cons. Round 2	1	FF	0-0	Adrian	Vera	Wilson (Long Beach)	Bronson	Mendez	La Mirada
+boys	126	370	Cons. Round 2	1	D	10-5	Urijah	Chavez	South Hills Hs	Damian	Palad	La Mirada
+boys	126	371	Cons. Round 2	1	D	8-2	Barron	Luna	Arroyo (El Monte)	Ayden	Aguilar	Western
+boys	132	372	Cons. Round 2	1	D	7-0	Victor	Sanchez	Coachella Valley	Waylan	Romero	Oak Hills
+boys	132	373	Cons. Round 2	1	T	17-2	Miles	Christensen	Ventura	Emmanuel	Jimenez	Downey
+boys	132	374	Cons. Round 2	1	M	13-2	Michael	Sweida	La Serna	Elijah	Henandez	Montebello
+boys	132	375	Cons. Round 2	1	F	3-0	Royal	Campoverde	Diamond Ranch	Daniel	Venegas	San Dimas
+boys	132	376	Cons. Round 2	1	F	3-0	Alexander	Flores	Temescal Canyon Asb	David	Jaimes-Garcia	Diamond Ranch
+boys	132	377	Cons. Round 2	1	F	4-0	Matthew	Cass	South Hills Hs	Alton	Rodriguez	Chaparral
+boys	132	378	Cons. Round 2	1	D	12-11	Adrien	Ruiz	Bell Gardens	Elias	Michel	Santa Fe
+boys	132	379	Cons. Round 2	1	F	4-0	Antonio	Montes	El Dorado HS (Placentia)	Mattheus	Miso	Western
+boys	138	380	Cons. Round 2	1	D	11-6	Jonathan	Sanabria	Diamond Ranch	Andrew	Estrada-Calderon	South Hills Hs
+boys	138	381	Cons. Round 2	1	M	12-3	Kobie	Pena	La Serna	Ivan	Rodriguez	Arroyo (El Monte)
+boys	138	382	Cons. Round 2	1	D	10-6	Beren	Bortolin	Ventura	Adolfo	Oropeza	Coachella Valley
+boys	138	383	Cons. Round 2	1	D	6-3	Malakhy	Rodriguez	Downey	Christopher	Galsim	Wilson (Long Beach)
+boys	138	384	Cons. Round 2	1	F	9-1	Braden	Mendez-Grondin	Chaparral	Andre	Herrera	California (Whittier)
+boys	138	385	Cons. Round 2	1	F	3-0	Hector	Frausto	Shadow Hills	Eduardo	Lara	Paramount
+boys	138	386	Cons. Round 2	1	F	7-4	Aiden	Southerland	Temescal Canyon Asb	Alejandro	Trujillo	Chaparral
+boys	138	387	Cons. Round 2	1	T	19-2	Peter	Gonzalez	Western	Howard	Tran	Savanna
+boys	144	388	Cons. Round 2	1	F	10-0	Sawyer	Moiseshyn	Downey	Ruben	Martinez	California (Whittier)
+boys	144	389	Cons. Round 2	1	F	11-1	Cole	Bunch	South Torrance	Sam	De Fazio	Oak Hills
+boys	144	390	Cons. Round 2	1	D	3-0	Daniel	Valdez	Poly Technic (Long Beach)	Maximous	Villalta-Castillo	Diamond Ranch
+boys	144	391	Cons. Round 2	1	F	5-0	Aedan	Hougland	Chaparral	Macalla	Kobayashi	San Dimas
+boys	144	392	Cons. Round 2	1	D	14-10	John	Paul De Leon	West Torrance	Emilio	Moran	Diamond Ranch
+boys	144	393	Cons. Round 2	1	M	8-0	Merric	Carnes	Temescal Canyon Asb	Lucas	Angulo	La Mirada
+boys	144	394	Cons. Round 2	1	M	12-3	Dylan	Devries	La Mirada	Troy	Buckland	Chaparral
+boys	144	395	Cons. Round 2	1	F	3-0	Adrian	Gasca	Downey	Roman	Martin-Aguilar	South Hills Hs
+boys	150	396	Cons. Round 2	1	D	10-5	Evan	Bahn	West Torrance	Gustavo	Reyes	Diamond Ranch
+boys	150	397	Cons. Round 2	1	F	5-3	Charles	Ross	Poly Technic (Long Beach)	Aaron	Silva	Paramount
+boys	150	398	Cons. Round 2	1	F	3-0	Gauge	Morris	Ventura	Daniel	Espitia	South Hills Hs
+boys	150	399	Cons. Round 2	1	M	18-5	Steven	Hernandez	California (Whittier)	Aiden	Nguyen	Temescal Canyon Asb
+boys	150	400	Cons. Round 2	1	F	7-5	Leonardo	Limon	Warren	Moises	Medina	La Serna
+boys	150	401	Cons. Round 2	1	M	11-3	Thiago	Ramirez	El Dorado HS (Placentia)	Arlo	Vasquez	Santa Fe
+boys	150	402	Cons. Round 2	1	T	17-0	Arlo	Ainsworth	Ventura	Noah	Castro	Downey
+boys	150	403	Cons. Round 2	1	T	19-4	Jeremiah	Fuentes	Calvary Chapel (Santa Ana)	Keanu	Kubo	Wilson (Long Beach)
+boys	157	404	Cons. Round 2	1	M	18-4	Damon	Sepulveda	Temescal Canyon Asb	Christian	Villapando	South Hills Hs
+boys	157	405	Cons. Round 2	1	F	10-11	Logan	Hurtado	Ventura	Kash	Shayegh	Temescal Canyon Asb
+boys	157	406	Cons. Round 2	1	F	4-0	Jacob	Fickes	Western	Samer	Sahli	South Torrance
+boys	157	407	Cons. Round 2	1	F	3-1	Matthew	Torres	La Mirada	Josiah	Vivas	Bonita
+boys	157	408	Cons. Round 2	1	F	0-8	Daniel	Gladly	Western	Colyn	Chanthavong	Chaparral
+boys	157	409	Cons. Round 2	1	F	3-0	Manuel	Hernandez	Shadow Hills	Juan	Ixta	Calvary Chapel (Santa Ana)
+boys	157	410	Cons. Round 2	1	F	7-3	Julian	Rojas	Downey	Luciano	Edda	Beverly Hills
+boys	157	411	Cons. Round 2	1	F	11-6	Ivan	Bon	Arroyo (El Monte)	Brian	Nguyen	Arroyo (El Monte)
+boys	165	412	Cons. Round 2	1	INJ	11-0	Kyros	Kelaidis	South Torrance	Jadrien	Moreno	Santa Fe
+boys	165	413	Cons. Round 2	1	F	9-10	Julian	Abundis	Arroyo (El Monte)	Nathan	Trejo	Western
+boys	165	414	Cons. Round 2	1	F	7-1	Ryu	Juarez	Montebello	Jacob	Lomeli	Downey
+boys	165	415	Cons. Round 2	1	F	7-0	Jorge	Soria	Downey	David	Valentine	West Torrance
+boys	165	416	Cons. Round 2	1	M	13-1	Giran	Matteo	Calvary Chapel (Santa Ana)	Jacob	Pulliam	Temescal Canyon Asb
+boys	165	417	Cons. Round 2	1	F	7-0	Nicholas	Linton	Oak Hills	Israel	Escobedo	Temescal Canyon Asb
+boys	165	418	Cons. Round 2	1	D	11-8	Roberto	Solorio	Bell Gardens	Alian	Ramos	Warren
+boys	165	419	Cons. Round 2	1	D	7-6	Grant	Nast	Chaparral	Abel	Chavez	La Serna
+boys	175	420	Cons. Round 2	1	F	3-0	Zander	Laduke	Chaparral	Geovani	Robles	Savanna
+boys	175	421	Cons. Round 2	1	M	17-5	Braxton	Chung	Poly Technic (Long Beach)	Malachi	Ioimo	South Torrance
+boys	175	422	Cons. Round 2	1	F	9-3	Trystan	Escobar	Western	Damian	Gonzalez	Temescal Canyon Asb
+boys	175	423	Cons. Round 2	1	F	10-1	Joseph	Oblea	Santa Fe	Wade	Russo	Oak Hills
+boys	175	424	Cons. Round 2	1	F	4-0	Jose	Macias	Coachella Valley	Ricardo	Alonso	Downey
+boys	175	425	Cons. Round 2	1	D	9-2	Omar	Pineda	Downey	Vincent	Gonzalez	Savanna
+boys	175	426	Cons. Round 2	1	F	8-6	Logan	Duldulao	West Torrance	Amir	Amraei	South Torrance
+boys	175	427	Cons. Round 2	1	D	7-2	Leonardo	Gaytan	Temescal Canyon Asb	Samuel	Almanza	Warren
+boys	190	428	Cons. Round 2	1	F	6-0	Jahaziel	Sanchez	Oak Hills	Adam	Ransoh	Coachella Valley
+boys	190	429	Cons. Round 2	1	F	3-0	Victor	Rincon	Downey	George	Alvarez	Paramount
+boys	190	430	Cons. Round 2	1	FF	0-0	Angello	Tinajero	Paramount	Joseph	Marquez	La Mirada
+boys	190	431	Cons. Round 2	1	D	13-6	Jacob	Mendoza	Temescal Canyon Asb	Jayden	Scott	El Dorado HS (Placentia)
+boys	190	432	Cons. Round 2	1	F	8-0	Jorge	Hernandez	Ventura	Ismael	Carrillo	Savanna
+boys	190	433	Cons. Round 2	1	F	6-16	Santiago	Parra	Montebello	Angel	Banda	Western
+boys	190	434	Cons. Round 2	1	F	6-5	Gabriel	Gonzales	San Dimas	Rio	Dumont	Wilson (Long Beach)
+boys	190	435	Cons. Round 2	1	D	3-2	Michael	Heredia	Arroyo (El Monte)	Daniel	Monge	San Dimas
+boys	215	436	Cons. Round 2	1	F	8-6	Ever	Hernandez	Wilson (Long Beach)	Jeremy	Martinez	Bonita
+boys	215	437	Cons. Round 2	1	F	7-0	Jeremy	Juarez	Bonita	Elijah	Calvo	Temescal Canyon Asb
+boys	215	438	Cons. Round 2	1	F	3-0	Vince	Rodarte	South Hills Hs	Rocco	Cruz	Bonita
+boys	215	439	Cons. Round 2	1	F	3-6	Carlos	Barreras	Shadow Hills	Jose	Hurtado	La Mirada
+boys	215	440	Cons. Round 2	1	M	10-1	Raymond	Najera	Western	Victor	Romo	San Dimas
+boys	215	441	Cons. Round 2	1	D	11-10	Phillip	Battle	Paramount	Damian	Alvarez	Rio Mesa
+boys	215	442	Cons. Round 2	1	F	6-0	Michael	Whitson	Warren	Aaron	Rivas	Arroyo (El Monte)
+boys	215	443	Cons. Round 2	1	F	6-0	Julian	Del Toro	Downey	Johnny	Nieto	Savanna
+boys	285	444	Cons. Round 2	1	F	4-5	Nicholas	Ceballos	Savanna	Fernando	Lopez Cisneros	Paramount
+boys	285	445	Cons. Round 2	1	FF	0-0	Evan	Garcia	Shadow Hills	David	Rodriguez Iii	Poly Technic (Long Beach)
+boys	285	446	Cons. Round 2	1	F	4-0	Shane	Chufo	El Dorado HS (Placentia)	Sean	Ponce	Bonita
+boys	285	447	Cons. Round 2	1	F	0-0	Jason	Rodriguez	Chaparral	Wyatt	Smith	Calvary Chapel (Santa Ana)
+boys	285	448	Cons. Round 2	1	FF	0-0	Hunter	Bagley	Temescal Canyon Asb	Ryan	Sierra	Arroyo (El Monte)
+boys	285	449	Cons. Round 2	1	F	6-0	Alexander	Guzman	California (Whittier)	Idaho	Williams	Wilson (Long Beach)
+boys	285	450	Cons. Round 2	1	INJ	0-0	Christian	Partida	Rio Mesa	Emiliano	Castellanos	Warren
+boys	106	451	Quarterfinal	0	T	17-2	Kevin	Martinez	Western	Diego	Perez	Downey
+boys	106	452	Quarterfinal	0	F	9-2	Axel	Beltran	Santa Fe	Ishmael	Mendez	South Torrance
+boys	106	453	Quarterfinal	0	D	5-4	Samuel	Barajas	Downey	Madden	Gonzalez	Chaparral
+boys	106	454	Quarterfinal	0	D	6-2	Blake	Goco	Western	Kayne	Dadivas	West Torrance
+boys	106	455	Cons. Round 3	1	D	13-10	Phillip	Bonshire	South Hills Hs	Alexandro	Cruz-Quintero	Shadow Hills
+boys	106	456	Cons. Round 3	1	T	18-2	Aaron	Hernandez	Warren	Tristan	Nettles	Ventura
+boys	106	457	Cons. Round 3	1	F	3-0	Kevin	Camargo	Coachella Valley	Roldan	Martinez	Rio Mesa
+boys	106	458	Cons. Round 3	1	F	12-2	Patrick	Krajeski	Santa Fe	Jayden	Garcia	La Serna
+boys	113	459	Quarterfinal	0	F	10-1	Julian	Bigueur	Chaparral	Ernesto	Delgadillo	Chaparral
+boys	113	460	Quarterfinal	0	T	15-0	Ace	That	Downey	Martin	Ornelas	Poly Technic (Long Beach)
+boys	113	461	Quarterfinal	0	D	6-3	Josiah	Vasquez	Downey	Brendan	Krieger	San Dimas
+boys	113	462	Quarterfinal	0	FF	0-0	Issa	Saito	West Torrance	Jacob	Truong	La Mirada
+boys	113	463	Cons. Round 3	1	F	12-4	Ethan	Rivera	Chaparral	Maddyn	Peou	Poly Technic (Long Beach)
+boys	113	464	Cons. Round 3	1	D	7-5	Josiah	Matthews	Oak Hills	Lorenzo	Castillo	Calvary Chapel (Santa Ana)
+boys	113	465	Cons. Round 3	1	F	6-1	Armando	Rojas	Paramount	John	Assaf	Bonita
+boys	113	466	Cons. Round 3	1	M	14-6	Brian	Luna	La Mirada	Ayden	Chaidez	Warren
+boys	120	467	Quarterfinal	0	F	3-0	Ivan	Angulo	Coachella Valley	Enrique	Martinez	Bell Gardens
+boys	120	468	Quarterfinal	0	F	3-0	Diego	Arias	La Mirada	David	Bravo	Carson
+boys	120	469	Quarterfinal	0	D	5-3	Angel	Cruz- Quintero	Shadow Hills	John	Paredes	South Hills Hs
+boys	120	470	Quarterfinal	0	F	8-0	Julian	Lopez	Arroyo (El Monte)	Elijah	Lopez	Bonita
+boys	120	471	Cons. Round 3	1	F	8-5	Jayden	Hanna	Oak Hills	Daniel	Asiss	Beverly Hills
+boys	120	472	Cons. Round 3	1	T	17-1	Gregory	Vargas	Warren	Sebastian	Velasquez	Santa Fe
+boys	120	473	Cons. Round 3	1	F	5-5	Rickey	Orsborn	Chaparral	Reef	Walters	Ventura
+boys	120	474	Cons. Round 3	1	F	8-7	Joshua	Heard	Chaparral	Matthew	Cisneros	Santa Fe
+boys	126	475	Quarterfinal	0	F	3-0	Christopher	Jimenez	Downey	Knox	Espinoza	Poly Technic (Long Beach)
+boys	126	476	Quarterfinal	0	F	11-0	Abel	Angulo	Coachella Valley	Jacob	Hernandez	Ventura
+boys	126	477	Quarterfinal	0	F	7-1	Isaac	Tessier	South Hills Hs	Sawyer	Ross	South Torrance
+boys	126	478	Quarterfinal	0	F	6-1	Raymond	Carbajal	Santa Fe	Miguel	Solorzano	Temescal Canyon Asb
+boys	126	479	Cons. Round 3	1	F	3-0	Andrew	Rodriguez	Paramount	Fernando	Cazares	Warren
+boys	126	480	Cons. Round 3	1	FF	0-0	James	Weitzel	Bonita	Michael	De Rosa	Savanna
+boys	126	481	Cons. Round 3	1	F	3-0	Evan	Schmidt	California (Whittier)	Adrian	Vera	Wilson (Long Beach)
+boys	126	482	Cons. Round 3	1	M	12-2	Barron	Luna	Arroyo (El Monte)	Urijah	Chavez	South Hills Hs
+boys	132	483	Quarterfinal	0	F	8-3	Caden	Garriott	South Torrance	Noah	Vazquez	Bonita
+boys	132	484	Quarterfinal	0	F	10-9	Jayden	Rodriguez	Shadow Hills	Adrian	Enciso	California (Whittier)
+boys	132	485	Quarterfinal	0	D	15-9	Max	Besneatte	Chaparral	Bentley	Lozano	Downey
+boys	132	486	Quarterfinal	0	F	7-0	Kevin	Evangelista	Paramount	Adam	Garcia	Oak Hills
+boys	132	487	Cons. Round 3	1	F	7-3	Victor	Sanchez	Coachella Valley	Miles	Christensen	Ventura
+boys	132	488	Cons. Round 3	1	F	5-12	Royal	Campoverde	Diamond Ranch	Michael	Sweida	La Serna
+boys	132	489	Cons. Round 3	1	D	9-8	Matthew	Cass	South Hills Hs	Alexander	Flores	Temescal Canyon Asb
+boys	132	490	Cons. Round 3	1	T	15-0	Antonio	Montes	El Dorado HS (Placentia)	Adrien	Ruiz	Bell Gardens
+boys	138	491	Quarterfinal	0	M	11-0	Santos	Montoya	Oak Hills	Richard	Rojas	Warren
+boys	138	492	Quarterfinal	0	F	12-11	William	Travi	Montebello	Kiran	King	South Torrance
+boys	138	493	Quarterfinal	0	FF	0-0	Mason	Sparks	El Dorado HS (Placentia)	Mason	Peralta	Poly Technic (Long Beach)
+boys	138	494	Quarterfinal	0	F	8-2	Tyler	Franco	Bonita	Jake	Garcia	Santa Fe
+boys	138	495	Cons. Round 3	1	F	0-3	Jonathan	Sanabria	Diamond Ranch	Kobie	Pena	La Serna
+boys	138	496	Cons. Round 3	1	F	10-2	Malakhy	Rodriguez	Downey	Beren	Bortolin	Ventura
+boys	138	497	Cons. Round 3	1	F	5-6	Hector	Frausto	Shadow Hills	Braden	Mendez-Grondin	Chaparral
+boys	138	498	Cons. Round 3	1	INJ	0-0	Aiden	Southerland	Temescal Canyon Asb	Peter	Gonzalez	Western
+boys	144	499	Quarterfinal	0	F	9-7	Chase	Scanlon	El Dorado HS (Placentia)	Noah	De La Cueva	Calvary Chapel (Santa Ana)
+boys	144	500	Quarterfinal	0	F	8-5	Alessandro	Rodriguez	Western	Josmar	Morales	Rio Mesa
+boys	144	501	Quarterfinal	0	F	4-0	Bayley	Warren	South Torrance	Carlos	Gonzalez	Arroyo (El Monte)
+boys	144	502	Quarterfinal	0	T	15-0	Ronnie	Quiroa	Warren	Ryan	Cardenas	Bonita
+boys	144	503	Cons. Round 3	1	D	10-5	Cole	Bunch	South Torrance	Sawyer	Moiseshyn	Downey
+boys	144	504	Cons. Round 3	1	D	7-0	Aedan	Hougland	Chaparral	Daniel	Valdez	Poly Technic (Long Beach)
+boys	144	505	Cons. Round 3	1	T	17-0	Merric	Carnes	Temescal Canyon Asb	John	Paul De Leon	West Torrance
+boys	144	506	Cons. Round 3	1	D	11-4	Adrian	Gasca	Downey	Dylan	Devries	La Mirada
+boys	150	507	Quarterfinal	0	D	4-0	Jacob	Fernandez	Bonita	Saif	Abdul-Kadhim	Western
+boys	150	508	Quarterfinal	0	F	6-1	Daniel	Southerland	Temescal Canyon Asb	Khale	Alston	Oak Hills
+boys	150	509	Quarterfinal	0	F	5-3	Jaicob	Trimble	Chaparral	Evann	Ruiz	Chaparral
+boys	150	510	Quarterfinal	0	INJ	5-0	Marcus	Kuo	Arroyo (El Monte)	Elben	Rodriguez	La Mirada
+boys	150	511	Cons. Round 3	1	F	3-0	Charles	Ross	Poly Technic (Long Beach)	Evan	Bahn	West Torrance
+boys	150	512	Cons. Round 3	1	F	4-3	Gauge	Morris	Ventura	Steven	Hernandez	California (Whittier)
+boys	150	513	Cons. Round 3	1	FF	0-0	Leonardo	Limon	Warren	Thiago	Ramirez	El Dorado HS (Placentia)
+boys	150	514	Cons. Round 3	1	F	10-0	Arlo	Ainsworth	Ventura	Jeremiah	Fuentes	Calvary Chapel (Santa Ana)
+boys	157	515	Quarterfinal	0	DQ	3-9	Nery	Larin	Downey	Owen	Sarver	Bonita
+boys	157	516	Quarterfinal	0	F	11-0	Ivan	Rivas	El Dorado HS (Placentia)	Noah	Legesse	Chaparral
+boys	157	517	Quarterfinal	0	F	16-2	Philip	Cabral	La Mirada	Justin	Polanco	Bell Gardens
+boys	157	518	Quarterfinal	0	M	13-0	Colton	McEnroe	West Torrance	Adrian	Martinez	Oak Hills
+boys	157	519	Cons. Round 3	1	D	8-4	Damon	Sepulveda	Temescal Canyon Asb	Logan	Hurtado	Ventura
+boys	157	520	Cons. Round 3	1	D	7-0	Jacob	Fickes	Western	Matthew	Torres	La Mirada
+boys	157	521	Cons. Round 3	1	F	3-0	Manuel	Hernandez	Shadow Hills	Daniel	Gladly	Western
+boys	157	522	Cons. Round 3	1	D	3-2	Julian	Rojas	Downey	Ivan	Bon	Arroyo (El Monte)
+boys	165	523	Quarterfinal	0	F	6-1	Thomas	Jimenez	Bonita	Colton	Seitz	Chaparral
+boys	165	524	Quarterfinal	0	F	7-5	Brian	Battulga	South Torrance	Sebastian	Nieto	El Dorado HS (Placentia)
+boys	165	525	Quarterfinal	0	F	8-3	Alex	Lachance	Ventura	Norbert	Lofe	La Mirada
+boys	165	526	Quarterfinal	0	T	15-0	Dario	Ruiz	South Hills Hs	Darian	De La Torre	Poly Technic (Long Beach)
+boys	165	527	Cons. Round 3	1	T	27-11	Kyros	Kelaidis	South Torrance	Julian	Abundis	Arroyo (El Monte)
+boys	165	528	Cons. Round 3	1	M	9-1	Jorge	Soria	Downey	Ryu	Juarez	Montebello
+boys	165	529	Cons. Round 3	1	F	16-2	Giran	Matteo	Calvary Chapel (Santa Ana)	Nicholas	Linton	Oak Hills
+boys	165	530	Cons. Round 3	1	F	0-3	Grant	Nast	Chaparral	Roberto	Solorio	Bell Gardens
+boys	175	531	Quarterfinal	0	T	18-3	Ehren	Thompson	Chaparral	Mario	Vanlizzen	Wilson (Long Beach)
+boys	175	532	Quarterfinal	0	F	3-1	Micah	Cavalluzzi	El Dorado HS (Placentia)	Matthew	Meza	Bonita
+boys	175	533	Quarterfinal	0	F	3-0	Joaquin	Almendariz	Arroyo (El Monte)	Ben	Cox	Calvary Chapel (Santa Ana)
+boys	175	534	Quarterfinal	0	M	12-0	Rex	Topete	South Hills Hs	Cameron	Lovett	Ventura
+boys	175	535	Cons. Round 3	1	FF	0-0	Zander	Laduke	Chaparral	Braxton	Chung	Poly Technic (Long Beach)
+boys	175	536	Cons. Round 3	1	F	3-0	Trystan	Escobar	Western	Joseph	Oblea	Santa Fe
+boys	175	537	Cons. Round 3	1	F	5-1	Jose	Macias	Coachella Valley	Omar	Pineda	Downey
+boys	175	538	Cons. Round 3	1	F	3-0	Logan	Duldulao	West Torrance	Leonardo	Gaytan	Temescal Canyon Asb
+boys	190	539	Quarterfinal	0	T	17-2	Melvin	Cartagena	South Torrance	Mason	Bagley	Temescal Canyon Asb
+boys	190	540	Quarterfinal	0	F	3-0	Harrison	Santos	Bonita	Daniel	A Sanchez	Santa Fe
+boys	190	541	Quarterfinal	0	D	4-1	Daniel	Nafeh	Beverly Hills	Diego	Mescia	Chaparral
+boys	190	542	Quarterfinal	0	F	3-0	Nolan	Steinkellner	Chaparral	Julian	Zamora	Warren
+boys	190	543	Cons. Round 3	1	INJ	7-1	Jahaziel	Sanchez	Oak Hills	Victor	Rincon	Downey
+boys	190	544	Cons. Round 3	1	F	11-1	Angello	Tinajero	Paramount	Jacob	Mendoza	Temescal Canyon Asb
+boys	190	545	Cons. Round 3	1	F	4-0	Jorge	Hernandez	Ventura	Santiago	Parra	Montebello
+boys	190	546	Cons. Round 3	1	F	7-0	Gabriel	Gonzales	San Dimas	Michael	Heredia	Arroyo (El Monte)
+boys	215	547	Quarterfinal	0	INJ	0-0	Liam	Taylor	Chaparral	Salvador	Santos	Ventura
+boys	215	548	Quarterfinal	0	T	16-1	Jorge	Castro	Temescal Canyon Asb	Jayden	Gomez	La Serna
+boys	215	549	Quarterfinal	0	F	0-3	Xavier	Ramos	Oak Hills	Bryen	Serrano	California (Whittier)
+boys	215	550	Quarterfinal	0	F	15-5	Aidan	Tovar	Downey	Max	Bustamante	El Dorado HS (Placentia)
+boys	215	551	Cons. Round 3	1	F	3-0	Jeremy	Juarez	Bonita	Ever	Hernandez	Wilson (Long Beach)
+boys	215	552	Cons. Round 3	1	F	5-0	Vince	Rodarte	South Hills Hs	Carlos	Barreras	Shadow Hills
+boys	215	553	Cons. Round 3	1	M	12-3	Phillip	Battle	Paramount	Raymond	Najera	Western
+boys	215	554	Cons. Round 3	1	F	3-0	Michael	Whitson	Warren	Julian	Del Toro	Downey
+boys	285	555	Quarterfinal	0	F	13-2	Brian	Haas	Bell Gardens	Jesus	Morales-Ruiz	Western
+boys	285	556	Quarterfinal	0	D	5-4	Paul	Granillo	Oak Hills	Nehemiah	Morgan	Temescal Canyon Asb
+boys	285	557	Quarterfinal	0	F	8-1	Ernest	Jones	Chaparral	Aaron	Casco	Coachella Valley
+boys	285	558	Quarterfinal	0	F	3-0	Noah	Lopez	South Hills Hs	Siale	Sitani	La Mirada
+boys	285	559	Cons. Round 3	1	F	3-0	Nicholas	Ceballos	Savanna	Adam	Abdrabo	West Torrance
+boys	285	560	Cons. Round 3	1	F	0-3	Shane	Chufo	El Dorado HS (Placentia)	Evan	Garcia	Shadow Hills
+boys	285	561	Cons. Round 3	1	F	3-0	Jason	Rodriguez	Chaparral	Hunter	Bagley	Temescal Canyon Asb
+boys	285	562	Cons. Round 3	1	F	7-0	Christian	Partida	Rio Mesa	Alexander	Guzman	California (Whittier)
+boys	106	563	Cons. Round 4	1	F	7-0	Ishmael	Mendez	South Torrance	Phillip	Bonshire	South Hills Hs
+boys	106	564	Cons. Round 4	1	D	9-2	Diego	Perez	Downey	Aaron	Hernandez	Warren
+boys	106	565	Cons. Round 4	1	M	12-2	Kayne	Dadivas	West Torrance	Kevin	Camargo	Coachella Valley
+boys	106	566	Cons. Round 4	1	F	3-0	Madden	Gonzalez	Chaparral	Patrick	Krajeski	Santa Fe
+boys	113	567	Cons. Round 4	1	T	17-0	Martin	Ornelas	Poly Technic (Long Beach)	Ethan	Rivera	Chaparral
+boys	113	568	Cons. Round 4	1	M	13-3	Ernesto	Delgadillo	Chaparral	Josiah	Matthews	Oak Hills
+boys	113	569	Cons. Round 4	1	DQ	0-0	Armando	Rojas	Paramount	Jacob	Truong	La Mirada
+boys	113	570	Cons. Round 4	1	M	12-3	Brendan	Krieger	San Dimas	Brian	Luna	La Mirada
+boys	120	571	Cons. Round 4	1	F	18-10	David	Bravo	Carson	Jayden	Hanna	Oak Hills
+boys	120	572	Cons. Round 4	1	D	6-2	Gregory	Vargas	Warren	Enrique	Martinez	Bell Gardens
+boys	120	573	Cons. Round 4	1	D	9-6	Elijah	Lopez	Bonita	Rickey	Orsborn	Chaparral
+boys	120	574	Cons. Round 4	1	T	16-1	John	Paredes	South Hills Hs	Joshua	Heard	Chaparral
+boys	126	575	Cons. Round 4	1	D	10-8	Jacob	Hernandez	Ventura	Andrew	Rodriguez	Paramount
+boys	126	576	Cons. Round 4	1	T	17-2	Knox	Espinoza	Poly Technic (Long Beach)	James	Weitzel	Bonita
+boys	126	577	Cons. Round 4	1	T	16-0	Miguel	Solorzano	Temescal Canyon Asb	Evan	Schmidt	California (Whittier)
+boys	126	578	Cons. Round 4	1	D	2-0	Barron	Luna	Arroyo (El Monte)	Sawyer	Ross	South Torrance
+boys	132	579	Cons. Round 4	1	F	3-0	Adrian	Enciso	California (Whittier)	Victor	Sanchez	Coachella Valley
+boys	132	580	Cons. Round 4	1	F	12-2	Noah	Vazquez	Bonita	Royal	Campoverde	Diamond Ranch
+boys	132	581	Cons. Round 4	1	F	3-0	Matthew	Cass	South Hills Hs	Adam	Garcia	Oak Hills
+boys	132	582	Cons. Round 4	1	M	12-2	Antonio	Montes	El Dorado HS (Placentia)	Bentley	Lozano	Downey
+boys	138	583	Cons. Round 4	1	F	10-1	Kiran	King	South Torrance	Jonathan	Sanabria	Diamond Ranch
+boys	138	584	Cons. Round 4	1	M	12-3	Richard	Rojas	Warren	Malakhy	Rodriguez	Downey
+boys	138	585	Cons. Round 4	1	F	10-0	Hector	Frausto	Shadow Hills	Jake	Garcia	Santa Fe
+boys	138	586	Cons. Round 4	1	FF	0-0	Aiden	Southerland	Temescal Canyon Asb	Mason	Peralta	Poly Technic (Long Beach)
+boys	144	587	Cons. Round 4	1	F	6-0	Josmar	Morales	Rio Mesa	Cole	Bunch	South Torrance
+boys	144	588	Cons. Round 4	1	D	11-7	Noah	De La Cueva	Calvary Chapel (Santa Ana)	Aedan	Hougland	Chaparral
+boys	144	589	Cons. Round 4	1	D	16-10	Ryan	Cardenas	Bonita	Merric	Carnes	Temescal Canyon Asb
+boys	144	590	Cons. Round 4	1	D	10-4	Adrian	Gasca	Downey	Carlos	Gonzalez	Arroyo (El Monte)
+boys	150	591	Cons. Round 4	1	F	7-5	Charles	Ross	Poly Technic (Long Beach)	Khale	Alston	Oak Hills
+boys	150	592	Cons. Round 4	1	T	19-3	Saif	Abdul-Kadhim	Western	Gauge	Morris	Ventura
+boys	150	593	Cons. Round 4	1	MF	0-0	Leonardo	Limon	Warren	Elben	Rodriguez	La Mirada
+boys	150	594	Cons. Round 4	1	F	6-0	Arlo	Ainsworth	Ventura	Evann	Ruiz	Chaparral
+boys	157	595	Cons. Round 4	1	T	15-0	Damon	Sepulveda	Temescal Canyon Asb	Noah	Legesse	Chaparral
+boys	157	596	Cons. Round 4	1	DQ	0-0	Jacob	Fickes	Western	Owen	Sarver	Bonita
+boys	157	597	Cons. Round 4	1	D	6-2	Manuel	Hernandez	Shadow Hills	Adrian	Martinez	Oak Hills
+boys	157	598	Cons. Round 4	1	D	9-6	Justin	Polanco	Bell Gardens	Julian	Rojas	Downey
+boys	165	599	Cons. Round 4	1	F	6-3	Kyros	Kelaidis	South Torrance	Sebastian	Nieto	El Dorado HS (Placentia)
+boys	165	600	Cons. Round 4	1	F	0-0	Jorge	Soria	Downey	Colton	Seitz	Chaparral
+boys	165	601	Cons. Round 4	1	F	6-0	Darian	De La Torre	Poly Technic (Long Beach)	Giran	Matteo	Calvary Chapel (Santa Ana)
+boys	165	602	Cons. Round 4	1	F	11-1	Norbert	Lofe	La Mirada	Grant	Nast	Chaparral
+boys	175	603	Cons. Round 4	1	F	6-1	Matthew	Meza	Bonita	Zander	Laduke	Chaparral
+boys	175	604	Cons. Round 4	1	F	4-4	Trystan	Escobar	Western	Mario	Vanlizzen	Wilson (Long Beach)
+boys	175	605	Cons. Round 4	1	F	14-3	Cameron	Lovett	Ventura	Jose	Macias	Coachella Valley
+boys	175	606	Cons. Round 4	1	F	0-0	Logan	Duldulao	West Torrance	Ben	Cox	Calvary Chapel (Santa Ana)
+boys	190	607	Cons. Round 4	1	F	5-1	Jahaziel	Sanchez	Oak Hills	Daniel	A Sanchez	Santa Fe
+boys	190	608	Cons. Round 4	1	F	3-0	Mason	Bagley	Temescal Canyon Asb	Angello	Tinajero	Paramount
+boys	190	609	Cons. Round 4	1	INJ	9-1	Julian	Zamora	Warren	Jorge	Hernandez	Ventura
+boys	190	610	Cons. Round 4	1	F	3-0	Diego	Mescia	Chaparral	Gabriel	Gonzales	San Dimas
+boys	215	611	Cons. Round 4	1	F	3-13	Jeremy	Juarez	Bonita	Jayden	Gomez	La Serna
+boys	215	612	Cons. Round 4	1	INJ	0-0	Vince	Rodarte	South Hills Hs	Salvador	Santos	Ventura
+boys	215	613	Cons. Round 4	1	F	12-6	Max	Bustamante	El Dorado HS (Placentia)	Phillip	Battle	Paramount
+boys	215	614	Cons. Round 4	1	F	0-0	Bryen	Serrano	California (Whittier)	Michael	Whitson	Warren
+boys	285	615	Cons. Round 4	1	F	3-0	Nehemiah	Morgan	Temescal Canyon Asb	Nicholas	Ceballos	Savanna
+boys	285	616	Cons. Round 4	1	F	3-0	Jesus	Morales-Ruiz	Western	Shane	Chufo	El Dorado HS (Placentia)
+boys	285	617	Cons. Round 4	1	F	11-5	Siale	Sitani	La Mirada	Jason	Rodriguez	Chaparral
+boys	285	618	Cons. Round 4	1	F	0-0	Aaron	Casco	Coachella Valley	Christian	Partida	Rio Mesa
+boys	106	619	Semifinal	0	T	15-0	Kevin	Martinez	Western	Axel	Beltran	Santa Fe
+boys	106	620	Semifinal	0	D	15-11	Blake	Goco	Western	Samuel	Barajas	Downey
+boys	106	621	Cons. Round 5	1	M	13-4	Diego	Perez	Downey	Ishmael	Mendez	South Torrance
+boys	106	622	Cons. Round 5	1	M	11-3	Kayne	Dadivas	West Torrance	Madden	Gonzalez	Chaparral
+boys	113	623	Semifinal	0	F	15-1	Julian	Bigueur	Chaparral	Ace	That	Downey
+boys	113	624	Semifinal	0	T	22-1	Josiah	Vasquez	Downey	Issa	Saito	West Torrance
+boys	113	625	Cons. Round 5	1	F	9-0	Martin	Ornelas	Poly Technic (Long Beach)	Ernesto	Delgadillo	Chaparral
+boys	113	626	Cons. Round 5	1	F	14-1	Brendan	Krieger	San Dimas	Armando	Rojas	Paramount
+boys	120	627	Semifinal	0	M	15-2	Ivan	Angulo	Coachella Valley	Diego	Arias	La Mirada
+boys	120	628	Semifinal	0	M	10-0	Julian	Lopez	Arroyo (El Monte)	Angel	Cruz- Quintero	Shadow Hills
+boys	120	629	Cons. Round 5	1	D	12-10	Gregory	Vargas	Warren	David	Bravo	Carson
+boys	120	630	Cons. Round 5	1	M	11-0	John	Paredes	South Hills Hs	Elijah	Lopez	Bonita
+boys	126	631	Semifinal	0	F	3-0	Abel	Angulo	Coachella Valley	Christopher	Jimenez	Downey
+boys	126	632	Semifinal	0	D	2-1	Raymond	Carbajal	Santa Fe	Isaac	Tessier	South Hills Hs
+boys	126	633	Cons. Round 5	1	F	6-1	Knox	Espinoza	Poly Technic (Long Beach)	Jacob	Hernandez	Ventura
+boys	126	634	Cons. Round 5	1	D	6-2	Miguel	Solorzano	Temescal Canyon Asb	Barron	Luna	Arroyo (El Monte)
+boys	132	635	Semifinal	0	T	15-0	Caden	Garriott	South Torrance	Jayden	Rodriguez	Shadow Hills
+boys	132	636	Semifinal	0	F	11-0	Kevin	Evangelista	Paramount	Max	Besneatte	Chaparral
+boys	132	637	Cons. Round 5	1	F	17-4	Noah	Vazquez	Bonita	Adrian	Enciso	California (Whittier)
+boys	132	638	Cons. Round 5	1	F	12-0	Antonio	Montes	El Dorado HS (Placentia)	Matthew	Cass	South Hills Hs
+boys	138	639	Semifinal	0	F	7-0	Santos	Montoya	Oak Hills	William	Travi	Montebello
+boys	138	640	Semifinal	0	F	7-0	Tyler	Franco	Bonita	Mason	Sparks	El Dorado HS (Placentia)
+boys	138	641	Cons. Round 5	1	D	7-3	Richard	Rojas	Warren	Kiran	King	South Torrance
+boys	138	642	Cons. Round 5	1	M	10-2	Hector	Frausto	Shadow Hills	Aiden	Southerland	Temescal Canyon Asb
+boys	144	643	Semifinal	0	F	6-0	Chase	Scanlon	El Dorado HS (Placentia)	Alessandro	Rodriguez	Western
+boys	144	644	Semifinal	0	F	3-0	Ronnie	Quiroa	Warren	Bayley	Warren	South Torrance
+boys	144	645	Cons. Round 5	1	F	12-10	Josmar	Morales	Rio Mesa	Noah	De La Cueva	Calvary Chapel (Santa Ana)
+boys	144	646	Cons. Round 5	1	D	11-4	Ryan	Cardenas	Bonita	Adrian	Gasca	Downey
+boys	150	647	Semifinal	0	F	3-0	Jacob	Fernandez	Bonita	Daniel	Southerland	Temescal Canyon Asb
+boys	150	648	Semifinal	0	F	3-0	Marcus	Kuo	Arroyo (El Monte)	Jaicob	Trimble	Chaparral
+boys	150	649	Cons. Round 5	1	M	15-5	Saif	Abdul-Kadhim	Western	Charles	Ross	Poly Technic (Long Beach)
+boys	150	650	Cons. Round 5	1	F	16-9	Arlo	Ainsworth	Ventura	Leonardo	Limon	Warren
+boys	157	651	Semifinal	0	M	15-5	Ivan	Rivas	El Dorado HS (Placentia)	Nery	Larin	Downey
+boys	157	652	Semifinal	0	D	13-8	Philip	Cabral	La Mirada	Colton	McEnroe	West Torrance
+boys	157	653	Cons. Round 5	1	INJ	0-0	Damon	Sepulveda	Temescal Canyon Asb	Jacob	Fickes	Western
+boys	157	654	Cons. Round 5	1	F	4-0	Manuel	Hernandez	Shadow Hills	Justin	Polanco	Bell Gardens
+boys	165	655	Semifinal	0	T	16-0	Thomas	Jimenez	Bonita	Brian	Battulga	South Torrance
+boys	165	656	Semifinal	0	F	14-0	Dario	Ruiz	South Hills Hs	Alex	Lachance	Ventura
+boys	165	657	Cons. Round 5	1	T	20-2	Kyros	Kelaidis	South Torrance	Jorge	Soria	Downey
+boys	165	658	Cons. Round 5	1	T	21-3	Norbert	Lofe	La Mirada	Darian	De La Torre	Poly Technic (Long Beach)
+boys	175	659	Semifinal	0	T	18-3	Ehren	Thompson	Chaparral	Micah	Cavalluzzi	El Dorado HS (Placentia)
+boys	175	660	Semifinal	0	M	14-2	Rex	Topete	South Hills Hs	Joaquin	Almendariz	Arroyo (El Monte)
+boys	175	661	Cons. Round 5	1	F	9-4	Matthew	Meza	Bonita	Trystan	Escobar	Western
+boys	175	662	Cons. Round 5	1	D	13-6	Logan	Duldulao	West Torrance	Cameron	Lovett	Ventura
+boys	190	663	Semifinal	0	F	8-6	Melvin	Cartagena	South Torrance	Harrison	Santos	Bonita
+boys	190	664	Semifinal	0	F	7-0	Nolan	Steinkellner	Chaparral	Daniel	Nafeh	Beverly Hills
+boys	190	665	Cons. Round 5	1	F	4-3	Jahaziel	Sanchez	Oak Hills	Mason	Bagley	Temescal Canyon Asb
+boys	190	666	Cons. Round 5	1	F	8-3	Diego	Mescia	Chaparral	Julian	Zamora	Warren
+boys	215	667	Semifinal	0	F	7-0	Liam	Taylor	Chaparral	Jorge	Castro	Temescal Canyon Asb
+boys	215	668	Semifinal	0	D	7-3	Xavier	Ramos	Oak Hills	Aidan	Tovar	Downey
+boys	215	669	Cons. Round 5	1	F	3-1	Vince	Rodarte	South Hills Hs	Jeremy	Juarez	Bonita
+boys	215	670	Cons. Round 5	1	F	3-7	Max	Bustamante	El Dorado HS (Placentia)	Bryen	Serrano	California (Whittier)
+boys	285	671	Semifinal	0	T	16-0	Brian	Haas	Bell Gardens	Paul	Granillo	Oak Hills
+boys	285	672	Semifinal	0	F	7-0	Noah	Lopez	South Hills Hs	Ernest	Jones	Chaparral
+boys	285	673	Cons. Round 5	1	F	6-3	Jesus	Morales-Ruiz	Western	Nehemiah	Morgan	Temescal Canyon Asb
+boys	285	674	Cons. Round 5	1	D	7-4	Siale	Sitani	La Mirada	Aaron	Casco	Coachella Valley
+boys	106	675	Cons. Semi	1	D	10-5	Diego	Perez	Downey	Samuel	Barajas	Downey
+boys	106	676	Cons. Semi	1	M	14-2	Axel	Beltran	Santa Fe	Kayne	Dadivas	West Torrance
+boys	113	677	Cons. Semi	1	D	13-8	Issa	Saito	West Torrance	Martin	Ornelas	Poly Technic (Long Beach)
+boys	113	678	Cons. Semi	1	F	7-0	Ace	That	Downey	Brendan	Krieger	San Dimas
+boys	120	679	Cons. Semi	1	D	6-0	Angel	Cruz- Quintero	Shadow Hills	Gregory	Vargas	Warren
+boys	120	680	Cons. Semi	1	F	6-1	Diego	Arias	La Mirada	John	Paredes	South Hills Hs
+boys	126	681	Cons. Semi	1	D	7-1	Knox	Espinoza	Poly Technic (Long Beach)	Isaac	Tessier	South Hills Hs
+boys	126	682	Cons. Semi	1	D	5-4	Christopher	Jimenez	Downey	Miguel	Solorzano	Temescal Canyon Asb
+boys	132	683	Cons. Semi	1	F	6-6	Noah	Vazquez	Bonita	Max	Besneatte	Chaparral
+boys	132	684	Cons. Semi	1	INJ	0-0	Jayden	Rodriguez	Shadow Hills	Antonio	Montes	El Dorado HS (Placentia)
+boys	138	685	Cons. Semi	1	INJ	0-0	Mason	Sparks	El Dorado HS (Placentia)	Richard	Rojas	Warren
+boys	138	686	Cons. Semi	1	F	4-4	William	Travi	Montebello	Hector	Frausto	Shadow Hills
+boys	144	687	Cons. Semi	1	D	13-10	Bayley	Warren	South Torrance	Josmar	Morales	Rio Mesa
+boys	144	688	Cons. Semi	1	DQ	0-6	Ryan	Cardenas	Bonita	Alessandro	Rodriguez	Western
+boys	150	689	Cons. Semi	1	D	13-11	Saif	Abdul-Kadhim	Western	Jaicob	Trimble	Chaparral
+boys	150	690	Cons. Semi	1	D	7-0	Daniel	Southerland	Temescal Canyon Asb	Arlo	Ainsworth	Ventura
+boys	157	691	Cons. Semi	1	M	10-1	Colton	McEnroe	West Torrance	Damon	Sepulveda	Temescal Canyon Asb
+boys	157	692	Cons. Semi	1	INJ	3-6	Nery	Larin	Downey	Manuel	Hernandez	Shadow Hills
+boys	165	693	Cons. Semi	1	INJ	0-0	Kyros	Kelaidis	South Torrance	Alex	Lachance	Ventura
+boys	165	694	Cons. Semi	1	F	8-0	Brian	Battulga	South Torrance	Norbert	Lofe	La Mirada
+boys	175	695	Cons. Semi	1	D	12-7	Joaquin	Almendariz	Arroyo (El Monte)	Matthew	Meza	Bonita
+boys	175	696	Cons. Semi	1	D	9-5	Logan	Duldulao	West Torrance	Micah	Cavalluzzi	El Dorado HS (Placentia)
+boys	190	697	Cons. Semi	1	D	10-9	Jahaziel	Sanchez	Oak Hills	Daniel	Nafeh	Beverly Hills
+boys	190	698	Cons. Semi	1	D	6-5	Harrison	Santos	Bonita	Diego	Mescia	Chaparral
+boys	215	699	Cons. Semi	1	D	3-2	Aidan	Tovar	Downey	Vince	Rodarte	South Hills Hs
+boys	215	700	Cons. Semi	1	F	10-0	Jorge	Castro	Temescal Canyon Asb	Max	Bustamante	El Dorado HS (Placentia)
+boys	285	701	Cons. Semi	1	F	2-7	Ernest	Jones	Chaparral	Jesus	Morales-Ruiz	Western
+boys	285	702	Cons. Semi	1	F	6-0	Paul	Granillo	Oak Hills	Siale	Sitani	La Mirada
+boys	106	703	1st Place Match	0	D	7-1	Kevin	Martinez	Western	Blake	Goco	Western
+boys	106	704	3rd Place Match	1	F	8-0	Axel	Beltran	Santa Fe	Diego	Perez	Downey
+boys	106	705	5th Place Match	1	D	7-2	Kayne	Dadivas	West Torrance	Samuel	Barajas	Downey
+boys	106	706	7th Place Match	1	F	0-0	Madden	Gonzalez	Chaparral	Ishmael	Mendez	South Torrance
+boys	113	707	1st Place Match	0	M	17-9	Julian	Bigueur	Chaparral	Josiah	Vasquez	Downey
+boys	113	708	3rd Place Match	1	T	17-1	Ace	That	Downey	Issa	Saito	West Torrance
+boys	113	709	5th Place Match	1	F	4-0	Martin	Ornelas	Poly Technic (Long Beach)	Brendan	Krieger	San Dimas
+boys	113	710	7th Place Match	1	F	3-0	Ernesto	Delgadillo	Chaparral	Armando	Rojas	Paramount
+boys	120	711	1st Place Match	0	D	10-6	Ivan	Angulo	Coachella Valley	Julian	Lopez	Arroyo (El Monte)
+boys	120	712	3rd Place Match	1	F	11-4	Diego	Arias	La Mirada	Angel	Cruz- Quintero	Shadow Hills
+boys	120	713	5th Place Match	1	F	7-0	John	Paredes	South Hills Hs	Gregory	Vargas	Warren
+boys	120	714	7th Place Match	1	T	17-0	David	Bravo	Carson	Elijah	Lopez	Bonita
+boys	126	715	1st Place Match	0	D	7-4	Abel	Angulo	Coachella Valley	Raymond	Carbajal	Santa Fe
+boys	126	716	3rd Place Match	1	D	11-10	Knox	Espinoza	Poly Technic (Long Beach)	Christopher	Jimenez	Downey
+boys	126	717	5th Place Match	1	T	18-0	Isaac	Tessier	South Hills Hs	Miguel	Solorzano	Temescal Canyon Asb
+boys	126	718	7th Place Match	1	D	10-8	Jacob	Hernandez	Ventura	Barron	Luna	Arroyo (El Monte)
+boys	132	719	1st Place Match	0	M	17-5	Caden	Garriott	South Torrance	Kevin	Evangelista	Paramount
+boys	132	720	3rd Place Match	1	F	16-3	Noah	Vazquez	Bonita	Jayden	Rodriguez	Shadow Hills
+boys	132	721	5th Place Match	1	INJ	0-0	Max	Besneatte	Chaparral	Antonio	Montes	El Dorado HS (Placentia)
+boys	132	722	7th Place Match	1	F	14-7	Adrian	Enciso	California (Whittier)	Matthew	Cass	South Hills Hs
+boys	138	723	1st Place Match	0	F	13-15	Tyler	Franco	Bonita	Santos	Montoya	Oak Hills
+boys	138	724	3rd Place Match	1	F	8-0	William	Travi	Montebello	Mason	Sparks	El Dorado HS (Placentia)
+boys	138	725	5th Place Match	1	INJ	0-0	Hector	Frausto	Shadow Hills	Richard	Rojas	Warren
+boys	138	726	7th Place Match	1	INJ	3-1	Aiden	Southerland	Temescal Canyon Asb	Kiran	King	South Torrance
+boys	144	727	1st Place Match	0	D	10-6	Ronnie	Quiroa	Warren	Chase	Scanlon	El Dorado HS (Placentia)
+boys	144	728	3rd Place Match	1	D	11-8	Bayley	Warren	South Torrance	Ryan	Cardenas	Bonita
+boys	144	729	5th Place Match	1	DQ	0-0	Josmar	Morales	Rio Mesa	Alessandro	Rodriguez	Western
+boys	144	730	7th Place Match	1	F	11-4	Noah	De La Cueva	Calvary Chapel (Santa Ana)	Adrian	Gasca	Downey
+boys	150	731	1st Place Match	0	M	8-0	Jacob	Fernandez	Bonita	Marcus	Kuo	Arroyo (El Monte)
+boys	150	732	3rd Place Match	1	D	7-1	Saif	Abdul-Kadhim	Western	Daniel	Southerland	Temescal Canyon Asb
+boys	150	733	5th Place Match	1	F	2-3	Jaicob	Trimble	Chaparral	Arlo	Ainsworth	Ventura
+boys	150	734	7th Place Match	1	F	3-0	Charles	Ross	Poly Technic (Long Beach)	Leonardo	Limon	Warren
+boys	157	735	1st Place Match	0	F	7-0	Philip	Cabral	La Mirada	Ivan	Rivas	El Dorado HS (Placentia)
+boys	157	736	3rd Place Match	1	M	16-3	Colton	McEnroe	West Torrance	Nery	Larin	Downey
+boys	157	737	5th Place Match	1	MF	0-0	Damon	Sepulveda	Temescal Canyon Asb	Manuel	Hernandez	Shadow Hills
+boys	157	738	7th Place Match	1	INJ	0-0	Justin	Polanco	Bell Gardens	Jacob	Fickes	Western
+boys	165	739	1st Place Match	0	D	4-0	Thomas	Jimenez	Bonita	Dario	Ruiz	South Hills Hs
+boys	165	741	5th Place Match	1	MF	0-0	Norbert	Lofe	La Mirada	Alex	Lachance	Ventura
+boys	165	742	7th Place Match	1	D	8-6	Jorge	Soria	Downey	Darian	De La Torre	Poly Technic (Long Beach)
+boys	175	743	1st Place Match	0	D	5-3	Rex	Topete	South Hills Hs	Ehren	Thompson	Chaparral
+boys	175	744	3rd Place Match	1	D	9-5	Joaquin	Almendariz	Arroyo (El Monte)	Logan	Duldulao	West Torrance
+boys	175	745	5th Place Match	1	F	11-0	Micah	Cavalluzzi	El Dorado HS (Placentia)	Matthew	Meza	Bonita
+boys	175	746	7th Place Match	1	D	7-3	Cameron	Lovett	Ventura	Trystan	Escobar	Western
+boys	190	747	1st Place Match	0	F	10-5	Melvin	Cartagena	South Torrance	Nolan	Steinkellner	Chaparral
+boys	190	748	3rd Place Match	1	D	1-0	Harrison	Santos	Bonita	Jahaziel	Sanchez	Oak Hills
+boys	190	749	5th Place Match	1	F	7-0	Diego	Mescia	Chaparral	Daniel	Nafeh	Beverly Hills
+boys	190	750	7th Place Match	1	INJ	0-0	Mason	Bagley	Temescal Canyon Asb	Julian	Zamora	Warren
+boys	215	751	1st Place Match	0	F	13-3	Xavier	Ramos	Oak Hills	Liam	Taylor	Chaparral
+boys	215	752	3rd Place Match	1	D	4-3	Jorge	Castro	Temescal Canyon Asb	Aidan	Tovar	Downey
+boys	215	753	5th Place Match	1	F	9-5	Vince	Rodarte	South Hills Hs	Max	Bustamante	El Dorado HS (Placentia)
+boys	215	754	7th Place Match	1	F	3-0	Bryen	Serrano	California (Whittier)	Jeremy	Juarez	Bonita
+boys	285	755	1st Place Match	0	F	7-0	Brian	Haas	Bell Gardens	Noah	Lopez	South Hills Hs
+boys	285	756	3rd Place Match	1	D	7-6	Ernest	Jones	Chaparral	Paul	Granillo	Oak Hills
+boys	285	757	5th Place Match	1	F	3-0	Jesus	Morales-Ruiz	Western	Siale	Sitani	La Mirada
+boys	285	758	7th Place Match	1	F	8-2	Nehemiah	Morgan	Temescal Canyon Asb	Aaron	Casco	Coachella Valley

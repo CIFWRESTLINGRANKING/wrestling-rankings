@@ -1,0 +1,541 @@
+# event: Newbury Park Invitational
+# date: 2026-12-05
+# source: flowrestling event-hub 16449107, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	113	1	Champ. Round 1	0	F	5-0	Brody	Stonacek	Clovis North	Emmett	Garrett	Calabasas
+boys	113	2	Champ. Round 1	0	F	8-1	Vincent	Gastelum	Calabasas	Artur	Babayan	Burbank
+boys	113	3	Champ. Round 1	0	F	10-2	Panyachot	Yachara	Palisades Charter	Roni	Manas	Burbank
+boys	113	4	Champ. Round 1	0	T	16-0	Dylan	Beltran	Royal	Dominique	Herta Ramirez	James Monroe
+boys	120	5	Champ. Round 1	0	T	18-0	Jacob	Hernandez	Valencia	Leo	Francke	Calabasas
+boys	126	6	Champ. Round 1	0	T	19-3	Carter	Sosa	Chaminade College Prep Sch	Lorenzo	Pasumbal	El Camino Real
+boys	126	7	Champ. Round 1	0	F	9-1	Carlos	Centeno	Thousand Oaks	Bill	Hing	Rosemead
+boys	126	8	Champ. Round 1	0	T	19-4	Brandon	Tinoco	Westlake	Wyatt	Marks	Calabasas
+boys	126	9	Champ. Round 1	0	F	3-0	Saul	Daneshvar	Palisades Charter	Nolen	McAdams	Valencia
+boys	126	10	Champ. Round 1	0	F	13-0	Adam	Esqueda	Golden West	Malaki	Calvo	Royal
+boys	126	11	Champ. Round 1	0	D	9-6	Jake	Doherty	Newbury Park	Christian	Vazquez	Newbury Park
+boys	126	12	Champ. Round 1	0	D	18-15	Jayden	Cota	Sylmar	Aslan	Nurkenov	Burbank
+boys	126	13	Champ. Round 1	0	D	7-5	Jordan	Gonzalez	Crespi Carmelite	Alexander	Alvarez	Camarillo
+boys	126	14	Champ. Round 1	0	F	13-6	Dominic	Salazar	Clovis North	Christopher	Zavala	Bishop Alemany
+boys	132	15	Champ. Round 1	0	T	18-1	Alex	Pereira	Burbank	Cruz	Zendejas	Bishop Alemany
+boys	132	16	Champ. Round 1	0	M	13-2	Shane	Henkel	Newbury Park	Baird	Conroy	Camarillo
+boys	132	17	Champ. Round 1	0	F	3-0	Aiden	Avedissian	Harvard Westlake	Nicholas	Malouf	Newbury Park
+boys	132	18	Champ. Round 1	0	F	4-0	Jett	Campbell	Chaminade College Prep Sch	Ethan	Sanchez	Clovis North
+boys	132	19	Champ. Round 1	0	T	16-0	Jacob	Maldonado-Cruz	Palisades Charter	Logan	Romero	Royal
+boys	132	20	Champ. Round 1	0	M	12-4	Adrian	Granados	Rosemead	Brandon	Terrazas	Sylmar
+boys	132	21	Champ. Round 1	0	F	12-3	Josue	Martinez	Hueneme	Rodrigo	Canul Noh	Agoura
+boys	132	22	Champ. Round 1	0	F	12-7	Rilan	Marson	San Marcos (San Marcos)	Erwin	Bedrician	Burbank
+boys	138	23	Champ. Round 1	0	F	6-1	Slater	Hicks	Valencia	Landon	Sunseri	Westlake
+boys	138	24	Champ. Round 1	0	F	3-0	Adnan	Alnaddaf	Oxnard	Sire	Costa	El Camino Real
+boys	138	25	Champ. Round 1	0	F	15-2	Richard	De Felice	Bishop Alemany	Jake	Nevil	Chaminade College Prep Sch
+boys	138	26	Champ. Round 1	0	F	6-1	Logan	Covert	San Marcos (San Marcos)	Emmanuel	Yegarian	Burbank
+boys	138	27	Champ. Round 1	0	D	11-9	Connor	Kang	Palisades Charter	Noah	Maneja	Royal
+boys	138	28	Champ. Round 1	0	F	3-0	Evan	Huang	Rosemead	Simon	Kerakosian	Burbank
+boys	138	29	Champ. Round 1	0	F	9-0	Edmond	Akopyan	Village Christian High School	Samuel	Kraljic	Camarillo
+boys	138	30	Champ. Round 1	0	F	9-0	Christopher	Roos	Calabasas	Daniel	Resa	Golden West
+boys	138	31	Champ. Round 1	0	D	6-4	Ryan	Alcazar	Thousand Oaks	Aaron	Long	Rosemead
+boys	138	32	Champ. Round 1	0	F	3-0	Caine	Martin	Camarillo	Dominic	Rosa	Clovis North
+boys	144	33	Champ. Round 1	0	T	17-2	Seth	Masteller	Agoura	Ayden	Tirado	Golden West
+boys	144	34	Champ. Round 1	0	F	7-4	Micah	Peru	Camarillo	Naphat	Butler	Palisades Charter
+boys	144	35	Champ. Round 1	0	T	24-6	Eric	Lopez	Valencia	Ryan	Nasseri	Palisades Charter
+boys	144	36	Champ. Round 1	0	M	12-4	Cooper	Caputo	Newbury Park	Isaac	Kaikaina	Buena
+boys	144	37	Champ. Round 1	0	T	17-2	Adam	Omari	Bishop Alemany	Christian	Kalfayan	Agoura
+boys	150	38	Champ. Round 1	0	D	9-7	Noah	Hewett	San Marcos (San Marcos)	Lucas	Mojica	Rosemead
+boys	150	39	Champ. Round 1	0	F	2-3	Trevor	George	Chaminade College Prep Sch	Jack	Granat	Moorpark
+boys	150	40	Champ. Round 1	0	D	6-3	Noah	Trujillo	Calabasas	Cyrus	Czubek	Newbury Park
+boys	150	41	Champ. Round 1	0	F	3-4	Nathan	Abbott	Camarillo	Aden	Robkin	Calabasas
+boys	150	42	Champ. Round 1	0	F	3-0	Antonio	Cruz	Canoga Park	Angel	Cota	Sylmar
+boys	150	43	Champ. Round 1	0	F	2-3	Kanoa	Perez	Buena	Evan	Martinez	Royal
+boys	150	44	Champ. Round 1	0	T	15-0	Ronan	Murray	Clovis North	Mostafa	Omari	Bishop Alemany
+boys	157	45	Champ. Round 1	0	F	9-0	Daniel	Williams	Camarillo	Matthew	Zaya	Calabasas
+boys	157	46	Champ. Round 1	0	F	8-3	Adan	Rosete	Hueneme	Emiliano	Ayala	James Monroe
+boys	157	47	Champ. Round 1	0	F	10-1	Elijah	Grimaldo	Clovis North	Caleb	Perez	Oxnard
+boys	157	48	Champ. Round 1	0	F	3-0	Jack	Roper	Palisades Charter	Daniel	Vartanian	Burbank
+boys	157	49	Champ. Round 1	0	F	10-0	Kyle	Watanabe	San Marcos (San Marcos)	Maximus	Caryl	Chaminade College Prep Sch
+boys	157	50	Champ. Round 1	0	F	5-6	Lincoln	Mayling	Thousand Oaks	Tilden	Monick	Agoura
+boys	157	51	Champ. Round 1	0	F	3-0	Tristean	Fonvergne	El Camino Real	Daniel	Aghababyan	Burbank
+boys	157	52	Champ. Round 1	0	F	3-3	Daniel	Mayer	Del Sol	Roman	Villegas	Pacifica (Oxnard)
+boys	157	53	Champ. Round 1	0	T	15-0	Andres	Burneo	Camarillo	Laird	Aiden Kelley	Palisades Charter
+boys	157	54	Champ. Round 1	0	F	3-0	Brody	Coleman	Calabasas	Fabio	Adrianzen	Rosemead
+boys	165	55	Champ. Round 1	0	F	8-3	Brody	Rose	Golden West	Eduardo	Gonzalez	Del Sol
+boys	165	56	Champ. Round 1	0	F	4-3	David	Medina	Camarillo	Isaac	Gamboa	El Camino Real
+boys	165	57	Champ. Round 1	0	F	13-2	Brian	Nguyen	Moorpark	Christopher	Nguyen	Rosemead
+boys	165	58	Champ. Round 1	0	F	3-0	Chael	Ramos	Thousand Oaks	Alexander	Niazi	Burbank
+boys	175	59	Champ. Round 1	0	T	17-0	Diesel	Hicks	Valencia	Cesar	Garcia Reyes	James Monroe
+boys	175	60	Champ. Round 1	0	F	3-0	Dylan	Simon	Village Christian High School	Adrian	Mancilla	Sylmar
+boys	175	61	Champ. Round 1	0	F	4-5	Jorge	Sanchez	Golden West	Nathanael	Flores	Pacifica (Oxnard)
+boys	175	62	Champ. Round 1	0	F	3-0	Gabe	Golub	Palisades Charter	Austin	Siegert	Newbury Park
+boys	175	63	Champ. Round 1	0	F	17-1	Miguel	Bishop	Buena	Martin	Aghababyan	Burbank
+boys	175	64	Champ. Round 1	0	M	11-0	Erick	Valencia	Newbury Park	Ryan	Choi	Harvard Westlake
+boys	175	65	Champ. Round 1	0	T	18-2	Aron	Moeller	El Camino Real	Sawyer	Quigley	Thousand Oaks
+boys	190	66	Champ. Round 1	0	F	10-1	Kano	Gordon	Calabasas	Christopher	Pucheta	Pacifica (Oxnard)
+boys	190	67	Champ. Round 1	0	F	3-0	Adrian	Gayosso	Thousand Oaks	Pablo	Payan	Sylmar
+boys	190	68	Champ. Round 1	0	T	17-2	Alex	Aghajanian	Valencia	Nicholas	Ramirez	El Camino Real
+boys	190	69	Champ. Round 1	0	F	6-4	Logan	Caldwell	Clovis North	Roel	Alvand	Calabasas
+boys	190	70	Champ. Round 1	0	F	4-10	Larry	Argott	Canoga Park	Osmel	Ramirez	Newbury Park
+boys	190	71	Champ. Round 1	0	F	5-2	Carsen	Feller	Camarillo	Anthony	Katchikian	Bishop Alemany
+boys	190	72	Champ. Round 1	0	F	8-0	Davit	Sargsyan	Burbank	Dani	Pelico	Sylmar
+boys	190	73	Champ. Round 1	0	F	5-4	Yoav	Kavon	Agoura	Quinton	Williams	Crespi Carmelite
+boys	190	74	Champ. Round 1	0	F	7-0	Abtin	Rostama	El Camino Real	Jacob	Sardell	Calabasas
+boys	190	75	Champ. Round 1	0	F	8-0	John	Kraljic	Camarillo	Erick	Gonzalez	Del Sol
+boys	190	76	Champ. Round 1	0	M	14-4	Mason	Trujillo	Newbury Park	Jerin	Gray	Royal
+boys	190	77	Champ. Round 1	0	F	3-0	Leopold	Troedsson	Palisades Charter	Edward	Rodriguez	Rosemead
+boys	215	78	Champ. Round 1	0	F	3-0	Leonidus	Garcia	Clovis North	Alex	Rodriguez	Royal
+boys	215	79	Champ. Round 1	0	MF	0-0	Caleb	Dawson	Camarillo	Aiden	Sharif	Agoura
+boys	215	80	Champ. Round 1	0	F	3-0	Skyler	Young	Hueneme	Eric	Hakobyan	Burbank
+boys	215	81	Champ. Round 1	0	F	0-0	Brody	Paul	Newbury Park	Gregory	Dolphin	El Camino Real
+boys	215	82	Champ. Round 1	0	F	4-3	Diego	Martinez	Sylmar	Matthias	Salazar	Agoura
+boys	215	83	Champ. Round 1	0	F	9-0	Alfonso	Vasquez Valle	Camarillo	Eden	Hackmon	Calabasas
+boys	285	84	Champ. Round 1	0	F	4-0	Marvin	Juarez	Bishop Alemany	Kyle	Shatzen	Newbury Park
+boys	285	85	Champ. Round 1	0	F	10-1	Johnny	Fetui	Valencia	Ethan	Fogata	Camarillo
+boys	285	86	Champ. Round 1	0	F	3-0	Arthur	Grenner	Thousand Oaks	Matin	Rostama	El Camino Real
+boys	285	87	Champ. Round 1	0	F	3-0	Pasha	Fatemi	Palisades Charter	Arthur	Zohrabyan	Burbank
+boys	285	88	Champ. Round 1	0	FF	0-0	Liam	Kim	Valencia	Daniel	Castro	Sylmar
+boys	285	89	Champ. Round 1	0	F	0-0	Frankie	Segovia	Buena	Jason	Avila	James Monroe
+boys	106	90	Quarterfinal	0	F	11-2	Dylan	Toy	Chaminade College Prep Sch	Anthony	Cebellos	Golden West
+boys	106	91	Quarterfinal	0	F	3-0	Avery	Payne	Valencia	Trystan	Luu	Westlake
+boys	106	92	Quarterfinal	0	M	13-3	Luca	White	Royal	Tristan	Leano	Sylmar
+boys	113	93	Champ. Round 2	0	F	6-4	Aiden	Valencia	San Marcos (San Marcos)	Israel	Vargas	Hueneme
+boys	113	94	Champ. Round 2	0	F	2-3	Brody	Stonacek	Clovis North	Matthew	Veliz	Sylmar
+boys	113	95	Champ. Round 2	0	F	13-1	Vincent	Gastelum	Calabasas	Aiden	Palos	El Camino Real
+boys	113	96	Champ. Round 2	0	F	4-7	Tristan	Bragg	Westlake	Tristan	Mora	Oxnard
+boys	113	97	Champ. Round 2	0	F	3-0	Dominic	Zaya	Calabasas	Panyachot	Yachara	Palisades Charter
+boys	113	98	Champ. Round 2	0	F	8-0	Francisko	Magdellano	Hueneme	Carlos	Garcia	Canoga Park
+boys	113	99	Champ. Round 2	0	F	5-3	Dylan	Beltran	Royal	Bardia	Darabnia	Agoura
+boys	113	100	Champ. Round 2	0	M	15-4	Mauricio	Servin	Bishop Alemany	Emil	Nguyen	Rosemead
+boys	120	101	Champ. Round 2	0	F	3-0	Jake	Hart	Calabasas	Johnny	Maddox	Newbury Park
+boys	120	102	Champ. Round 2	0	F	3-0	Mason	Ignacio	Bishop Alemany	Irving	Oseguera	James Monroe
+boys	120	103	Champ. Round 2	0	F	7-0	Jacob	Hernandez	Valencia	Kaiden	Takeuchi	Burbank
+boys	120	104	Champ. Round 2	0	T	17-2	Daniel	Prieto	Rosemead	Eison	Estrada	Del Sol
+boys	120	105	Champ. Round 2	0	F	15-1	Oliver	Pineda	Chaminade College Prep Sch	Fracisco	Carbajal	Pacifica (Oxnard)
+boys	120	106	Champ. Round 2	0	F	3-0	William	Centeno-Hernandez	Moorpark	Aries	Valmonte	El Camino Real
+boys	120	107	Champ. Round 2	0	F	3-0	Gavin	Leafdale	Newbury Park	Gustavo	Alaniz	Sylmar
+boys	120	108	Champ. Round 2	0	F	11-3	Ethan	Waxberg	Calabasas	Aleksander	Melnikov	Thousand Oaks
+boys	126	109	Champ. Round 2	0	T	17-1	Carter	Sosa	Chaminade College Prep Sch	Madan	Stoner	Royal
+boys	126	110	Champ. Round 2	0	F	3-0	Matthew	Adamo	Camarillo	Carlos	Centeno	Thousand Oaks
+boys	126	111	Champ. Round 2	0	F	4-1	Zack	Chen	Newbury Park	Brandon	Tinoco	Westlake
+boys	126	112	Champ. Round 2	0	D	9-2	Saul	Daneshvar	Palisades Charter	Hins	Fang	Harvard Westlake
+boys	126	113	Champ. Round 2	0	F	6-0	Adam	Esqueda	Golden West	Idan	Franco	Calabasas
+boys	126	114	Champ. Round 2	0	F	3-3	Jake	Doherty	Newbury Park	Jayden	Cota	Sylmar
+boys	126	115	Champ. Round 2	0	D	10-9	Felipe	Bishop	Buena	Jordan	Gonzalez	Crespi Carmelite
+boys	126	116	Champ. Round 2	0	F	5-5	Jazer	Velasquez	San Marcos (San Marcos)	Dominic	Salazar	Clovis North
+boys	126	117	Cons. Round 1	1	F	8-2	Christian	Vazquez	Newbury Park	Aslan	Nurkenov	Burbank
+boys	132	118	Champ. Round 2	0	F	3-0	Henry	Severiano	Del Sol	Alex	Pereira	Burbank
+boys	132	119	Champ. Round 2	0	T	17-2	Shane	Henkel	Newbury Park	Mario	Ramirez	Royal
+boys	132	120	Champ. Round 2	0	D	6-1	Aiden	Avedissian	Harvard Westlake	Jacob	Rice	El Camino Real
+boys	132	121	Champ. Round 2	0	F	15-4	Jason	Williams	Buena	Jett	Campbell	Chaminade College Prep Sch
+boys	132	122	Champ. Round 2	0	T	15-0	Jacob	Maldonado-Cruz	Palisades Charter	Jacob	Cervantes	Del Sol
+boys	132	123	Champ. Round 2	0	F	6-1	Dawson	Payne	Valencia	Adrian	Granados	Rosemead
+boys	132	124	Champ. Round 2	0	T	18-0	Josue	Martinez	Hueneme	Odin	Ingram	Thousand Oaks
+boys	132	125	Champ. Round 2	0	F	21-8	Rilan	Marson	San Marcos (San Marcos)	Hernan	Catalan	Moorpark
+boys	138	126	Champ. Round 2	0	T	19-4	Slater	Hicks	Valencia	Joseph	Kline	Rosemead
+boys	138	127	Champ. Round 2	0	D	7-6	Adnan	Alnaddaf	Oxnard	Samuel	Mota	Moorpark
+boys	138	128	Champ. Round 2	0	D	7-6	Richard	De Felice	Bishop Alemany	Myles	Keener	Camarillo
+boys	138	129	Champ. Round 2	0	F	4-7	Connor	Kang	Palisades Charter	Logan	Covert	San Marcos (San Marcos)
+boys	138	130	Champ. Round 2	0	F	7-0	Jacob	Lopez	Pacifica (Oxnard)	Evan	Huang	Rosemead
+boys	138	131	Champ. Round 2	0	D	15-13	Edmond	Akopyan	Village Christian High School	Marcus	Birrueta	Bishop Alemany
+boys	138	132	Champ. Round 2	0	T	21-3	Christopher	Roos	Calabasas	Elias	Simpson	Buena
+boys	138	133	Champ. Round 2	0	F	3-0	Caine	Martin	Camarillo	Ryan	Alcazar	Thousand Oaks
+boys	138	134	Cons. Round 1	1	F	0-1	Noah	Maneja	Royal	Emmanuel	Yegarian	Burbank
+boys	138	135	Cons. Round 1	1	F	7-1	Dominic	Rosa	Clovis North	Aaron	Long	Rosemead
+boys	144	136	Champ. Round 2	0	T	19-3	Micah	Wegman	Calabasas	Seth	Masteller	Agoura
+boys	144	137	Champ. Round 2	0	F	3-0	Tim	Bennett	Bishop Alemany	Maverick	Lopez	El Camino Real
+boys	144	138	Champ. Round 2	0	F	14-2	Gavin	Fisher	San Marcos (San Marcos)	Arjan	Singh	Calabasas
+boys	144	139	Champ. Round 2	0	F	3-0	Micah	Peru	Camarillo	Hamlet	Pogosyan	Burbank
+boys	144	140	Champ. Round 2	0	F	15-2	Eric	Lopez	Valencia	Mikayel	Hovhannisyan	Burbank
+boys	144	141	Champ. Round 2	0	F	6-8	Amin	Zarghampour	Agoura	Cooper	Caputo	Newbury Park
+boys	144	142	Champ. Round 2	0	F	14-0	Adam	Omari	Bishop Alemany	Steven	Conway	Royal
+boys	144	143	Champ. Round 2	0	F	7-0	Adan	Sanchez Bautista	Pacifica (Oxnard)	Zeke	Goldberg	Calabasas
+boys	150	144	Champ. Round 2	0	F	4-2	Noah	Hewett	San Marcos (San Marcos)	Joao	Hoffmann	Hueneme
+boys	150	145	Champ. Round 2	0	F	7-0	Dylan	Pollastrini	Thousand Oaks	Robert	Aguero	Sylmar
+boys	150	146	Champ. Round 2	0	D	18-15	Andrew	Hernandez	Buena	Trevor	George	Chaminade College Prep Sch
+boys	150	147	Champ. Round 2	0	F	12-17	Hank	Sharbonow	Valencia	Noah	Trujillo	Calabasas
+boys	150	148	Champ. Round 2	0	T	22-4	Nathan	Abbott	Camarillo	Jose	Ramos	James Monroe
+boys	150	149	Champ. Round 2	0	F	5-1	Noah	Conway	Valencia	Antonio	Cruz	Canoga Park
+boys	150	150	Champ. Round 2	0	F	11-3	Kanoa	Perez	Buena	Michael	Shahbazian	Newbury Park
+boys	150	151	Champ. Round 2	0	F	10-1	Ronan	Murray	Clovis North	Nick	Sterle	Crespi Carmelite
+boys	157	152	Champ. Round 2	0	D	10-3	Logan	Mojica	Rosemead	Daniel	Williams	Camarillo
+boys	157	153	Champ. Round 2	0	T	18-1	Markus	Prothais	Valencia	Adan	Rosete	Hueneme
+boys	157	154	Champ. Round 2	0	F	6-6	Jack	Roper	Palisades Charter	Elijah	Grimaldo	Clovis North
+boys	157	155	Champ. Round 2	0	F	12-3	Cael	Carrillo	Royal	Kyle	Watanabe	San Marcos (San Marcos)
+boys	157	156	Champ. Round 2	0	F	3-0	Frank	Munoz	Royal	Lincoln	Mayling	Thousand Oaks
+boys	157	157	Champ. Round 2	0	F	14-16	Tristean	Fonvergne	El Camino Real	Leo	Torres	Sylmar
+boys	157	158	Champ. Round 2	0	F	3-0	Andres	Burneo	Camarillo	Daniel	Mayer	Del Sol
+boys	157	159	Champ. Round 2	0	F	10-0	Brody	Coleman	Calabasas	David	Mendoza	Valencia
+boys	157	160	Cons. Round 1	1	F	6-3	Caleb	Perez	Oxnard	Daniel	Vartanian	Burbank
+boys	157	161	Cons. Round 1	1	F	6-2	Laird	Aiden Kelley	Palisades Charter	Roman	Villegas	Pacifica (Oxnard)
+boys	165	162	Champ. Round 2	0	D	14-12	Javan	Bishara	Royal	Arel	Francke	Calabasas
+boys	165	163	Champ. Round 2	0	F	3-0	Brody	Rose	Golden West	Samvel	Arjikyan	Burbank
+boys	165	164	Champ. Round 2	0	INJ	8-1	Massimo	Palazuelos	Pacifica (Oxnard)	Noah	Hein	Palisades Charter
+boys	165	165	Champ. Round 2	0	T	16-0	David	Medina	Camarillo	Jonathan	Almog	Agoura
+boys	165	166	Champ. Round 2	0	F	6-2	Brian	Nguyen	Moorpark	Amado	Rodriguez	Del Sol
+boys	165	167	Champ. Round 2	0	F	3-0	Thiago	Cosio	Oxnard	Jacob	Staples	Camarillo
+boys	165	168	Champ. Round 2	0	F	3-0	Joaquin	Poropat	Crespi Carmelite	Liam	Olson	Clovis North
+boys	165	169	Champ. Round 2	0	F	3-0	Logan	Cryer	Valencia	Chael	Ramos	Thousand Oaks
+boys	175	170	Champ. Round 2	0	M	9-1	Nelson	LaBombard	Harvard Westlake	Diesel	Hicks	Valencia
+boys	175	171	Champ. Round 2	0	T	16-1	Dylan	Simon	Village Christian High School	Peter	Mourad	Camarillo
+boys	175	172	Champ. Round 2	0	T	17-0	Jorge	Sanchez	Golden West	Enrique	Shajanian	Burbank
+boys	175	173	Champ. Round 2	0	F	6-1	Gabe	Golub	Palisades Charter	Cash	Wiemero	Royal
+boys	175	174	Champ. Round 2	0	F	6-1	Miguel	Bishop	Buena	Michael	Katchikian	Bishop Alemany
+boys	175	175	Champ. Round 2	0	D	3-1	Erick	Valencia	Newbury Park	Tyler	Mansfeld	Agoura
+boys	175	176	Champ. Round 2	0	T	15-0	Alexander	Sanchez	Camarillo	Sebastian	Ordonez	Chaminade College Prep Sch
+boys	175	177	Champ. Round 2	0	F	3-1	Aron	Moeller	El Camino Real	Juan	Matias	Del Sol
+boys	190	178	Champ. Round 2	0	F	12-3	Kano	Gordon	Calabasas	Adrian	Gayosso	Thousand Oaks
+boys	190	179	Champ. Round 2	0	F	6-1	Alex	Aghajanian	Valencia	Bram	Goodman	Royal
+boys	190	180	Champ. Round 2	0	F	3-0	Logan	Caldwell	Clovis North	Mikayel	Hayrapetyan	Burbank
+boys	190	181	Champ. Round 2	0	MF	0-0	Larry	Argott	Canoga Park	Carsen	Feller	Camarillo
+boys	190	182	Champ. Round 2	0	T	18-2	David	Tec	Buena	Davit	Sargsyan	Burbank
+boys	190	183	Champ. Round 2	0	F	15-4	Abtin	Rostama	El Camino Real	Yoav	Kavon	Agoura
+boys	190	184	Champ. Round 2	0	F	1-3	Mason	Trujillo	Newbury Park	John	Kraljic	Camarillo
+boys	190	185	Champ. Round 2	0	F	7-0	Leopold	Troedsson	Palisades Charter	Armen	Simonian	Burbank
+boys	190	186	Cons. Round 1	1	F	4-3	Christopher	Pucheta	Pacifica (Oxnard)	Pablo	Payan	Sylmar
+boys	190	187	Cons. Round 1	1	F	10-0	Anthony	Katchikian	Bishop Alemany	Osmel	Ramirez	Newbury Park
+boys	190	188	Cons. Round 1	1	F	2-6	Jacob	Sardell	Calabasas	Quinton	Williams	Crespi Carmelite
+boys	190	189	Cons. Round 1	1	F	7-0	Jerin	Gray	Royal	Erick	Gonzalez	Del Sol
+boys	215	190	Quarterfinal	0	M	12-0	Leonidus	Garcia	Clovis North	Caleb	Dawson	Camarillo
+boys	215	191	Quarterfinal	0	F	5-0	Skyler	Young	Hueneme	Aiden	Heil	Bishop Alemany
+boys	215	192	Quarterfinal	0	F	3-0	Diego	Martinez	Sylmar	Brody	Paul	Newbury Park
+boys	215	193	Quarterfinal	0	T	22-5	Michael	Fleurant	Valencia	Alfonso	Vasquez Valle	Camarillo
+boys	215	194	Cons. Round 1	1	MF	0-0	Alex	Rodriguez	Royal	Aiden	Sharif	Agoura
+boys	215	195	Cons. Round 1	1	F	12-1	Matthias	Salazar	Agoura	Gregory	Dolphin	El Camino Real
+boys	285	196	Champ. Round 2	0	D	9-2	Marvin	Juarez	Bishop Alemany	Miguel	Macias	Pacifica (Oxnard)
+boys	285	197	Champ. Round 2	0	F	3-0	Arian	Alvarez	Del Sol	Julio	Ramirez	Sylmar
+boys	285	198	Champ. Round 2	0	F	11-2	Johnny	Fetui	Valencia	Jacob	Moore	Moorpark
+boys	285	199	Champ. Round 2	0	FF	0-0	Kaiden	Miltko	Royal	Arthur	Grenner	Thousand Oaks
+boys	285	200	Champ. Round 2	0	D	5-3	Pasha	Fatemi	Palisades Charter	Manix	Haulica	Westlake
+boys	285	201	Champ. Round 2	0	F	5-0	Rocco	Simpson	Harvard Westlake	Liam	Kim	Valencia
+boys	285	202	Champ. Round 2	0	F	10-0	Zackary	Thomas	Royal	Abel	Morales	Camarillo
+boys	285	203	Champ. Round 2	0	D	2-0	Frankie	Segovia	Buena	Marcos	Valderramos	Newbury Park
+boys	113	204	Quarterfinal	0	T	17-2	Aiden	Valencia	San Marcos (San Marcos)	Brody	Stonacek	Clovis North
+boys	113	205	Quarterfinal	0	D	8-5	Vincent	Gastelum	Calabasas	Tristan	Bragg	Westlake
+boys	113	206	Quarterfinal	0	F	5-2	Francisko	Magdellano	Hueneme	Dominic	Zaya	Calabasas
+boys	113	207	Quarterfinal	0	D	5-1	Dylan	Beltran	Royal	Mauricio	Servin	Bishop Alemany
+boys	113	208	Cons. Round 2	1	F	11-1	Bardia	Darabnia	Agoura	Emmett	Garrett	Calabasas
+boys	113	209	Cons. Round 2	1	F	7-0	Carlos	Garcia	Canoga Park	Artur	Babayan	Burbank
+boys	113	210	Cons. Round 2	1	F	14-2	Tristan	Mora	Oxnard	Roni	Manas	Burbank
+boys	113	211	Cons. Round 2	1	F	6-0	Dominique	Herta Ramirez	James Monroe	Matthew	Veliz	Sylmar
+boys	120	212	Quarterfinal	0	F	2-3	Jake	Hart	Calabasas	Mason	Ignacio	Bishop Alemany
+boys	120	213	Quarterfinal	0	F	3-0	Jacob	Hernandez	Valencia	Daniel	Prieto	Rosemead
+boys	120	214	Quarterfinal	0	F	7-0	Oliver	Pineda	Chaminade College Prep Sch	William	Centeno-Hernandez	Moorpark
+boys	120	215	Quarterfinal	0	F	3-0	Ethan	Waxberg	Calabasas	Gavin	Leafdale	Newbury Park
+boys	120	216	Cons. Round 2	1	F	4-3	Leo	Francke	Calabasas	Aries	Valmonte	El Camino Real
+boys	126	217	Quarterfinal	0	T	16-0	Carter	Sosa	Chaminade College Prep Sch	Matthew	Adamo	Camarillo
+boys	126	218	Quarterfinal	0	F	10-4	Saul	Daneshvar	Palisades Charter	Zack	Chen	Newbury Park
+boys	126	219	Quarterfinal	0	M	10-0	Adam	Esqueda	Golden West	Jake	Doherty	Newbury Park
+boys	126	220	Quarterfinal	0	T	15-0	Felipe	Bishop	Buena	Jazer	Velasquez	San Marcos (San Marcos)
+boys	126	221	Cons. Round 2	1	D	10-3	Dominic	Salazar	Clovis North	Lorenzo	Pasumbal	El Camino Real
+boys	126	222	Cons. Round 2	1	T	21-5	Jordan	Gonzalez	Crespi Carmelite	Bill	Hing	Rosemead
+boys	126	223	Cons. Round 2	1	F	8-10	Wyatt	Marks	Calabasas	Jayden	Cota	Sylmar
+boys	126	224	Cons. Round 2	1	F	3-0	Idan	Franco	Calabasas	Nolen	McAdams	Valencia
+boys	126	225	Cons. Round 2	1	D	4-3	Hins	Fang	Harvard Westlake	Malaki	Calvo	Royal
+boys	126	226	Cons. Round 2	1	MF	0-0	Christian	Vazquez	Newbury Park	Brandon	Tinoco	Westlake
+boys	126	227	Cons. Round 2	1	F	10-0	Alexander	Alvarez	Camarillo	Carlos	Centeno	Thousand Oaks
+boys	126	228	Cons. Round 2	1	F	14-2	Madan	Stoner	Royal	Christopher	Zavala	Bishop Alemany
+boys	132	229	Quarterfinal	0	M	15-2	Henry	Severiano	Del Sol	Shane	Henkel	Newbury Park
+boys	132	230	Quarterfinal	0	M	9-1	Jason	Williams	Buena	Aiden	Avedissian	Harvard Westlake
+boys	132	231	Quarterfinal	0	F	6-1	Dawson	Payne	Valencia	Jacob	Maldonado-Cruz	Palisades Charter
+boys	132	232	Quarterfinal	0	F	0-0	Rilan	Marson	San Marcos (San Marcos)	Josue	Martinez	Hueneme
+boys	132	233	Cons. Round 2	1	M	8-0	Cruz	Zendejas	Bishop Alemany	Hernan	Catalan	Moorpark
+boys	132	234	Cons. Round 2	1	F	4-0	Baird	Conroy	Camarillo	Odin	Ingram	Thousand Oaks
+boys	132	235	Cons. Round 2	1	D	21-19	Adrian	Granados	Rosemead	Nicholas	Malouf	Newbury Park
+boys	132	236	Cons. Round 2	1	F	11-0	Ethan	Sanchez	Clovis North	Jacob	Cervantes	Del Sol
+boys	132	237	Cons. Round 2	1	D	5-0	Jett	Campbell	Chaminade College Prep Sch	Logan	Romero	Royal
+boys	132	238	Cons. Round 2	1	F	3-0	Jacob	Rice	El Camino Real	Brandon	Terrazas	Sylmar
+boys	132	239	Cons. Round 2	1	D	6-0	Mario	Ramirez	Royal	Rodrigo	Canul Noh	Agoura
+boys	132	240	Cons. Round 2	1	F	3-2	Alex	Pereira	Burbank	Erwin	Bedrician	Burbank
+boys	138	241	Quarterfinal	0	T	19-4	Slater	Hicks	Valencia	Adnan	Alnaddaf	Oxnard
+boys	138	242	Quarterfinal	0	F	8-1	Richard	De Felice	Bishop Alemany	Connor	Kang	Palisades Charter
+boys	138	243	Quarterfinal	0	F	10-1	Jacob	Lopez	Pacifica (Oxnard)	Edmond	Akopyan	Village Christian High School
+boys	138	244	Quarterfinal	0	M	12-2	Caine	Martin	Camarillo	Christopher	Roos	Calabasas
+boys	138	245	Cons. Round 2	1	F	3-0	Landon	Sunseri	Westlake	Ryan	Alcazar	Thousand Oaks
+boys	138	246	Cons. Round 2	1	F	3-0	Elias	Simpson	Buena	Sire	Costa	El Camino Real
+boys	138	247	Cons. Round 2	1	F	10-0	Marcus	Birrueta	Bishop Alemany	Jake	Nevil	Chaminade College Prep Sch
+boys	138	248	Cons. Round 2	1	F	9-0	Noah	Maneja	Royal	Evan	Huang	Rosemead
+boys	138	249	Cons. Round 2	1	F	3-0	Logan	Covert	San Marcos (San Marcos)	Simon	Kerakosian	Burbank
+boys	138	250	Cons. Round 2	1	T	18-3	Myles	Keener	Camarillo	Samuel	Kraljic	Camarillo
+boys	138	251	Cons. Round 2	1	F	8-0	Daniel	Resa	Golden West	Samuel	Mota	Moorpark
+boys	138	252	Cons. Round 2	1	F	11-4	Dominic	Rosa	Clovis North	Joseph	Kline	Rosemead
+boys	144	253	Quarterfinal	0	T	19-3	Micah	Wegman	Calabasas	Tim	Bennett	Bishop Alemany
+boys	144	254	Quarterfinal	0	M	13-0	Micah	Peru	Camarillo	Gavin	Fisher	San Marcos (San Marcos)
+boys	144	255	Quarterfinal	0	F	11-2	Eric	Lopez	Valencia	Amin	Zarghampour	Agoura
+boys	144	256	Quarterfinal	0	F	8-3	Adan	Sanchez Bautista	Pacifica (Oxnard)	Adam	Omari	Bishop Alemany
+boys	144	257	Cons. Round 2	1	F	3-14	Ayden	Tirado	Golden West	Zeke	Goldberg	Calabasas
+boys	144	258	Cons. Round 2	1	F	3-0	Naphat	Butler	Palisades Charter	Mikayel	Hovhannisyan	Burbank
+boys	144	259	Cons. Round 2	1	F	3-0	Ryan	Nasseri	Palisades Charter	Hamlet	Pogosyan	Burbank
+boys	144	260	Cons. Round 2	1	F	6-13	Isaac	Kaikaina	Buena	Arjan	Singh	Calabasas
+boys	144	261	Cons. Round 2	1	F	1-3	Christian	Kalfayan	Agoura	Maverick	Lopez	El Camino Real
+boys	150	262	Quarterfinal	0	F	2-0	Noah	Hewett	San Marcos (San Marcos)	Dylan	Pollastrini	Thousand Oaks
+boys	150	263	Quarterfinal	0	F	9-4	Hank	Sharbonow	Valencia	Andrew	Hernandez	Buena
+boys	150	264	Quarterfinal	0	T	20-4	Nathan	Abbott	Camarillo	Noah	Conway	Valencia
+boys	150	265	Quarterfinal	0	F	11-0	Ronan	Murray	Clovis North	Kanoa	Perez	Buena
+boys	150	266	Cons. Round 2	1	D	7-5	Lucas	Mojica	Rosemead	Nick	Sterle	Crespi Carmelite
+boys	150	267	Cons. Round 2	1	F	3-0	Jack	Granat	Moorpark	Antonio	Cruz	Canoga Park
+boys	150	268	Cons. Round 2	1	F	13-0	Cyrus	Czubek	Newbury Park	Jose	Ramos	James Monroe
+boys	150	269	Cons. Round 2	1	FF	0-0	Noah	Trujillo	Calabasas	Aden	Robkin	Calabasas
+boys	150	270	Cons. Round 2	1	F	9-1	Trevor	George	Chaminade College Prep Sch	Angel	Cota	Sylmar
+boys	150	271	Cons. Round 2	1	F	5-0	Evan	Martinez	Royal	Robert	Aguero	Sylmar
+boys	150	272	Cons. Round 2	1	D	7-3	Joao	Hoffmann	Hueneme	Mostafa	Omari	Bishop Alemany
+boys	157	273	Quarterfinal	0	D	6-5	Markus	Prothais	Valencia	Logan	Mojica	Rosemead
+boys	157	274	Quarterfinal	0	F	10-2	Cael	Carrillo	Royal	Jack	Roper	Palisades Charter
+boys	157	275	Quarterfinal	0	D	6-4	Tristean	Fonvergne	El Camino Real	Frank	Munoz	Royal
+boys	157	276	Quarterfinal	0	M	17-8	Andres	Burneo	Camarillo	Brody	Coleman	Calabasas
+boys	157	277	Cons. Round 2	1	D	11-10	Matthew	Zaya	Calabasas	David	Mendoza	Valencia
+boys	157	278	Cons. Round 2	1	F	3-0	Daniel	Mayer	Del Sol	Emiliano	Ayala	James Monroe
+boys	157	279	Cons. Round 2	1	F	11-9	Caleb	Perez	Oxnard	Leo	Torres	Sylmar
+boys	157	280	Cons. Round 2	1	F	6-0	Lincoln	Mayling	Thousand Oaks	Maximus	Caryl	Chaminade College Prep Sch
+boys	157	281	Cons. Round 2	1	F	9-1	Tilden	Monick	Agoura	Kyle	Watanabe	San Marcos (San Marcos)
+boys	157	282	Cons. Round 2	1	F	3-0	Elijah	Grimaldo	Clovis North	Daniel	Aghababyan	Burbank
+boys	157	283	Cons. Round 2	1	F	10-0	Adan	Rosete	Hueneme	Laird	Aiden Kelley	Palisades Charter
+boys	157	284	Cons. Round 2	1	F	14-0	Daniel	Williams	Camarillo	Fabio	Adrianzen	Rosemead
+boys	165	285	Quarterfinal	0	F	3-0	Javan	Bishara	Royal	Brody	Rose	Golden West
+boys	165	286	Quarterfinal	0	M	10-0	David	Medina	Camarillo	Massimo	Palazuelos	Pacifica (Oxnard)
+boys	165	287	Quarterfinal	0	M	13-0	Thiago	Cosio	Oxnard	Brian	Nguyen	Moorpark
+boys	165	288	Quarterfinal	0	T	16-1	Logan	Cryer	Valencia	Joaquin	Poropat	Crespi Carmelite
+boys	165	289	Cons. Round 2	1	M	8-0	Liam	Olson	Clovis North	Eduardo	Gonzalez	Del Sol
+boys	165	290	Cons. Round 2	1	F	16-3	Isaac	Gamboa	El Camino Real	Amado	Rodriguez	Del Sol
+boys	165	291	Cons. Round 2	1	F	3-0	Jonathan	Almog	Agoura	Christopher	Nguyen	Rosemead
+boys	165	292	Cons. Round 2	1	F	13-1	Arel	Francke	Calabasas	Alexander	Niazi	Burbank
+boys	175	293	Quarterfinal	0	D	8-5	Nelson	LaBombard	Harvard Westlake	Dylan	Simon	Village Christian High School
+boys	175	294	Quarterfinal	0	F	3-0	Gabe	Golub	Palisades Charter	Jorge	Sanchez	Golden West
+boys	175	295	Quarterfinal	0	D	1-0	Miguel	Bishop	Buena	Erick	Valencia	Newbury Park
+boys	175	296	Quarterfinal	0	D	8-6	Aron	Moeller	El Camino Real	Alexander	Sanchez	Camarillo
+boys	175	297	Cons. Round 2	1	M	10-0	Cesar	Garcia Reyes	James Monroe	Juan	Matias	Del Sol
+boys	175	298	Cons. Round 2	1	T	24-8	Sebastian	Ordonez	Chaminade College Prep Sch	Adrian	Mancilla	Sylmar
+boys	175	299	Cons. Round 2	1	D	7-1	Nathanael	Flores	Pacifica (Oxnard)	Tyler	Mansfeld	Agoura
+boys	175	300	Cons. Round 2	1	F	2-3	Michael	Katchikian	Bishop Alemany	Austin	Siegert	Newbury Park
+boys	175	301	Cons. Round 2	1	F	6-0	Cash	Wiemero	Royal	Martin	Aghababyan	Burbank
+boys	175	302	Cons. Round 2	1	F	6-0	Ryan	Choi	Harvard Westlake	Enrique	Shajanian	Burbank
+boys	175	303	Cons. Round 2	1	M	11-1	Diesel	Hicks	Valencia	Sawyer	Quigley	Thousand Oaks
+boys	190	304	Quarterfinal	0	D	7-6	Kano	Gordon	Calabasas	Alex	Aghajanian	Valencia
+boys	190	305	Quarterfinal	0	F	11-0	Logan	Caldwell	Clovis North	Larry	Argott	Canoga Park
+boys	190	306	Quarterfinal	0	F	3-0	Abtin	Rostama	El Camino Real	David	Tec	Buena
+boys	190	307	Quarterfinal	0	F	3-0	Leopold	Troedsson	Palisades Charter	Mason	Trujillo	Newbury Park
+boys	190	308	Cons. Round 2	1	D	4-3	Christopher	Pucheta	Pacifica (Oxnard)	Armen	Simonian	Burbank
+boys	190	309	Cons. Round 2	1	D	8-3	John	Kraljic	Camarillo	Nicholas	Ramirez	El Camino Real
+boys	190	310	Cons. Round 2	1	F	6-0	Roel	Alvand	Calabasas	Yoav	Kavon	Agoura
+boys	190	311	Cons. Round 2	1	F	4-3	Anthony	Katchikian	Bishop Alemany	Davit	Sargsyan	Burbank
+boys	190	312	Cons. Round 2	1	MF	0-0	Dani	Pelico	Sylmar	Carsen	Feller	Camarillo
+boys	190	313	Cons. Round 2	1	F	3-0	Jacob	Sardell	Calabasas	Mikayel	Hayrapetyan	Burbank
+boys	190	314	Cons. Round 2	1	D	3-1	Jerin	Gray	Royal	Bram	Goodman	Royal
+boys	190	315	Cons. Round 2	1	F	3-0	Adrian	Gayosso	Thousand Oaks	Edward	Rodriguez	Rosemead
+boys	215	316	Cons. Round 2	1	D	13-9	Alfonso	Vasquez Valle	Camarillo	Alex	Rodriguez	Royal
+boys	215	317	Cons. Round 2	1	F	3-0	Brody	Paul	Newbury Park	Eric	Hakobyan	Burbank
+boys	215	318	Cons. Round 2	1	D	6-3	Matthias	Salazar	Agoura	Aiden	Heil	Bishop Alemany
+boys	215	319	Cons. Round 2	1	F	10-0	Caleb	Dawson	Camarillo	Eden	Hackmon	Calabasas
+boys	285	320	Quarterfinal	0	F	8-5	Marvin	Juarez	Bishop Alemany	Arian	Alvarez	Del Sol
+boys	285	321	Quarterfinal	0	F	10-10	Kaiden	Miltko	Royal	Johnny	Fetui	Valencia
+boys	285	322	Quarterfinal	0	D	1-0	Rocco	Simpson	Harvard Westlake	Pasha	Fatemi	Palisades Charter
+boys	285	323	Quarterfinal	0	F	5-1	Zackary	Thomas	Royal	Frankie	Segovia	Buena
+boys	285	324	Cons. Round 2	1	F	4-0	Marcos	Valderramos	Newbury Park	Kyle	Shatzen	Newbury Park
+boys	285	325	Cons. Round 2	1	D	11-9	Liam	Kim	Valencia	Ethan	Fogata	Camarillo
+boys	285	326	Cons. Round 2	1	F	3-0	Manix	Haulica	Westlake	Matin	Rostama	El Camino Real
+boys	285	327	Cons. Round 2	1	MF	0-0	Arthur	Zohrabyan	Burbank	Arthur	Grenner	Thousand Oaks
+boys	285	328	Cons. Round 2	1	D	3-0	Jacob	Moore	Moorpark	Daniel	Castro	Sylmar
+boys	285	329	Cons. Round 2	1	F	6-1	Miguel	Macias	Pacifica (Oxnard)	Jason	Avila	James Monroe
+boys	106	330	Semifinal	0	F	10-0	Dylan	Toy	Chaminade College Prep Sch	Avery	Payne	Valencia
+boys	106	331	Semifinal	0	F	14-5	Luca	White	Royal	Jake	Gonzalez	El Camino Real
+boys	106	332	Cons. Round 1	1	D	20-14	Trystan	Luu	Westlake	Anthony	Cebellos	Golden West
+boys	113	333	Semifinal	0	D	11-9	Vincent	Gastelum	Calabasas	Aiden	Valencia	San Marcos (San Marcos)
+boys	113	334	Semifinal	0	F	6-10	Dylan	Beltran	Royal	Francisko	Magdellano	Hueneme
+boys	113	335	Cons. Round 3	1	F	2-3	Brody	Stonacek	Clovis North	Tristan	Bragg	Westlake
+boys	113	336	Cons. Round 3	1	D	8-3	Mauricio	Servin	Bishop Alemany	Dominic	Zaya	Calabasas
+boys	113	337	Cons. Round 3	1	T	18-3	Emil	Nguyen	Rosemead	Bardia	Darabnia	Agoura
+boys	113	338	Cons. Round 3	1	T	15-0	Panyachot	Yachara	Palisades Charter	Carlos	Garcia	Canoga Park
+boys	113	339	Cons. Round 3	1	T	17-2	Tristan	Mora	Oxnard	Aiden	Palos	El Camino Real
+boys	113	340	Cons. Round 3	1	D	8-4	Israel	Vargas	Hueneme	Dominique	Herta Ramirez	James Monroe
+boys	120	341	Semifinal	0	F	0-5	Jake	Hart	Calabasas	Jacob	Hernandez	Valencia
+boys	120	342	Semifinal	0	D	9-7	Ethan	Waxberg	Calabasas	Oliver	Pineda	Chaminade College Prep Sch
+boys	120	343	Cons. Round 3	1	F	3-3	Daniel	Prieto	Rosemead	Mason	Ignacio	Bishop Alemany
+boys	120	344	Cons. Round 3	1	F	6-0	William	Centeno-Hernandez	Moorpark	Gavin	Leafdale	Newbury Park
+boys	120	345	Cons. Round 3	1	F	3-1	Aleksander	Melnikov	Thousand Oaks	Gustavo	Alaniz	Sylmar
+boys	120	346	Cons. Round 3	1	T	17-1	Leo	Francke	Calabasas	Fracisco	Carbajal	Pacifica (Oxnard)
+boys	120	347	Cons. Round 3	1	F	13-2	Kaiden	Takeuchi	Burbank	Eison	Estrada	Del Sol
+boys	120	348	Cons. Round 3	1	F	9-4	Johnny	Maddox	Newbury Park	Irving	Oseguera	James Monroe
+boys	126	349	Semifinal	0	F	3-0	Carter	Sosa	Chaminade College Prep Sch	Saul	Daneshvar	Palisades Charter
+boys	126	350	Semifinal	0	D	5-3	Felipe	Bishop	Buena	Adam	Esqueda	Golden West
+boys	126	351	Cons. Round 3	1	F	8-0	Matthew	Adamo	Camarillo	Zack	Chen	Newbury Park
+boys	126	352	Cons. Round 3	1	F	10-0	Jazer	Velasquez	San Marcos (San Marcos)	Jake	Doherty	Newbury Park
+boys	126	353	Cons. Round 3	1	M	14-4	Jordan	Gonzalez	Crespi Carmelite	Dominic	Salazar	Clovis North
+boys	126	354	Cons. Round 3	1	D	11-9	Wyatt	Marks	Calabasas	Idan	Franco	Calabasas
+boys	126	355	Cons. Round 3	1	F	6-0	Christian	Vazquez	Newbury Park	Hins	Fang	Harvard Westlake
+boys	126	356	Cons. Round 3	1	D	6-5	Madan	Stoner	Royal	Alexander	Alvarez	Camarillo
+boys	132	357	Semifinal	0	F	13-0	Jason	Williams	Buena	Henry	Severiano	Del Sol
+boys	132	358	Semifinal	0	F	15-5	Rilan	Marson	San Marcos (San Marcos)	Dawson	Payne	Valencia
+boys	132	359	Cons. Round 3	1	D	4-3	Shane	Henkel	Newbury Park	Aiden	Avedissian	Harvard Westlake
+boys	132	360	Cons. Round 3	1	D	7-1	Jacob	Maldonado-Cruz	Palisades Charter	Josue	Martinez	Hueneme
+boys	132	361	Cons. Round 3	1	M	10-0	Baird	Conroy	Camarillo	Cruz	Zendejas	Bishop Alemany
+boys	132	362	Cons. Round 3	1	F	6-0	Ethan	Sanchez	Clovis North	Adrian	Granados	Rosemead
+boys	132	363	Cons. Round 3	1	F	6-1	Jacob	Rice	El Camino Real	Jett	Campbell	Chaminade College Prep Sch
+boys	132	364	Cons. Round 3	1	T	15-0	Alex	Pereira	Burbank	Mario	Ramirez	Royal
+boys	138	365	Semifinal	0	T	17-1	Slater	Hicks	Valencia	Richard	De Felice	Bishop Alemany
+boys	138	366	Semifinal	0	T	20-4	Caine	Martin	Camarillo	Jacob	Lopez	Pacifica (Oxnard)
+boys	138	367	Cons. Round 3	1	F	7-0	Connor	Kang	Palisades Charter	Adnan	Alnaddaf	Oxnard
+boys	138	368	Cons. Round 3	1	T	19-2	Christopher	Roos	Calabasas	Edmond	Akopyan	Village Christian High School
+boys	138	369	Cons. Round 3	1	F	3-0	Elias	Simpson	Buena	Landon	Sunseri	Westlake
+boys	138	370	Cons. Round 3	1	D	7-1	Noah	Maneja	Royal	Marcus	Birrueta	Bishop Alemany
+boys	138	371	Cons. Round 3	1	F	10-0	Myles	Keener	Camarillo	Logan	Covert	San Marcos (San Marcos)
+boys	138	372	Cons. Round 3	1	D	7-6	Daniel	Resa	Golden West	Dominic	Rosa	Clovis North
+boys	144	373	Semifinal	0	T	23-7	Micah	Wegman	Calabasas	Micah	Peru	Camarillo
+boys	144	374	Semifinal	0	D	13-6	Eric	Lopez	Valencia	Adan	Sanchez Bautista	Pacifica (Oxnard)
+boys	144	375	Cons. Round 3	1	F	6-0	Gavin	Fisher	San Marcos (San Marcos)	Tim	Bennett	Bishop Alemany
+boys	144	376	Cons. Round 3	1	D	7-4	Adam	Omari	Bishop Alemany	Amin	Zarghampour	Agoura
+boys	144	377	Cons. Round 3	1	M	10-2	Ayden	Tirado	Golden West	Steven	Conway	Royal
+boys	144	378	Cons. Round 3	1	D	9-4	Naphat	Butler	Palisades Charter	Cooper	Caputo	Newbury Park
+boys	144	379	Cons. Round 3	1	F	6-0	Ryan	Nasseri	Palisades Charter	Isaac	Kaikaina	Buena
+boys	144	380	Cons. Round 3	1	F	27-33	Seth	Masteller	Agoura	Christian	Kalfayan	Agoura
+boys	150	381	Semifinal	0	T	16-1	Hank	Sharbonow	Valencia	Noah	Hewett	San Marcos (San Marcos)
+boys	150	382	Semifinal	0	D	12-8	Ronan	Murray	Clovis North	Nathan	Abbott	Camarillo
+boys	150	383	Cons. Round 3	1	MF	0-0	Dylan	Pollastrini	Thousand Oaks	Andrew	Hernandez	Buena
+boys	150	384	Cons. Round 3	1	F	7-0	Noah	Conway	Valencia	Kanoa	Perez	Buena
+boys	150	385	Cons. Round 3	1	M	16-4	Lucas	Mojica	Rosemead	Michael	Shahbazian	Newbury Park
+boys	150	386	Cons. Round 3	1	F	11-1	Cyrus	Czubek	Newbury Park	Jack	Granat	Moorpark
+boys	150	387	Cons. Round 3	1	T	16-0	Noah	Trujillo	Calabasas	Trevor	George	Chaminade College Prep Sch
+boys	150	388	Cons. Round 3	1	D	4-1	Joao	Hoffmann	Hueneme	Evan	Martinez	Royal
+boys	157	389	Semifinal	0	D	9-6	Markus	Prothais	Valencia	Cael	Carrillo	Royal
+boys	157	390	Semifinal	0	MF	0-0	Tristean	Fonvergne	El Camino Real	Andres	Burneo	Camarillo
+boys	157	391	Cons. Round 3	1	T	17-2	Logan	Mojica	Rosemead	Jack	Roper	Palisades Charter
+boys	157	392	Cons. Round 3	1	F	9-0	Brody	Coleman	Calabasas	Frank	Munoz	Royal
+boys	157	393	Cons. Round 3	1	M	20-10	Matthew	Zaya	Calabasas	Daniel	Mayer	Del Sol
+boys	157	394	Cons. Round 3	1	T	21-3	Lincoln	Mayling	Thousand Oaks	Caleb	Perez	Oxnard
+boys	157	395	Cons. Round 3	1	F	6-3	Tilden	Monick	Agoura	Elijah	Grimaldo	Clovis North
+boys	157	396	Cons. Round 3	1	T	17-1	Daniel	Williams	Camarillo	Adan	Rosete	Hueneme
+boys	165	397	Semifinal	0	M	10-1	Javan	Bishara	Royal	David	Medina	Camarillo
+boys	165	398	Semifinal	0	F	6-1	Logan	Cryer	Valencia	Thiago	Cosio	Oxnard
+boys	165	399	Cons. Round 3	1	D	7-2	Brody	Rose	Golden West	Massimo	Palazuelos	Pacifica (Oxnard)
+boys	165	400	Cons. Round 3	1	F	3-0	Joaquin	Poropat	Crespi Carmelite	Brian	Nguyen	Moorpark
+boys	165	401	Cons. Round 3	1	F	5-0	Liam	Olson	Clovis North	Chael	Ramos	Thousand Oaks
+boys	165	402	Cons. Round 3	1	M	12-4	Isaac	Gamboa	El Camino Real	Jacob	Staples	Camarillo
+boys	165	403	Cons. Round 3	1	MF	0-0	Jonathan	Almog	Agoura	Noah	Hein	Palisades Charter
+boys	165	404	Cons. Round 3	1	F	3-0	Arel	Francke	Calabasas	Samvel	Arjikyan	Burbank
+boys	175	405	Semifinal	0	F	11-2	Nelson	LaBombard	Harvard Westlake	Gabe	Golub	Palisades Charter
+boys	175	406	Semifinal	0	D	11-6	Aron	Moeller	El Camino Real	Miguel	Bishop	Buena
+boys	175	407	Cons. Round 3	1	F	3-0	Dylan	Simon	Village Christian High School	Jorge	Sanchez	Golden West
+boys	175	408	Cons. Round 3	1	D	6-1	Alexander	Sanchez	Camarillo	Erick	Valencia	Newbury Park
+boys	175	409	Cons. Round 3	1	F	11-1	Cesar	Garcia Reyes	James Monroe	Sebastian	Ordonez	Chaminade College Prep Sch
+boys	175	410	Cons. Round 3	1	D	8-2	Nathanael	Flores	Pacifica (Oxnard)	Michael	Katchikian	Bishop Alemany
+boys	175	411	Cons. Round 3	1	F	0-5	Cash	Wiemero	Royal	Ryan	Choi	Harvard Westlake
+boys	175	412	Cons. Round 3	1	M	17-6	Diesel	Hicks	Valencia	Peter	Mourad	Camarillo
+boys	190	413	Semifinal	0	D	6-3	Kano	Gordon	Calabasas	Logan	Caldwell	Clovis North
+boys	190	414	Semifinal	0	F	10-6	Abtin	Rostama	El Camino Real	Leopold	Troedsson	Palisades Charter
+boys	190	415	Cons. Round 3	1	F	9-0	Alex	Aghajanian	Valencia	Larry	Argott	Canoga Park
+boys	190	416	Cons. Round 3	1	M	14-4	David	Tec	Buena	Mason	Trujillo	Newbury Park
+boys	190	417	Cons. Round 3	1	M	8-0	John	Kraljic	Camarillo	Christopher	Pucheta	Pacifica (Oxnard)
+boys	190	418	Cons. Round 3	1	F	7-4	Anthony	Katchikian	Bishop Alemany	Roel	Alvand	Calabasas
+boys	190	419	Cons. Round 3	1	D	5-2	Dani	Pelico	Sylmar	Jacob	Sardell	Calabasas
+boys	190	420	Cons. Round 3	1	F	7-1	Jerin	Gray	Royal	Adrian	Gayosso	Thousand Oaks
+boys	215	421	Semifinal	0	F	6-0	Leonidus	Garcia	Clovis North	Skyler	Young	Hueneme
+boys	215	422	Semifinal	0	F	3-0	Michael	Fleurant	Valencia	Diego	Martinez	Sylmar
+boys	215	423	Cons. Round 3	1	F	10-0	Alfonso	Vasquez Valle	Camarillo	Brody	Paul	Newbury Park
+boys	215	424	Cons. Round 3	1	FF	0-0	Caleb	Dawson	Camarillo	Matthias	Salazar	Agoura
+boys	285	425	Semifinal	0	D	8-3	Kaiden	Miltko	Royal	Marvin	Juarez	Bishop Alemany
+boys	285	426	Semifinal	0	F	7-0	Zackary	Thomas	Royal	Rocco	Simpson	Harvard Westlake
+boys	285	427	Cons. Round 3	1	F	4-3	Johnny	Fetui	Valencia	Arian	Alvarez	Del Sol
+boys	285	428	Cons. Round 3	1	MF	0-0	Pasha	Fatemi	Palisades Charter	Frankie	Segovia	Buena
+boys	285	429	Cons. Round 3	1	FF	0-0	Abel	Morales	Camarillo	Marcos	Valderramos	Newbury Park
+boys	285	430	Cons. Round 3	1	D	7-0	Manix	Haulica	Westlake	Liam	Kim	Valencia
+boys	285	431	Cons. Round 3	1	F	3-0	Jacob	Moore	Moorpark	Arthur	Zohrabyan	Burbank
+boys	285	432	Cons. Round 3	1	F	7-0	Miguel	Macias	Pacifica (Oxnard)	Julio	Ramirez	Sylmar
+boys	106	433	Cons. Semi	1	T	20-5	Trystan	Luu	Westlake	Jake	Gonzalez	El Camino Real
+boys	106	434	Cons. Semi	1	F	10-0	Avery	Payne	Valencia	Tristan	Leano	Sylmar
+boys	113	435	Cons. Round 4	1	F	7-4	Francisko	Magdellano	Hueneme	Brody	Stonacek	Clovis North
+boys	113	436	Cons. Round 4	1	M	8-0	Aiden	Valencia	San Marcos (San Marcos)	Mauricio	Servin	Bishop Alemany
+boys	113	437	Cons. Round 4	1	MF	0-0	Emil	Nguyen	Rosemead	Panyachot	Yachara	Palisades Charter
+boys	113	438	Cons. Round 4	1	F	14-1	Tristan	Mora	Oxnard	Israel	Vargas	Hueneme
+boys	120	439	Cons. Round 4	1	FF	0-0	Daniel	Prieto	Rosemead	Oliver	Pineda	Chaminade College Prep Sch
+boys	120	440	Cons. Round 4	1	F	14-5	Jacob	Hernandez	Valencia	William	Centeno-Hernandez	Moorpark
+boys	120	441	Cons. Round 4	1	M	15-7	Aleksander	Melnikov	Thousand Oaks	Leo	Francke	Calabasas
+boys	120	442	Cons. Round 4	1	F	5-0	Kaiden	Takeuchi	Burbank	Johnny	Maddox	Newbury Park
+boys	126	443	Cons. Round 4	1	F	6-0	Matthew	Adamo	Camarillo	Adam	Esqueda	Golden West
+boys	126	444	Cons. Round 4	1	D	6-2	Saul	Daneshvar	Palisades Charter	Jazer	Velasquez	San Marcos (San Marcos)
+boys	126	445	Cons. Round 4	1	F	3-0	Jordan	Gonzalez	Crespi Carmelite	Wyatt	Marks	Calabasas
+boys	126	446	Cons. Round 4	1	F	11-5	Madan	Stoner	Royal	Christian	Vazquez	Newbury Park
+boys	132	447	Cons. Round 4	1	F	14-0	Dawson	Payne	Valencia	Shane	Henkel	Newbury Park
+boys	132	448	Cons. Round 4	1	D	13-12	Henry	Severiano	Del Sol	Jacob	Maldonado-Cruz	Palisades Charter
+boys	132	449	Cons. Round 4	1	D	8-1	Ethan	Sanchez	Clovis North	Baird	Conroy	Camarillo
+boys	132	450	Cons. Round 4	1	M	17-4	Alex	Pereira	Burbank	Jacob	Rice	El Camino Real
+boys	138	451	Cons. Round 4	1	M	10-0	Jacob	Lopez	Pacifica (Oxnard)	Connor	Kang	Palisades Charter
+boys	138	452	Cons. Round 4	1	T	18-3	Christopher	Roos	Calabasas	Richard	De Felice	Bishop Alemany
+boys	138	453	Cons. Round 4	1	D	11-5	Noah	Maneja	Royal	Elias	Simpson	Buena
+boys	138	454	Cons. Round 4	1	M	14-1	Myles	Keener	Camarillo	Daniel	Resa	Golden West
+boys	144	455	Cons. Round 4	1	M	11-3	Adan	Sanchez Bautista	Pacifica (Oxnard)	Gavin	Fisher	San Marcos (San Marcos)
+boys	144	456	Cons. Round 4	1	M	11-0	Micah	Peru	Camarillo	Adam	Omari	Bishop Alemany
+boys	144	457	Cons. Round 4	1	F	8-3	Naphat	Butler	Palisades Charter	Ayden	Tirado	Golden West
+boys	144	458	Cons. Round 4	1	F	4-2	Seth	Masteller	Agoura	Ryan	Nasseri	Palisades Charter
+boys	150	459	Cons. Round 4	1	F	14-4	Nathan	Abbott	Camarillo	Dylan	Pollastrini	Thousand Oaks
+boys	150	460	Cons. Round 4	1	F	8-3	Noah	Hewett	San Marcos (San Marcos)	Noah	Conway	Valencia
+boys	150	461	Cons. Round 4	1	M	13-1	Lucas	Mojica	Rosemead	Cyrus	Czubek	Newbury Park
+boys	150	462	Cons. Round 4	1	D	10-7	Joao	Hoffmann	Hueneme	Noah	Trujillo	Calabasas
+boys	157	463	Cons. Round 4	1	MF	0-0	Logan	Mojica	Rosemead	Andres	Burneo	Camarillo
+boys	157	464	Cons. Round 4	1	D	9-7	Cael	Carrillo	Royal	Brody	Coleman	Calabasas
+boys	157	465	Cons. Round 4	1	INJ	4-0	Matthew	Zaya	Calabasas	Lincoln	Mayling	Thousand Oaks
+boys	157	466	Cons. Round 4	1	F	14-0	Daniel	Williams	Camarillo	Tilden	Monick	Agoura
+boys	165	467	Cons. Round 4	1	M	12-1	Brody	Rose	Golden West	Thiago	Cosio	Oxnard
+boys	165	468	Cons. Round 4	1	M	14-3	David	Medina	Camarillo	Joaquin	Poropat	Crespi Carmelite
+boys	165	469	Cons. Round 4	1	F	3-0	Isaac	Gamboa	El Camino Real	Liam	Olson	Clovis North
+boys	165	470	Cons. Round 4	1	T	17-1	Arel	Francke	Calabasas	Jonathan	Almog	Agoura
+boys	175	471	Cons. Round 4	1	D	5-2	Dylan	Simon	Village Christian High School	Miguel	Bishop	Buena
+boys	175	472	Cons. Round 4	1	F	8-5	Gabe	Golub	Palisades Charter	Alexander	Sanchez	Camarillo
+boys	175	473	Cons. Round 4	1	D	3-1	Cesar	Garcia Reyes	James Monroe	Nathanael	Flores	Pacifica (Oxnard)
+boys	175	474	Cons. Round 4	1	F	7-0	Diesel	Hicks	Valencia	Cash	Wiemero	Royal
+boys	190	475	Cons. Round 4	1	M	17-7	Alex	Aghajanian	Valencia	Leopold	Troedsson	Palisades Charter
+boys	190	476	Cons. Round 4	1	F	3-1	David	Tec	Buena	Logan	Caldwell	Clovis North
+boys	190	477	Cons. Round 4	1	F	4-0	Anthony	Katchikian	Bishop Alemany	John	Kraljic	Camarillo
+boys	190	478	Cons. Round 4	1	F	15-1	Jerin	Gray	Royal	Dani	Pelico	Sylmar
+boys	215	479	Cons. Semi	1	M	11-0	Skyler	Young	Hueneme	Alfonso	Vasquez Valle	Camarillo
+boys	215	480	Cons. Semi	1	D	1-0	Diego	Martinez	Sylmar	Caleb	Dawson	Camarillo
+boys	285	481	Cons. Round 4	1	MF	0-0	Johnny	Fetui	Valencia	Rocco	Simpson	Harvard Westlake
+boys	285	482	Cons. Round 4	1	D	2-1	Marvin	Juarez	Bishop Alemany	Pasha	Fatemi	Palisades Charter
+boys	285	483	Cons. Round 4	1	F	3-0	Manix	Haulica	Westlake	Abel	Morales	Camarillo
+boys	285	484	Cons. Round 4	1	D	3-2	Miguel	Macias	Pacifica (Oxnard)	Jacob	Moore	Moorpark
+boys	106	485	1st Place Match	0	D	4-0	Dylan	Toy	Chaminade College Prep Sch	Luca	White	Royal
+boys	106	486	3rd Place Match	1	F	13-6	Avery	Payne	Valencia	Trystan	Luu	Westlake
+boys	113	487	1st Place Match	0	M	10-1	Dylan	Beltran	Royal	Vincent	Gastelum	Calabasas
+boys	113	488	3rd Place Match	1	F	5-4	Aiden	Valencia	San Marcos (San Marcos)	Francisko	Magdellano	Hueneme
+boys	113	489	5th Place Match	1	M	10-2	Brody	Stonacek	Clovis North	Mauricio	Servin	Bishop Alemany
+boys	113	490	Consolation 1st	1	T	17-1	Tristan	Mora	Oxnard	Emil	Nguyen	Rosemead
+boys	120	491	1st Place Match	0	FF	0-0	Jake	Hart	Calabasas	Ethan	Waxberg	Calabasas
+boys	120	492	3rd Place Match	1	M	14-5	Jacob	Hernandez	Valencia	Daniel	Prieto	Rosemead
+boys	120	493	5th Place Match	1	MF	0-0	William	Centeno-Hernandez	Moorpark	Oliver	Pineda	Chaminade College Prep Sch
+boys	120	494	Consolation 1st	1	F	3-0	Aleksander	Melnikov	Thousand Oaks	Kaiden	Takeuchi	Burbank
+boys	126	495	1st Place Match	0	T	15-0	Carter	Sosa	Chaminade College Prep Sch	Felipe	Bishop	Buena
+boys	126	496	3rd Place Match	1	F	16-0	Matthew	Adamo	Camarillo	Saul	Daneshvar	Palisades Charter
+boys	126	497	5th Place Match	1	D	7-0	Jazer	Velasquez	San Marcos (San Marcos)	Adam	Esqueda	Golden West
+boys	126	498	Consolation 1st	1	F	4-3	Madan	Stoner	Royal	Jordan	Gonzalez	Crespi Carmelite
+boys	132	499	1st Place Match	0	D	4-0	Jason	Williams	Buena	Rilan	Marson	San Marcos (San Marcos)
+boys	132	500	3rd Place Match	1	F	6-3	Dawson	Payne	Valencia	Henry	Severiano	Del Sol
+boys	132	501	5th Place Match	1	D	10-4	Jacob	Maldonado-Cruz	Palisades Charter	Shane	Henkel	Newbury Park
+boys	132	502	Consolation 1st	1	F	2-0	Alex	Pereira	Burbank	Ethan	Sanchez	Clovis North
+boys	138	503	1st Place Match	0	D	7-2	Slater	Hicks	Valencia	Caine	Martin	Camarillo
+boys	138	504	3rd Place Match	1	D	2-0	Jacob	Lopez	Pacifica (Oxnard)	Christopher	Roos	Calabasas
+boys	138	505	5th Place Match	1	MF	11-5	Richard	De Felice	Bishop Alemany	Connor	Kang	Palisades Charter
+boys	138	506	Consolation 1st	1	D	10-5	Myles	Keener	Camarillo	Noah	Maneja	Royal
+boys	144	507	1st Place Match	0	D	7-5	Micah	Wegman	Calabasas	Eric	Lopez	Valencia
+boys	144	508	3rd Place Match	1	D	3-0	Micah	Peru	Camarillo	Adan	Sanchez Bautista	Pacifica (Oxnard)
+boys	144	509	5th Place Match	1	D	8-4	Gavin	Fisher	San Marcos (San Marcos)	Adam	Omari	Bishop Alemany
+boys	144	510	Consolation 1st	1	D	8-4	Naphat	Butler	Palisades Charter	Seth	Masteller	Agoura
+boys	150	511	1st Place Match	0	M	21-10	Ronan	Murray	Clovis North	Hank	Sharbonow	Valencia
+boys	150	512	3rd Place Match	1	F	6-4	Nathan	Abbott	Camarillo	Noah	Hewett	San Marcos (San Marcos)
+boys	150	513	5th Place Match	1	MF	0-0	Noah	Conway	Valencia	Dylan	Pollastrini	Thousand Oaks
+boys	150	514	Consolation 1st	1	D	8-1	Joao	Hoffmann	Hueneme	Lucas	Mojica	Rosemead
+boys	157	515	1st Place Match	0	F	6-1	Markus	Prothais	Valencia	Tristean	Fonvergne	El Camino Real
+boys	157	516	3rd Place Match	1	D	6-4	Logan	Mojica	Rosemead	Cael	Carrillo	Royal
+boys	157	517	5th Place Match	1	MF	0-0	Brody	Coleman	Calabasas	Andres	Burneo	Camarillo
+boys	157	518	Consolation 1st	1	M	10-1	Daniel	Williams	Camarillo	Matthew	Zaya	Calabasas
+boys	165	519	1st Place Match	0	F	16-3	Javan	Bishara	Royal	Logan	Cryer	Valencia
+boys	165	520	3rd Place Match	1	F	10-0	David	Medina	Camarillo	Brody	Rose	Golden West
+boys	165	521	5th Place Match	1	F	8-6	Joaquin	Poropat	Crespi Carmelite	Thiago	Cosio	Oxnard
+boys	165	522	Consolation 1st	1	F	6-1	Arel	Francke	Calabasas	Isaac	Gamboa	El Camino Real
+boys	175	523	1st Place Match	0	D	11-8	Nelson	LaBombard	Harvard Westlake	Aron	Moeller	El Camino Real
+boys	175	524	3rd Place Match	1	M	13-5	Dylan	Simon	Village Christian High School	Gabe	Golub	Palisades Charter
+boys	175	525	5th Place Match	1	M	13-1	Alexander	Sanchez	Camarillo	Miguel	Bishop	Buena
+boys	175	526	Consolation 1st	1	F	0-0	Diesel	Hicks	Valencia	Cesar	Garcia Reyes	James Monroe
+boys	190	527	1st Place Match	0	F	11-3	Kano	Gordon	Calabasas	Abtin	Rostama	El Camino Real
+boys	190	528	3rd Place Match	1	T	22-3	Alex	Aghajanian	Valencia	David	Tec	Buena
+boys	190	529	5th Place Match	1	D	5-3	Logan	Caldwell	Clovis North	Leopold	Troedsson	Palisades Charter
+boys	190	530	Consolation 1st	1	F	2-0	Anthony	Katchikian	Bishop Alemany	Jerin	Gray	Royal
+boys	215	531	1st Place Match	0	M	14-3	Leonidus	Garcia	Clovis North	Michael	Fleurant	Valencia
+boys	215	532	3rd Place Match	1	F	3-7	Skyler	Young	Hueneme	Diego	Martinez	Sylmar
+boys	285	534	3rd Place Match	1	F	12-4	Marvin	Juarez	Bishop Alemany	Johnny	Fetui	Valencia
+boys	285	535	5th Place Match	1	MF	0-0	Pasha	Fatemi	Palisades Charter	Rocco	Simpson	Harvard Westlake
+boys	285	536	Consolation 1st	1	D	3-0	Miguel	Macias	Pacifica (Oxnard)	Manix	Haulica	Westlake

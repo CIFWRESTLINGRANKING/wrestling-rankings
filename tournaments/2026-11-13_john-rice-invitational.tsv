@@ -1,0 +1,503 @@
+# event: John Rice Invitational (Indio HS)
+# date: 2026-11-13
+# source: flowrestling event-hub 16346242, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	120	1	Champ. Round 1	0	F	2-4	Patrick	Nunez	Chaparral	Tang	Yang	Banning
+boys	120	2	Champ. Round 1	0	F	0-0	Nathan	Bravo	Coachella Valley	Julius	Aviles	Desert Hot Springs
+boys	120	3	Champ. Round 1	0	F	3-6	Dallin	Johnson	Palm Desert	Julian	De La Torre	Desert Mirage
+boys	120	4	Champ. Round 1	0	F	13-1	Deagan	Kinkade	Palm Desert	Josaiah	Luis	Redlands
+boys	120	5	Champ. Round 1	0	F	9-8	Jimmy	Doty	Desert Hot Springs	Victor	Moran	Indio
+boys	120	6	Champ. Round 1	0	F	18-7	Leo	Barwela	La Quinta l (La Quinta)	David	Mora	Perris
+boys	126	7	Champ. Round 1	0	F	7-4	Romeo	Arciniega	Chaparral	Garrett	Leonard	Banning
+boys	126	8	Champ. Round 1	0	D	11-8	Nalani	Keopuhiwa	Heritage (Romoland)	Adrian	Ramirez	Coachella Valley
+boys	126	9	Champ. Round 1	0	F	7-0	Jonah	Lucas	La Quinta l (La Quinta)	Jonathan	Woods	Desert Hot Springs
+boys	126	10	Champ. Round 1	0	T	19-1	Ace	Hermagino	Chaparral	Jacob	Ayala	Heritage (Romoland)
+boys	126	11	Champ. Round 1	0	F	12-0	Daniel	Viveros	Redlands East Valley	Roman	Mendoza	Chaparral
+boys	126	12	Champ. Round 1	0	F	2-3	Paxtun	Nou	Banning	Andy	Curiel	Heritage (Romoland)
+boys	132	13	Champ. Round 1	0	T	15-0	Sebastian	Ochoa	La Quinta l (La Quinta)	Anthony	Villarreal	Rancho Mirage
+boys	138	14	Champ. Round 1	0	F	3-0	Ayden	Valdez	Desert Hot Springs	Elan	Walpole	Chaparral
+boys	138	15	Champ. Round 1	0	F	3-0	Matthew	Jasso	La Quinta l (La Quinta)	Ashton	Phillips	Yucca Valley
+boys	138	16	Champ. Round 1	0	F	3-0	Christopher	Enriquez	Indio	Roman	Raikov	Palm Desert
+boys	138	17	Champ. Round 1	0	F	3-2	Josier	Castro	Desert Mirage	Alejandro	Trujillo	Chaparral
+boys	138	18	Champ. Round 1	0	F	9-0	Noah	Hvidsten	Heritage (Romoland)	Eli	Masci	Redlands
+boys	138	19	Champ. Round 1	0	F	8-0	Michael	Decker	Banning	Nicolas	Zavala	Perris
+boys	144	20	Champ. Round 1	0	D	9-6	Edwin	Cevrero	La Quinta l (La Quinta)	Adam	Olloque	Coachella Valley
+boys	144	21	Champ. Round 1	0	F	12-1	Isaiah	Siphan	Desert Hot Springs	Bernard	Norat	Redlands East Valley
+boys	144	22	Champ. Round 1	0	F	4-6	Aedan	Hougland	Chaparral	Anthony	Gutierrez	Heritage (Romoland)
+boys	144	23	Champ. Round 1	0	F	9-1	Derek	Valencia	Rancho Mirage	Michael	Molina	Perris
+boys	144	24	Champ. Round 1	0	F	5-5	Nathan	Vasquez	Chaparral	Jameson	Fox	Yucca Valley
+boys	150	25	Champ. Round 1	0	F	3-0	Israel	Martinez	Redlands East Valley	Jonathan	Rodriguez	Perris
+boys	150	26	Champ. Round 1	0	FF	0-0	Troy	Buckland	Chaparral	Rafael	Cruz	Indio
+boys	150	27	Champ. Round 1	0	M	26-14	Ivan	Tienda	Desert Hot Springs	Jayden	Lopez	Indio
+boys	150	28	Champ. Round 1	0	F	7-1	Chris	Solano	Redlands	Aiden	Combs	Yucca Valley
+boys	157	29	Champ. Round 1	0	F	7-0	Miguel	DeLaHerran	La Quinta l (La Quinta)	Joseph	Rivas	Indio
+boys	157	30	Champ. Round 1	0	F	3-0	Anthony	Aguilar	Redlands East Valley	Xyler	Sese	Rancho Mirage
+boys	157	31	Champ. Round 1	0	F	13-1	Alex	Sims	Heritage (Romoland)	Max	Marroquin	Perris
+boys	157	32	Champ. Round 1	0	F	3-0	Wyatt	Fowler	Yucca Valley	Nate	Bergin	Chaparral
+boys	157	33	Champ. Round 1	0	F	5-5	Ernesto	Vital	Coachella Valley	Colyn	Chanthavong	Chaparral
+boys	157	34	Champ. Round 1	0	F	9-2	Devin	Ramirez	Liberty (Winchester)	Agustin	Valencia	Yucca Valley
+boys	157	35	Champ. Round 1	0	F	3-0	Liam	Sweeney	Redlands	Isaiah	Cotter	Chaparral
+boys	157	36	Champ. Round 1	0	F	3-0	Tyler	Giordano	Redlands East Valley	Kyle	Boyd	Chaparral
+boys	165	37	Champ. Round 1	0	F	6-0	Connor	Davis	Desert Hot Springs	Anthony	Johnson	Banning
+boys	165	38	Champ. Round 1	0	F	3-0	Colton	Seitz	Chaparral	Will	Castleberry	Rancho Mirage
+boys	165	39	Champ. Round 1	0	D	9-6	Ricardo	Chico	Perris	Jerimiah	Johnson	Banning
+boys	165	40	Champ. Round 1	0	F	9-1	Jayden	Salgado	Banning	Alexander	Duran	Desert Hot Springs
+boys	165	41	Champ. Round 1	0	F	10-1	Nathan	Smeragliulo	Liberty (Winchester)	Mateo	Rojas-Figueroa	Palm Desert
+boys	165	42	Champ. Round 1	0	F	3-0	Ian	Angelo Layosa	Heritage (Romoland)	Jesus	Jimenez	Banning
+boys	175	43	Champ. Round 1	0	F	21-11	Brandon	Gonzalez	Desert Hot Springs	Elisha	Duran	Redlands
+boys	215	44	Champ. Round 1	0	F	2-3	Xander	Espinoza	Banning	Eros	Castaneda	Yucca Valley
+boys	285	45	Champ. Round 1	0	F	9-3	Edwin	Alcala	Indio	Jayden	Moore	Palm Desert
+boys	106	46	Champ. Round 1	0	D	11-7	Luke	Terrell	Yucca Valley	Diego	Barajas	La Quinta l (La Quinta)
+boys	106	47	Champ. Round 1	0	F	11-0	Aaron	Cuevas	Indio	Jonathan	Orduno	Palm Desert
+boys	106	48	Champ. Round 1	0	F	3-0	Bentlee	Stiles	Redlands East Valley	Nathan	Terrell	Yucca Valley
+boys	106	49	Champ. Round 1	0	D	7-3	Kevin	Camargo	Coachella Valley	Kristoffer	Colin	Heritage (Romoland)
+boys	113	50	Champ. Round 1	0	T	15-0	Yashvin	Raaj	Redlands East Valley	David	Chavez	Rancho Mirage
+boys	113	51	Champ. Round 1	0	D	8-5	Dylan	Guadagnolo	Liberty (Winchester)	Emanuel	Campos	Perris
+boys	113	52	Champ. Round 1	0	F	7-0	Julian	Bermudez	Heritage (Romoland)	Parker	Torres	Chaparral
+boys	113	53	Champ. Round 1	0	F	7-0	Roman	Hanes	La Quinta l (La Quinta)	Michael	Tennison	Yucca Valley
+boys	113	54	Champ. Round 1	0	F	2-6	Anthony	Garcia	Redlands	Octavio	Castellanos	Banning
+boys	113	55	Champ. Round 1	0	M	19-9	Ethan	Rivera	Chaparral	Dallas	Pongo	Desert Hot Springs
+boys	120	56	Champ. Round 2	0	F	16-3	Alekzander	Espinoza	Palm Desert	Patrick	Nunez	Chaparral
+boys	120	57	Champ. Round 2	0	D	10-9	Felipe	Sandoval	Rancho Mirage	Edgar	Calderon	Perris
+boys	120	58	Champ. Round 2	0	D	9-3	Joshua	Heard	Chaparral	Nathan	Bravo	Coachella Valley
+boys	120	59	Champ. Round 2	0	D	12-6	Dallin	Johnson	Palm Desert	William	Hukriede	Redlands East Valley
+boys	120	60	Champ. Round 2	0	D	4-3	Deagan	Kinkade	Palm Desert	Rickey	Orsborn	Chaparral
+boys	120	61	Champ. Round 2	0	F	3-0	Levi	Maletz	Liberty (Winchester)	Jimmy	Doty	Desert Hot Springs
+boys	120	62	Champ. Round 2	0	MF	3-4	Jesus	DelaCruz	Liberty (Winchester)	Liam	Beck	Yucca Valley
+boys	120	63	Champ. Round 2	0	F	8-2	Isaac	Castro Pineda	Heritage (Romoland)	Leo	Barwela	La Quinta l (La Quinta)
+boys	126	64	Champ. Round 2	0	F	3-0	Mariano	Ramirez	Yucca Valley	Romeo	Arciniega	Chaparral
+boys	126	65	Champ. Round 2	0	F	8-1	Zachariah	Teel	Rancho Mirage	Nalani	Keopuhiwa	Heritage (Romoland)
+boys	126	66	Champ. Round 2	0	D	11-4	Daniel	Alonso	Palm Desert	Jonah	Lucas	La Quinta l (La Quinta)
+boys	126	67	Champ. Round 2	0	F	11-3	Ace	Hermagino	Chaparral	Edguin	Ortiz	Desert Mirage
+boys	126	68	Champ. Round 2	0	T	17-1	Adam	Anguiano	Perris	Esteban	Bobadilla	Indio
+boys	126	69	Champ. Round 2	0	F	13-4	Daniel	Viveros	Redlands East Valley	Dash	Corcuera	Liberty (Winchester)
+boys	126	70	Champ. Round 2	0	F	11-7	Paxtun	Nou	Banning	Cyrus	Virk	Palm Desert
+boys	126	71	Champ. Round 2	0	F	10-0	Bodhi	Freimuth	Redlands	Royal	Hunter	Chaparral
+boys	132	72	Champ. Round 2	0	F	3-0	Edward	Thomas	Indio	Sebastian	Ochoa	La Quinta l (La Quinta)
+boys	132	73	Champ. Round 2	0	F	6-0	Jude	Delgado	Redlands East Valley	Erik	Froya	Perris
+boys	132	74	Champ. Round 2	0	T	19-4	Samuel	Rodriguez	Palm Desert	Joseph	Hernandez	Redlands
+boys	132	75	Champ. Round 2	0	F	7-0	Odin	Stephens	Liberty (Winchester)	Cezar	Mendez	Heritage (Romoland)
+boys	132	76	Champ. Round 2	0	F	5-0	Angel	Cota	Desert Mirage	Maximus	Rickert	Indio
+boys	132	77	Champ. Round 2	0	F	3-0	Brodie	Maclean	Palm Desert	Jasson	Gutierrez Hernandez	Perris
+boys	132	78	Champ. Round 2	0	M	16-8	Jorge	Pichardo	Coachella Valley	Derek	Lopez	Desert Hot Springs
+boys	132	79	Champ. Round 2	0	F	3-0	Luke	Vo	Redlands	Cannon	Fien	Chaparral
+boys	138	80	Champ. Round 2	0	F	12-3	Marco	Costa	Redlands East Valley	Ayden	Valdez	Desert Hot Springs
+boys	138	81	Champ. Round 2	0	F	9-2	Aaron	Vazquez	Redlands	Ma`kyris	Jones	Banning
+boys	138	82	Champ. Round 2	0	F	3-0	Matthew	Jasso	La Quinta l (La Quinta)	Josiah	Guerrero	Liberty (Winchester)
+boys	138	83	Champ. Round 2	0	F	7-0	Braden	Mendez-Grondin	Chaparral	Christopher	Enriquez	Indio
+boys	138	84	Champ. Round 2	0	F	7-0	Edward	Ramirez	Rancho Mirage	Josier	Castro	Desert Mirage
+boys	138	85	Champ. Round 2	0	F	5-2	Joel	Macias	Coachella Valley	Noah	Hvidsten	Heritage (Romoland)
+boys	138	86	Champ. Round 2	0	D	10-9	Jessie	Arellano	Liberty (Winchester)	Shane	Eskay	Redlands
+boys	138	87	Champ. Round 2	0	F	9-3	Salvador	Bautista	Palm Desert	Michael	Decker	Banning
+boys	144	88	Champ. Round 2	0	F	10-1	Sebastian	Rodriguez	Palm Desert	Edwin	Cevrero	La Quinta l (La Quinta)
+boys	144	89	Champ. Round 2	0	FF	0-0	Eddie	Diaz	Indio	Antonio	Hernandez	Redlands
+boys	144	90	Champ. Round 2	0	F	9-0	Arthur	Paulino	Yucca Valley	Isaiah	Siphan	Desert Hot Springs
+boys	144	91	Champ. Round 2	0	F	10-0	Aedan	Hougland	Chaparral	Michael	Garcia	Liberty (Winchester)
+boys	144	92	Champ. Round 2	0	F	3-0	Ziggy	Stewart	Redlands East Valley	Derek	Valencia	Rancho Mirage
+boys	144	93	Champ. Round 2	0	F	10-1	Sean	Hernandez	Palm Desert	Daniel	Alvarez	Banning
+boys	144	94	Champ. Round 2	0	F	3-0	Ryder	Hitt	Palm Desert	Joseph	Tran	Redlands
+boys	144	95	Champ. Round 2	0	M	13-3	Ruben	Villalobos	Indio	Nathan	Vasquez	Chaparral
+boys	150	96	Champ. Round 2	0	F	3-0	Cash	Andrade	Palm Desert	Israel	Martinez	Redlands East Valley
+boys	150	97	Champ. Round 2	0	F	6-2	Hector	Ruano	Chaparral	Eleno	Martinez	Heritage (Romoland)
+boys	150	98	Champ. Round 2	0	M	10-0	Brandon	Sandoval	Rancho Mirage	Ethan	Barrera	Desert Hot Springs
+boys	150	99	Champ. Round 2	0	T	17-1	Raul	Jauregui Iii	Redlands	Troy	Buckland	Chaparral
+boys	150	100	Champ. Round 2	0	F	3-0	Kyle	Christopher	Heritage (Romoland)	Ivan	Tienda	Desert Hot Springs
+boys	150	101	Champ. Round 2	0	F	8-4	Diego	Ruiz	Chaparral	Skyler	Rivera	Coachella Valley
+boys	150	102	Champ. Round 2	0	F	3-0	Evann	Ruiz	Chaparral	Andy	Silva	Perris
+boys	150	103	Champ. Round 2	0	F	14-8	Jayden	Ruiz	La Quinta l (La Quinta)	Chris	Solano	Redlands
+boys	157	104	Champ. Round 2	0	F	2-2	Jaicob	Trimble	Chaparral	Miguel	DeLaHerran	La Quinta l (La Quinta)
+boys	157	105	Champ. Round 2	0	T	16-0	Anthony	Aguilar	Redlands East Valley	Gionni	Serna-Wallen	Desert Hot Springs
+boys	157	106	Champ. Round 2	0	F	12-3	Yusuf	Naqvi	Liberty (Winchester)	Alex	Sims	Heritage (Romoland)
+boys	157	107	Champ. Round 2	0	F	12-0	Zaedan	Holmes	Redlands	Wyatt	Fowler	Yucca Valley
+boys	157	108	Champ. Round 2	0	D	11-8	Alejandro	Lopez Cruz	Perris	Ernesto	Vital	Coachella Valley
+boys	157	109	Champ. Round 2	0	M	13-1	George	Palomo	Palm Desert	Devin	Ramirez	Liberty (Winchester)
+boys	157	110	Champ. Round 2	0	F	3-0	Martin	Castro	Desert Hot Springs	Liam	Sweeney	Redlands
+boys	157	111	Champ. Round 2	0	T	20-2	Edward	Gutierrez	Heritage (Romoland)	Tyler	Giordano	Redlands East Valley
+boys	165	112	Champ. Round 2	0	F	3-0	Adrian	Barbosa	Palm Desert	Connor	Davis	Desert Hot Springs
+boys	165	113	Champ. Round 2	0	F	3-0	Evan	Jenkins	Heritage (Romoland)	Grant	Nast	Chaparral
+boys	165	114	Champ. Round 2	0	F	5-3	Gonzalo	Gonzales Jedrsek	Redlands East Valley	Colton	Seitz	Chaparral
+boys	165	115	Champ. Round 2	0	F	6-1	Felix	Gutierrez	Heritage (Romoland)	Ricardo	Chico	Perris
+boys	165	116	Champ. Round 2	0	F	5-1	Noah	Legesse	Chaparral	Jayden	Salgado	Banning
+boys	165	117	Champ. Round 2	0	T	21-5	Nathan	Smeragliulo	Liberty (Winchester)	Noah	Hernandez	Coachella Valley
+boys	165	118	Champ. Round 2	0	F	3-0	Cristiano	Mendez	La Quinta l (La Quinta)	Karson	Padgette	Chaparral
+boys	165	119	Champ. Round 2	0	F	11-0	Logan	Law	Redlands East Valley	Ian	Angelo Layosa	Heritage (Romoland)
+boys	175	120	Champ. Round 2	0	F	3-0	Ehren	Thompson	Chaparral	Brandon	Gonzalez	Desert Hot Springs
+boys	175	121	Champ. Round 2	0	F	7-0	Javier	DeLaPena	La Quinta l (La Quinta)	Ray	Shepard	Banning
+boys	175	122	Champ. Round 2	0	T	19-2	Moises	Chavez	Heritage (Romoland)	Ashton	Utz	Yucca Valley
+boys	175	123	Champ. Round 2	0	F	3-0	David	Alejo	Indio	William	King	Liberty (Winchester)
+boys	175	124	Champ. Round 2	0	F	3-0	Christopher	Minsky	Yucca Valley	Jeremiah	Stallings	Banning
+boys	175	125	Champ. Round 2	0	F	3-0	Ayden	Rodriguez	Heritage (Romoland)	Jaiden	Smith	Perris
+boys	175	126	Champ. Round 2	0	D	14-11	Jacob	Gallegos	Redlands East Valley	Alexander	Moreno	Indio
+boys	175	127	Champ. Round 2	0	T	19-3	Noah	Alonso	Palm Desert	Jose	Macias	Coachella Valley
+boys	190	128	Champ. Round 1	0	F	3-0	Nolan	Steinkellner	Chaparral	Jordan	Mendoza	Perris
+boys	190	129	Champ. Round 1	0	F	3-0	Adam	Ransom	Coachella Valley	Ethan	Gianulis	La Quinta l (La Quinta)
+boys	190	130	Champ. Round 1	0	F	3-0	Damian	Rodriguez	Rancho Mirage	Anthony	Martinez	Chaparral
+boys	190	131	Champ. Round 1	0	F	9-1	Francisco	Sanchez	Desert Mirage	Felipe	Arechiga	Desert Hot Springs
+boys	190	132	Champ. Round 1	0	F	8-6	Stephen	Wisniewski	Banning	Owen	Laundis	Redlands
+boys	190	133	Champ. Round 1	0	T	18-0	Nathan	Sebastian	Perris	Josiah	Camacho	Indio
+boys	190	134	Champ. Round 1	0	F	3-0	Izaias	Lopez	Rancho Mirage	Cristhian	Castro	Desert Hot Springs
+boys	190	135	Champ. Round 1	0	F	3-0	Diego	Mescia	Chaparral	Cade	Pinon	Palm Desert
+boys	215	136	Champ. Round 2	0	F	9-1	Liam	Taylor	Chaparral	Xander	Espinoza	Banning
+boys	215	137	Champ. Round 2	0	F	3-0	Kahlil	Ashmeade	Redlands	Shane	Levy	Palm Desert
+boys	215	138	Champ. Round 2	0	F	3-0	Maximiliano	Gutierrez	La Quinta l (La Quinta)	Marcos	Rodarte	Indio
+boys	215	139	Champ. Round 2	0	F	7-0	Ryder	Cole	Redlands East Valley	Jake	Baum	Chaparral
+boys	215	140	Champ. Round 2	0	M	11-2	Fabian	Garcia	Liberty (Winchester)	David	Cabrera Isidoro	Coachella Valley
+boys	215	141	Champ. Round 2	0	T	17-0	Alessandro	Martinez	Desert Mirage	Alexander	Orona	Banning
+boys	215	142	Champ. Round 2	0	FF	0-0	Vincent	Carrillo	Banning	Brayden	Abad	Chaparral
+boys	215	143	Champ. Round 2	0	F	5-0	Henry	Jedrysek	Redlands East Valley	Antonio	Lara Lopez	Heritage (Romoland)
+boys	285	144	Champ. Round 2	0	F	3-0	Owen	Amaya	Desert Mirage	Edwin	Alcala	Indio
+boys	285	145	Champ. Round 2	0	F	9-4	JoseAngel	Fernandez	La Quinta l (La Quinta)	Emiliano	Martinez	Redlands
+boys	285	146	Champ. Round 2	0	M	13-3	Jason	Rodriguez	Chaparral	Aaron	Casco	Coachella Valley
+boys	285	147	Champ. Round 2	0	F	3-0	Mohammed	Farha	Liberty (Winchester)	Fernando	Figueroa	Indio
+boys	285	148	Champ. Round 2	0	F	2-0	Alexandro	Rodriguez	Heritage (Romoland)	Kingston	Decker	Banning
+boys	285	149	Champ. Round 2	0	F	3-0	Victor	Angulo	Indio	Keaven	Smith	Rancho Mirage
+boys	285	150	Champ. Round 2	0	F	0-0	Tyler	Angle	Indio	Jose	Moreno	Perris
+boys	285	151	Champ. Round 2	0	F	3-0	Ernest	Jones	Chaparral	Xavier	Soto	La Quinta l (La Quinta)
+boys	120	152	Cons. Round 2	1	F	3-0	Leo	Barwela	La Quinta l (La Quinta)	Tang	Yang	Banning
+boys	120	153	Cons. Round 2	1	F	3-0	Julius	Aviles	Desert Hot Springs	Jimmy	Doty	Desert Hot Springs
+boys	120	154	Cons. Round 2	1	F	13-0	Rickey	Orsborn	Chaparral	Julian	De La Torre	Desert Mirage
+boys	120	155	Cons. Round 2	1	M	17-6	William	Hukriede	Redlands East Valley	Josaiah	Luis	Redlands
+boys	120	156	Cons. Round 2	1	FF	0-0	Victor	Moran	Indio	Nathan	Bravo	Coachella Valley
+boys	120	157	Cons. Round 2	1	F	6-5	Patrick	Nunez	Chaparral	David	Mora	Perris
+boys	126	158	Cons. Round 2	1	F	4-0	Royal	Hunter	Chaparral	Garrett	Leonard	Banning
+boys	126	159	Cons. Round 2	1	F	9-1	Adrian	Ramirez	Coachella Valley	Cyrus	Virk	Palm Desert
+boys	126	160	Cons. Round 2	1	F	10-1	Dash	Corcuera	Liberty (Winchester)	Jonathan	Woods	Desert Hot Springs
+boys	126	161	Cons. Round 2	1	F	13-3	Esteban	Bobadilla	Indio	Jacob	Ayala	Heritage (Romoland)
+boys	126	162	Cons. Round 2	1	F	2-0	Jonah	Lucas	La Quinta l (La Quinta)	Roman	Mendoza	Chaparral
+boys	126	163	Cons. Round 2	1	F	6-0	Nalani	Keopuhiwa	Heritage (Romoland)	Andy	Curiel	Heritage (Romoland)
+boys	132	164	Cons. Round 2	1	F	6-0	Anthony	Villarreal	Rancho Mirage	Cannon	Fien	Chaparral
+boys	138	165	Cons. Round 2	1	F	6-1	Michael	Decker	Banning	Elan	Walpole	Chaparral
+boys	138	166	Cons. Round 2	1	F	3-0	Noah	Hvidsten	Heritage (Romoland)	Ashton	Phillips	Yucca Valley
+boys	138	167	Cons. Round 2	1	F	10-0	Josier	Castro	Desert Mirage	Roman	Raikov	Palm Desert
+boys	138	168	Cons. Round 2	1	F	3-0	Christopher	Enriquez	Indio	Alejandro	Trujillo	Chaparral
+boys	138	169	Cons. Round 2	1	F	8-2	Josiah	Guerrero	Liberty (Winchester)	Eli	Masci	Redlands
+boys	138	170	Cons. Round 2	1	F	3-0	Ayden	Valdez	Desert Hot Springs	Nicolas	Zavala	Perris
+boys	144	171	Cons. Round 2	1	F	15-13	Adam	Olloque	Coachella Valley	Nathan	Vasquez	Chaparral
+boys	144	172	Cons. Round 2	1	F	13-2	Bernard	Norat	Redlands East Valley	Daniel	Alvarez	Banning
+boys	144	173	Cons. Round 2	1	F	10-1	Anthony	Gutierrez	Heritage (Romoland)	Derek	Valencia	Rancho Mirage
+boys	144	174	Cons. Round 2	1	F	9-0	Michael	Garcia	Liberty (Winchester)	Michael	Molina	Perris
+boys	144	175	Cons. Round 2	1	F	6-6	Edwin	Cevrero	La Quinta l (La Quinta)	Jameson	Fox	Yucca Valley
+boys	150	176	Cons. Round 2	1	F	3-0	Chris	Solano	Redlands	Jonathan	Rodriguez	Perris
+boys	150	177	Cons. Round 2	1	F	5-4	Rafael	Cruz	Indio	Ivan	Tienda	Desert Hot Springs
+boys	150	178	Cons. Round 2	1	F	3-0	Troy	Buckland	Chaparral	Jayden	Lopez	Indio
+boys	150	179	Cons. Round 2	1	F	13-0	Israel	Martinez	Redlands East Valley	Aiden	Combs	Yucca Valley
+boys	157	180	Cons. Round 2	1	T	19-3	Tyler	Giordano	Redlands East Valley	Joseph	Rivas	Indio
+boys	157	181	Cons. Round 2	1	F	6-1	Xyler	Sese	Rancho Mirage	Liam	Sweeney	Redlands
+boys	157	182	Cons. Round 2	1	F	7-0	Devin	Ramirez	Liberty (Winchester)	Max	Marroquin	Perris
+boys	157	183	Cons. Round 2	1	F	3-0	Ernesto	Vital	Coachella Valley	Nate	Bergin	Chaparral
+boys	157	184	Cons. Round 2	1	F	5-5	Wyatt	Fowler	Yucca Valley	Colyn	Chanthavong	Chaparral
+boys	157	185	Cons. Round 2	1	F	5-0	Alex	Sims	Heritage (Romoland)	Agustin	Valencia	Yucca Valley
+boys	157	186	Cons. Round 2	1	F	3-0	Gionni	Serna-Wallen	Desert Hot Springs	Isaiah	Cotter	Chaparral
+boys	157	187	Cons. Round 2	1	F	3-0	Miguel	DeLaHerran	La Quinta l (La Quinta)	Kyle	Boyd	Chaparral
+boys	165	188	Cons. Round 2	1	F	3-0	Ian	Angelo Layosa	Heritage (Romoland)	Anthony	Johnson	Banning
+boys	165	189	Cons. Round 2	1	F	11-6	Noah	Hernandez	Coachella Valley	Will	Castleberry	Rancho Mirage
+boys	165	190	Cons. Round 2	1	M	14-4	Jayden	Salgado	Banning	Jerimiah	Johnson	Banning
+boys	165	191	Cons. Round 2	1	F	3-0	Ricardo	Chico	Perris	Alexander	Duran	Desert Hot Springs
+boys	165	192	Cons. Round 2	1	F	3-0	Colton	Seitz	Chaparral	Mateo	Rojas-Figueroa	Palm Desert
+boys	165	193	Cons. Round 2	1	F	3-0	Connor	Davis	Desert Hot Springs	Jesus	Jimenez	Banning
+boys	175	194	Cons. Round 2	1	F	3-0	Jose	Macias	Coachella Valley	Elisha	Duran	Redlands
+boys	215	195	Cons. Round 2	1	F	0-1	Eros	Castaneda	Yucca Valley	Antonio	Lara Lopez	Heritage (Romoland)
+boys	285	196	Cons. Round 2	1	F	14-0	Xavier	Soto	La Quinta l (La Quinta)	Jayden	Moore	Palm Desert
+boys	106	197	Quarterfinal	0	F	8-7	Luke	Terrell	Yucca Valley	Braden	Anthony	Redlands East Valley
+boys	106	198	Quarterfinal	0	F	1-8	Aaron	Cuevas	Indio	William	Stewart	Chaparral
+boys	106	199	Quarterfinal	0	M	12-3	Bentlee	Stiles	Redlands East Valley	London	Estrada	Chaparral
+boys	106	200	Quarterfinal	0	F	7-4	Madden	Gonzalez	Chaparral	Kevin	Camargo	Coachella Valley
+boys	113	201	Quarterfinal	0	FF	0-0	Yashvin	Raaj	Redlands East Valley	Julian	Bigueur	Chaparral
+boys	113	202	Quarterfinal	0	D	8-5	Julian	Bermudez	Heritage (Romoland)	Dylan	Guadagnolo	Liberty (Winchester)
+boys	113	203	Quarterfinal	0	F	7-0	Roman	Hanes	La Quinta l (La Quinta)	Anthony	Garcia	Redlands
+boys	113	204	Quarterfinal	0	F	3-0	Mark	Ramirez	Palm Desert	Ethan	Rivera	Chaparral
+boys	113	205	Cons. Round 1	1	T	17-1	Emanuel	Campos	Perris	Parker	Torres	Chaparral
+boys	113	206	Cons. Round 1	1	F	4-0	Michael	Tennison	Yucca Valley	Octavio	Castellanos	Banning
+boys	120	207	Quarterfinal	0	F	5-0	Alekzander	Espinoza	Palm Desert	Felipe	Sandoval	Rancho Mirage
+boys	120	208	Quarterfinal	0	D	11-9	Dallin	Johnson	Palm Desert	Joshua	Heard	Chaparral
+boys	120	209	Quarterfinal	0	F	7-0	Deagan	Kinkade	Palm Desert	Levi	Maletz	Liberty (Winchester)
+boys	120	210	Quarterfinal	0	F	3-0	Isaac	Castro Pineda	Heritage (Romoland)	Jesus	DelaCruz	Liberty (Winchester)
+boys	120	211	Cons. Round 3	1	F	7-0	Leo	Barwela	La Quinta l (La Quinta)	Liam	Beck	Yucca Valley
+boys	120	212	Cons. Round 3	1	FF	0-0	Rickey	Orsborn	Chaparral	Julius	Aviles	Desert Hot Springs
+boys	120	213	Cons. Round 3	1	FF	0-0	William	Hukriede	Redlands East Valley	Victor	Moran	Indio
+boys	120	214	Cons. Round 3	1	F	11-8	Patrick	Nunez	Chaparral	Edgar	Calderon	Perris
+boys	126	215	Quarterfinal	0	M	12-1	Mariano	Ramirez	Yucca Valley	Zachariah	Teel	Rancho Mirage
+boys	126	216	Quarterfinal	0	M	11-2	Daniel	Alonso	Palm Desert	Ace	Hermagino	Chaparral
+boys	126	217	Quarterfinal	0	T	18-3	Adam	Anguiano	Perris	Daniel	Viveros	Redlands East Valley
+boys	126	218	Quarterfinal	0	T	18-0	Bodhi	Freimuth	Redlands	Paxtun	Nou	Banning
+boys	126	219	Cons. Round 3	1	F	0-3	Royal	Hunter	Chaparral	Adrian	Ramirez	Coachella Valley
+boys	126	220	Cons. Round 3	1	FF	0-0	Dash	Corcuera	Liberty (Winchester)	Esteban	Bobadilla	Indio
+boys	126	221	Cons. Round 3	1	F	6-0	Jonah	Lucas	La Quinta l (La Quinta)	Edguin	Ortiz	Desert Mirage
+boys	126	222	Cons. Round 3	1	F	8-12	Romeo	Arciniega	Chaparral	Nalani	Keopuhiwa	Heritage (Romoland)
+boys	132	223	Quarterfinal	0	F	0-3	Edward	Thomas	Indio	Jude	Delgado	Redlands East Valley
+boys	132	224	Quarterfinal	0	T	19-2	Samuel	Rodriguez	Palm Desert	Odin	Stephens	Liberty (Winchester)
+boys	132	225	Quarterfinal	0	F	6-1	Brodie	Maclean	Palm Desert	Angel	Cota	Desert Mirage
+boys	132	226	Quarterfinal	0	F	6-0	Luke	Vo	Redlands	Jorge	Pichardo	Coachella Valley
+boys	132	227	Cons. Round 3	1	D	8-5	Derek	Lopez	Desert Hot Springs	Anthony	Villarreal	Rancho Mirage
+boys	132	228	Cons. Round 3	1	F	3-1	Maximus	Rickert	Indio	Jasson	Gutierrez Hernandez	Perris
+boys	132	229	Cons. Round 3	1	F	7-0	Joseph	Hernandez	Redlands	Cezar	Mendez	Heritage (Romoland)
+boys	132	230	Cons. Round 3	1	F	7-2	Sebastian	Ochoa	La Quinta l (La Quinta)	Erik	Froya	Perris
+boys	138	231	Quarterfinal	0	FF	0-0	Marco	Costa	Redlands East Valley	Aaron	Vazquez	Redlands
+boys	138	232	Quarterfinal	0	T	19-4	Matthew	Jasso	La Quinta l (La Quinta)	Braden	Mendez-Grondin	Chaparral
+boys	138	233	Quarterfinal	0	F	9-0	Edward	Ramirez	Rancho Mirage	Joel	Macias	Coachella Valley
+boys	138	234	Quarterfinal	0	F	13-2	Salvador	Bautista	Palm Desert	Jessie	Arellano	Liberty (Winchester)
+boys	138	235	Cons. Round 3	1	F	14-1	Shane	Eskay	Redlands	Michael	Decker	Banning
+boys	138	236	Cons. Round 3	1	F	8-5	Noah	Hvidsten	Heritage (Romoland)	Josier	Castro	Desert Mirage
+boys	138	237	Cons. Round 3	1	FF	0-0	Josiah	Guerrero	Liberty (Winchester)	Christopher	Enriquez	Indio
+boys	138	238	Cons. Round 3	1	F	6-0	Ayden	Valdez	Desert Hot Springs	Ma`kyris	Jones	Banning
+boys	144	239	Quarterfinal	0	F	6-2	Sebastian	Rodriguez	Palm Desert	Eddie	Diaz	Indio
+boys	144	240	Quarterfinal	0	FF	0-0	Arthur	Paulino	Yucca Valley	Aedan	Hougland	Chaparral
+boys	144	241	Quarterfinal	0	F	3-0	Ziggy	Stewart	Redlands East Valley	Sean	Hernandez	Palm Desert
+boys	144	242	Quarterfinal	0	T	16-1	Ryder	Hitt	Palm Desert	Ruben	Villalobos	Indio
+boys	144	243	Cons. Round 3	1	F	3-0	Adam	Olloque	Coachella Valley	Joseph	Tran	Redlands
+boys	144	244	Cons. Round 3	1	M	12-0	Anthony	Gutierrez	Heritage (Romoland)	Bernard	Norat	Redlands East Valley
+boys	144	245	Cons. Round 3	1	F	7-0	Isaiah	Siphan	Desert Hot Springs	Michael	Garcia	Liberty (Winchester)
+boys	144	246	Cons. Round 3	1	FF	0-0	Edwin	Cevrero	La Quinta l (La Quinta)	Antonio	Hernandez	Redlands
+boys	150	247	Quarterfinal	0	F	7-0	Cash	Andrade	Palm Desert	Hector	Ruano	Chaparral
+boys	150	248	Quarterfinal	0	F	2-3	Raul	Jauregui Iii	Redlands	Brandon	Sandoval	Rancho Mirage
+boys	150	249	Quarterfinal	0	F	3-0	Kyle	Christopher	Heritage (Romoland)	Diego	Ruiz	Chaparral
+boys	150	250	Quarterfinal	0	F	15-3	Jayden	Ruiz	La Quinta l (La Quinta)	Evann	Ruiz	Chaparral
+boys	150	251	Cons. Round 3	1	F	4-3	Chris	Solano	Redlands	Andy	Silva	Perris
+boys	150	252	Cons. Round 3	1	F	3-0	Rafael	Cruz	Indio	Skyler	Rivera	Coachella Valley
+boys	150	253	Cons. Round 3	1	F	5-2	Troy	Buckland	Chaparral	Ethan	Barrera	Desert Hot Springs
+boys	150	254	Cons. Round 3	1	F	6-0	Israel	Martinez	Redlands East Valley	Eleno	Martinez	Heritage (Romoland)
+boys	157	255	Quarterfinal	0	F	11-0	Jaicob	Trimble	Chaparral	Anthony	Aguilar	Redlands East Valley
+boys	157	256	Quarterfinal	0	F	6-1	Zaedan	Holmes	Redlands	Yusuf	Naqvi	Liberty (Winchester)
+boys	157	257	Quarterfinal	0	F	2-3	Alejandro	Lopez Cruz	Perris	George	Palomo	Palm Desert
+boys	157	258	Quarterfinal	0	T	20-3	Edward	Gutierrez	Heritage (Romoland)	Martin	Castro	Desert Hot Springs
+boys	157	259	Cons. Round 3	1	T	23-5	Tyler	Giordano	Redlands East Valley	Xyler	Sese	Rancho Mirage
+boys	157	260	Cons. Round 3	1	D	11-6	Devin	Ramirez	Liberty (Winchester)	Ernesto	Vital	Coachella Valley
+boys	157	261	Cons. Round 3	1	T	20-3	Alex	Sims	Heritage (Romoland)	Wyatt	Fowler	Yucca Valley
+boys	157	262	Cons. Round 3	1	F	3-0	Miguel	DeLaHerran	La Quinta l (La Quinta)	Gionni	Serna-Wallen	Desert Hot Springs
+boys	165	263	Quarterfinal	0	F	3-0	Adrian	Barbosa	Palm Desert	Evan	Jenkins	Heritage (Romoland)
+boys	165	264	Quarterfinal	0	F	3-0	Felix	Gutierrez	Heritage (Romoland)	Gonzalo	Gonzales Jedrsek	Redlands East Valley
+boys	165	265	Quarterfinal	0	F	3-0	Noah	Legesse	Chaparral	Nathan	Smeragliulo	Liberty (Winchester)
+boys	165	266	Quarterfinal	0	F	3-0	Logan	Law	Redlands East Valley	Cristiano	Mendez	La Quinta l (La Quinta)
+boys	165	267	Cons. Round 3	1	FF	0-0	Karson	Padgette	Chaparral	Ian	Angelo Layosa	Heritage (Romoland)
+boys	165	268	Cons. Round 3	1	F	2-5	Noah	Hernandez	Coachella Valley	Jayden	Salgado	Banning
+boys	165	269	Cons. Round 3	1	F	6-0	Colton	Seitz	Chaparral	Ricardo	Chico	Perris
+boys	165	270	Cons. Round 3	1	D	11-10	Connor	Davis	Desert Hot Springs	Grant	Nast	Chaparral
+boys	175	271	Quarterfinal	0	F	7-0	Ehren	Thompson	Chaparral	Javier	DeLaPena	La Quinta l (La Quinta)
+boys	175	272	Quarterfinal	0	F	13-8	Moises	Chavez	Heritage (Romoland)	David	Alejo	Indio
+boys	175	273	Quarterfinal	0	F	10-1	Christopher	Minsky	Yucca Valley	Ayden	Rodriguez	Heritage (Romoland)
+boys	175	274	Quarterfinal	0	F	6-1	Noah	Alonso	Palm Desert	Jacob	Gallegos	Redlands East Valley
+boys	175	275	Cons. Round 3	1	F	3-0	Jose	Macias	Coachella Valley	Alexander	Moreno	Indio
+boys	175	276	Cons. Round 3	1	F	3-0	Jeremiah	Stallings	Banning	Jaiden	Smith	Perris
+boys	175	277	Cons. Round 3	1	F	9-5	William	King	Liberty (Winchester)	Ashton	Utz	Yucca Valley
+boys	190	279	Quarterfinal	0	F	13-2	Nolan	Steinkellner	Chaparral	Adam	Ransom	Coachella Valley
+boys	190	280	Quarterfinal	0	F	3-0	Damian	Rodriguez	Rancho Mirage	Francisco	Sanchez	Desert Mirage
+boys	190	281	Quarterfinal	0	F	7-0	Stephen	Wisniewski	Banning	Nathan	Sebastian	Perris
+boys	190	282	Quarterfinal	0	F	3-0	Diego	Mescia	Chaparral	Izaias	Lopez	Rancho Mirage
+boys	190	283	Cons. Round 1	1	FF	0-0	Ethan	Gianulis	La Quinta l (La Quinta)	Jordan	Mendoza	Perris
+boys	190	284	Cons. Round 1	1	F	5-2	Felipe	Arechiga	Desert Hot Springs	Anthony	Martinez	Chaparral
+boys	190	285	Cons. Round 1	1	F	3-0	Owen	Laundis	Redlands	Josiah	Camacho	Indio
+boys	190	286	Cons. Round 1	1	FF	0-0	Cade	Pinon	Palm Desert	Cristhian	Castro	Desert Hot Springs
+boys	215	287	Quarterfinal	0	F	4-0	Liam	Taylor	Chaparral	Kahlil	Ashmeade	Redlands
+boys	215	288	Quarterfinal	0	F	8-5	Maximiliano	Gutierrez	La Quinta l (La Quinta)	Ryder	Cole	Redlands East Valley
+boys	215	289	Quarterfinal	0	M	18-10	Fabian	Garcia	Liberty (Winchester)	Alessandro	Martinez	Desert Mirage
+boys	215	290	Quarterfinal	0	F	7-0	Henry	Jedrysek	Redlands East Valley	Vincent	Carrillo	Banning
+boys	215	291	Cons. Round 3	1	FF	0-0	Eros	Castaneda	Yucca Valley	Brayden	Abad	Chaparral
+boys	215	292	Cons. Round 3	1	FF	0-0	David	Cabrera Isidoro	Coachella Valley	Alexander	Orona	Banning
+boys	215	293	Cons. Round 3	1	FF	0-0	Jake	Baum	Chaparral	Marcos	Rodarte	Indio
+boys	215	294	Cons. Round 3	1	F	11-2	Xander	Espinoza	Banning	Shane	Levy	Palm Desert
+boys	285	295	Quarterfinal	0	D	9-8	Owen	Amaya	Desert Mirage	JoseAngel	Fernandez	La Quinta l (La Quinta)
+boys	285	296	Quarterfinal	0	F	4-9	Jason	Rodriguez	Chaparral	Mohammed	Farha	Liberty (Winchester)
+boys	285	297	Quarterfinal	0	T	17-1	Alexandro	Rodriguez	Heritage (Romoland)	Victor	Angulo	Indio
+boys	285	298	Quarterfinal	0	FF	0-0	Ernest	Jones	Chaparral	Tyler	Angle	Indio
+boys	285	299	Cons. Round 3	1	F	3-0	Xavier	Soto	La Quinta l (La Quinta)	Jose	Moreno	Perris
+boys	285	300	Cons. Round 3	1	F	9-3	Kingston	Decker	Banning	Keaven	Smith	Rancho Mirage
+boys	285	301	Cons. Round 3	1	F	10-0	Aaron	Casco	Coachella Valley	Fernando	Figueroa	Indio
+boys	285	302	Cons. Round 3	1	F	3-0	Emiliano	Martinez	Redlands	Edwin	Alcala	Indio
+boys	106	303	Cons. Round 2	1	F	2-3	Diego	Barajas	La Quinta l (La Quinta)	Kevin	Camargo	Coachella Valley
+boys	106	304	Cons. Round 2	1	F	3-0	London	Estrada	Chaparral	Jonathan	Orduno	Palm Desert
+boys	106	305	Cons. Round 2	1	F	0-0	William	Stewart	Chaparral	Nathan	Terrell	Yucca Valley
+boys	106	306	Cons. Round 2	1	F	3-0	Braden	Anthony	Redlands East Valley	Kristoffer	Colin	Heritage (Romoland)
+boys	113	307	Cons. Round 2	1	F	0-0	Ethan	Rivera	Chaparral	David	Chavez	Rancho Mirage
+boys	113	308	Cons. Round 2	1	D	9-4	Emanuel	Campos	Perris	Anthony	Garcia	Redlands
+boys	113	309	Cons. Round 2	1	F	13-0	Michael	Tennison	Yucca Valley	Dylan	Guadagnolo	Liberty (Winchester)
+boys	113	310	Cons. Round 2	1	FF	0-0	Dallas	Pongo	Desert Hot Springs	Julian	Bigueur	Chaparral
+boys	120	311	Cons. Round 4	1	F	5-3	Joshua	Heard	Chaparral	Leo	Barwela	La Quinta l (La Quinta)
+boys	120	312	Cons. Round 4	1	F	3-0	Rickey	Orsborn	Chaparral	Felipe	Sandoval	Rancho Mirage
+boys	120	313	Cons. Round 4	1	F	3-0	William	Hukriede	Redlands East Valley	Jesus	DelaCruz	Liberty (Winchester)
+boys	120	314	Cons. Round 4	1	F	9-13	Patrick	Nunez	Chaparral	Levi	Maletz	Liberty (Winchester)
+boys	126	315	Cons. Round 4	1	F	6-2	Ace	Hermagino	Chaparral	Royal	Hunter	Chaparral
+boys	126	316	Cons. Round 4	1	D	15-9	Zachariah	Teel	Rancho Mirage	Dash	Corcuera	Liberty (Winchester)
+boys	126	317	Cons. Round 4	1	F	3-0	Jonah	Lucas	La Quinta l (La Quinta)	Paxtun	Nou	Banning
+boys	126	318	Cons. Round 4	1	F	11-0	Daniel	Viveros	Redlands East Valley	Romeo	Arciniega	Chaparral
+boys	132	319	Cons. Round 4	1	F	0-3	Odin	Stephens	Liberty (Winchester)	Derek	Lopez	Desert Hot Springs
+boys	132	320	Cons. Round 4	1	F	6-0	Jude	Delgado	Redlands East Valley	Maximus	Rickert	Indio
+boys	132	321	Cons. Round 4	1	F	3-0	Joseph	Hernandez	Redlands	Jorge	Pichardo	Coachella Valley
+boys	132	322	Cons. Round 4	1	F	2-0	Angel	Cota	Desert Mirage	Sebastian	Ochoa	La Quinta l (La Quinta)
+boys	138	323	Cons. Round 4	1	T	23-8	Braden	Mendez-Grondin	Chaparral	Shane	Eskay	Redlands
+boys	138	324	Cons. Round 4	1	FF	0-0	Noah	Hvidsten	Heritage (Romoland)	Aaron	Vazquez	Redlands
+boys	138	325	Cons. Round 4	1	F	10-4	Jessie	Arellano	Liberty (Winchester)	Josiah	Guerrero	Liberty (Winchester)
+boys	138	326	Cons. Round 4	1	F	7-3	Ayden	Valdez	Desert Hot Springs	Joel	Macias	Coachella Valley
+boys	144	327	Cons. Round 4	1	FF	0-0	Adam	Olloque	Coachella Valley	Aedan	Hougland	Chaparral
+boys	144	328	Cons. Round 4	1	M	18-4	Anthony	Gutierrez	Heritage (Romoland)	Eddie	Diaz	Indio
+boys	144	329	Cons. Round 4	1	F	3-4	Ruben	Villalobos	Indio	Isaiah	Siphan	Desert Hot Springs
+boys	144	330	Cons. Round 4	1	F	13-2	Edwin	Cevrero	La Quinta l (La Quinta)	Sean	Hernandez	Palm Desert
+boys	150	331	Cons. Round 4	1	D	6-0	Chris	Solano	Redlands	Brandon	Sandoval	Rancho Mirage
+boys	150	332	Cons. Round 4	1	M	15-3	Hector	Ruano	Chaparral	Rafael	Cruz	Indio
+boys	150	333	Cons. Round 4	1	M	13-2	Evann	Ruiz	Chaparral	Troy	Buckland	Chaparral
+boys	150	334	Cons. Round 4	1	D	5-0	Israel	Martinez	Redlands East Valley	Diego	Ruiz	Chaparral
+boys	157	335	Cons. Round 4	1	D	13-11	Tyler	Giordano	Redlands East Valley	Yusuf	Naqvi	Liberty (Winchester)
+boys	157	336	Cons. Round 4	1	F	2-3	Devin	Ramirez	Liberty (Winchester)	Anthony	Aguilar	Redlands East Valley
+boys	157	337	Cons. Round 4	1	T	15-0	Alex	Sims	Heritage (Romoland)	Martin	Castro	Desert Hot Springs
+boys	157	338	Cons. Round 4	1	F	6-0	Miguel	DeLaHerran	La Quinta l (La Quinta)	George	Palomo	Palm Desert
+boys	165	339	Cons. Round 4	1	F	6-0	Gonzalo	Gonzales Jedrsek	Redlands East Valley	Karson	Padgette	Chaparral
+boys	165	340	Cons. Round 4	1	F	2-0	Noah	Hernandez	Coachella Valley	Evan	Jenkins	Heritage (Romoland)
+boys	165	341	Cons. Round 4	1	F	3-3	Colton	Seitz	Chaparral	Cristiano	Mendez	La Quinta l (La Quinta)
+boys	165	342	Cons. Round 4	1	F	4-6	Connor	Davis	Desert Hot Springs	Nathan	Smeragliulo	Liberty (Winchester)
+boys	175	343	Cons. Round 4	1	T	18-2	Jose	Macias	Coachella Valley	David	Alejo	Indio
+boys	175	344	Cons. Round 4	1	F	6-6	Jeremiah	Stallings	Banning	Javier	DeLaPena	La Quinta l (La Quinta)
+boys	175	345	Cons. Round 4	1	T	21-6	Jacob	Gallegos	Redlands East Valley	William	King	Liberty (Winchester)
+boys	175	346	Cons. Round 4	1	FF	0-0	Ayden	Rodriguez	Heritage (Romoland)	Forfeit		
+boys	190	347	Cons. Round 2	1	F	12-0	Izaias	Lopez	Rancho Mirage	Ethan	Gianulis	La Quinta l (La Quinta)
+boys	190	348	Cons. Round 2	1	F	3-0	Nathan	Sebastian	Perris	Felipe	Arechiga	Desert Hot Springs
+boys	190	349	Cons. Round 2	1	F	7-0	Owen	Laundis	Redlands	Francisco	Sanchez	Desert Mirage
+boys	190	350	Cons. Round 2	1	D	11-7	Cade	Pinon	Palm Desert	Adam	Ransom	Coachella Valley
+boys	215	351	Cons. Round 4	1	F	3-7	Eros	Castaneda	Yucca Valley	Ryder	Cole	Redlands East Valley
+boys	215	352	Cons. Round 4	1	F	6-0	David	Cabrera Isidoro	Coachella Valley	Kahlil	Ashmeade	Redlands
+boys	215	353	Cons. Round 4	1	F	7-0	Jake	Baum	Chaparral	Vincent	Carrillo	Banning
+boys	215	354	Cons. Round 4	1	F	3-0	Xander	Espinoza	Banning	Alessandro	Martinez	Desert Mirage
+boys	285	355	Cons. Round 4	1	F	6-1	Xavier	Soto	La Quinta l (La Quinta)	Mohammed	Farha	Liberty (Winchester)
+boys	285	356	Cons. Round 4	1	F	3-0	JoseAngel	Fernandez	La Quinta l (La Quinta)	Kingston	Decker	Banning
+boys	285	357	Cons. Round 4	1	FF	0-0	Aaron	Casco	Coachella Valley	Tyler	Angle	Indio
+boys	285	358	Cons. Round 4	1	F	3-0	Emiliano	Martinez	Redlands	Victor	Angulo	Indio
+boys	106	359	Semifinal	0	F	3-0	Luke	Terrell	Yucca Valley	Aaron	Cuevas	Indio
+boys	106	360	Semifinal	0	D	7-0	Bentlee	Stiles	Redlands East Valley	Madden	Gonzalez	Chaparral
+boys	106	361	Cons. Round 3	1	F	3-0	Diego	Barajas	La Quinta l (La Quinta)	London	Estrada	Chaparral
+boys	106	362	Cons. Round 3	1	F	3-0	Braden	Anthony	Redlands East Valley	William	Stewart	Chaparral
+boys	113	363	Semifinal	0	T	18-0	Yashvin	Raaj	Redlands East Valley	Julian	Bermudez	Heritage (Romoland)
+boys	113	364	Semifinal	0	D	13-6	Mark	Ramirez	Palm Desert	Roman	Hanes	La Quinta l (La Quinta)
+boys	113	365	Cons. Round 3	1	F	3-0	Ethan	Rivera	Chaparral	Emanuel	Campos	Perris
+boys	113	366	Cons. Round 3	1	F	0-0	Michael	Tennison	Yucca Valley	Dallas	Pongo	Desert Hot Springs
+boys	120	367	Semifinal	0	T	16-1	Alekzander	Espinoza	Palm Desert	Dallin	Johnson	Palm Desert
+boys	120	368	Semifinal	0	D	4-1	Deagan	Kinkade	Palm Desert	Isaac	Castro Pineda	Heritage (Romoland)
+boys	120	369	Cons. Round 5	1	D	9-4	Rickey	Orsborn	Chaparral	Joshua	Heard	Chaparral
+boys	120	370	Cons. Round 5	1	T	17-1	William	Hukriede	Redlands East Valley	Patrick	Nunez	Chaparral
+boys	126	371	Semifinal	0	M	13-5	Daniel	Alonso	Palm Desert	Mariano	Ramirez	Yucca Valley
+boys	126	372	Semifinal	0	F	13-10	Bodhi	Freimuth	Redlands	Adam	Anguiano	Perris
+boys	126	373	Cons. Round 5	1	F	3-0	Ace	Hermagino	Chaparral	Zachariah	Teel	Rancho Mirage
+boys	126	374	Cons. Round 5	1	F	10-0	Jonah	Lucas	La Quinta l (La Quinta)	Daniel	Viveros	Redlands East Valley
+boys	132	375	Semifinal	0	F	10-1	Samuel	Rodriguez	Palm Desert	Edward	Thomas	Indio
+boys	132	376	Semifinal	0	M	11-3	Luke	Vo	Redlands	Brodie	Maclean	Palm Desert
+boys	132	377	Cons. Round 5	1	T	21-1	Jude	Delgado	Redlands East Valley	Odin	Stephens	Liberty (Winchester)
+boys	132	378	Cons. Round 5	1	F	10-6	Joseph	Hernandez	Redlands	Angel	Cota	Desert Mirage
+boys	138	379	Semifinal	0	F	9-2	Marco	Costa	Redlands East Valley	Matthew	Jasso	La Quinta l (La Quinta)
+boys	138	380	Semifinal	0	T	19-4	Salvador	Bautista	Palm Desert	Edward	Ramirez	Rancho Mirage
+boys	138	381	Cons. Round 5	1	T	19-3	Braden	Mendez-Grondin	Chaparral	Noah	Hvidsten	Heritage (Romoland)
+boys	138	382	Cons. Round 5	1	M	19-7	Ayden	Valdez	Desert Hot Springs	Jessie	Arellano	Liberty (Winchester)
+boys	144	383	Semifinal	0	F	3-6	Sebastian	Rodriguez	Palm Desert	Arthur	Paulino	Yucca Valley
+boys	144	384	Semifinal	0	F	3-0	Ziggy	Stewart	Redlands East Valley	Ryder	Hitt	Palm Desert
+boys	144	385	Cons. Round 5	1	M	11-3	Anthony	Gutierrez	Heritage (Romoland)	Adam	Olloque	Coachella Valley
+boys	144	386	Cons. Round 5	1	F	1-0	Edwin	Cevrero	La Quinta l (La Quinta)	Ruben	Villalobos	Indio
+boys	150	387	Semifinal	0	T	18-2	Cash	Andrade	Palm Desert	Raul	Jauregui Iii	Redlands
+boys	150	388	Semifinal	0	T	17-0	Jayden	Ruiz	La Quinta l (La Quinta)	Kyle	Christopher	Heritage (Romoland)
+boys	150	389	Cons. Round 5	1	F	3-0	Chris	Solano	Redlands	Hector	Ruano	Chaparral
+boys	150	390	Cons. Round 5	1	F	6-5	Evann	Ruiz	Chaparral	Israel	Martinez	Redlands East Valley
+boys	157	391	Semifinal	0	D	11-7	Jaicob	Trimble	Chaparral	Zaedan	Holmes	Redlands
+boys	157	392	Semifinal	0	F	3-0	Edward	Gutierrez	Heritage (Romoland)	Alejandro	Lopez Cruz	Perris
+boys	157	393	Cons. Round 5	1	M	14-6	Devin	Ramirez	Liberty (Winchester)	Tyler	Giordano	Redlands East Valley
+boys	157	394	Cons. Round 5	1	F	3-0	Miguel	DeLaHerran	La Quinta l (La Quinta)	Alex	Sims	Heritage (Romoland)
+boys	165	395	Semifinal	0	T	19-3	Adrian	Barbosa	Palm Desert	Felix	Gutierrez	Heritage (Romoland)
+boys	165	396	Semifinal	0	F	3-0	Logan	Law	Redlands East Valley	Noah	Legesse	Chaparral
+boys	165	397	Cons. Round 5	1	F	3-0	Gonzalo	Gonzales Jedrsek	Redlands East Valley	Noah	Hernandez	Coachella Valley
+boys	165	398	Cons. Round 5	1	T	15-0	Connor	Davis	Desert Hot Springs	Colton	Seitz	Chaparral
+boys	175	399	Semifinal	0	F	7-0	Ehren	Thompson	Chaparral	Moises	Chavez	Heritage (Romoland)
+boys	175	400	Semifinal	0	F	3-0	Christopher	Minsky	Yucca Valley	Noah	Alonso	Palm Desert
+boys	175	401	Cons. Round 5	1	F	15-1	Jose	Macias	Coachella Valley	Jeremiah	Stallings	Banning
+boys	175	402	Cons. Round 5	1	F	4-6	Jacob	Gallegos	Redlands East Valley	Ayden	Rodriguez	Heritage (Romoland)
+boys	190	403	Semifinal	0	F	3-0	Nolan	Steinkellner	Chaparral	Damian	Rodriguez	Rancho Mirage
+boys	190	404	Semifinal	0	D	8-3	Diego	Mescia	Chaparral	Stephen	Wisniewski	Banning
+boys	190	405	Cons. Round 3	1	F	9-1	Izaias	Lopez	Rancho Mirage	Nathan	Sebastian	Perris
+boys	190	406	Cons. Round 3	1	F	3-0	Owen	Laundis	Redlands	Cade	Pinon	Palm Desert
+boys	215	407	Semifinal	0	F	3-3	Liam	Taylor	Chaparral	Maximiliano	Gutierrez	La Quinta l (La Quinta)
+boys	215	408	Semifinal	0	F	3-0	Henry	Jedrysek	Redlands East Valley	Fabian	Garcia	Liberty (Winchester)
+boys	215	409	Cons. Round 5	1	F	7-0	Eros	Castaneda	Yucca Valley	David	Cabrera Isidoro	Coachella Valley
+boys	215	410	Cons. Round 5	1	F	14-10	Jake	Baum	Chaparral	Xander	Espinoza	Banning
+boys	285	411	Semifinal	0	F	3-0	Owen	Amaya	Desert Mirage	Jason	Rodriguez	Chaparral
+boys	285	412	Semifinal	0	F	8-1	Ernest	Jones	Chaparral	Alexandro	Rodriguez	Heritage (Romoland)
+boys	285	413	Cons. Round 5	1	MF	0-0	JoseAngel	Fernandez	La Quinta l (La Quinta)	Xavier	Soto	La Quinta l (La Quinta)
+boys	285	414	Cons. Round 5	1	F	5-3	Emiliano	Martinez	Redlands	Aaron	Casco	Coachella Valley
+boys	106	415	Cons. Semi	1	F	10-1	Diego	Barajas	La Quinta l (La Quinta)	Aaron	Cuevas	Indio
+boys	106	416	Cons. Semi	1	F	5-0	Braden	Anthony	Redlands East Valley	Madden	Gonzalez	Chaparral
+boys	113	417	Cons. Semi	1	F	14-6	Ethan	Rivera	Chaparral	Julian	Bermudez	Heritage (Romoland)
+boys	113	418	Cons. Semi	1	F	7-1	Roman	Hanes	La Quinta l (La Quinta)	Michael	Tennison	Yucca Valley
+boys	120	419	Cons. Semi	1	D	5-1	Isaac	Castro Pineda	Heritage (Romoland)	Rickey	Orsborn	Chaparral
+boys	120	420	Cons. Semi	1	F	12-3	Dallin	Johnson	Palm Desert	William	Hukriede	Redlands East Valley
+boys	126	421	Cons. Semi	1	T	21-5	Adam	Anguiano	Perris	Ace	Hermagino	Chaparral
+boys	126	422	Cons. Semi	1	D	12-7	Jonah	Lucas	La Quinta l (La Quinta)	Mariano	Ramirez	Yucca Valley
+boys	132	423	Cons. Semi	1	F	10-2	Brodie	Maclean	Palm Desert	Jude	Delgado	Redlands East Valley
+boys	132	424	Cons. Semi	1	F	18-6	Edward	Thomas	Indio	Joseph	Hernandez	Redlands
+boys	138	425	Cons. Semi	1	MF	0-0	Edward	Ramirez	Rancho Mirage	Braden	Mendez-Grondin	Chaparral
+boys	138	426	Cons. Semi	1	F	14-0	Matthew	Jasso	La Quinta l (La Quinta)	Ayden	Valdez	Desert Hot Springs
+boys	144	427	Cons. Semi	1	F	7-1	Ryder	Hitt	Palm Desert	Anthony	Gutierrez	Heritage (Romoland)
+boys	144	428	Cons. Semi	1	F	3-0	Arthur	Paulino	Yucca Valley	Edwin	Cevrero	La Quinta l (La Quinta)
+boys	150	429	Cons. Semi	1	T	17-0	Kyle	Christopher	Heritage (Romoland)	Chris	Solano	Redlands
+boys	150	430	Cons. Semi	1	F	12-4	Raul	Jauregui Iii	Redlands	Evann	Ruiz	Chaparral
+boys	157	431	Cons. Semi	1	T	18-3	Devin	Ramirez	Liberty (Winchester)	Alejandro	Lopez Cruz	Perris
+boys	157	432	Cons. Semi	1	D	11-5	Miguel	DeLaHerran	La Quinta l (La Quinta)	Zaedan	Holmes	Redlands
+boys	165	433	Cons. Semi	1	D	8-5	Gonzalo	Gonzales Jedrsek	Redlands East Valley	Noah	Legesse	Chaparral
+boys	165	434	Cons. Semi	1	F	17-6	Felix	Gutierrez	Heritage (Romoland)	Connor	Davis	Desert Hot Springs
+boys	175	435	Cons. Semi	1	M	14-2	Noah	Alonso	Palm Desert	Jose	Macias	Coachella Valley
+boys	175	436	Cons. Semi	1	D	10-4	Jacob	Gallegos	Redlands East Valley	Moises	Chavez	Heritage (Romoland)
+boys	190	437	Cons. Semi	1	F	7-0	Izaias	Lopez	Rancho Mirage	Damian	Rodriguez	Rancho Mirage
+boys	190	438	Cons. Semi	1	D	9-4	Owen	Laundis	Redlands	Stephen	Wisniewski	Banning
+boys	215	439	Cons. Semi	1	D	6-2	Fabian	Garcia	Liberty (Winchester)	Eros	Castaneda	Yucca Valley
+boys	215	440	Cons. Semi	1	F	3-0	Maximiliano	Gutierrez	La Quinta l (La Quinta)	Jake	Baum	Chaparral
+boys	285	441	Cons. Semi	1	F	2-3	Alexandro	Rodriguez	Heritage (Romoland)	JoseAngel	Fernandez	La Quinta l (La Quinta)
+boys	285	442	Cons. Semi	1	D	14-10	Jason	Rodriguez	Chaparral	Emiliano	Martinez	Redlands
+boys	106	443	1st Place Match	0	D	7-4	Luke	Terrell	Yucca Valley	Bentlee	Stiles	Redlands East Valley
+boys	106	444	3rd Place Match	1	F	0-0	Braden	Anthony	Redlands East Valley	Diego	Barajas	La Quinta l (La Quinta)
+boys	106	445	5th Place Match	1	F	11-0	Madden	Gonzalez	Chaparral	Aaron	Cuevas	Indio
+boys	106	446	7th Place Match	1	F	7-11	London	Estrada	Chaparral	William	Stewart	Chaparral
+boys	113	447	1st Place Match	0	F	3-0	Mark	Ramirez	Palm Desert	Yashvin	Raaj	Redlands East Valley
+boys	113	448	3rd Place Match	1	F	3-1	Roman	Hanes	La Quinta l (La Quinta)	Ethan	Rivera	Chaparral
+boys	113	449	5th Place Match	1	D	7-2	Michael	Tennison	Yucca Valley	Julian	Bermudez	Heritage (Romoland)
+boys	113	450	7th Place Match	1	T	19-4	Emanuel	Campos	Perris	Dallas	Pongo	Desert Hot Springs
+boys	120	451	1st Place Match	0	D	4-0	Alekzander	Espinoza	Palm Desert	Deagan	Kinkade	Palm Desert
+boys	120	452	3rd Place Match	1	M	10-2	Isaac	Castro Pineda	Heritage (Romoland)	Dallin	Johnson	Palm Desert
+boys	120	453	5th Place Match	1	F	7-0	Rickey	Orsborn	Chaparral	William	Hukriede	Redlands East Valley
+boys	120	454	7th Place Match	1	F	5-1	Joshua	Heard	Chaparral	Patrick	Nunez	Chaparral
+boys	126	455	1st Place Match	0	D	9-5	Daniel	Alonso	Palm Desert	Bodhi	Freimuth	Redlands
+boys	126	456	3rd Place Match	1	F	3-0	Adam	Anguiano	Perris	Jonah	Lucas	La Quinta l (La Quinta)
+boys	126	457	5th Place Match	1	F	5-3	Mariano	Ramirez	Yucca Valley	Ace	Hermagino	Chaparral
+boys	126	458	7th Place Match	1	F	12-3	Daniel	Viveros	Redlands East Valley	Zachariah	Teel	Rancho Mirage
+boys	132	459	1st Place Match	0	F	3-0	Samuel	Rodriguez	Palm Desert	Luke	Vo	Redlands
+boys	132	460	3rd Place Match	1	D	9-8	Brodie	Maclean	Palm Desert	Edward	Thomas	Indio
+boys	132	461	5th Place Match	1	F	3-3	Joseph	Hernandez	Redlands	Jude	Delgado	Redlands East Valley
+boys	132	462	7th Place Match	1	M	15-2	Angel	Cota	Desert Mirage	Odin	Stephens	Liberty (Winchester)
+boys	138	463	1st Place Match	0	M	16-3	Marco	Costa	Redlands East Valley	Salvador	Bautista	Palm Desert
+boys	138	464	3rd Place Match	1	T	17-0	Edward	Ramirez	Rancho Mirage	Matthew	Jasso	La Quinta l (La Quinta)
+boys	138	465	5th Place Match	1	FF	0-0	Ayden	Valdez	Desert Hot Springs	Braden	Mendez-Grondin	Chaparral
+boys	138	466	7th Place Match	1	T	19-4	Noah	Hvidsten	Heritage (Romoland)	Jessie	Arellano	Liberty (Winchester)
+boys	144	467	1st Place Match	0	F	3-0	Sebastian	Rodriguez	Palm Desert	Ziggy	Stewart	Redlands East Valley
+boys	144	468	3rd Place Match	1	F	12-0	Arthur	Paulino	Yucca Valley	Ryder	Hitt	Palm Desert
+boys	144	469	5th Place Match	1	D	8-4	Anthony	Gutierrez	Heritage (Romoland)	Edwin	Cevrero	La Quinta l (La Quinta)
+boys	144	470	7th Place Match	1	D	9-6	Ruben	Villalobos	Indio	Adam	Olloque	Coachella Valley
+boys	150	471	1st Place Match	0	F	7-0	Cash	Andrade	Palm Desert	Jayden	Ruiz	La Quinta l (La Quinta)
+boys	150	472	3rd Place Match	1	F	14-8	Raul	Jauregui Iii	Redlands	Kyle	Christopher	Heritage (Romoland)
+boys	150	473	5th Place Match	1	F	6-3	Chris	Solano	Redlands	Evann	Ruiz	Chaparral
+boys	150	474	7th Place Match	1	F	0-0	Israel	Martinez	Redlands East Valley	Hector	Ruano	Chaparral
+boys	157	475	1st Place Match	0	F	6-0	Edward	Gutierrez	Heritage (Romoland)	Jaicob	Trimble	Chaparral
+boys	157	476	3rd Place Match	1	F	10-1	Miguel	DeLaHerran	La Quinta l (La Quinta)	Devin	Ramirez	Liberty (Winchester)
+boys	157	477	5th Place Match	1	F	5-0	Zaedan	Holmes	Redlands	Alejandro	Lopez Cruz	Perris
+boys	157	478	7th Place Match	1	D	9-5	Alex	Sims	Heritage (Romoland)	Tyler	Giordano	Redlands East Valley
+boys	165	479	1st Place Match	0	F	3-0	Adrian	Barbosa	Palm Desert	Logan	Law	Redlands East Valley
+boys	165	480	3rd Place Match	1	F	12-9	Felix	Gutierrez	Heritage (Romoland)	Gonzalo	Gonzales Jedrsek	Redlands East Valley
+boys	165	481	5th Place Match	1	D	8-2	Connor	Davis	Desert Hot Springs	Noah	Legesse	Chaparral
+boys	165	482	7th Place Match	1	F	9-2	Colton	Seitz	Chaparral	Noah	Hernandez	Coachella Valley
+boys	175	483	1st Place Match	0	F	6-1	Ehren	Thompson	Chaparral	Christopher	Minsky	Yucca Valley
+boys	175	484	3rd Place Match	1	F	3-0	Noah	Alonso	Palm Desert	Jacob	Gallegos	Redlands East Valley
+boys	175	485	5th Place Match	1	F	10-2	Jose	Macias	Coachella Valley	Moises	Chavez	Heritage (Romoland)
+boys	175	486	7th Place Match	1	F	3-0	Ayden	Rodriguez	Heritage (Romoland)	Jeremiah	Stallings	Banning
+boys	190	487	1st Place Match	0	F	5-3	Nolan	Steinkellner	Chaparral	Diego	Mescia	Chaparral
+boys	190	488	3rd Place Match	1	F	3-0	Owen	Laundis	Redlands	Izaias	Lopez	Rancho Mirage
+boys	190	489	5th Place Match	1	F	7-0	Stephen	Wisniewski	Banning	Damian	Rodriguez	Rancho Mirage
+boys	190	490	7th Place Match	1	F	3-1	Cade	Pinon	Palm Desert	Nathan	Sebastian	Perris
+boys	215	491	1st Place Match	0	F	17-3	Liam	Taylor	Chaparral	Henry	Jedrysek	Redlands East Valley
+boys	215	492	3rd Place Match	1	F	3-0	Maximiliano	Gutierrez	La Quinta l (La Quinta)	Fabian	Garcia	Liberty (Winchester)
+boys	215	493	5th Place Match	1	F	3-0	Eros	Castaneda	Yucca Valley	Jake	Baum	Chaparral
+boys	215	494	7th Place Match	1	F	2-9	David	Cabrera Isidoro	Coachella Valley	Xander	Espinoza	Banning
+boys	285	495	1st Place Match	0	F	10-1	Ernest	Jones	Chaparral	Owen	Amaya	Desert Mirage
+boys	285	496	3rd Place Match	1	D	7-4	Jason	Rodriguez	Chaparral	Alexandro	Rodriguez	Heritage (Romoland)
+boys	285	497	5th Place Match	1	F	3-4	JoseAngel	Fernandez	La Quinta l (La Quinta)	Emiliano	Martinez	Redlands
+boys	285	498	7th Place Match	1	F	6-5	Aaron	Casco	Coachella Valley	Xavier	Soto	La Quinta l (La Quinta)

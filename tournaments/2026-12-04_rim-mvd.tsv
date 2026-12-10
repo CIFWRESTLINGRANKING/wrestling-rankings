@@ -1,0 +1,146 @@
+# event: Rim MVD, girls (Rim of the World HS)
+# date: 2026-12-04
+# source: flowrestling event-hub 16481023, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	110	1	Champ. Round 1	0	F	7-0	Savannah	Ruiz-Heller	Simi Valley High School	Molly	Medlin	Heritage (Romoland)
+girls	110	2	Champ. Round 1	0	F	3-0	Alyson	Medina	Schurr	Rachel	Uribe	Dana Hills
+girls	120	3	Champ. Round 1	0	F	6-1	Emma	Alversado	San Pedro	Violeta	Garcia	Dana Hills
+girls	120	4	Champ. Round 1	0	MF	0-0	Alexis	Brown	Heritage (Romoland)	Rayven	Evens	Banning
+girls	125	5	Champ. Round 1	0	F	3-0	Mila	Cristina Cal Ortiz	Great Oak	Natalia	Carchi	Simi Valley High School
+girls	125	6	Champ. Round 1	0	F	2-3	Angela	Hyatt	Banning	Lazette	Ramirez	Redlands East Valley
+girls	130	7	Champ. Round 1	0	F	3-0	Ariana	Gutierrez	Heritage (Romoland)	Mary	Garcia	San Pedro
+girls	130	8	Champ. Round 1	0	F	9-2	Makayla	Dimatulac	Great Oak	Autumn	Shea	Heritage (Romoland)
+girls	100	9	Quarterfinal	0	F	6-5	Elena	Martinez	Great Oak	Bryn	Savage	Dana Hills
+girls	100	10	Quarterfinal	0	F	7-0	Jazmin	Ocampo	Brea Olinda	Priscilla	Arellano	Banning
+girls	100	11	Quarterfinal	0	F	4-3	Sara	Muro	Great Oak	Noelly	Benitez	Schurr
+girls	105	12	Quarterfinal	0	F	3-0	Mia	Navarrete	Redlands East Valley	Ximena	Millan	Heritage (Romoland)
+girls	105	13	Quarterfinal	0	F	3-0	Kaili	Fuchino	San Pedro	Paisley	Serna	Rim Of The World
+girls	105	14	Quarterfinal	0	F	2-3	Rita	Xiaoran Tang	Great Oak	Elorah	Law	Redlands East Valley
+girls	110	15	Quarterfinal	0	F	6-1	Savannah	Ruiz-Heller	Simi Valley High School	Lielah	Jimenez	Banning
+girls	110	16	Quarterfinal	0	F	3-0	Lindsey	Chrysler	Brea Olinda	Layla	Reed-Santoy	Simi Valley High School
+girls	110	17	Quarterfinal	0	F	5-0	Dalia	Hernandez	Great Oak	Alivia	Veirs	Redlands East Valley
+girls	110	18	Quarterfinal	0	F	9-2	Lacey	Sua	Simi Valley High School	Alyson	Medina	Schurr
+girls	120	19	Quarterfinal	0	F	11-1	Emma	Alversado	San Pedro	Taaliah	Ali	Simi Valley High School
+girls	120	20	Quarterfinal	0	F	3-0	Kinsley	Navarro	Great Oak	Sienna	Kizer	Rim Of The World
+girls	120	21	Quarterfinal	0	F	0-3	Fabiola	Perez	Redlands East Valley	Alyssa	Alcala	Simi Valley High School
+girls	120	22	Quarterfinal	0	F	3-0	Alexis	Brown	Heritage (Romoland)	Daniela	Cortes	Dana Hills
+girls	125	23	Quarterfinal	0	F	3-0	Mila	Cristina Cal Ortiz	Great Oak	Samantha	Van Der Linden	La Costa Canyon
+girls	125	24	Quarterfinal	0	F	0-0	Donnabella	Olguin	Redlands East Valley	Alexia	Hunter-Murillo	Banning
+girls	125	25	Quarterfinal	0	F	3-0	Aria	Delgado	San Pedro	Alyssa	Mares	Schurr
+girls	125	26	Quarterfinal	0	F	7-0	Angela	Hyatt	Banning	Khileah	Reynoso	Heritage (Romoland)
+girls	130	27	Quarterfinal	0	F	6-0	Kailey	Cooper	Redlands East Valley	Ryan	Simily	Simi Valley High School
+girls	130	28	Quarterfinal	0	F	6-2	Ireland	Lewis	Brea Olinda	Ariana	Gutierrez	Heritage (Romoland)
+girls	130	29	Quarterfinal	0	F	4-2	Makayla	Dimatulac	Great Oak	Summer	Wettstein	La Costa Canyon
+girls	130	30	Quarterfinal	0	F	3-1	Jaelynn	Hernandez	Schurr	Ibeth	Salgado	Banning
+girls	135	31	Quarterfinal	0	F	3-0	Arianna	De La Torre	Heritage (Romoland)	Veronica	Perez	Redlands East Valley
+girls	135	32	Quarterfinal	0	D	6-2	Mia	Alvarez	Brea Olinda	Stephanie	Starkweather	Redlands East Valley
+girls	135	33	Quarterfinal	0	F	3-0	Sara	Kelly	Redlands East Valley	Lux	Corral	Dana Hills
+girls	135	34	Quarterfinal	0	F	3-0	Miya	Ruiz	Great Oak	Paulina	Hernandez Lara	Banning
+girls	140	35	Quarterfinal	0	F	7-0	Anais	Larios Fregozo	Heritage (Romoland)	Autymn	Pettinger	Great Oak
+girls	140	36	Quarterfinal	0	F	3-0	Terri	Vinos	Redlands East Valley	Jaleila	Robles-Price	Rim Of The World
+girls	140	37	Quarterfinal	0	F	6-1	Gianna	McMahon	Great Oak	Sophia	Garcia	Rim Of The World
+girls	140	38	Quarterfinal	0	D	11-9	Ariel	Diaz-Trinidad	Brea Olinda	Amanda	Chavez	Schurr
+girls	145	39	Quarterfinal	0	F	8-3	Isabela	Roman	Great Oak	Isabella	Faust	Redlands East Valley
+girls	155	40	Quarterfinal	0	F	3-0	Trinity	Khanna	Simi Valley High School	Solange	Deza	Great Oak
+girls	170	41	Quarterfinal	0	F	3-0	Elizaveta	Kliueva	Great Oak	Kenzie	Troxler	Simi Valley High School
+girls	170	42	Quarterfinal	0	F	3-0	Navaeh	Maness	Banning	Gresia	Chamale	Dana Hills
+girls	110	43	Cons. Round 2	1	F	0-3	Molly	Medlin	Heritage (Romoland)	Alyson	Medina	Schurr
+girls	110	44	Cons. Round 2	1	F	3-0	Lielah	Jimenez	Banning	Rachel	Uribe	Dana Hills
+girls	120	45	Cons. Round 2	1	D	7-6	Daniela	Cortes	Dana Hills	Violeta	Garcia	Dana Hills
+girls	120	46	Cons. Round 2	1	MF	0-0	Taaliah	Ali	Simi Valley High School	Rayven	Evens	Banning
+girls	125	47	Cons. Round 2	1	F	3-0	Natalia	Carchi	Simi Valley High School	Khileah	Reynoso	Heritage (Romoland)
+girls	125	48	Cons. Round 2	1	M	15-1	Lazette	Ramirez	Redlands East Valley	Samantha	Van Der Linden	La Costa Canyon
+girls	130	49	Cons. Round 2	1	F	3-0	Summer	Wettstein	La Costa Canyon	Mary	Garcia	San Pedro
+girls	130	50	Cons. Round 2	1	F	0-3	Ariana	Gutierrez	Heritage (Romoland)	Autumn	Shea	Heritage (Romoland)
+girls	100	51	Semifinal	0	F	3-0	Jazmin	Ocampo	Brea Olinda	Elena	Martinez	Great Oak
+girls	100	52	Semifinal	0	F	3-3	Kelly	Flores	Dana Hills	Sara	Muro	Great Oak
+girls	100	53	Cons. Round 1	1	F	3-0	Bryn	Savage	Dana Hills	Priscilla	Arellano	Banning
+girls	105	54	Semifinal	0	F	9-2	Alexis	Smith	Great Oak	Mia	Navarrete	Redlands East Valley
+girls	105	55	Semifinal	0	D	5-3	Rita	Xiaoran Tang	Great Oak	Kaili	Fuchino	San Pedro
+girls	105	56	Cons. Round 1	1	F	8-4	Paisley	Serna	Rim Of The World	Elorah	Law	Redlands East Valley
+girls	110	57	Semifinal	0	F	3-0	Savannah	Ruiz-Heller	Simi Valley High School	Lindsey	Chrysler	Brea Olinda
+girls	110	58	Semifinal	0	F	3-0	Dalia	Hernandez	Great Oak	Lacey	Sua	Simi Valley High School
+girls	110	59	Cons. Round 3	1	F	3-0	Molly	Medlin	Heritage (Romoland)	Alivia	Veirs	Redlands East Valley
+girls	110	60	Cons. Round 3	1	F	6-1	Lielah	Jimenez	Banning	Layla	Reed-Santoy	Simi Valley High School
+girls	115	61	Round 1	0	F	3-0	Samah	Shrader	Great Oak	Tristyn	Hillebrand	Dana Hills
+girls	115	62	Round 1	0	F	8-0	Isa	Conklin	Great Oak	Ferrah	McKray	Redlands East Valley
+girls	120	63	Semifinal	0	F	6-1	Emma	Alversado	San Pedro	Kinsley	Navarro	Great Oak
+girls	120	64	Semifinal	0	F	3-0	Alexis	Brown	Heritage (Romoland)	Fabiola	Perez	Redlands East Valley
+girls	120	65	Cons. Round 3	1	F	6-1	Daniela	Cortes	Dana Hills	Alyssa	Alcala	Simi Valley High School
+girls	120	66	Cons. Round 3	1	F	11-5	Sienna	Kizer	Rim Of The World	Taaliah	Ali	Simi Valley High School
+girls	125	67	Semifinal	0	F	3-0	Mila	Cristina Cal Ortiz	Great Oak	Donnabella	Olguin	Redlands East Valley
+girls	125	68	Semifinal	0	F	13-2	Angela	Hyatt	Banning	Aria	Delgado	San Pedro
+girls	125	69	Cons. Round 3	1	F	3-0	Natalia	Carchi	Simi Valley High School	Alyssa	Mares	Schurr
+girls	125	70	Cons. Round 3	1	F	3-0	Lazette	Ramirez	Redlands East Valley	Alexia	Hunter-Murillo	Banning
+girls	130	71	Semifinal	0	F	0-0	Kailey	Cooper	Redlands East Valley	Ireland	Lewis	Brea Olinda
+girls	130	72	Semifinal	0	F	5-0	Jaelynn	Hernandez	Schurr	Makayla	Dimatulac	Great Oak
+girls	130	73	Cons. Round 3	1	F	3-0	Summer	Wettstein	La Costa Canyon	Ibeth	Salgado	Banning
+girls	130	74	Cons. Round 3	1	F	3-0	Ariana	Gutierrez	Heritage (Romoland)	Ryan	Simily	Simi Valley High School
+girls	135	75	Semifinal	0	F	3-0	Arianna	De La Torre	Heritage (Romoland)	Mia	Alvarez	Brea Olinda
+girls	135	76	Semifinal	0	F	3-0	Miya	Ruiz	Great Oak	Sara	Kelly	Redlands East Valley
+girls	135	77	Cons. Round 1	1	F	3-0	Veronica	Perez	Redlands East Valley	Stephanie	Starkweather	Redlands East Valley
+girls	135	78	Cons. Round 1	1	F	3-0	Paulina	Hernandez Lara	Banning	Lux	Corral	Dana Hills
+girls	140	79	Semifinal	0	F	0-3	Anais	Larios Fregozo	Heritage (Romoland)	Terri	Vinos	Redlands East Valley
+girls	140	80	Semifinal	0	MF	2-0	Gianna	McMahon	Great Oak	Ariel	Diaz-Trinidad	Brea Olinda
+girls	140	81	Cons. Round 1	1	F	9-2	Autymn	Pettinger	Great Oak	Jaleila	Robles-Price	Rim Of The World
+girls	140	82	Cons. Round 1	1	F	3-0	Amanda	Chavez	Schurr	Sophia	Garcia	Rim Of The World
+girls	145	83	Semifinal	0	F	3-2	Misk	Shamel	Great Oak	Sophia	Robles	Redlands East Valley
+girls	145	84	Semifinal	0	F	7-0	Isabela	Roman	Great Oak	Sharron	Galeas	Banning
+girls	155	85	Semifinal	0	F	2-3	Valeria	Barajas Perez	Heritage (Romoland)	Joselyn	Ramirez	Great Oak
+girls	155	86	Semifinal	0	F	3-0	Trinity	Khanna	Simi Valley High School	Valerie	Oliveros	San Pedro
+girls	170	87	Semifinal	0	F	0-0	Elizaveta	Kliueva	Great Oak	Ryder	Webb	Heritage (Romoland)
+girls	170	88	Semifinal	0	F	9-0	Lily	Flores	Schurr	Navaeh	Maness	Banning
+girls	190	89	Round 1	0	F	3-0	Clare	Maley	Great Oak	Kenya	Cruz	Dana Hills
+girls	235	90	Round 1	0	F	5-0	Hailey	Torres	Rim Of The World	Mia	Garcia	Redlands East Valley
+girls	100	91	Cons. Semi	1	F	2-6	Sara	Muro	Great Oak	Bryn	Savage	Dana Hills
+girls	100	92	Cons. Semi	1	F	3-0	Elena	Martinez	Great Oak	Noelly	Benitez	Schurr
+girls	105	93	Cons. Semi	1	F	10-1	Kaili	Fuchino	San Pedro	Ximena	Millan	Heritage (Romoland)
+girls	105	94	Cons. Semi	1	F	5-0	Mia	Navarrete	Redlands East Valley	Paisley	Serna	Rim Of The World
+girls	110	95	Cons. Semi	1	F	3-0	Molly	Medlin	Heritage (Romoland)	Lindsey	Chrysler	Brea Olinda
+girls	110	96	Cons. Semi	1	F	3-0	Lacey	Sua	Simi Valley High School	Lielah	Jimenez	Banning
+girls	115	97	Round 2	0	F	3-0	Samah	Shrader	Great Oak	Isa	Conklin	Great Oak
+girls	115	98	Round 2	0	F	6-1	Tristyn	Hillebrand	Dana Hills	Ferrah	McKray	Redlands East Valley
+girls	120	99	Cons. Semi	1	D	8-3	Daniela	Cortes	Dana Hills	Kinsley	Navarro	Great Oak
+girls	120	100	Cons. Semi	1	F	3-0	Fabiola	Perez	Redlands East Valley	Sienna	Kizer	Rim Of The World
+girls	125	101	Cons. Semi	1	F	3-0	Natalia	Carchi	Simi Valley High School	Donnabella	Olguin	Redlands East Valley
+girls	125	102	Cons. Semi	1	F	8-1	Lazette	Ramirez	Redlands East Valley	Aria	Delgado	San Pedro
+girls	130	103	Cons. Semi	1	F	3-0	Ireland	Lewis	Brea Olinda	Summer	Wettstein	La Costa Canyon
+girls	130	104	Cons. Semi	1	T	18-2	Ariana	Gutierrez	Heritage (Romoland)	Makayla	Dimatulac	Great Oak
+girls	135	105	Cons. Semi	1	F	2-4	Veronica	Perez	Redlands East Valley	Sara	Kelly	Redlands East Valley
+girls	135	106	Cons. Semi	1	F	0-0	Mia	Alvarez	Brea Olinda	Paulina	Hernandez Lara	Banning
+girls	140	107	Cons. Semi	1	MF	0-0	Autymn	Pettinger	Great Oak	Ariel	Diaz-Trinidad	Brea Olinda
+girls	140	108	Cons. Semi	1	F	6-0	Terri	Vinos	Redlands East Valley	Amanda	Chavez	Schurr
+girls	145	109	Cons. Semi	1	F	3-0	Sophia	Robles	Redlands East Valley	Isabella	Faust	Redlands East Valley
+girls	155	110	Cons. Semi	1	F	6-0	Solange	Deza	Great Oak	Joselyn	Ramirez	Great Oak
+girls	170	111	Cons. Semi	1	F	7-0	Kenzie	Troxler	Simi Valley High School	Navaeh	Maness	Banning
+girls	170	112	Cons. Semi	1	F	3-0	Ryder	Webb	Heritage (Romoland)	Gresia	Chamale	Dana Hills
+girls	190	113	Round 2	0	F	4-0	Zoe	Brodin	San Pedro	Clare	Maley	Great Oak
+girls	235	114	Round 2	0	F	0-0	Mekaylah	Loiussaint	Great Oak	Mia	Garcia	Redlands East Valley
+girls	100	115	1st Place Match	0	F	11-5	Jazmin	Ocampo	Brea Olinda	Kelly	Flores	Dana Hills
+girls	100	116	3rd Place Match	1	F	0-0	Elena	Martinez	Great Oak	Sara	Muro	Great Oak
+girls	105	117	1st Place Match	0	F	3-0	Alexis	Smith	Great Oak	Rita	Xiaoran Tang	Great Oak
+girls	105	118	3rd Place Match	1	F	11-7	Kaili	Fuchino	San Pedro	Mia	Navarrete	Redlands East Valley
+girls	110	119	1st Place Match	0	F	3-0	Savannah	Ruiz-Heller	Simi Valley High School	Dalia	Hernandez	Great Oak
+girls	110	120	3rd Place Match	1	F	6-0	Lacey	Sua	Simi Valley High School	Molly	Medlin	Heritage (Romoland)
+girls	115	121	Round 3	0	F	5-0	Samah	Shrader	Great Oak	Ferrah	McKray	Redlands East Valley
+girls	115	122	Round 3	0	F	1-6	Isa	Conklin	Great Oak	Tristyn	Hillebrand	Dana Hills
+girls	120	123	1st Place Match	0	F	3-0	Emma	Alversado	San Pedro	Alexis	Brown	Heritage (Romoland)
+girls	120	124	3rd Place Match	1	F	7-0	Fabiola	Perez	Redlands East Valley	Daniela	Cortes	Dana Hills
+girls	125	125	1st Place Match	0	F	6-0	Mila	Cristina Cal Ortiz	Great Oak	Angela	Hyatt	Banning
+girls	125	126	3rd Place Match	1	F	13-13	Lazette	Ramirez	Redlands East Valley	Natalia	Carchi	Simi Valley High School
+girls	130	127	1st Place Match	0	F	10-0	Kailey	Cooper	Redlands East Valley	Jaelynn	Hernandez	Schurr
+girls	130	128	3rd Place Match	1	F	8-0	Ireland	Lewis	Brea Olinda	Ariana	Gutierrez	Heritage (Romoland)
+girls	135	129	1st Place Match	0	F	3-0	Miya	Ruiz	Great Oak	Arianna	De La Torre	Heritage (Romoland)
+girls	135	130	3rd Place Match	1	F	0-0	Mia	Alvarez	Brea Olinda	Veronica	Perez	Redlands East Valley
+girls	140	131	1st Place Match	0	F	3-0	Anais	Larios Fregozo	Heritage (Romoland)	Gianna	McMahon	Great Oak
+girls	140	132	3rd Place Match	1	F	3-0	Terri	Vinos	Redlands East Valley	Autymn	Pettinger	Great Oak
+girls	145	133	1st Place Match	0	F	6-1	Misk	Shamel	Great Oak	Isabela	Roman	Great Oak
+girls	145	134	3rd Place Match	1	F	9-0	Sophia	Robles	Redlands East Valley	Sharron	Galeas	Banning
+girls	155	135	1st Place Match	0	F	3-0	Trinity	Khanna	Simi Valley High School	Valeria	Barajas Perez	Heritage (Romoland)
+girls	155	136	3rd Place Match	1	F	3-0	Solange	Deza	Great Oak	Valerie	Oliveros	San Pedro
+girls	170	137	1st Place Match	0	F	3-0	Elizaveta	Kliueva	Great Oak	Lily	Flores	Schurr
+girls	170	138	3rd Place Match	1	F	3-0	Kenzie	Troxler	Simi Valley High School	Ryder	Webb	Heritage (Romoland)
+girls	190	139	Round 3	0	F	3-0	Zoe	Brodin	San Pedro	Kenya	Cruz	Dana Hills
+girls	235	140	Round 3	0	F	4-3	Mekaylah	Loiussaint	Great Oak	Hailey	Torres	Rim Of The World

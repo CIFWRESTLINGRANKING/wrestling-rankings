@@ -1,0 +1,432 @@
+# event: Tom Bravo Classic (Los Osos HS)
+# date: 2026-11-28
+# source: flowrestling event-hub 16277679, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	F	3-0	Aiden	Gillam	Hamilton Anza	Shane	Barker	Los Osos
+boys	106	2	Champ. Round 1	0	F	11-3	Richard	Verdejo	Etiwanda	Alexander	Jackson	Vista Murrieta
+boys	106	3	Champ. Round 1	0	F	6-0	Donovan	O`neill	Great Oak	Andrew	Martinez	Rancho Cucamonga
+boys	106	4	Champ. Round 1	0	F	2-3	David	Barcenes	Colony	Zachary	Varela	Etiwanda
+boys	106	5	Champ. Round 1	0	F	3-0	Isaiah	Rubio	Cajon	Aron	Cabral	Monrovia
+boys	106	6	Champ. Round 1	0	F	10-2	Benny	Martinez	Rancho Cucamonga	Mason	Ancheta	Beaumont
+boys	113	7	Champ. Round 1	0	T	19-4	Daniel	Zamora	Grand Terrace	Daniel	Barcenes	Colony
+boys	113	8	Champ. Round 1	0	F	3-0	Jordan	Lawson	Vista Murrieta	Owen	Greene	Beaumont
+boys	120	9	Champ. Round 1	0	T	15-0	Kian	Vahdat	Great Oak	Daniel	Retamal	Grand Terrace
+boys	120	10	Champ. Round 1	0	F	3-0	David	Trujillo	Highland (Palmdale)	Jacob	Greene	Beaumont
+boys	120	11	Champ. Round 1	0	F	15-3	Jude	Jemison	Rancho Cucamonga	Christian	Clemente	Los Osos
+boys	126	12	Champ. Round 1	0	F	3-0	Rudy	Galima	Vista Murrieta	Ulerio	Hernandez	Littlerock
+boys	126	13	Champ. Round 1	0	F	3-0	Jason	Dallas	Beaumont	Aidan	Lopez	Monrovia
+boys	126	14	Champ. Round 1	0	F	3-0	Christopher	Casarez	Colton	Kash	Zakowicz	Etiwanda
+boys	126	15	Champ. Round 1	0	F	3-0	Dexter	Wooldridge	Beaumont	Lucas	Dimopoulos	Don Antonio Lugo
+boys	126	16	Champ. Round 1	0	D	8-7	Cash	Draper	Great Oak	Joseph	Gonzalez	Highland (Palmdale)
+boys	126	17	Champ. Round 1	0	F	12-0	Anthony	Pagdilao	Beaumont	Acen	Dulaney	Hamilton Anza
+boys	126	18	Champ. Round 1	0	F	3-0	Angel	Sanchez	Colton	Matthew	Cervantes	Grand Terrace
+boys	132	19	Champ. Round 1	0	T	16-1	Nathaniel	Garcia	Etiwanda	Aaron	Nunez	Monrovia
+boys	132	20	Champ. Round 1	0	F	3-0	Kevin	Moctezuma	Colton	Jack	Komins	Los Osos
+boys	132	21	Champ. Round 1	0	F	12-4	Ed	Garcia	Etiwanda	Logan	Rocha	Don Antonio Lugo
+boys	132	22	Champ. Round 1	0	F	3-0	Damien	Landeros	Beaumont	Romeo	Garcia	Colony
+boys	132	23	Champ. Round 1	0	F	6-1	Daniel	Naranjo	Yucaipa	Brayden	Hazen	Grand Terrace
+boys	132	24	Champ. Round 1	0	T	19-2	Ezra	Gonzalez	Etiwanda	Christian	Mendoza	Rancho Cucamonga
+boys	132	25	Champ. Round 1	0	F	19-4	Nijay	Hendrix	Cajon	Bryan	Crespo	Littlerock
+boys	132	26	Champ. Round 1	0	F	6-0	Nathan	Uhde	Great Oak	Ethan	Carlin	Hamilton Anza
+boys	132	27	Champ. Round 1	0	F	9-4	Matix	Ramos	Vista Murrieta	Ulysses	Benitez	Colton
+boys	132	28	Champ. Round 1	0	F	7-0	Zack	Wilson	Yucaipa	Johnathan	Garcia	Bishop Amat
+boys	138	29	Champ. Round 1	0	F	3-0	Jacob	Panchame	Highland (Palmdale)	Tiler	Freeland	Hamilton Anza
+boys	138	30	Champ. Round 1	0	F	3-0	Anthony	Garcia	Bishop Amat	Angel	Andrade	Ontario High School
+boys	138	31	Champ. Round 1	0	F	13-1	Jonas	Mares	Bishop Amat	Xavier	Rodriguez	Rancho Cucamonga
+boys	138	32	Champ. Round 1	0	D	4-0	Edrick	Hinckley	Yucaipa	Uziel	Murillo	Colton
+boys	138	33	Champ. Round 1	0	T	17-2	Alfonso	Hernandez	Cajon	Angel	Mendoza	Littlerock
+boys	138	34	Champ. Round 1	0	T	17-0	Edward	Lopez	Bishop Amat	Travis	Hohman	Beaumont
+boys	144	35	Champ. Round 1	0	T	19-4	Alan	Mendieta	Los Osos	Ronan	Pender	Grand Terrace
+boys	144	36	Champ. Round 1	0	T	18-1	Hector	Sandoval	Bishop Amat	Donivin	Lopez	Beaumont
+boys	144	37	Champ. Round 1	0	F	3-1	Isaiah	Flores	Colton	Yi	Zhong	Rancho Cucamonga
+boys	144	38	Champ. Round 1	0	F	6-1	Joaquin	Martinez	Bishop Amat	Marcel	Aguirre	Monrovia
+boys	144	39	Champ. Round 1	0	F	6-0	Gabriel	Rodriguez	Great Oak	Loecadio	Romero	Monrovia
+boys	144	40	Champ. Round 1	0	F	3-0	Osvaldo	Pino	Colton	Alfonso	Beltran	Beaumont
+boys	144	41	Champ. Round 1	0	F	3-0	Matthew	Perez	Bishop Amat	River	Fernandes	Hamilton Anza
+boys	144	42	Champ. Round 1	0	T	24-9	Cody	Lee	Los Osos	Allen	Lopez	Don Antonio Lugo
+boys	150	43	Champ. Round 1	0	F	11-0	Keegan	Daugherty	Yucaipa	Shawn	Saucedo	Etiwanda
+boys	150	44	Champ. Round 1	0	F	3-0	Andrew	Campana	Cajon	Elias	Calderon	Grand Terrace
+boys	150	45	Champ. Round 1	0	T	15-0	Jimmy	Rojas	Colony	Julian	Guevara	Beaumont
+boys	150	46	Champ. Round 1	0	F	7-0	Josiah	Santana	Cajon	Aidan	Gomez	Monrovia
+boys	150	47	Champ. Round 1	0	T	16-0	Jacob	Olmedo	Highland (Palmdale)	Matthew	Valenzuela	Colton
+boys	157	48	Champ. Round 1	0	T	17-2	Dominic	Hidalgo	Etiwanda	Angel	Riquelme	Beaumont
+boys	157	49	Champ. Round 1	0	F	11-8	Aiden	Duron	Colton	Patrick	Patolot	Bishop Amat
+boys	157	50	Champ. Round 1	0	F	7-3	Christopher	Green	Los Osos	Matthias	Guzman	Colony
+boys	157	51	Champ. Round 1	0	F	2-3	Zayden	Zentner	Vista Murrieta	Nathan	De La O	Etiwanda
+boys	157	52	Champ. Round 1	0	F	5-0	Daniel	Malloy	Great Oak	Paul	Prieto	Colton
+boys	157	53	Champ. Round 1	0	F	12-6	Noah	Calderon	Grand Terrace	Ayden	Pedersen	Hamilton Anza
+boys	157	54	Champ. Round 1	0	M	15-1	Jarrett	Bradford	Yucaipa	Aiden	Greene	Beaumont
+boys	157	55	Champ. Round 1	0	F	3-0	Damirjon	Kamariddinov	Highland (Palmdale)	Vincent	Ruiz	Don Antonio Lugo
+boys	165	56	Champ. Round 1	0	F	11-5	Christopher	Garcia	Cajon	Pj	Loera	Etiwanda
+boys	165	57	Champ. Round 1	0	F	3-0	Cesar	Montes	Colony	Ruben	Ramos	Monrovia
+boys	165	58	Champ. Round 1	0	F	3-0	Cody	Jiang	Rancho Cucamonga	Alan	Ahumada	Ontario High School
+boys	165	59	Champ. Round 1	0	F	3-0	Nate	Rebolloso	Etiwanda	Brian	Garcia	Notre Dame (Riverside)
+boys	175	60	Champ. Round 1	0	F	10-1	Lucques	Sorenson	Yucaipa	Noah	Amaya	Colton
+boys	175	61	Champ. Round 1	0	F	11-3	Albert	Esparza	Cajon	Joshua	Medina	Don Antonio Lugo
+boys	175	62	Champ. Round 1	0	D	8-4	Colton	Davis	Rancho Cucamonga	Anthony	Rodriguez	Highland (Palmdale)
+boys	175	63	Champ. Round 1	0	F	3-0	Luke	Garot	Beaumont	Eliseo	Lopez	Littlerock
+boys	175	64	Champ. Round 1	0	F	6-1	King	Jones	Rancho Cucamonga	Noah	Bagherdai	Los Osos
+boys	175	65	Champ. Round 1	0	F	3-2	Cody	Zavala	Grand Terrace	Jaden	Razon	Bishop Amat
+boys	190	66	Champ. Round 1	0	F	5-5	David	Gonzalez	Highland (Palmdale)	Michael	Perez	Colton
+boys	190	67	Champ. Round 1	0	F	3-0	Anthony	Desantis-Maldonado	Yucaipa	Briggs	Gilliam	Vista Murrieta
+boys	190	68	Champ. Round 1	0	T	15-0	Wyatt	Van Fossen	Etiwanda	Gabriel	Casillas	Beaumont
+boys	190	69	Champ. Round 1	0	T	18-3	Jullen	Garcia-Apodaca	Los Osos	Elias	Menjivar	Rancho Cucamonga
+boys	190	70	Champ. Round 1	0	F	3-1	Isacc	Mungia	Beaumont	Aiden	Lopez	Bishop Amat
+boys	190	71	Champ. Round 1	0	F	5-0	Eddie	Flores	Littlerock	Logan	Perez	Monrovia
+boys	190	72	Champ. Round 1	0	D	6-3	Andrew	Galan	Colony	Andrew	Lanik	Hamilton Anza
+boys	215	73	Champ. Round 1	0	F	3-0	Brandon	Fajardo	Monrovia	Tony	Zhang	Great Oak
+boys	285	74	Champ. Round 1	0	F	7-1	Viliami	Fatanitavake	Highland (Palmdale)	Bradley	Ridgway	Littlerock
+boys	285	75	Champ. Round 1	0	D	1-0	Zaiden	Smith	Don Antonio Lugo	Caleb	Oliver	Los Osos
+boys	285	76	Champ. Round 1	0	F	3-0	Quinn	Ayson	Rancho Cucamonga	Bryce	Whitfield	Colony
+boys	285	77	Champ. Round 1	0	F	10-1	Jacob	Leonard	Etiwanda	Isaiah	Burgos	Yucaipa
+boys	106	78	Quarterfinal	0	F	11-5	Aiden	Gillam	Hamilton Anza	Andrew	Rocha	Yucaipa
+boys	106	79	Quarterfinal	0	D	23-19	Richard	Verdejo	Etiwanda	Donovan	O`neill	Great Oak
+boys	106	80	Cons. Round 1	1	F	0-0	Alexander	Jackson	Vista Murrieta	Andrew	Martinez	Rancho Cucamonga
+boys	106	81	Quarterfinal	0	F	6-16	Mattix	Johnson	Los Osos	David	Barcenes	Colony
+boys	106	82	Quarterfinal	0	F	13-11	Benny	Martinez	Rancho Cucamonga	Isaiah	Rubio	Cajon
+boys	106	83	Cons. Round 1	1	F	9-1	Aron	Cabral	Monrovia	Mason	Ancheta	Beaumont
+boys	113	84	Quarterfinal	0	T	20-5	Daniel	Zamora	Grand Terrace	Alejandro	Fernandez	Colton
+boys	113	85	Quarterfinal	0	T	15-0	Matthew	Malagon	Los Osos	Ryan	Moore	Beaumont
+boys	113	86	Quarterfinal	0	F	11-0	Damian	Montes	Yucaipa	Jordan	Lawson	Vista Murrieta
+boys	113	87	Quarterfinal	0	D	9-3	Ronnie	Theander	Etiwanda	Thomas	King	Los Osos
+boys	120	88	Champ. Round 2	0	F	18-5	Samuel	Olivier	Notre Dame (Riverside)	Kian	Vahdat	Great Oak
+boys	120	89	Champ. Round 2	0	F	3-0	Abel	Rivera	Cajon	Oscar	Garcia	Littlerock
+boys	120	90	Champ. Round 2	0	T	19-4	Joshua	Medina	Los Osos	Jonathan	Salazar	Etiwanda
+boys	120	91	Champ. Round 2	0	F	3-0	Deco	Puente	Rancho Cucamonga	Adam	Wellman	Hamilton Anza
+boys	120	92	Champ. Round 2	0	F	3-0	David	Trujillo	Highland (Palmdale)	Sebastian	Lanik-Campos	Hamilton Anza
+boys	120	93	Champ. Round 2	0	F	3-3	Jacob	Lopez	Don Antonio Lugo	Lodi	Adams	Yucaipa
+boys	120	94	Champ. Round 2	0	F	13-4	Isaiah	Orozco	Monrovia	Diego	Casas	Bishop Amat
+boys	120	95	Champ. Round 2	0	F	16-3	Jude	Jemison	Rancho Cucamonga	Roman	Nunez	Notre Dame (Riverside)
+boys	126	96	Quarterfinal	0	F	18-2	Rudy	Galima	Vista Murrieta	Jason	Dallas	Beaumont
+boys	126	97	Cons. Round 1	1	F	3-0	Ulerio	Hernandez	Littlerock	Aidan	Lopez	Monrovia
+boys	126	98	Quarterfinal	0	F	14-3	Dexter	Wooldridge	Beaumont	Christopher	Casarez	Colton
+boys	126	99	Cons. Round 1	1	D	6-0	Lucas	Dimopoulos	Don Antonio Lugo	Kash	Zakowicz	Etiwanda
+boys	126	100	Quarterfinal	0	F	5-0	Cash	Draper	Great Oak	Anthony	Pagdilao	Beaumont
+boys	126	101	Cons. Round 1	1	T	16-0	Joseph	Gonzalez	Highland (Palmdale)	Acen	Dulaney	Hamilton Anza
+boys	126	102	Quarterfinal	0	F	3-0	Paul	Varela	Etiwanda	Angel	Sanchez	Colton
+boys	132	103	Champ. Round 2	0	T	16-1	Nathaniel	Garcia	Etiwanda	Ian	Juarez	Bishop Amat
+boys	132	104	Champ. Round 2	0	T	16-0	Kaiden	Navarro	Cajon	Kevin	Moctezuma	Colton
+boys	132	105	Champ. Round 2	0	F	5-3	Ed	Garcia	Etiwanda	Damien	Landeros	Beaumont
+boys	132	106	Cons. Round 1	1	F	3-0	Logan	Rocha	Don Antonio Lugo	Romeo	Garcia	Colony
+boys	132	107	Champ. Round 2	0	D	7-4	Daniel	Naranjo	Yucaipa	Bradley	Martin	Highland (Palmdale)
+boys	132	108	Champ. Round 2	0	F	11-0	Ezra	Gonzalez	Etiwanda	Nijay	Hendrix	Cajon
+boys	132	109	Cons. Round 1	1	F	15-1	Bryan	Crespo	Littlerock	Christian	Mendoza	Rancho Cucamonga
+boys	132	110	Champ. Round 2	0	F	16-4	Nathan	Uhde	Great Oak	Cesar	Aburto Iii	Don Antonio Lugo
+boys	132	111	Champ. Round 2	0	M	14-3	Matix	Ramos	Vista Murrieta	Raein	Quintos	Ontario High School
+boys	132	112	Champ. Round 2	0	F	11-0	Zack	Wilson	Yucaipa	Grant	Mattson	Beaumont
+boys	138	113	Champ. Round 2	0	D	7-1	Trevor	Nicholson	Great Oak	Riley	Yarnall	Yucaipa B
+boys	138	114	Champ. Round 2	0	F	12-7	Jacob	Panchame	Highland (Palmdale)	Kaden	Dirige	Rancho Cucamonga
+boys	138	115	Champ. Round 2	0	T	17-1	Owen	Abenes	Los Osos	Anthony	Garcia	Bishop Amat
+boys	138	116	Champ. Round 2	0	F	15-3	Brian	Gutierrez	Etiwanda	Jonas	Mares	Bishop Amat
+boys	138	117	Champ. Round 2	0	F	3-0	Edrick	Hinckley	Yucaipa	Zion	Lasique	Notre Dame (Riverside)
+boys	138	118	Champ. Round 2	0	T	16-0	Adrian	Muro	Rancho Cucamonga	Charlie	Garcia	Don Antonio Lugo
+boys	138	119	Champ. Round 2	0	T	16-1	Alfonso	Hernandez	Cajon	Troy	Calderon	Grand Terrace
+boys	138	120	Champ. Round 2	0	T	16-0	Jesus	Melendrez	Los Osos	Edward	Lopez	Bishop Amat
+boys	144	121	Champ. Round 2	0	F	3-0	Alan	Mendieta	Los Osos	Hector	Sandoval	Bishop Amat
+boys	144	122	Cons. Round 1	1	F	3-0	Donivin	Lopez	Beaumont	Ronan	Pender	Grand Terrace
+boys	144	123	Champ. Round 2	0	F	6-1	Luis	Torres Abonce	Ontario High School	Levi	Tasch	Notre Dame (Riverside)
+boys	144	124	Champ. Round 2	0	F	11-0	Aiden	Rubio	Yucaipa	Isaiah	Flores	Colton
+boys	144	125	Champ. Round 2	0	F	14-0	Andre	Vu	Etiwanda	Joaquin	Martinez	Bishop Amat
+boys	144	126	Champ. Round 2	0	D	14-9	Angel	Fernandez	Littlerock	Mason	De Joya	Vista Murrieta
+boys	144	127	Champ. Round 2	0	T	17-2	Gabriel	Rodriguez	Great Oak	Osvaldo	Pino	Colton
+boys	144	128	Cons. Round 1	1	F	3-1	Loecadio	Romero	Monrovia	Alfonso	Beltran	Beaumont
+boys	144	129	Champ. Round 2	0	F	5-0	Ethan	Wilson	Colony	Matthew	Perez	Bishop Amat
+boys	144	130	Champ. Round 2	0	F	10-1	Buck	Stewart	Highland (Palmdale)	Cody	Lee	Los Osos
+boys	150	131	Quarterfinal	0	F	3-0	Keegan	Daugherty	Yucaipa	Andrew	Campana	Cajon
+boys	150	132	Cons. Round 1	1	D	9-6	Elias	Calderon	Grand Terrace	Shawn	Saucedo	Etiwanda
+boys	150	133	Quarterfinal	0	T	16-0	Jimmy	Rojas	Colony	Luca	Hecht	Los Osos
+boys	150	134	Quarterfinal	0	F	11-1	Hunter	Hernandez	Beaumont	Rowan	Hook	Vista Murrieta
+boys	150	135	Quarterfinal	0	F	8-2	Josiah	Santana	Cajon	Jacob	Olmedo	Highland (Palmdale)
+boys	150	136	Cons. Round 1	1	F	3-0	Matthew	Valenzuela	Colton	Aidan	Gomez	Monrovia
+boys	157	137	Quarterfinal	0	T	17-0	Dominic	Hidalgo	Etiwanda	Aiden	Duron	Colton
+boys	157	138	Cons. Round 1	1	D	8-6	Patrick	Patolot	Bishop Amat	Angel	Riquelme	Beaumont
+boys	157	139	Quarterfinal	0	F	10-1	Christopher	Green	Los Osos	Zayden	Zentner	Vista Murrieta
+boys	157	140	Cons. Round 1	1	F	23-11	Matthias	Guzman	Colony	Nathan	De La O	Etiwanda
+boys	157	141	Quarterfinal	0	F	12-0	Daniel	Malloy	Great Oak	Noah	Calderon	Grand Terrace
+boys	157	142	Cons. Round 1	1	F	3-3	Paul	Prieto	Colton	Ayden	Pedersen	Hamilton Anza
+boys	157	143	Quarterfinal	0	D	15-12	Jarrett	Bradford	Yucaipa	Damirjon	Kamariddinov	Highland (Palmdale)
+boys	157	144	Cons. Round 1	1	F	0-0	Aiden	Greene	Beaumont	Vincent	Ruiz	Don Antonio Lugo
+boys	165	145	Champ. Round 2	0	F	6-0	Adrian	Harris	Highland (Palmdale)	Ethan	Vargas	Grand Terrace
+boys	165	146	Champ. Round 2	0	D	11-5	Christopher	Garcia	Cajon	Johnathan	Rodriguez	Beaumont
+boys	165	147	Champ. Round 2	0	F	3-0	Cesar	Montes	Colony	Vincent	Sandoval	Ontario High School
+boys	165	148	Champ. Round 2	0	F	3-0	Dominick	Gates	Rancho Cucamonga	Diego	Marquez	Hamilton Anza
+boys	165	149	Champ. Round 2	0	M	14-1	Aiden	Vasquez	Yucaipa	Jahel	Santiago	Cajon
+boys	165	150	Champ. Round 2	0	F	6-4	Cody	Jiang	Rancho Cucamonga	Jayson	House	Hamilton Anza
+boys	165	151	Champ. Round 2	0	F	13-15	Joaquin	De La Torre	Highland (Palmdale)	Tanner	Schemel	Beaumont
+boys	165	152	Champ. Round 2	0	M	20-10	Adrian	B	San Jacinto Valley Academy	Nate	Rebolloso	Etiwanda
+boys	175	153	Quarterfinal	0	F	3-0	Lucques	Sorenson	Yucaipa	Albert	Esparza	Cajon
+boys	175	154	Cons. Round 1	1	F	5-4	Noah	Amaya	Colton	Joshua	Medina	Don Antonio Lugo
+boys	175	155	Quarterfinal	0	F	3-0	Colton	Davis	Rancho Cucamonga	Logan	Rodriguez	Los Osos
+boys	175	156	Quarterfinal	0	F	6-1	Jocsan	Cruz	Colony	Luke	Garot	Beaumont
+boys	175	157	Quarterfinal	0	T	19-1	Cody	Zavala	Grand Terrace	King	Jones	Rancho Cucamonga
+boys	175	158	Cons. Round 1	1	M	17-5	Jaden	Razon	Bishop Amat	Noah	Bagherdai	Los Osos
+boys	190	159	Quarterfinal	0	F	3-0	David	Gonzalez	Highland (Palmdale)	Lucas	Hernandez	Colony
+boys	190	160	Quarterfinal	0	D	9-2	Wyatt	Van Fossen	Etiwanda	Anthony	Desantis-Maldonado	Yucaipa
+boys	190	161	Cons. Round 1	1	F	4-1	Briggs	Gilliam	Vista Murrieta	Gabriel	Casillas	Beaumont
+boys	190	162	Quarterfinal	0	F	3-0	Jullen	Garcia-Apodaca	Los Osos	Isacc	Mungia	Beaumont
+boys	190	163	Cons. Round 1	1	F	3-0	Elias	Menjivar	Rancho Cucamonga	Aiden	Lopez	Bishop Amat
+boys	190	164	Quarterfinal	0	F	8-2	Andrew	Galan	Colony	Eddie	Flores	Littlerock
+boys	190	165	Cons. Round 1	1	F	10-1	Andrew	Lanik	Hamilton Anza	Logan	Perez	Monrovia
+boys	215	166	Champ. Round 2	0	F	4-3	Brandon	Fajardo	Monrovia	Jaxon	Auzenne	Los Osos
+boys	215	167	Champ. Round 2	0	D	11-5	Zadok	Juarez	Beaumont	Matthew	Quintanilla	Bishop Amat
+boys	215	168	Champ. Round 2	0	F	11-2	Silas	Moxley	Hamilton Anza	Austin	Robles	Highland (Palmdale)
+boys	215	169	Champ. Round 2	0	F	3-0	Israel	Perez	Colton	Rafael	Solorio	Grand Terrace
+boys	215	170	Champ. Round 2	0	T	21-6	Jacob	Brieske	Etiwanda	Luke	Neri	Great Oak
+boys	215	171	Champ. Round 2	0	F	3-0	Matheu	Spivey	Cajon	Isaiah	Rice	Beaumont
+boys	215	172	Champ. Round 2	0	F	3-0	Davis	Donnelly	Yucaipa	Jayden	Villanueva	Rancho Cucamonga
+boys	215	173	Champ. Round 2	0	F	3-0	Ethan	Yao	Colony	Eric	Palavecino	Don Antonio Lugo
+boys	285	174	Quarterfinal	0	F	3-0	Viliami	Fatanitavake	Highland (Palmdale)	Pedro	Caro	Grand Terrace
+boys	285	175	Quarterfinal	0	F	2-0	Zaiden	Smith	Don Antonio Lugo	Eddie	Martinez	Colton
+boys	285	176	Quarterfinal	0	F	5-6	Mark	Batrez	Don Antonio Lugo	Quinn	Ayson	Rancho Cucamonga
+boys	285	177	Quarterfinal	0	F	3-0	Jacob	Leonard	Etiwanda	Bryson	Colvin	Bishop Amat
+boys	106	178	Cons. Round 2	1	F	3-4	Isaiah	Rubio	Cajon	Shane	Barker	Los Osos
+boys	106	179	Cons. Round 2	1	F	7-8	David	Barcenes	Colony	Alexander	Jackson	Vista Murrieta
+boys	106	180	Cons. Round 2	1	T	17-1	Donovan	O`neill	Great Oak	Zachary	Varela	Etiwanda
+boys	106	181	Cons. Round 2	1	T	17-1	Andrew	Rocha	Yucaipa	Aron	Cabral	Monrovia
+boys	113	182	Cons. Round 2	1	F	11-12	Daniel	Barcenes	Colony	Thomas	King	Los Osos
+boys	113	183	Cons. Round 2	1	F	3-5	Ryan	Moore	Beaumont	Owen	Greene	Beaumont
+boys	120	184	Quarterfinal	0	F	2-5	Samuel	Olivier	Notre Dame (Riverside)	Abel	Rivera	Cajon
+boys	120	185	Cons. Round 2	1	F	3-0	Daniel	Retamal	Grand Terrace	Roman	Nunez	Notre Dame (Riverside)
+boys	120	186	Quarterfinal	0	F	6-6	Deco	Puente	Rancho Cucamonga	Joshua	Medina	Los Osos
+boys	120	187	Quarterfinal	0	F	3-0	David	Trujillo	Highland (Palmdale)	Jacob	Lopez	Don Antonio Lugo
+boys	120	188	Cons. Round 2	1	F	3-0	Jacob	Greene	Beaumont	Adam	Wellman	Hamilton Anza
+boys	120	189	Quarterfinal	0	F	3-0	Jude	Jemison	Rancho Cucamonga	Isaiah	Orozco	Monrovia
+boys	120	190	Cons. Round 2	1	F	9-0	Kian	Vahdat	Great Oak	Christian	Clemente	Los Osos
+boys	126	191	Cons. Round 2	1	F	8-0	Angel	Sanchez	Colton	Ulerio	Hernandez	Littlerock
+boys	126	192	Cons. Round 2	1	M	11-0	Anthony	Pagdilao	Beaumont	Lucas	Dimopoulos	Don Antonio Lugo
+boys	126	193	Cons. Round 2	1	F	3-0	Joseph	Gonzalez	Highland (Palmdale)	Christopher	Casarez	Colton
+boys	126	194	Cons. Round 2	1	F	4-0	Jason	Dallas	Beaumont	Matthew	Cervantes	Grand Terrace
+boys	132	195	Quarterfinal	0	INJ	4-3	Kaiden	Navarro	Cajon	Nathaniel	Garcia	Etiwanda
+boys	132	196	Cons. Round 2	1	F	3-0	Grant	Mattson	Beaumont	Aaron	Nunez	Monrovia
+boys	132	197	Cons. Round 2	1	F	8-3	Jack	Komins	Los Osos	Raein	Quintos	Ontario High School
+boys	132	198	Quarterfinal	0	D	4-0	Ed	Garcia	Etiwanda	Daniel	Naranjo	Yucaipa
+boys	132	199	Cons. Round 2	1	F	15-5	Cesar	Aburto Iii	Don Antonio Lugo	Logan	Rocha	Don Antonio Lugo
+boys	132	200	Cons. Round 2	1	F	6-0	Nijay	Hendrix	Cajon	Brayden	Hazen	Grand Terrace
+boys	132	201	Quarterfinal	0	M	15-2	Nathan	Uhde	Great Oak	Ezra	Gonzalez	Etiwanda
+boys	132	202	Cons. Round 2	1	F	3-0	Bradley	Martin	Highland (Palmdale)	Bryan	Crespo	Littlerock
+boys	132	203	Cons. Round 2	1	F	5-0	Damien	Landeros	Beaumont	Ethan	Carlin	Hamilton Anza
+boys	132	204	Quarterfinal	0	F	3-0	Zack	Wilson	Yucaipa	Matix	Ramos	Vista Murrieta
+boys	132	205	Cons. Round 2	1	D	9-3	Ulysses	Benitez	Colton	Kevin	Moctezuma	Colton
+boys	132	206	Cons. Round 2	1	M	10-1	Johnathan	Garcia	Bishop Amat	Ian	Juarez	Bishop Amat
+boys	138	207	Quarterfinal	0	M	11-0	Trevor	Nicholson	Great Oak	Jacob	Panchame	Highland (Palmdale)
+boys	138	208	Cons. Round 2	1	F	5-5	Troy	Calderon	Grand Terrace	Tiler	Freeland	Hamilton Anza
+boys	138	209	Quarterfinal	0	F	9-1	Owen	Abenes	Los Osos	Brian	Gutierrez	Etiwanda
+boys	138	210	Cons. Round 2	1	M	11-3	Charlie	Garcia	Don Antonio Lugo	Angel	Andrade	Ontario High School
+boys	138	211	Cons. Round 2	1	M	18-6	Xavier	Rodriguez	Rancho Cucamonga	Zion	Lasique	Notre Dame (Riverside)
+boys	138	212	Quarterfinal	0	F	9-1	Edrick	Hinckley	Yucaipa	Adrian	Muro	Rancho Cucamonga
+boys	138	213	Cons. Round 2	1	F	10-0	Uziel	Murillo	Colton	Jonas	Mares	Bishop Amat
+boys	138	214	Quarterfinal	0	F	8-0	Alfonso	Hernandez	Cajon	Jesus	Melendrez	Los Osos
+boys	138	215	Cons. Round 2	1	F	3-0	Angel	Mendoza	Littlerock	Kaden	Dirige	Rancho Cucamonga
+boys	138	216	Cons. Round 2	1	T	15-0	Riley	Yarnall	Yucaipa B	Travis	Hohman	Beaumont
+boys	144	217	Quarterfinal	0	F	10-1	Alan	Mendieta	Los Osos	Luis	Torres Abonce	Ontario High School
+boys	144	218	Cons. Round 2	1	F	5-4	Donivin	Lopez	Beaumont	Cody	Lee	Los Osos
+boys	144	219	Quarterfinal	0	F	3-0	Andre	Vu	Etiwanda	Aiden	Rubio	Yucaipa
+boys	144	220	Cons. Round 2	1	MF	0-0	Yi	Zhong	Rancho Cucamonga	Osvaldo	Pino	Colton
+boys	144	221	Cons. Round 2	1	F	3-0	Mason	De Joya	Vista Murrieta	Marcel	Aguirre	Monrovia
+boys	144	222	Quarterfinal	0	D	10-8	Gabriel	Rodriguez	Great Oak	Angel	Fernandez	Littlerock
+boys	144	223	Cons. Round 2	1	F	17-25	Isaiah	Flores	Colton	Loecadio	Romero	Monrovia
+boys	144	224	Quarterfinal	0	D	16-13	Ethan	Wilson	Colony	Buck	Stewart	Highland (Palmdale)
+boys	144	225	Cons. Round 2	1	F	6-0	River	Fernandes	Hamilton Anza	Levi	Tasch	Notre Dame (Riverside)
+boys	144	226	Cons. Round 2	1	F	3-1	Hector	Sandoval	Bishop Amat	Allen	Lopez	Don Antonio Lugo
+boys	150	227	Cons. Round 2	1	F	7-0	Jacob	Olmedo	Highland (Palmdale)	Elias	Calderon	Grand Terrace
+boys	150	228	Cons. Round 2	1	F	3-0	Rowan	Hook	Vista Murrieta	Julian	Guevara	Beaumont
+boys	150	229	Cons. Round 2	1	MF	0-0	Matthew	Valenzuela	Colton	Andrew	Campana	Cajon
+boys	157	230	Cons. Round 2	1	M	9-0	Damirjon	Kamariddinov	Highland (Palmdale)	Patrick	Patolot	Bishop Amat
+boys	157	231	Cons. Round 2	1	T	22-4	Matthias	Guzman	Colony	Noah	Calderon	Grand Terrace
+boys	157	232	Cons. Round 2	1	F	7-0	Zayden	Zentner	Vista Murrieta	Paul	Prieto	Colton
+boys	157	233	Cons. Round 2	1	F	7-6	Aiden	Duron	Colton	Aiden	Greene	Beaumont
+boys	165	234	Quarterfinal	0	F	3-0	Adrian	Harris	Highland (Palmdale)	Christopher	Garcia	Cajon
+boys	165	235	Cons. Round 2	1	F	7-4	Tanner	Schemel	Beaumont	Pj	Loera	Etiwanda
+boys	165	236	Quarterfinal	0	T	20-4	Dominick	Gates	Rancho Cucamonga	Cesar	Montes	Colony
+boys	165	237	Cons. Round 2	1	F	6-1	Ruben	Ramos	Monrovia	Jayson	House	Hamilton Anza
+boys	165	238	Quarterfinal	0	F	3-0	Aiden	Vasquez	Yucaipa	Cody	Jiang	Rancho Cucamonga
+boys	165	239	Cons. Round 2	1	F	14-4	Vincent	Sandoval	Ontario High School	Alan	Ahumada	Ontario High School
+boys	165	240	Quarterfinal	0	F	15-4	Adrian	B	San Jacinto Valley Academy	Joaquin	De La Torre	Highland (Palmdale)
+boys	165	241	Cons. Round 2	1	F	3-1	Brian	Garcia	Notre Dame (Riverside)	Ethan	Vargas	Grand Terrace
+boys	175	242	Cons. Round 2	1	F	0-0	Noah	Amaya	Colton	King	Jones	Rancho Cucamonga
+boys	175	243	Cons. Round 2	1	D	9-3	Anthony	Rodriguez	Highland (Palmdale)	Luke	Garot	Beaumont
+boys	175	244	Cons. Round 2	1	F	5-3	Eliseo	Lopez	Littlerock	Logan	Rodriguez	Los Osos
+boys	175	245	Cons. Round 2	1	F	16-2	Albert	Esparza	Cajon	Jaden	Razon	Bishop Amat
+boys	190	246	Cons. Round 2	1	F	7-6	Michael	Perez	Colton	Eddie	Flores	Littlerock
+boys	190	247	Cons. Round 2	1	F	16-4	Isacc	Mungia	Beaumont	Briggs	Gilliam	Vista Murrieta
+boys	190	248	Cons. Round 2	1	F	3-0	Anthony	Desantis-Maldonado	Yucaipa	Elias	Menjivar	Rancho Cucamonga
+boys	190	249	Cons. Round 2	1	F	12-0	Andrew	Lanik	Hamilton Anza	Lucas	Hernandez	Colony
+boys	215	250	Quarterfinal	0	F	6-16	Zadok	Juarez	Beaumont	Brandon	Fajardo	Monrovia
+boys	215	251	Cons. Round 2	1	F	6-0	Eric	Palavecino	Don Antonio Lugo	Tony	Zhang	Great Oak
+boys	215	252	Quarterfinal	0	F	7-4	Silas	Moxley	Hamilton Anza	Israel	Perez	Colton
+boys	215	253	Quarterfinal	0	F	5-3	Jacob	Brieske	Etiwanda	Matheu	Spivey	Cajon
+boys	215	254	Quarterfinal	0	F	8-10	Ethan	Yao	Colony	Davis	Donnelly	Yucaipa
+boys	285	255	Cons. Round 2	1	F	3-0	Bradley	Ridgway	Littlerock	Bryson	Colvin	Bishop Amat
+boys	285	256	Cons. Round 2	1	D	1-0	Quinn	Ayson	Rancho Cucamonga	Caleb	Oliver	Los Osos
+boys	285	257	Cons. Round 2	1	F	3-0	Eddie	Martinez	Colton	Bryce	Whitfield	Colony
+boys	285	258	Cons. Round 2	1	F	3-0	Isaiah	Burgos	Yucaipa	Pedro	Caro	Grand Terrace
+boys	106	259	Semifinal	0	T	16-0	Richard	Verdejo	Etiwanda	Aiden	Gillam	Hamilton Anza
+boys	106	260	Semifinal	0	F	4-6	Benny	Martinez	Rancho Cucamonga	Mattix	Johnson	Los Osos
+boys	106	261	Cons. Round 3	1	F	8-12	Isaiah	Rubio	Cajon	David	Barcenes	Colony
+boys	106	262	Cons. Round 3	1	D	10-4	Donovan	O`neill	Great Oak	Andrew	Rocha	Yucaipa
+boys	113	263	Semifinal	0	T	17-1	Daniel	Zamora	Grand Terrace	Matthew	Malagon	Los Osos
+boys	113	264	Semifinal	0	T	17-1	Damian	Montes	Yucaipa	Ronnie	Theander	Etiwanda
+boys	113	265	Cons. Round 3	1	F	3-0	Jordan	Lawson	Vista Murrieta	Daniel	Barcenes	Colony
+boys	113	266	Cons. Round 3	1	T	19-3	Alejandro	Fernandez	Colton	Ryan	Moore	Beaumont
+boys	120	267	Semifinal	0	F	3-0	Samuel	Olivier	Notre Dame (Riverside)	Deco	Puente	Rancho Cucamonga
+boys	120	268	Semifinal	0	F	13-12	Jude	Jemison	Rancho Cucamonga	David	Trujillo	Highland (Palmdale)
+boys	120	269	Cons. Round 3	1	F	0-3	Joshua	Medina	Los Osos	Abel	Rivera	Cajon
+boys	120	270	Cons. Round 3	1	T	17-2	Isaiah	Orozco	Monrovia	Jacob	Lopez	Don Antonio Lugo
+boys	120	271	Cons. Round 3	1	F	6-0	Daniel	Retamal	Grand Terrace	Diego	Casas	Bishop Amat
+boys	120	272	Cons. Round 3	1	F	13-0	Lodi	Adams	Yucaipa	Sebastian	Lanik-Campos	Hamilton Anza
+boys	120	273	Cons. Round 3	1	F	7-1	Jacob	Greene	Beaumont	Jonathan	Salazar	Etiwanda
+boys	120	274	Cons. Round 3	1	F	6-0	Kian	Vahdat	Great Oak	Oscar	Garcia	Littlerock
+boys	126	275	Semifinal	0	F	3-0	Rudy	Galima	Vista Murrieta	Dexter	Wooldridge	Beaumont
+boys	126	276	Semifinal	0	F	7-0	Paul	Varela	Etiwanda	Cash	Draper	Great Oak
+boys	126	277	Cons. Round 3	1	F	7-7	Angel	Sanchez	Colton	Anthony	Pagdilao	Beaumont
+boys	126	278	Cons. Round 3	1	F	7-0	Joseph	Gonzalez	Highland (Palmdale)	Jason	Dallas	Beaumont
+boys	132	279	Semifinal	0	T	16-1	Kaiden	Navarro	Cajon	Ed	Garcia	Etiwanda
+boys	132	280	Semifinal	0	F	3-1	Zack	Wilson	Yucaipa	Nathan	Uhde	Great Oak
+boys	132	281	Cons. Round 3	1	FF	0-0	Daniel	Naranjo	Yucaipa	Nathaniel	Garcia	Etiwanda
+boys	132	282	Cons. Round 3	1	F	10-1	Ezra	Gonzalez	Etiwanda	Matix	Ramos	Vista Murrieta
+boys	132	283	Cons. Round 3	1	T	16-0	Grant	Mattson	Beaumont	Jack	Komins	Los Osos
+boys	132	284	Cons. Round 3	1	F	3-3	Cesar	Aburto Iii	Don Antonio Lugo	Nijay	Hendrix	Cajon
+boys	132	285	Cons. Round 3	1	F	3-0	Bradley	Martin	Highland (Palmdale)	Damien	Landeros	Beaumont
+boys	132	286	Cons. Round 3	1	T	15-0	Ulysses	Benitez	Colton	Johnathan	Garcia	Bishop Amat
+boys	138	287	Semifinal	0	F	14-0	Trevor	Nicholson	Great Oak	Owen	Abenes	Los Osos
+boys	138	288	Semifinal	0	M	13-4	Alfonso	Hernandez	Cajon	Edrick	Hinckley	Yucaipa
+boys	138	289	Cons. Round 3	1	M	13-3	Brian	Gutierrez	Etiwanda	Jacob	Panchame	Highland (Palmdale)
+boys	138	290	Cons. Round 3	1	F	18-7	Jesus	Melendrez	Los Osos	Adrian	Muro	Rancho Cucamonga
+boys	138	291	Cons. Round 3	1	F	4-3	Edward	Lopez	Bishop Amat	Troy	Calderon	Grand Terrace
+boys	138	292	Cons. Round 3	1	F	3-0	Xavier	Rodriguez	Rancho Cucamonga	Charlie	Garcia	Don Antonio Lugo
+boys	138	293	Cons. Round 3	1	F	6-5	Anthony	Garcia	Bishop Amat	Uziel	Murillo	Colton
+boys	138	294	Cons. Round 3	1	F	4-0	Angel	Mendoza	Littlerock	Riley	Yarnall	Yucaipa B
+boys	144	295	Semifinal	0	T	17-1	Alan	Mendieta	Los Osos	Andre	Vu	Etiwanda
+boys	144	296	Semifinal	0	F	10-6	Ethan	Wilson	Colony	Gabriel	Rodriguez	Great Oak
+boys	144	297	Cons. Round 3	1	F	11-3	Aiden	Rubio	Yucaipa	Luis	Torres Abonce	Ontario High School
+boys	144	298	Cons. Round 3	1	F	11-3	Angel	Fernandez	Littlerock	Buck	Stewart	Highland (Palmdale)
+boys	144	299	Cons. Round 3	1	MF	0-0	Matthew	Perez	Bishop Amat	Donivin	Lopez	Beaumont
+boys	144	300	Cons. Round 3	1	F	3-0	Mason	De Joya	Vista Murrieta	Yi	Zhong	Rancho Cucamonga
+boys	144	301	Cons. Round 3	1	F	6-0	Joaquin	Martinez	Bishop Amat	Isaiah	Flores	Colton
+boys	144	302	Cons. Round 3	1	F	8-0	Hector	Sandoval	Bishop Amat	River	Fernandes	Hamilton Anza
+boys	150	303	Semifinal	0	F	3-0	Keegan	Daugherty	Yucaipa	Jimmy	Rojas	Colony
+boys	150	304	Semifinal	0	F	3-0	Josiah	Santana	Cajon	Hunter	Hernandez	Beaumont
+boys	150	305	Cons. Round 3	1	D	5-2	Jacob	Olmedo	Highland (Palmdale)	Rowan	Hook	Vista Murrieta
+boys	150	306	Cons. Round 3	1	F	3-0	Matthew	Valenzuela	Colton	Luca	Hecht	Los Osos
+boys	157	307	Semifinal	0	M	14-2	Dominic	Hidalgo	Etiwanda	Christopher	Green	Los Osos
+boys	157	308	Semifinal	0	D	7-5	Jarrett	Bradford	Yucaipa	Daniel	Malloy	Great Oak
+boys	157	309	Cons. Round 3	1	F	13-7	Matthias	Guzman	Colony	Damirjon	Kamariddinov	Highland (Palmdale)
+boys	157	310	Cons. Round 3	1	D	18-15	Aiden	Duron	Colton	Zayden	Zentner	Vista Murrieta
+boys	165	311	Semifinal	0	F	3-0	Adrian	Harris	Highland (Palmdale)	Dominick	Gates	Rancho Cucamonga
+boys	165	312	Semifinal	0	F	10-1	Aiden	Vasquez	Yucaipa	Adrian	B	San Jacinto Valley Academy
+boys	165	313	Cons. Round 3	1	F	11-5	Cesar	Montes	Colony	Christopher	Garcia	Cajon
+boys	165	314	Cons. Round 3	1	F	10-1	Joaquin	De La Torre	Highland (Palmdale)	Cody	Jiang	Rancho Cucamonga
+boys	165	315	Cons. Round 3	1	F	10-5	Nate	Rebolloso	Etiwanda	Tanner	Schemel	Beaumont
+boys	165	316	Cons. Round 3	1	F	6-0	Jahel	Santiago	Cajon	Ruben	Ramos	Monrovia
+boys	165	317	Cons. Round 3	1	F	3-0	Diego	Marquez	Hamilton Anza	Vincent	Sandoval	Ontario High School
+boys	165	318	Cons. Round 3	1	F	13-2	Johnathan	Rodriguez	Beaumont	Brian	Garcia	Notre Dame (Riverside)
+boys	175	319	Semifinal	0	MF	0-0	Colton	Davis	Rancho Cucamonga	Lucques	Sorenson	Yucaipa
+boys	175	320	Semifinal	0	F	3-0	Cody	Zavala	Grand Terrace	Jocsan	Cruz	Colony
+boys	175	321	Cons. Round 3	1	D	14-7	Noah	Amaya	Colton	Anthony	Rodriguez	Highland (Palmdale)
+boys	175	322	Cons. Round 3	1	F	6-0	Albert	Esparza	Cajon	Eliseo	Lopez	Littlerock
+boys	190	323	Semifinal	0	F	3-0	David	Gonzalez	Highland (Palmdale)	Wyatt	Van Fossen	Etiwanda
+boys	190	324	Semifinal	0	M	14-3	Jullen	Garcia-Apodaca	Los Osos	Andrew	Galan	Colony
+boys	190	325	Cons. Round 3	1	F	0-0	Michael	Perez	Colton	Isacc	Mungia	Beaumont
+boys	190	326	Cons. Round 3	1	INJ	5-0	Anthony	Desantis-Maldonado	Yucaipa	Andrew	Lanik	Hamilton Anza
+boys	215	327	Semifinal	0	F	3-0	Silas	Moxley	Hamilton Anza	Zadok	Juarez	Beaumont
+boys	215	328	Semifinal	0	F	7-7	Ethan	Yao	Colony	Jacob	Brieske	Etiwanda
+boys	215	329	Cons. Round 3	1	F	3-3	Brandon	Fajardo	Monrovia	Israel	Perez	Colton
+boys	215	330	Cons. Round 3	1	INJ	0-0	Matheu	Spivey	Cajon	Davis	Donnelly	Yucaipa
+boys	215	331	Cons. Round 3	1	F	3-0	Eric	Palavecino	Don Antonio Lugo	Jayden	Villanueva	Rancho Cucamonga
+boys	215	332	Cons. Round 3	1	F	6-8	Luke	Neri	Great Oak	Isaiah	Rice	Beaumont
+boys	215	333	Cons. Round 3	1	F	3-0	Austin	Robles	Highland (Palmdale)	Rafael	Solorio	Grand Terrace
+boys	215	334	Cons. Round 3	1	D	6-3	Jaxon	Auzenne	Los Osos	Matthew	Quintanilla	Bishop Amat
+boys	285	335	Semifinal	0	F	3-0	Viliami	Fatanitavake	Highland (Palmdale)	Zaiden	Smith	Don Antonio Lugo
+boys	285	336	Semifinal	0	F	3-0	Jacob	Leonard	Etiwanda	Mark	Batrez	Don Antonio Lugo
+boys	285	337	Cons. Round 3	1	F	2-9	Quinn	Ayson	Rancho Cucamonga	Bradley	Ridgway	Littlerock
+boys	285	338	Cons. Round 3	1	F	3-0	Isaiah	Burgos	Yucaipa	Eddie	Martinez	Colton
+boys	106	339	Cons. Semi	1	MF	0-0	Aiden	Gillam	Hamilton Anza	Isaiah	Rubio	Cajon
+boys	106	340	Cons. Semi	1	T	17-1	Donovan	O`neill	Great Oak	Mattix	Johnson	Los Osos
+boys	113	341	Cons. Semi	1	D	11-6	Jordan	Lawson	Vista Murrieta	Matthew	Malagon	Los Osos
+boys	113	342	Cons. Semi	1	T	22-6	Ronnie	Theander	Etiwanda	Alejandro	Fernandez	Colton
+boys	120	343	Cons. Round 4	1	M	12-3	Joshua	Medina	Los Osos	David	Trujillo	Highland (Palmdale)
+boys	120	344	Cons. Round 4	1	T	17-2	Deco	Puente	Rancho Cucamonga	Isaiah	Orozco	Monrovia
+boys	120	345	Cons. Round 4	1	D	18-17	Daniel	Retamal	Grand Terrace	Lodi	Adams	Yucaipa
+boys	120	346	Cons. Round 4	1	F	2-6	Kian	Vahdat	Great Oak	Jacob	Greene	Beaumont
+boys	126	347	Cons. Semi	1	M	15-4	Angel	Sanchez	Colton	Dexter	Wooldridge	Beaumont
+boys	126	348	Cons. Semi	1	D	6-3	Joseph	Gonzalez	Highland (Palmdale)	Cash	Draper	Great Oak
+boys	132	349	Cons. Round 4	1	M	14-2	Nathan	Uhde	Great Oak	Daniel	Naranjo	Yucaipa
+boys	132	350	Cons. Round 4	1	MF	0-0	Ed	Garcia	Etiwanda	Ezra	Gonzalez	Etiwanda
+boys	132	351	Cons. Round 4	1	F	0-3	Cesar	Aburto Iii	Don Antonio Lugo	Grant	Mattson	Beaumont
+boys	132	352	Cons. Round 4	1	M	14-5	Bradley	Martin	Highland (Palmdale)	Ulysses	Benitez	Colton
+boys	138	353	Cons. Round 4	1	F	2-0	Edrick	Hinckley	Yucaipa	Brian	Gutierrez	Etiwanda
+boys	138	354	Cons. Round 4	1	D	10-7	Jesus	Melendrez	Los Osos	Owen	Abenes	Los Osos
+boys	138	355	Cons. Round 4	1	F	5-4	Edward	Lopez	Bishop Amat	Xavier	Rodriguez	Rancho Cucamonga
+boys	138	356	Cons. Round 4	1	D	11-6	Angel	Mendoza	Littlerock	Anthony	Garcia	Bishop Amat
+boys	144	357	Cons. Round 4	1	D	6-2	Aiden	Rubio	Yucaipa	Gabriel	Rodriguez	Great Oak
+boys	144	358	Cons. Round 4	1	F	11-2	Andre	Vu	Etiwanda	Angel	Fernandez	Littlerock
+boys	144	359	Cons. Round 4	1	F	6-1	Mason	De Joya	Vista Murrieta	Matthew	Perez	Bishop Amat
+boys	144	360	Cons. Round 4	1	D	10-4	Hector	Sandoval	Bishop Amat	Joaquin	Martinez	Bishop Amat
+boys	150	361	Cons. Semi	1	MF	0-0	Jacob	Olmedo	Highland (Palmdale)	Jimmy	Rojas	Colony
+boys	150	362	Cons. Semi	1	T	16-0	Hunter	Hernandez	Beaumont	Matthew	Valenzuela	Colton
+boys	157	363	Cons. Semi	1	F	8-1	Matthias	Guzman	Colony	Christopher	Green	Los Osos
+boys	157	364	Cons. Semi	1	T	16-0	Daniel	Malloy	Great Oak	Aiden	Duron	Colton
+boys	165	365	Cons. Round 4	1	D	14-8	Cesar	Montes	Colony	Adrian	B	San Jacinto Valley Academy
+boys	165	366	Cons. Round 4	1	F	12-2	Dominick	Gates	Rancho Cucamonga	Joaquin	De La Torre	Highland (Palmdale)
+boys	165	367	Cons. Round 4	1	D	5-1	Nate	Rebolloso	Etiwanda	Jahel	Santiago	Cajon
+boys	165	368	Cons. Round 4	1	M	10-1	Diego	Marquez	Hamilton Anza	Johnathan	Rodriguez	Beaumont
+boys	175	369	Cons. Semi	1	MF	0-0	Noah	Amaya	Colton	Lucques	Sorenson	Yucaipa
+boys	175	370	Cons. Semi	1	M	17-8	Albert	Esparza	Cajon	Jocsan	Cruz	Colony
+boys	190	371	Cons. Semi	1	F	11-1	Wyatt	Van Fossen	Etiwanda	Michael	Perez	Colton
+boys	190	372	Cons. Semi	1	F	3-0	Anthony	Desantis-Maldonado	Yucaipa	Andrew	Galan	Colony
+boys	215	373	Cons. Round 4	1	F	3-0	Jacob	Brieske	Etiwanda	Brandon	Fajardo	Monrovia
+boys	215	374	Cons. Round 4	1	MF	0-0	Matheu	Spivey	Cajon	Zadok	Juarez	Beaumont
+boys	215	375	Cons. Round 4	1	F	3-0	Eric	Palavecino	Don Antonio Lugo	Luke	Neri	Great Oak
+boys	215	376	Cons. Round 4	1	M	17-8	Austin	Robles	Highland (Palmdale)	Jaxon	Auzenne	Los Osos
+boys	285	377	Cons. Semi	1	F	0-0	Quinn	Ayson	Rancho Cucamonga	Zaiden	Smith	Don Antonio Lugo
+boys	285	378	Cons. Semi	1	F	8-3	Mark	Batrez	Don Antonio Lugo	Isaiah	Burgos	Yucaipa
+boys	106	379	1st Place Match	0	T	21-3	Richard	Verdejo	Etiwanda	Benny	Martinez	Rancho Cucamonga
+boys	106	380	3rd Place Match	1	T	16-1	Donovan	O`neill	Great Oak	Aiden	Gillam	Hamilton Anza
+boys	106	381	5th Place Match	1	MF	0-0	Mattix	Johnson	Los Osos	Isaiah	Rubio	Cajon
+boys	113	382	1st Place Match	0	T	15-0	Daniel	Zamora	Grand Terrace	Damian	Montes	Yucaipa
+boys	113	383	3rd Place Match	1	F	4-4	Jordan	Lawson	Vista Murrieta	Ronnie	Theander	Etiwanda
+boys	113	384	5th Place Match	1	D	18-13	Matthew	Malagon	Los Osos	Alejandro	Fernandez	Colton
+boys	120	385	1st Place Match	0	M	10-2	Samuel	Olivier	Notre Dame (Riverside)	Jude	Jemison	Rancho Cucamonga
+boys	120	386	3rd Place Match	1	MF	0-0	Joshua	Medina	Los Osos	Deco	Puente	Rancho Cucamonga
+boys	120	387	5th Place Match	1	F	3-1	David	Trujillo	Highland (Palmdale)	Isaiah	Orozco	Monrovia
+boys	120	388	Consolation 1st	1	M	12-2	Kian	Vahdat	Great Oak	Daniel	Retamal	Grand Terrace
+boys	126	389	1st Place Match	0	F	15-1	Rudy	Galima	Vista Murrieta	Paul	Varela	Etiwanda
+boys	126	390	3rd Place Match	1	F	0-0	Joseph	Gonzalez	Highland (Palmdale)	Angel	Sanchez	Colton
+boys	126	391	5th Place Match	1	M	10-1	Cash	Draper	Great Oak	Dexter	Wooldridge	Beaumont
+boys	132	392	1st Place Match	0	D	14-7	Zack	Wilson	Yucaipa	Kaiden	Navarro	Cajon
+boys	132	393	3rd Place Match	1	D	8-3	Nathan	Uhde	Great Oak	Ed	Garcia	Etiwanda
+boys	132	394	5th Place Match	1	MF	0-0	Daniel	Naranjo	Yucaipa	Ezra	Gonzalez	Etiwanda
+boys	132	395	Consolation 1st	1	D	12-11	Bradley	Martin	Highland (Palmdale)	Cesar	Aburto Iii	Don Antonio Lugo
+boys	138	396	1st Place Match	0	D	7-3	Alfonso	Hernandez	Cajon	Trevor	Nicholson	Great Oak
+boys	138	397	3rd Place Match	1	D	7-1	Jesus	Melendrez	Los Osos	Edrick	Hinckley	Yucaipa
+boys	138	398	5th Place Match	1	F	9-1	Owen	Abenes	Los Osos	Brian	Gutierrez	Etiwanda
+boys	138	399	Consolation 1st	1	F	10-0	Angel	Mendoza	Littlerock	Edward	Lopez	Bishop Amat
+boys	144	400	1st Place Match	0	F	3-0	Alan	Mendieta	Los Osos	Ethan	Wilson	Colony
+boys	144	401	3rd Place Match	1	T	16-1	Andre	Vu	Etiwanda	Aiden	Rubio	Yucaipa
+boys	144	402	5th Place Match	1	D	13-6	Gabriel	Rodriguez	Great Oak	Angel	Fernandez	Littlerock
+boys	144	403	Consolation 1st	1	F	5-4	Hector	Sandoval	Bishop Amat	Mason	De Joya	Vista Murrieta
+boys	150	404	1st Place Match	0	F	3-1	Keegan	Daugherty	Yucaipa	Josiah	Santana	Cajon
+boys	150	405	3rd Place Match	1	F	9-4	Hunter	Hernandez	Beaumont	Jacob	Olmedo	Highland (Palmdale)
+boys	150	406	5th Place Match	1	MF	0-0	Matthew	Valenzuela	Colton	Jimmy	Rojas	Colony
+boys	157	407	1st Place Match	0	D	9-7	Jarrett	Bradford	Yucaipa	Dominic	Hidalgo	Etiwanda
+boys	157	408	3rd Place Match	1	D	8-6	Daniel	Malloy	Great Oak	Matthias	Guzman	Colony
+boys	157	409	5th Place Match	1	F	6-7	Christopher	Green	Los Osos	Aiden	Duron	Colton
+boys	165	410	1st Place Match	0	F	14-0	Adrian	Harris	Highland (Palmdale)	Aiden	Vasquez	Yucaipa
+boys	165	411	3rd Place Match	1	F	17-5	Dominick	Gates	Rancho Cucamonga	Cesar	Montes	Colony
+boys	165	412	5th Place Match	1	T	28-9	Adrian	B	San Jacinto Valley Academy	Joaquin	De La Torre	Highland (Palmdale)
+boys	165	413	Consolation 1st	1	M	15-3	Nate	Rebolloso	Etiwanda	Diego	Marquez	Hamilton Anza
+boys	175	414	1st Place Match	0	F	3-0	Cody	Zavala	Grand Terrace	Colton	Davis	Rancho Cucamonga
+boys	175	415	3rd Place Match	1	F	13-1	Albert	Esparza	Cajon	Noah	Amaya	Colton
+boys	175	416	5th Place Match	1	MF	0-0	Jocsan	Cruz	Colony	Lucques	Sorenson	Yucaipa
+boys	190	417	1st Place Match	0	F	6-1	Jullen	Garcia-Apodaca	Los Osos	David	Gonzalez	Highland (Palmdale)
+boys	190	418	3rd Place Match	1	F	3-0	Anthony	Desantis-Maldonado	Yucaipa	Wyatt	Van Fossen	Etiwanda
+boys	190	419	5th Place Match	1	F	3-0	Andrew	Galan	Colony	Michael	Perez	Colton
+boys	215	420	1st Place Match	0	F	9-6	Ethan	Yao	Colony	Silas	Moxley	Hamilton Anza
+boys	215	421	3rd Place Match	1	F	0-0	Matheu	Spivey	Cajon	Jacob	Brieske	Etiwanda
+boys	215	422	5th Place Match	1	MF	0-0	Brandon	Fajardo	Monrovia	Zadok	Juarez	Beaumont
+boys	215	423	Consolation 1st	1	INJ	3-1	Eric	Palavecino	Don Antonio Lugo	Austin	Robles	Highland (Palmdale)
+boys	285	424	1st Place Match	0	MF	0-0	Viliami	Fatanitavake	Highland (Palmdale)	Jacob	Leonard	Etiwanda
+boys	285	425	3rd Place Match	1	F	0-0	Mark	Batrez	Don Antonio Lugo	Quinn	Ayson	Rancho Cucamonga
+boys	285	426	5th Place Match	1	F	3-0	Isaiah	Burgos	Yucaipa	Zaiden	Smith	Don Antonio Lugo
