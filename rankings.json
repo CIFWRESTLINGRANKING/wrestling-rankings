@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T01:25:54.848058+00:00",
+  "generated": "2026-12-15T01:29:37.898245+00:00",
   "title": "California HS Wrestling Rankings",
   "weights": [
     {
@@ -18,6 +18,16 @@
         },
         {
           "rank": 2,
+          "name": "Tyler Sweet",
+          "team": "Clovis North",
+          "section": "CS",
+          "grade": "So",
+          "record": "25-6",
+          "rating": 1994,
+          "rd": 123
+        },
+        {
+          "rank": 3,
           "name": "Daniel Serrano",
           "team": "Clovis East",
           "section": "CS",
@@ -27,7 +37,7 @@
           "rd": 101
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "Elham Hashimi",
           "team": "Livermore",
           "section": "NC",
@@ -37,17 +47,20 @@
           "rd": 103
         },
         {
-          "rank": 4,
-          "name": "Tyler Sweet",
-          "team": "Clovis North",
-          "section": "CS",
-          "grade": "So",
-          "record": "21-6",
-          "rating": 1938,
-          "rd": 139
+          "rank": 5,
+          "name": "Casey Bittner",
+          "team": "Palma",
+          "section": "",
+          "grade": "",
+          "record": "8-1",
+          "rating": 1939,
+          "rd": 131,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat Lennox Cruzat (D 10-4, James Riddle Memorial Invitational (Oakdale))"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Frank Fuentes",
           "team": "Chavez         \r\n     Stockton",
           "section": "SJ",
@@ -57,7 +70,7 @@
           "rd": 151
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Joseph Cervantes",
           "team": "The Empire",
           "section": "",
@@ -70,7 +83,7 @@
           "entry_reason": "beat Aiden Salindong (T 18-0, SCWAY World Challenge (Fresno))"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Aiden Talavera",
           "team": "Reedley",
           "section": "CS",
@@ -80,7 +93,7 @@
           "rd": 143
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Arto Khachatryan",
           "team": "Buchanan",
           "section": "",
@@ -93,7 +106,7 @@
           "entry_reason": "beat Daniel Serrano (D 8-1, CA Super 32 Early Entry (Gilroy))"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Ivan Angulo",
           "team": "Coachella          \r\n     Valley",
           "section": "SS",
@@ -103,7 +116,7 @@
           "rd": 229
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Mark Ramirez",
           "team": "Palm Desert",
           "section": "SS",
@@ -113,7 +126,7 @@
           "rd": 136
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Aiden Rosewarne",
           "team": "Buchanan",
           "section": "",
@@ -126,7 +139,7 @@
           "entry_reason": "beat Eli Mayer (F 7-0, Clovis West Shootout (Fresno))"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Roman Fonseca",
           "team": "Gilroy",
           "section": "CC",
@@ -136,7 +149,7 @@
           "rd": 88
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Nathiel Nava",
           "team": "Stockdale",
           "section": "CS",
@@ -146,7 +159,7 @@
           "rd": 107
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Giovani Suarez",
           "team": "Esperanza",
           "section": "SS",
@@ -156,7 +169,7 @@
           "rd": 214
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Wyatt Carnrite",
           "team": "Poway",
           "section": "SD",
@@ -166,7 +179,7 @@
           "rd": 229
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Rama Valencerina",
           "team": "John F. \n\r\n  Kennedy",
           "section": "NC",
@@ -176,7 +189,7 @@
           "rd": 202
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Jayden Yacuta",
           "team": "Porterville",
           "section": "CS",
@@ -186,7 +199,7 @@
           "rd": 123
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Elijah Ramirez",
           "team": "Mission Viejo",
           "section": "SS",
@@ -196,7 +209,7 @@
           "rd": 153
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Aydann Correa",
           "team": "Brawley Union",
           "section": "SD",
@@ -206,7 +219,7 @@
           "rd": 221
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Kevin Martinez",
           "team": "Western",
           "section": "SS",
@@ -216,7 +229,7 @@
           "rd": 226
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Aiden Salindong",
           "team": "Pleasant Valley",
           "section": "NS",
@@ -226,7 +239,7 @@
           "rd": 105
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Jason Liau",
           "team": "Bellarmine Prep",
           "section": "CC",
@@ -236,7 +249,7 @@
           "rd": 147
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Julian Bigueur",
           "team": "Chaparral",
           "section": "SS",
@@ -246,7 +259,7 @@
           "rd": 206
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Ryder Bareng",
           "team": "Mar Vista",
           "section": "SD",
@@ -256,7 +269,7 @@
           "rd": 225
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Junior Lopez",
           "team": "Banning",
           "section": "LA",
@@ -266,7 +279,7 @@
           "rd": 282
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Adrian Vera",
           "team": "No. Bakersfield",
           "section": "CS",
@@ -276,7 +289,7 @@
           "rd": 242
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Trevor Lambert",
           "team": "Temecula Valley",
           "section": "SS",
@@ -286,7 +299,7 @@
           "rd": 211
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Qusay Altowiti",
           "team": "North         \r\n     Monterey         \r\n     County",
           "section": "CC",
@@ -296,7 +309,7 @@
           "rd": 242
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Daniel Taylor",
           "team": "Foothill         \r\n     Palo Cedro",
           "section": "NC",
@@ -346,6 +359,16 @@
         },
         {
           "rank": 4,
+          "name": "Phillip Hernandez",
+          "team": "Clovis\r\n  North",
+          "section": "CS",
+          "grade": "Fr",
+          "record": "26-9",
+          "rating": 1885,
+          "rd": 104
+        },
+        {
+          "rank": 5,
           "name": "Thales Silva",
           "team": "Buchanan",
           "section": "CS",
@@ -355,16 +378,6 @@
           "rd": 223,
           "proj": true,
           "origin_weight": 106
-        },
-        {
-          "rank": 5,
-          "name": "Phillip Hernandez",
-          "team": "Clovis\r\n  North",
-          "section": "CS",
-          "grade": "Fr",
-          "record": "23-8",
-          "rating": 1880,
-          "rd": 118
         },
         {
           "rank": 6,
@@ -380,6 +393,16 @@
         },
         {
           "rank": 7,
+          "name": "Lennox Cruzat",
+          "team": "Folsom",
+          "section": "SJ",
+          "grade": "Fr",
+          "record": "25-6",
+          "rating": 1868,
+          "rd": 155
+        },
+        {
+          "rank": 8,
           "name": "Isaiah Gonzaga",
           "team": "Elk\r\n  Grove      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -387,16 +410,6 @@
           "record": "29-10",
           "rating": 1867,
           "rd": 101
-        },
-        {
-          "rank": 8,
-          "name": "Lennox Cruzat",
-          "team": "Folsom",
-          "section": "SJ",
-          "grade": "Fr",
-          "record": "22-5",
-          "rating": 1833,
-          "rd": 225
         },
         {
           "rank": 9,
@@ -489,6 +502,19 @@
         },
         {
           "rank": 17,
+          "name": "Grant Dixon",
+          "team": "Oakdale",
+          "section": "",
+          "grade": "",
+          "record": "14-7",
+          "rating": 1690,
+          "rd": 80,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat Elijah Ramirez (D 4-1, CA Super 32 Early Entry (Gilroy))"
+        },
+        {
+          "rank": 18,
           "name": "Jonas Suarez",
           "team": "Selma",
           "section": "",
@@ -501,7 +527,7 @@
           "entry_reason": "beat Jayden Yacuta (D 9-6, Rumble for the Rig (Bakersfield))"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Adan Board",
           "team": "Garces\r\n        \r\n    Memorial",
           "section": "CS",
@@ -511,7 +537,7 @@
           "rd": 140
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "William Mcconnell",
           "team": "Elk Grove",
           "section": "",
@@ -524,7 +550,7 @@
           "entry_reason": "beat Nathiel Nava (D 3-0, Rumble for the Rig (Bakersfield))"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Steve Garcia",
           "team": "Firebaugh Wrestling Club",
           "section": "",
@@ -537,7 +563,7 @@
           "entry_reason": "beat Aiden Salindong (M 12-0, SCWAY World Challenge (Fresno))"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Shane Ito",
           "team": "La\r\n  Costa       \r\n    Canyon      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -545,19 +571,6 @@
           "record": "9-6",
           "rating": 1663,
           "rd": 199
-        },
-        {
-          "rank": 22,
-          "name": "Grant Dixon",
-          "team": "Oakdale WC",
-          "section": "",
-          "grade": "",
-          "record": "11-6",
-          "rating": 1662,
-          "rd": 86,
-          "provisional": true,
-          "weight_source": "competed_unconfirmed",
-          "entry_reason": "beat Elijah Ramirez (D 4-1, CA Super 32 Early Entry (Gilroy))"
         },
         {
           "rank": 23,
@@ -745,16 +758,6 @@
         },
         {
           "rank": 6,
-          "name": "Colton Meixner",
-          "team": "Clovis North",
-          "section": "CS",
-          "grade": "Fr",
-          "record": "21-16",
-          "rating": 1898,
-          "rd": 98
-        },
-        {
-          "rank": 7,
           "name": "Santos Tizoc",
           "team": "Silver Creek",
           "section": "CC",
@@ -767,7 +770,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 120"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "Bryce Dacoco",
           "team": "Pitman",
           "section": "",
@@ -780,7 +783,27 @@
           "entry_reason": "beat Camm Colgate (D 14-10, CA Super 32 Early Entry (Gilroy)); Isaiah Gonzaga (D 4-2, CA Super 32 Early Entry (Gilroy)); Phillip Hernandez (D 12-8, Robert Arballo Holiday Hammer (Madera)); Roman Fonseca (T 22-5, Robert Arballo Holiday Hammer (Madera)); Michael Bernabe (D 8-6, Robert Arballo Holiday Hammer (Madera))"
         },
         {
+          "rank": 8,
+          "name": "Aiden Garcia",
+          "team": "Palma",
+          "section": "CC",
+          "grade": "Jr",
+          "record": "24-9",
+          "rating": 1885,
+          "rd": 111
+        },
+        {
           "rank": 9,
+          "name": "Colton Meixner",
+          "team": "Clovis North",
+          "section": "CS",
+          "grade": "Fr",
+          "record": "24-17",
+          "rating": 1880,
+          "rd": 90
+        },
+        {
+          "rank": 10,
           "name": "Nathan Solorio",
           "team": "Damien",
           "section": "SS",
@@ -793,7 +816,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 120"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Joey Guanella",
           "team": "Windsor      \r\n    NORTH\r\n  COAST",
           "section": "NC",
@@ -803,7 +826,19 @@
           "rd": 135
         },
         {
-          "rank": 11,
+          "rank": 12,
+          "name": "Declan Leonard",
+          "team": "Del Oro",
+          "section": "SJ",
+          "grade": "Jr",
+          "record": "19-12",
+          "rating": 1819,
+          "rd": 110,
+          "proj": true,
+          "origin_weight": 113
+        },
+        {
+          "rank": 13,
           "name": "Pancho Fuentes",
           "team": "Edison High School",
           "section": "",
@@ -816,17 +851,7 @@
           "entry_reason": "beat Jason Liau (F 3-0, SCWAY World Challenge (Fresno)); Eli Mayer (F 12-2, SCWAY World Challenge (Fresno)); Roman Fonseca (F 0-0, SCWAY World Challenge (Fresno))"
         },
         {
-          "rank": 12,
-          "name": "Aiden Garcia",
-          "team": "Palma",
-          "section": "CC",
-          "grade": "Jr",
-          "record": "20-9",
-          "rating": 1770,
-          "rd": 136
-        },
-        {
-          "rank": 13,
+          "rank": 14,
           "name": "Kayleb Chao",
           "team": "Elk\r\n  Grove      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -836,7 +861,7 @@
           "rd": 94
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Benicio Thome",
           "team": "Bishop\r\n  Amat",
           "section": "SS",
@@ -846,7 +871,7 @@
           "rd": 227
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Gabriel Martinez",
           "team": "Vacaville Wrestling Club",
           "section": "",
@@ -859,7 +884,7 @@
           "entry_reason": "beat Roman Fonseca (D 4-2, SCWAY World Challenge (Fresno)); Jayden Yacuta (F 12-1, SCWAY World Challenge (Fresno)); Roman Fonseca (D 4-2, SCWAY World Challenge (Fresno))"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Sonny Cervantes",
           "team": "Sbtc",
           "section": "",
@@ -872,7 +897,19 @@
           "entry_reason": "beat Eli Mendoza (D 11-9, CA Super 32 Early Entry (Gilroy))"
         },
         {
-          "rank": 17,
+          "rank": 18,
+          "name": "Caden Herrera",
+          "team": "Bakersfield",
+          "section": "CS",
+          "grade": "Jr",
+          "record": "18-16",
+          "rating": 1720,
+          "rd": 117,
+          "proj": true,
+          "origin_weight": 113
+        },
+        {
+          "rank": 19,
           "name": "Kaiden Lim",
           "team": "War Room WC",
           "section": "",
@@ -885,19 +922,7 @@
           "entry_reason": "beat Brodie Henderson (D 6-1, CA Super 32 Early Entry (Gilroy)); Camm Colgate (D 10-3, CA Super 32 Early Entry (Gilroy))"
         },
         {
-          "rank": 18,
-          "name": "Declan Leonard",
-          "team": "Del Oro",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "15-12",
-          "rating": 1698,
-          "rd": 136,
-          "proj": true,
-          "origin_weight": 113
-        },
-        {
-          "rank": 19,
+          "rank": 20,
           "name": "Ethan Ramirez",
           "team": "Frontier",
           "section": "",
@@ -910,7 +935,7 @@
           "entry_reason": "beat Ryder Doleschal (D 6-1, Robert Arballo Holiday Hammer (Madera)); Ryder Doleschal (D 5-3, Robert Arballo Holiday Hammer (Madera))"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Josiah Leyvas",
           "team": "La Serna",
           "section": "SS",
@@ -920,7 +945,7 @@
           "rd": 198
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Camm Colgate",
           "team": "Evergreen      \r\n    Institution",
           "section": "NS",
@@ -930,7 +955,7 @@
           "rd": 150
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Caleb Cisneros",
           "team": "Selma",
           "section": "CS",
@@ -940,7 +965,7 @@
           "rd": 125
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Alekzander Espinoza",
           "team": "Palm\r\n  Desert",
           "section": "SS",
@@ -953,7 +978,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 120"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Gavin Pongsai",
           "team": "Gilroy",
           "section": "CC",
@@ -963,7 +988,7 @@
           "rd": 150
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Knox Espinoza",
           "team": "Long Beach      \r\n    Poly",
           "section": "SS",
@@ -973,7 +998,7 @@
           "rd": 111
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Joshua Romero",
           "team": "Liberty",
           "section": "",
@@ -984,18 +1009,6 @@
           "provisional": true,
           "weight_source": "competed_unconfirmed",
           "entry_reason": "beat Nathiel Nava (M 17-6, Rumble for the Rig (Bakersfield))"
-        },
-        {
-          "rank": 27,
-          "name": "Caden Herrera",
-          "team": "Bakersfield",
-          "section": "CS",
-          "grade": "Jr",
-          "record": "15-15",
-          "rating": 1631,
-          "rd": 148,
-          "proj": true,
-          "origin_weight": 113
         },
         {
           "rank": 28,
@@ -1253,6 +1266,19 @@
         },
         {
           "rank": 12,
+          "name": "Jaiden Palomino",
+          "team": "Merrill West",
+          "section": "",
+          "grade": "",
+          "record": "11-5",
+          "rating": 1776,
+          "rd": 98,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat Kayleb Chao (D 3-2, CA Super 32 Early Entry (Gilroy))"
+        },
+        {
+          "rank": 13,
           "name": "Dylan Matthews",
           "team": "Shasta",
           "section": "NS",
@@ -1262,7 +1288,7 @@
           "rd": 233
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Caden Garriott",
           "team": "South      \r\n    Torrance",
           "section": "SS",
@@ -1270,19 +1296,6 @@
           "record": "16-6",
           "rating": 1753,
           "rd": 226
-        },
-        {
-          "rank": 14,
-          "name": "Jaiden Palomino",
-          "team": "West Valley Grapplers",
-          "section": "",
-          "grade": "",
-          "record": "6-4",
-          "rating": 1680,
-          "rd": 128,
-          "provisional": true,
-          "weight_source": "competed_unconfirmed",
-          "entry_reason": "beat Kayleb Chao (D 3-2, CA Super 32 Early Entry (Gilroy))"
         },
         {
           "rank": 15,
@@ -1483,6 +1496,18 @@
         },
         {
           "rank": 10,
+          "name": "Nate Mitchell",
+          "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
+          "grade": "Jr",
+          "record": "21-10",
+          "rating": 1798,
+          "rd": 144,
+          "proj": true,
+          "origin_weight": 126
+        },
+        {
+          "rank": 11,
           "name": "John Benitez",
           "team": "Redwood      \r\n    Visalia",
           "section": "CS",
@@ -1492,7 +1517,7 @@
           "rd": 105
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Jovani Sandoval",
           "team": "Elk Grove",
           "section": "SJ",
@@ -1505,7 +1530,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 132"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Jonah Rusca",
           "team": "Reedley",
           "section": "CS",
@@ -1513,18 +1538,6 @@
           "record": "19-13",
           "rating": 1723,
           "rd": 111
-        },
-        {
-          "rank": 13,
-          "name": "Nate Mitchell",
-          "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "18-9",
-          "rating": 1683,
-          "rd": 220,
-          "proj": true,
-          "origin_weight": 126
         },
         {
           "rank": 14,
@@ -1649,16 +1662,6 @@
       "wrestlers": [
         {
           "rank": 1,
-          "name": "Vinnie Gutierrez",
-          "team": "Fountain\r\n  Valley",
-          "section": "SS",
-          "grade": "Jr",
-          "record": "17-9",
-          "rating": 1906,
-          "rd": 200
-        },
-        {
-          "rank": 2,
           "name": "Cael Humphrey",
           "team": "Sultana",
           "section": "SS",
@@ -1670,7 +1673,42 @@
           "origin_weight": 132
         },
         {
+          "rank": 2,
+          "name": "Landon Salindong",
+          "team": "Durham",
+          "section": "NS",
+          "grade": "Jr",
+          "record": "30-8",
+          "rating": 1926,
+          "rd": 82,
+          "proj": true,
+          "origin_weight": 132
+        },
+        {
           "rank": 3,
+          "name": "Hunter Quirarte",
+          "team": "Clovis North",
+          "section": "",
+          "grade": "",
+          "record": "11-3",
+          "rating": 1910,
+          "rd": 107,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat John Benitez (D 3-0, Robert Arballo Holiday Hammer (Madera)); Nate Mitchell (F 3-4, James Riddle Memorial Invitational (Oakdale))"
+        },
+        {
+          "rank": 4,
+          "name": "Vinnie Gutierrez",
+          "team": "Fountain\r\n  Valley",
+          "section": "SS",
+          "grade": "Jr",
+          "record": "17-9",
+          "rating": 1906,
+          "rd": 200
+        },
+        {
+          "rank": 5,
           "name": "Jack Giangrasso",
           "team": "Vacaville      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -1680,7 +1718,7 @@
           "rd": 102
         },
         {
-          "rank": 4,
+          "rank": 6,
           "name": "Matthew Orbeta",
           "team": "Poway",
           "section": "SD",
@@ -1690,7 +1728,7 @@
           "rd": 234
         },
         {
-          "rank": 5,
+          "rank": 7,
           "name": "Gabriel Pacheco",
           "team": "Central Union",
           "section": "SD",
@@ -1703,19 +1741,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 138"
         },
         {
-          "rank": 6,
-          "name": "Landon Salindong",
-          "team": "Durham",
-          "section": "NS",
-          "grade": "Jr",
-          "record": "26-8",
-          "rating": 1873,
-          "rd": 90,
-          "proj": true,
-          "origin_weight": 132
-        },
-        {
-          "rank": 7,
+          "rank": 8,
           "name": "Caleb Chacon",
           "team": "Clovis",
           "section": "",
@@ -1728,7 +1754,7 @@
           "entry_reason": "beat Cole Cronan (F 3-0, SCWAY World Challenge (Fresno)); Jovani Sandoval (D 4-2, SCWAY World Challenge (Fresno))"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Aeden Ortega",
           "team": "El Diamante",
           "section": "CS",
@@ -1738,20 +1764,17 @@
           "rd": 106
         },
         {
-          "rank": 9,
-          "name": "Hunter Quirarte",
-          "team": "Clovis North",
-          "section": "",
-          "grade": "",
-          "record": "7-3",
-          "rating": 1851,
-          "rd": 120,
-          "provisional": true,
-          "weight_source": "competed_unconfirmed",
-          "entry_reason": "beat John Benitez (D 3-0, Robert Arballo Holiday Hammer (Madera))"
+          "rank": 10,
+          "name": "Declan Shea",
+          "team": "Sutter\r\n  Union",
+          "section": "SJ",
+          "grade": "So",
+          "record": "20-9",
+          "rating": 1845,
+          "rd": 118
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Cruz Contreras",
           "team": "Aptos",
           "section": "CC",
@@ -1763,7 +1786,20 @@
           "origin_weight": 132
         },
         {
-          "rank": 11,
+          "rank": 12,
+          "name": "Robert Ramirez",
+          "team": "Bakersfield",
+          "section": "",
+          "grade": "",
+          "record": "7-1",
+          "rating": 1783,
+          "rd": 113,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat Manuel Gutierrez (D 13-10, Rumble for the Rig (Bakersfield))"
+        },
+        {
+          "rank": 13,
           "name": "Jonah Guerra",
           "team": "Montclair",
           "section": "SS",
@@ -1773,7 +1809,7 @@
           "rd": 134
         },
         {
-          "rank": 12,
+          "rank": 14,
           "name": "Gabriel Estrada",
           "team": "Frontier",
           "section": "CS",
@@ -1783,7 +1819,7 @@
           "rd": 142
         },
         {
-          "rank": 13,
+          "rank": 15,
           "name": "Brian Miller",
           "team": "Palo\r\n  Alto",
           "section": "CC",
@@ -1795,20 +1831,17 @@
           "origin_weight": 132
         },
         {
-          "rank": 14,
-          "name": "Robert Ramirez",
-          "team": "Bakersfield",
-          "section": "",
-          "grade": "",
-          "record": "4-0",
-          "rating": 1726,
-          "rd": 140,
-          "provisional": true,
-          "weight_source": "competed_unconfirmed",
-          "entry_reason": "beat Manuel Gutierrez (D 13-10, Rumble for the Rig (Bakersfield))"
+          "rank": 16,
+          "name": "Gabriel Champagne",
+          "team": "Grace Davis",
+          "section": "SJ",
+          "grade": "So",
+          "record": "13-11",
+          "rating": 1719,
+          "rd": 114
         },
         {
-          "rank": 15,
+          "rank": 17,
           "name": "Barrett Silva",
           "team": "Central Catholic",
           "section": "",
@@ -1821,7 +1854,7 @@
           "entry_reason": "beat Elias Castaneda (D 6-2, CA Super 32 Early Entry (Gilroy)); Jovani Sandoval (D 3-2, CA Super 32 Early Entry (Gilroy)); Elias Castaneda (D 8-4, CA Super 32 Early Entry (Gilroy)); Cole Schmidt (F 10-3, SCWAY World Challenge (Fresno))"
         },
         {
-          "rank": 16,
+          "rank": 18,
           "name": "Mason Blair",
           "team": "Clovis\r\n  North",
           "section": "CS",
@@ -1831,17 +1864,7 @@
           "rd": 116
         },
         {
-          "rank": 17,
-          "name": "Declan Shea",
-          "team": "Sutter\r\n  Union",
-          "section": "SJ",
-          "grade": "So",
-          "record": "16-9",
-          "rating": 1702,
-          "rd": 153
-        },
-        {
-          "rank": 18,
+          "rank": 19,
           "name": "Micah Wegman",
           "team": "Calabasas",
           "section": "SS",
@@ -1851,17 +1874,20 @@
           "rd": 232
         },
         {
-          "rank": 19,
-          "name": "Gabriel Champagne",
-          "team": "Grace Davis",
-          "section": "SJ",
-          "grade": "So",
-          "record": "10-10",
-          "rating": 1680,
-          "rd": 134
+          "rank": 20,
+          "name": "Dalton Benicki",
+          "team": "Sonora",
+          "section": "",
+          "grade": "",
+          "record": "13-6",
+          "rating": 1691,
+          "rd": 81,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat Kayleb Chao (D 2-1, SCWAY Clash); Colton Meixner (F 4-5, James Riddle Memorial Invitational (Oakdale))"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Joseph Jojo Guardado",
           "team": "Esperanza",
           "section": "SS",
@@ -1872,19 +1898,6 @@
           "origin_weight": 132,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 138"
-        },
-        {
-          "rank": 21,
-          "name": "Dalton Benicki",
-          "team": "Motherlode Wrestling Club",
-          "section": "",
-          "grade": "",
-          "record": "10-5",
-          "rating": 1621,
-          "rd": 89,
-          "provisional": true,
-          "weight_source": "competed_unconfirmed",
-          "entry_reason": "beat Kayleb Chao (D 2-1, SCWAY Clash)"
         },
         {
           "rank": 22,
@@ -1955,9 +1968,9 @@
           "team": "Whitney",
           "section": "SJ",
           "grade": "Jr",
-          "record": "5-9",
-          "rating": 1522,
-          "rd": 236
+          "record": "7-11",
+          "rating": 1567,
+          "rd": 152
         },
         {
           "rank": 29,
@@ -2043,6 +2056,19 @@
         },
         {
           "rank": 6,
+          "name": "Johnny Lopez",
+          "team": "Clovis North",
+          "section": "",
+          "grade": "",
+          "record": "11-4",
+          "rating": 1809,
+          "rd": 100,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat Ezekiel Bayardo (F 3-1, Robert Arballo Holiday Hammer (Madera))"
+        },
+        {
+          "rank": 7,
           "name": "Xander Fronhofer",
           "team": "Nordhoff",
           "section": "SS",
@@ -2052,7 +2078,7 @@
           "rd": 206
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Michael Coelho",
           "team": "Los\r\n  Banos      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -2060,19 +2086,6 @@
           "record": "25-15",
           "rating": 1797,
           "rd": 88
-        },
-        {
-          "rank": 8,
-          "name": "Johnny Lopez",
-          "team": "Clovis North",
-          "section": "",
-          "grade": "",
-          "record": "8-3",
-          "rating": 1779,
-          "rd": 116,
-          "provisional": true,
-          "weight_source": "competed_unconfirmed",
-          "entry_reason": "beat Ezekiel Bayardo (F 3-1, Robert Arballo Holiday Hammer (Madera))"
         },
         {
           "rank": 9,
@@ -2226,6 +2239,19 @@
         },
         {
           "rank": 3,
+          "name": "Orion Hill",
+          "team": "Folsom      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
+          "grade": "Jr",
+          "record": "18-3",
+          "rating": 2027,
+          "rd": 150,
+          "origin_weight": 138,
+          "weight_source": "cut_event",
+          "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 150"
+        },
+        {
+          "rank": 4,
           "name": "Michael Terrell",
           "team": "Los Gatos",
           "section": "CC",
@@ -2238,7 +2264,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 150"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "Carlo Contino",
           "team": "Buchanan",
           "section": "CS",
@@ -2251,7 +2277,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 150"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Zander Schaefer",
           "team": "Clovis",
           "section": "CS",
@@ -2264,7 +2290,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 150"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Greg Torosian",
           "team": "Birmingham",
           "section": "LA",
@@ -2274,7 +2300,7 @@
           "rd": 242
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Jesse Grajeda",
           "team": "St. John Bosco",
           "section": "SS",
@@ -2285,20 +2311,20 @@
           "weight_source": "manual"
         },
         {
-          "rank": 8,
-          "name": "Orion Hill",
-          "team": "Folsom      \r\n    SAC\r\n  JOAQUIN",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "14-3",
-          "rating": 1862,
-          "rd": 235,
-          "origin_weight": 138,
-          "weight_source": "cut_event",
-          "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 150"
+          "rank": 9,
+          "name": "Isaiah Ebersbach",
+          "team": "Clovis North",
+          "section": "",
+          "grade": "",
+          "record": "10-4",
+          "rating": 1838,
+          "rd": 106,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat Zander Schaefer (D 7-2, CA Super 32 Early Entry (Gilroy)); Anjelo Reyes (T 23-8, Robert Arballo Holiday Hammer (Madera))"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Jack Bronte",
           "team": "Granada",
           "section": "NC",
@@ -2308,19 +2334,6 @@
           "rd": 123,
           "proj": true,
           "origin_weight": 138
-        },
-        {
-          "rank": 10,
-          "name": "Isaiah Ebersbach",
-          "team": "Clovis North",
-          "section": "",
-          "grade": "",
-          "record": "7-3",
-          "rating": 1821,
-          "rd": 124,
-          "provisional": true,
-          "weight_source": "competed_unconfirmed",
-          "entry_reason": "beat Zander Schaefer (D 7-2, CA Super 32 Early Entry (Gilroy)); Anjelo Reyes (T 23-8, Robert Arballo Holiday Hammer (Madera))"
         },
         {
           "rank": 11,
@@ -2334,6 +2347,16 @@
         },
         {
           "rank": 12,
+          "name": "Cooper Sheesley",
+          "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
+          "grade": "Jr",
+          "record": "17-6",
+          "rating": 1800,
+          "rd": 151
+        },
+        {
+          "rank": 13,
           "name": "Levi Chicas",
           "team": "Way Out West WC",
           "section": "",
@@ -2346,7 +2369,7 @@
           "entry_reason": "beat Michael Coelho (D 4-2, CA Super 32 Early Entry (Gilroy))"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Damen Vollmer",
           "team": "Temecula\r\n        \r\n    Valley",
           "section": "SS",
@@ -2356,7 +2379,7 @@
           "rd": 130
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Jack Malinconico",
           "team": "Poway",
           "section": "SD",
@@ -2366,16 +2389,6 @@
           "rd": 209,
           "proj": true,
           "origin_weight": 132
-        },
-        {
-          "rank": 15,
-          "name": "Cooper Sheesley",
-          "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "14-5",
-          "rating": 1716,
-          "rd": 225
         },
         {
           "rank": 16,
@@ -2481,9 +2494,9 @@
           "team": "Clovis North",
           "section": "CS",
           "grade": "So",
-          "record": "23-4",
-          "rating": 2087,
-          "rd": 123,
+          "record": "26-4",
+          "rating": 2104,
+          "rd": 118,
           "weight_source": "manual"
         },
         {
@@ -2531,16 +2544,6 @@
         },
         {
           "rank": 6,
-          "name": "Adam Salas",
-          "team": "Los Alamitos",
-          "section": "SS",
-          "grade": "Jr",
-          "record": "19-9",
-          "rating": 1801,
-          "rd": 186
-        },
-        {
-          "rank": 7,
           "name": "Christian Acosta Stoeber",
           "team": "Fountain       \r\n    Valley",
           "section": "SS",
@@ -2553,7 +2556,27 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 157"
         },
         {
+          "rank": 7,
+          "name": "Chase Young",
+          "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
+          "grade": "So",
+          "record": "17-13",
+          "rating": 1802,
+          "rd": 149
+        },
+        {
           "rank": 8,
+          "name": "Adam Salas",
+          "team": "Los Alamitos",
+          "section": "SS",
+          "grade": "Jr",
+          "record": "19-9",
+          "rating": 1801,
+          "rd": 186
+        },
+        {
+          "rank": 9,
           "name": "Wesley Hayden",
           "team": "Los Gatos",
           "section": "CC",
@@ -2566,7 +2589,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 157"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Diego Valdiviezo",
           "team": "Poway",
           "section": "SD",
@@ -2578,7 +2601,7 @@
           "origin_weight": 144
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Mason McDonnell",
           "team": "Fountain Valley",
           "section": "SS",
@@ -2588,7 +2611,7 @@
           "rd": 178
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Matthew Lopez",
           "team": "Salinas",
           "section": "",
@@ -2601,7 +2624,7 @@
           "entry_reason": "beat Uriel Hernandez (D 7-1, Evergreen Valley Classic (San Jose))"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Jordan Maldonado",
           "team": "Redwood",
           "section": "",
@@ -2614,7 +2637,7 @@
           "entry_reason": "beat Charlie Herrington (F 5-7, SCWAY World Challenge (Fresno))"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Juan Gallardo",
           "team": "Wasco",
           "section": "CS",
@@ -2624,7 +2647,7 @@
           "rd": 112
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Gage Clark",
           "team": "Highland      \r\n    North\r\n  Highlands      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -2637,7 +2660,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 157"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Ayden Schlotthauer",
           "team": "Clovis High",
           "section": "",
@@ -2650,7 +2673,7 @@
           "entry_reason": "beat Anjelo Reyes (D 6-4, SCWAY World Challenge (Fresno)); Uriel Hernandez (T 22-7, Robert Arballo Holiday Hammer (Madera))"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Maceson Vasquez",
           "team": "Redwood\r\n        \r\n    Visalia",
           "section": "CS",
@@ -2660,7 +2683,7 @@
           "rd": 90
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Madden Martinez",
           "team": "Clovis High",
           "section": "",
@@ -2673,7 +2696,7 @@
           "entry_reason": "beat Michael Coelho (D 11-4, Robert Arballo Holiday Hammer (Madera))"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Brock Kenney",
           "team": "Trabuco\r\n  Hills",
           "section": "SS",
@@ -2681,16 +2704,6 @@
           "record": "15-10",
           "rating": 1556,
           "rd": 222
-        },
-        {
-          "rank": 19,
-          "name": "Chase Young",
-          "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
-          "section": "SJ",
-          "grade": "So",
-          "record": "14-13",
-          "rating": 1532,
-          "rd": 205
         },
         {
           "rank": 20,
@@ -2824,6 +2837,16 @@
         },
         {
           "rank": 7,
+          "name": "Francois Ngambia",
+          "team": "Clovis North",
+          "section": "CS",
+          "grade": "Jr",
+          "record": "28-22",
+          "rating": 1804,
+          "rd": 85
+        },
+        {
+          "rank": 8,
           "name": "Luques Sorenson",
           "team": "Yucaipa",
           "section": "SS",
@@ -2833,7 +2856,7 @@
           "rd": 224
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Jonathan Zamora",
           "team": "Clovis",
           "section": "",
@@ -2846,7 +2869,17 @@
           "entry_reason": "beat Shane Struthers (D 3-2, Clovis West Shootout (Fresno))"
         },
         {
-          "rank": 9,
+          "rank": 10,
+          "name": "Griffin Gerber",
+          "team": "Oakdale",
+          "section": "SJ",
+          "grade": "So",
+          "record": "28-17",
+          "rating": 1794,
+          "rd": 90
+        },
+        {
+          "rank": 11,
           "name": "James Emery",
           "team": "James\r\n  Logan      \r\n    NORTH\r\n  COAST",
           "section": "NC",
@@ -2856,17 +2889,7 @@
           "rd": 124
         },
         {
-          "rank": 10,
-          "name": "Francois Ngambia",
-          "team": "Clovis North",
-          "section": "CS",
-          "grade": "Jr",
-          "record": "25-21",
-          "rating": 1784,
-          "rd": 96
-        },
-        {
-          "rank": 11,
+          "rank": 12,
           "name": "Sebastian Garcia",
           "team": "Junipero Serra",
           "section": "CC",
@@ -2877,16 +2900,6 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 165"
-        },
-        {
-          "rank": 12,
-          "name": "Griffin Gerber",
-          "team": "Oakdale",
-          "section": "SJ",
-          "grade": "So",
-          "record": "25-16",
-          "rating": 1781,
-          "rd": 103
         },
         {
           "rank": 13,
@@ -2990,9 +3003,9 @@
           "team": "Clovis\r\n  North",
           "section": "CS",
           "grade": "So",
-          "record": "18-7",
-          "rating": 1991,
-          "rd": 139
+          "record": "22-7",
+          "rating": 2064,
+          "rd": 118
         },
         {
           "rank": 2,
@@ -3267,6 +3280,16 @@
         },
         {
           "rank": 4,
+          "name": "Xander Birakos",
+          "team": "Oakdale      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
+          "grade": "Jr",
+          "record": "26-10",
+          "rating": 1863,
+          "rd": 105
+        },
+        {
+          "rank": 5,
           "name": "William Schindele",
           "team": "El\r\n  Toro",
           "section": "SS",
@@ -3276,7 +3299,7 @@
           "rd": 142
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Raiden Bishop",
           "team": "Buchanan",
           "section": "CS",
@@ -3286,7 +3309,7 @@
           "rd": 105
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Tyler Tonella",
           "team": "Palo Alto Hs",
           "section": "",
@@ -3299,24 +3322,14 @@
           "entry_reason": "beat Leon Bleess (F 0-0, CA Super 32 Early Entry (Gilroy)); James Emery (D 8-4, SCWAY Fall Classic); James Emery (D 2-1, SCWAY World Challenge (Fresno)); Raiden Bishop (D 3-2, SCWAY World Challenge (Fresno))"
         },
         {
-          "rank": 7,
-          "name": "Xander Birakos",
-          "team": "Oakdale      \r\n    SAC\r\n  JOAQUIN",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "22-10",
-          "rating": 1750,
-          "rd": 130
-        },
-        {
           "rank": 8,
           "name": "Alejandro Rodriquez",
           "team": "Bakersfield",
           "section": "CS",
           "grade": "Jr",
-          "record": "16-13",
-          "rating": 1750,
-          "rd": 145
+          "record": "19-14",
+          "rating": 1781,
+          "rd": 122
         },
         {
           "rank": 9,
@@ -3363,6 +3376,16 @@
         },
         {
           "rank": 13,
+          "name": "Jacob Martinez",
+          "team": "Palma",
+          "section": "CC",
+          "grade": "So",
+          "record": "11-15",
+          "rating": 1590,
+          "rd": 159
+        },
+        {
+          "rank": 14,
           "name": "Odell Jones",
           "team": "Clovis West",
           "section": "CS",
@@ -3372,7 +3395,7 @@
           "rd": 128
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Michael Martinez",
           "team": "Carter",
           "section": "SS",
@@ -3382,7 +3405,7 @@
           "rd": 231
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Daryn Leon",
           "team": "Brawley\r\n  Union      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -3392,7 +3415,7 @@
           "rd": 227
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Jack Latta",
           "team": "Minaretes",
           "section": "CS",
@@ -3400,16 +3423,6 @@
           "record": "4-2",
           "rating": 1477,
           "rd": 257
-        },
-        {
-          "rank": 17,
-          "name": "Jacob Martinez",
-          "team": "Palma",
-          "section": "CC",
-          "grade": "So",
-          "record": "8-14",
-          "rating": 1283,
-          "rd": 223
         }
       ]
     },
@@ -3512,6 +3525,19 @@
         },
         {
           "rank": 10,
+          "name": "Mason Boeger",
+          "team": "Whitney",
+          "section": "",
+          "grade": "",
+          "record": "3-2",
+          "rating": 1610,
+          "rd": 159,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat Bernie Phillips (F 4-6, James Riddle Memorial Invitational (Oakdale))"
+        },
+        {
+          "rank": 11,
           "name": "Caleb Ocampo",
           "team": "Exeter Union",
           "section": "CS",
@@ -3521,7 +3547,20 @@
           "rd": 144
         },
         {
-          "rank": 11,
+          "rank": 12,
+          "name": "Tobias Siegler",
+          "team": "Bret Harte",
+          "section": "",
+          "grade": "",
+          "record": "3-2",
+          "rating": 1602,
+          "rd": 156,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat Bernie Phillips (F 1-3, James Riddle Memorial Invitational (Oakdale))"
+        },
+        {
+          "rank": 13,
           "name": "James Hayden",
           "team": "Bellarmine",
           "section": "CC",
@@ -3531,17 +3570,17 @@
           "rd": 241
         },
         {
-          "rank": 12,
+          "rank": 14,
           "name": "Bernie Phillips",
           "team": "Palma",
           "section": "CC",
           "grade": "Jr",
-          "record": "8-7",
-          "rating": 1459,
-          "rd": 228
+          "record": "10-10",
+          "rating": 1487,
+          "rd": 136
         },
         {
-          "rank": 13,
+          "rank": 15,
           "name": "Luke Borelli",
           "team": "Los Banos",
           "section": "SJ",
@@ -3558,6 +3597,16 @@
       "wrestlers": [
         {
           "rank": 1,
+          "name": "Matthew Cooley",
+          "team": "Oakdale      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
+          "grade": "Jr",
+          "record": "24-5",
+          "rating": 2056,
+          "rd": 144
+        },
+        {
+          "rank": 2,
           "name": "Sammy Seja",
           "team": "Buchanan",
           "section": "CS",
@@ -3567,7 +3616,7 @@
           "rd": 113
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "Andrew Arroyo",
           "team": "Clovis",
           "section": "CS",
@@ -3577,17 +3626,17 @@
           "rd": 114
         },
         {
-          "rank": 3,
-          "name": "Matthew Cooley",
-          "team": "Oakdale      \r\n    SAC\r\n  JOAQUIN",
+          "rank": 4,
+          "name": "Ivan Tapia",
+          "team": "Merrill West",
           "section": "SJ",
           "grade": "Jr",
-          "record": "20-5",
-          "rating": 1971,
-          "rd": 174
+          "record": "13-4",
+          "rating": 1847,
+          "rd": 159
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "Eli Swartz",
           "team": "Central Catholic",
           "section": "SJ",
@@ -3597,7 +3646,7 @@
           "rd": 96
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Noah Larios",
           "team": "Imperial      \r\n    SAN\r\n  DIEGO      \r\n   \r\n   \r\n    I-D,\r\n  Qtrs. LCC Hamada (285)",
           "section": "SD",
@@ -3605,16 +3654,6 @@
           "record": "11-4",
           "rating": 1797,
           "rd": 228
-        },
-        {
-          "rank": 6,
-          "name": "Ivan Tapia",
-          "team": "Merrill West",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "10-3",
-          "rating": 1782,
-          "rd": 231
         },
         {
           "rank": 7,
@@ -4732,6 +4771,18 @@
       "status": "provisional"
     },
     {
+      "name": "Cameron Bartlow",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Placer",
+      "rank": null,
+      "rating": 1861,
+      "rd": 155,
+      "record": "4-0",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Aaron Cato",
       "gender": "boys",
       "competed_weight": 175,
@@ -4792,18 +4843,6 @@
       "status": "provisional"
     },
     {
-      "name": "Domenico Novosel",
-      "gender": "boys",
-      "competed_weight": 120,
-      "team": "De La Salle",
-      "rank": null,
-      "rating": 1835,
-      "rd": 167,
-      "record": "4-0",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Riley Ballard",
       "gender": "boys",
       "competed_weight": 126,
@@ -4824,6 +4863,30 @@
       "rating": 1826,
       "rd": 164,
       "record": "4-0",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Luke Broadhurst",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Del Oro",
+      "rank": null,
+      "rating": 1823,
+      "rd": 154,
+      "record": "5-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Ace Dougherty",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Ripon",
+      "rank": null,
+      "rating": 1822,
+      "rd": 171,
+      "record": "3-1",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -4936,6 +4999,18 @@
       "status": "provisional"
     },
     {
+      "name": "Noah Gleichenhaus",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Oak Ridge",
+      "rank": null,
+      "rating": 1807,
+      "rd": 147,
+      "record": "6-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Breanna Bragg",
       "gender": "girls",
       "competed_weight": 125,
@@ -4944,6 +5019,18 @@
       "rating": 1806,
       "rd": 133,
       "record": "6-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Cole Cronon",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Turlock",
+      "rank": null,
+      "rating": 1805,
+      "rd": 171,
+      "record": "3-1",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -5003,18 +5090,6 @@
       "rank": null,
       "rating": 1800,
       "rd": 154,
-      "record": "4-1",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Casey Bittner",
-      "gender": "boys",
-      "competed_weight": 106,
-      "team": "AWA",
-      "rank": null,
-      "rating": 1800,
-      "rd": 170,
       "record": "4-1",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -5308,6 +5383,18 @@
       "status": "provisional"
     },
     {
+      "name": "Austin Miller",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "Del Oro",
+      "rank": null,
+      "rating": 1767,
+      "rd": 158,
+      "record": "4-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Ella Van Conett",
       "gender": "girls",
       "competed_weight": 123,
@@ -5344,18 +5431,6 @@
       "status": "provisional"
     },
     {
-      "name": "Juan Pablo Rodriguez-Garcia",
-      "gender": "boys",
-      "competed_weight": 150,
-      "team": "Bakersfield",
-      "rank": null,
-      "rating": 1763,
-      "rd": 174,
-      "record": "3-1",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Steven Kent",
       "gender": "boys",
       "competed_weight": 157,
@@ -5375,18 +5450,6 @@
       "rank": null,
       "rating": 1761,
       "rd": 173,
-      "record": "3-1",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Brock Bogetti",
-      "gender": "boys",
-      "competed_weight": 126,
-      "team": "Tracy Wrestling Club",
-      "rank": null,
-      "rating": 1760,
-      "rd": 168,
       "record": "3-1",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -5500,6 +5563,18 @@
       "status": "provisional"
     },
     {
+      "name": "Brock Bogetti",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Tracy",
+      "rank": null,
+      "rating": 1755,
+      "rd": 115,
+      "record": "6-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Ezekiel Lucero",
       "gender": "boys",
       "competed_weight": 285,
@@ -5544,6 +5619,18 @@
       "rating": 1752,
       "rd": 146,
       "record": "4-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Lucas Van Velzer",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Oak Ridge",
+      "rank": null,
+      "rating": 1751,
+      "rd": 142,
+      "record": "5-1",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -5604,6 +5691,18 @@
       "rating": 1746,
       "rd": 144,
       "record": "5-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Liam Fagan",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Golden Valley",
+      "rank": null,
+      "rating": 1746,
+      "rd": 157,
+      "record": "4-1",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -5716,6 +5815,18 @@
       "status": "provisional"
     },
     {
+      "name": "Camren Reason",
+      "gender": "boys",
+      "competed_weight": 285,
+      "team": "Johanson",
+      "rank": null,
+      "rating": 1735,
+      "rd": 167,
+      "record": "4-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Malaika Batdorf",
       "gender": "girls",
       "competed_weight": 105,
@@ -5772,6 +5883,18 @@
       "rating": 1733,
       "rd": 158,
       "record": "5-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Luke Alexander",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Whitney",
+      "rank": null,
+      "rating": 1729,
+      "rd": 162,
+      "record": "3-1",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -5860,6 +5983,18 @@
       "status": "provisional"
     },
     {
+      "name": "Bryce Birkett",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Oak Ridge",
+      "rank": null,
+      "rating": 1725,
+      "rd": 117,
+      "record": "6-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Sebastian Hamblet",
       "gender": "boys",
       "competed_weight": 215,
@@ -5884,6 +6019,18 @@
       "status": "provisional"
     },
     {
+      "name": "Domenico Novosel",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "De La Salle",
+      "rank": null,
+      "rating": 1724,
+      "rd": 129,
+      "record": "6-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Isaac Perez",
       "gender": "boys",
       "competed_weight": 215,
@@ -5903,6 +6050,18 @@
       "rank": null,
       "rating": 1724,
       "rd": 173,
+      "record": "3-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Niko Birakos",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Oakdale",
+      "rank": null,
+      "rating": 1723,
+      "rd": 178,
       "record": "3-1",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -5940,18 +6099,6 @@
       "rating": 1721,
       "rd": 162,
       "record": "3-1",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Lucas Hernandez",
-      "gender": "boys",
-      "competed_weight": 126,
-      "team": "Bakersfield",
-      "rank": null,
-      "rating": 1721,
-      "rd": 171,
-      "record": "4-1",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -6036,6 +6183,18 @@
       "rating": 1718,
       "rd": 199,
       "record": "2-0",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Sam Clement",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Del Oro",
+      "rank": null,
+      "rating": 1717,
+      "rd": 170,
+      "record": "3-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -6280,26 +6439,14 @@
       "status": "provisional"
     },
     {
-      "name": "Gavin Hill",
+      "name": "Joshua Rodriguez",
       "gender": "boys",
-      "competed_weight": 132,
-      "team": "",
-      "rank": null,
-      "rating": 1703,
-      "rd": 129,
-      "record": "6-3",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Miguel Cabrales",
-      "gender": "boys",
-      "competed_weight": 126,
-      "team": "Patterson",
+      "competed_weight": 157,
+      "team": "Merrill West",
       "rank": null,
       "rating": 1702,
-      "rd": 129,
-      "record": "6-2",
+      "rd": 102,
+      "record": "10-5",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -6316,14 +6463,26 @@
       "status": "provisional"
     },
     {
-      "name": "Joshua Rodriguez",
+      "name": "Gavin Hill",
       "gender": "boys",
-      "competed_weight": 157,
-      "team": "West Valley Grapplers",
+      "competed_weight": 132,
+      "team": "Gregori",
+      "rank": null,
+      "rating": 1701,
+      "rd": 105,
+      "record": "10-5",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Tyson Jones",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Folsom",
       "rank": null,
       "rating": 1701,
       "rd": 113,
-      "record": "8-4",
+      "record": "8-3",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -6388,6 +6547,18 @@
       "status": "provisional"
     },
     {
+      "name": "Daniel Young",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Whitney",
+      "rank": null,
+      "rating": 1697,
+      "rd": 143,
+      "record": "5-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Evan Ferratt",
       "gender": "boys",
       "competed_weight": 126,
@@ -6420,6 +6591,18 @@
       "rating": 1696,
       "rd": 191,
       "record": "3-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Cruz Banuelos",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Lincoln",
+      "rank": null,
+      "rating": 1695,
+      "rd": 134,
+      "record": "7-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -6492,6 +6675,30 @@
       "rating": 1692,
       "rd": 187,
       "record": "2-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Dwight Skinner Howard",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Oakdale",
+      "rank": null,
+      "rating": 1690,
+      "rd": 143,
+      "record": "5-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Johnny Van Dyk",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Escalon",
+      "rank": null,
+      "rating": 1689,
+      "rd": 144,
+      "record": "5-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -6676,6 +6883,30 @@
       "status": "provisional"
     },
     {
+      "name": "Grant Langstaff",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Granada",
+      "rank": null,
+      "rating": 1680,
+      "rd": 79,
+      "record": "13-8",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Rocky Ortiz",
+      "gender": "boys",
+      "competed_weight": 215,
+      "team": "Folsom",
+      "rank": null,
+      "rating": 1680,
+      "rd": 130,
+      "record": "4-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Jayden Wanalista",
       "gender": "boys",
       "competed_weight": 175,
@@ -6820,6 +7051,18 @@
       "status": "provisional"
     },
     {
+      "name": "Juan Pablo Rodriguez-Garcia",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Bakersfield",
+      "rank": null,
+      "rating": 1672,
+      "rd": 135,
+      "record": "4-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Cristian Torres",
       "gender": "boys",
       "competed_weight": 144,
@@ -6863,6 +7106,18 @@
       "rank": null,
       "rating": 1671,
       "rd": 165,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "JOSEPH LUND",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Tracy",
+      "rank": null,
+      "rating": 1668,
+      "rd": 153,
       "record": "3-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -6988,6 +7243,18 @@
       "status": "provisional"
     },
     {
+      "name": "Shane Petty",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Turlock",
+      "rank": null,
+      "rating": 1664,
+      "rd": 133,
+      "record": "4-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Emily Yeung",
       "gender": "girls",
       "competed_weight": 120,
@@ -7048,6 +7315,18 @@
       "status": "provisional"
     },
     {
+      "name": "Lucas Hernandez",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Bakersfield",
+      "rank": null,
+      "rating": 1658,
+      "rd": 130,
+      "record": "6-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Lawrence Varela",
       "gender": "boys",
       "competed_weight": 285,
@@ -7084,18 +7363,6 @@
       "status": "provisional"
     },
     {
-      "name": "Grant Langstaff",
-      "gender": "boys",
-      "competed_weight": 138,
-      "team": "Granada",
-      "rank": null,
-      "rating": 1657,
-      "rd": 86,
-      "record": "10-7",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Kingston Thomas",
       "gender": "boys",
       "competed_weight": 285,
@@ -7104,6 +7371,18 @@
       "rating": 1657,
       "rd": 161,
       "record": "4-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Conner McDowell",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Escalon",
+      "rank": null,
+      "rating": 1656,
+      "rd": 146,
+      "record": "4-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -7156,14 +7435,14 @@
       "status": "provisional"
     },
     {
-      "name": "Tyson Jones",
+      "name": "Bridger Stephens",
       "gender": "boys",
-      "competed_weight": 132,
-      "team": "Alpha Dawg",
+      "competed_weight": 157,
+      "team": "Bret Harte",
       "rank": null,
-      "rating": 1653,
-      "rd": 158,
-      "record": "3-2",
+      "rating": 1654,
+      "rd": 146,
+      "record": "4-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -7212,6 +7491,42 @@
       "rating": 1652,
       "rd": 178,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Micah Spradlin",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Bakersfield",
+      "rank": null,
+      "rating": 1651,
+      "rd": 112,
+      "record": "5-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Logan Martin",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Calaveras",
+      "rank": null,
+      "rating": 1651,
+      "rd": 155,
+      "record": "4-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Dominic Lopez",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Hughson",
+      "rank": null,
+      "rating": 1650,
+      "rd": 118,
+      "record": "7-3",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -7344,18 +7659,6 @@
       "rating": 1647,
       "rd": 198,
       "record": "2-1",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Micah Spradlin",
-      "gender": "boys",
-      "competed_weight": 144,
-      "team": "Bakersfield",
-      "rank": null,
-      "rating": 1646,
-      "rd": 136,
-      "record": "3-1",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -7564,6 +7867,18 @@
       "status": "provisional"
     },
     {
+      "name": "Kashlan Howard",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Golden Valley",
+      "rank": null,
+      "rating": 1640,
+      "rd": 141,
+      "record": "4-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Moises Barrios",
       "gender": "boys",
       "competed_weight": 113,
@@ -7584,6 +7899,30 @@
       "rating": 1639,
       "rd": 139,
       "record": "3-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Kyle Munoz",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Lincoln",
+      "rank": null,
+      "rating": 1638,
+      "rd": 128,
+      "record": "4-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "KOLBY DENNINGTON",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Tracy",
+      "rank": null,
+      "rating": 1638,
+      "rd": 141,
+      "record": "4-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -7696,6 +8035,18 @@
       "status": "provisional"
     },
     {
+      "name": "Mohammad Asefi",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "Grace Davis",
+      "rank": null,
+      "rating": 1632,
+      "rd": 113,
+      "record": "7-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Damien Lopez",
       "gender": "boys",
       "competed_weight": 175,
@@ -7732,14 +8083,14 @@
       "status": "provisional"
     },
     {
-      "name": "Thai Calderon",
+      "name": "Riley Nilsen",
       "gender": "boys",
-      "competed_weight": 215,
-      "team": "Bakersfield",
+      "competed_weight": 150,
+      "team": "Placer",
       "rank": null,
       "rating": 1631,
-      "rd": 132,
-      "record": "4-1",
+      "rd": 133,
+      "record": "3-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -7828,6 +8179,18 @@
       "status": "provisional"
     },
     {
+      "name": "Miguel Cabrales",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Patterson",
+      "rank": null,
+      "rating": 1629,
+      "rd": 122,
+      "record": "6-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Marcus Hawkins",
       "gender": "boys",
       "competed_weight": 144,
@@ -7888,6 +8251,18 @@
       "status": "provisional"
     },
     {
+      "name": "Thai Calderon",
+      "gender": "boys",
+      "competed_weight": 215,
+      "team": "Bakersfield",
+      "rank": null,
+      "rating": 1628,
+      "rd": 109,
+      "record": "6-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Jon Zamora",
       "gender": "boys",
       "competed_weight": 165,
@@ -7932,6 +8307,18 @@
       "rating": 1627,
       "rd": 152,
       "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Israel Mercado",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Oakdale",
+      "rank": null,
+      "rating": 1626,
+      "rd": 95,
+      "record": "9-6",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -8016,18 +8403,6 @@
       "rating": 1624,
       "rd": 175,
       "record": "3-1",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Easton Glanville",
-      "gender": "boys",
-      "competed_weight": 190,
-      "team": "Oakdale",
-      "rank": null,
-      "rating": 1623,
-      "rd": 93,
-      "record": "10-6",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -8284,6 +8659,18 @@
       "status": "provisional"
     },
     {
+      "name": "Arliss Kosta",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Calaveras",
+      "rank": null,
+      "rating": 1617,
+      "rd": 159,
+      "record": "3-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Kingston Tran",
       "gender": "boys",
       "competed_weight": 126,
@@ -8328,18 +8715,6 @@
       "rating": 1615,
       "rd": 140,
       "record": "4-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Israel Mercado",
-      "gender": "boys",
-      "competed_weight": 175,
-      "team": "Oakdale",
-      "rank": null,
-      "rating": 1614,
-      "rd": 106,
-      "record": "7-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -8404,18 +8779,6 @@
       "status": "provisional"
     },
     {
-      "name": "Jayden Perez",
-      "gender": "boys",
-      "competed_weight": 150,
-      "team": "Turlock Wrestling",
-      "rank": null,
-      "rating": 1613,
-      "rd": 137,
-      "record": "5-3",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Ryan Romero",
       "gender": "boys",
       "competed_weight": 144,
@@ -8428,14 +8791,26 @@
       "status": "provisional"
     },
     {
-      "name": "Mohammad Asefi",
+      "name": "Easton Glanville",
       "gender": "boys",
-      "competed_weight": 106,
-      "team": "Grace Davis",
+      "competed_weight": 190,
+      "team": "Oakdale",
       "rank": null,
       "rating": 1612,
-      "rd": 146,
-      "record": "4-2",
+      "rd": 84,
+      "record": "13-8",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Forest Dull",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Whitney",
+      "rank": null,
+      "rating": 1612,
+      "rd": 92,
+      "record": "11-6",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -8668,6 +9043,18 @@
       "status": "provisional"
     },
     {
+      "name": "Max Lomboy",
+      "gender": "boys",
+      "competed_weight": 285,
+      "team": "Palma",
+      "rank": null,
+      "rating": 1605,
+      "rd": 162,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Angel Bombela",
       "gender": "boys",
       "competed_weight": 120,
@@ -8736,6 +9123,18 @@
       "rating": 1603,
       "rd": 118,
       "record": "5-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Benjamin Bennett",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Golden Valley",
+      "rank": null,
+      "rating": 1603,
+      "rd": 158,
+      "record": "3-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -8908,6 +9307,18 @@
       "status": "provisional"
     },
     {
+      "name": "Ryder Dewan",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Whitney",
+      "rank": null,
+      "rating": 1598,
+      "rd": 164,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Houston Schnieder",
       "gender": "boys",
       "competed_weight": 126,
@@ -8964,6 +9375,18 @@
       "rating": 1597,
       "rd": 184,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Mason Shaw",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Enochs",
+      "rank": null,
+      "rating": 1596,
+      "rd": 145,
+      "record": "5-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -9084,18 +9507,6 @@
       "rating": 1591,
       "rd": 172,
       "record": "3-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Forest Dull",
-      "gender": "boys",
-      "competed_weight": 126,
-      "team": "Usa Gold",
-      "rank": null,
-      "rating": 1590,
-      "rd": 112,
-      "record": "7-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -9328,13 +9739,13 @@
       "status": "provisional"
     },
     {
-      "name": "Dominic Lopez",
+      "name": "Santino Breshears",
       "gender": "boys",
-      "competed_weight": 150,
-      "team": "Hughson",
+      "competed_weight": 165,
+      "team": "Central Valley",
       "rank": null,
       "rating": 1584,
-      "rd": 148,
+      "rd": 150,
       "record": "4-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -9348,6 +9759,18 @@
       "rating": 1584,
       "rd": 158,
       "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Anthony Gonzales",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Whitney",
+      "rank": null,
+      "rating": 1583,
+      "rd": 127,
+      "record": "4-3",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -9496,6 +9919,18 @@
       "status": "provisional"
     },
     {
+      "name": "Brady Silva",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Folsom",
+      "rank": null,
+      "rating": 1579,
+      "rd": 165,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Jacob Amaro",
       "gender": "boys",
       "competed_weight": 106,
@@ -9504,6 +9939,18 @@
       "rating": 1579,
       "rd": 184,
       "record": "2-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Benson Tanner",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Del Oro",
+      "rank": null,
+      "rating": 1578,
+      "rd": 114,
+      "record": "4-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -9736,6 +10183,18 @@
       "status": "provisional"
     },
     {
+      "name": "Carson Smith",
+      "gender": "boys",
+      "competed_weight": 285,
+      "team": "Clovis North",
+      "rank": null,
+      "rating": 1570,
+      "rd": 84,
+      "record": "13-9",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Vicente Cordoza",
       "gender": "boys",
       "competed_weight": 285,
@@ -9940,14 +10399,14 @@
       "status": "provisional"
     },
     {
-      "name": "Augustine Munoz",
+      "name": "NOAH NOORI",
       "gender": "boys",
-      "competed_weight": 138,
-      "team": "Patterson",
+      "competed_weight": 113,
+      "team": "Tracy",
       "rank": null,
-      "rating": 1564,
-      "rd": 148,
-      "record": "4-2",
+      "rating": 1563,
+      "rd": 151,
+      "record": "3-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -10072,6 +10531,18 @@
       "status": "provisional"
     },
     {
+      "name": "Luke Harris",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Whitney",
+      "rank": null,
+      "rating": 1559,
+      "rd": 127,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Matthew Deller",
       "gender": "boys",
       "competed_weight": 157,
@@ -10140,6 +10611,18 @@
       "rating": 1559,
       "rd": 177,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Avery Jones",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Oakdale",
+      "rank": null,
+      "rating": 1558,
+      "rd": 97,
+      "record": "6-6",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -10264,18 +10747,6 @@
       "status": "provisional"
     },
     {
-      "name": "Mattius Gonzalez",
-      "gender": "boys",
-      "competed_weight": 157,
-      "team": "Turlock Wrestling",
-      "rank": null,
-      "rating": 1554,
-      "rd": 120,
-      "record": "6-5",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Ava Perez",
       "gender": "girls",
       "competed_weight": 130,
@@ -10308,6 +10779,18 @@
       "rating": 1554,
       "rd": 184,
       "record": "2-1",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Mattius Gonzalez",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Turlock",
+      "rank": null,
+      "rating": 1553,
+      "rd": 104,
+      "record": "8-7",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -10468,6 +10951,18 @@
       "status": "provisional"
     },
     {
+      "name": "Dylan Morton",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Redwood",
+      "rank": null,
+      "rating": 1549,
+      "rd": 92,
+      "record": "9-6",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Jesse Chavez jr.",
       "gender": "boys",
       "competed_weight": 126,
@@ -10552,18 +11047,6 @@
       "status": "provisional"
     },
     {
-      "name": "Benson Tanner",
-      "gender": "boys",
-      "competed_weight": 138,
-      "team": "Usa Gold",
-      "rank": null,
-      "rating": 1547,
-      "rd": 141,
-      "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Jonathan Noguera",
       "gender": "boys",
       "competed_weight": 132,
@@ -10612,6 +11095,18 @@
       "status": "provisional"
     },
     {
+      "name": "Landon Hepstall",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "Oakdale",
+      "rank": null,
+      "rating": 1546,
+      "rd": 152,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Angelina Gonzalez",
       "gender": "girls",
       "competed_weight": 125,
@@ -10636,6 +11131,30 @@
       "status": "provisional"
     },
     {
+      "name": "Brandon Feng",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Oak Ridge",
+      "rank": null,
+      "rating": 1545,
+      "rd": 133,
+      "record": "5-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Justin Giard",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Whitney",
+      "rank": null,
+      "rating": 1545,
+      "rd": 140,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Juan Ruiz",
       "gender": "boys",
       "competed_weight": 144,
@@ -10656,6 +11175,18 @@
       "rating": 1545,
       "rd": 162,
       "record": "3-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Drake Mello",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Durham",
+      "rank": null,
+      "rating": 1544,
+      "rd": 102,
+      "record": "7-5",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -10732,6 +11263,18 @@
       "status": "provisional"
     },
     {
+      "name": "Jayden Howell",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Sonora",
+      "rank": null,
+      "rating": 1542,
+      "rd": 164,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Jeriah Payne",
       "gender": "boys",
       "competed_weight": 157,
@@ -10740,6 +11283,18 @@
       "rating": 1542,
       "rd": 165,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Jayden Perez",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Turlock",
+      "rank": null,
+      "rating": 1541,
+      "rd": 128,
+      "record": "5-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -10764,18 +11319,6 @@
       "rating": 1541,
       "rd": 163,
       "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Avery Jones",
-      "gender": "boys",
-      "competed_weight": 157,
-      "team": "Oakdale",
-      "rank": null,
-      "rating": 1540,
-      "rd": 111,
-      "record": "4-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -10816,6 +11359,18 @@
       "status": "provisional"
     },
     {
+      "name": "Bryce Butcherine",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Whitney",
+      "rank": null,
+      "rating": 1538,
+      "rd": 171,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Zachary Wong",
       "gender": "boys",
       "competed_weight": 113,
@@ -10852,18 +11407,6 @@
       "status": "provisional"
     },
     {
-      "name": "Cole Lima",
-      "gender": "boys",
-      "competed_weight": 144,
-      "team": "",
-      "rank": null,
-      "rating": 1536,
-      "rd": 137,
-      "record": "5-3",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Pranav Veluri",
       "gender": "boys",
       "competed_weight": 175,
@@ -10888,6 +11431,18 @@
       "status": "provisional"
     },
     {
+      "name": "Cole Lima",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Gregori",
+      "rank": null,
+      "rating": 1535,
+      "rd": 117,
+      "record": "6-5",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Angelo Ortega",
       "gender": "boys",
       "competed_weight": 126,
@@ -10900,18 +11455,6 @@
       "status": "provisional"
     },
     {
-      "name": "Isaiah Peterson-Moore",
-      "gender": "boys",
-      "competed_weight": 138,
-      "team": "Granada",
-      "rank": null,
-      "rating": 1535,
-      "rd": 155,
-      "record": "3-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Saul Martinez",
       "gender": "boys",
       "competed_weight": 215,
@@ -10920,6 +11463,18 @@
       "rating": 1535,
       "rd": 162,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Logan Tran",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Granada",
+      "rank": null,
+      "rating": 1534,
+      "rd": 98,
+      "record": "10-8",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -10984,6 +11539,18 @@
       "status": "provisional"
     },
     {
+      "name": "Santino Rossi",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Oak Ridge",
+      "rank": null,
+      "rating": 1533,
+      "rd": 141,
+      "record": "4-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Matthew Boutchee",
       "gender": "boys",
       "competed_weight": 106,
@@ -11032,18 +11599,6 @@
       "status": "provisional"
     },
     {
-      "name": "Dylan Morton",
-      "gender": "boys",
-      "competed_weight": 138,
-      "team": "Brawlers Wrestling Club",
-      "rank": null,
-      "rating": 1532,
-      "rd": 106,
-      "record": "7-4",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Roc Greer",
       "gender": "boys",
       "competed_weight": 126,
@@ -11080,6 +11635,18 @@
       "status": "provisional"
     },
     {
+      "name": "Augustine Munoz",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Patterson",
+      "rank": null,
+      "rating": 1531,
+      "rd": 113,
+      "record": "7-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Colin Tran",
       "gender": "boys",
       "competed_weight": 144,
@@ -11112,6 +11679,18 @@
       "rating": 1531,
       "rd": 165,
       "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Darien Respicio",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Lincoln",
+      "rank": null,
+      "rating": 1530,
+      "rd": 111,
+      "record": "4-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -11200,18 +11779,6 @@
       "status": "provisional"
     },
     {
-      "name": "Carson Smith",
-      "gender": "boys",
-      "competed_weight": 285,
-      "team": "Clovis North",
-      "rank": null,
-      "rating": 1527,
-      "rd": 92,
-      "record": "10-8",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Sophia Plascencia",
       "gender": "girls",
       "competed_weight": 100,
@@ -11220,6 +11787,18 @@
       "rating": 1527,
       "rd": 126,
       "record": "5-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Rex Kohner",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Redwood",
+      "rank": null,
+      "rating": 1527,
+      "rd": 129,
+      "record": "5-3",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -11280,6 +11859,18 @@
       "rating": 1526,
       "rd": 152,
       "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Ryan Lew",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Lincoln",
+      "rank": null,
+      "rating": 1525,
+      "rd": 113,
+      "record": "4-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -11368,6 +11959,18 @@
       "status": "provisional"
     },
     {
+      "name": "Kael Rangel",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Ripon",
+      "rank": null,
+      "rating": 1524,
+      "rd": 190,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Peyton Bowlin",
       "gender": "boys",
       "competed_weight": 132,
@@ -11376,6 +11979,18 @@
       "rating": 1523,
       "rd": 105,
       "record": "8-6",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Alonso Sanchez",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Downey",
+      "rank": null,
+      "rating": 1523,
+      "rd": 147,
+      "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -11632,6 +12247,18 @@
       "status": "provisional"
     },
     {
+      "name": "ANDRES CANELA",
+      "gender": "boys",
+      "competed_weight": 285,
+      "team": "Benicia",
+      "rank": null,
+      "rating": 1517,
+      "rd": 173,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Caiden Stewart",
       "gender": "boys",
       "competed_weight": 150,
@@ -11795,6 +12422,18 @@
       "rank": null,
       "rating": 1513,
       "rd": 148,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Austin Guerrero",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Nevada Union",
+      "rank": null,
+      "rating": 1513,
+      "rd": 160,
       "record": "3-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -12052,6 +12691,18 @@
       "status": "provisional"
     },
     {
+      "name": "Israel Juarez",
+      "gender": "boys",
+      "competed_weight": 215,
+      "team": "Manteca",
+      "rank": null,
+      "rating": 1507,
+      "rd": 170,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Marcus Munoz",
       "gender": "boys",
       "competed_weight": 113,
@@ -12184,18 +12835,6 @@
       "status": "provisional"
     },
     {
-      "name": "Darien Respicio",
-      "gender": "boys",
-      "competed_weight": 126,
-      "team": "Lincoln HS",
-      "rank": null,
-      "rating": 1501,
-      "rd": 138,
-      "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Matthew Linares",
       "gender": "boys",
       "competed_weight": 215,
@@ -12288,6 +12927,18 @@
       "rating": 1500,
       "rd": 136,
       "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Bradley Zamora",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Oak Ridge",
+      "rank": null,
+      "rating": 1500,
+      "rd": 141,
+      "record": "4-3",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -12484,6 +13135,18 @@
       "status": "provisional"
     },
     {
+      "name": "Daniel Fanucchi",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Palma",
+      "rank": null,
+      "rating": 1495,
+      "rd": 154,
+      "record": "2-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Ahmad s Niazi",
       "gender": "boys",
       "competed_weight": 132,
@@ -12532,6 +13195,18 @@
       "status": "provisional"
     },
     {
+      "name": "Sebastian Silva",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Palma",
+      "rank": null,
+      "rating": 1493,
+      "rd": 159,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Alexis Castaneda",
       "gender": "girls",
       "competed_weight": 115,
@@ -12552,6 +13227,18 @@
       "rating": 1493,
       "rd": 176,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Christian Sotelo",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Golden Valley",
+      "rank": null,
+      "rating": 1493,
+      "rd": 179,
+      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -12616,6 +13303,30 @@
       "status": "provisional"
     },
     {
+      "name": "Owen Santos",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "Granada",
+      "rank": null,
+      "rating": 1490,
+      "rd": 127,
+      "record": "4-5",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Phoenix Clarke",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Sutter",
+      "rank": null,
+      "rating": 1490,
+      "rd": 156,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Cash Rael",
       "gender": "boys",
       "competed_weight": 126,
@@ -12624,6 +13335,18 @@
       "rating": 1490,
       "rd": 161,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Tegan Smith-Jones",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Folsom",
+      "rank": null,
+      "rating": 1490,
+      "rd": 163,
+      "record": "3-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -12664,14 +13387,14 @@
       "status": "provisional"
     },
     {
-      "name": "Brandon Feng",
+      "name": "Isaiah Peterson-Moore",
       "gender": "boys",
-      "competed_weight": 126,
-      "team": "Oak Ridge",
+      "competed_weight": 138,
+      "team": "Granada",
       "rank": null,
-      "rating": 1490,
-      "rd": 186,
-      "record": "2-2",
+      "rating": 1489,
+      "rd": 117,
+      "record": "5-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -12708,18 +13431,6 @@
       "rating": 1488,
       "rd": 95,
       "record": "8-6",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Freddy Luna",
-      "gender": "boys",
-      "competed_weight": 285,
-      "team": "Turlock Wrestling",
-      "rank": null,
-      "rating": 1488,
-      "rd": 122,
-      "record": "3-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -12923,6 +13634,18 @@
       "rank": null,
       "rating": 1485,
       "rd": 163,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Claudio Vazquez",
+      "gender": "boys",
+      "competed_weight": 215,
+      "team": "Downey",
+      "rank": null,
+      "rating": 1485,
+      "rd": 171,
       "record": "3-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -13252,6 +13975,18 @@
       "status": "provisional"
     },
     {
+      "name": "Jacob Morales",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Escalon",
+      "rank": null,
+      "rating": 1476,
+      "rd": 194,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Karyce Gonzales",
       "gender": "girls",
       "competed_weight": 130,
@@ -13272,18 +14007,6 @@
       "rating": 1475,
       "rd": 164,
       "record": "2-4",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Theodore Sierra",
-      "gender": "boys",
-      "competed_weight": 175,
-      "team": "Golden West",
-      "rank": null,
-      "rating": 1474,
-      "rd": 157,
-      "record": "3-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -13384,6 +14107,18 @@
       "status": "provisional"
     },
     {
+      "name": "Freddy Luna",
+      "gender": "boys",
+      "competed_weight": 285,
+      "team": "Turlock",
+      "rank": null,
+      "rating": 1472,
+      "rd": 110,
+      "record": "4-5",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Anakin Alderete",
       "gender": "boys",
       "competed_weight": 165,
@@ -13444,6 +14179,30 @@
       "status": "provisional"
     },
     {
+      "name": "Theodore Sierra",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Golden West",
+      "rank": null,
+      "rating": 1470,
+      "rd": 137,
+      "record": "4-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Roy Tolosa Jr.",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Patterson",
+      "rank": null,
+      "rating": 1470,
+      "rd": 141,
+      "record": "4-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Dylan Duszynski",
       "gender": "boys",
       "competed_weight": 120,
@@ -13456,13 +14215,13 @@
       "status": "provisional"
     },
     {
-      "name": "Ethan Sereno",
+      "name": "Victor Altamirano",
       "gender": "boys",
-      "competed_weight": 157,
-      "team": "Manteca",
+      "competed_weight": 215,
+      "team": "Central Valley",
       "rank": null,
       "rating": 1470,
-      "rd": 172,
+      "rd": 165,
       "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -13612,6 +14371,18 @@
       "status": "provisional"
     },
     {
+      "name": "Gabriel Richards",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Golden Valley",
+      "rank": null,
+      "rating": 1467,
+      "rd": 126,
+      "record": "2-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Caleb Mihalcoe",
       "gender": "boys",
       "competed_weight": 190,
@@ -13708,18 +14479,6 @@
       "status": "provisional"
     },
     {
-      "name": "Logan Tran",
-      "gender": "boys",
-      "competed_weight": 120,
-      "team": "Livermore Elite Wc",
-      "rank": null,
-      "rating": 1464,
-      "rd": 115,
-      "record": "7-6",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Julian Rodriguez",
       "gender": "boys",
       "competed_weight": 120,
@@ -13804,14 +14563,14 @@
       "status": "provisional"
     },
     {
-      "name": "Ayden Pease",
+      "name": "Marcus Troxell",
       "gender": "boys",
-      "competed_weight": 175,
-      "team": "Patterson",
+      "competed_weight": 138,
+      "team": "Oakdale",
       "rank": null,
       "rating": 1462,
-      "rd": 173,
-      "record": "2-2",
+      "rd": 93,
+      "record": "8-10",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -13828,18 +14587,6 @@
       "status": "provisional"
     },
     {
-      "name": "Drake Mello",
-      "gender": "boys",
-      "competed_weight": 175,
-      "team": "Durham Wrestling Club",
-      "rank": null,
-      "rating": 1461,
-      "rd": 118,
-      "record": "4-4",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Brandon Gomes",
       "gender": "boys",
       "competed_weight": 120,
@@ -13848,6 +14595,18 @@
       "rating": 1461,
       "rd": 158,
       "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "BENJAMIN ORMONDE",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Tracy",
+      "rank": null,
+      "rating": 1461,
+      "rd": 184,
+      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -13931,18 +14690,6 @@
       "rank": null,
       "rating": 1459,
       "rd": 171,
-      "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Braxton Unson",
-      "gender": "boys",
-      "competed_weight": 132,
-      "team": "Benicia WC",
-      "rank": null,
-      "rating": 1458,
-      "rd": 161,
       "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -14032,6 +14779,30 @@
       "status": "provisional"
     },
     {
+      "name": "David Anica Garcia",
+      "gender": "boys",
+      "competed_weight": 215,
+      "team": "Patterson",
+      "rank": null,
+      "rating": 1455,
+      "rd": 108,
+      "record": "4-5",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Ayden Pease",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Patterson",
+      "rank": null,
+      "rating": 1455,
+      "rd": 123,
+      "record": "5-5",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Nick Rendon",
       "gender": "boys",
       "competed_weight": 190,
@@ -14104,18 +14875,6 @@
       "status": "provisional"
     },
     {
-      "name": "David Miranda",
-      "gender": "boys",
-      "competed_weight": 215,
-      "team": "Grace Davis",
-      "rank": null,
-      "rating": 1454,
-      "rd": 175,
-      "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Joseph Fields",
       "gender": "boys",
       "competed_weight": 165,
@@ -14135,18 +14894,6 @@
       "rank": null,
       "rating": 1453,
       "rd": 171,
-      "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Daniel Guerra",
-      "gender": "boys",
-      "competed_weight": 132,
-      "team": "Grace Davis",
-      "rank": null,
-      "rating": 1453,
-      "rd": 175,
       "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -14272,6 +15019,18 @@
       "status": "provisional"
     },
     {
+      "name": "Skylor Verdone",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Nevada Union",
+      "rank": null,
+      "rating": 1451,
+      "rd": 184,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Evan McClendon",
       "gender": "boys",
       "competed_weight": 113,
@@ -14320,6 +15079,18 @@
       "status": "provisional"
     },
     {
+      "name": "Joshua Soroka",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Oak Ridge",
+      "rank": null,
+      "rating": 1450,
+      "rd": 171,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Noeah Merrill",
       "gender": "boys",
       "competed_weight": 165,
@@ -14352,18 +15123,6 @@
       "rating": 1449,
       "rd": 135,
       "record": "4-3",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Rex Kohner",
-      "gender": "boys",
-      "competed_weight": 113,
-      "team": "Unattached",
-      "rank": null,
-      "rating": 1449,
-      "rd": 158,
-      "record": "3-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -14416,6 +15175,18 @@
       "status": "provisional"
     },
     {
+      "name": "Salim Shami",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Oak Ridge",
+      "rank": null,
+      "rating": 1448,
+      "rd": 163,
+      "record": "3-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Halo Neufville",
       "gender": "girls",
       "competed_weight": 135,
@@ -14448,6 +15219,30 @@
       "rating": 1448,
       "rd": 197,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Mokhtar Sultani",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Grace Davis",
+      "rank": null,
+      "rating": 1447,
+      "rd": 105,
+      "record": "6-7",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "David Miranda",
+      "gender": "boys",
+      "competed_weight": 215,
+      "team": "Grace Davis",
+      "rank": null,
+      "rating": 1447,
+      "rd": 131,
+      "record": "4-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -14508,6 +15303,18 @@
       "rating": 1447,
       "rd": 180,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Owen Barringer",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Manteca",
+      "rank": null,
+      "rating": 1446,
+      "rd": 138,
+      "record": "4-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -14603,6 +15410,18 @@
       "rank": null,
       "rating": 1444,
       "rd": 176,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Israel Garcia",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Central Valley",
+      "rank": null,
+      "rating": 1444,
+      "rd": 193,
       "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -14740,6 +15559,18 @@
       "status": "provisional"
     },
     {
+      "name": "Wyatt Gilstrap",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Oakdale",
+      "rank": null,
+      "rating": 1442,
+      "rd": 186,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Sophia Amezquita",
       "gender": "girls",
       "competed_weight": 123,
@@ -14748,6 +15579,18 @@
       "rating": 1442,
       "rd": 191,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Jaidyn Bassard",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Enochs",
+      "rank": null,
+      "rating": 1441,
+      "rd": 147,
+      "record": "3-3",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -14836,6 +15679,30 @@
       "status": "provisional"
     },
     {
+      "name": "Dylan Yanez",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Manteca",
+      "rank": null,
+      "rating": 1440,
+      "rd": 182,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Xavier Meza",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Calaveras",
+      "rank": null,
+      "rating": 1439,
+      "rd": 166,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Audllio Valencia",
       "gender": "boys",
       "competed_weight": 165,
@@ -14856,6 +15723,18 @@
       "rating": 1439,
       "rd": 176,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Cash Day",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Bret Harte",
+      "rank": null,
+      "rating": 1439,
+      "rd": 186,
+      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -15016,6 +15895,18 @@
       "status": "provisional"
     },
     {
+      "name": "Albert Brown iv",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Placer",
+      "rank": null,
+      "rating": 1435,
+      "rd": 145,
+      "record": "4-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Hendrix Nguyen",
       "gender": "boys",
       "competed_weight": 138,
@@ -15023,6 +15914,18 @@
       "rank": null,
       "rating": 1435,
       "rd": 176,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Santiago Cervantes",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Downey",
+      "rank": null,
+      "rating": 1435,
+      "rd": 180,
       "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -15096,6 +15999,18 @@
       "rating": 1434,
       "rd": 182,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Jacob Lee",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Oakdale",
+      "rank": null,
+      "rating": 1433,
+      "rd": 95,
+      "record": "8-9",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -15184,18 +16099,6 @@
       "status": "provisional"
     },
     {
-      "name": "Roy Tolosa Jr.",
-      "gender": "boys",
-      "competed_weight": 144,
-      "team": "Patterson",
-      "rank": null,
-      "rating": 1433,
-      "rd": 176,
-      "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Vicente Cardoza",
       "gender": "boys",
       "competed_weight": 285,
@@ -15228,6 +16131,18 @@
       "rating": 1431,
       "rd": 154,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Xavier Solis",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Golden Valley",
+      "rank": null,
+      "rating": 1431,
+      "rd": 183,
+      "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -15280,6 +16195,18 @@
       "status": "provisional"
     },
     {
+      "name": "Alexis Yanez Rios",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Golden Valley",
+      "rank": null,
+      "rating": 1430,
+      "rd": 185,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Jacob Gonzalez",
       "gender": "boys",
       "competed_weight": 113,
@@ -15304,18 +16231,6 @@
       "status": "provisional"
     },
     {
-      "name": "Daniel Resa",
-      "gender": "boys",
-      "competed_weight": 144,
-      "team": "Golden West",
-      "rank": null,
-      "rating": 1430,
-      "rd": 198,
-      "record": "1-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Matt Pelayo",
       "gender": "boys",
       "competed_weight": 132,
@@ -15336,6 +16251,30 @@
       "rating": 1429,
       "rd": 126,
       "record": "4-5",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Ethan Sereno",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Manteca",
+      "rank": null,
+      "rating": 1429,
+      "rd": 132,
+      "record": "4-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Roman Alcerreca",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Manteca",
+      "rank": null,
+      "rating": 1429,
+      "rd": 166,
+      "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -15372,18 +16311,6 @@
       "rating": 1429,
       "rd": 195,
       "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Jacob Lee",
-      "gender": "boys",
-      "competed_weight": 120,
-      "team": "Oakdale",
-      "rank": null,
-      "rating": 1428,
-      "rd": 112,
-      "record": "6-6",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -15444,18 +16371,6 @@
       "rating": 1427,
       "rd": 181,
       "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Anthony Cebellos",
-      "gender": "boys",
-      "competed_weight": 106,
-      "team": "Golden West",
-      "rank": null,
-      "rating": 1427,
-      "rd": 193,
-      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -15556,6 +16471,18 @@
       "status": "provisional"
     },
     {
+      "name": "Wyatt Quentmeyer",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "Nevada Union",
+      "rank": null,
+      "rating": 1425,
+      "rd": 178,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Derek Medina Rodriguez",
       "gender": "boys",
       "competed_weight": 175,
@@ -15575,18 +16502,6 @@
       "rank": null,
       "rating": 1424,
       "rd": 175,
-      "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Pierce Blind",
-      "gender": "boys",
-      "competed_weight": 132,
-      "team": "Bakersfield",
-      "rank": null,
-      "rating": 1424,
-      "rd": 176,
       "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -15652,18 +16567,6 @@
       "status": "provisional"
     },
     {
-      "name": "Ryan Shirazi",
-      "gender": "boys",
-      "competed_weight": 113,
-      "team": "De La Salle",
-      "rank": null,
-      "rating": 1423,
-      "rd": 122,
-      "record": "5-5",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Jerimiah Barrera",
       "gender": "boys",
       "competed_weight": 190,
@@ -15671,6 +16574,18 @@
       "rank": null,
       "rating": 1423,
       "rd": 182,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Jeydan Saing",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Johanson",
+      "rank": null,
+      "rating": 1423,
+      "rd": 184,
       "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -15892,6 +16807,18 @@
       "status": "provisional"
     },
     {
+      "name": "Adrian Quintero",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Downey",
+      "rank": null,
+      "rating": 1418,
+      "rd": 160,
+      "record": "2-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Ryan Farrell",
       "gender": "boys",
       "competed_weight": 165,
@@ -15916,6 +16843,18 @@
       "status": "provisional"
     },
     {
+      "name": "Ryan Shirazi",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "De La Salle",
+      "rank": null,
+      "rating": 1417,
+      "rd": 100,
+      "record": "7-8",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Marthlyn Barrera",
       "gender": "girls",
       "competed_weight": 123,
@@ -15924,6 +16863,18 @@
       "rating": 1417,
       "rd": 133,
       "record": "4-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Daniel Resa",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Golden West",
+      "rank": null,
+      "rating": 1417,
+      "rd": 135,
+      "record": "3-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -15984,6 +16935,18 @@
       "rating": 1416,
       "rd": 178,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Braxton Unson",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Benicia",
+      "rank": null,
+      "rating": 1415,
+      "rd": 131,
+      "record": "3-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -16108,30 +17071,6 @@
       "status": "provisional"
     },
     {
-      "name": "David Anica Garcia",
-      "gender": "boys",
-      "competed_weight": 285,
-      "team": "Patterson",
-      "rank": null,
-      "rating": 1413,
-      "rd": 140,
-      "record": "1-3",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Albert Brown iv",
-      "gender": "boys",
-      "competed_weight": 120,
-      "team": "Auburn Outlaws",
-      "rank": null,
-      "rating": 1413,
-      "rd": 180,
-      "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Aaliyah Kemplin",
       "gender": "girls",
       "competed_weight": 110,
@@ -16180,6 +17119,18 @@
       "status": "provisional"
     },
     {
+      "name": "Kai Phimmasone",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "Whitney",
+      "rank": null,
+      "rating": 1412,
+      "rd": 183,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Rylan Chittaphong",
       "gender": "boys",
       "competed_weight": 190,
@@ -16212,6 +17163,18 @@
       "rating": 1410,
       "rd": 150,
       "record": "2-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Chris Clements",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Summerville",
+      "rank": null,
+      "rating": 1410,
+      "rd": 176,
+      "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -16288,6 +17251,42 @@
       "status": "provisional"
     },
     {
+      "name": "Logan Caldwell",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Clovis North",
+      "rank": null,
+      "rating": 1409,
+      "rd": 189,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Andrew Gomez",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Granada",
+      "rank": null,
+      "rating": 1408,
+      "rd": 91,
+      "record": "9-11",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Pierce Blind",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Bakersfield",
+      "rank": null,
+      "rating": 1408,
+      "rd": 139,
+      "record": "3-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Brandon Lin",
       "gender": "boys",
       "competed_weight": 113,
@@ -16344,18 +17343,6 @@
       "rating": 1407,
       "rd": 129,
       "record": "3-4",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Owen Santos",
-      "gender": "boys",
-      "competed_weight": 113,
-      "team": "Granada",
-      "rank": null,
-      "rating": 1407,
-      "rd": 146,
-      "record": "2-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -16432,6 +17419,18 @@
       "status": "provisional"
     },
     {
+      "name": "Abbas Akhundzada",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Gregori",
+      "rank": null,
+      "rating": 1406,
+      "rd": 200,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Gavin Stalsworth",
       "gender": "boys",
       "competed_weight": 132,
@@ -16440,6 +17439,18 @@
       "rating": 1405,
       "rd": 153,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Aiden Cisneros",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Ceres",
+      "rank": null,
+      "rating": 1405,
+      "rd": 168,
+      "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -16512,18 +17523,6 @@
       "rating": 1404,
       "rd": 198,
       "record": "1-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Kincaid Marin",
-      "gender": "boys",
-      "competed_weight": 106,
-      "team": "Patterson",
-      "rank": null,
-      "rating": 1403,
-      "rd": 170,
-      "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -16624,18 +17623,6 @@
       "status": "provisional"
     },
     {
-      "name": "Andrew Gomez",
-      "gender": "boys",
-      "competed_weight": 144,
-      "team": "Granada",
-      "rank": null,
-      "rating": 1400,
-      "rd": 105,
-      "record": "6-9",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Mason Jasper",
       "gender": "boys",
       "competed_weight": 126,
@@ -16644,6 +17631,18 @@
       "rating": 1400,
       "rd": 121,
       "record": "5-6",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Houston Sizuela",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Escalon",
+      "rank": null,
+      "rating": 1400,
+      "rd": 138,
+      "record": "1-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -16744,14 +17743,14 @@
       "status": "provisional"
     },
     {
-      "name": "Matthew Sprague",
+      "name": "Samuel Rodriguez",
       "gender": "boys",
-      "competed_weight": 165,
-      "team": "Mlwc",
+      "competed_weight": 138,
+      "team": "Turlock",
       "rank": null,
-      "rating": 1399,
-      "rd": 198,
-      "record": "1-2",
+      "rating": 1398,
+      "rd": 135,
+      "record": "3-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -16800,18 +17799,6 @@
       "rating": 1397,
       "rd": 179,
       "record": "1-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Mokhtar Sultani",
-      "gender": "boys",
-      "competed_weight": 132,
-      "team": "Grace Davis",
-      "rank": null,
-      "rating": 1396,
-      "rd": 139,
-      "record": "3-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -16896,18 +17883,6 @@
       "rating": 1394,
       "rd": 178,
       "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Micah Banderas",
-      "gender": "boys",
-      "competed_weight": 120,
-      "team": "West Valley",
-      "rank": null,
-      "rating": 1394,
-      "rd": 188,
-      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -17056,6 +18031,42 @@
       "status": "provisional"
     },
     {
+      "name": "Carmelo Lagana",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Palma",
+      "rank": null,
+      "rating": 1391,
+      "rd": 190,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Antonio Hurtado",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "Golden Valley",
+      "rank": null,
+      "rating": 1391,
+      "rd": 197,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Cyrus Tamplen",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "De La Salle",
+      "rank": null,
+      "rating": 1390,
+      "rd": 155,
+      "record": "2-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Nathan Perez",
       "gender": "boys",
       "competed_weight": 175,
@@ -17087,6 +18098,18 @@
       "rank": null,
       "rating": 1389,
       "rd": 193,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Jack Carpenter",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Oak Ridge",
+      "rank": null,
+      "rating": 1389,
+      "rd": 198,
       "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -17212,6 +18235,18 @@
       "status": "provisional"
     },
     {
+      "name": "Isaiah Thisius",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Nevada Union",
+      "rank": null,
+      "rating": 1386,
+      "rd": 193,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Christian Garcia",
       "gender": "boys",
       "competed_weight": 144,
@@ -17272,6 +18307,18 @@
       "status": "provisional"
     },
     {
+      "name": "Logan Ohlmeyer",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Oak Ridge",
+      "rank": null,
+      "rating": 1384,
+      "rd": 194,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Chris Bahena",
       "gender": "boys",
       "competed_weight": 190,
@@ -17292,18 +18339,6 @@
       "rating": 1382,
       "rd": 157,
       "record": "2-3",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Fulton Stanhope",
-      "gender": "boys",
-      "competed_weight": 120,
-      "team": "Hughson",
-      "rank": null,
-      "rating": 1382,
-      "rd": 183,
-      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -17364,6 +18399,18 @@
       "rating": 1380,
       "rd": 124,
       "record": "4-6",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Micah Banderas",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Merrill West",
+      "rank": null,
+      "rating": 1380,
+      "rd": 139,
+      "record": "3-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -17464,18 +18511,6 @@
       "status": "provisional"
     },
     {
-      "name": "Donavin Decena",
-      "gender": "boys",
-      "competed_weight": 190,
-      "team": "Central Valley High School",
-      "rank": null,
-      "rating": 1379,
-      "rd": 178,
-      "record": "2-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Michael Mondugno",
       "gender": "boys",
       "competed_weight": 132,
@@ -17512,18 +18547,6 @@
       "status": "provisional"
     },
     {
-      "name": "Houston Sizuela",
-      "gender": "boys",
-      "competed_weight": 132,
-      "team": "Escalon Wrestling",
-      "rank": null,
-      "rating": 1378,
-      "rd": 160,
-      "record": "0-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Miguel Zuniga",
       "gender": "boys",
       "competed_weight": 132,
@@ -17544,6 +18567,18 @@
       "rating": 1378,
       "rd": 198,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Nico Katz",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Hughson",
+      "rank": null,
+      "rating": 1377,
+      "rd": 150,
+      "record": "2-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -17824,6 +18859,18 @@
       "status": "provisional"
     },
     {
+      "name": "Lorenzo Sereno",
+      "gender": "boys",
+      "competed_weight": 285,
+      "team": "Manteca",
+      "rank": null,
+      "rating": 1373,
+      "rd": 177,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Annabella Lopez",
       "gender": "girls",
       "competed_weight": 170,
@@ -17855,6 +18902,18 @@
       "rank": null,
       "rating": 1373,
       "rd": 195,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Santino Orlowski",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Palma",
+      "rank": null,
+      "rating": 1372,
+      "rd": 189,
       "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -18148,6 +19207,18 @@
       "status": "provisional"
     },
     {
+      "name": "Owen Smith",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Sonora",
+      "rank": null,
+      "rating": 1364,
+      "rd": 179,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Brayden Valera",
       "gender": "boys",
       "competed_weight": 144,
@@ -18160,6 +19231,18 @@
       "status": "provisional"
     },
     {
+      "name": "Daniel Guerra",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Grace Davis",
+      "rank": null,
+      "rating": 1363,
+      "rd": 146,
+      "record": "3-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Henry Fallace",
       "gender": "boys",
       "competed_weight": 132,
@@ -18168,6 +19251,18 @@
       "rating": 1363,
       "rd": 175,
       "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Dorian Gonzalez",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Manteca",
+      "rank": null,
+      "rating": 1363,
+      "rd": 182,
+      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -18196,6 +19291,18 @@
       "status": "provisional"
     },
     {
+      "name": "Hudson Smith",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Sonora",
+      "rank": null,
+      "rating": 1363,
+      "rd": 189,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Josh Cox",
       "gender": "boys",
       "competed_weight": 144,
@@ -18204,6 +19311,18 @@
       "rating": 1363,
       "rd": 199,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Kincaid Marin",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "Patterson",
+      "rank": null,
+      "rating": 1362,
+      "rd": 140,
+      "record": "3-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -18276,6 +19395,18 @@
       "rating": 1362,
       "rd": 199,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Anthony Cebellos",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "Golden West",
+      "rank": null,
+      "rating": 1361,
+      "rd": 145,
+      "record": "2-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -18539,30 +19670,6 @@
       "rank": null,
       "rating": 1356,
       "rd": 194,
-      "record": "1-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Ryan Lew",
-      "gender": "boys",
-      "competed_weight": 165,
-      "team": "Lincoln HS",
-      "rank": null,
-      "rating": 1355,
-      "rd": 162,
-      "record": "0-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Damian Martinez",
-      "gender": "boys",
-      "competed_weight": 165,
-      "team": "Patterson",
-      "rank": null,
-      "rating": 1355,
-      "rd": 185,
       "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -18844,6 +19951,18 @@
       "status": "provisional"
     },
     {
+      "name": "Orlando Estrada",
+      "gender": "boys",
+      "competed_weight": 215,
+      "team": "Golden Valley",
+      "rank": null,
+      "rating": 1348,
+      "rd": 175,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Noah Medina",
       "gender": "boys",
       "competed_weight": 113,
@@ -18916,6 +20035,18 @@
       "status": "provisional"
     },
     {
+      "name": "Rylan Bryant",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Lincoln",
+      "rank": null,
+      "rating": 1347,
+      "rd": 199,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Maximilliano Garcia",
       "gender": "boys",
       "competed_weight": 106,
@@ -18952,6 +20083,18 @@
       "status": "provisional"
     },
     {
+      "name": "Cole McDowell",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Escalon",
+      "rank": null,
+      "rating": 1346,
+      "rd": 182,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Arthur Brazao",
       "gender": "boys",
       "competed_weight": 126,
@@ -18972,6 +20115,18 @@
       "rating": 1346,
       "rd": 190,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Brian Tang",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Gregori",
+      "rank": null,
+      "rating": 1346,
+      "rd": 192,
+      "record": "2-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -19132,6 +20287,18 @@
       "status": "provisional"
     },
     {
+      "name": "William Allen",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Lincoln",
+      "rank": null,
+      "rating": 1343,
+      "rd": 154,
+      "record": "2-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Osiris Dossey",
       "gender": "boys",
       "competed_weight": 150,
@@ -19156,6 +20323,18 @@
       "status": "provisional"
     },
     {
+      "name": "Rocky Chestnut",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Benicia",
+      "rank": null,
+      "rating": 1343,
+      "rd": 177,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Alham Mohammadi",
       "gender": "boys",
       "competed_weight": 165,
@@ -19175,6 +20354,18 @@
       "rank": null,
       "rating": 1343,
       "rd": 183,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Johan Camargo",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Downey",
+      "rank": null,
+      "rating": 1343,
+      "rd": 185,
       "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -19276,10 +20467,34 @@
       "status": "provisional"
     },
     {
+      "name": "Hector Imperial",
+      "gender": "boys",
+      "competed_weight": 215,
+      "team": "Turlock",
+      "rank": null,
+      "rating": 1339,
+      "rd": 185,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Brenden Siu",
       "gender": "boys",
       "competed_weight": 132,
       "team": "Peninsula WC",
+      "rank": null,
+      "rating": 1339,
+      "rd": 186,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Omar Reyes",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Ripon",
       "rank": null,
       "rating": 1339,
       "rd": 186,
@@ -19295,18 +20510,6 @@
       "rank": null,
       "rating": 1338,
       "rd": 187,
-      "record": "1-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Owen Barringer",
-      "gender": "boys",
-      "competed_weight": 132,
-      "team": "Manteca High School",
-      "rank": null,
-      "rating": 1338,
-      "rd": 195,
       "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -19356,6 +20559,30 @@
       "rating": 1336,
       "rd": 187,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Jackson Mitchell",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Johanson",
+      "rank": null,
+      "rating": 1336,
+      "rd": 189,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Nathaniel Lopez",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Granada",
+      "rank": null,
+      "rating": 1335,
+      "rd": 123,
+      "record": "3-6",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -19480,18 +20707,6 @@
       "status": "provisional"
     },
     {
-      "name": "Jessie Garcia",
-      "gender": "boys",
-      "competed_weight": 126,
-      "team": "West Valley",
-      "rank": null,
-      "rating": 1334,
-      "rd": 193,
-      "record": "1-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Angel Becerra",
       "gender": "boys",
       "competed_weight": 120,
@@ -19516,6 +20731,18 @@
       "status": "provisional"
     },
     {
+      "name": "Richard Smith",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Manteca",
+      "rank": null,
+      "rating": 1334,
+      "rd": 197,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Ray Munoz",
       "gender": "boys",
       "competed_weight": 138,
@@ -19534,8 +20761,8 @@
       "team": "Oakdale",
       "rank": null,
       "rating": 1333,
-      "rd": 111,
-      "record": "5-8",
+      "rd": 103,
+      "record": "6-10",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -19588,14 +20815,14 @@
       "status": "provisional"
     },
     {
-      "name": "Marcus Troxell",
+      "name": "Matthew Ramirez",
       "gender": "boys",
-      "competed_weight": 138,
-      "team": "Oakdale",
+      "competed_weight": 132,
+      "team": "Golden Valley",
       "rank": null,
-      "rating": 1331,
-      "rd": 110,
-      "record": "4-8",
+      "rating": 1332,
+      "rd": 180,
+      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -19744,6 +20971,30 @@
       "status": "provisional"
     },
     {
+      "name": "Nathaniel Trujillo",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Benicia",
+      "rank": null,
+      "rating": 1328,
+      "rd": 180,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Jordan Mica",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Folsom",
+      "rank": null,
+      "rating": 1327,
+      "rd": 177,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Alexander Castro",
       "gender": "boys",
       "competed_weight": 126,
@@ -19876,6 +21127,18 @@
       "status": "provisional"
     },
     {
+      "name": "Fulton Stanhope",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Hughson",
+      "rank": null,
+      "rating": 1322,
+      "rd": 146,
+      "record": "2-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Marcos Garcia",
       "gender": "boys",
       "competed_weight": 138,
@@ -19996,6 +21259,30 @@
       "status": "provisional"
     },
     {
+      "name": "Trey Hankins",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Placer",
+      "rank": null,
+      "rating": 1319,
+      "rd": 164,
+      "record": "1-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Izriel Hardy",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Central Valley",
+      "rank": null,
+      "rating": 1319,
+      "rd": 173,
+      "record": "2-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Preston Kekoa Siegfried",
       "gender": "boys",
       "competed_weight": 126,
@@ -20040,6 +21327,42 @@
       "rating": 1317,
       "rd": 134,
       "record": "2-6",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Isaiah Ramirez",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Manteca",
+      "rank": null,
+      "rating": 1316,
+      "rd": 154,
+      "record": "0-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Levi Lewis",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Turlock",
+      "rank": null,
+      "rating": 1316,
+      "rd": 183,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Matthew Sprague",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Summerville",
+      "rank": null,
+      "rating": 1315,
+      "rd": 173,
+      "record": "1-3",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -20140,6 +21463,18 @@
       "status": "provisional"
     },
     {
+      "name": "Sharha Omarzai",
+      "gender": "boys",
+      "competed_weight": 113,
+      "team": "Grace Davis",
+      "rank": null,
+      "rating": 1312,
+      "rd": 128,
+      "record": "3-6",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Conner Houdek",
       "gender": "boys",
       "competed_weight": 138,
@@ -20188,6 +21523,18 @@
       "status": "provisional"
     },
     {
+      "name": "Logann Livingston",
+      "gender": "boys",
+      "competed_weight": 150,
+      "team": "Summerville",
+      "rank": null,
+      "rating": 1311,
+      "rd": 152,
+      "record": "2-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Arturo Centeno",
       "gender": "boys",
       "competed_weight": 190,
@@ -20207,6 +21554,18 @@
       "rank": null,
       "rating": 1311,
       "rd": 187,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Elijah Lopez",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "Grace Davis",
+      "rank": null,
+      "rating": 1311,
+      "rd": 191,
       "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -20368,18 +21727,6 @@
       "status": "provisional"
     },
     {
-      "name": "Gabriel Pena",
-      "gender": "boys",
-      "competed_weight": 285,
-      "team": "Golden West",
-      "rank": null,
-      "rating": 1304,
-      "rd": 188,
-      "record": "1-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Addisyn Masullo",
       "gender": "girls",
       "competed_weight": 139,
@@ -20388,6 +21735,18 @@
       "rating": 1303,
       "rd": 143,
       "record": "2-5",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Giovanni Stranahan",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Oakdale",
+      "rank": null,
+      "rating": 1302,
+      "rd": 132,
+      "record": "3-6",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -20476,6 +21835,30 @@
       "status": "provisional"
     },
     {
+      "name": "Alejandro Rendon",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Big Valley Christian",
+      "rank": null,
+      "rating": 1298,
+      "rd": 181,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Caden Rubenaker",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Ripon",
+      "rank": null,
+      "rating": 1298,
+      "rd": 182,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Abigail Sapien",
       "gender": "girls",
       "competed_weight": 123,
@@ -20532,18 +21915,6 @@
       "rating": 1297,
       "rd": 196,
       "record": "0-2",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Sharha Omarzai",
-      "gender": "boys",
-      "competed_weight": 106,
-      "team": "Grace Davis",
-      "rank": null,
-      "rating": 1295,
-      "rd": 149,
-      "record": "2-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -20608,6 +21979,18 @@
       "status": "provisional"
     },
     {
+      "name": "Jonathan McBride",
+      "gender": "boys",
+      "competed_weight": 215,
+      "team": "Calaveras",
+      "rank": null,
+      "rating": 1294,
+      "rd": 194,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Nathaniel Alvarez",
       "gender": "boys",
       "competed_weight": 138,
@@ -20652,6 +22035,18 @@
       "rating": 1292,
       "rd": 188,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Damian Martinez",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Patterson",
+      "rank": null,
+      "rating": 1291,
+      "rd": 143,
+      "record": "2-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -20812,6 +22207,18 @@
       "status": "provisional"
     },
     {
+      "name": "Gaberiel Cecilio",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Tracy",
+      "rank": null,
+      "rating": 1283,
+      "rd": 148,
+      "record": "1-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Giovanni Chamberlain",
       "gender": "boys",
       "competed_weight": 190,
@@ -20824,6 +22231,30 @@
       "status": "provisional"
     },
     {
+      "name": "Yandell Reyes",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Turlock",
+      "rank": null,
+      "rating": 1283,
+      "rd": 187,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Evan Caito",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Gregori",
+      "rank": null,
+      "rating": 1282,
+      "rd": 160,
+      "record": "2-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Alan Taing",
       "gender": "boys",
       "competed_weight": 126,
@@ -20832,6 +22263,18 @@
       "rating": 1281,
       "rd": 151,
       "record": "2-5",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Damon Gomez",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Ceres",
+      "rank": null,
+      "rating": 1281,
+      "rd": 180,
+      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -20860,6 +22303,18 @@
       "status": "provisional"
     },
     {
+      "name": "Sergio Sanchez",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Central Valley",
+      "rank": null,
+      "rating": 1280,
+      "rd": 199,
+      "record": "0-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Gunther Rauschmeir",
       "gender": "boys",
       "competed_weight": 126,
@@ -20867,6 +22322,18 @@
       "rank": null,
       "rating": 1279,
       "rd": 191,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Sam Pingree",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Sonora",
+      "rank": null,
+      "rating": 1278,
+      "rd": 180,
       "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
@@ -20980,6 +22447,18 @@
       "status": "provisional"
     },
     {
+      "name": "Isai Medina",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Ceres",
+      "rank": null,
+      "rating": 1274,
+      "rd": 190,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Levi Leedy",
       "gender": "boys",
       "competed_weight": 144,
@@ -20988,6 +22467,18 @@
       "rating": 1274,
       "rd": 194,
       "record": "1-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Donavin Decena",
+      "gender": "boys",
+      "competed_weight": 190,
+      "team": "Central Valley",
+      "rank": null,
+      "rating": 1272,
+      "rd": 148,
+      "record": "2-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -21232,6 +22723,18 @@
       "status": "provisional"
     },
     {
+      "name": "Gabriel Alire",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Lincoln",
+      "rank": null,
+      "rating": 1258,
+      "rd": 192,
+      "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Rocco Caputi",
       "gender": "boys",
       "competed_weight": 175,
@@ -21256,14 +22759,14 @@
       "status": "provisional"
     },
     {
-      "name": "Tyler Wexler",
+      "name": "Zaden Gemperle",
       "gender": "boys",
-      "competed_weight": 144,
-      "team": "De La Salle",
+      "competed_weight": 120,
+      "team": "Turlock",
       "rank": null,
-      "rating": 1254,
-      "rd": 134,
-      "record": "2-6",
+      "rating": 1256,
+      "rd": 193,
+      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -21352,18 +22855,6 @@
       "status": "provisional"
     },
     {
-      "name": "Nathaniel Lopez",
-      "gender": "boys",
-      "competed_weight": 126,
-      "team": "Mt. Whitney",
-      "rank": null,
-      "rating": 1247,
-      "rd": 154,
-      "record": "1-4",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Zachary Tirapelle",
       "gender": "boys",
       "competed_weight": 106,
@@ -21372,18 +22863,6 @@
       "rating": 1247,
       "rd": 183,
       "record": "1-3",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Logann Livingston",
-      "gender": "boys",
-      "competed_weight": 150,
-      "team": "Motherlode Wrestling Club",
-      "rank": null,
-      "rating": 1247,
-      "rd": 196,
-      "record": "0-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -21484,18 +22963,6 @@
       "status": "provisional"
     },
     {
-      "name": "Wajid Shinwari",
-      "gender": "boys",
-      "competed_weight": 126,
-      "team": "Grace Davis",
-      "rank": null,
-      "rating": 1241,
-      "rd": 150,
-      "record": "2-4",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Dreyten Xiong",
       "gender": "boys",
       "competed_weight": 120,
@@ -21504,6 +22971,18 @@
       "rating": 1240,
       "rd": 156,
       "record": "1-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Conner Ashbaugh",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Turlock",
+      "rank": null,
+      "rating": 1240,
+      "rd": 174,
+      "record": "1-3",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -21616,6 +23095,18 @@
       "status": "provisional"
     },
     {
+      "name": "Travis Foster",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Tracy",
+      "rank": null,
+      "rating": 1234,
+      "rd": 161,
+      "record": "1-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Landen Vue",
       "gender": "boys",
       "competed_weight": 132,
@@ -21648,6 +23139,18 @@
       "rating": 1232,
       "rd": 177,
       "record": "1-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Xavier Abraham-Sanchez",
+      "gender": "boys",
+      "competed_weight": 157,
+      "team": "Central Valley",
+      "rank": null,
+      "rating": 1232,
+      "rd": 197,
+      "record": "0-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -21700,6 +23203,30 @@
       "status": "provisional"
     },
     {
+      "name": "Vardaan Atwal",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Granada",
+      "rank": null,
+      "rating": 1226,
+      "rd": 102,
+      "record": "6-10",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Jose Arroyo",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Merrill West",
+      "rank": null,
+      "rating": 1226,
+      "rd": 197,
+      "record": "0-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Alisandra Perez",
       "gender": "girls",
       "competed_weight": 120,
@@ -21708,18 +23235,6 @@
       "rating": 1225,
       "rd": 160,
       "record": "1-4",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
-      "name": "Jeremiah Contreras",
-      "gender": "boys",
-      "competed_weight": 165,
-      "team": "",
-      "rank": null,
-      "rating": 1225,
-      "rd": 193,
-      "record": "0-3",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -21736,14 +23251,26 @@
       "status": "provisional"
     },
     {
-      "name": "Giovanni Stranahan",
+      "name": "Gabriel Pena",
       "gender": "boys",
-      "competed_weight": 190,
-      "team": "Oakdale",
+      "competed_weight": 285,
+      "team": "Golden West",
       "rank": null,
-      "rating": 1221,
-      "rd": 161,
+      "rating": 1223,
+      "rd": 160,
       "record": "1-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Camden Patterson",
+      "gender": "boys",
+      "competed_weight": 285,
+      "team": "Golden Valley",
+      "rank": null,
+      "rating": 1223,
+      "rd": 187,
+      "record": "1-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -21760,14 +23287,38 @@
       "status": "provisional"
     },
     {
-      "name": "Vardaan Atwal",
+      "name": "Jessie Garcia",
       "gender": "boys",
-      "competed_weight": 120,
-      "team": "Granada",
+      "competed_weight": 126,
+      "team": "Merrill West",
       "rank": null,
       "rating": 1218,
-      "rd": 114,
-      "record": "4-8",
+      "rd": 154,
+      "record": "1-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Justin Gutierrez",
+      "gender": "boys",
+      "competed_weight": 132,
+      "team": "Golden West",
+      "rank": null,
+      "rating": 1218,
+      "rd": 197,
+      "record": "0-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Joshua Manibo",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Lincoln",
+      "rank": null,
+      "rating": 1217,
+      "rd": 160,
+      "record": "2-4",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -21840,6 +23391,30 @@
       "rating": 1210,
       "rd": 197,
       "record": "1-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Kaiden Stobaugh",
+      "gender": "boys",
+      "competed_weight": 175,
+      "team": "Sonora",
+      "rank": null,
+      "rating": 1207,
+      "rd": 183,
+      "record": "0-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Calton Kuang",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "West Campus",
+      "rank": null,
+      "rating": 1207,
+      "rd": 196,
+      "record": "0-2",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -21952,6 +23527,18 @@
       "status": "provisional"
     },
     {
+      "name": "Ikram Shafiq",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "West Campus",
+      "rank": null,
+      "rating": 1197,
+      "rd": 198,
+      "record": "0-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Camila Guerrero-Ruiz",
       "gender": "girls",
       "competed_weight": 235,
@@ -21960,6 +23547,30 @@
       "rating": 1196,
       "rd": 184,
       "record": "0-3",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Jason Fillion",
+      "gender": "boys",
+      "competed_weight": 106,
+      "team": "Ripon",
+      "rank": null,
+      "rating": 1196,
+      "rd": 198,
+      "record": "0-2",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Tyler Wexler",
+      "gender": "boys",
+      "competed_weight": 144,
+      "team": "De La Salle",
+      "rank": null,
+      "rating": 1195,
+      "rd": 120,
+      "record": "2-8",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -21996,6 +23607,18 @@
       "rating": 1191,
       "rd": 165,
       "record": "1-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Andrew Henderson",
+      "gender": "boys",
+      "competed_weight": 285,
+      "team": "Granada",
+      "rank": null,
+      "rating": 1190,
+      "rd": 124,
+      "record": "2-9",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -22060,14 +23683,14 @@
       "status": "provisional"
     },
     {
-      "name": "Koen Bautista",
+      "name": "Wajid Shinwari",
       "gender": "boys",
-      "competed_weight": 120,
-      "team": "Cyc",
+      "competed_weight": 126,
+      "team": "Grace Davis",
       "rank": null,
-      "rating": 1181,
-      "rd": 158,
-      "record": "1-4",
+      "rating": 1182,
+      "rd": 133,
+      "record": "2-6",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -22336,6 +23959,18 @@
       "status": "provisional"
     },
     {
+      "name": "Jeremiah Contreras",
+      "gender": "boys",
+      "competed_weight": 165,
+      "team": "Gregori",
+      "rank": null,
+      "rating": 1139,
+      "rd": 162,
+      "record": "0-5",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Ethan Nava",
       "gender": "boys",
       "competed_weight": 144,
@@ -22372,18 +24007,6 @@
       "status": "provisional"
     },
     {
-      "name": "Andrew Henderson",
-      "gender": "boys",
-      "competed_weight": 285,
-      "team": "Granada",
-      "rank": null,
-      "rating": 1134,
-      "rd": 154,
-      "record": "0-6",
-      "weight_source": "competed_unconfirmed",
-      "status": "provisional"
-    },
-    {
       "name": "Josiah Garcia",
       "gender": "boys",
       "competed_weight": 138,
@@ -22404,6 +24027,18 @@
       "rating": 1130,
       "rd": 171,
       "record": "0-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Koen Bautista",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Benicia",
+      "rank": null,
+      "rating": 1128,
+      "rd": 140,
+      "record": "1-6",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     },
@@ -22504,6 +24139,18 @@
       "status": "provisional"
     },
     {
+      "name": "Jeremiah Silveira",
+      "gender": "boys",
+      "competed_weight": 138,
+      "team": "Summerville",
+      "rank": null,
+      "rating": 1095,
+      "rd": 169,
+      "record": "0-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Dominic Salazar",
       "gender": "boys",
       "competed_weight": 132,
@@ -22564,6 +24211,18 @@
       "status": "provisional"
     },
     {
+      "name": "Nathaniel Katz",
+      "gender": "boys",
+      "competed_weight": 126,
+      "team": "Hughson",
+      "rank": null,
+      "rating": 1057,
+      "rd": 182,
+      "record": "0-4",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
       "name": "Devin Acosta",
       "gender": "boys",
       "competed_weight": 120,
@@ -22596,6 +24255,18 @@
       "rating": 999,
       "rd": 128,
       "record": "0-10",
+      "weight_source": "competed_unconfirmed",
+      "status": "provisional"
+    },
+    {
+      "name": "Sylas McClary",
+      "gender": "boys",
+      "competed_weight": 120,
+      "team": "Grace Davis",
+      "rank": null,
+      "rating": 998,
+      "rd": 183,
+      "record": "0-6",
       "weight_source": "competed_unconfirmed",
       "status": "provisional"
     }
@@ -22765,6 +24436,18 @@
         "INJ": 8,
         "FF": 4,
         "MF": 9
+      }
+    },
+    {
+      "event": "James Riddle Memorial Invitational (Oakdale)",
+      "date": "2026-12-12",
+      "style": "folkstyle",
+      "bouts_rated": 560,
+      "board_wrestlers_updated": 25,
+      "excluded": {
+        "FF": 13,
+        "MF": 4,
+        "INJ": 1
       }
     }
   ]
