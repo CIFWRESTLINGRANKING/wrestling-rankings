@@ -68,6 +68,10 @@ ORDER
   are ordered by rating like everyone else (Jeff, 2026-10-10); a Fargo
   medal at a new weight no longer seeds anyone to the top. Untouched boards
   keep their existing order. Everything renumbers sequentially.
+
+COVERAGE
+  Each row gets season_bouts (contested bouts since SEASON_START). Top-5
+  wrestlers with none are logged as NO SEASON DATA on every build.
 """
 import glob
 import math
@@ -91,6 +95,12 @@ RESULT_WEIGHT = {"D": 1.00, "M": 1.15, "T": 1.30, "F": 1.30, "DQ": 1.00}
 NON_CONTESTED = {"FF", "MF", "INJ"}
 H2H_ALLOWANCE = {"D": 50, "DQ": 50, "M": 100, "T": 175, "F": 175}
 WATCH_RD_MAX = 200
+# Coverage check. Bouts dated on/after SEASON_START count as this season's
+# tracked bouts (row["season_bouts"]). Every build logs each top-5 wrestler
+# with none, so a missing event shows up in the log instead of quietly
+# deciding a board.
+SEASON_START = "2026-08-01"
+COVERAGE_TOP = 5
 # Offseason uncertainty (Jeff, 2026-11-02). Board ratings come from last
 # season's carank data. Before this season's events are applied, every board
 # RD is widened as RD' = min(350, sqrt(RD^2 + C^2)), so fall results count
@@ -251,6 +261,41 @@ def _manual_weight(gender, name):
         if g == gender and _norm(n) == _norm(name):
             return w
     return None
+
+
+# Entrants are keyed by name. Two different kids with the same name (e.g. a
+# 106 and a 190) must not be merged into one record, so an entrant is reused
+# only if he has wrestled within ENTRANT_SAME_BAND classes of this bout's
+# weight; otherwise a new entrant with the same name is started.
+ENTRANT_SAME_BAND = 2
+_CLASSES = {"boys": [106, 113, 120, 126, 132, 138, 144, 150, 157, 165, 175, 190, 215, 285],
+            "girls": [100, 105, 110, 115, 120, 125, 130, 135, 140, 145, 155, 170, 190, 235]}
+
+
+def _class_idx(g, wt):
+    try:
+        return _CLASSES[g].index(int(wt))
+    except (KeyError, ValueError, TypeError):
+        return None              # unknown/0 weight (e.g. Fargo/CAUSAW rows): no band info
+
+
+def _entrant_key(entrants, base, g, wt):
+    k = _class_idx(g, wt)
+    cands = [base] + [i for i in entrants if i[:3] == base and len(i) == 4]
+    cands = [i for i in cands if i in entrants]
+    if not cands:
+        return base
+    if k is None:
+        return max(cands, key=lambda i: sum(entrants[i]["weights"].values()))
+    ok = []
+    for i in cands:
+        idx = [_class_idx(g, w) for w in entrants[i]["weights"]]
+        idx = [x for x in idx if x is not None]
+        if not idx or any(abs(x - k) <= ENTRANT_SAME_BAND for x in idx):
+            ok.append(i)
+    if ok:
+        return max(ok, key=lambda i: sum(entrants[i]["weights"].values()))
+    return base + (len(cands) + 1,)
 
 
 def _norm_team(t):
@@ -446,6 +491,7 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
     entrants = {}            # eid -> dict(state, wins_over_board, weights Counter, ...)
     touched = set()
     h2h = {}                 # (id(winner_row), id(loser_row)) -> (date, result)
+    season_bouts = Counter()  # id(board row) -> contested bouts since SEASON_START
     report = {"events": []}
 
     for meta, rows in events:
@@ -464,7 +510,7 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
                 states.setdefault(i, (float(row["rating"]), float(row["rd"])))
                 return i
             key = (g, (name_keys(first, last) or [f"{first} {last}".lower()])[0])
-            i = ("E",) + key
+            i = _entrant_key(entrants, ("E",) + key, g, wt)
             if i not in entrants:
                 # a confirmed different person (distinct_wrestlers.txt) never
                 # inherits the same-named carank wrestler's history
@@ -532,9 +578,17 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
             rec[li][1] += 1
             if wi[0] == "B" and li[0] == "B":
                 h2h[(wi[1], li[1])] = (meta["date"], b["result"])
+            if meta["date"] >= SEASON_START:
+                for x in (wi, li):
+                    if x[0] == "B":
+                        season_bouts[x[1]] += 1
             if entry_ok and wi[0] == "E" and li[0] == "B":
                 entrants[wi]["board_wins"].append(
                     (row_of[li][2]["name"], b["result"], b["score"], meta["event"]))
+            if meta["date"] >= SEASON_START:
+                for x in (wi, li):
+                    if x[0] == "E":
+                        entrants[x]["season_bouts"] = entrants[x].get("season_bouts", 0) + 1
         for i, (w, l) in rec.items():
             if i[0] == "B":
                 row = row_of[i][2]
@@ -570,13 +624,15 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
             if key not in boards:
                 log(f"  ENTRY skipped {name}: no {e['gender']} {cw} board")
                 continue
-            boards[key].append({
+            row = {
                 "rank": None, "name": name, "team": e["team"], "section": "",
                 "grade": "", "record": f"{e['w']}-{e['l']}",
                 "rating": round(e["rating"]), "rd": round(e["rd"]),
                 "provisional": True, "weight_source": "competed_unconfirmed",
                 "entry_reason": "beat " + "; ".join(
-                    f"{n} ({r} {s}, {ev})" for n, r, s, ev in e["board_wins"])})
+                    f"{n} ({r} {s}, {ev})" for n, r, s, ev in e["board_wins"])}
+            boards[key].append(row)
+            season_bouts[id(row)] = e.get("season_bouts", 0)
             touched.add(key)
             promoted.append((e["gender"], cw, name))
             log(f"  ENTRY {e['gender']} {cw}: {name} ({e['team']}) "
@@ -597,6 +653,7 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
             return False
         return loser["rating"] - winner["rating"] <= H2H_ALLOWANCE.get(rec[1], 50)
 
+
     for key in touched:
         rows = boards[key]
         mid = list(rows)
@@ -613,6 +670,18 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
         rows[:] = mid
         for n, r in enumerate(rows, 1):
             r["rank"] = n
+
+    # ---- coverage: this season's tracked bouts --------------------------------
+    gaps = []
+    for (g, wt), rows in sorted(boards.items()):
+        for r in rows:
+            r["season_bouts"] = season_bouts.get(id(r), 0)
+        for r in rows[:COVERAGE_TOP]:
+            if r["season_bouts"] == 0:
+                gaps.append(f"{g} {wt} #{r['rank']} {r['name']} ({' '.join(r['team'].split())})")
+    log(f"COVERAGE: {len(gaps)} top-{COVERAGE_TOP} wrestlers with no tracked bouts "
+        f"since {SEASON_START}" + ("".join("\n  NO SEASON DATA " + x for x in gaps)))
+    report["coverage_gaps"] = gaps
 
     watch.sort(key=lambda w: (-w["rating"], w["rd"]))
     data["watch"] = watch
