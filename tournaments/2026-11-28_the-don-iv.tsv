@@ -1,0 +1,418 @@
+# event: The Don IV 'The Poncho' (Cerritos HS)
+# date: 2026-11-28
+# source: flowrestling event-hub 16404221, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	120	1	Champ. Round 1	0	F	11-0	Nicolas	Gomez	Capistrano Valley H S	Carlos	Garcia	Canoga Park
+boys	120	2	Champ. Round 1	0	F	9-1	Enrique	Martinez	Bell Gardens	Reid	Behrens	San Juan Hills HS
+boys	120	3	Champ. Round 1	0	T	16-1	Cash	Torres	Foothill (Santa Ana)	Isaac	Copeland	San Juan Hills HS
+boys	126	4	Champ. Round 1	0	F	16-0	Raymond	Carbajal	Santa Fe	Lincoln	Freilich	Sunny Hills
+boys	132	5	Champ. Round 1	0	F	11-0	Jesus	Ramirez	Foothill (Santa Ana)	Jacob	Arguello	Artesia
+boys	138	6	Champ. Round 1	0	F	13-1	Joseph	Ramirez	El Modena	Alexander	Turvey	Banning Senior
+boys	138	7	Champ. Round 1	0	F	11-0	Ace	Martinez	Upland	Jaxon	Frankos	San Juan Hills HS
+boys	138	8	Champ. Round 1	0	D	4-1	Ryan	Chong	Capistrano Valley H S	William	Travi	Montebello
+boys	138	9	Champ. Round 1	0	F	7-5	Andre	Hernandez	Banning Senior	Barack	Bracamontes	Savanna
+boys	138	10	Champ. Round 1	0	F	5-4	Erick	Garcia	Artesia	Matias	Segura	Franklin
+boys	144	11	Champ. Round 1	0	T	20-5	Anthony	Fishoff	Franklin	Landon	Sunseri	Westlake
+boys	150	12	Champ. Round 1	0	T	15-0	Matthew	Salas	Los Alamitos	Jaxon	Martinez	Whittier
+boys	150	13	Champ. Round 1	0	M	16-5	Arlo	Vasquez	Santa Fe	Ayden	Cardenas	Quartz Hill
+boys	150	14	Champ. Round 1	0	D	8-7	Bruce	Tepox	El Modena	Daniel	Vasquez	Banning Senior
+boys	150	15	Champ. Round 1	0	F	6-1	Mateo	Valdorinos	Chino	Grey	Sucaldito	Westlake
+boys	150	16	Champ. Round 1	0	F	6-1	Derek	Bonilla	Foothill (Santa Ana)	Matthew	Latham	Upland
+boys	157	17	Champ. Round 1	0	F	9-0	Zakk	Daniel	El Modena	Carlos	R. Medina	Santa Fe
+boys	157	18	Champ. Round 1	0	F	10-4	Ryan	Farrell	Cerritos	Alexander	Dominguez	Granada Hills Charter
+boys	157	19	Champ. Round 1	0	F	3-10	Luke	Alexander	Los Alamitos	Santiago	Lopez	Chino
+boys	157	20	Champ. Round 1	0	F	3-0	Justin	Polanco	Bell Gardens	Manuel	Alvarado	Montebello
+boys	157	21	Champ. Round 1	0	D	8-6	Finn	Sandoval	Mira Costa	Leobardo	Durado	Franklin
+boys	165	22	Champ. Round 1	0	F	11-11	Christian	Equihua	Sunny Hills	Noah	Hernandez	Coachella Valley
+boys	106	23	Champ. Round 1	0	F	3-0	Patrick	Krajeski	Santa Fe	Dominic	Santos	Mayfair
+boys	106	24	Champ. Round 1	0	F	7-0	Kevin	Camargo	Coachella Valley	Austin	Grant	Westlake
+boys	106	25	Champ. Round 1	0	T	15-0	Noah	Lira	Upland	Logan	Welsh	El Modena
+boys	106	26	Champ. Round 1	0	F	6-0	Azul	Carrillo	Franklin	Julian	Briceno	Sierra Vista
+boys	113	27	Champ. Round 1	0	F	6-0	Andrew	Abasta	Coachella Valley	Colten	Steffen	San Juan Hills HS
+boys	113	28	Champ. Round 1	0	F	9-0	Joshua	Lira	Upland	Michael	Garcia	Foothill (Santa Ana)
+boys	113	29	Champ. Round 1	0	F	3-0	Adolfo	Ordaz	Artesia	Aung	Myat	Granada Hills Charter
+boys	113	30	Champ. Round 1	0	D	7-4	Antonio	Calderon	Santa Fe	Alex	Armijo	El Modena
+boys	113	31	Champ. Round 1	0	F	3-0	Maximilian	Hsing	Cerritos	Jacob	Miranda	Banning Senior
+boys	120	32	Champ. Round 2	0	F	3-0	Ivan	Angulo	Coachella Valley	Nicolas	Gomez	Capistrano Valley H S
+boys	120	33	Champ. Round 2	0	F	3-0	Jacob	Fernandez	Sierra Vista	Raymond	Ignacio	Cerritos
+boys	120	34	Champ. Round 2	0	T	16-0	Ghandy	Balderrama	Upland	Enrique	Martinez	Bell Gardens
+boys	120	35	Champ. Round 2	0	D	9-2	Roberto	Delgado	Banning Senior	Diego	Luna	Franklin
+boys	120	36	Champ. Round 2	0	F	16-0	Emett	Acevedo	Quartz Hill	Cash	Torres	Foothill (Santa Ana)
+boys	120	37	Champ. Round 2	0	F	7-0	Deni	Daghestani	Chino	Adam	Garcia	Santa Fe
+boys	120	38	Champ. Round 2	0	F	3-0	Michael	Pech	Artesia	Giovanni	Hernandez	El Modena
+boys	120	39	Champ. Round 2	0	F	11-4	Eduardo	Sanchez	Banning Senior	Ethan	Villanueva	Millikan High School
+boys	126	40	Champ. Round 2	0	F	9-0	Hawk	Alvarez	Mayfair	Andrew	Rodriguez	Franklin
+boys	126	41	Champ. Round 2	0	F	7-0	Ryder	Tran	Foothill (Santa Ana)	Cooper	Babcock	El Modena
+boys	126	42	Champ. Round 2	0	F	14-0	Robert	Rodriguez	Chino	Anthony	Reynoso	Upland
+boys	126	43	Champ. Round 2	0	F	4-3	Jose	Escobar	Banning Senior	Royce	Panopio	Cerritos
+boys	126	44	Champ. Round 2	0	F	3-0	Tristan	Gonsalez	Savanna	Luigi	Ludders	Westlake
+boys	126	45	Champ. Round 2	0	F	3-0	Raymond	Carbajal	Santa Fe	Ricardo	Hernandez	Upland
+boys	126	46	Champ. Round 2	0	D	10-9	Hamilton	Leon	Mira Costa	Cade	Esslinger	Capistrano Valley H S
+boys	126	47	Champ. Round 2	0	T	17-1	Abel	Angulo	Coachella Valley	Josias	McLean	Los Alamitos
+boys	132	48	Champ. Round 2	0	F	3-0	Caleb	Cornejo	Franklin	Eduardo	Trujillo	Montebello
+boys	132	49	Champ. Round 2	0	D	15-13	Jonathan	Reyes	Granada Hills Charter	Kaeden	Lunod	Cerritos
+boys	132	50	Champ. Round 2	0	D	9-3	Jesus	Ramirez	Foothill (Santa Ana)	Jose	Suazo	El Modena
+boys	132	51	Champ. Round 2	0	F	7-0	Austin	McCuen	Sunny Hills	Anthony	Portillo	Los Alamitos
+boys	132	52	Champ. Round 2	0	D	16-14	Adrien	Ruiz	Bell Gardens	Mason	Aguilar	Saddleback
+boys	132	53	Champ. Round 2	0	F	3-0	Sam	Aid	Capistrano Valley H S	Victor	Sanchez	Coachella Valley
+boys	132	54	Champ. Round 2	0	F	3-0	Benjamin	Cabrera	Cerritos	Elijah	Hernandez	Montebello
+boys	132	55	Champ. Round 2	0	T	19-4	Elias	Michel	Santa Fe	Mason	Weber	Los Alamitos
+boys	138	56	Champ. Round 2	0	F	13-0	Joseph	Ramirez	El Modena	Kai	Randolph	Mira Costa
+boys	138	57	Champ. Round 2	0	F	12-1	Andrew	Avalos	Mayfair	Nicolas	Coto	Cerritos
+boys	138	58	Champ. Round 2	0	MF	0-0	Ace	Martinez	Upland	Gabriel	LeNorgant	Quartz Hill
+boys	138	59	Champ. Round 2	0	F	10-10	Ryan	Chong	Capistrano Valley H S	Joshua	Tubis	Chino
+boys	138	60	Champ. Round 2	0	D	11-5	Jesse	Banda	Chino	Andre	Hernandez	Banning Senior
+boys	138	61	Champ. Round 2	0	F	10-0	Robert	Rivera	Upland	Maximiliano	Diaz	Saddleback
+boys	138	62	Champ. Round 2	0	F	3-0	Colin	Shields	Quartz Hill	Erick	Garcia	Artesia
+boys	138	63	Champ. Round 2	0	F	3-0	Garrison	Choi	Cerritos	Nicholas	Stout	Sunny Hills
+boys	144	64	Champ. Round 2	0	D	7-6	Sam	Cordero	El Modena	Levi	Katz	Capistrano Valley H S
+boys	144	65	Champ. Round 2	0	T	15-0	Patrick	Nazarian	Granada Hills Charter	Angel	Rosales	Coachella Valley
+boys	144	66	Champ. Round 2	0	F	3-0	Isaac	Lopez	Cerritos	Issac	Esparza	Santa Fe
+boys	144	67	Champ. Round 2	0	F	3-0	Daymian	At	Chino	Damian	Maldonado	Quartz Hill
+boys	144	68	Champ. Round 2	0	D	5-3	David	Gates	Mayfair	Henry	Tom	Millikan High School
+boys	144	69	Champ. Round 2	0	F	12-0	Jake	Garcia	Santa Fe	Cesar	Zetina	Savanna
+boys	144	70	Champ. Round 2	0	F	3-0	Christian	Garcia	San Juan Hills HS	Ammar	Awan	Cerritos
+boys	144	71	Champ. Round 2	0	F	10-1	Anthony	Fishoff	Franklin	Grayson	Schneider	Mira Costa
+boys	150	72	Champ. Round 2	0	F	2-6	Quinten	Samuels	Mira Costa	Matthew	Salas	Los Alamitos
+boys	150	73	Champ. Round 2	0	M	17-8	Arlo	Vasquez	Santa Fe	Samuel	Munoz	Cerritos
+boys	150	74	Champ. Round 2	0	T	15-0	Jayden	Salinas	Foothill (Santa Ana)	Bruce	Tepox	El Modena
+boys	150	75	Champ. Round 2	0	F	10-1	Julien	Galvan	Sunny Hills	Angelo	De La Fuente Olivares	Capistrano Valley H S
+boys	150	76	Champ. Round 2	0	F	3-0	Arman	Gukasov	Granada Hills Charter	Lhelan	Medina-Mokay	Franklin
+boys	150	77	Champ. Round 2	0	F	13-11	Mateo	Valdorinos	Chino	Alfonso	Galvan	Banning Senior
+boys	150	78	Champ. Round 2	0	M	15-2	Derek	Bonilla	Foothill (Santa Ana)	Parker	Fletcher	Los Alamitos
+boys	150	79	Champ. Round 2	0	F	13-1	Marc	Jumanan	Canoga Park	Skyler	Rivera	Coachella Valley
+boys	157	80	Champ. Round 2	0	F	7-0	Zakk	Daniel	El Modena	Jesus	Ayala	Montebello
+boys	157	81	Champ. Round 2	0	F	14-3	Daniel	Barrera	Foothill (Santa Ana)	Stone	LaCroix	Mira Costa
+boys	157	82	Champ. Round 2	0	F	16-3	Wesley	Lorn	Artesia	Ryan	Farrell	Cerritos
+boys	157	83	Champ. Round 2	0	F	5-6	Luke	Alexander	Los Alamitos	Quentin	McCollum	Millikan High School
+boys	157	84	Champ. Round 2	0	F	12-2	Justin	Polanco	Bell Gardens	Antonio	Cruz	Canoga Park
+boys	157	85	Champ. Round 2	0	F	11-0	Adam	Mariche	El Modena	Javier	Rodriguez	Orange
+boys	157	86	Champ. Round 2	0	F	4-3	Finn	Sandoval	Mira Costa	Albert	Sandoval	Sunny Hills
+boys	157	87	Champ. Round 2	0	F	3-0	Isaac	Finder	Quartz Hill	Alexander	Berdeja	Coachella Valley
+boys	165	88	Champ. Round 2	0	F	3-1	Lincoln	Casas	El Modena	Nicholas	Sanchez	Chino
+boys	165	89	Champ. Round 2	0	F	4-3	Londyn	McIntyre	Cerritos	Andres	Hernandez	Franklin
+boys	165	90	Champ. Round 2	0	F	3-0	Emiliano	Contreras	Sierra Vista	Jadrien	Moreno	Santa Fe
+boys	165	91	Champ. Round 2	0	M	9-1	Ryu	Juarez	Montebello	Roberto	Solorio	Bell Gardens
+boys	165	92	Champ. Round 2	0	F	16-5	Gabriel	Campos	San Juan Hills HS	Logan	Santore	Los Alamitos
+boys	165	93	Champ. Round 2	0	F	15-3	Eric	Catalan	Quartz Hill	Christian	Equihua	Sunny Hills
+boys	165	94	Champ. Round 2	0	F	3-0	Jovani	Ortiz	Sierra Vista	Ayden	Ibarra	Westlake
+boys	165	95	Champ. Round 2	0	T	24-7	Jimmie	Lutes	Foothill (Santa Ana)	Jacob	Guzman	Whittier
+boys	175	96	Champ. Round 1	0	F	14-0	Elijah	Mejia	Quartz Hill	Isacc	Vasquez	Millikan High School
+boys	175	97	Champ. Round 1	0	D	11-5	Vincent	Gonzalez	Savanna	Jose	Macias	Coachella Valley
+boys	175	98	Champ. Round 1	0	F	3-0	Daniel	Jones	Mira Costa	Teegan	McHenery	Upland
+boys	175	99	Champ. Round 1	0	T	18-2	Mario	Martinez	Bell Gardens	Jonah	Ibarra	Whittier
+boys	175	100	Champ. Round 1	0	D	13-10	Joaquin	Carr	Franklin	Devin	Morales	Bell Gardens
+boys	175	101	Champ. Round 1	0	F	5-4	Joseph	Oblea	Santa Fe	Braeden	Jung	Cerritos
+boys	175	102	Champ. Round 1	0	F	3-0	Aiden	Mairena	El Modena	Emamanuel	Lomeli	Banning Senior
+boys	175	103	Champ. Round 1	0	T	17-1	Zachary	Oslick	Sunny Hills	Albert	Bermeo Morales	Upland
+boys	190	104	Champ. Round 1	0	F	3-0	Vincenzo	Ramos	Sunny Hills	Ryan	Lavasani	Westlake
+boys	190	105	Champ. Round 1	0	F	12-9	Xavier	Salcido	Artesia	Jordan	Silva	Montebello
+boys	190	106	Champ. Round 1	0	M	16-6	Ethan	Arnold	Mayfair	Aden	Robin Evans	Upland
+boys	190	107	Champ. Round 1	0	F	4-0	Anthony	Velazquez	Cerritos	David	Ballejo	Millikan High School
+boys	215	108	Champ. Round 1	0	F	7-0	Gabe	Huerta	El Modena	Jacob	Ortega	Montebello
+boys	215	109	Champ. Round 1	0	F	7-0	Ryan	Azpeitia	Saddleback	Isiac	Majeau	Whittier
+boys	215	110	Champ. Round 1	0	F	3-1	Daniel	A Sanchez	Santa Fe	Josue	Rodriguez	Sierra Vista
+boys	215	111	Champ. Round 1	0	F	3-0	Emilio	Tzec	Upland	Julio	Alvarado	Millikan High School
+boys	215	112	Champ. Round 1	0	F	10-0	Jhamed	Babatunde-Bey	Granada Hills Charter	Brandon	Pineda	Sunny Hills
+boys	215	113	Champ. Round 1	0	F	11-0	Carter	Henley	Whittier	Miguel	Jones	Montebello
+boys	215	114	Champ. Round 1	0	F	3-0	Johnny	Nieto	Savanna	George	Rodarte	Coachella Valley
+boys	215	115	Champ. Round 1	0	F	15-3	Colt	Palacios	Mayfair	Santiago	Parra	Montebello
+boys	285	116	Champ. Round 1	0	F	3-0	Brian	Haas	Bell Gardens	Carter	Clingan	Los Alamitos
+boys	285	117	Champ. Round 1	0	F	0-1	Ruben	Khudyan	Granada Hills Charter	Junior	Pineda-Rosales	Savanna
+boys	285	118	Champ. Round 1	0	F	3-0	Aaron	Casco	Coachella Valley	Ivan	Martinez	Banning Senior
+boys	285	119	Champ. Round 1	0	D	6-0	Carlos	Pinal	Sierra Vista	Cash	Schirer	Sunny Hills
+boys	106	120	Quarterfinal	0	T	17-1	Patrick	Krajeski	Santa Fe	Isaih	Garcia	Cerritos
+boys	106	121	Quarterfinal	0	F	3-0	Jacob	Isorda	Los Alamitos	Kevin	Camargo	Coachella Valley
+boys	106	122	Quarterfinal	0	T	19-2	Noah	Lira	Upland	Axel	Beltran	Santa Fe
+boys	106	123	Quarterfinal	0	F	3-0	Daniel	Hackler	Quartz Hill	Azul	Carrillo	Franklin
+boys	113	124	Quarterfinal	0	T	15-0	Shawn	Conant	Sierra Vista	Andrew	Abasta	Coachella Valley
+boys	113	125	Quarterfinal	0	F	12-7	Joshua	Lira	Upland	Adolfo	Ordaz	Artesia
+boys	113	126	Quarterfinal	0	T	26-6	Antonio	Calderon	Santa Fe	Wesley	Henry	Quartz Hill
+boys	113	127	Quarterfinal	0	MF	0-0	Maximilian	Hsing	Cerritos	Vincent	Richarte	Orange
+boys	113	128	Cons. Round 1	1	M	18-8	Aung	Myat	Granada Hills Charter	Michael	Garcia	Foothill (Santa Ana)
+boys	120	129	Quarterfinal	0	F	5-0	Ivan	Angulo	Coachella Valley	Jacob	Fernandez	Sierra Vista
+boys	120	130	Cons. Round 2	1	F	11-1	Ethan	Villanueva	Millikan High School	Carlos	Garcia	Canoga Park
+boys	120	131	Quarterfinal	0	D	13-9	Ghandy	Balderrama	Upland	Roberto	Delgado	Banning Senior
+boys	120	132	Cons. Round 2	1	F	6-0	Reid	Behrens	San Juan Hills HS	Adam	Garcia	Santa Fe
+boys	120	133	Quarterfinal	0	F	10-1	Deni	Daghestani	Chino	Emett	Acevedo	Quartz Hill
+boys	120	134	Cons. Round 2	1	T	18-3	Diego	Luna	Franklin	Isaac	Copeland	San Juan Hills HS
+boys	120	135	Quarterfinal	0	F	12-3	Michael	Pech	Artesia	Eduardo	Sanchez	Banning Senior
+boys	126	136	Quarterfinal	0	T	16-0	Hawk	Alvarez	Mayfair	Ryder	Tran	Foothill (Santa Ana)
+boys	126	137	Quarterfinal	0	D	3-1	Jose	Escobar	Banning Senior	Robert	Rodriguez	Chino
+boys	126	138	Quarterfinal	0	D	5-2	Raymond	Carbajal	Santa Fe	Tristan	Gonsalez	Savanna
+boys	126	139	Cons. Round 2	1	F	6-0	Lincoln	Freilich	Sunny Hills	Anthony	Reynoso	Upland
+boys	126	140	Quarterfinal	0	T	16-0	Abel	Angulo	Coachella Valley	Hamilton	Leon	Mira Costa
+boys	132	141	Quarterfinal	0	F	18-7	Caleb	Cornejo	Franklin	Jonathan	Reyes	Granada Hills Charter
+boys	132	142	Quarterfinal	0	F	0-13	Jesus	Ramirez	Foothill (Santa Ana)	Austin	McCuen	Sunny Hills
+boys	132	143	Cons. Round 2	1	M	13-3	Victor	Sanchez	Coachella Valley	Jacob	Arguello	Artesia
+boys	132	144	Quarterfinal	0	F	6-1	Sam	Aid	Capistrano Valley H S	Adrien	Ruiz	Bell Gardens
+boys	132	145	Quarterfinal	0	F	10-22	Benjamin	Cabrera	Cerritos	Elias	Michel	Santa Fe
+boys	138	146	Quarterfinal	0	F	6-0	Joseph	Ramirez	El Modena	Andrew	Avalos	Mayfair
+boys	138	147	Cons. Round 2	1	F	15-8	Alexander	Turvey	Banning Senior	Nicholas	Stout	Sunny Hills
+boys	138	148	Quarterfinal	0	T	16-0	Ryan	Chong	Capistrano Valley H S	Ace	Martinez	Upland
+boys	138	149	Cons. Round 2	1	F	7-1	Maximiliano	Diaz	Saddleback	Jaxon	Frankos	San Juan Hills HS
+boys	138	150	Cons. Round 2	1	F	2-3	Andre	Hernandez	Banning Senior	William	Travi	Montebello
+boys	138	151	Quarterfinal	0	F	7-2	Robert	Rivera	Upland	Jesse	Banda	Chino
+boys	138	152	Cons. Round 2	1	F	3-2	Joshua	Tubis	Chino	Barack	Bracamontes	Savanna
+boys	138	153	Quarterfinal	0	F	3-0	Garrison	Choi	Cerritos	Colin	Shields	Quartz Hill
+boys	138	154	Cons. Round 2	1	M	16-4	Matias	Segura	Franklin	Nicolas	Coto	Cerritos
+boys	144	155	Quarterfinal	0	M	12-4	Sam	Cordero	El Modena	Patrick	Nazarian	Granada Hills Charter
+boys	144	156	Quarterfinal	0	T	19-4	Daymian	At	Chino	Isaac	Lopez	Cerritos
+boys	144	157	Quarterfinal	0	T	18-2	David	Gates	Mayfair	Jake	Garcia	Santa Fe
+boys	144	158	Quarterfinal	0	M	13-5	Anthony	Fishoff	Franklin	Christian	Garcia	San Juan Hills HS
+boys	144	159	Cons. Round 2	1	T	16-0	Levi	Katz	Capistrano Valley H S	Landon	Sunseri	Westlake
+boys	150	160	Quarterfinal	0	T	20-4	Arlo	Vasquez	Santa Fe	Quinten	Samuels	Mira Costa
+boys	150	161	Cons. Round 2	1	F	3-0	Jaxon	Martinez	Whittier	Skyler	Rivera	Coachella Valley
+boys	150	162	Cons. Round 2	1	F	9-0	Ayden	Cardenas	Quartz Hill	Parker	Fletcher	Los Alamitos
+boys	150	163	Quarterfinal	0	F	9-3	Julien	Galvan	Sunny Hills	Jayden	Salinas	Foothill (Santa Ana)
+boys	150	164	Cons. Round 2	1	F	14-4	Daniel	Vasquez	Banning Senior	Alfonso	Galvan	Banning Senior
+boys	150	165	Quarterfinal	0	F	6-1	Arman	Gukasov	Granada Hills Charter	Mateo	Valdorinos	Chino
+boys	150	166	Cons. Round 2	1	D	13-8	Grey	Sucaldito	Westlake	Bruce	Tepox	El Modena
+boys	150	167	Quarterfinal	0	T	17-1	Marc	Jumanan	Canoga Park	Derek	Bonilla	Foothill (Santa Ana)
+boys	150	168	Cons. Round 2	1	T	20-2	Matthew	Latham	Upland	Samuel	Munoz	Cerritos
+boys	157	169	Quarterfinal	0	M	22-8	Zakk	Daniel	El Modena	Daniel	Barrera	Foothill (Santa Ana)
+boys	157	170	Cons. Round 2	1	F	2-3	Carlos	R. Medina	Santa Fe	Alexander	Berdeja	Coachella Valley
+boys	157	171	Quarterfinal	0	F	5-5	Wesley	Lorn	Artesia	Luke	Alexander	Los Alamitos
+boys	157	172	Cons. Round 2	1	D	12-10	Alexander	Dominguez	Granada Hills Charter	Javier	Rodriguez	Orange
+boys	157	173	Cons. Round 2	1	F	14-0	Santiago	Lopez	Chino	Antonio	Cruz	Canoga Park
+boys	157	174	Quarterfinal	0	F	8-0	Adam	Mariche	El Modena	Justin	Polanco	Bell Gardens
+boys	157	175	Cons. Round 2	1	F	10-1	Quentin	McCollum	Millikan High School	Manuel	Alvarado	Montebello
+boys	157	176	Quarterfinal	0	T	20-5	Isaac	Finder	Quartz Hill	Finn	Sandoval	Mira Costa
+boys	157	177	Cons. Round 2	1	MF	0-0	Leobardo	Durado	Franklin	Stone	LaCroix	Mira Costa
+boys	165	178	Quarterfinal	0	T	17-2	Lincoln	Casas	El Modena	Londyn	McIntyre	Cerritos
+boys	165	179	Quarterfinal	0	D	6-1	Ryu	Juarez	Montebello	Emiliano	Contreras	Sierra Vista
+boys	165	180	Quarterfinal	0	F	4-3	Gabriel	Campos	San Juan Hills HS	Eric	Catalan	Quartz Hill
+boys	165	181	Cons. Round 2	1	T	20-5	Jadrien	Moreno	Santa Fe	Noah	Hernandez	Coachella Valley
+boys	165	182	Quarterfinal	0	MF	0-0	Jovani	Ortiz	Sierra Vista	Jimmie	Lutes	Foothill (Santa Ana)
+boys	175	183	Quarterfinal	0	M	12-2	Elijah	Mejia	Quartz Hill	Vincent	Gonzalez	Savanna
+boys	175	184	Quarterfinal	0	F	2-3	Daniel	Jones	Mira Costa	Mario	Martinez	Bell Gardens
+boys	175	185	Quarterfinal	0	F	3-2	Joseph	Oblea	Santa Fe	Joaquin	Carr	Franklin
+boys	175	186	Quarterfinal	0	F	3-0	Zachary	Oslick	Sunny Hills	Aiden	Mairena	El Modena
+boys	175	187	Cons. Round 1	1	F	7-0	Jose	Macias	Coachella Valley	Isacc	Vasquez	Millikan High School
+boys	175	188	Cons. Round 1	1	T	15-0	Teegan	McHenery	Upland	Jonah	Ibarra	Whittier
+boys	175	189	Cons. Round 1	1	F	14-3	Devin	Morales	Bell Gardens	Braeden	Jung	Cerritos
+boys	175	190	Cons. Round 1	1	F	3-0	Albert	Bermeo Morales	Upland	Emamanuel	Lomeli	Banning Senior
+boys	190	191	Quarterfinal	0	F	17-2	Vincenzo	Ramos	Sunny Hills	Andrew	Vargas	Whittier
+boys	190	192	Quarterfinal	0	F	5-9	Xavier	Salcido	Artesia	Andrew	Salazar	Quartz Hill
+boys	190	193	Quarterfinal	0	F	5-8	Wyatt	Vincent	Los Alamitos	Ethan	Arnold	Mayfair
+boys	190	194	Quarterfinal	0	F	3-0	Anthony	Velazquez	Cerritos	Elijah	Chavarria	Franklin
+boys	215	195	Quarterfinal	0	F	3-0	Gabe	Huerta	El Modena	Ryan	Azpeitia	Saddleback
+boys	215	196	Quarterfinal	0	F	3-0	Emilio	Tzec	Upland	Daniel	A Sanchez	Santa Fe
+boys	215	197	Quarterfinal	0	M	16-3	Jhamed	Babatunde-Bey	Granada Hills Charter	Carter	Henley	Whittier
+boys	215	198	Quarterfinal	0	F	8-1	Colt	Palacios	Mayfair	Johnny	Nieto	Savanna
+boys	215	199	Cons. Round 1	1	D	11-4	Isiac	Majeau	Whittier	Jacob	Ortega	Montebello
+boys	215	200	Cons. Round 1	1	F	4-1	Julio	Alvarado	Millikan High School	Josue	Rodriguez	Sierra Vista
+boys	215	201	Cons. Round 1	1	F	6-3	Brandon	Pineda	Sunny Hills	Miguel	Jones	Montebello
+boys	215	202	Cons. Round 1	1	D	6-5	George	Rodarte	Coachella Valley	Santiago	Parra	Montebello
+boys	285	203	Quarterfinal	0	F	3-0	Brian	Haas	Bell Gardens	Roberto	Valencia	Saddleback
+boys	285	204	Quarterfinal	0	M	12-4	Edgar	Martinez	Chino	Ruben	Khudyan	Granada Hills Charter
+boys	285	205	Quarterfinal	0	D	8-2	Aaron	Casco	Coachella Valley	Estevan	Vilchis	Franklin
+boys	285	206	Quarterfinal	0	F	6-0	Booker	Gamboa	El Modena	Carlos	Pinal	Sierra Vista
+boys	106	207	Cons. Round 2	1	T	16-1	Azul	Carrillo	Franklin	Dominic	Santos	Mayfair
+boys	106	208	Cons. Round 2	1	F	6-0	Axel	Beltran	Santa Fe	Austin	Grant	Westlake
+boys	106	209	Cons. Round 2	1	D	5-1	Kevin	Camargo	Coachella Valley	Logan	Welsh	El Modena
+boys	106	210	Cons. Round 2	1	F	3-0	Isaih	Garcia	Cerritos	Julian	Briceno	Sierra Vista
+boys	113	211	Cons. Round 2	1	MF	0-0	Colten	Steffen	San Juan Hills HS	Vincent	Richarte	Orange
+boys	113	212	Cons. Round 2	1	F	3-0	Wesley	Henry	Quartz Hill	Aung	Myat	Granada Hills Charter
+boys	113	213	Cons. Round 2	1	D	17-12	Adolfo	Ordaz	Artesia	Alex	Armijo	El Modena
+boys	113	214	Cons. Round 2	1	D	3-2	Andrew	Abasta	Coachella Valley	Jacob	Miranda	Banning Senior
+boys	175	215	Cons. Round 2	1	M	14-2	Jose	Macias	Coachella Valley	Aiden	Mairena	El Modena
+boys	175	216	Cons. Round 2	1	M	9-1	Teegan	McHenery	Upland	Joaquin	Carr	Franklin
+boys	175	217	Cons. Round 2	1	F	6-0	Mario	Martinez	Bell Gardens	Devin	Morales	Bell Gardens
+boys	175	218	Cons. Round 2	1	D	7-1	Albert	Bermeo Morales	Upland	Vincent	Gonzalez	Savanna
+boys	190	219	Cons. Round 2	1	F	3-0	Elijah	Chavarria	Franklin	Ryan	Lavasani	Westlake
+boys	190	220	Cons. Round 2	1	F	17-4	Ethan	Arnold	Mayfair	Jordan	Silva	Montebello
+boys	190	221	Cons. Round 2	1	F	4-12	Aden	Robin Evans	Upland	Andrew	Salazar	Quartz Hill
+boys	190	222	Cons. Round 2	1	F	10-1	David	Ballejo	Millikan High School	Andrew	Vargas	Whittier
+boys	215	223	Cons. Round 2	1	D	6-5	Johnny	Nieto	Savanna	Isiac	Majeau	Whittier
+boys	215	224	Cons. Round 2	1	F	7-0	Carter	Henley	Whittier	Julio	Alvarado	Millikan High School
+boys	215	225	Cons. Round 2	1	F	7-7	Brandon	Pineda	Sunny Hills	Daniel	A Sanchez	Santa Fe
+boys	215	226	Cons. Round 2	1	F	3-0	Ryan	Azpeitia	Saddleback	George	Rodarte	Coachella Valley
+boys	285	227	Cons. Round 2	1	F	3-0	Carter	Clingan	Los Alamitos	Carlos	Pinal	Sierra Vista
+boys	285	228	Cons. Round 2	1	F	0-1	Estevan	Vilchis	Franklin	Junior	Pineda-Rosales	Savanna
+boys	285	229	Cons. Round 2	1	F	3-0	Ivan	Martinez	Banning Senior	Ruben	Khudyan	Granada Hills Charter
+boys	285	230	Cons. Round 2	1	F	7-5	Cash	Schirer	Sunny Hills	Roberto	Valencia	Saddleback
+boys	106	231	Semifinal	0	F	3-0	Patrick	Krajeski	Santa Fe	Jacob	Isorda	Los Alamitos
+boys	106	232	Semifinal	0	F	6-1	Noah	Lira	Upland	Daniel	Hackler	Quartz Hill
+boys	106	233	Cons. Round 3	1	F	9-1	Axel	Beltran	Santa Fe	Azul	Carrillo	Franklin
+boys	106	234	Cons. Round 3	1	D	11-10	Isaih	Garcia	Cerritos	Kevin	Camargo	Coachella Valley
+boys	113	235	Semifinal	0	F	12-2	Joshua	Lira	Upland	Shawn	Conant	Sierra Vista
+boys	113	236	Semifinal	0	F	11-8	Maximilian	Hsing	Cerritos	Antonio	Calderon	Santa Fe
+boys	113	237	Cons. Round 3	1	F	3-0	Wesley	Henry	Quartz Hill	Colten	Steffen	San Juan Hills HS
+boys	113	238	Cons. Round 3	1	D	9-3	Adolfo	Ordaz	Artesia	Andrew	Abasta	Coachella Valley
+boys	120	239	Semifinal	0	T	18-0	Ivan	Angulo	Coachella Valley	Ghandy	Balderrama	Upland
+boys	120	240	Semifinal	0	F	7-0	Deni	Daghestani	Chino	Michael	Pech	Artesia
+boys	120	241	Cons. Round 3	1	F	13-2	Roberto	Delgado	Banning Senior	Jacob	Fernandez	Sierra Vista
+boys	120	242	Cons. Round 3	1	FF	0-0	Emett	Acevedo	Quartz Hill	Eduardo	Sanchez	Banning Senior
+boys	120	243	Cons. Round 3	1	T	20-3	Ethan	Villanueva	Millikan High School	Giovanni	Hernandez	El Modena
+boys	120	244	Cons. Round 3	1	F	3-1	Reid	Behrens	San Juan Hills HS	Cash	Torres	Foothill (Santa Ana)
+boys	120	245	Cons. Round 3	1	M	10-1	Diego	Luna	Franklin	Enrique	Martinez	Bell Gardens
+boys	120	246	Cons. Round 3	1	F	8-1	Nicolas	Gomez	Capistrano Valley H S	Raymond	Ignacio	Cerritos
+boys	126	247	Semifinal	0	F	3-2	Hawk	Alvarez	Mayfair	Jose	Escobar	Banning Senior
+boys	126	248	Semifinal	0	D	6-4	Abel	Angulo	Coachella Valley	Raymond	Carbajal	Santa Fe
+boys	126	249	Cons. Round 3	1	M	16-3	Ryder	Tran	Foothill (Santa Ana)	Robert	Rodriguez	Chino
+boys	126	250	Cons. Round 3	1	F	12-0	Tristan	Gonsalez	Savanna	Hamilton	Leon	Mira Costa
+boys	126	251	Cons. Round 3	1	T	18-1	Josias	McLean	Los Alamitos	Cade	Esslinger	Capistrano Valley H S
+boys	126	252	Cons. Round 3	1	F	10-3	Ricardo	Hernandez	Upland	Luigi	Ludders	Westlake
+boys	126	253	Cons. Round 3	1	F	4-3	Lincoln	Freilich	Sunny Hills	Royce	Panopio	Cerritos
+boys	126	254	Cons. Round 3	1	M	12-4	Cooper	Babcock	El Modena	Andrew	Rodriguez	Franklin
+boys	132	255	Semifinal	0	M	17-4	Caleb	Cornejo	Franklin	Jesus	Ramirez	Foothill (Santa Ana)
+boys	132	256	Semifinal	0	F	7-0	Sam	Aid	Capistrano Valley H S	Benjamin	Cabrera	Cerritos
+boys	132	257	Cons. Round 3	1	M	13-1	Austin	McCuen	Sunny Hills	Jonathan	Reyes	Granada Hills Charter
+boys	132	258	Cons. Round 3	1	D	1-0	Elias	Michel	Santa Fe	Adrien	Ruiz	Bell Gardens
+boys	132	259	Cons. Round 3	1	M	10-2	Mason	Weber	Los Alamitos	Elijah	Hernandez	Montebello
+boys	132	260	Cons. Round 3	1	F	11-8	Victor	Sanchez	Coachella Valley	Mason	Aguilar	Saddleback
+boys	132	261	Cons. Round 3	1	M	9-0	Jose	Suazo	El Modena	Anthony	Portillo	Los Alamitos
+boys	132	262	Cons. Round 3	1	D	10-6	Eduardo	Trujillo	Montebello	Kaeden	Lunod	Cerritos
+boys	138	263	Semifinal	0	F	3-0	Joseph	Ramirez	El Modena	Ryan	Chong	Capistrano Valley H S
+boys	138	264	Semifinal	0	F	2-3	Garrison	Choi	Cerritos	Robert	Rivera	Upland
+boys	138	265	Cons. Round 3	1	MF	0-0	Andrew	Avalos	Mayfair	Ace	Martinez	Upland
+boys	138	266	Cons. Round 3	1	F	8-1	Colin	Shields	Quartz Hill	Jesse	Banda	Chino
+boys	138	267	Cons. Round 3	1	F	10-9	Alexander	Turvey	Banning Senior	Erick	Garcia	Artesia
+boys	138	268	Cons. Round 3	1	MF	0-0	Maximiliano	Diaz	Saddleback	Andre	Hernandez	Banning Senior
+boys	138	269	Cons. Round 3	1	MF	0-0	Joshua	Tubis	Chino	Gabriel	LeNorgant	Quartz Hill
+boys	138	270	Cons. Round 3	1	F	3-0	Kai	Randolph	Mira Costa	Matias	Segura	Franklin
+boys	144	271	Semifinal	0	D	16-9	Daymian	At	Chino	Sam	Cordero	El Modena
+boys	144	272	Semifinal	0	D	16-12	David	Gates	Mayfair	Anthony	Fishoff	Franklin
+boys	144	273	Cons. Round 3	1	D	4-0	Patrick	Nazarian	Granada Hills Charter	Isaac	Lopez	Cerritos
+boys	144	274	Cons. Round 3	1	D	14-7	Christian	Garcia	San Juan Hills HS	Jake	Garcia	Santa Fe
+boys	144	275	Cons. Round 3	1	T	19-1	Grayson	Schneider	Mira Costa	Ammar	Awan	Cerritos
+boys	144	276	Cons. Round 3	1	F	6-0	Henry	Tom	Millikan High School	Cesar	Zetina	Savanna
+boys	144	277	Cons. Round 3	1	F	10-0	Damian	Maldonado	Quartz Hill	Issac	Esparza	Santa Fe
+boys	144	278	Cons. Round 3	1	F	12-2	Levi	Katz	Capistrano Valley H S	Angel	Rosales	Coachella Valley
+boys	150	279	Semifinal	0	F	5-0	Julien	Galvan	Sunny Hills	Arlo	Vasquez	Santa Fe
+boys	150	280	Semifinal	0	D	10-6	Marc	Jumanan	Canoga Park	Arman	Gukasov	Granada Hills Charter
+boys	150	281	Cons. Round 3	1	M	17-6	Jayden	Salinas	Foothill (Santa Ana)	Quinten	Samuels	Mira Costa
+boys	150	282	Cons. Round 3	1	F	2-3	Mateo	Valdorinos	Chino	Derek	Bonilla	Foothill (Santa Ana)
+boys	150	283	Cons. Round 3	1	D	11-7	Ayden	Cardenas	Quartz Hill	Jaxon	Martinez	Whittier
+boys	150	284	Cons. Round 3	1	F	6-2	Daniel	Vasquez	Banning Senior	Lhelan	Medina-Mokay	Franklin
+boys	150	285	Cons. Round 3	1	F	7-2	Grey	Sucaldito	Westlake	Angelo	De La Fuente Olivares	Capistrano Valley H S
+boys	150	286	Cons. Round 3	1	D	15-13	Matthew	Salas	Los Alamitos	Matthew	Latham	Upland
+boys	157	287	Semifinal	0	F	14-7	Zakk	Daniel	El Modena	Wesley	Lorn	Artesia
+boys	157	288	Semifinal	0	F	15-9	Isaac	Finder	Quartz Hill	Adam	Mariche	El Modena
+boys	157	289	Cons. Round 3	1	F	8-6	Daniel	Barrera	Foothill (Santa Ana)	Luke	Alexander	Los Alamitos
+boys	157	290	Cons. Round 3	1	F	7-8	Justin	Polanco	Bell Gardens	Finn	Sandoval	Mira Costa
+boys	157	291	Cons. Round 3	1	D	10-6	Albert	Sandoval	Sunny Hills	Carlos	R. Medina	Santa Fe
+boys	157	292	Cons. Round 3	1	F	3-0	Santiago	Lopez	Chino	Alexander	Dominguez	Granada Hills Charter
+boys	157	293	Cons. Round 3	1	F	11-3	Ryan	Farrell	Cerritos	Quentin	McCollum	Millikan High School
+boys	157	294	Cons. Round 3	1	F	10-2	Leobardo	Durado	Franklin	Jesus	Ayala	Montebello
+boys	165	295	Semifinal	0	F	3-0	Lincoln	Casas	El Modena	Ryu	Juarez	Montebello
+boys	165	296	Semifinal	0	F	10-3	Gabriel	Campos	San Juan Hills HS	Jovani	Ortiz	Sierra Vista
+boys	165	297	Cons. Round 3	1	F	3-0	Emiliano	Contreras	Sierra Vista	Londyn	McIntyre	Cerritos
+boys	165	298	Cons. Round 3	1	MF	0-0	Eric	Catalan	Quartz Hill	Jimmie	Lutes	Foothill (Santa Ana)
+boys	165	299	Cons. Round 3	1	F	3-0	Jacob	Guzman	Whittier	Ayden	Ibarra	Westlake
+boys	165	300	Cons. Round 3	1	F	3-0	Logan	Santore	Los Alamitos	Christian	Equihua	Sunny Hills
+boys	165	301	Cons. Round 3	1	F	3-0	Roberto	Solorio	Bell Gardens	Jadrien	Moreno	Santa Fe
+boys	165	302	Cons. Round 3	1	M	13-4	Nicholas	Sanchez	Chino	Andres	Hernandez	Franklin
+boys	175	303	Semifinal	0	F	16-3	Elijah	Mejia	Quartz Hill	Daniel	Jones	Mira Costa
+boys	175	304	Semifinal	0	F	6-0	Zachary	Oslick	Sunny Hills	Joseph	Oblea	Santa Fe
+boys	175	305	Cons. Round 3	1	F	5-1	Teegan	McHenery	Upland	Jose	Macias	Coachella Valley
+boys	175	306	Cons. Round 3	1	F	0-0	Mario	Martinez	Bell Gardens	Albert	Bermeo Morales	Upland
+boys	190	307	Semifinal	0	F	3-0	Vincenzo	Ramos	Sunny Hills	Xavier	Salcido	Artesia
+boys	190	308	Semifinal	0	F	29-16	Anthony	Velazquez	Cerritos	Wyatt	Vincent	Los Alamitos
+boys	190	309	Cons. Round 3	1	F	7-0	Ethan	Arnold	Mayfair	Elijah	Chavarria	Franklin
+boys	190	310	Cons. Round 3	1	F	9-1	Aden	Robin Evans	Upland	David	Ballejo	Millikan High School
+boys	215	311	Semifinal	0	D	7-3	Emilio	Tzec	Upland	Gabe	Huerta	El Modena
+boys	215	312	Semifinal	0	M	15-3	Colt	Palacios	Mayfair	Jhamed	Babatunde-Bey	Granada Hills Charter
+boys	215	313	Cons. Round 3	1	F	3-0	Carter	Henley	Whittier	Johnny	Nieto	Savanna
+boys	215	314	Cons. Round 3	1	D	11-9	Ryan	Azpeitia	Saddleback	Brandon	Pineda	Sunny Hills
+boys	285	315	Semifinal	0	F	3-0	Brian	Haas	Bell Gardens	Edgar	Martinez	Chino
+boys	285	316	Semifinal	0	F	3-0	Booker	Gamboa	El Modena	Aaron	Casco	Coachella Valley
+boys	285	317	Cons. Round 3	1	F	6-0	Carter	Clingan	Los Alamitos	Estevan	Vilchis	Franklin
+boys	285	318	Cons. Round 3	1	F	4-0	Ivan	Martinez	Banning Senior	Cash	Schirer	Sunny Hills
+boys	106	319	Cons. Semi	1	F	6-0	Axel	Beltran	Santa Fe	Jacob	Isorda	Los Alamitos
+boys	106	320	Cons. Semi	1	T	20-5	Daniel	Hackler	Quartz Hill	Isaih	Garcia	Cerritos
+boys	113	321	Cons. Semi	1	T	18-2	Shawn	Conant	Sierra Vista	Wesley	Henry	Quartz Hill
+boys	113	322	Cons. Semi	1	D	8-5	Adolfo	Ordaz	Artesia	Antonio	Calderon	Santa Fe
+boys	120	323	Cons. Round 4	1	F	3-0	Michael	Pech	Artesia	Roberto	Delgado	Banning Senior
+boys	120	324	Cons. Round 4	1	T	18-3	Emett	Acevedo	Quartz Hill	Ghandy	Balderrama	Upland
+boys	120	325	Cons. Round 4	1	F	3-0	Ethan	Villanueva	Millikan High School	Reid	Behrens	San Juan Hills HS
+boys	120	326	Cons. Round 4	1	F	13-1	Diego	Luna	Franklin	Nicolas	Gomez	Capistrano Valley H S
+boys	126	327	Cons. Round 4	1	F	12-0	Raymond	Carbajal	Santa Fe	Ryder	Tran	Foothill (Santa Ana)
+boys	126	328	Cons. Round 4	1	F	2-0	Tristan	Gonsalez	Savanna	Jose	Escobar	Banning Senior
+boys	126	329	Cons. Round 4	1	F	3-0	Josias	McLean	Los Alamitos	Ricardo	Hernandez	Upland
+boys	126	330	Cons. Round 4	1	F	3-0	Lincoln	Freilich	Sunny Hills	Cooper	Babcock	El Modena
+boys	132	331	Cons. Round 4	1	F	3-0	Austin	McCuen	Sunny Hills	Benjamin	Cabrera	Cerritos
+boys	132	332	Cons. Round 4	1	F	7-0	Jesus	Ramirez	Foothill (Santa Ana)	Elias	Michel	Santa Fe
+boys	132	333	Cons. Round 4	1	F	3-0	Mason	Weber	Los Alamitos	Victor	Sanchez	Coachella Valley
+boys	132	334	Cons. Round 4	1	F	3-0	Jose	Suazo	El Modena	Eduardo	Trujillo	Montebello
+boys	138	335	Cons. Round 4	1	F	6-1	Andrew	Avalos	Mayfair	Robert	Rivera	Upland
+boys	138	336	Cons. Round 4	1	D	4-2	Ryan	Chong	Capistrano Valley H S	Colin	Shields	Quartz Hill
+boys	138	337	Cons. Round 4	1	D	15-11	Maximiliano	Diaz	Saddleback	Alexander	Turvey	Banning Senior
+boys	138	338	Cons. Round 4	1	D	7-2	Kai	Randolph	Mira Costa	Joshua	Tubis	Chino
+boys	144	339	Cons. Round 4	1	D	9-2	Anthony	Fishoff	Franklin	Patrick	Nazarian	Granada Hills Charter
+boys	144	340	Cons. Round 4	1	F	7-0	Sam	Cordero	El Modena	Christian	Garcia	San Juan Hills HS
+boys	144	341	Cons. Round 4	1	F	4-0	Henry	Tom	Millikan High School	Grayson	Schneider	Mira Costa
+boys	144	342	Cons. Round 4	1	F	9-0	Levi	Katz	Capistrano Valley H S	Damian	Maldonado	Quartz Hill
+boys	150	343	Cons. Round 4	1	M	12-2	Arman	Gukasov	Granada Hills Charter	Jayden	Salinas	Foothill (Santa Ana)
+boys	150	344	Cons. Round 4	1	F	10-1	Mateo	Valdorinos	Chino	Arlo	Vasquez	Santa Fe
+boys	150	345	Cons. Round 4	1	FF	0-0	Ayden	Cardenas	Quartz Hill	Daniel	Vasquez	Banning Senior
+boys	150	346	Cons. Round 4	1	F	7-3	Matthew	Salas	Los Alamitos	Grey	Sucaldito	Westlake
+boys	157	347	Cons. Round 4	1	F	7-11	Adam	Mariche	El Modena	Daniel	Barrera	Foothill (Santa Ana)
+boys	157	348	Cons. Round 4	1	T	22-6	Wesley	Lorn	Artesia	Justin	Polanco	Bell Gardens
+boys	157	349	Cons. Round 4	1	D	8-4	Santiago	Lopez	Chino	Albert	Sandoval	Sunny Hills
+boys	157	350	Cons. Round 4	1	M	18-7	Ryan	Farrell	Cerritos	Leobardo	Durado	Franklin
+boys	165	351	Cons. Round 4	1	D	11-6	Jovani	Ortiz	Sierra Vista	Emiliano	Contreras	Sierra Vista
+boys	165	352	Cons. Round 4	1	D	9-2	Ryu	Juarez	Montebello	Eric	Catalan	Quartz Hill
+boys	165	353	Cons. Round 4	1	MF	0-0	Jacob	Guzman	Whittier	Logan	Santore	Los Alamitos
+boys	165	354	Cons. Round 4	1	F	9-1	Nicholas	Sanchez	Chino	Roberto	Solorio	Bell Gardens
+boys	175	355	Cons. Semi	1	D	9-3	Teegan	McHenery	Upland	Daniel	Jones	Mira Costa
+boys	175	356	Cons. Semi	1	D	11-10	Joseph	Oblea	Santa Fe	Mario	Martinez	Bell Gardens
+boys	190	357	Cons. Semi	1	F	3-0	Ethan	Arnold	Mayfair	Xavier	Salcido	Artesia
+boys	190	358	Cons. Semi	1	F	21-13	Aden	Robin Evans	Upland	Wyatt	Vincent	Los Alamitos
+boys	215	359	Cons. Semi	1	F	7-3	Carter	Henley	Whittier	Gabe	Huerta	El Modena
+boys	215	360	Cons. Semi	1	F	6-0	Jhamed	Babatunde-Bey	Granada Hills Charter	Ryan	Azpeitia	Saddleback
+boys	285	361	Cons. Semi	1	F	3-0	Carter	Clingan	Los Alamitos	Edgar	Martinez	Chino
+boys	285	362	Cons. Semi	1	F	7-0	Aaron	Casco	Coachella Valley	Ivan	Martinez	Banning Senior
+boys	106	363	1st Place Match	0	T	18-1	Noah	Lira	Upland	Patrick	Krajeski	Santa Fe
+boys	106	364	3rd Place Match	1	D	6-4	Daniel	Hackler	Quartz Hill	Axel	Beltran	Santa Fe
+boys	106	365	5th Place Match	1	T	19-0	Jacob	Isorda	Los Alamitos	Isaih	Garcia	Cerritos
+boys	113	366	1st Place Match	0	T	21-3	Joshua	Lira	Upland	Maximilian	Hsing	Cerritos
+boys	113	367	3rd Place Match	1	F	4-0	Shawn	Conant	Sierra Vista	Adolfo	Ordaz	Artesia
+boys	113	368	5th Place Match	1	M	13-3	Antonio	Calderon	Santa Fe	Wesley	Henry	Quartz Hill
+boys	120	369	1st Place Match	0	D	9-5	Ivan	Angulo	Coachella Valley	Deni	Daghestani	Chino
+boys	120	370	3rd Place Match	1	D	7-5	Michael	Pech	Artesia	Emett	Acevedo	Quartz Hill
+boys	120	371	5th Place Match	1	D	12-9	Roberto	Delgado	Banning Senior	Ghandy	Balderrama	Upland
+boys	120	372	Consolation 1st	1	M	12-2	Diego	Luna	Franklin	Ethan	Villanueva	Millikan High School
+boys	126	373	1st Place Match	0	F	3-2	Hawk	Alvarez	Mayfair	Abel	Angulo	Coachella Valley
+boys	126	374	3rd Place Match	1	F	19-7	Raymond	Carbajal	Santa Fe	Tristan	Gonsalez	Savanna
+boys	126	375	5th Place Match	1	M	15-3	Jose	Escobar	Banning Senior	Ryder	Tran	Foothill (Santa Ana)
+boys	126	376	Consolation 1st	1	F	6-0	Josias	McLean	Los Alamitos	Lincoln	Freilich	Sunny Hills
+boys	132	377	1st Place Match	0	D	6-2	Caleb	Cornejo	Franklin	Sam	Aid	Capistrano Valley H S
+boys	132	378	3rd Place Match	1	F	11-0	Austin	McCuen	Sunny Hills	Jesus	Ramirez	Foothill (Santa Ana)
+boys	132	379	5th Place Match	1	M	17-8	Elias	Michel	Santa Fe	Benjamin	Cabrera	Cerritos
+boys	132	380	Consolation 1st	1	F	6-1	Mason	Weber	Los Alamitos	Jose	Suazo	El Modena
+boys	138	381	1st Place Match	0	F	10-0	Joseph	Ramirez	El Modena	Garrison	Choi	Cerritos
+boys	138	382	3rd Place Match	1	T	16-1	Ryan	Chong	Capistrano Valley H S	Andrew	Avalos	Mayfair
+boys	138	383	5th Place Match	1	F	10-0	Colin	Shields	Quartz Hill	Robert	Rivera	Upland
+boys	138	384	Consolation 1st	1	F	8-0	Kai	Randolph	Mira Costa	Maximiliano	Diaz	Saddleback
+boys	144	385	1st Place Match	0	F	10-0	Daymian	At	Chino	David	Gates	Mayfair
+boys	144	386	3rd Place Match	1	T	23-7	Anthony	Fishoff	Franklin	Sam	Cordero	El Modena
+boys	144	387	5th Place Match	1	F	7-3	Patrick	Nazarian	Granada Hills Charter	Christian	Garcia	San Juan Hills HS
+boys	144	388	Consolation 1st	1	D	6-3	Levi	Katz	Capistrano Valley H S	Henry	Tom	Millikan High School
+boys	150	389	1st Place Match	0	T	16-1	Marc	Jumanan	Canoga Park	Julien	Galvan	Sunny Hills
+boys	150	390	3rd Place Match	1	M	13-3	Arman	Gukasov	Granada Hills Charter	Mateo	Valdorinos	Chino
+boys	150	391	5th Place Match	1	F	14-4	Jayden	Salinas	Foothill (Santa Ana)	Arlo	Vasquez	Santa Fe
+boys	150	392	Consolation 1st	1	F	12-0	Matthew	Salas	Los Alamitos	Ayden	Cardenas	Quartz Hill
+boys	157	393	1st Place Match	0	T	17-1	Zakk	Daniel	El Modena	Isaac	Finder	Quartz Hill
+boys	157	394	3rd Place Match	1	D	9-6	Wesley	Lorn	Artesia	Adam	Mariche	El Modena
+boys	157	395	5th Place Match	1	D	6-3	Justin	Polanco	Bell Gardens	Daniel	Barrera	Foothill (Santa Ana)
+boys	157	396	Consolation 1st	1	F	3-3	Ryan	Farrell	Cerritos	Santiago	Lopez	Chino
+boys	165	397	1st Place Match	0	F	7-0	Lincoln	Casas	El Modena	Gabriel	Campos	San Juan Hills HS
+boys	165	398	3rd Place Match	1	D	3-2	Ryu	Juarez	Montebello	Jovani	Ortiz	Sierra Vista
+boys	165	399	5th Place Match	1	F	7-0	Emiliano	Contreras	Sierra Vista	Eric	Catalan	Quartz Hill
+boys	165	400	Consolation 1st	1	D	6-3	Jacob	Guzman	Whittier	Nicholas	Sanchez	Chino
+boys	175	401	1st Place Match	0	D	11-5	Elijah	Mejia	Quartz Hill	Zachary	Oslick	Sunny Hills
+boys	175	402	3rd Place Match	1	F	3-0	Joseph	Oblea	Santa Fe	Teegan	McHenery	Upland
+boys	175	403	5th Place Match	1	MF	0-0	Mario	Martinez	Bell Gardens	Daniel	Jones	Mira Costa
+boys	190	404	1st Place Match	0	F	3-0	Vincenzo	Ramos	Sunny Hills	Anthony	Velazquez	Cerritos
+boys	190	405	3rd Place Match	1	F	3-0	Ethan	Arnold	Mayfair	Aden	Robin Evans	Upland
+boys	190	406	5th Place Match	1	F	7-0	Xavier	Salcido	Artesia	Wyatt	Vincent	Los Alamitos
+boys	215	407	1st Place Match	0	D	4-2	Colt	Palacios	Mayfair	Emilio	Tzec	Upland
+boys	215	408	3rd Place Match	1	F	3-0	Carter	Henley	Whittier	Jhamed	Babatunde-Bey	Granada Hills Charter
+boys	215	409	5th Place Match	1	F	4-0	Gabe	Huerta	El Modena	Ryan	Azpeitia	Saddleback
+boys	285	410	1st Place Match	0	F	11-0	Brian	Haas	Bell Gardens	Booker	Gamboa	El Modena
+boys	285	411	3rd Place Match	1	D	9-4	Carter	Clingan	Los Alamitos	Aaron	Casco	Coachella Valley
+boys	285	412	5th Place Match	1	MF	0-0	Edgar	Martinez	Chino	Ivan	Martinez	Banning Senior

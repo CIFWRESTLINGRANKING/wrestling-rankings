@@ -1,0 +1,161 @@
+# event: Queen of the Valley, girls (Golden Valley HS, Bakersfield)
+# date: 2026-12-04
+# source: flowrestling event-hub 16415306, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+# note: 171 JV-weight bouts excluded.
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	6	Champ. Round 1	0	F	8-8	Katherine	Alejandres	Independence (Bakersfield)	Antoinette	Acevedo	Tehachapi
+girls	100	7	Champ. Round 1	0	F	5-0	Angelique	Villa	Madera	Juliet	Calderon	Mira Monte
+girls	115	8	Champ. Round 1	0	T	18-3	Neci	Quirez	Golden Valley (Bakersfield)	Belen	Noemi Villanueva Torres	North
+girls	115	9	Champ. Round 1	0	F	2-7	Valeria	Nuno	Mira Monte	Keira	Hayes	Kern Valley
+girls	120	10	Champ. Round 1	0	F	5-0	Jessabella	Gonzalez	Shafter	Egla	Diaz	West (Bakersfield)
+girls	120	11	Champ. Round 1	0	F	7-0	Daphnya	Fajardo	Mira Monte	Jacqueline	Corrales	Mc Farland
+girls	140	12	Champ. Round 1	0	F	7-0	Elena	Garcia	Shafter	Alessia	Gonzalez	Shafter
+girls	105	19	Quarterfinal	0	T	20-3	Addison	Renshaw	North	Ximena	Sanchez	West (Bakersfield)
+girls	105	20	Quarterfinal	0	F	3-3	Iris	Hicks	Del Oro (Bakersfield)	Olivia	Ruelas	Shafter
+girls	105	21	Quarterfinal	0	F	3-0	Soila	Torres	Santa Maria	Leilah	D Garcia	Mc Farland
+girls	110	22	Quarterfinal	0	F	9-5	Alexis	Ramos	Golden Valley (Bakersfield)	Allison	Leung	Mc Farland
+girls	110	23	Quarterfinal	0	F	7-0	Destanie	Aguilar	Independence (Bakersfield)	Nancy	Salvador	Santa Maria
+girls	110	24	Quarterfinal	0	F	4-3	Belladonna	Schmiedeke	Tehachapi	Xian	Lopez	Shafter
+girls	125	25	Quarterfinal	0	F	3-0	Nadine	Cortez-Sanchez	Fresno	Elizabeth	Bagby	Independence (Bakersfield)
+girls	125	26	Quarterfinal	0	F	2-5	Zikora	Malone	Golden Valley (Bakersfield)	Daiscrister	Paz	Mira Monte
+girls	125	27	Quarterfinal	0	F	3-0	Karina	Moras	Santa Maria	Kimberly	Landeros	Golden Valley (Bakersfield)
+girls	135	28	Quarterfinal	0	F	3-0	Yastalin	Cortez	Santa Maria	Samantha	Gonzalez	Mc Farland
+girls	145	29	Quarterfinal	0	F	3-0	Daniela	Canizalez	West (Bakersfield)	Aria	Gonzales	Arroyo Grande
+girls	145	30	Quarterfinal	0	F	7-0	Areli	Mendoza	Independence (Bakersfield)	Alizeah	Perez	Mc Farland
+girls	155	31	Quarterfinal	0	F	15-4	Rebeka	Pizano	North	Leah	C Garcia	Mc Farland
+girls	155	32	Quarterfinal	0	F	15-4	Joy	Clancy	Tehachapi	Valeria	Pacheco	Santa Maria
+girls	155	33	Quarterfinal	0	F	2-4	Isabella	Rodriguez	Independence (Bakersfield)	Yvette	Perez	Shafter
+girls	155	34	Quarterfinal	0	F	3-0	Chloe	Williams	Burroughs	Livier	Calvillo	Mc Farland
+girls	170	35	Quarterfinal	0	F	3-0	Keala	Porras	Arroyo Grande	Rosalie	Romero	West (Bakersfield)
+girls	235	36	Quarterfinal	0	F	0-0	Emily	Banuelos	Golden Valley (Bakersfield)	Lilly	O`Brien	Tehachapi
+girls	235	37	Quarterfinal	0	D	3-0	Stacy	Ramirez	Independence (Bakersfield)	Abigail	Johns	North
+girls	235	38	Quarterfinal	0	F	0-0	Kelsi	Westerby	Tehachapi	Jazmine	Beltran	Shafter
+girls	235	39	Quarterfinal	0	F	0-0	Brylyn	Bell	North	Nicole	Perez	Shafter
+girls	100	69	Quarterfinal	0	F	7-0	Esmarie	Puentes	Santa Maria	Katherine	Alejandres	Independence (Bakersfield)
+girls	100	70	Quarterfinal	0	D	9-6	Aubrey	Aguilar	East Bakersfield	Celeste	Hicks	Del Oro (Bakersfield)
+girls	100	71	Quarterfinal	0	T	19-3	Jocelyn	Arambula	Golden Valley (Bakersfield)	Amirrah	Johnson	North
+girls	100	72	Quarterfinal	0	F	6-1	Ariel	Moua	Clovis East	Angelique	Villa	Madera
+girls	115	73	Quarterfinal	0	F	3-0	Alexis	Ornelas	Independence (Bakersfield)	Cristal	Torres	Shafter
+girls	115	74	Quarterfinal	0	F	3-0	Chloe	Moua	Clovis East	Yazmin	Zinzun	Fresno
+girls	115	75	Quarterfinal	0	F	6-0	Neci	Quirez	Golden Valley (Bakersfield)	Yesenia	Navarro	East Bakersfield
+girls	115	76	Quarterfinal	0	F	6-0	Rubie	Howard	Tehachapi	Valeria	Nuno	Mira Monte
+girls	120	77	Quarterfinal	0	F	3-0	Diana	Reyes	Santa Maria	Jessabella	Gonzalez	Shafter
+girls	120	78	Quarterfinal	0	F	3-0	Camila	Soto	Independence (Bakersfield)	Emily	Avila	Clovis East
+girls	120	79	Quarterfinal	0	F	8-2	McKenna	Lawson	Fresno	Annmarie	Chambers	Kern Valley
+girls	120	80	Quarterfinal	0	F	3-0	Daphnya	Fajardo	Mira Monte	Emily	Lopez	North
+girls	140	81	Quarterfinal	0	F	6-0	Elizabeth	Coates	Tehachapi	Elena	Garcia	Shafter
+girls	140	82	Quarterfinal	0	F	10-0	Hayden	Fry	Arroyo Grande	Charlotte	Irwin	Clovis East
+girls	140	83	Quarterfinal	0	F	3-0	Genavvi	Gonzalez	East Bakersfield	Avilene	Navarro	Shafter
+girls	140	84	Quarterfinal	0	F	3-0	Ayda	Caudillo	Independence (Bakersfield)	Kisha	Magana	Mira Monte
+girls	105	102	Semifinal	0	F	11-3	Addison	Renshaw	North	Iris	Hicks	Del Oro (Bakersfield)
+girls	105	103	Semifinal	0	F	3-0	Soila	Torres	Santa Maria	Natalia	Santana	Mira Monte
+girls	105	104	Cons. Round 1	1	F	3-0	Olivia	Ruelas	Shafter	Ximena	Sanchez	West (Bakersfield)
+girls	110	105	Semifinal	0	F	3-0	Marcella	Valdez	Del Oro (Bakersfield)	Alexis	Ramos	Golden Valley (Bakersfield)
+girls	110	106	Semifinal	0	F	0-3	Belladonna	Schmiedeke	Tehachapi	Destanie	Aguilar	Independence (Bakersfield)
+girls	110	107	Cons. Round 1	1	F	3-0	Nancy	Salvador	Santa Maria	Xian	Lopez	Shafter
+girls	125	108	Semifinal	0	T	17-2	Savannah	Walker	Tehachapi	Nadine	Cortez-Sanchez	Fresno
+girls	125	109	Semifinal	0	F	6-0	Karina	Moras	Santa Maria	Zikora	Malone	Golden Valley (Bakersfield)
+girls	125	110	Cons. Round 1	1	F	3-0	Daiscrister	Paz	Mira Monte	Kimberly	Landeros	Golden Valley (Bakersfield)
+girls	130	111	Semifinal	0	F	3-0	Abigayle	Cook	Tehachapi	Elaine	Romero	West (Bakersfield)
+girls	130	112	Semifinal	0	F	3-0	Kaylee	Cerda	Centennial	Karla	Juarez	East Bakersfield
+girls	135	113	Semifinal	0	F	3-0	Ariana	Mercado	Golden Valley (Bakersfield)	Yastalin	Cortez	Santa Maria
+girls	135	114	Semifinal	0	F	5-0	Evelyn	Huess	Independence (Bakersfield)	Esme	Comparan	Mc Farland
+girls	145	115	Semifinal	0	F	3-0	Princess	Amezcua	Tehachapi	Daniela	Canizalez	West (Bakersfield)
+girls	145	116	Semifinal	0	F	7-2	Amaya	Musquez	North	Areli	Mendoza	Independence (Bakersfield)
+girls	155	117	Semifinal	0	F	10-10	Rebeka	Pizano	North	Joy	Clancy	Tehachapi
+girls	155	118	Semifinal	0	F	3-0	Chloe	Williams	Burroughs	Isabella	Rodriguez	Independence (Bakersfield)
+girls	155	119	Cons. Round 1	1	F	14-0	Valeria	Pacheco	Santa Maria	Leah	C Garcia	Mc Farland
+girls	155	120	Cons. Round 1	1	F	7-9	Yvette	Perez	Shafter	Livier	Calvillo	Mc Farland
+girls	170	121	Semifinal	0	F	7-0	Harmony	Sefo	Independence (Bakersfield)	Keala	Porras	Arroyo Grande
+girls	170	122	Semifinal	0	F	7-0	Tallie	Doolan	Liberty (Bakersfield)	Brianna	Cabanas	Mc Farland
+girls	190	123	Semifinal	0	F	2-3	Aliz	Navarro	Santa Maria	Yulianna	Munoz	Centennial
+girls	190	124	Semifinal	0	F	4-3	Natalie	Lopez	Golden Valley (Bakersfield)	Daisy	Vasquez	Mc Farland
+girls	235	125	Semifinal	0	F	3-0	Emily	Banuelos	Golden Valley (Bakersfield)	Stacy	Ramirez	Independence (Bakersfield)
+girls	235	126	Semifinal	0	F	3-0	Kelsi	Westerby	Tehachapi	Brylyn	Bell	North
+girls	235	127	Cons. Round 1	1	F	3-0	Lilly	O`Brien	Tehachapi	Abigail	Johns	North
+girls	235	128	Cons. Round 1	1	F	4-7	Jazmine	Beltran	Shafter	Nicole	Perez	Shafter
+girls	100	155	Cons. Round 1	1	F	3-0	Antoinette	Acevedo	Tehachapi	Angelique	Villa	Madera
+girls	100	156	Cons. Round 1	1	F	2-3	Katherine	Alejandres	Independence (Bakersfield)	Juliet	Calderon	Mira Monte
+girls	115	157	Cons. Round 1	1	D	10-5	Belen	Noemi Villanueva Torres	North	Yazmin	Zinzun	Fresno
+girls	115	158	Cons. Round 1	1	F	3-0	Keira	Hayes	Kern Valley	Cristal	Torres	Shafter
+girls	120	159	Cons. Round 1	1	F	3-0	Emily	Lopez	North	Egla	Diaz	West (Bakersfield)
+girls	120	160	Cons. Round 1	1	F	2-3	Jessabella	Gonzalez	Shafter	Jacqueline	Corrales	Mc Farland
+girls	140	161	Cons. Round 1	1	F	6-3	Alessia	Gonzalez	Shafter	Kisha	Magana	Mira Monte
+girls	100	175	Cons. Round 2	1	F	5-2	Antoinette	Acevedo	Tehachapi	Amirrah	Johnson	North
+girls	100	176	Cons. Round 2	1	F	3-1	Katherine	Alejandres	Independence (Bakersfield)	Celeste	Hicks	Del Oro (Bakersfield)
+girls	115	177	Cons. Round 2	1	F	6-10	Valeria	Nuno	Mira Monte	Yesenia	Navarro	East Bakersfield
+girls	115	178	Cons. Round 2	1	F	3-0	Keira	Hayes	Kern Valley	Belen	Noemi Villanueva Torres	North
+girls	120	179	Cons. Round 2	1	F	6-2	Emily	Lopez	North	Annmarie	Chambers	Kern Valley
+girls	120	180	Cons. Round 2	1	F	2-3	Jessabella	Gonzalez	Shafter	Emily	Avila	Clovis East
+girls	140	181	Cons. Round 2	1	F	3-0	Alessia	Gonzalez	Shafter	Avilene	Navarro	Shafter
+girls	140	182	Cons. Round 2	1	F	0-3	Elena	Garcia	Shafter	Charlotte	Irwin	Clovis East
+girls	105	187	Cons. Semi	1	F	2-6	Olivia	Ruelas	Shafter	Natalia	Santana	Mira Monte
+girls	105	188	Cons. Semi	1	F	3-0	Iris	Hicks	Del Oro (Bakersfield)	Leilah	D Garcia	Mc Farland
+girls	110	189	Cons. Semi	1	F	3-0	Destanie	Aguilar	Independence (Bakersfield)	Allison	Leung	Mc Farland
+girls	110	190	Cons. Semi	1	F	19-9	Alexis	Ramos	Golden Valley (Bakersfield)	Nancy	Salvador	Santa Maria
+girls	125	191	Cons. Semi	1	F	3-0	Zikora	Malone	Golden Valley (Bakersfield)	Elizabeth	Bagby	Independence (Bakersfield)
+girls	125	192	Cons. Semi	1	T	19-2	Daiscrister	Paz	Mira Monte	Nadine	Cortez-Sanchez	Fresno
+girls	135	193	Cons. Semi	1	F	13-3	Esme	Comparan	Mc Farland	Samantha	Gonzalez	Mc Farland
+girls	145	194	Cons. Semi	1	F	3-0	Areli	Mendoza	Independence (Bakersfield)	Aria	Gonzales	Arroyo Grande
+girls	145	195	Cons. Semi	1	F	6-2	Daniela	Canizalez	West (Bakersfield)	Alizeah	Perez	Mc Farland
+girls	155	196	Cons. Semi	1	F	3-0	Isabella	Rodriguez	Independence (Bakersfield)	Valeria	Pacheco	Santa Maria
+girls	155	197	Cons. Semi	1	F	3-0	Joy	Clancy	Tehachapi	Yvette	Perez	Shafter
+girls	170	198	Cons. Semi	1	F	3-0	Rosalie	Romero	West (Bakersfield)	Brianna	Cabanas	Mc Farland
+girls	235	199	Cons. Semi	1	F	6-7	Lilly	O`Brien	Tehachapi	Brylyn	Bell	North
+girls	235	200	Cons. Semi	1	F	3-0	Stacy	Ramirez	Independence (Bakersfield)	Jazmine	Beltran	Shafter
+girls	100	228	Semifinal	0	MF	0-0	Esmarie	Puentes	Santa Maria	Aubrey	Aguilar	East Bakersfield
+girls	100	229	Semifinal	0	D	19-16	Ariel	Moua	Clovis East	Jocelyn	Arambula	Golden Valley (Bakersfield)
+girls	100	230	Cons. Semi	1	MF	0-0	Antoinette	Acevedo	Tehachapi	Aubrey	Aguilar	East Bakersfield
+girls	100	231	Cons. Semi	1	F	3-0	Jocelyn	Arambula	Golden Valley (Bakersfield)	Katherine	Alejandres	Independence (Bakersfield)
+girls	115	232	Semifinal	0	F	12-2	Chloe	Moua	Clovis East	Alexis	Ornelas	Independence (Bakersfield)
+girls	115	233	Semifinal	0	F	1-4	Rubie	Howard	Tehachapi	Neci	Quirez	Golden Valley (Bakersfield)
+girls	115	234	Cons. Semi	1	T	15-0	Alexis	Ornelas	Independence (Bakersfield)	Valeria	Nuno	Mira Monte
+girls	115	235	Cons. Semi	1	F	8-6	Keira	Hayes	Kern Valley	Neci	Quirez	Golden Valley (Bakersfield)
+girls	120	236	Semifinal	0	F	3-0	Diana	Reyes	Santa Maria	Camila	Soto	Independence (Bakersfield)
+girls	120	237	Semifinal	0	F	6-3	McKenna	Lawson	Fresno	Daphnya	Fajardo	Mira Monte
+girls	120	238	Cons. Semi	1	F	8-7	Emily	Lopez	North	Camila	Soto	Independence (Bakersfield)
+girls	120	239	Cons. Semi	1	F	7-0	Daphnya	Fajardo	Mira Monte	Jessabella	Gonzalez	Shafter
+girls	140	240	Semifinal	0	F	3-0	Elizabeth	Coates	Tehachapi	Hayden	Fry	Arroyo Grande
+girls	140	241	Semifinal	0	F	10-0	Ayda	Caudillo	Independence (Bakersfield)	Genavvi	Gonzalez	East Bakersfield
+girls	140	242	Cons. Semi	1	D	7-4	Alessia	Gonzalez	Shafter	Hayden	Fry	Arroyo Grande
+girls	140	243	Cons. Semi	1	F	6-3	Genavvi	Gonzalez	East Bakersfield	Elena	Garcia	Shafter
+girls	100	258	1st Place Match	0	F	3-0	Esmarie	Puentes	Santa Maria	Ariel	Moua	Clovis East
+girls	100	259	3rd Place Match	1	F	3-2	Jocelyn	Arambula	Golden Valley (Bakersfield)	Antoinette	Acevedo	Tehachapi
+girls	100	260	5th Place Match	1	FF	0-0	Katherine	Alejandres	Independence (Bakersfield)	Aubrey	Aguilar	East Bakersfield
+girls	105	261	1st Place Match	0	M	14-2	Addison	Renshaw	North	Soila	Torres	Santa Maria
+girls	105	262	3rd Place Match	1	F	6-9	Iris	Hicks	Del Oro (Bakersfield)	Olivia	Ruelas	Shafter
+girls	105	263	5th Place Match	1	F	3-0	Natalia	Santana	Mira Monte	Leilah	D Garcia	Mc Farland
+girls	110	264	1st Place Match	0	F	3-0	Marcella	Valdez	Del Oro (Bakersfield)	Belladonna	Schmiedeke	Tehachapi
+girls	110	265	3rd Place Match	1	F	3-0	Destanie	Aguilar	Independence (Bakersfield)	Alexis	Ramos	Golden Valley (Bakersfield)
+girls	110	266	5th Place Match	1	F	4-3	Allison	Leung	Mc Farland	Nancy	Salvador	Santa Maria
+girls	115	267	1st Place Match	0	F	2-9	Rubie	Howard	Tehachapi	Chloe	Moua	Clovis East
+girls	115	268	3rd Place Match	1	M	19-11	Alexis	Ornelas	Independence (Bakersfield)	Keira	Hayes	Kern Valley
+girls	115	269	5th Place Match	1	F	4-3	Valeria	Nuno	Mira Monte	Neci	Quirez	Golden Valley (Bakersfield)
+girls	120	270	1st Place Match	0	F	5-0	Diana	Reyes	Santa Maria	McKenna	Lawson	Fresno
+girls	120	271	3rd Place Match	1	F	6-0	Daphnya	Fajardo	Mira Monte	Emily	Lopez	North
+girls	120	272	5th Place Match	1	F	3-0	Camila	Soto	Independence (Bakersfield)	Jessabella	Gonzalez	Shafter
+girls	125	273	1st Place Match	0	D	3-0	Savannah	Walker	Tehachapi	Karina	Moras	Santa Maria
+girls	125	274	3rd Place Match	1	T	21-6	Daiscrister	Paz	Mira Monte	Zikora	Malone	Golden Valley (Bakersfield)
+girls	125	275	5th Place Match	1	F	6-2	Nadine	Cortez-Sanchez	Fresno	Elizabeth	Bagby	Independence (Bakersfield)
+girls	130	276	1st Place Match	0	F	5-0	Kaylee	Cerda	Centennial	Abigayle	Cook	Tehachapi
+girls	130	277	3rd Place Match	1	F	3-0	Karla	Juarez	East Bakersfield	Elaine	Romero	West (Bakersfield)
+girls	135	278	1st Place Match	0	F	8-0	Ariana	Mercado	Golden Valley (Bakersfield)	Evelyn	Huess	Independence (Bakersfield)
+girls	135	279	3rd Place Match	1	F	3-0	Yastalin	Cortez	Santa Maria	Esme	Comparan	Mc Farland
+girls	140	280	1st Place Match	0	F	7-1	Elizabeth	Coates	Tehachapi	Ayda	Caudillo	Independence (Bakersfield)
+girls	140	281	3rd Place Match	1	F	3-0	Genavvi	Gonzalez	East Bakersfield	Alessia	Gonzalez	Shafter
+girls	140	282	5th Place Match	1	F	5-0	Elena	Garcia	Shafter	Hayden	Fry	Arroyo Grande
+girls	145	283	1st Place Match	0	F	3-0	Princess	Amezcua	Tehachapi	Amaya	Musquez	North
+girls	145	284	3rd Place Match	1	F	6-0	Areli	Mendoza	Independence (Bakersfield)	Daniela	Canizalez	West (Bakersfield)
+girls	145	285	5th Place Match	1	T	18-1	Alizeah	Perez	Mc Farland	Aria	Gonzales	Arroyo Grande
+girls	155	286	1st Place Match	0	F	5-2	Rebeka	Pizano	North	Chloe	Williams	Burroughs
+girls	155	287	3rd Place Match	1	F	3-0	Joy	Clancy	Tehachapi	Isabella	Rodriguez	Independence (Bakersfield)
+girls	155	288	5th Place Match	1	F	7-1	Valeria	Pacheco	Santa Maria	Yvette	Perez	Shafter
+girls	170	289	1st Place Match	0	D	7-0	Harmony	Sefo	Independence (Bakersfield)	Tallie	Doolan	Liberty (Bakersfield)
+girls	170	290	3rd Place Match	1	F	7-0	Keala	Porras	Arroyo Grande	Rosalie	Romero	West (Bakersfield)
+girls	190	291	1st Place Match	0	F	8-3	Aliz	Navarro	Santa Maria	Natalie	Lopez	Golden Valley (Bakersfield)
+girls	190	292	3rd Place Match	1	F	3-0	Yulianna	Munoz	Centennial	Daisy	Vasquez	Mc Farland
+girls	235	293	1st Place Match	0	F	10-3	Emily	Banuelos	Golden Valley (Bakersfield)	Kelsi	Westerby	Tehachapi
+girls	235	294	3rd Place Match	1	F	0-0	Lilly	O`Brien	Tehachapi	Stacy	Ramirez	Independence (Bakersfield)
+girls	235	295	5th Place Match	1	F	3-0	Brylyn	Bell	North	Jazmine	Beltran	Shafter

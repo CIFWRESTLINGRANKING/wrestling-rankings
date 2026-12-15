@@ -1,0 +1,81 @@
+# event: Colt Classic, HS girls division (James Logan HS)
+# date: 2026-12-05
+# source: flowrestling event-hub 16398640, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+# note: divisions excluded (not varsity): HS Boys JV, HS Boys Frosh/Soph.
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	117	Champ. Round 1	0	F	3-0	Keira	Hancock	Washington (Fremont)	Kendra	Lao	John F Kennedy -Fremont
+girls	100	118	Champ. Round 1	0	F	7-0	Masaya	Wheeler	James Logan	Rebecca	Bashar Doust	Northgate
+girls	100	119	Champ. Round 1	0	F	3-0	Arianna	Escrupulo	Washington (Fremont)	Natalie	Raya	Mission San Jose
+girls	100	120	Champ. Round 1	0	T	16-0	Elise	Chee	Irvington	Sophie	Dai	Mission San Jose
+girls	100	121	Champ. Round 1	0	F	10-1	Arya	Hu	Washington (Fremont)	Dorey	Chen	Mission San Jose
+girls	155	122	Champ. Round 1	0	F	8-1	Ava	Smith	Northgate	Suhmeda	Mamidi	Mission San Jose
+girls	155	123	Champ. Round 1	0	F	3-0	Angeline	Lazarit	James Logan	Lillian	Bollar	Foothill (Pleasanton)
+girls	155	124	Champ. Round 1	0	F	5-6	Naara	Oceguera	James Logan	Hannah	Larayne Marlangaue	John F Kennedy -Fremont
+girls	115	147	Quarterfinal	0	T	18-0	Sydney	Hsiu	Foothill (Pleasanton)	Alicia	Martinez	Hayward
+girls	115	148	Quarterfinal	0	F	3-0	Kaydence	Delarosa	John F Kennedy -Fremont	Sienna	Seisa	Northgate
+girls	120	149	Quarterfinal	0	F	4-11	Athena	Cheng	Mission San Jose	Renee	Michael	John F Kennedy -Fremont
+girls	120	150	Quarterfinal	0	F	3-0	Katella	Peacock	Amador Valley	Chisaki	Takeda	Mission San Jose
+girls	125	151	Quarterfinal	0	D	7-3	Sydney	Chow	Foothill (Pleasanton)	Alexa	Gonzales	Irvington
+girls	125	152	Quarterfinal	0	F	0-3	Eva	Garg	John F Kennedy -Fremont	Miya	McLoy	Newark Memorial
+girls	125	153	Quarterfinal	0	F	5-3	Hazel	Punzalan	Irvington	Lily	Ruiz	Hayward
+girls	140	154	Quarterfinal	0	F	3-0	Lily	Nelson	James Logan	Raaga	Kamisetty	Mission San Jose
+girls	140	155	Quarterfinal	0	F	3-0	Navreet	Salhotra	James Logan	Haley	Lowney	Northgate
+girls	140	156	Quarterfinal	0	F	5-2	Marissa	DelCid	James Logan	Emily	Spencer	Newark Memorial
+girls	100	316	Quarterfinal	0	F	6-1	Masaya	Wheeler	James Logan	Keira	Hancock	Washington (Fremont)
+girls	100	317	Quarterfinal	0	F	3-0	Arianna	Escrupulo	Washington (Fremont)	Rakshana	Srinivas	Irvington
+girls	100	318	Quarterfinal	0	F	11-0	Gabriella	Bashar Doust	Northgate	Elise	Chee	Irvington
+girls	100	319	Quarterfinal	0	F	2-3	Arya	Hu	Washington (Fremont)	Lam	Mai	Newark Memorial
+girls	100	320	Cons. Round 1	1	F	3-0	Rebecca	Bashar Doust	Northgate	Kendra	Lao	John F Kennedy -Fremont
+girls	155	321	Quarterfinal	0	F	3-0	Thalia	Zabal	James Logan	Peyton	Hagerty	Northgate
+girls	155	322	Quarterfinal	0	F	14-0	Ava	Smith	Northgate	Ava	Taulafoga	Washington (Fremont)
+girls	155	323	Quarterfinal	0	D	14-11	Angeline	Lazarit	James Logan	Naara	Oceguera	James Logan
+girls	155	324	Quarterfinal	0	F	3-0	Domenica	Del Campo	Northgate	Nathaly	Florian	Hayward
+girls	155	325	Cons. Round 1	1	F	5-7	Lillian	Bollar	Foothill (Pleasanton)	Hannah	Larayne Marlangaue	John F Kennedy -Fremont
+girls	115	343	Semifinal	0	F	3-0	Sydney	Hsiu	Foothill (Pleasanton)	Valentina	Gutierrez	Northgate
+girls	115	344	Semifinal	0	F	5-2	Kaydence	Delarosa	John F Kennedy -Fremont	Ashleen	Kaur	Washington (Fremont)
+girls	120	345	Semifinal	0	F	7-0	Athena	Cheng	Mission San Jose	Eden	Brando	Northgate
+girls	120	346	Semifinal	0	F	5-3	Katella	Peacock	Amador Valley	Isabella	Macklin	Hayward
+girls	125	347	Semifinal	0	F	0-0	Sydney	Chow	Foothill (Pleasanton)	Evelyn	Garcia	Hayward
+girls	125	348	Semifinal	0	F	3-0	Eva	Garg	John F Kennedy -Fremont	Hazel	Punzalan	Irvington
+girls	125	349	Cons. Round 1	1	F	3-0	Miya	McLoy	Newark Memorial	Lily	Ruiz	Hayward
+girls	140	350	Semifinal	0	F	8-4	Lily	Nelson	James Logan	Amelia	Frazier	George Washington
+girls	140	351	Semifinal	0	F	3-0	Navreet	Salhotra	James Logan	Marissa	DelCid	James Logan
+girls	140	352	Cons. Round 1	1	F	6-3	Haley	Lowney	Northgate	Emily	Spencer	Newark Memorial
+girls	100	491	Cons. Round 2	1	F	11-4	Lam	Mai	Newark Memorial	Rebecca	Bashar Doust	Northgate
+girls	100	492	Cons. Round 2	1	F	13-1	Natalie	Raya	Mission San Jose	Elise	Chee	Irvington
+girls	100	493	Cons. Round 2	1	F	8-5	Rakshana	Srinivas	Irvington	Sophie	Dai	Mission San Jose
+girls	100	494	Cons. Round 2	1	T	19-3	Keira	Hancock	Washington (Fremont)	Dorey	Chen	Mission San Jose
+girls	155	495	Cons. Round 2	1	F	3-0	Naara	Oceguera	James Logan	Suhmeda	Mamidi	Mission San Jose
+girls	155	496	Cons. Round 2	1	F	3-0	Lillian	Bollar	Foothill (Pleasanton)	Ava	Taulafoga	Washington (Fremont)
+girls	115	507	Cons. Semi	1	F	11-2	Alicia	Martinez	Hayward	Ashleen	Kaur	Washington (Fremont)
+girls	115	508	Cons. Semi	1	F	9-1	Valentina	Gutierrez	Northgate	Sienna	Seisa	Northgate
+girls	120	509	Cons. Semi	1	F	11-3	Renee	Michael	John F Kennedy -Fremont	Isabella	Macklin	Hayward
+girls	120	510	Cons. Semi	1	F	6-0	Chisaki	Takeda	Mission San Jose	Eden	Brando	Northgate
+girls	125	511	Cons. Semi	1	F	7-0	Alexa	Gonzales	Irvington	Hazel	Punzalan	Irvington
+girls	125	512	Cons. Semi	1	F	3-0	Miya	McLoy	Newark Memorial	Evelyn	Garcia	Hayward
+girls	140	513	Cons. Semi	1	F	3-0	Marissa	DelCid	James Logan	Raaga	Kamisetty	Mission San Jose
+girls	140	514	Cons. Semi	1	F	3-0	Amelia	Frazier	George Washington	Haley	Lowney	Northgate
+girls	100	651	Semifinal	0	F	9-0	Masaya	Wheeler	James Logan	Arianna	Escrupulo	Washington (Fremont)
+girls	100	652	Semifinal	0	F	6-1	Arya	Hu	Washington (Fremont)	Gabriella	Bashar Doust	Northgate
+girls	100	653	Cons. Semi	1	F	3-0	Lam	Mai	Newark Memorial	Natalie	Raya	Mission San Jose
+girls	100	654	Cons. Semi	1	F	12-4	Keira	Hancock	Washington (Fremont)	Rakshana	Srinivas	Irvington
+girls	155	655	Semifinal	0	T	16-0	Thalia	Zabal	James Logan	Ava	Smith	Northgate
+girls	155	656	Semifinal	0	D	5-3	Domenica	Del Campo	Northgate	Angeline	Lazarit	James Logan
+girls	155	657	Cons. Semi	1	F	3-0	Naara	Oceguera	James Logan	Nathaly	Florian	Hayward
+girls	155	658	Cons. Semi	1	T	15-0	Lillian	Bollar	Foothill (Pleasanton)	Peyton	Hagerty	Northgate
+girls	115	669	1st Place Match	0	F	6-0	Sydney	Hsiu	Foothill (Pleasanton)	Kaydence	Delarosa	John F Kennedy -Fremont
+girls	115	670	3rd Place Match	1	D	7-2	Alicia	Martinez	Hayward	Valentina	Gutierrez	Northgate
+girls	120	671	1st Place Match	0	F	4-0	Athena	Cheng	Mission San Jose	Katella	Peacock	Amador Valley
+girls	120	672	3rd Place Match	1	F	5-0	Renee	Michael	John F Kennedy -Fremont	Chisaki	Takeda	Mission San Jose
+girls	125	673	1st Place Match	0	D	5-0	Sydney	Chow	Foothill (Pleasanton)	Eva	Garg	John F Kennedy -Fremont
+girls	125	674	3rd Place Match	1	F	3-0	Miya	McLoy	Newark Memorial	Alexa	Gonzales	Irvington
+girls	140	675	1st Place Match	0	F	3-0	Navreet	Salhotra	James Logan	Lily	Nelson	James Logan
+girls	140	676	3rd Place Match	1	F	4-3	Marissa	DelCid	James Logan	Amelia	Frazier	George Washington
+girls	100	760	1st Place Match	0	F	3-0	Masaya	Wheeler	James Logan	Arya	Hu	Washington (Fremont)
+girls	100	761	3rd Place Match	1	F	3-0	Arianna	Escrupulo	Washington (Fremont)	Gabriella	Bashar Doust	Northgate
+girls	100	762	5th Place Match	1	F	10-11	Lam	Mai	Newark Memorial	Keira	Hancock	Washington (Fremont)
+girls	155	763	1st Place Match	0	T	16-0	Thalia	Zabal	James Logan	Domenica	Del Campo	Northgate
+girls	155	764	3rd Place Match	1	F	3-0	Angeline	Lazarit	James Logan	Ava	Smith	Northgate
+girls	155	765	5th Place Match	1	F	3-1	Naara	Oceguera	James Logan	Lillian	Bollar	Foothill (Pleasanton)

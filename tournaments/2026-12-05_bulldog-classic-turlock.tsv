@@ -1,0 +1,412 @@
+# event: Bulldog Classic (Turlock HS)
+# date: 2026-12-05
+# source: flowrestling event-hub 16480477, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	126	1	Champ. Round 1	0	D	16-10	Izriel	Hardy	Central Valley	Christopher	Aguirre Pozos	Johansen
+boys	126	2	Champ. Round 1	0	F	2-3	Bryce	Battin	Livingston	Francisco	Aguirre Pozos	Johansen
+boys	138	3	Champ. Round 1	0	T	19-3	Anthony	Varela	Modesto	Keven	Molina Medina	Johansen
+boys	138	4	Champ. Round 1	0	F	7-4	Josiah	Becerra	Escalon	Basit	Qasemi	Gregori
+boys	138	5	Champ. Round 1	0	T	16-1	Simon	Quinonez	Modesto	Miguel	Pedraza	Central Valley
+boys	138	6	Champ. Round 1	0	F	8-10	Adrian	Jiminez	Riverbank	Nathaniel	Bridgewater	Beyer
+boys	138	7	Champ. Round 1	0	F	3-0	Aiden	Robinson	Rocklin	Matthew	Mendoza-Arias	Modesto
+boys	138	8	Champ. Round 1	0	F	3-0	Daniel	Guerra	Grace M Davis	Abdul	Kakar	Gregori
+boys	144	9	Champ. Round 1	0	F	3-0	Adrian	Quintero	Thomas Downey	Royce	Kottke	Enochs
+boys	144	10	Champ. Round 1	0	T	19-4	Roy	Tolosa Jr.	Patterson	Anthony	`Ocho` Wuelfing	Rocklin
+boys	144	11	Champ. Round 1	0	F	15-0	Mohamad	Abdulrahim	Turlock	Avery	Yoeun-Mon	Modesto
+boys	144	12	Champ. Round 1	0	F	9-0	Frank	Lopez	Buchanan	Alan	Soto	Central Valley
+boys	144	13	Champ. Round 1	0	F	5-3	Aaron	Mendez	Pacheco	Talon	Raymer	Stone Ridge Christian
+boys	150	14	Champ. Round 1	0	T	16-0	Diego	Guzman	Woodlake Union	Noah	Montoya	Enochs
+boys	190	15	Champ. Round 1	0	M	11-2	Paul	Criado	Mc Lane	Johnathan	Espino	Woodlake Union
+boys	190	16	Champ. Round 1	0	F	12-7	Melvin	Syester	Beyer	Elliot	Legler	Modesto
+boys	215	17	Champ. Round 1	0	F	10-0	Moises	Zezatti Calderon	Modesto	alexis	estrada	Riverbank
+boys	215	18	Champ. Round 1	0	F	17-1	Brandon	Pilcher	Turlock	Lucas	Picanco	Big Valley Christian
+boys	215	19	Champ. Round 1	0	D	6-1	Kevin	Rocha	Escalon	David	Miranda	Grace M Davis
+boys	106	20	Champ. Round 1	0	F	3-0	Arto	Khachatryan	Buchanan	Andrew	Rodriguez	Gregori
+boys	106	21	Champ. Round 1	0	D	8-5	Morgan	Cruise	Rocklin	Sharha	Omarzai	Grace M Davis
+boys	106	22	Champ. Round 1	0	F	14-4	Manuel	Gamez	Beyer	Elias	Martinez	Turlock
+boys	106	23	Champ. Round 1	0	F	9-0	Emanuel	Robles	Thomas Downey	Ethan	Chhim	Johansen
+boys	106	24	Champ. Round 1	0	F	11-0	Mohammad	Asefi	Grace M Davis	Christopher	Adame-Contreras	Merced
+boys	106	25	Champ. Round 1	0	D	9-4	Bobby	Paiz	Turlock	Kincaid	Marin	Patterson
+boys	106	26	Champ. Round 1	0	F	5-2	Eli	Tran	Enochs	Jesse-Constantine	Javier	Gregori
+boys	106	27	Champ. Round 1	0	F	4-7	Dominick	Hurst	Pacheco	Derek	Lopez	Woodlake Union
+boys	113	28	Champ. Round 1	0	F	3-0	Alan	Chanita	Mc Lane	Agustin	Clark	Big Valley Christian
+boys	113	29	Champ. Round 1	0	F	7-1	Lincoln	Leidecker	Rocklin	Isaiah	McQuarters	Patterson
+boys	113	30	Champ. Round 1	0	F	3-0	James	Roark	Beyer	Kyle	Mitts	Ceres
+boys	113	31	Champ. Round 1	0	T	16-1	David	Espinoza Valdez	Mc Lane	Johan	Camargo	Thomas Downey
+boys	113	32	Champ. Round 1	0	F	3-0	Levi	Lewis	Turlock	Alexander	Calderon	Johansen
+boys	120	33	Champ. Round 1	0	T	17-0	Gavin	Pombo	Patterson	Zaden	Gemperle	Turlock
+boys	120	34	Champ. Round 1	0	T	17-1	Fernando	Silveria	Johansen	Hunter	Terrasas	Enochs
+boys	120	35	Champ. Round 1	0	F	9-6	Noah	Strusinski	Rocklin	Adrian	Chhay	Beyer
+boys	120	36	Champ. Round 1	0	T	19-3	Julius	Jean	Merced	Jonathan	Moreno	Beyer
+boys	120	37	Champ. Round 1	0	M	11-0	Hunter	Cruise	Rocklin	Sylas	McClary	Grace M Davis
+boys	120	38	Champ. Round 1	0	F	8-2	Adler	Zuniga	Thomas Downey	Elijah	Harper-Namomo	Modesto
+boys	120	39	Champ. Round 1	0	F	10-1	Rikki	Keohavong	Buchanan	Caden	Lopez	Woodlake Union
+boys	126	40	Champ. Round 2	0	F	11-0	Thales	Silva	Buchanan	Izriel	Hardy	Central Valley
+boys	126	41	Champ. Round 2	0	F	5-7	Jose	Mendoza Magana	Merced	Jayden	Garcia	Mariposa County
+boys	126	42	Champ. Round 2	0	F	3-0	Miguel	Cabrales	Patterson	Michael	Quintana	Gregori
+boys	126	43	Champ. Round 2	0	F	3-0	Emir	Barajas	Woodlake Union	Glamis	Lee	Mc Lane
+boys	126	44	Champ. Round 2	0	F	3-0	Jacob	Morales	Escalon	Wajid	Shinwari	Grace M Davis
+boys	126	45	Champ. Round 2	0	T	20-3	Alexis	Davila	Rocklin	Mavrick	Marsden	Gregori
+boys	126	46	Champ. Round 2	0	F	17-7	Adamir	Jimenez	Ceres	Carter	Valenzuela	Buchanan
+boys	126	47	Champ. Round 2	0	F	6-0	Andrew	Sandoval	Woodlake Union	Bryce	Battin	Livingston
+boys	132	48	Champ. Round 1	0	F	12-2	Cole	Cronon	Turlock	Conrad	Huckaba	Big Valley Christian
+boys	132	49	Champ. Round 1	0	F	3-0	Jimmy	McDowell	Escalon	Elijio	Gutierrez	Merced
+boys	132	50	Champ. Round 1	0	M	20-10	Dominic	Cuccovia	Pacheco	Wilson	Lee	Johansen
+boys	132	51	Champ. Round 1	0	D	8-1	Isaac	Nicolas	Woodlake Union	Emerson	Castle	Buchanan
+boys	132	52	Champ. Round 1	0	F	6-1	Breighdon	Swenson	Central Valley	Christopher	Billon	Beyer
+boys	132	53	Champ. Round 1	0	F	3-0	Mason	Thor	Merced	Evan	Perry	Johansen
+boys	132	54	Champ. Round 1	0	F	14-3	Orlando	Meza	Mc Lane	Issac	Aguilar	Rocklin
+boys	132	55	Champ. Round 1	0	F	8-5	Houston	Sizuela	Escalon	Mokhtar	Sultani	Grace M Davis
+boys	138	56	Champ. Round 2	0	F	6-1	Xavier	Trinidad	Merced	Anthony	Varela	Modesto
+boys	138	57	Champ. Round 2	0	D	11-6	Alexander	Lazo	Mc Lane	Cristopher	Silva	Thomas Downey
+boys	138	58	Champ. Round 2	0	F	3-0	Josiah	Becerra	Escalon	Anthony	Patterson	Patterson
+boys	138	59	Champ. Round 2	0	F	3-0	Adrian	Adame	Buchanan	Simon	Quinonez	Modesto
+boys	138	60	Champ. Round 2	0	F	2-7	Adrian	Jiminez	Riverbank	Augustus	Fouch	Mariposa County
+boys	138	61	Champ. Round 2	0	F	3-0	Augustine	Munoz	Patterson	Aiden	Robinson	Rocklin
+boys	138	62	Champ. Round 2	0	F	9-3	Sukhman	Chhina	Livingston	Valentin	Sanchez	Pacheco
+boys	138	63	Champ. Round 2	0	M	10-2	Samuel	Rodriguez	Turlock	Daniel	Guerra	Grace M Davis
+boys	144	64	Champ. Round 2	0	T	19-4	Paul	Ruiz	Buchanan	Adrian	Quintero	Thomas Downey
+boys	144	65	Champ. Round 2	0	D	18-11	Damon	Gomez	Ceres	Christian	Leyva	Turlock
+boys	144	66	Champ. Round 2	0	D	19-14	Johnny	Van Dyk	Escalon	Roy	Tolosa Jr.	Patterson
+boys	144	67	Champ. Round 2	0	F	7-0	Urijah	Krigbaum	Central Valley	Mohamad	Abdulrahim	Turlock
+boys	144	68	Champ. Round 2	0	F	17-0	Frank	Lopez	Buchanan	Jack	Gonzalez	Merced
+boys	144	69	Champ. Round 2	0	F	18-11	Hunter	Shepard	Beyer	Juan	Avalos	Livingston
+boys	144	70	Champ. Round 2	0	F	11-2	Servando	Rodriguez	Johansen	Elijah	Lopez	Grace M Davis
+boys	144	71	Champ. Round 2	0	F	10-1	Jayden	Perez	Turlock	Aaron	Mendez	Pacheco
+boys	150	72	Champ. Round 2	0	F	11-2	Jakob	Castillo	Merced	Diego	Guzman	Woodlake Union
+boys	150	73	Champ. Round 2	0	F	9-0	Noah	Whitechurch	Rocklin	Jamir	John Sangcap	Patterson
+boys	150	74	Champ. Round 2	0	F	6-1	Anjelo	Mendoza-Ramos	Merced	Gavin	Herndon	Johansen
+boys	150	75	Champ. Round 2	0	F	3-0	Phoenix	De La Cruz	Modesto	Xavier	Castillo	Central Valley
+boys	150	76	Champ. Round 2	0	F	5-0	Reynaldo	Rivas	Pacheco	Irwin	Garcia	Central Valley
+boys	150	77	Champ. Round 2	0	F	15-4	Paul	Estremera	Beyer	Ameer	Kror	Patterson
+boys	150	78	Champ. Round 2	0	F	14-0	Santiago	Cervantes	Thomas Downey	Calvin	Bierman	Johansen
+boys	150	79	Champ. Round 2	0	F	5-0	JJ	Rivera	Buchanan	carlos	barrera	Riverbank
+boys	157	80	Champ. Round 1	0	F	11-0	Andres	Garcia	Thomas Downey	Oscar	Delgado	Gregori
+boys	157	81	Champ. Round 1	0	F	3-0	Dylan	Norton	Patterson	David	Baker	Big Valley Christian
+boys	157	82	Champ. Round 1	0	F	11-0	Timmy	Besmer	Buchanan	Izaiahz	Flores	Johansen
+boys	157	83	Champ. Round 1	0	F	3-0	Faisal	Almosuli	Rocklin	Brandon	O`Leary	Beyer
+boys	157	84	Champ. Round 1	0	F	3-0	Matthew	Fiori	Escalon	Bradley	Melo	Pacheco
+boys	157	85	Champ. Round 1	0	D	5-0	Logan	Waikiki	Gregori	Francisco	Alvarado	Modesto
+boys	165	86	Champ. Round 1	0	F	3-0	Jeremiah	Contreras	Gregori	Oscar	Gutierrez	Pacheco
+boys	165	87	Champ. Round 1	0	D	11-8	Tyler	Maciel	Gregori	Adan	Aldana	Woodlake Union
+boys	165	88	Champ. Round 1	0	T	15-0	Mason	Shaw	Enochs	Malyki	Reedy	Ceres
+boys	175	89	Champ. Round 1	0	T	19-0	Chase	Macias	Mc Lane	Noah	Hassemer	Gregori
+boys	175	90	Champ. Round 1	0	F	3-0	Jairo	Torres Iraheta	Thomas Downey	Santos	ACUNA-SALINSS	Riverbank
+boys	175	91	Champ. Round 1	0	F	8-0	Ali	Urfani	Grace M Davis	Donavin	Decena	Central Valley
+boys	175	92	Champ. Round 1	0	F	5-0	Ayden	Pease	Patterson	ulises	rojas	Riverbank
+boys	175	93	Champ. Round 1	0	F	10-2	Yahir	Ruiz	Pacheco	Omid	Wahed	Grace M Davis
+boys	175	94	Champ. Round 1	0	F	3-0	Donald	Martin	Mc Lane	Mohammed	Sood	Enochs
+boys	175	95	Champ. Round 1	0	F	0-0	Conner	Ashbaugh	Turlock	alfonso	pineda	Riverbank
+boys	190	96	Champ. Round 2	0	T	18-3	Alonso	Sanchez	Thomas Downey	Paul	Criado	Mc Lane
+boys	190	97	Champ. Round 2	0	F	12-8	Yandell	Reyes	Turlock	Joel	Castillo	Johansen
+boys	190	98	Champ. Round 2	0	F	3-0	Brayden	Swenson	Rocklin	Gregory	McHale	Beyer
+boys	190	99	Champ. Round 2	0	F	7-0	Cole	McDowell	Escalon	Isai	Medina	Ceres
+boys	190	100	Champ. Round 2	0	D	20-13	Itzli	Lopez	Livingston	Jonathan	Lopez	Pacheco
+boys	190	101	Champ. Round 2	0	M	13-2	Alejandro	Rendon	Big Valley Christian	Julian	Salgado	Gregori
+boys	190	102	Champ. Round 2	0	F	7-0	Tyson	Espinoza	Merced	Gage	Rose	Ceres
+boys	190	103	Champ. Round 2	0	F	7-0	Luke	Mangelos	Big Valley Christian	Melvin	Syester	Beyer
+boys	215	104	Champ. Round 2	0	F	5-1	Claudio	Vazquez	Thomas Downey	Moises	Zezatti Calderon	Modesto
+boys	215	105	Champ. Round 2	0	D	5-2	Michael	Jarquin	Livingston	Mason	Bocanegra	Grace M Davis
+boys	215	106	Champ. Round 2	0	F	7-0	Owen	Trujillo	Mariposa County	German	Rodriguez	Escalon
+boys	215	107	Champ. Round 2	0	F	3-0	Jordan	Blas	Buchanan	Brenden	Martin	Big Valley Christian
+boys	215	108	Champ. Round 2	0	T	17-2	John	Aguilar	Pacheco	Brandon	Pilcher	Turlock
+boys	215	109	Champ. Round 2	0	F	3-0	Bayley	Paz	Woodlake Union	Joshua	Gonzalez	Stone Ridge Christian
+boys	215	110	Champ. Round 2	0	F	2-3	Victor	Altamirano	Central Valley	Edwardo	Bueno	Mc Lane
+boys	215	111	Champ. Round 2	0	F	9-0	Matthew	Vandermeer	Buchanan	Kevin	Rocha	Escalon
+boys	285	112	Champ. Round 1	0	M	16-4	Antonio	Zamora	Mc Lane	Maurice	Thomas	Mariposa County
+boys	285	113	Champ. Round 1	0	F	6-0	David	Anica Garcia	Patterson	Dominic	Melgoza	Pacheco
+boys	285	114	Champ. Round 1	0	F	3-0	Saul	Paz	Buchanan	Ryder	Shay-Reynolds	Thomas Downey
+boys	285	115	Champ. Round 1	0	F	3-0	Joseph	Pasma	Stone Ridge Christian	Gustavo	Henriquez	Grace M Davis
+boys	285	116	Champ. Round 1	0	D	7-0	Freddy	Luna	Turlock	Josue	Rincon	Woodlake Union
+boys	285	117	Champ. Round 1	0	T	16-1	Brayden	Erion	Enochs	Matiaz	Gama	Modesto
+boys	285	118	Champ. Round 1	0	F	3-0	Gabriel	Sandoval	Riverbank	Ethan	Tellaz	Escalon
+boys	106	119	Quarterfinal	0	F	3-0	Arto	Khachatryan	Buchanan	Morgan	Cruise	Rocklin
+boys	106	120	Cons. Round 1	1	F	13-1	Sharha	Omarzai	Grace M Davis	Andrew	Rodriguez	Gregori
+boys	106	121	Quarterfinal	0	F	13-4	Emanuel	Robles	Thomas Downey	Manuel	Gamez	Beyer
+boys	106	122	Cons. Round 1	1	M	8-0	Elias	Martinez	Turlock	Ethan	Chhim	Johansen
+boys	106	123	Quarterfinal	0	F	14-1	Mohammad	Asefi	Grace M Davis	Bobby	Paiz	Turlock
+boys	106	124	Cons. Round 1	1	D	9-4	Christopher	Adame-Contreras	Merced	Kincaid	Marin	Patterson
+boys	106	125	Quarterfinal	0	F	3-0	Dominick	Hurst	Pacheco	Eli	Tran	Enochs
+boys	106	126	Cons. Round 1	1	D	10-9	Jesse-Constantine	Javier	Gregori	Derek	Lopez	Woodlake Union
+boys	113	127	Quarterfinal	0	T	18-1	Sebastian	Gutierrez	Buchanan	Alan	Chanita	Mc Lane
+boys	113	128	Quarterfinal	0	F	11-2	Lincoln	Leidecker	Rocklin	James	Roark	Beyer
+boys	113	129	Cons. Round 1	1	F	3-0	Isaiah	McQuarters	Patterson	Kyle	Mitts	Ceres
+boys	113	130	Quarterfinal	0	D	7-4	David	Espinoza Valdez	Mc Lane	Salvador	Diaz	Modesto
+boys	113	131	Quarterfinal	0	F	7-1	Alijah	Jackson	Central Valley	Levi	Lewis	Turlock
+boys	120	132	Quarterfinal	0	F	8-1	Leonardo	Fernandez	Livingston	Gavin	Pombo	Patterson
+boys	120	133	Quarterfinal	0	M	17-6	Fernando	Silveria	Johansen	Noah	Strusinski	Rocklin
+boys	120	134	Cons. Round 1	1	F	7-4	Hunter	Terrasas	Enochs	Adrian	Chhay	Beyer
+boys	120	135	Quarterfinal	0	D	7-1	Julius	Jean	Merced	Hunter	Cruise	Rocklin
+boys	120	136	Cons. Round 1	1	F	7-1	Sylas	McClary	Grace M Davis	Jonathan	Moreno	Beyer
+boys	120	137	Quarterfinal	0	F	3-0	Rikki	Keohavong	Buchanan	Adler	Zuniga	Thomas Downey
+boys	120	138	Cons. Round 1	1	T	18-2	Caden	Lopez	Woodlake Union	Elijah	Harper-Namomo	Modesto
+boys	126	139	Quarterfinal	0	F	3-0	Thales	Silva	Buchanan	Jose	Mendoza Magana	Merced
+boys	126	140	Cons. Round 2	1	F	3-0	Bryce	Battin	Livingston	Christopher	Aguirre Pozos	Johansen
+boys	126	141	Quarterfinal	0	T	16-1	Miguel	Cabrales	Patterson	Emir	Barajas	Woodlake Union
+boys	126	142	Quarterfinal	0	M	15-4	Alexis	Davila	Rocklin	Jacob	Morales	Escalon
+boys	126	143	Quarterfinal	0	FF	0-0	Andrew	Sandoval	Woodlake Union	Adamir	Jimenez	Ceres
+boys	126	144	Cons. Round 2	1	F	12-4	Francisco	Aguirre Pozos	Johansen	Izriel	Hardy	Central Valley
+boys	132	145	Quarterfinal	0	F	11-2	Cole	Cronon	Turlock	Jimmy	McDowell	Escalon
+boys	132	146	Cons. Round 1	1	F	10-1	Elijio	Gutierrez	Merced	Conrad	Huckaba	Big Valley Christian
+boys	132	147	Quarterfinal	0	M	11-3	Isaac	Nicolas	Woodlake Union	Dominic	Cuccovia	Pacheco
+boys	132	148	Cons. Round 1	1	F	5-0	Emerson	Castle	Buchanan	Wilson	Lee	Johansen
+boys	132	149	Quarterfinal	0	F	14-13	Breighdon	Swenson	Central Valley	Mason	Thor	Merced
+boys	132	150	Cons. Round 1	1	F	12-7	Christopher	Billon	Beyer	Evan	Perry	Johansen
+boys	132	151	Quarterfinal	0	T	19-2	Houston	Sizuela	Escalon	Orlando	Meza	Mc Lane
+boys	132	152	Cons. Round 1	1	F	8-1	Mokhtar	Sultani	Grace M Davis	Issac	Aguilar	Rocklin
+boys	138	153	Quarterfinal	0	T	17-0	Xavier	Trinidad	Merced	Alexander	Lazo	Mc Lane
+boys	138	154	Cons. Round 2	1	F	3-0	Daniel	Guerra	Grace M Davis	Keven	Molina Medina	Johansen
+boys	138	155	Quarterfinal	0	F	3-0	Adrian	Adame	Buchanan	Josiah	Becerra	Escalon
+boys	138	156	Cons. Round 2	1	F	15-4	Basit	Qasemi	Gregori	Aiden	Robinson	Rocklin
+boys	138	157	Cons. Round 2	1	T	17-1	Augustus	Fouch	Mariposa County	Miguel	Pedraza	Central Valley
+boys	138	158	Quarterfinal	0	T	17-1	Augustine	Munoz	Patterson	Adrian	Jiminez	Riverbank
+boys	138	159	Cons. Round 2	1	T	15-0	Nathaniel	Bridgewater	Beyer	Simon	Quinonez	Modesto
+boys	138	160	Cons. Round 2	1	F	3-0	Matthew	Mendoza-Arias	Modesto	Anthony	Patterson	Patterson
+boys	138	161	Quarterfinal	0	F	7-0	Samuel	Rodriguez	Turlock	Sukhman	Chhina	Livingston
+boys	138	162	Cons. Round 2	1	T	19-4	Anthony	Varela	Modesto	Abdul	Kakar	Gregori
+boys	144	163	Quarterfinal	0	T	18-2	Paul	Ruiz	Buchanan	Damon	Gomez	Ceres
+boys	144	164	Cons. Round 2	1	F	3-0	Aaron	Mendez	Pacheco	Royce	Kottke	Enochs
+boys	144	165	Quarterfinal	0	T	19-4	Urijah	Krigbaum	Central Valley	Johnny	Van Dyk	Escalon
+boys	144	166	Cons. Round 2	1	F	7-0	Juan	Avalos	Livingston	Anthony	`Ocho` Wuelfing	Rocklin
+boys	144	167	Cons. Round 2	1	F	3-0	Jack	Gonzalez	Merced	Avery	Yoeun-Mon	Modesto
+boys	144	168	Quarterfinal	0	F	6-0	Frank	Lopez	Buchanan	Hunter	Shepard	Beyer
+boys	144	169	Cons. Round 2	1	F	5-3	Alan	Soto	Central Valley	Mohamad	Abdulrahim	Turlock
+boys	144	170	Quarterfinal	0	T	19-4	Jayden	Perez	Turlock	Servando	Rodriguez	Johansen
+boys	144	171	Cons. Round 2	1	F	7-0	Adrian	Quintero	Thomas Downey	Talon	Raymer	Stone Ridge Christian
+boys	150	172	Quarterfinal	0	T	19-3	Jakob	Castillo	Merced	Noah	Whitechurch	Rocklin
+boys	150	173	Cons. Round 2	1	MF	0-0	Noah	Montoya	Enochs	carlos	barrera	Riverbank
+boys	150	174	Quarterfinal	0	F	10-0	Phoenix	De La Cruz	Modesto	Anjelo	Mendoza-Ramos	Merced
+boys	150	175	Quarterfinal	0	T	16-1	Reynaldo	Rivas	Pacheco	Paul	Estremera	Beyer
+boys	150	176	Quarterfinal	0	F	11-0	JJ	Rivera	Buchanan	Santiago	Cervantes	Thomas Downey
+boys	157	177	Quarterfinal	0	F	6-0	Gabriel	Champagne	Grace M Davis	Andres	Garcia	Thomas Downey
+boys	157	178	Quarterfinal	0	T	15-0	Timmy	Besmer	Buchanan	Dylan	Norton	Patterson
+boys	157	179	Cons. Round 1	1	F	13-16	Izaiahz	Flores	Johansen	David	Baker	Big Valley Christian
+boys	157	180	Quarterfinal	0	F	5-0	Faisal	Almosuli	Rocklin	Matthew	Fiori	Escalon
+boys	157	181	Cons. Round 1	1	F	16-22	Bradley	Melo	Pacheco	Brandon	O`Leary	Beyer
+boys	157	182	Quarterfinal	0	F	8-1	Mattius	Gonzalez	Turlock	Logan	Waikiki	Gregori
+boys	165	183	Quarterfinal	0	F	10-1	Santino	Breshears	Central Valley	Jeremiah	Contreras	Gregori
+boys	165	184	Quarterfinal	0	F	8-3	Damian	Martinez	Patterson	Malachi	Amaya	Thomas Downey
+boys	165	185	Quarterfinal	0	F	20-5	Alhamudin	Mohammadi	Grace M Davis	Tyler	Maciel	Gregori
+boys	165	186	Quarterfinal	0	F	11-0	Sam	Murchison	Buchanan	Mason	Shaw	Enochs
+boys	175	187	Quarterfinal	0	F	10-0	Robert	Oganyan	Buchanan	Chase	Macias	Mc Lane
+boys	175	188	Quarterfinal	0	F	7-0	Jairo	Torres Iraheta	Thomas Downey	Ali	Urfani	Grace M Davis
+boys	175	189	Cons. Round 1	1	D	10-7	Santos	ACUNA-SALINSS	Riverbank	Donavin	Decena	Central Valley
+boys	175	190	Quarterfinal	0	F	15-2	Ayden	Pease	Patterson	Yahir	Ruiz	Pacheco
+boys	175	191	Cons. Round 1	1	F	6-1	Omid	Wahed	Grace M Davis	ulises	rojas	Riverbank
+boys	175	192	Quarterfinal	0	F	12-6	Conner	Ashbaugh	Turlock	Donald	Martin	Mc Lane
+boys	175	193	Cons. Round 1	1	F	3-0	Mohammed	Sood	Enochs	alfonso	pineda	Riverbank
+boys	190	194	Quarterfinal	0	F	7-0	Alonso	Sanchez	Thomas Downey	Yandell	Reyes	Turlock
+boys	190	195	Cons. Round 2	1	F	14-2	Johnathan	Espino	Woodlake Union	Melvin	Syester	Beyer
+boys	190	196	Quarterfinal	0	F	7-0	Brayden	Swenson	Rocklin	Cole	McDowell	Escalon
+boys	190	197	Quarterfinal	0	F	3-0	Alejandro	Rendon	Big Valley Christian	Itzli	Lopez	Livingston
+boys	190	198	Quarterfinal	0	F	10-7	Luke	Mangelos	Big Valley Christian	Tyson	Espinoza	Merced
+boys	190	199	Cons. Round 2	1	T	17-2	Paul	Criado	Mc Lane	Elliot	Legler	Modesto
+boys	215	200	Quarterfinal	0	F	14-2	Claudio	Vazquez	Thomas Downey	Michael	Jarquin	Livingston
+boys	215	201	Cons. Round 2	1	F	1-11	alexis	estrada	Riverbank	Kevin	Rocha	Escalon
+boys	215	202	Quarterfinal	0	D	1-0	Owen	Trujillo	Mariposa County	Jordan	Blas	Buchanan
+boys	215	203	Quarterfinal	0	F	5-0	John	Aguilar	Pacheco	Bayley	Paz	Woodlake Union
+boys	215	204	Cons. Round 2	1	F	4-4	Lucas	Picanco	Big Valley Christian	Brenden	Martin	Big Valley Christian
+boys	215	205	Quarterfinal	0	F	10-5	Matthew	Vandermeer	Buchanan	Victor	Altamirano	Central Valley
+boys	215	206	Cons. Round 2	1	F	5-2	Moises	Zezatti Calderon	Modesto	David	Miranda	Grace M Davis
+boys	285	207	Quarterfinal	0	F	3-0	Camren	Reason	Johansen	Antonio	Zamora	Mc Lane
+boys	285	208	Quarterfinal	0	D	2-0	Saul	Paz	Buchanan	David	Anica Garcia	Patterson
+boys	285	209	Cons. Round 1	1	F	3-1	Ryder	Shay-Reynolds	Thomas Downey	Dominic	Melgoza	Pacheco
+boys	285	210	Quarterfinal	0	M	11-3	Freddy	Luna	Turlock	Joseph	Pasma	Stone Ridge Christian
+boys	285	211	Cons. Round 1	1	F	4-0	Josue	Rincon	Woodlake Union	Gustavo	Henriquez	Grace M Davis
+boys	285	212	Quarterfinal	0	F	8-5	Gabriel	Sandoval	Riverbank	Brayden	Erion	Enochs
+boys	285	213	Cons. Round 1	1	F	3-0	Ethan	Tellaz	Escalon	Matiaz	Gama	Modesto
+boys	106	214	Cons. Round 2	1	M	13-2	Sharha	Omarzai	Grace M Davis	Eli	Tran	Enochs
+boys	106	215	Cons. Round 2	1	D	10-3	Bobby	Paiz	Turlock	Elias	Martinez	Turlock
+boys	106	216	Cons. Round 2	1	M	15-6	Christopher	Adame-Contreras	Merced	Manuel	Gamez	Beyer
+boys	106	217	Cons. Round 2	1	F	3-0	Morgan	Cruise	Rocklin	Jesse-Constantine	Javier	Gregori
+boys	113	218	Cons. Round 2	1	F	3-0	Levi	Lewis	Turlock	Agustin	Clark	Big Valley Christian
+boys	113	219	Cons. Round 2	1	T	21-5	Salvador	Diaz	Modesto	Isaiah	McQuarters	Patterson
+boys	113	220	Cons. Round 2	1	F	7-0	James	Roark	Beyer	Johan	Camargo	Thomas Downey
+boys	113	221	Cons. Round 2	1	F	9-0	Alan	Chanita	Mc Lane	Alexander	Calderon	Johansen
+boys	120	222	Cons. Round 2	1	D	9-7	Zaden	Gemperle	Turlock	Adler	Zuniga	Thomas Downey
+boys	120	223	Cons. Round 2	1	F	7-0	Hunter	Cruise	Rocklin	Hunter	Terrasas	Enochs
+boys	120	224	Cons. Round 2	1	F	6-1	Sylas	McClary	Grace M Davis	Noah	Strusinski	Rocklin
+boys	120	225	Cons. Round 2	1	F	10-0	Caden	Lopez	Woodlake Union	Gavin	Pombo	Patterson
+boys	126	226	Cons. Round 3	1	T	21-6	Bryce	Battin	Livingston	Carter	Valenzuela	Buchanan
+boys	126	227	Cons. Round 3	1	F	8-3	Wajid	Shinwari	Grace M Davis	Mavrick	Marsden	Gregori
+boys	126	228	Cons. Round 3	1	M	12-0	Michael	Quintana	Gregori	Glamis	Lee	Mc Lane
+boys	126	229	Cons. Round 3	1	F	3-0	Jayden	Garcia	Mariposa County	Francisco	Aguirre Pozos	Johansen
+boys	132	230	Cons. Round 2	1	F	0-4	Orlando	Meza	Mc Lane	Elijio	Gutierrez	Merced
+boys	132	231	Cons. Round 2	1	M	8-0	Emerson	Castle	Buchanan	Mason	Thor	Merced
+boys	132	232	Cons. Round 2	1	M	14-2	Dominic	Cuccovia	Pacheco	Christopher	Billon	Beyer
+boys	132	233	Cons. Round 2	1	F	11-0	Mokhtar	Sultani	Grace M Davis	Jimmy	McDowell	Escalon
+boys	138	234	Cons. Round 3	1	F	3-0	Daniel	Guerra	Grace M Davis	Valentin	Sanchez	Pacheco
+boys	138	235	Cons. Round 3	1	MF	0-0	Augustus	Fouch	Mariposa County	Basit	Qasemi	Gregori
+boys	138	236	Cons. Round 3	1	F	3-1	Nathaniel	Bridgewater	Beyer	Matthew	Mendoza-Arias	Modesto
+boys	138	237	Cons. Round 3	1	F	7-0	Cristopher	Silva	Thomas Downey	Anthony	Varela	Modesto
+boys	144	238	Cons. Round 3	1	F	10-1	Aaron	Mendez	Pacheco	Elijah	Lopez	Grace M Davis
+boys	144	239	Cons. Round 3	1	T	16-0	Jack	Gonzalez	Merced	Juan	Avalos	Livingston
+boys	144	240	Cons. Round 3	1	M	14-5	Roy	Tolosa Jr.	Patterson	Alan	Soto	Central Valley
+boys	144	241	Cons. Round 3	1	F	10-0	Adrian	Quintero	Thomas Downey	Christian	Leyva	Turlock
+boys	150	242	Cons. Round 3	1	F	6-6	Calvin	Bierman	Johansen	Noah	Montoya	Enochs
+boys	150	243	Cons. Round 3	1	F	0-0	Ameer	Kror	Patterson	Irwin	Garcia	Central Valley
+boys	150	244	Cons. Round 3	1	F	7-6	Gavin	Herndon	Johansen	Xavier	Castillo	Central Valley
+boys	150	245	Cons. Round 3	1	F	7-0	Diego	Guzman	Woodlake Union	Jamir	John Sangcap	Patterson
+boys	157	246	Cons. Round 2	1	F	0-4	Logan	Waikiki	Gregori	Oscar	Delgado	Gregori
+boys	157	247	Cons. Round 2	1	F	11-2	Matthew	Fiori	Escalon	Izaiahz	Flores	Johansen
+boys	157	248	Cons. Round 2	1	T	17-0	Dylan	Norton	Patterson	Bradley	Melo	Pacheco
+boys	157	249	Cons. Round 2	1	MF	0-0	Andres	Garcia	Thomas Downey	Francisco	Alvarado	Modesto
+boys	165	250	Cons. Round 2	1	T	21-5	Mason	Shaw	Enochs	Oscar	Gutierrez	Pacheco
+boys	165	251	Cons. Round 2	1	F	12-18	Malachi	Amaya	Thomas Downey	Adan	Aldana	Woodlake Union
+boys	165	252	Cons. Round 2	1	MF	16-3	Jeremiah	Contreras	Gregori	Malyki	Reedy	Ceres
+boys	175	253	Cons. Round 2	1	F	7-0	Donald	Martin	Mc Lane	Noah	Hassemer	Gregori
+boys	175	254	Cons. Round 2	1	F	3-0	Yahir	Ruiz	Pacheco	Santos	ACUNA-SALINSS	Riverbank
+boys	175	255	Cons. Round 2	1	F	3-0	Ali	Urfani	Grace M Davis	Omid	Wahed	Grace M Davis
+boys	175	256	Cons. Round 2	1	F	10-2	Chase	Macias	Mc Lane	Mohammed	Sood	Enochs
+boys	190	257	Cons. Round 3	1	F	6-0	Johnathan	Espino	Woodlake Union	Gage	Rose	Ceres
+boys	190	258	Cons. Round 3	1	F	2-0	Julian	Salgado	Gregori	Jonathan	Lopez	Pacheco
+boys	190	259	Cons. Round 3	1	F	3-0	Isai	Medina	Ceres	Gregory	McHale	Beyer
+boys	190	260	Cons. Round 3	1	F	6-1	Paul	Criado	Mc Lane	Joel	Castillo	Johansen
+boys	215	261	Cons. Round 3	1	F	12-3	Edwardo	Bueno	Mc Lane	alexis	estrada	Riverbank
+boys	215	262	Cons. Round 3	1	F	3-1	Brandon	Pilcher	Turlock	Joshua	Gonzalez	Stone Ridge Christian
+boys	215	263	Cons. Round 3	1	D	13-6	Lucas	Picanco	Big Valley Christian	German	Rodriguez	Escalon
+boys	215	264	Cons. Round 3	1	F	4-4	Moises	Zezatti Calderon	Modesto	Mason	Bocanegra	Grace M Davis
+boys	285	265	Cons. Round 2	1	F	5-0	Brayden	Erion	Enochs	Maurice	Thomas	Mariposa County
+boys	285	266	Cons. Round 2	1	D	4-2	Ryder	Shay-Reynolds	Thomas Downey	Joseph	Pasma	Stone Ridge Christian
+boys	285	267	Cons. Round 2	1	F	9-3	David	Anica Garcia	Patterson	Josue	Rincon	Woodlake Union
+boys	285	268	Cons. Round 2	1	F	0-3	Antonio	Zamora	Mc Lane	Ethan	Tellaz	Escalon
+boys	106	269	Cons. Round 3	1	T	17-1	Sharha	Omarzai	Grace M Davis	Bobby	Paiz	Turlock
+boys	106	270	Cons. Round 3	1	F	3-0	Morgan	Cruise	Rocklin	Christopher	Adame-Contreras	Merced
+boys	113	271	Cons. Round 3	1	F	9-1	Salvador	Diaz	Modesto	Levi	Lewis	Turlock
+boys	113	272	Cons. Round 3	1	T	18-0	Alan	Chanita	Mc Lane	James	Roark	Beyer
+boys	120	273	Cons. Round 3	1	F	14-0	Hunter	Cruise	Rocklin	Zaden	Gemperle	Turlock
+boys	120	274	Cons. Round 3	1	T	16-0	Caden	Lopez	Woodlake Union	Sylas	McClary	Grace M Davis
+boys	126	275	Cons. Round 4	1	D	10-5	Jacob	Morales	Escalon	Bryce	Battin	Livingston
+boys	126	276	Cons. Round 4	1	MF	0-0	Wajid	Shinwari	Grace M Davis	Adamir	Jimenez	Ceres
+boys	126	277	Cons. Round 4	1	F	10-9	Jose	Mendoza Magana	Merced	Michael	Quintana	Gregori
+boys	126	278	Cons. Round 4	1	F	11-5	Emir	Barajas	Woodlake Union	Jayden	Garcia	Mariposa County
+boys	132	279	Cons. Round 3	1	F	5-2	Orlando	Meza	Mc Lane	Emerson	Castle	Buchanan
+boys	132	280	Cons. Round 3	1	F	7-0	Mokhtar	Sultani	Grace M Davis	Dominic	Cuccovia	Pacheco
+boys	138	281	Cons. Round 4	1	T	20-4	Daniel	Guerra	Grace M Davis	Adrian	Jiminez	Riverbank
+boys	138	282	Cons. Round 4	1	F	3-0	Augustus	Fouch	Mariposa County	Sukhman	Chhina	Livingston
+boys	138	283	Cons. Round 4	1	F	14-13	Alexander	Lazo	Mc Lane	Nathaniel	Bridgewater	Beyer
+boys	138	284	Cons. Round 4	1	F	18-8	Cristopher	Silva	Thomas Downey	Josiah	Becerra	Escalon
+boys	144	285	Cons. Round 4	1	F	3-1	Hunter	Shepard	Beyer	Aaron	Mendez	Pacheco
+boys	144	286	Cons. Round 4	1	F	8-5	Jack	Gonzalez	Merced	Servando	Rodriguez	Johansen
+boys	144	287	Cons. Round 4	1	F	4-0	Roy	Tolosa Jr.	Patterson	Damon	Gomez	Ceres
+boys	144	288	Cons. Round 4	1	F	14-1	Adrian	Quintero	Thomas Downey	Johnny	Van Dyk	Escalon
+boys	150	289	Cons. Round 4	1	F	6-0	Paul	Estremera	Beyer	Calvin	Bierman	Johansen
+boys	150	290	Cons. Round 4	1	T	15-0	Santiago	Cervantes	Thomas Downey	Ameer	Kror	Patterson
+boys	150	291	Cons. Round 4	1	F	9-8	Noah	Whitechurch	Rocklin	Gavin	Herndon	Johansen
+boys	150	292	Cons. Round 4	1	D	7-5	Diego	Guzman	Woodlake Union	Anjelo	Mendoza-Ramos	Merced
+boys	157	293	Cons. Round 3	1	M	10-0	Logan	Waikiki	Gregori	Matthew	Fiori	Escalon
+boys	157	294	Cons. Round 3	1	F	8-7	Andres	Garcia	Thomas Downey	Dylan	Norton	Patterson
+boys	165	295	Cons. Round 3	1	T	16-0	Mason	Shaw	Enochs	Tyler	Maciel	Gregori
+boys	165	296	Cons. Round 3	1	F	8-1	Malachi	Amaya	Thomas Downey	Jeremiah	Contreras	Gregori
+boys	175	297	Cons. Round 3	1	F	8-7	Donald	Martin	Mc Lane	Yahir	Ruiz	Pacheco
+boys	175	298	Cons. Round 3	1	F	2-3	Chase	Macias	Mc Lane	Ali	Urfani	Grace M Davis
+boys	190	299	Cons. Round 4	1	D	6-0	Johnathan	Espino	Woodlake Union	Itzli	Lopez	Livingston
+boys	190	300	Cons. Round 4	1	D	8-6	Tyson	Espinoza	Merced	Julian	Salgado	Gregori
+boys	190	301	Cons. Round 4	1	F	8-3	Isai	Medina	Ceres	Yandell	Reyes	Turlock
+boys	190	302	Cons. Round 4	1	F	6-0	Cole	McDowell	Escalon	Paul	Criado	Mc Lane
+boys	215	303	Cons. Round 4	1	F	2-3	Edwardo	Bueno	Mc Lane	Bayley	Paz	Woodlake Union
+boys	215	304	Cons. Round 4	1	F	7-3	Brandon	Pilcher	Turlock	Victor	Altamirano	Central Valley
+boys	215	305	Cons. Round 4	1	FF	0-0	Lucas	Picanco	Big Valley Christian	Michael	Jarquin	Livingston
+boys	215	306	Cons. Round 4	1	D	12-5	Jordan	Blas	Buchanan	Moises	Zezatti Calderon	Modesto
+boys	285	307	Cons. Round 3	1	F	7-0	Ryder	Shay-Reynolds	Thomas Downey	Brayden	Erion	Enochs
+boys	285	308	Cons. Round 3	1	F	4-0	David	Anica Garcia	Patterson	Antonio	Zamora	Mc Lane
+boys	106	309	Semifinal	0	F	3-0	Arto	Khachatryan	Buchanan	Emanuel	Robles	Thomas Downey
+boys	106	310	Semifinal	0	D	10-7	Mohammad	Asefi	Grace M Davis	Dominick	Hurst	Pacheco
+boys	113	311	Semifinal	0	T	18-0	Sebastian	Gutierrez	Buchanan	Lincoln	Leidecker	Rocklin
+boys	113	312	Semifinal	0	D	5-4	David	Espinoza Valdez	Mc Lane	Alijah	Jackson	Central Valley
+boys	120	313	Semifinal	0	F	10-0	Leonardo	Fernandez	Livingston	Fernando	Silveria	Johansen
+boys	120	314	Semifinal	0	F	0-0	Rikki	Keohavong	Buchanan	Julius	Jean	Merced
+boys	126	315	Semifinal	0	F	6-1	Thales	Silva	Buchanan	Miguel	Cabrales	Patterson
+boys	126	316	Semifinal	0	F	3-0	Andrew	Sandoval	Woodlake Union	Alexis	Davila	Rocklin
+boys	132	317	Semifinal	0	F	3-0	Cole	Cronon	Turlock	Isaac	Nicolas	Woodlake Union
+boys	132	318	Semifinal	0	D	9-3	Houston	Sizuela	Escalon	Breighdon	Swenson	Central Valley
+boys	138	319	Semifinal	0	D	8-4	Adrian	Adame	Buchanan	Xavier	Trinidad	Merced
+boys	138	320	Semifinal	0	F	14-4	Augustine	Munoz	Patterson	Samuel	Rodriguez	Turlock
+boys	144	321	Semifinal	0	T	19-4	Paul	Ruiz	Buchanan	Urijah	Krigbaum	Central Valley
+boys	144	322	Semifinal	0	D	8-6	Frank	Lopez	Buchanan	Jayden	Perez	Turlock
+boys	150	323	Semifinal	0	T	17-2	Jakob	Castillo	Merced	Phoenix	De La Cruz	Modesto
+boys	150	324	Semifinal	0	F	10-0	JJ	Rivera	Buchanan	Reynaldo	Rivas	Pacheco
+boys	157	325	Semifinal	0	T	18-2	Gabriel	Champagne	Grace M Davis	Timmy	Besmer	Buchanan
+boys	157	326	Semifinal	0	M	10-2	Mattius	Gonzalez	Turlock	Faisal	Almosuli	Rocklin
+boys	165	327	Semifinal	0	F	7-0	Santino	Breshears	Central Valley	Damian	Martinez	Patterson
+boys	165	328	Semifinal	0	T	17-0	Sam	Murchison	Buchanan	Alhamudin	Mohammadi	Grace M Davis
+boys	175	329	Semifinal	0	T	15-0	Robert	Oganyan	Buchanan	Jairo	Torres Iraheta	Thomas Downey
+boys	175	330	Semifinal	0	D	4-3	Ayden	Pease	Patterson	Conner	Ashbaugh	Turlock
+boys	190	331	Semifinal	0	F	3-0	Alonso	Sanchez	Thomas Downey	Brayden	Swenson	Rocklin
+boys	190	332	Semifinal	0	D	4-1	Alejandro	Rendon	Big Valley Christian	Luke	Mangelos	Big Valley Christian
+boys	215	333	Semifinal	0	M	14-5	Owen	Trujillo	Mariposa County	Claudio	Vazquez	Thomas Downey
+boys	215	334	Semifinal	0	F	3-0	John	Aguilar	Pacheco	Matthew	Vandermeer	Buchanan
+boys	285	335	Semifinal	0	M	18-4	Camren	Reason	Johansen	Saul	Paz	Buchanan
+boys	285	336	Semifinal	0	D	7-6	Freddy	Luna	Turlock	Gabriel	Sandoval	Riverbank
+boys	106	337	Cons. Semi	1	T	17-1	Sharha	Omarzai	Grace M Davis	Emanuel	Robles	Thomas Downey
+boys	106	338	Cons. Semi	1	D	9-5	Dominick	Hurst	Pacheco	Morgan	Cruise	Rocklin
+boys	113	339	Cons. Semi	1	D	6-2	Salvador	Diaz	Modesto	Lincoln	Leidecker	Rocklin
+boys	113	340	Cons. Semi	1	MF	0-0	Alan	Chanita	Mc Lane	Alijah	Jackson	Central Valley
+boys	120	341	Cons. Semi	1	F	4-3	Hunter	Cruise	Rocklin	Fernando	Silveria	Johansen
+boys	120	342	Cons. Semi	1	F	10-0	Caden	Lopez	Woodlake Union	Julius	Jean	Merced
+boys	126	343	Cons. Semi	1	F	6-1	Jacob	Morales	Escalon	Wajid	Shinwari	Grace M Davis
+boys	126	344	Cons. Semi	1	F	13-3	Emir	Barajas	Woodlake Union	Jose	Mendoza Magana	Merced
+boys	132	345	Cons. Semi	1	F	2-0	Orlando	Meza	Mc Lane	Isaac	Nicolas	Woodlake Union
+boys	132	346	Cons. Semi	1	F	10-0	Mokhtar	Sultani	Grace M Davis	Breighdon	Swenson	Central Valley
+boys	138	347	Cons. Semi	1	D	14-10	Augustus	Fouch	Mariposa County	Daniel	Guerra	Grace M Davis
+boys	138	348	Cons. Semi	1	F	3-0	Alexander	Lazo	Mc Lane	Cristopher	Silva	Thomas Downey
+boys	144	349	Cons. Semi	1	F	0-0	Jack	Gonzalez	Merced	Hunter	Shepard	Beyer
+boys	144	350	Cons. Semi	1	D	7-0	Roy	Tolosa Jr.	Patterson	Adrian	Quintero	Thomas Downey
+boys	150	351	Cons. Semi	1	F	16-1	Paul	Estremera	Beyer	Santiago	Cervantes	Thomas Downey
+boys	150	352	Cons. Semi	1	D	8-5	Diego	Guzman	Woodlake Union	Noah	Whitechurch	Rocklin
+boys	157	353	Cons. Semi	1	T	15-0	Timmy	Besmer	Buchanan	Logan	Waikiki	Gregori
+boys	157	354	Cons. Semi	1	F	10-0	Faisal	Almosuli	Rocklin	Andres	Garcia	Thomas Downey
+boys	165	355	Cons. Semi	1	F	3-0	Mason	Shaw	Enochs	Damian	Martinez	Patterson
+boys	165	356	Cons. Semi	1	D	4-3	Alhamudin	Mohammadi	Grace M Davis	Malachi	Amaya	Thomas Downey
+boys	175	357	Cons. Semi	1	F	3-0	Jairo	Torres Iraheta	Thomas Downey	Donald	Martin	Mc Lane
+boys	175	358	Cons. Semi	1	F	13-4	Chase	Macias	Mc Lane	Conner	Ashbaugh	Turlock
+boys	190	359	Cons. Semi	1	F	8-5	Tyson	Espinoza	Merced	Johnathan	Espino	Woodlake Union
+boys	190	360	Cons. Semi	1	F	7-0	Cole	McDowell	Escalon	Isai	Medina	Ceres
+boys	215	361	Cons. Semi	1	F	9-0	Brandon	Pilcher	Turlock	Edwardo	Bueno	Mc Lane
+boys	215	362	Cons. Semi	1	F	0-0	Jordan	Blas	Buchanan	Lucas	Picanco	Big Valley Christian
+boys	285	363	Cons. Semi	1	F	2-0	Saul	Paz	Buchanan	Ryder	Shay-Reynolds	Thomas Downey
+boys	285	364	Cons. Semi	1	F	6-4	Gabriel	Sandoval	Riverbank	David	Anica Garcia	Patterson
+boys	106	365	5th Place Match	1	D	10-5	Emanuel	Robles	Thomas Downey	Morgan	Cruise	Rocklin
+boys	113	366	5th Place Match	1	F	13-8	Lincoln	Leidecker	Rocklin	Alijah	Jackson	Central Valley
+boys	120	367	5th Place Match	1	F	8-8	Julius	Jean	Merced	Fernando	Silveria	Johansen
+boys	126	368	5th Place Match	1	F	3-0	Emir	Barajas	Woodlake Union	Jacob	Morales	Escalon
+boys	132	369	5th Place Match	1	MF	0-0	Isaac	Nicolas	Woodlake Union	Breighdon	Swenson	Central Valley
+boys	138	370	5th Place Match	1	F	10-0	Alexander	Lazo	Mc Lane	Augustus	Fouch	Mariposa County
+boys	144	371	5th Place Match	1	F	14-1	Jack	Gonzalez	Merced	Roy	Tolosa Jr.	Patterson
+boys	150	372	5th Place Match	1	F	9-5	Paul	Estremera	Beyer	Diego	Guzman	Woodlake Union
+boys	157	373	5th Place Match	1	MF	0-0	Andres	Garcia	Thomas Downey	Logan	Waikiki	Gregori
+boys	165	374	5th Place Match	1	D	7-4	Damian	Martinez	Patterson	Malachi	Amaya	Thomas Downey
+boys	175	375	5th Place Match	1	F	3-7	Conner	Ashbaugh	Turlock	Donald	Martin	Mc Lane
+boys	190	376	5th Place Match	1	F	3-0	Cole	McDowell	Escalon	Tyson	Espinoza	Merced
+boys	215	377	5th Place Match	1	D	7-0	Jordan	Blas	Buchanan	Brandon	Pilcher	Turlock
+boys	285	378	5th Place Match	1	D	4-1	Ryder	Shay-Reynolds	Thomas Downey	David	Anica Garcia	Patterson
+boys	106	379	3rd Place Match	1	F	4-3	Dominick	Hurst	Pacheco	Sharha	Omarzai	Grace M Davis
+boys	113	380	3rd Place Match	1	D	8-6	Alan	Chanita	Mc Lane	Salvador	Diaz	Modesto
+boys	120	381	3rd Place Match	1	F	10-2	Caden	Lopez	Woodlake Union	Hunter	Cruise	Rocklin
+boys	126	382	3rd Place Match	1	F	13-0	Miguel	Cabrales	Patterson	Alexis	Davila	Rocklin
+boys	132	383	3rd Place Match	1	F	6-9	Mokhtar	Sultani	Grace M Davis	Orlando	Meza	Mc Lane
+boys	138	384	3rd Place Match	1	M	11-1	Xavier	Trinidad	Merced	Samuel	Rodriguez	Turlock
+boys	144	385	3rd Place Match	1	T	18-0	Jayden	Perez	Turlock	Urijah	Krigbaum	Central Valley
+boys	150	386	3rd Place Match	1	F	3-9	Reynaldo	Rivas	Pacheco	Phoenix	De La Cruz	Modesto
+boys	157	387	3rd Place Match	1	D	9-2	Timmy	Besmer	Buchanan	Faisal	Almosuli	Rocklin
+boys	165	388	3rd Place Match	1	F	11-0	Mason	Shaw	Enochs	Alhamudin	Mohammadi	Grace M Davis
+boys	175	389	3rd Place Match	1	D	11-4	Jairo	Torres Iraheta	Thomas Downey	Chase	Macias	Mc Lane
+boys	190	390	3rd Place Match	1	F	4-0	Luke	Mangelos	Big Valley Christian	Brayden	Swenson	Rocklin
+boys	215	391	3rd Place Match	1	D	12-7	Matthew	Vandermeer	Buchanan	Claudio	Vazquez	Thomas Downey
+boys	285	392	3rd Place Match	1	MF	0-0	Saul	Paz	Buchanan	Gabriel	Sandoval	Riverbank
+boys	106	393	1st Place Match	0	F	3-0	Arto	Khachatryan	Buchanan	Mohammad	Asefi	Grace M Davis
+boys	113	394	1st Place Match	0	T	18-2	Sebastian	Gutierrez	Buchanan	David	Espinoza Valdez	Mc Lane
+boys	120	395	1st Place Match	0	F	7-0	Rikki	Keohavong	Buchanan	Leonardo	Fernandez	Livingston
+boys	126	396	1st Place Match	0	F	6-1	Thales	Silva	Buchanan	Andrew	Sandoval	Woodlake Union
+boys	132	397	1st Place Match	0	T	17-1	Cole	Cronon	Turlock	Houston	Sizuela	Escalon
+boys	138	398	1st Place Match	0	D	9-3	Augustine	Munoz	Patterson	Adrian	Adame	Buchanan
+boys	144	399	1st Place Match	0	T	19-3	Paul	Ruiz	Buchanan	Frank	Lopez	Buchanan
+boys	150	400	1st Place Match	0	F	4-3	JJ	Rivera	Buchanan	Jakob	Castillo	Merced
+boys	157	401	1st Place Match	0	F	8-1	Gabriel	Champagne	Grace M Davis	Mattius	Gonzalez	Turlock
+boys	165	402	1st Place Match	0	F	13-5	Sam	Murchison	Buchanan	Santino	Breshears	Central Valley
+boys	175	403	1st Place Match	0	T	18-0	Robert	Oganyan	Buchanan	Ayden	Pease	Patterson
+boys	190	404	1st Place Match	0	F	0-0	Alonso	Sanchez	Thomas Downey	Alejandro	Rendon	Big Valley Christian
+boys	215	405	1st Place Match	0	D	8-3	Owen	Trujillo	Mariposa County	John	Aguilar	Pacheco
+boys	285	406	1st Place Match	0	F	10-0	Camren	Reason	Johansen	Freddy	Luna	Turlock

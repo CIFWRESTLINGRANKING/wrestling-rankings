@@ -1,0 +1,108 @@
+# event: San Marcos Royals Rumble, girls
+# date: 2026-12-05
+# source: flowrestling event-hub 16449468, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Round 1	0	F	0-0	Crystal	De La Cruz Valenzuela	Pioneer Valley	Aileen	Salais	Nipomo
+girls	100	2	Round 1	0	F	0-0	Annyssa	Morales-Cervantez	Camarillo	Keirra	Reynolds	Cabrillo
+girls	105	3	Round 1	0	F	0-0	Yolette	Esliman	Nipomo	Hazel	Huffman	Camarillo
+girls	105	4	Round 1	0	T	16-0	Aiza	Ronquillo	Camarillo	Dawn	Salais	Nipomo
+girls	110	5	Round 1	0	F	3-0	Madilyn	Mendez	Nipomo	Camila	Enriquez	Bellflower
+girls	115	6	Round 1	0	D	5-4	Melina	Ramirez	San Marcos (Santa Barbara)	Yasmin	Cisneros	San Marcos (Santa Barbara)
+girls	115	7	Round 1	0	F	3-0	Rocio	Ayala	Nipomo	Paula	Castillo	Santa Ynez
+girls	120	8	Round 1	0	F	9-0	Audriana	Archuleta	Nipomo	Danielle	Maynard	Camarillo
+girls	130	9	Round 1	0	F	0-0	Elisa	Velasquez	Camarillo	Allana	Gaytan	Cabrillo
+girls	130	10	Round 1	0	F	0-0	Gracie	Backer	Dos Pueblos	Aubrie	Neisinger	Cabrillo
+girls	135	11	Round 1	0	F	3-0	Maria	Hernandez	Nipomo	Marisol	Reyes	Nipomo
+girls	135	12	Round 1	0	F	3-0	Saidy	Adamo	Camarillo	Danielle	Dobens	Bellflower
+girls	140	13	Round 1	0	F	0-0	Emily	Kippin	Dos Pueblos	Maneli	Rocha	Pioneer Valley
+girls	140	14	Round 1	0	F	0-0	Aleah	Arenas	Bellflower	Harper	McCormick	Dos Pueblos
+girls	145	15	Round 1	0	F	0-0	Naomi	Sixto Salinas	Pioneer Valley	Sofia	Rodriguez	Nipomo
+girls	145	16	Round 1	0	M	14-1	Dallana	Margarito	Santa Ynez	Sophia	Gonzales	Pioneer Valley
+girls	155	17	Round 1	0	F	6-1	Jazelle	Miller	Bellflower	Aileen	Arias	Nipomo
+girls	155	18	Round 1	0	F	0-0	Hailey	Nickerson	Camarillo	Natalie	Mendez	Nipomo
+girls	170	19	Round 1	0	D	8-3	Anna	Benitez	Nipomo	Andrea	Garcia	Santa Ynez
+girls	170	20	Round 1	0	F	0-0	Adilene	Chavez-Abrajan	Dos Pueblos	Alianne	Donovon	Cabrillo
+girls	190	21	Round 1	0	F	3-0	Yvonne	Rincon	Pioneer Valley	Kalea	Rodriguez	Nipomo
+girls	190	22	Round 1	0	INJ	0-0	Katerina	Tauanuu	Camarillo	Teagan	Moise	Camarillo
+girls	100	23	Round 2	0	F	6-3	Ingrid	Vargas	San Marcos (Santa Barbara)	Keirra	Reynolds	Cabrillo
+girls	100	24	Round 2	0	F	3-0	Annyssa	Morales-Cervantez	Camarillo	Aileen	Salais	Nipomo
+girls	105	25	Round 2	0	D	5-1	Yolette	Esliman	Nipomo	Aiza	Ronquillo	Camarillo
+girls	105	26	Round 2	0	F	3-0	Dawn	Salais	Nipomo	Hazel	Huffman	Camarillo
+girls	110	27	Round 2	0	F	0-0	Danna	Hernandez	Pioneer Valley	Camila	Enriquez	Bellflower
+girls	115	28	Round 2	0	F	0-0	Alex	Castillo	Nipomo	Paula	Castillo	Santa Ynez
+girls	115	29	Round 2	0	F	0-0	Rocio	Ayala	Nipomo	Melina	Ramirez	San Marcos (Santa Barbara)
+girls	120	30	Round 2	0	F	12-1	Audriana	Archuleta	Nipomo	Danielle	Maynard	Camarillo
+girls	125	31	Quarterfinal	0	F	3-0	Willamina	Hansen	Santa Ynez	Gabriella	Kunzmann	Nipomo
+girls	125	32	Quarterfinal	0	F	7-0	Gina	Alessi	Camarillo	Jakelin	Vasquez	San Marcos (Santa Barbara)
+girls	125	33	Quarterfinal	0	T	16-0	Sabrina	Borgia	Dos Pueblos	Genessy	Arellano	Pioneer Valley
+girls	125	34	Quarterfinal	0	F	5-0	Viridiana	Corona	Bellflower	Aislinn	Ivette Bello	San Marcos (Santa Barbara)
+girls	130	35	Round 2	0	F	0-0	Gracie	Backer	Dos Pueblos	Marina	Mccann	Dos Pueblos
+girls	130	36	Round 2	0	F	2-3	Elisa	Velasquez	Camarillo	Aubrie	Neisinger	Cabrillo
+girls	135	37	Round 2	0	D	13-6	Danielle	Dobens	Bellflower	Leahanna	Lucio	Pioneer Valley
+girls	135	38	Round 2	0	F	0-0	Saidy	Adamo	Camarillo	Marisol	Reyes	Nipomo
+girls	140	39	Round 2	0	F	8-1	Emily	Kippin	Dos Pueblos	Harper	McCormick	Dos Pueblos
+girls	140	40	Round 2	0	F	11-5	Aleah	Arenas	Bellflower	Maneli	Rocha	Pioneer Valley
+girls	145	41	Round 2	0	F	3-3	Sophia	Gonzales	Pioneer Valley	Naomi	Sixto Salinas	Pioneer Valley
+girls	145	42	Round 2	0	F	13-2	Dallana	Margarito	Santa Ynez	Sofia	Rodriguez	Nipomo
+girls	155	43	Round 2	0	F	3-0	Jennifer	Salcedo	Dos Pueblos	Hailey	Nickerson	Camarillo
+girls	155	44	Round 2	0	F	3-0	Jazelle	Miller	Bellflower	Natalie	Mendez	Nipomo
+girls	170	45	Round 2	0	F	3-0	Alianne	Donovon	Cabrillo	Andrea	Garcia	Santa Ynez
+girls	170	46	Round 2	0	F	3-0	Adilene	Chavez-Abrajan	Dos Pueblos	Anna	Benitez	Nipomo
+girls	190	47	Round 2	0	M	14-0	Tasi	Maumausolo Matagi	Nipomo	Katerina	Tauanuu	Camarillo
+girls	190	48	Round 2	0	INJ	0-0	Yvonne	Rincon	Pioneer Valley	Teagan	Moise	Camarillo
+girls	100	49	Round 3	0	F	0-0	Annyssa	Morales-Cervantez	Camarillo	Ingrid	Vargas	San Marcos (Santa Barbara)
+girls	100	50	Round 3	0	F	3-0	Crystal	De La Cruz Valenzuela	Pioneer Valley	Keirra	Reynolds	Cabrillo
+girls	115	51	Round 3	0	D	8-3	Rocio	Ayala	Nipomo	Alex	Castillo	Nipomo
+girls	115	52	Round 3	0	F	3-0	Yasmin	Cisneros	San Marcos (Santa Barbara)	Paula	Castillo	Santa Ynez
+girls	125	53	Semifinal	0	F	3-0	Gina	Alessi	Camarillo	Willamina	Hansen	Santa Ynez
+girls	125	54	Semifinal	0	F	3-0	Sabrina	Borgia	Dos Pueblos	Viridiana	Corona	Bellflower
+girls	125	55	Cons. Round 1	1	F	5-1	Gabriella	Kunzmann	Nipomo	Jakelin	Vasquez	San Marcos (Santa Barbara)
+girls	125	56	Cons. Round 1	1	F	9-2	Genessy	Arellano	Pioneer Valley	Aislinn	Ivette Bello	San Marcos (Santa Barbara)
+girls	130	57	Round 3	0	F	3-0	Aubrie	Neisinger	Cabrillo	Marina	Mccann	Dos Pueblos
+girls	130	58	Round 3	0	F	4-3	Allana	Gaytan	Cabrillo	Gracie	Backer	Dos Pueblos
+girls	135	59	Round 3	0	F	7-0	Saidy	Adamo	Camarillo	Leahanna	Lucio	Pioneer Valley
+girls	135	60	Round 3	0	F	3-1	Danielle	Dobens	Bellflower	Maria	Hernandez	Nipomo
+girls	155	61	Round 3	0	F	3-0	Jennifer	Salcedo	Dos Pueblos	Natalie	Mendez	Nipomo
+girls	155	62	Round 3	0	F	6-0	Hailey	Nickerson	Camarillo	Aileen	Arias	Nipomo
+girls	190	63	Round 3	0	INJ	0-0	Tasi	Maumausolo Matagi	Nipomo	Teagan	Moise	Camarillo
+girls	190	64	Round 3	0	F	0-0	Katerina	Tauanuu	Camarillo	Kalea	Rodriguez	Nipomo
+girls	100	65	Round 4	0	F	3-3	Crystal	De La Cruz Valenzuela	Pioneer Valley	Ingrid	Vargas	San Marcos (Santa Barbara)
+girls	100	66	Round 4	0	T	15-0	Aileen	Salais	Nipomo	Keirra	Reynolds	Cabrillo
+girls	105	67	Round 3	0	F	7-0	Yolette	Esliman	Nipomo	Dawn	Salais	Nipomo
+girls	105	68	Round 3	0	T	23-6	Aiza	Ronquillo	Camarillo	Hazel	Huffman	Camarillo
+girls	110	69	Round 3	0	F	10-4	Danna	Hernandez	Pioneer Valley	Madilyn	Mendez	Nipomo
+girls	115	70	Round 4	0	F	0-0	Alex	Castillo	Nipomo	Yasmin	Cisneros	San Marcos (Santa Barbara)
+girls	115	71	Round 4	0	F	3-0	Melina	Ramirez	San Marcos (Santa Barbara)	Paula	Castillo	Santa Ynez
+girls	130	73	Round 4	0	F	3-0	Allana	Gaytan	Cabrillo	Marina	Mccann	Dos Pueblos
+girls	130	74	Round 4	0	F	3-0	Elisa	Velasquez	Camarillo	Gracie	Backer	Dos Pueblos
+girls	135	75	Round 4	0	F	0-0	Leahanna	Lucio	Pioneer Valley	Maria	Hernandez	Nipomo
+girls	135	76	Round 4	0	F	3-0	Danielle	Dobens	Bellflower	Marisol	Reyes	Nipomo
+girls	140	77	Round 3	0	F	13-5	Aleah	Arenas	Bellflower	Emily	Kippin	Dos Pueblos
+girls	140	78	Round 3	0	D	13-7	Maneli	Rocha	Pioneer Valley	Harper	McCormick	Dos Pueblos
+girls	145	79	Round 3	0	F	6-0	Dallana	Margarito	Santa Ynez	Naomi	Sixto Salinas	Pioneer Valley
+girls	145	80	Round 3	0	F	3-0	Sophia	Gonzales	Pioneer Valley	Sofia	Rodriguez	Nipomo
+girls	155	81	Round 4	0	F	0-0	Jennifer	Salcedo	Dos Pueblos	Aileen	Arias	Nipomo
+girls	155	82	Round 4	0	F	0-5	Jazelle	Miller	Bellflower	Hailey	Nickerson	Camarillo
+girls	170	83	Round 3	0	F	0-0	Adilene	Chavez-Abrajan	Dos Pueblos	Andrea	Garcia	Santa Ynez
+girls	170	84	Round 3	0	F	3-0	Anna	Benitez	Nipomo	Alianne	Donovon	Cabrillo
+girls	190	85	Round 4	0	T	18-3	Tasi	Maumausolo Matagi	Nipomo	Kalea	Rodriguez	Nipomo
+girls	190	86	Round 4	0	F	4-1	Yvonne	Rincon	Pioneer Valley	Katerina	Tauanuu	Camarillo
+girls	100	87	Round 5	0	F	3-0	Ingrid	Vargas	San Marcos (Santa Barbara)	Aileen	Salais	Nipomo
+girls	100	88	Round 5	0	F	4-0	Annyssa	Morales-Cervantez	Camarillo	Crystal	De La Cruz Valenzuela	Pioneer Valley
+girls	115	89	Round 5	0	F	3-0	Alex	Castillo	Nipomo	Melina	Ramirez	San Marcos (Santa Barbara)
+girls	115	90	Round 5	0	F	3-0	Rocio	Ayala	Nipomo	Yasmin	Cisneros	San Marcos (Santa Barbara)
+girls	125	91	Cons. Semi	1	M	12-3	Gabriella	Kunzmann	Nipomo	Viridiana	Corona	Bellflower
+girls	125	92	Cons. Semi	1	D	3-2	Willamina	Hansen	Santa Ynez	Genessy	Arellano	Pioneer Valley
+girls	130	93	Round 5	0	F	3-0	Elisa	Velasquez	Camarillo	Marina	Mccann	Dos Pueblos
+girls	130	94	Round 5	0	F	0-0	Allana	Gaytan	Cabrillo	Aubrie	Neisinger	Cabrillo
+girls	135	95	Round 5	0	F	3-0	Leahanna	Lucio	Pioneer Valley	Marisol	Reyes	Nipomo
+girls	135	96	Round 5	0	T	15-0	Saidy	Adamo	Camarillo	Maria	Hernandez	Nipomo
+girls	155	97	Round 5	0	F	3-0	Jennifer	Salcedo	Dos Pueblos	Jazelle	Miller	Bellflower
+girls	155	98	Round 5	0	F	3-0	Aileen	Arias	Nipomo	Natalie	Mendez	Nipomo
+girls	190	99	Round 5	0	M	13-1	Tasi	Maumausolo Matagi	Nipomo	Yvonne	Rincon	Pioneer Valley
+girls	190	100	Round 5	0	INJ	0-0	Kalea	Rodriguez	Nipomo	Teagan	Moise	Camarillo
+girls	125	101	1st Place Match	0	F	10-0	Gina	Alessi	Camarillo	Sabrina	Borgia	Dos Pueblos
+girls	125	102	3rd Place Match	1	F	16-6	Willamina	Hansen	Santa Ynez	Gabriella	Kunzmann	Nipomo
+girls	125	103	5th Place Match	1	D	13-7	Genessy	Arellano	Pioneer Valley	Viridiana	Corona	Bellflower

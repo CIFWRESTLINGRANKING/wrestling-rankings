@@ -1,0 +1,184 @@
+# event: West Torrance Season Opener
+# date: 2026-11-14
+# source: flowrestling event-hub 16373381, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Round 1	0	T	16-1	Kayne	Dadivas	West Torrance	Juan	Cortez	La Habra
+boys	106	2	Round 1	0	F	3-0	Aaron	Pena	Bell Gardens	Andrew	Leon	Pacifica (Oxnard)
+boys	126	3	Champ. Round 1	0	T	16-1	Daniel	Asiss	Beverly Hills	Koden	Madley	Santa Monica
+boys	126	4	Champ. Round 1	0	F	7-0	Garrett	Yu	Santa Monica	Angel	Palencia	Torrance
+boys	126	5	Champ. Round 1	0	F	19-7	Maximilian	Sovers	La Habra	Roy	Thompson	Los Altos
+boys	138	6	Round 1	0	F	5-0	Jacob	Lopez	Pacifica (Oxnard)	Scott	Limon	Santa Monica
+boys	138	7	Round 1	0	D	13-11	Juan	Guzman	Lawndale	John	Jimenez	West Torrance
+boys	138	8	Round 1	0	T	20-3	Charles	Daw	Torrance	Aldo	Garcia	Bell Gardens
+boys	144	9	Champ. Round 1	0	F	9-0	John	Paul De Leon	West Torrance	Miguel	Ochoa	Gahr
+boys	144	10	Champ. Round 1	0	F	9-0	Jacob	Franco	Santa Monica	Andrew	Yun	Torrance
+boys	144	11	Champ. Round 1	0	F	3-0	Adan	Sanchez Bautista	Pacifica (Oxnard)	Joseph	Farr	Santa Monica
+boys	144	12	Champ. Round 1	0	F	11-0	Dayton	Patterson	Santa Monica	Yaseen	Ahmed	South Torrance
+boys	165	13	Champ. Round 1	0	F	8-1	Ethan	Ezra	Beverly Hills	Gavin	Loya	La Habra
+boys	165	14	Champ. Round 1	0	T	23-8	John	Iskander	South Torrance	David	Ramirez	Gahr
+boys	165	15	Champ. Round 1	0	F	7-0	Miguel	Silva	Lawndale	Alfredo	Arroyo	Torrance
+boys	190	16	Round 1	0	F	3-0	Emanuel	Gomez	West Torrance	Irwin	Vasquez	La Habra
+boys	190	17	Round 1	0	F	12-1	Pablo	Pineda	Lawndale	Benjamin	Harmon	Torrance
+boys	285	18	Round 1	0	D	4-3	Fernando	Juares	Pacifica (Oxnard)	Cooper	Cronan	South Torrance
+boys	285	19	Round 1	0	F	5-0	Juan	Diaz	Gahr	Adam	Abdrabo	West Torrance
+boys	285	20	Round 1	0	F	3-0	Max	Cortes	West Torrance	Jehncarlos	Ramirez	Bell Gardens
+boys	106	21	Round 2	0	M	11-1	Aaron	Pena	Bell Gardens	Elijah	DeRosas	Gahr
+boys	106	22	Round 2	0	F	3-0	Juan	Cortez	La Habra	Andrew	Leon	Pacifica (Oxnard)
+boys	113	23	Quarterfinal	0	F	17-2	Issa	Saito	West Torrance	Donovan	Sanchez	La Habra
+boys	113	24	Quarterfinal	0	F	15-7	Enrique	Martinez	Bell Gardens	Nathan	Munoz	La Habra
+boys	113	25	Quarterfinal	0	F	6-1	Exavier	Rubio	Gahr	Kaiden	Aquinde	Torrance
+boys	120	26	Quarterfinal	0	F	11-0	Jose	Gonzalez	Lawndale	Alexander	Kim	South Torrance
+boys	120	27	Quarterfinal	0	F	6-0	Liam	Hernandez	Los Altos	Rylan	Fernandez	West Torrance
+boys	120	28	Quarterfinal	0	F	6-0	Illia	Shlapak	Beverly Hills	Brandon	Moses	South Torrance
+boys	120	29	Quarterfinal	0	F	7-0	Fabian	Soto	Los Altos	Alec	Irvine	South Torrance
+boys	126	30	Quarterfinal	0	F	6-1	Daniel	Asiss	Beverly Hills	Justin	Vogt	South Torrance
+boys	126	31	Quarterfinal	0	F	6-0	Lazare	Imedashvili	Santa Monica	Bradley	Castillo	Bell Gardens
+boys	126	32	Quarterfinal	0	M	22-13	Garrett	Yu	Santa Monica	Nicholas	Matsuoka	West Torrance
+boys	126	33	Quarterfinal	0	F	12-1	Maximilian	Sovers	La Habra	Masen	Willert	Santa Monica
+boys	132	34	Quarterfinal	0	F	9-1	Daniel	Haro	Lawndale	Adrien	Ruiz	Bell Gardens
+boys	132	35	Quarterfinal	0	F	19-4	Gavin	Cortez	Pacifica (Oxnard)	Noah	Lopez	West Torrance
+boys	132	36	Quarterfinal	0	T	24-7	Pedro	Lucas De Souza Assen	West Torrance	Michael	Novoa	Gahr
+boys	138	37	Round 2	0	F	3-0	Jacob	Lopez	Pacifica (Oxnard)	Charles	Daw	Torrance
+boys	138	38	Round 2	0	F	3-0	Juan	Guzman	Lawndale	Aldo	Garcia	Bell Gardens
+boys	138	39	Round 2	0	D	6-4	Scott	Limon	Santa Monica	John	Jimenez	West Torrance
+boys	144	40	Quarterfinal	0	M	15-7	John	Paul De Leon	West Torrance	Jaxon	Willert	Santa Monica
+boys	144	41	Quarterfinal	0	F	7-0	Jacob	Franco	Santa Monica	Isaac	Barocio	La Habra
+boys	144	42	Quarterfinal	0	F	11-0	Adan	Sanchez Bautista	Pacifica (Oxnard)	Devraj	Kola	Gahr
+boys	144	43	Quarterfinal	0	F	3-0	Steven	Villalobas	Santa Monica	Dayton	Patterson	Santa Monica
+boys	150	44	Quarterfinal	0	F	3-0	Edgar	Cuevas	Pacifica (Oxnard)	Damian	Martinez	Gahr
+boys	150	45	Quarterfinal	0	F	3-3	Sonny	Gomez	Torrance	Troy	Dwyer	Santa Monica
+boys	150	46	Quarterfinal	0	F	3-0	Owen	Day	Torrance	Serge	Vernhiet	Santa Monica
+boys	150	47	Quarterfinal	0	T	19-3	Evan	Bahn	West Torrance	Julio	Matias	Bell Gardens
+boys	157	48	Quarterfinal	0	D	12-9	Justin	Polanco	Bell Gardens	Joseph	Palestino	Lawndale
+boys	157	49	Quarterfinal	0	F	3-0	Abdulloh	Timurov	Beverly Hills	Miguel	Nunez	La Habra
+boys	157	50	Quarterfinal	0	F	7-0	Isaac	Madrid	Torrance	Leon	Fekadu	Santa Monica
+boys	165	51	Quarterfinal	0	M	11-3	Ethan	Ezra	Beverly Hills	Massimo	Palazuelos	Pacifica (Oxnard)
+boys	165	52	Quarterfinal	0	T	17-2	John	Iskander	South Torrance	Daniel	Gonzalez	Lawndale B
+boys	165	53	Quarterfinal	0	F	4-3	Miguel	Silva	Lawndale	Ezekiel	DeLeon Nicdao	Beverly Hills
+boys	165	54	Quarterfinal	0	F	5-2	Roberto	Solorio	Bell Gardens	Aiden	Loya	La Habra
+boys	175	55	Quarterfinal	0	F	6-1	Devin	Morales	Bell Gardens	Karev	Rufus Bautista	Santa Monica
+boys	175	56	Quarterfinal	0	F	13-0	Aaron	Delgado	Lawndale	Mattias	Ogawa	West Torrance
+boys	175	57	Quarterfinal	0	T	18-2	Nathanael	Flores	Pacifica (Oxnard)	Mario	Martinez	Bell Gardens
+boys	175	58	Quarterfinal	0	F	3-0	Logan	Duldulao	West Torrance	Kenneth	Gutierrez	Bell Gardens
+boys	190	59	Round 2	0	F	18-3	Daniel	Nafeh	Beverly Hills	Pablo	Pineda	Lawndale
+boys	190	60	Round 2	0	F	5-2	Benjamin	Harmon	Torrance	Emanuel	Gomez	West Torrance
+boys	215	61	Round 1	0	F	9-1	Gavin	Tinoco	Gahr	Arturo	Lopez Jr.	Lawndale
+boys	215	62	Round 1	0	F	3-0	Raymon	Mendoza	Pacifica (Oxnard)	Linus	Perkins	Santa Monica
+boys	285	63	Round 2	0	D	5-0	Cooper	Cronan	South Torrance	Jehncarlos	Ramirez	Bell Gardens
+boys	285	64	Round 2	0	F	2-0	Adam	Abdrabo	West Torrance	Max	Cortes	West Torrance
+boys	285	65	Round 2	0	F	0-1	Juan	Diaz	Gahr	Fernando	Juares	Pacifica (Oxnard)
+boys	106	66	Round 3	0	F	12-10	Elijah	DeRosas	Gahr	Andrew	Leon	Pacifica (Oxnard)
+boys	106	67	Round 3	0	F	3-0	Kayne	Dadivas	West Torrance	Aaron	Pena	Bell Gardens
+boys	126	68	Cons. Round 2	1	D	13-6	Masen	Willert	Santa Monica	Koden	Madley	Santa Monica
+boys	126	69	Cons. Round 2	1	F	12-1	Bradley	Castillo	Bell Gardens	Angel	Palencia	Torrance
+boys	126	70	Cons. Round 2	1	MF	0-0	Justin	Vogt	South Torrance	Roy	Thompson	Los Altos
+boys	138	71	Round 3	0	F	3-0	Jacob	Lopez	Pacifica (Oxnard)	Aldo	Garcia	Bell Gardens
+boys	138	72	Round 3	0	D	6-4	Juan	Guzman	Lawndale	Scott	Limon	Santa Monica
+boys	138	73	Round 3	0	M	18-5	John	Jimenez	West Torrance	Charles	Daw	Torrance
+boys	144	74	Cons. Round 2	1	T	15-0	Dayton	Patterson	Santa Monica	Miguel	Ochoa	Gahr
+boys	144	75	Cons. Round 2	1	F	4-0	Andrew	Yun	Torrance	Devraj	Kola	Gahr
+boys	144	76	Cons. Round 2	1	T	16-0	Joseph	Farr	Santa Monica	Isaac	Barocio	La Habra
+boys	144	77	Cons. Round 2	1	F	2-7	Jaxon	Willert	Santa Monica	Yaseen	Ahmed	South Torrance
+boys	165	78	Cons. Round 2	1	F	5-6	Aiden	Loya	La Habra	Gavin	Loya	La Habra
+boys	165	79	Cons. Round 2	1	F	11-4	David	Ramirez	Gahr	Ezekiel	DeLeon Nicdao	Beverly Hills
+boys	165	80	Cons. Round 2	1	F	1-6	Daniel	Gonzalez	Lawndale B	Alfredo	Arroyo	Torrance
+boys	190	81	Round 3	0	F	8-1	Daniel	Nafeh	Beverly Hills	Benjamin	Harmon	Torrance
+boys	190	82	Round 3	0	F	3-0	Pablo	Pineda	Lawndale	Irwin	Vasquez	La Habra
+boys	285	83	Round 3	0	F	1-0	Cooper	Cronan	South Torrance	Max	Cortes	West Torrance
+boys	285	84	Round 3	0	F	7-7	Fernando	Juares	Pacifica (Oxnard)	Adam	Abdrabo	West Torrance
+boys	285	85	Round 3	0	F	3-0	Juan	Diaz	Gahr	Jehncarlos	Ramirez	Bell Gardens
+boys	106	86	Round 4	0	F	7-0	Kayne	Dadivas	West Torrance	Elijah	DeRosas	Gahr
+boys	106	87	Round 4	0	F	3-0	Juan	Cortez	La Habra	Aaron	Pena	Bell Gardens
+boys	113	88	Semifinal	0	T	17-2	Issa	Saito	West Torrance	Jacob	Perez	Gahr
+boys	113	89	Semifinal	0	T	21-0	Enrique	Martinez	Bell Gardens	Exavier	Rubio	Gahr
+boys	113	90	Cons. Round 1	1	MF	0-0	Kaiden	Aquinde	Torrance	Nathan	Munoz	La Habra
+boys	120	91	Semifinal	0	F	13-5	Liam	Hernandez	Los Altos	Jose	Gonzalez	Lawndale
+boys	120	92	Semifinal	0	INJ	1-7	Illia	Shlapak	Beverly Hills	Fabian	Soto	Los Altos
+boys	120	93	Cons. Round 1	1	T	15-0	Rylan	Fernandez	West Torrance	Alexander	Kim	South Torrance
+boys	120	94	Cons. Round 1	1	D	6-1	Alec	Irvine	South Torrance	Brandon	Moses	South Torrance
+boys	126	95	Semifinal	0	M	12-4	Lazare	Imedashvili	Santa Monica	Daniel	Asiss	Beverly Hills
+boys	126	96	Semifinal	0	F	12-0	Garrett	Yu	Santa Monica	Maximilian	Sovers	La Habra
+boys	126	97	Cons. Round 3	1	FF	0-0	Nicholas	Matsuoka	West Torrance	Masen	Willert	Santa Monica
+boys	126	98	Cons. Round 3	1	D	12-5	Justin	Vogt	South Torrance	Bradley	Castillo	Bell Gardens
+boys	132	99	Semifinal	0	T	18-0	Gavin	Cortez	Pacifica (Oxnard)	Daniel	Haro	Lawndale
+boys	132	100	Semifinal	0	F	6-0	Pedro	Lucas De Souza Assen	West Torrance	Benny	Hand	South Torrance
+boys	132	101	Cons. Round 1	1	F	3-0	Adrien	Ruiz	Bell Gardens	Noah	Lopez	West Torrance
+boys	138	102	Round 4	0	F	3-0	Jacob	Lopez	Pacifica (Oxnard)	John	Jimenez	West Torrance
+boys	138	103	Round 4	0	F	7-0	Juan	Guzman	Lawndale	Charles	Daw	Torrance
+boys	138	104	Round 4	0	F	3-0	Scott	Limon	Santa Monica	Aldo	Garcia	Bell Gardens
+boys	144	105	Semifinal	0	M	16-4	John	Paul De Leon	West Torrance	Jacob	Franco	Santa Monica
+boys	144	106	Semifinal	0	F	9-0	Adan	Sanchez Bautista	Pacifica (Oxnard)	Steven	Villalobas	Santa Monica
+boys	144	107	Cons. Round 3	1	D	7-4	Dayton	Patterson	Santa Monica	Andrew	Yun	Torrance
+boys	144	108	Cons. Round 3	1	F	21-11	Joseph	Farr	Santa Monica	Jaxon	Willert	Santa Monica
+boys	150	109	Semifinal	0	T	20-5	Sonny	Gomez	Torrance	Edgar	Cuevas	Pacifica (Oxnard)
+boys	150	110	Semifinal	0	F	3-0	Owen	Day	Torrance	Evan	Bahn	West Torrance
+boys	150	111	Cons. Round 1	1	F	12-0	Troy	Dwyer	Santa Monica	Damian	Martinez	Gahr
+boys	150	112	Cons. Round 1	1	F	11-0	Serge	Vernhiet	Santa Monica	Julio	Matias	Bell Gardens
+boys	157	113	Semifinal	0	F	14-2	Abdulloh	Timurov	Beverly Hills	Justin	Polanco	Bell Gardens
+boys	157	114	Semifinal	0	M	12-1	Isaac	Madrid	Torrance	Roman	Villegas	Pacifica (Oxnard)
+boys	157	115	Cons. Round 1	1	F	3-0	Joseph	Palestino	Lawndale	Miguel	Nunez	La Habra
+boys	165	116	Semifinal	0	D	5-2	Ethan	Ezra	Beverly Hills	John	Iskander	South Torrance
+boys	165	117	Semifinal	0	F	7-0	Roberto	Solorio	Bell Gardens	Miguel	Silva	Lawndale
+boys	165	118	Cons. Round 3	1	F	11-1	Aiden	Loya	La Habra	David	Ramirez	Gahr
+boys	165	119	Cons. Round 3	1	D	6-2	Massimo	Palazuelos	Pacifica (Oxnard)	Daniel	Gonzalez	Lawndale B
+boys	175	120	Semifinal	0	F	3-0	Devin	Morales	Bell Gardens	Aaron	Delgado	Lawndale
+boys	175	121	Semifinal	0	T	16-1	Logan	Duldulao	West Torrance	Nathanael	Flores	Pacifica (Oxnard)
+boys	175	122	Cons. Round 1	1	F	7-0	Karev	Rufus Bautista	Santa Monica	Mattias	Ogawa	West Torrance
+boys	175	123	Cons. Round 1	1	F	11-0	Mario	Martinez	Bell Gardens	Kenneth	Gutierrez	Bell Gardens
+boys	190	124	Round 4	0	F	12-3	Daniel	Nafeh	Beverly Hills	Irwin	Vasquez	La Habra
+boys	190	125	Round 4	0	F	10-1	Pablo	Pineda	Lawndale	Emanuel	Gomez	West Torrance
+boys	215	126	Round 2	0	F	9-2	Raymon	Mendoza	Pacifica (Oxnard)	Arturo	Lopez Jr.	Lawndale
+boys	215	127	Round 2	0	F	9-0	Gavin	Tinoco	Gahr	Linus	Perkins	Santa Monica
+boys	285	128	Round 4	0	T	16-1	Juan	Diaz	Gahr	Cooper	Cronan	South Torrance
+boys	285	129	Round 4	0	F	7-5	Adam	Abdrabo	West Torrance	Jehncarlos	Ramirez	Bell Gardens
+boys	285	130	Round 4	0	F	5-0	Fernando	Juares	Pacifica (Oxnard)	Max	Cortes	West Torrance
+boys	106	131	Round 5	0	F	10-0	Juan	Cortez	La Habra	Elijah	DeRosas	Gahr
+boys	106	132	Round 5	0	F	3-0	Kayne	Dadivas	West Torrance	Andrew	Leon	Pacifica (Oxnard)
+boys	113	133	Cons. Semi	1	F	12-0	Exavier	Rubio	Gahr	Donovan	Sanchez	La Habra
+boys	113	134	Cons. Semi	1	F	8-3	Jacob	Perez	Gahr	Kaiden	Aquinde	Torrance
+boys	120	135	Cons. Semi	1	F	6-1	Fabian	Soto	Los Altos	Rylan	Fernandez	West Torrance
+boys	120	136	Cons. Semi	1	M	10-0	Alec	Irvine	South Torrance	Jose	Gonzalez	Lawndale
+boys	126	137	Cons. Semi	1	D	16-9	Nicholas	Matsuoka	West Torrance	Daniel	Asiss	Beverly Hills
+boys	126	138	Cons. Semi	1	F	6-0	Maximilian	Sovers	La Habra	Justin	Vogt	South Torrance
+boys	132	139	Cons. Semi	1	F	3-0	Adrien	Ruiz	Bell Gardens	Benny	Hand	South Torrance
+boys	132	140	Cons. Semi	1	T	18-2	Daniel	Haro	Lawndale	Michael	Novoa	Gahr
+boys	138	141	Round 5	0	F	3-0	Jacob	Lopez	Pacifica (Oxnard)	Juan	Guzman	Lawndale
+boys	138	142	Round 5	0	F	6-0	John	Jimenez	West Torrance	Aldo	Garcia	Bell Gardens
+boys	138	143	Round 5	0	M	17-9	Scott	Limon	Santa Monica	Charles	Daw	Torrance
+boys	144	144	Cons. Semi	1	F	0-7	Dayton	Patterson	Santa Monica	Jacob	Franco	Santa Monica
+boys	144	145	Cons. Semi	1	F	6-0	Joseph	Farr	Santa Monica	Steven	Villalobas	Santa Monica
+boys	150	146	Cons. Semi	1	F	8-0	Troy	Dwyer	Santa Monica	Evan	Bahn	West Torrance
+boys	150	147	Cons. Semi	1	F	7-10	Edgar	Cuevas	Pacifica (Oxnard)	Serge	Vernhiet	Santa Monica
+boys	157	148	Cons. Semi	1	M	10-0	Joseph	Palestino	Lawndale	Roman	Villegas	Pacifica (Oxnard)
+boys	157	149	Cons. Semi	1	D	8-3	Justin	Polanco	Bell Gardens	Leon	Fekadu	Santa Monica
+boys	165	150	Cons. Semi	1	D	19-12	John	Iskander	South Torrance	Aiden	Loya	La Habra
+boys	165	151	Cons. Semi	1	F	9-1	Massimo	Palazuelos	Pacifica (Oxnard)	Miguel	Silva	Lawndale
+boys	175	152	Cons. Semi	1	F	3-0	Nathanael	Flores	Pacifica (Oxnard)	Karev	Rufus Bautista	Santa Monica
+boys	175	153	Cons. Semi	1	F	6-2	Mario	Martinez	Bell Gardens	Aaron	Delgado	Lawndale
+boys	190	154	Round 5	0	F	3-0	Daniel	Nafeh	Beverly Hills	Emanuel	Gomez	West Torrance
+boys	190	155	Round 5	0	F	3-0	Benjamin	Harmon	Torrance	Irwin	Vasquez	La Habra
+boys	215	156	Round 3	0	INJ	0-0	Linus	Perkins	Santa Monica	Arturo	Lopez Jr.	Lawndale
+boys	215	157	Round 3	0	D	5-2	Gavin	Tinoco	Gahr	Raymon	Mendoza	Pacifica (Oxnard)
+boys	285	158	Round 5	0	F	3-0	Cooper	Cronan	South Torrance	Adam	Abdrabo	West Torrance
+boys	285	159	Round 5	0	F	3-0	Juan	Diaz	Gahr	Max	Cortes	West Torrance
+boys	285	160	Round 5	0	F	4-0	Fernando	Juares	Pacifica (Oxnard)	Jehncarlos	Ramirez	Bell Gardens
+boys	113	161	1st Place Match	0	D	5-3	Issa	Saito	West Torrance	Enrique	Martinez	Bell Gardens
+boys	113	162	3rd Place Match	1	F	9-3	Exavier	Rubio	Gahr	Jacob	Perez	Gahr
+boys	120	163	1st Place Match	0	F	13-8	Liam	Hernandez	Los Altos	Illia	Shlapak	Beverly Hills
+boys	120	164	3rd Place Match	1	F	13-1	Fabian	Soto	Los Altos	Alec	Irvine	South Torrance
+boys	126	165	1st Place Match	0	D	7-6	Garrett	Yu	Santa Monica	Lazare	Imedashvili	Santa Monica
+boys	126	166	3rd Place Match	1	F	2-0	Nicholas	Matsuoka	West Torrance	Maximilian	Sovers	La Habra
+boys	132	167	1st Place Match	0	F	6-0	Gavin	Cortez	Pacifica (Oxnard)	Pedro	Lucas De Souza Assen	West Torrance
+boys	132	168	3rd Place Match	1	F	8-12	Adrien	Ruiz	Bell Gardens	Daniel	Haro	Lawndale
+boys	144	169	1st Place Match	0	MF	0-0	Adan	Sanchez Bautista	Pacifica (Oxnard)	John	Paul De Leon	West Torrance
+boys	144	170	3rd Place Match	1	F	9-0	Dayton	Patterson	Santa Monica	Joseph	Farr	Santa Monica
+boys	150	171	1st Place Match	0	F	11-9	Owen	Day	Torrance	Sonny	Gomez	Torrance
+boys	150	172	3rd Place Match	1	F	3-0	Troy	Dwyer	Santa Monica	Edgar	Cuevas	Pacifica (Oxnard)
+boys	157	173	1st Place Match	0	F	7-0	Abdulloh	Timurov	Beverly Hills	Isaac	Madrid	Torrance
+boys	157	174	3rd Place Match	1	D	8-3	Joseph	Palestino	Lawndale	Justin	Polanco	Bell Gardens
+boys	165	175	1st Place Match	0	F	10-9	Ethan	Ezra	Beverly Hills	Roberto	Solorio	Bell Gardens
+boys	165	176	3rd Place Match	1	D	9-2	Massimo	Palazuelos	Pacifica (Oxnard)	John	Iskander	South Torrance
+boys	175	177	1st Place Match	0	F	16-1	Logan	Duldulao	West Torrance	Devin	Morales	Bell Gardens
+boys	175	178	3rd Place Match	1	M	16-8	Nathanael	Flores	Pacifica (Oxnard)	Mario	Martinez	Bell Gardens

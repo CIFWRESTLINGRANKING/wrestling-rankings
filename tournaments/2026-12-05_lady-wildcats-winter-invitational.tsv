@@ -1,0 +1,425 @@
+# event: Lady Wildcats Winter Invitational (Monrovia HS)
+# date: 2026-12-05
+# source: flowrestling event-hub 16449400, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	F	12-2	Madison	Tolentino	Northview	Mia	Ramos	Golden West
+girls	100	2	Champ. Round 1	0	D	9-2	Aleandria	Garcia	Baldwin Park	Nikki	Trujillo	Burbank
+girls	100	3	Champ. Round 1	0	FF	0-0	Zoey	Fidel	Mira Mesa	Vivien	Rincon	Los Osos
+girls	100	4	Champ. Round 1	0	F	9-5	Ava	Perez	Bishop Amat	Emily	Trujillo	Northview
+girls	105	5	Champ. Round 1	0	F	6-2	Mia	Leyva	Sierra Vista	Lily	Noriega	Bishop Amat
+girls	105	6	Champ. Round 1	0	F	7-0	Victoria	Ashlock	Edison (Huntington Beach)	Genna	Mathenia	Duarte
+girls	105	7	Champ. Round 1	0	F	3-0	Giselle	Miranda	Los Osos	Alejandra	Jimenez	Woodlake
+girls	105	8	Champ. Round 1	0	F	5-3	Desiree	Salazar	Quartz Hill	Katerina	Onofriichuk	Burbank
+girls	105	9	Champ. Round 1	0	D	10-7	Kamilah	Ocasio	Charter Oak	Giselle	Vera	San Dimas
+girls	105	10	Champ. Round 1	0	F	9-5	Carlie	Williams	Golden West	Hailey	Perez	Mountain View
+girls	110	11	Champ. Round 1	0	T	17-0	Alexandra	Guzman	Woodlake	Madison	Person	Cajon
+girls	110	12	Champ. Round 1	0	F	3-0	Rachelynne	Patolot	Bishop Amat	Abigail	Mehawej	St. Lucy`s Priory
+girls	115	13	Champ. Round 1	0	F	3-0	Isabella	Frost	Northview	Jordyn	James	Claremont
+girls	115	14	Champ. Round 1	0	F	3-0	Leah	Perez	San Dimas	Jolie	Beyrooty	Wilson (Long Beach)
+girls	115	15	Champ. Round 1	0	F	7-0	Darlynn	Estrada	Arroyo (El Monte)	Jizelle	Foley	Woodlake
+girls	115	16	Champ. Round 1	0	F	19-6	Igby	Zamora	John Wesley North	Kaidence	Montoya	Baldwin Park
+girls	115	17	Champ. Round 1	0	T	21-6	Zoe	Vallejo	Northview	Erinn	Sepsey	Golden West
+girls	115	18	Champ. Round 1	0	F	7-0	Janelle	Valencia	Woodlake	Layla	Cotto	Mountain View
+girls	120	19	Champ. Round 1	0	F	3-0	Josie	Perez	Golden West	Melani	Lopez-Sanchez	Mountain View
+girls	125	20	Champ. Round 1	0	F	6-1	Juliet	Salazar	Northview	Sophie	Wasson	Claremont
+girls	125	21	Champ. Round 1	0	F	3-0	Anaid	Mendia	Wilson (Long Beach)	Camila	Jimenez	Arroyo (El Monte)
+girls	125	22	Champ. Round 1	0	T	17-1	Jaylene	Lopez	Cajon	Grace	Perez	Bishop Amat
+girls	125	23	Champ. Round 1	0	F	3-0	Jacqueline	Gonzalez	Quartz Hill	Hailee	Ybarra	Mira Mesa
+girls	125	24	Champ. Round 1	0	F	3-3	Nia	Owes	Monrovia	Gianna	Abrego	Quartz Hill
+girls	125	25	Champ. Round 1	0	F	7-0	Lilly	Plummer	Golden West	Samantha	Ruiz	Cajon
+girls	125	26	Champ. Round 1	0	F	3-0	Sung	Pham	Mira Mesa	Delilah	Chavez	Bishop Amat
+girls	125	27	Champ. Round 1	0	INJ	3-0	Valentina	Anhielo	Newport Harbor	Amanda	Lemus	Arroyo (El Monte)
+girls	130	28	Champ. Round 1	0	F	3-0	Malia	Kuo	Arroyo (El Monte)	Mila	Lopez	California (Whittier)
+girls	130	29	Champ. Round 1	0	F	3-0	Natalie	Gonzalez	Golden West	Aylene	Valencia	Duarte
+girls	135	30	Champ. Round 1	0	INJ	6-2	Haven	Van Gorden	Los Osos	Michelle	Rodriguez	Claremont
+girls	135	31	Champ. Round 1	0	F	7-1	Miriam	Zamudio-Garcia	Mountain View	Cecilia	Gonzalez	Woodlake
+girls	135	32	Champ. Round 1	0	F	6-3	Violette	Santillan	San Dimas	Destiny	Ramirez	Baldwin Park
+girls	135	33	Champ. Round 1	0	D	6-2	Gabriella	Miller	Golden West	Isabel	Reyes	California (Whittier)
+girls	135	34	Champ. Round 1	0	T	17-2	Madison	Gonzales	Northview	Leidba	Cubias Franco	Wilson (Long Beach)
+girls	135	35	Champ. Round 1	0	F	3-0	Rosa	Ordorica	Sierra Vista	Elisa	Fuentes Villa	El Monte
+girls	135	36	Champ. Round 1	0	F	3-0	Emma	Reyes	Mira Mesa	Victoria	Andy	Rancho Cucamonga
+girls	140	37	Champ. Round 1	0	D	5-4	Lorena	Gonzalez	Golden West	Vivienne	Winkler	Wilson (Long Beach)
+girls	145	38	Champ. Round 1	0	F	3-0	Melanie	Lopez	Arroyo (El Monte)	Makayla	Hernandez	Woodlake
+girls	155	39	Champ. Round 1	0	F	3-0	Justine	Perez	Golden West	Mia	Uc	Claremont
+girls	155	40	Champ. Round 1	0	F	8-3	Lilybeth	Gomez	Newport Harbor	Samantha	Ortiz	Northview
+girls	155	41	Champ. Round 1	0	F	0-3	Giselle	Torres	El Monte	Adrienne	Malsberger	Wilson (Long Beach)
+girls	155	42	Champ. Round 1	0	F	10-0	Simone	Dia	John Wesley North	Zoey	Castellanos	Duarte
+girls	155	43	Champ. Round 1	0	F	3-0	Mia	Luna	Rancho Cucamonga	Emily	Infante	Covina
+girls	155	44	Champ. Round 1	0	F	3-0	Kayla	Park	John Glenn	Emma	Vargas	Mountain View
+girls	155	45	Champ. Round 1	0	F	0-3	Mila	Elizalde	Northview	Nixin	Herran	Wilson (Long Beach)
+girls	155	46	Champ. Round 1	0	F	3-13	Tatiana	Ricca	Sierra Vista	Mia	Leyva	Quartz Hill
+girls	170	47	Champ. Round 1	0	F	3-0	Charisma	Lagandaon	Mira Mesa	Ziyara	King	Quartz Hill
+girls	100	48	Quarterfinal	0	F	6-1	Madison	Tolentino	Northview	Violet	Mori	Claremont
+girls	100	49	Quarterfinal	0	F	6-1	Aleandria	Garcia	Baldwin Park	Helene	Ngo	Mira Mesa
+girls	100	50	Quarterfinal	0	F	3-0	Flora	Urue	Woodlake	Zoey	Fidel	Mira Mesa
+girls	100	51	Quarterfinal	0	F	3-0	Carrington	Cruz	Mira Mesa	Ava	Perez	Bishop Amat
+girls	105	52	Champ. Round 2	0	F	9-2	Sophia	Lazaro	Northview	Alexis	Leon	California (Whittier)
+girls	105	53	Champ. Round 2	0	F	7-0	Mia	Leyva	Sierra Vista	Maia	Salazar	Quartz Hill
+girls	105	54	Champ. Round 2	0	M	17-8	Maiya	Duran	John Wesley North	Victoria	Ashlock	Edison (Huntington Beach)
+girls	105	55	Champ. Round 2	0	F	6-1	Giselle	Miranda	Los Osos	Aida	Morales	Burbank
+girls	105	56	Champ. Round 2	0	F	6-0	Desiree	Salazar	Quartz Hill	Melissa	Quintero	Duarte
+girls	105	57	Champ. Round 2	0	F	3-0	Kamilah	Ocasio	Charter Oak	Layla	Mehawej	St. Lucy`s Priory
+girls	105	58	Champ. Round 2	0	F	3-0	Alyssa	Enriquez	John Glenn	Maria	Andrew	Monrovia
+girls	105	59	Champ. Round 2	0	F	3-0	Carlie	Williams	Golden West	Faith	Herrera	Mira Mesa
+girls	110	60	Champ. Round 2	0	F	3-0	Kayliegh	Fernandez	Golden West	Leila	Lawson	Mira Mesa
+girls	110	61	Champ. Round 2	0	F	6-0	Jazlyn	Torres	San Dimas	Vania	Sierra	Edison (Huntington Beach)
+girls	110	62	Champ. Round 2	0	D	10-4	Alexandra	Guzman	Woodlake	Judeth	Lopez	El Monte
+girls	110	63	Champ. Round 2	0	F	7-2	Kierstyn	Evans	St. Lucy`s Priory	Chloe	Arnaldo	Wilson (Long Beach)
+girls	110	64	Champ. Round 2	0	F	6-0	Barbara	Velazquez	Woodlake	Lucie	Jongeling	Northview
+girls	110	65	Champ. Round 2	0	T	19-3	Aylanah	Boyd	Quartz Hill	Natalia	Contreras	El Monte
+girls	110	66	Champ. Round 2	0	F	10-0	Rachelynne	Patolot	Bishop Amat	Kennedy	Pratt	Duarte
+girls	110	67	Champ. Round 2	0	F	3-1	Keiva	Tang	Mira Mesa	Katherine	Jones	Los Osos
+girls	115	68	Champ. Round 2	0	F	3-0	Isabella	Frost	Northview	Sage	Patel	Los Osos
+girls	115	69	Champ. Round 2	0	F	9-1	Leah	Perez	San Dimas	Aurora	Gutierrez	Rancho Cucamonga
+girls	115	70	Champ. Round 2	0	F	3-0	Darlynn	Estrada	Arroyo (El Monte)	Emily	Loudon	California (Whittier)
+girls	115	71	Champ. Round 2	0	F	3-0	Igby	Zamora	John Wesley North	Zoe	Gomez	Burbank
+girls	115	72	Champ. Round 2	0	F	3-1	Austin	Desai	Burbank	Iris	Sanchez	Sierra Vista
+girls	115	73	Champ. Round 2	0	F	3-0	Zoe	Vallejo	Northview	Eunice	Quimpe	Duarte
+girls	115	74	Champ. Round 2	0	INJ	3-0	Alivia	Sterling	Baldwin Park	Isabella	Ganir	Mira Mesa
+girls	115	75	Champ. Round 2	0	F	3-0	Janelle	Valencia	Woodlake	Allyson	Vasquez Luna	Los Osos
+girls	120	76	Champ. Round 2	0	T	21-6	Vanessa	Archila	John Wesley North	Kaylee	Gonzalez	Arroyo (El Monte)
+girls	120	77	Champ. Round 2	0	F	11-0	Madilyn	Shedrick	Monrovia	Audrey	Quezada	John Glenn
+girls	120	78	Champ. Round 2	0	F	3-0	Erika	Lucas-medina	Los Osos	Aubri	Dalton	El Monte
+girls	120	79	Champ. Round 2	0	F	12-2	Clarissa	Cisneros	Northview	Isabel	Kinsella	Quartz Hill
+girls	120	80	Champ. Round 2	0	F	3-0	Josie	Perez	Golden West	Mia	Lee	Los Osos
+girls	120	81	Champ. Round 2	0	F	3-0	Hailey	Pham	Edison (Huntington Beach)	Aubrey	Lagarda	Charter Oak
+girls	120	82	Champ. Round 2	0	F	3-0	Angelica	Rivera	Cajon	Emily	Gonzalez	California (Whittier)
+girls	120	83	Champ. Round 2	0	F	3-0	Katia	Kachirisky	St. Lucy`s Priory	Ariana	Menjivar	Mira Mesa
+girls	125	84	Champ. Round 2	0	F	9-2	Juliet	Salazar	Northview	Nebrali	Ramirez	El Monte
+girls	125	85	Champ. Round 2	0	F	2-7	Jessica	Reyes	Mountain View	Anaid	Mendia	Wilson (Long Beach)
+girls	125	86	Champ. Round 2	0	F	14-2	Jaylene	Lopez	Cajon	Sinned	Arguelles	Burbank
+girls	125	87	Champ. Round 2	0	F	2-9	Jenessy	Abasta	San Dimas	Jacqueline	Gonzalez	Quartz Hill
+girls	125	88	Champ. Round 2	0	F	2-3	Nia	Owes	Monrovia	Vivian	Feinberg	Northview
+girls	125	89	Champ. Round 2	0	F	3-0	Lilly	Plummer	Golden West	Jordyn	Floyd	Woodlake
+girls	125	90	Champ. Round 2	0	F	4-0	Sung	Pham	Mira Mesa	Grecheal	Ramirez	El Monte
+girls	125	91	Champ. Round 2	0	F	17-3	Valentina	Anhielo	Newport Harbor	Aileen	Perez	Mountain View
+girls	130	92	Champ. Round 2	0	F	9-2	Eliana	Garcia	Northview	Marley	Guevara-Goss	Claremont
+girls	130	93	Champ. Round 2	0	F	3-0	Alexandria	Gonzales	Quartz Hill	Selena	Ramirez	John Glenn
+girls	130	94	Champ. Round 2	0	F	3-0	Malia	Kuo	Arroyo (El Monte)	Hailey	Tluczek	St. Lucy`s Priory
+girls	130	95	Champ. Round 2	0	F	9-2	Yamile	Vasquez Luna	Los Osos	Marilyn	Rivera	Mountain View
+girls	130	96	Champ. Round 2	0	F	6-1	Hailey	Garcia	Monrovia	Natalie	Gonzalez	Golden West
+girls	130	97	Champ. Round 2	0	F	3-0	Eva	Amesquita	Edison (Huntington Beach)	Mandy	Huang	Arroyo (El Monte)
+girls	130	98	Champ. Round 2	0	F	6-2	Delilah	Ruiz Reyes	Cajon	Vanessa	Ramirez	Wilson (Long Beach)
+girls	135	99	Quarterfinal	0	F	9-2	Haven	Van Gorden	Los Osos	Liliana	Salas	Quartz Hill
+girls	135	100	Quarterfinal	0	F	7-2	Violette	Santillan	San Dimas	Miriam	Zamudio-Garcia	Mountain View
+girls	135	101	Cons. Round 1	1	F	9-0	Destiny	Ramirez	Baldwin Park	Cecilia	Gonzalez	Woodlake
+girls	135	102	Quarterfinal	0	D	8-3	Madison	Gonzales	Northview	Gabriella	Miller	Golden West
+girls	135	103	Cons. Round 1	1	F	6-3	Isabel	Reyes	California (Whittier)	Leidba	Cubias Franco	Wilson (Long Beach)
+girls	135	104	Quarterfinal	0	F	3-0	Emma	Reyes	Mira Mesa	Rosa	Ordorica	Sierra Vista
+girls	135	105	Cons. Round 1	1	F	10-0	Victoria	Andy	Rancho Cucamonga	Elisa	Fuentes Villa	El Monte
+girls	140	106	Champ. Round 2	0	F	3-0	Rebekah	Miller	Golden West	Hannah	Rodriguez	John Glenn
+girls	140	107	Champ. Round 2	0	F	6-0	Ebony	Smith	San Dimas	Camila	Gutierrez	Claremont
+girls	140	108	Champ. Round 2	0	F	3-0	Faith	Avila	California (Whittier)	Amanda	Orozco	Newport Harbor
+girls	140	109	Champ. Round 2	0	F	3-0	Madeline	Allen	Rancho Cucamonga	Ashley	Castillo	El Monte
+girls	140	110	Champ. Round 2	0	F	9-2	Lorena	Gonzalez	Golden West	Clara	Froelich	Burbank
+girls	140	111	Champ. Round 2	0	F	3-7	Daniela	Michimani	Los Osos	Clara	Soares	Newport Harbor
+girls	140	112	Champ. Round 2	0	F	7-0	Zoe	Lee	Monrovia	Kimberly	Zeferino	El Monte
+girls	140	113	Champ. Round 2	0	F	6-2	Charlotte	Wise	Claremont	Hailey	Ramirez	John Glenn
+girls	145	114	Champ. Round 2	0	F	3-0	Jules	Sitani	Northview	Mariah	Pratt	Duarte
+girls	145	115	Champ. Round 2	0	T	16-0	Izel	Rojas	California (Whittier)	Madison	Moore	San Dimas
+girls	145	116	Champ. Round 2	0	F	7-2	Itzell	Tirado	Wilson (Long Beach)	Alexah	Figueroa	Sierra Vista
+girls	145	117	Champ. Round 2	0	M	21-8	Melanie	Lopez	Arroyo (El Monte)	Eva	Leon	Bishop Amat
+girls	145	118	Champ. Round 2	0	F	3-0	Isabel	Manalansan	Mira Mesa	Hana	Fujii	Los Osos
+girls	145	119	Champ. Round 2	0	F	4-7	Paulina	Reyes	Sierra Vista	Ivanka	Perez	Bishop Amat
+girls	145	120	Champ. Round 2	0	F	3-0	Liani	Mendoza	Arroyo (El Monte)	Bridgette	Carranza	Bishop Amat
+girls	145	121	Champ. Round 2	0	F	3-0	Alexa	Torres	Golden West	Presley	Galicia	California (Whittier)
+girls	155	122	Champ. Round 2	0	F	3-0	Justine	Perez	Golden West	Kassandra	Plunk	Bishop Amat
+girls	155	123	Champ. Round 2	0	F	3-0	Lilybeth	Gomez	Newport Harbor	Kaylene	Obando	Quartz Hill
+girls	155	124	Champ. Round 2	0	F	10-0	Giselle	Torres	El Monte	Ava	Deets	Monrovia
+girls	155	125	Champ. Round 2	0	F	9-1	Simone	Dia	John Wesley North	Nathalie	Rosales	Covina
+girls	155	126	Champ. Round 2	0	D	10-6	Karina	Camera	San Dimas	Mia	Luna	Rancho Cucamonga
+girls	155	127	Champ. Round 2	0	F	9-1	Emily	Ortiz	Northview	Kayla	Park	John Glenn
+girls	155	128	Champ. Round 2	0	F	9-0	Mila	Elizalde	Northview	Joyce	Bernal	El Monte
+girls	155	129	Champ. Round 2	0	F	10-1	Vivienne	Wright	Mira Mesa	Tatiana	Ricca	Sierra Vista
+girls	170	130	Champ. Round 2	0	F	3-0	Aubreyelle	Baeza	San Dimas	Belinda	Matamoros	Golden West
+girls	170	131	Champ. Round 2	0	F	11-5	Jazlyn	Raya	Mountain View	Lizeth	Mota	El Monte
+girls	170	132	Champ. Round 2	0	F	3-0	Emily	Acosta	Los Osos	Leah	Chavez	Bishop Amat
+girls	170	133	Champ. Round 2	0	F	3-0	Abrielle	Enriquez	John Glenn	Destiny	Garcia	Sierra Vista
+girls	170	134	Champ. Round 2	0	F	10-1	Leyla	Juarez	Northview	Sofia	Acosta	Sierra Vista
+girls	170	135	Champ. Round 2	0	F	3-0	Destiny	Chavez	Golden West	Teresa	Ramirez	Mountain View
+girls	170	136	Champ. Round 2	0	F	5-5	Valerie	Martinez	Rancho Cucamonga	Kaylie	Pedraza	Mountain View
+girls	170	137	Champ. Round 2	0	F	9-0	Charisma	Lagandaon	Mira Mesa	Jessica	LeBron	Sierra Vista
+girls	100	138	Cons. Round 2	1	F	3-0	Ava	Perez	Bishop Amat	Mia	Ramos	Golden West
+girls	100	139	Cons. Round 2	1	F	6-0	Nikki	Trujillo	Burbank	Zoey	Fidel	Mira Mesa
+girls	100	140	Cons. Round 2	1	F	9-9	Helene	Ngo	Mira Mesa	Vivien	Rincon	Los Osos
+girls	100	141	Cons. Round 2	1	F	4-11	Violet	Mori	Claremont	Emily	Trujillo	Northview
+girls	105	142	Quarterfinal	0	F	9-2	Sophia	Lazaro	Northview	Mia	Leyva	Sierra Vista
+girls	105	143	Cons. Round 2	1	F	0-0	Maria	Andrew	Monrovia	Lily	Noriega	Bishop Amat
+girls	105	144	Quarterfinal	0	T	22-3	Giselle	Miranda	Los Osos	Maiya	Duran	John Wesley North
+girls	105	145	Cons. Round 2	1	F	6-1	Genna	Mathenia	Duarte	Layla	Mehawej	St. Lucy`s Priory
+girls	105	146	Cons. Round 2	1	F	3-0	Alejandra	Jimenez	Woodlake	Melissa	Quintero	Duarte
+girls	105	147	Quarterfinal	0	T	20-0	Kamilah	Ocasio	Charter Oak	Desiree	Salazar	Quartz Hill
+girls	105	148	Cons. Round 2	1	F	5-0	Katerina	Onofriichuk	Burbank	Aida	Morales	Burbank
+girls	105	149	Cons. Round 2	1	M	13-5	Victoria	Ashlock	Edison (Huntington Beach)	Giselle	Vera	San Dimas
+girls	105	150	Quarterfinal	0	F	3-0	Carlie	Williams	Golden West	Alyssa	Enriquez	John Glenn
+girls	105	151	Cons. Round 2	1	D	9-5	Alexis	Leon	California (Whittier)	Hailey	Perez	Mountain View
+girls	110	152	Quarterfinal	0	F	3-0	Kayliegh	Fernandez	Golden West	Jazlyn	Torres	San Dimas
+girls	110	153	Quarterfinal	0	F	6-0	Kierstyn	Evans	St. Lucy`s Priory	Alexandra	Guzman	Woodlake
+girls	110	154	Cons. Round 2	1	F	6-0	Madison	Person	Cajon	Natalia	Contreras	El Monte
+girls	110	155	Quarterfinal	0	F	9-2	Barbara	Velazquez	Woodlake	Aylanah	Boyd	Quartz Hill
+girls	110	156	Quarterfinal	0	F	3-0	Rachelynne	Patolot	Bishop Amat	Keiva	Tang	Mira Mesa
+girls	110	157	Cons. Round 2	1	F	3-0	Abigail	Mehawej	St. Lucy`s Priory	Vania	Sierra	Edison (Huntington Beach)
+girls	115	158	Quarterfinal	0	F	3-0	Isabella	Frost	Northview	Leah	Perez	San Dimas
+girls	115	159	Cons. Round 2	1	F	2-12	Allyson	Vasquez Luna	Los Osos	Jordyn	James	Claremont
+girls	115	160	Cons. Round 2	1	D	11-7	Jolie	Beyrooty	Wilson (Long Beach)	Isabella	Ganir	Mira Mesa
+girls	115	161	Quarterfinal	0	F	8-7	Igby	Zamora	John Wesley North	Darlynn	Estrada	Arroyo (El Monte)
+girls	115	162	Cons. Round 2	1	F	9-0	Jizelle	Foley	Woodlake	Eunice	Quimpe	Duarte
+girls	115	163	Cons. Round 2	1	F	3-1	Kaidence	Montoya	Baldwin Park	Iris	Sanchez	Sierra Vista
+girls	115	164	Quarterfinal	0	F	11-2	Zoe	Vallejo	Northview	Austin	Desai	Burbank
+girls	115	165	Cons. Round 2	1	F	3-0	Erinn	Sepsey	Golden West	Emily	Loudon	California (Whittier)
+girls	115	166	Quarterfinal	0	F	3-0	Janelle	Valencia	Woodlake	Alivia	Sterling	Baldwin Park
+girls	115	167	Cons. Round 2	1	F	14-5	Sage	Patel	Los Osos	Layla	Cotto	Mountain View
+girls	120	168	Quarterfinal	0	F	3-0	Vanessa	Archila	John Wesley North	Madilyn	Shedrick	Monrovia
+girls	120	169	Quarterfinal	0	T	18-3	Clarissa	Cisneros	Northview	Erika	Lucas-medina	Los Osos
+girls	120	170	Quarterfinal	0	F	3-0	Josie	Perez	Golden West	Hailey	Pham	Edison (Huntington Beach)
+girls	120	171	Cons. Round 2	1	D	10-8	Isabel	Kinsella	Quartz Hill	Melani	Lopez-Sanchez	Mountain View
+girls	120	172	Quarterfinal	0	F	4-3	Angelica	Rivera	Cajon	Katia	Kachirisky	St. Lucy`s Priory
+girls	125	173	Quarterfinal	0	F	6-1	Juliet	Salazar	Northview	Jessica	Reyes	Mountain View
+girls	125	174	Cons. Round 2	1	F	9-3	Sophie	Wasson	Claremont	Aileen	Perez	Mountain View
+girls	125	175	Cons. Round 2	1	F	3-0	Camila	Jimenez	Arroyo (El Monte)	Grecheal	Ramirez	El Monte
+girls	125	176	Quarterfinal	0	T	22-4	Jaylene	Lopez	Cajon	Jenessy	Abasta	San Dimas
+girls	125	177	Cons. Round 2	1	F	0-0	Grace	Perez	Bishop Amat	Jordyn	Floyd	Woodlake
+girls	125	178	Cons. Round 2	1	F	3-0	Vivian	Feinberg	Northview	Hailee	Ybarra	Mira Mesa
+girls	125	179	Quarterfinal	0	F	6-0	Nia	Owes	Monrovia	Lilly	Plummer	Golden West
+girls	125	180	Cons. Round 2	1	F	3-0	Gianna	Abrego	Quartz Hill	Jacqueline	Gonzalez	Quartz Hill
+girls	125	181	Cons. Round 2	1	F	6-0	Sinned	Arguelles	Burbank	Samantha	Ruiz	Cajon
+girls	125	182	Quarterfinal	0	T	17-2	Valentina	Anhielo	Newport Harbor	Sung	Pham	Mira Mesa
+girls	125	183	Cons. Round 2	1	F	3-0	Anaid	Mendia	Wilson (Long Beach)	Delilah	Chavez	Bishop Amat
+girls	125	184	Cons. Round 2	1	FF	0-0	Nebrali	Ramirez	El Monte	Amanda	Lemus	Arroyo (El Monte)
+girls	130	185	Quarterfinal	0	F	7-1	Eliana	Garcia	Northview	Alexandria	Gonzales	Quartz Hill
+girls	130	186	Quarterfinal	0	F	12-0	Yamile	Vasquez Luna	Los Osos	Malia	Kuo	Arroyo (El Monte)
+girls	130	187	Cons. Round 2	1	F	7-0	Mila	Lopez	California (Whittier)	Mandy	Huang	Arroyo (El Monte)
+girls	130	188	Quarterfinal	0	D	6-4	Eva	Amesquita	Edison (Huntington Beach)	Hailey	Garcia	Monrovia
+girls	130	189	Cons. Round 2	1	F	3-0	Aylene	Valencia	Duarte	Marilyn	Rivera	Mountain View
+girls	130	190	Quarterfinal	0	F	9-2	Delilah	Ruiz Reyes	Cajon	Alexandra	Bravo	John Glenn
+girls	135	191	Cons. Round 2	1	INJ	0-0	Rosa	Ordorica	Sierra Vista	Michelle	Rodriguez	Claremont
+girls	135	192	Cons. Round 2	1	F	5-0	Gabriella	Miller	Golden West	Destiny	Ramirez	Baldwin Park
+girls	135	193	Cons. Round 2	1	D	5-4	Isabel	Reyes	California (Whittier)	Miriam	Zamudio-Garcia	Mountain View
+girls	135	194	Cons. Round 2	1	F	3-0	Victoria	Andy	Rancho Cucamonga	Liliana	Salas	Quartz Hill
+girls	140	195	Quarterfinal	0	F	3-0	Rebekah	Miller	Golden West	Ebony	Smith	San Dimas
+girls	140	196	Quarterfinal	0	F	3-0	Madeline	Allen	Rancho Cucamonga	Faith	Avila	California (Whittier)
+girls	140	197	Quarterfinal	0	T	20-4	Lorena	Gonzalez	Golden West	Daniela	Michimani	Los Osos
+girls	140	198	Cons. Round 2	1	F	3-0	Vivienne	Winkler	Wilson (Long Beach)	Ashley	Castillo	El Monte
+girls	140	199	Quarterfinal	0	M	12-1	Zoe	Lee	Monrovia	Charlotte	Wise	Claremont
+girls	145	200	Quarterfinal	0	F	10-1	Jules	Sitani	Northview	Izel	Rojas	California (Whittier)
+girls	145	201	Quarterfinal	0	F	1-3	Itzell	Tirado	Wilson (Long Beach)	Melanie	Lopez	Arroyo (El Monte)
+girls	145	202	Cons. Round 2	1	F	3-0	Hana	Fujii	Los Osos	Makayla	Hernandez	Woodlake
+girls	145	203	Quarterfinal	0	F	3-0	Isabel	Manalansan	Mira Mesa	Paulina	Reyes	Sierra Vista
+girls	145	204	Quarterfinal	0	F	3-0	Alexa	Torres	Golden West	Liani	Mendoza	Arroyo (El Monte)
+girls	155	205	Quarterfinal	0	F	10-9	Justine	Perez	Golden West	Lilybeth	Gomez	Newport Harbor
+girls	155	206	Cons. Round 2	1	F	3-0	Mia	Uc	Claremont	Tatiana	Ricca	Sierra Vista
+girls	155	207	Cons. Round 2	1	F	9-0	Samantha	Ortiz	Northview	Joyce	Bernal	El Monte
+girls	155	208	Quarterfinal	0	F	11-0	Simone	Dia	John Wesley North	Giselle	Torres	El Monte
+girls	155	209	Cons. Round 2	1	INJ	0-0	Adrienne	Malsberger	Wilson (Long Beach)	Kayla	Park	John Glenn
+girls	155	210	Cons. Round 2	1	F	5-0	Mia	Luna	Rancho Cucamonga	Zoey	Castellanos	Duarte
+girls	155	211	Quarterfinal	0	T	20-4	Emily	Ortiz	Northview	Karina	Camera	San Dimas
+girls	155	212	Cons. Round 2	1	INJ	15-3	Nathalie	Rosales	Covina	Emily	Infante	Covina
+girls	155	213	Cons. Round 2	1	F	8-3	Ava	Deets	Monrovia	Emma	Vargas	Mountain View
+girls	155	214	Quarterfinal	0	F	3-0	Vivienne	Wright	Mira Mesa	Mila	Elizalde	Northview
+girls	155	215	Cons. Round 2	1	F	6-0	Nixin	Herran	Wilson (Long Beach)	Kaylene	Obando	Quartz Hill
+girls	155	216	Cons. Round 2	1	F	8-0	Mia	Leyva	Quartz Hill	Kassandra	Plunk	Bishop Amat
+girls	170	217	Quarterfinal	0	F	3-0	Aubreyelle	Baeza	San Dimas	Jazlyn	Raya	Mountain View
+girls	170	218	Quarterfinal	0	F	3-0	Abrielle	Enriquez	John Glenn	Emily	Acosta	Los Osos
+girls	170	219	Quarterfinal	0	F	4-3	Leyla	Juarez	Northview	Destiny	Chavez	Golden West
+girls	170	220	Quarterfinal	0	F	10-1	Charisma	Lagandaon	Mira Mesa	Valerie	Martinez	Rancho Cucamonga
+girls	170	221	Cons. Round 2	1	F	3-1	Belinda	Matamoros	Golden West	Ziyara	King	Quartz Hill
+girls	190	222	Quarterfinal	0	F	0-1	Miley	Benitez	Mountain View	Amber	Duran	Wilson (Long Beach)
+girls	190	223	Quarterfinal	0	D	5-0	Juliet	Montoya	Los Osos	Isabella	Romero	Golden West
+girls	190	224	Quarterfinal	0	F	3-0	Aubree	Gonzalez	San Dimas	Kristina	Blanco	Arroyo (El Monte)
+girls	235	225	Quarterfinal	0	F	3-0	Sophia	Morales	Los Osos	Madison	Miu	Arroyo (El Monte)
+girls	235	226	Quarterfinal	0	F	7-2	Jayleen	Zendejas	Bishop Amat	Itati	Andrade	Mountain View
+girls	100	227	Semifinal	0	F	16-2	Madison	Tolentino	Northview	Aleandria	Garcia	Baldwin Park
+girls	100	228	Semifinal	0	F	14-1	Carrington	Cruz	Mira Mesa	Flora	Urue	Woodlake
+girls	100	229	Cons. Round 3	1	M	13-1	Nikki	Trujillo	Burbank	Ava	Perez	Bishop Amat
+girls	100	230	Cons. Round 3	1	F	15-11	Violet	Mori	Claremont	Helene	Ngo	Mira Mesa
+girls	105	231	Semifinal	0	F	10-1	Sophia	Lazaro	Northview	Giselle	Miranda	Los Osos
+girls	105	232	Semifinal	0	F	8-0	Carlie	Williams	Golden West	Kamilah	Ocasio	Charter Oak
+girls	105	233	Cons. Round 3	1	M	14-5	Maiya	Duran	John Wesley North	Mia	Leyva	Sierra Vista
+girls	105	234	Cons. Round 3	1	F	3-5	Desiree	Salazar	Quartz Hill	Alyssa	Enriquez	John Glenn
+girls	105	235	Cons. Round 3	1	F	15-8	Faith	Herrera	Mira Mesa	Maria	Andrew	Monrovia
+girls	105	236	Cons. Round 3	1	F	3-0	Genna	Mathenia	Duarte	Alejandra	Jimenez	Woodlake
+girls	105	237	Cons. Round 3	1	F	6-2	Victoria	Ashlock	Edison (Huntington Beach)	Katerina	Onofriichuk	Burbank
+girls	105	238	Cons. Round 3	1	F	6-0	Maia	Salazar	Quartz Hill	Alexis	Leon	California (Whittier)
+girls	110	239	Semifinal	0	F	3-0	Kayliegh	Fernandez	Golden West	Kierstyn	Evans	St. Lucy`s Priory
+girls	110	240	Semifinal	0	F	3-0	Barbara	Velazquez	Woodlake	Rachelynne	Patolot	Bishop Amat
+girls	110	241	Cons. Round 3	1	F	6-1	Jazlyn	Torres	San Dimas	Alexandra	Guzman	Woodlake
+girls	110	242	Cons. Round 3	1	F	3-0	Keiva	Tang	Mira Mesa	Aylanah	Boyd	Quartz Hill
+girls	110	243	Cons. Round 3	1	F	0-3	Kennedy	Pratt	Duarte	Katherine	Jones	Los Osos
+girls	110	244	Cons. Round 3	1	F	5-3	Lucie	Jongeling	Northview	Madison	Person	Cajon
+girls	110	245	Cons. Round 3	1	M	11-0	Chloe	Arnaldo	Wilson (Long Beach)	Judeth	Lopez	El Monte
+girls	110	246	Cons. Round 3	1	F	7-0	Abigail	Mehawej	St. Lucy`s Priory	Leila	Lawson	Mira Mesa
+girls	115	247	Semifinal	0	F	3-0	Isabella	Frost	Northview	Igby	Zamora	John Wesley North
+girls	115	248	Semifinal	0	D	10-5	Zoe	Vallejo	Northview	Janelle	Valencia	Woodlake
+girls	115	249	Cons. Round 3	1	F	6-0	Darlynn	Estrada	Arroyo (El Monte)	Leah	Perez	San Dimas
+girls	115	250	Cons. Round 3	1	D	5-4	Austin	Desai	Burbank	Alivia	Sterling	Baldwin Park
+girls	115	251	Cons. Round 3	1	F	11-0	Allyson	Vasquez Luna	Los Osos	Jolie	Beyrooty	Wilson (Long Beach)
+girls	115	252	Cons. Round 3	1	F	19-5	Kaidence	Montoya	Baldwin Park	Jizelle	Foley	Woodlake
+girls	115	253	Cons. Round 3	1	F	3-0	Erinn	Sepsey	Golden West	Zoe	Gomez	Burbank
+girls	115	254	Cons. Round 3	1	F	7-0	Sage	Patel	Los Osos	Aurora	Gutierrez	Rancho Cucamonga
+girls	120	255	Semifinal	0	D	3-1	Clarissa	Cisneros	Northview	Vanessa	Archila	John Wesley North
+girls	120	256	Semifinal	0	T	17-0	Josie	Perez	Golden West	Angelica	Rivera	Cajon
+girls	120	257	Cons. Round 3	1	F	8-0	Erika	Lucas-medina	Los Osos	Madilyn	Shedrick	Monrovia
+girls	120	258	Cons. Round 3	1	F	3-0	Katia	Kachirisky	St. Lucy`s Priory	Hailey	Pham	Edison (Huntington Beach)
+girls	120	259	Cons. Round 3	1	F	6-0	Ariana	Menjivar	Mira Mesa	Emily	Gonzalez	California (Whittier)
+girls	120	260	Cons. Round 3	1	F	4-6	Mia	Lee	Los Osos	Aubrey	Lagarda	Charter Oak
+girls	120	261	Cons. Round 3	1	F	9-2	Isabel	Kinsella	Quartz Hill	Aubri	Dalton	El Monte
+girls	120	262	Cons. Round 3	1	F	11-1	Kaylee	Gonzalez	Arroyo (El Monte)	Audrey	Quezada	John Glenn
+girls	125	263	Semifinal	0	F	3-0	Juliet	Salazar	Northview	Jaylene	Lopez	Cajon
+girls	125	264	Semifinal	0	F	14-3	Valentina	Anhielo	Newport Harbor	Nia	Owes	Monrovia
+girls	125	265	Cons. Round 3	1	F	6-0	Jessica	Reyes	Mountain View	Jenessy	Abasta	San Dimas
+girls	125	266	Cons. Round 3	1	F	3-0	Lilly	Plummer	Golden West	Sung	Pham	Mira Mesa
+girls	125	267	Cons. Round 3	1	F	11-1	Sophie	Wasson	Claremont	Camila	Jimenez	Arroyo (El Monte)
+girls	125	268	Cons. Round 3	1	F	3-0	Vivian	Feinberg	Northview	Grace	Perez	Bishop Amat
+girls	125	269	Cons. Round 3	1	F	0-3	Sinned	Arguelles	Burbank	Gianna	Abrego	Quartz Hill
+girls	125	270	Cons. Round 3	1	F	3-0	Anaid	Mendia	Wilson (Long Beach)	Nebrali	Ramirez	El Monte
+girls	130	271	Semifinal	0	F	6-1	Eliana	Garcia	Northview	Yamile	Vasquez Luna	Los Osos
+girls	130	272	Semifinal	0	F	6-1	Delilah	Ruiz Reyes	Cajon	Eva	Amesquita	Edison (Huntington Beach)
+girls	130	273	Cons. Round 3	1	F	2-3	Malia	Kuo	Arroyo (El Monte)	Alexandria	Gonzales	Quartz Hill
+girls	130	274	Cons. Round 3	1	F	3-0	Hailey	Garcia	Monrovia	Alexandra	Bravo	John Glenn
+girls	130	275	Cons. Round 3	1	F	6-2	Natalie	Gonzalez	Golden West	Mila	Lopez	California (Whittier)
+girls	130	276	Cons. Round 3	1	F	8-1	Hailey	Tluczek	St. Lucy`s Priory	Aylene	Valencia	Duarte
+girls	130	277	Cons. Round 3	1	F	3-0	Marley	Guevara-Goss	Claremont	Selena	Ramirez	John Glenn
+girls	135	278	Semifinal	0	M	22-10	Haven	Van Gorden	Los Osos	Violette	Santillan	San Dimas
+girls	135	279	Semifinal	0	M	10-2	Madison	Gonzales	Northview	Emma	Reyes	Mira Mesa
+girls	135	280	Cons. Round 3	1	F	6-0	Gabriella	Miller	Golden West	Rosa	Ordorica	Sierra Vista
+girls	135	281	Cons. Round 3	1	F	1-8	Isabel	Reyes	California (Whittier)	Victoria	Andy	Rancho Cucamonga
+girls	140	282	Semifinal	0	F	7-0	Rebekah	Miller	Golden West	Madeline	Allen	Rancho Cucamonga
+girls	140	283	Semifinal	0	F	3-0	Lorena	Gonzalez	Golden West	Zoe	Lee	Monrovia
+girls	140	284	Cons. Round 3	1	F	9-8	Ebony	Smith	San Dimas	Faith	Avila	California (Whittier)
+girls	140	285	Cons. Round 3	1	F	14-1	Daniela	Michimani	Los Osos	Charlotte	Wise	Claremont
+girls	140	286	Cons. Round 3	1	F	9-0	Hailey	Ramirez	John Glenn	Kimberly	Zeferino	El Monte
+girls	140	287	Cons. Round 3	1	F	7-6	Clara	Soares	Newport Harbor	Clara	Froelich	Burbank
+girls	140	288	Cons. Round 3	1	F	6-0	Vivienne	Winkler	Wilson (Long Beach)	Amanda	Orozco	Newport Harbor
+girls	140	289	Cons. Round 3	1	F	3-0	Camila	Gutierrez	Claremont	Hannah	Rodriguez	John Glenn
+girls	145	290	Semifinal	0	F	3-0	Jules	Sitani	Northview	Itzell	Tirado	Wilson (Long Beach)
+girls	145	291	Semifinal	0	F	13-2	Isabel	Manalansan	Mira Mesa	Alexa	Torres	Golden West
+girls	145	292	Cons. Round 3	1	F	3-0	Izel	Rojas	California (Whittier)	Melanie	Lopez	Arroyo (El Monte)
+girls	145	293	Cons. Round 3	1	F	7-0	Liani	Mendoza	Arroyo (El Monte)	Paulina	Reyes	Sierra Vista
+girls	145	294	Cons. Round 3	1	F	0-3	Bridgette	Carranza	Bishop Amat	Presley	Galicia	California (Whittier)
+girls	145	295	Cons. Round 3	1	F	9-0	Hana	Fujii	Los Osos	Ivanka	Perez	Bishop Amat
+girls	145	296	Cons. Round 3	1	F	1-3	Alexah	Figueroa	Sierra Vista	Eva	Leon	Bishop Amat
+girls	145	297	Cons. Round 3	1	F	15-5	Mariah	Pratt	Duarte	Madison	Moore	San Dimas
+girls	155	298	Semifinal	0	F	0-3	Justine	Perez	Golden West	Simone	Dia	John Wesley North
+girls	155	299	Semifinal	0	D	8-5	Vivienne	Wright	Mira Mesa	Emily	Ortiz	Northview
+girls	155	300	Cons. Round 3	1	F	3-0	Lilybeth	Gomez	Newport Harbor	Giselle	Torres	El Monte
+girls	155	301	Cons. Round 3	1	F	6-0	Karina	Camera	San Dimas	Mila	Elizalde	Northview
+girls	155	302	Cons. Round 3	1	F	0-0	Mia	Uc	Claremont	Samantha	Ortiz	Northview
+girls	155	303	Cons. Round 3	1	F	3-0	Mia	Luna	Rancho Cucamonga	Adrienne	Malsberger	Wilson (Long Beach)
+girls	155	304	Cons. Round 3	1	F	6-5	Nathalie	Rosales	Covina	Ava	Deets	Monrovia
+girls	155	305	Cons. Round 3	1	F	3-0	Nixin	Herran	Wilson (Long Beach)	Mia	Leyva	Quartz Hill
+girls	170	306	Semifinal	0	F	3-0	Aubreyelle	Baeza	San Dimas	Abrielle	Enriquez	John Glenn
+girls	170	307	Semifinal	0	D	3-0	Charisma	Lagandaon	Mira Mesa	Leyla	Juarez	Northview
+girls	170	308	Cons. Round 3	1	F	7-0	Emily	Acosta	Los Osos	Jazlyn	Raya	Mountain View
+girls	170	309	Cons. Round 3	1	F	3-0	Destiny	Chavez	Golden West	Valerie	Martinez	Rancho Cucamonga
+girls	170	310	Cons. Round 3	1	D	6-5	Kaylie	Pedraza	Mountain View	Jessica	LeBron	Sierra Vista
+girls	170	311	Cons. Round 3	1	F	3-0	Sofia	Acosta	Sierra Vista	Teresa	Ramirez	Mountain View
+girls	170	312	Cons. Round 3	1	INJ	6-0	Leah	Chavez	Bishop Amat	Destiny	Garcia	Sierra Vista
+girls	170	313	Cons. Round 3	1	F	3-0	Belinda	Matamoros	Golden West	Lizeth	Mota	El Monte
+girls	190	314	Semifinal	0	D	4-1	Mia	Clark	Charter Oak	Miley	Benitez	Mountain View
+girls	190	315	Semifinal	0	F	6-2	Juliet	Montoya	Los Osos	Aubree	Gonzalez	San Dimas
+girls	190	316	Cons. Round 1	1	INJ	0-0	Isabella	Romero	Golden West	Kristina	Blanco	Arroyo (El Monte)
+girls	235	317	Semifinal	0	F	5-0	Sophia	Morales	Los Osos	Eva	Gutierrez	Bishop Amat
+girls	235	318	Semifinal	0	F	3-1	Tiffany	Jones	Golden West	Jayleen	Zendejas	Bishop Amat
+girls	100	319	Cons. Semi	1	M	13-4	Aleandria	Garcia	Baldwin Park	Nikki	Trujillo	Burbank
+girls	100	320	Cons. Semi	1	T	19-1	Flora	Urue	Woodlake	Violet	Mori	Claremont
+girls	105	321	Cons. Round 4	1	F	6-0	Maiya	Duran	John Wesley North	Kamilah	Ocasio	Charter Oak
+girls	105	322	Cons. Round 4	1	T	15-0	Giselle	Miranda	Los Osos	Desiree	Salazar	Quartz Hill
+girls	105	323	Cons. Round 4	1	F	16-8	Faith	Herrera	Mira Mesa	Genna	Mathenia	Duarte
+girls	105	324	Cons. Round 4	1	M	17-4	Victoria	Ashlock	Edison (Huntington Beach)	Maia	Salazar	Quartz Hill
+girls	110	325	Cons. Round 4	1	M	9-0	Jazlyn	Torres	San Dimas	Rachelynne	Patolot	Bishop Amat
+girls	110	326	Cons. Round 4	1	F	4-3	Kierstyn	Evans	St. Lucy`s Priory	Keiva	Tang	Mira Mesa
+girls	110	327	Cons. Round 4	1	F	9-0	Lucie	Jongeling	Northview	Kennedy	Pratt	Duarte
+girls	110	328	Cons. Round 4	1	F	12-4	Abigail	Mehawej	St. Lucy`s Priory	Chloe	Arnaldo	Wilson (Long Beach)
+girls	115	329	Cons. Round 4	1	F	3-0	Janelle	Valencia	Woodlake	Darlynn	Estrada	Arroyo (El Monte)
+girls	115	330	Cons. Round 4	1	D	10-3	Austin	Desai	Burbank	Igby	Zamora	John Wesley North
+girls	115	331	Cons. Round 4	1	F	5-2	Kaidence	Montoya	Baldwin Park	Allyson	Vasquez Luna	Los Osos
+girls	115	332	Cons. Round 4	1	F	3-0	Erinn	Sepsey	Golden West	Sage	Patel	Los Osos
+girls	120	333	Cons. Round 4	1	F	3-0	Angelica	Rivera	Cajon	Erika	Lucas-medina	Los Osos
+girls	120	334	Cons. Round 4	1	F	11-0	Vanessa	Archila	John Wesley North	Katia	Kachirisky	St. Lucy`s Priory
+girls	120	335	Cons. Round 4	1	F	6-0	Ariana	Menjivar	Mira Mesa	Mia	Lee	Los Osos
+girls	120	336	Cons. Round 4	1	F	3-0	Isabel	Kinsella	Quartz Hill	Kaylee	Gonzalez	Arroyo (El Monte)
+girls	125	337	Cons. Round 4	1	F	6-4	Nia	Owes	Monrovia	Jessica	Reyes	Mountain View
+girls	125	338	Cons. Round 4	1	F	7-2	Lilly	Plummer	Golden West	Jaylene	Lopez	Cajon
+girls	125	339	Cons. Round 4	1	F	3-0	Vivian	Feinberg	Northview	Sophie	Wasson	Claremont
+girls	125	340	Cons. Round 4	1	F	3-0	Anaid	Mendia	Wilson (Long Beach)	Sinned	Arguelles	Burbank
+girls	130	341	Cons. Round 4	1	F	10-4	Malia	Kuo	Arroyo (El Monte)	Eva	Amesquita	Edison (Huntington Beach)
+girls	130	342	Cons. Round 4	1	F	3-0	Yamile	Vasquez Luna	Los Osos	Hailey	Garcia	Monrovia
+girls	130	343	Cons. Round 4	1	F	1-3	Vanessa	Ramirez	Wilson (Long Beach)	Natalie	Gonzalez	Golden West
+girls	130	344	Cons. Round 4	1	F	2-3	Hailey	Tluczek	St. Lucy`s Priory	Marley	Guevara-Goss	Claremont
+girls	135	345	Cons. Semi	1	INJ	0-0	Gabriella	Miller	Golden West	Violette	Santillan	San Dimas
+girls	135	346	Cons. Semi	1	F	9-3	Emma	Reyes	Mira Mesa	Isabel	Reyes	California (Whittier)
+girls	140	347	Cons. Round 4	1	F	3-0	Ebony	Smith	San Dimas	Zoe	Lee	Monrovia
+girls	140	348	Cons. Round 4	1	T	18-3	Madeline	Allen	Rancho Cucamonga	Daniela	Michimani	Los Osos
+girls	140	349	Cons. Round 4	1	F	7-0	Clara	Soares	Newport Harbor	Hailey	Ramirez	John Glenn
+girls	140	350	Cons. Round 4	1	F	3-0	Vivienne	Winkler	Wilson (Long Beach)	Camila	Gutierrez	Claremont
+girls	145	351	Cons. Round 4	1	F	3-0	Alexa	Torres	Golden West	Izel	Rojas	California (Whittier)
+girls	145	352	Cons. Round 4	1	M	11-3	Liani	Mendoza	Arroyo (El Monte)	Itzell	Tirado	Wilson (Long Beach)
+girls	145	353	Cons. Round 4	1	FF	0-0	Bridgette	Carranza	Bishop Amat	Hana	Fujii	Los Osos
+girls	145	354	Cons. Round 4	1	M	12-4	Alexah	Figueroa	Sierra Vista	Mariah	Pratt	Duarte
+girls	155	355	Cons. Round 4	1	F	10-4	Lilybeth	Gomez	Newport Harbor	Emily	Ortiz	Northview
+girls	155	356	Cons. Round 4	1	F	7-10	Karina	Camera	San Dimas	Simone	Dia	John Wesley North
+girls	155	357	Cons. Round 4	1	F	3-0	Mia	Luna	Rancho Cucamonga	Mia	Uc	Claremont
+girls	155	358	Cons. Round 4	1	D	8-4	Nixin	Herran	Wilson (Long Beach)	Nathalie	Rosales	Covina
+girls	170	359	Cons. Round 4	1	F	9-0	Leyla	Juarez	Northview	Emily	Acosta	Los Osos
+girls	170	360	Cons. Round 4	1	F	9-3	Destiny	Chavez	Golden West	Abrielle	Enriquez	John Glenn
+girls	170	361	Cons. Round 4	1	F	3-3	Kaylie	Pedraza	Mountain View	Sofia	Acosta	Sierra Vista
+girls	170	362	Cons. Round 4	1	F	10-5	Belinda	Matamoros	Golden West	Leah	Chavez	Bishop Amat
+girls	190	363	Cons. Semi	1	F	7-0	Aubree	Gonzalez	San Dimas	Amber	Duran	Wilson (Long Beach)
+girls	190	364	Cons. Semi	1	F	2-0	Isabella	Romero	Golden West	Miley	Benitez	Mountain View
+girls	235	365	Cons. Semi	1	F	3-1	Jayleen	Zendejas	Bishop Amat	Madison	Miu	Arroyo (El Monte)
+girls	235	366	Cons. Semi	1	D	13-9	Itati	Andrade	Mountain View	Eva	Gutierrez	Bishop Amat
+girls	100	367	1st Place Match	0	F	7-0	Madison	Tolentino	Northview	Carrington	Cruz	Mira Mesa
+girls	100	368	3rd Place Match	1	D	7-3	Flora	Urue	Woodlake	Aleandria	Garcia	Baldwin Park
+girls	100	369	5th Place Match	1	F	11-0	Nikki	Trujillo	Burbank	Violet	Mori	Claremont
+girls	100	370	7th Place Match	1	F	3-0	Ava	Perez	Bishop Amat	Helene	Ngo	Mira Mesa
+girls	105	371	1st Place Match	0	F	5-0	Sophia	Lazaro	Northview	Carlie	Williams	Golden West
+girls	105	372	3rd Place Match	1	F	3-3	Maiya	Duran	John Wesley North	Giselle	Miranda	Los Osos
+girls	105	373	5th Place Match	1	T	19-2	Kamilah	Ocasio	Charter Oak	Desiree	Salazar	Quartz Hill
+girls	105	374	Consolation 1st	1	F	6-1	Victoria	Ashlock	Edison (Huntington Beach)	Faith	Herrera	Mira Mesa
+girls	110	375	1st Place Match	0	M	19-7	Kayliegh	Fernandez	Golden West	Barbara	Velazquez	Woodlake
+girls	110	376	3rd Place Match	1	F	3-0	Kierstyn	Evans	St. Lucy`s Priory	Jazlyn	Torres	San Dimas
+girls	110	377	5th Place Match	1	F	5-0	Keiva	Tang	Mira Mesa	Rachelynne	Patolot	Bishop Amat
+girls	110	378	Consolation 1st	1	F	6-2	Lucie	Jongeling	Northview	Abigail	Mehawej	St. Lucy`s Priory
+girls	115	379	1st Place Match	0	INJ	0-0	Isabella	Frost	Northview	Zoe	Vallejo	Northview
+girls	115	380	3rd Place Match	1	F	3-0	Janelle	Valencia	Woodlake	Austin	Desai	Burbank
+girls	115	381	5th Place Match	1	INJ	0-0	Igby	Zamora	John Wesley North	Darlynn	Estrada	Arroyo (El Monte)
+girls	115	382	Consolation 1st	1	F	4-3	Erinn	Sepsey	Golden West	Kaidence	Montoya	Baldwin Park
+girls	120	383	1st Place Match	0	F	8-0	Clarissa	Cisneros	Northview	Josie	Perez	Golden West
+girls	120	384	3rd Place Match	1	F	6-0	Vanessa	Archila	John Wesley North	Angelica	Rivera	Cajon
+girls	120	385	5th Place Match	1	F	6-0	Katia	Kachirisky	St. Lucy`s Priory	Erika	Lucas-medina	Los Osos
+girls	120	386	Consolation 1st	1	F	7-0	Ariana	Menjivar	Mira Mesa	Isabel	Kinsella	Quartz Hill
+girls	125	387	1st Place Match	0	F	3-0	Juliet	Salazar	Northview	Valentina	Anhielo	Newport Harbor
+girls	125	388	3rd Place Match	1	INJ	1-3	Lilly	Plummer	Golden West	Nia	Owes	Monrovia
+girls	125	389	5th Place Match	1	F	13-5	Jaylene	Lopez	Cajon	Jessica	Reyes	Mountain View
+girls	125	390	Consolation 1st	1	F	7-0	Vivian	Feinberg	Northview	Anaid	Mendia	Wilson (Long Beach)
+girls	130	391	1st Place Match	0	T	15-0	Eliana	Garcia	Northview	Delilah	Ruiz Reyes	Cajon
+girls	130	392	3rd Place Match	1	F	12-1	Yamile	Vasquez Luna	Los Osos	Malia	Kuo	Arroyo (El Monte)
+girls	130	393	5th Place Match	1	M	16-3	Eva	Amesquita	Edison (Huntington Beach)	Hailey	Garcia	Monrovia
+girls	130	394	Consolation 1st	1	F	3-0	Hailey	Tluczek	St. Lucy`s Priory	Vanessa	Ramirez	Wilson (Long Beach)
+girls	135	395	1st Place Match	0	D	9-2	Madison	Gonzales	Northview	Haven	Van Gorden	Los Osos
+girls	135	396	3rd Place Match	1	F	7-0	Gabriella	Miller	Golden West	Emma	Reyes	Mira Mesa
+girls	135	397	5th Place Match	1	MF	0-0	Isabel	Reyes	California (Whittier)	Violette	Santillan	San Dimas
+girls	135	398	7th Place Match	1	T	21-4	Victoria	Andy	Rancho Cucamonga	Rosa	Ordorica	Sierra Vista
+girls	140	399	1st Place Match	0	INJ	0-0	Rebekah	Miller	Golden West	Lorena	Gonzalez	Golden West
+girls	140	400	3rd Place Match	1	F	13-0	Madeline	Allen	Rancho Cucamonga	Ebony	Smith	San Dimas
+girls	140	401	5th Place Match	1	F	10-0	Daniela	Michimani	Los Osos	Zoe	Lee	Monrovia
+girls	140	402	Consolation 1st	1	F	3-0	Clara	Soares	Newport Harbor	Vivienne	Winkler	Wilson (Long Beach)
+girls	145	403	1st Place Match	0	F	5-3	Jules	Sitani	Northview	Isabel	Manalansan	Mira Mesa
+girls	145	404	3rd Place Match	1	F	3-0	Alexa	Torres	Golden West	Liani	Mendoza	Arroyo (El Monte)
+girls	145	405	5th Place Match	1	F	3-0	Izel	Rojas	California (Whittier)	Itzell	Tirado	Wilson (Long Beach)
+girls	145	406	Consolation 1st	1	F	6-1	Alexah	Figueroa	Sierra Vista	Bridgette	Carranza	Bishop Amat
+girls	155	407	1st Place Match	0	F	3-0	Justine	Perez	Golden West	Vivienne	Wright	Mira Mesa
+girls	155	408	3rd Place Match	1	F	2-7	Karina	Camera	San Dimas	Lilybeth	Gomez	Newport Harbor
+girls	155	409	5th Place Match	1	F	3-0	Simone	Dia	John Wesley North	Emily	Ortiz	Northview
+girls	155	410	Consolation 1st	1	M	9-1	Nixin	Herran	Wilson (Long Beach)	Mia	Luna	Rancho Cucamonga
+girls	170	411	1st Place Match	0	F	3-0	Aubreyelle	Baeza	San Dimas	Charisma	Lagandaon	Mira Mesa
+girls	170	412	3rd Place Match	1	D	1-0	Leyla	Juarez	Northview	Destiny	Chavez	Golden West
+girls	170	413	5th Place Match	1	F	0-0	Emily	Acosta	Los Osos	Abrielle	Enriquez	John Glenn
+girls	170	414	Consolation 1st	1	F	3-0	Kaylie	Pedraza	Mountain View	Belinda	Matamoros	Golden West
+girls	190	415	1st Place Match	0	M	14-0	Juliet	Montoya	Los Osos	Mia	Clark	Charter Oak
+girls	190	416	3rd Place Match	1	F	2-2	Isabella	Romero	Golden West	Aubree	Gonzalez	San Dimas
+girls	190	417	5th Place Match	1	F	2-0	Miley	Benitez	Mountain View	Amber	Duran	Wilson (Long Beach)
+girls	235	419	1st Place Match	0	F	3-0	Tiffany	Jones	Golden West	Sophia	Morales	Los Osos
+girls	235	421	5th Place Match	1	F	0-0	Eva	Gutierrez	Bishop Amat	Madison	Miu	Arroyo (El Monte)

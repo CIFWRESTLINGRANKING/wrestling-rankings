@@ -1,0 +1,925 @@
+# event: WrestlingMart/Blast Mann Classic (Marina HS)
+# date: 2026-12-11
+# source: flowrestling event-hub 16277648, scraped 2026-12-15
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	120	1	Champ. Round 1	0	F	6-0	Brandon	Arcos	Santiago  (Corona)	Cash	Torres	Foothill  (Santa Ana)
+boys	126	2	Champ. Round 1	0	F	13-1	Linkin	Black	Huntington Beach	Abdullah	Ahmed	Laguna Hills
+boys	126	3	Champ. Round 1	0	F	9-1	Jaelen	Dixon	Paloma Valley	Holden	Muscat	Yorba Linda
+boys	126	4	Champ. Round 1	0	F	13-4	Luigi	Rosales	King, Martin Luther Jr	Ian	Kim	Cypress
+boys	126	5	Champ. Round 1	0	F	10-7	Madan	Stoner	Royal	Ryder	Tran	Foothill  (Santa Ana)
+boys	126	6	Champ. Round 1	0	T	15-0	Masen	Willert	Santa Monica	Royce	Panopio	Cerritos
+boys	126	7	Champ. Round 1	0	F	4-1	Bronson	Mendez	La Mirada	Miguel	Calderon	El Toro
+boys	126	8	Champ. Round 1	0	F	10-5	Bowie	Brucher	Villa Park	Jacob	Scheaffer	Servite
+boys	126	9	Champ. Round 1	0	F	3-0	Julian	Guzman	Santa Ana	Evan	Villagran	Centennial  (Corona)
+boys	126	10	Champ. Round 1	0	F	7-1	Jaiden	Purewal	Irvine	Aiden	Rowland	Fountain Valley
+boys	126	11	Champ. Round 1	0	F	3-0	Finn	Drury	Marina	Paul	Aldrete	Cypress
+boys	126	12	Champ. Round 1	0	D	9-5	Anthony	Cos	Redondo Union	Nikolai	Brunson	University (Irvine)
+boys	126	13	Champ. Round 1	0	F	4-3	Michael	Valle	Bishop Union	Mario	Ramirez	Royal
+boys	126	14	Champ. Round 1	0	T	16-0	Gael	Valdez	Servite	Aaron	Mendoza	Victor Valley
+boys	126	15	Champ. Round 1	0	F	2-3	Bryan	Avila	Laguna Hills	Fidel	De La Torre	Santa Monica
+boys	126	16	Champ. Round 1	0	M	14-5	Julian	Rincon	Westminster	Damian	Palad	La Mirada
+boys	132	17	Champ. Round 1	0	D	6-3	Luis	Garcia	Victor Valley	Jose	Suazo Jr.	El Modena
+boys	132	18	Champ. Round 1	0	T	16-0	Josias	McLean	Los Alamitos	Logan	Romero	Royal
+boys	132	19	Champ. Round 1	0	F	3-0	Ashton	Richards	Paloma Valley	Adrian	Meza	Santiago  (Corona)
+boys	132	20	Champ. Round 1	0	T	16-0	Kendrick	Vo Bao	Westminster	Jayden	Rodriguez	Shadow Hills
+boys	132	21	Champ. Round 1	0	F	12-4	Ivan	Rosas	Mayfair	Sean	Arimura	Irvine
+boys	132	22	Champ. Round 1	0	F	3-0	Kacey	Niusuamalie	Redondo Union	Angel	Garcia	Laguna Hills
+boys	132	23	Champ. Round 1	0	D	6-4	Aaron	Alcarioto	Irvine	Mason	Weber	Los Alamitos
+boys	132	24	Champ. Round 1	0	F	7-0	Matthew	Tran	Villa Park	Matt	Murphy	Troy
+boys	132	25	Champ. Round 1	0	T	20-4	Robert	Alcaraz	Paloma Valley	Riley	Schulz	El Modena
+boys	132	26	Champ. Round 1	0	T	15-0	Edwin	Cevrero	La Quinta l (La Quinta)	Liam	Vohnout	Corona Del Mar
+boys	132	27	Champ. Round 1	0	M	9-1	Ezra	Camacho	Servite	Liam	Roman	King, Martin Luther Jr
+boys	132	28	Champ. Round 1	0	F	7-3	Ethan	Villagran	Centennial  (Corona)	Daniel	Uriostegui	Pacifica  (Garden Grove)
+boys	138	29	Champ. Round 1	0	T	19-2	Josue	Juarez	Westminster	Leonardo	Khatib	Los Alamitos
+boys	138	30	Champ. Round 1	0	T	18-0	Cameron	Shinkai	Redondo Union	Andrew	Stevens	Marina
+boys	138	31	Champ. Round 1	0	F	3-0	Jonas	Alvarado	La Mirada	Roberto	Urbina	Centennial  (Corona)
+boys	138	32	Champ. Round 1	0	F	3-0	Elijah	Rothert	Huntington Beach	Kuzey	Kiziltan	Troy
+boys	144	33	Champ. Round 1	0	F	3-0	Ryan	Worley	Servite	Jack	Groves	Laguna Beach
+boys	144	34	Champ. Round 1	0	M	15-5	Austin	Lee	Irvine	Xavian	San Nicolas	Paloma Valley
+boys	144	35	Champ. Round 1	0	F	9-2	Daniel	Cardenas	La Mirada	Luzio	Zuniga	Cypress
+boys	144	36	Champ. Round 1	0	F	12-11	Milo	Ikeda	Redondo Union	Daniel	Wanis	Marina
+boys	144	37	Champ. Round 1	0	F	13-3	Nathan	Salmeron	Paloma Valley	Ethan	Jirsa	Beckman
+boys	144	38	Champ. Round 1	0	F	7-0	Urijah	Reymond	Victor Valley	Kayden	Mezquita	Corona Del Mar
+boys	144	39	Champ. Round 1	0	F	6-1	Rex	Kent	Huntington Beach	Omar	Landeros	Pacifica  (Garden Grove)
+boys	144	40	Champ. Round 1	0	D	14-11	Andres	Bracamontes	Servite	Logan	Anderson	Laguna Beach
+boys	144	41	Champ. Round 1	0	F	3-0	Isaac	Vasquez	Marina	Jesus	Moreno	Shadow Hills
+boys	144	42	Champ. Round 1	0	D	6-0	Nathaniel	Perez	Foothill  (Santa Ana)	Brandon	Rivera	Villa Park
+boys	144	43	Champ. Round 1	0	T	15-0	Marcos	Florez	Centennial  (Corona)	Yoseph	Kang	Troy
+boys	144	44	Champ. Round 1	0	M	18-7	Armando	Chavez	Highland  (Bakersfield)	Drake	Hatcher	Trabuco Hills
+boys	150	45	Champ. Round 1	0	F	11-0	Dylan	DeVries	La Mirada	Vincent	Torres	Marina
+boys	150	46	Champ. Round 1	0	F	6-1	David	Gonzalez	Beckman	Samuel	Munoz	Cerritos
+boys	150	47	Champ. Round 1	0	T	17-2	Dylan	Gojich	Paloma Valley	Jacob	Ravelo	North Torrance
+boys	150	48	Champ. Round 1	0	T	21-6	Brandon	Montes	El Toro	Kai	Schoeller	Marina
+boys	150	49	Champ. Round 1	0	F	8-4	Harley	Ramos	Los Alamitos	Nguyen	Ta	Marina
+boys	150	50	Champ. Round 1	0	F	3-0	Bruce	Tepox	El Modena	Kamran	Rahimi	University (Irvine)
+boys	150	51	Champ. Round 1	0	F	7-0	Isaac	Rivas	Mater Dei	Logan	Gilbert	Troy
+boys	150	52	Champ. Round 1	0	D	12-6	Isaiah	Maldonado	Marina	Ashton	Ma	Irvine
+boys	150	53	Champ. Round 1	0	D	10-6	Edwin	Garrido	Beckman	Gianni	Gulati	Trabuco Hills
+boys	165	54	Champ. Round 1	0	F	2-3	Carter	Steen	Centennial  (Corona)	Emmanuel	Cobian	Servite
+boys	165	55	Champ. Round 1	0	F	3-0	Ian	Hogan	Redondo Union	Jacob	Zadeh	Marina
+boys	165	56	Champ. Round 1	0	F	7-1	Raymond	Arteaga	Mayfair	Joel	Alarcon	Bishop Union
+boys	165	57	Champ. Round 1	0	F	8-1	Javan	Bishara	Royal	Jonathan	Cao	University (Irvine)
+boys	165	58	Champ. Round 1	0	F	14-2	Matthew	Orozco	North Torrance	Dana	Riddle	Pacifica  (Garden Grove)
+boys	106	59	Champ. Round 1	0	F	6-0	Aaron	Chun	University (Irvine)	Dominic	Santos	Mayfair
+boys	106	60	Champ. Round 1	0	F	9-1	Alexandro	Cruz-Quintero	Shadow Hills	Dominic	Flores	Santiago  (Corona)
+boys	106	61	Champ. Round 1	0	T	20-4	John	Plascencia	Santa Ana	Luca	White	Royal
+boys	106	62	Champ. Round 1	0	F	13-1	Nathan	Hunt	La Mirada	Crosby	Myers	Laguna Beach
+boys	106	63	Champ. Round 1	0	F	3-0	Jorge	Moreno	Paloma Valley	Ryan	Pulvers	Redondo Union
+boys	106	64	Champ. Round 1	0	F	9-0	Fernando	Hernandez	Victor Valley	Brandon	Taylor	Lutheran  (Orange County)
+boys	106	65	Champ. Round 1	0	F	6-0	Jaxon	Alvarez	Yorba Linda	Aiden	Espinosa	Beckman
+boys	106	66	Champ. Round 1	0	F	14-4	Timothy	Burrola	King, Martin Luther Jr	Everett	Manning	Bishop Union
+boys	113	67	Champ. Round 1	0	M	9-1	Jaden	Yacuta	Porterville	Brayden	Sanchez	Highland  (Bakersfield)
+boys	113	68	Champ. Round 1	0	F	12-0	Santino	Uriostegui	Villa Park	Dylan	Beltran	Royal
+boys	113	69	Champ. Round 1	0	T	19-3	Joshua	Alvarado	Irvine	Nathan	Mix	Mater Dei
+boys	113	70	Champ. Round 1	0	T	17-2	Jesse	Velasco	Fountain Valley	Michael	Lou	University (Irvine)
+boys	113	71	Champ. Round 1	0	F	3-0	Justin	Asbury	Trabuco Hills	Abel	Gutierrez	Troy
+boys	113	72	Champ. Round 1	0	F	3-0	Adan	Diaz	Beckman	Leo	Niederberger	Laguna Beach
+boys	113	73	Champ. Round 1	0	D	12-6	Kyle	Iwohara	Aliso Niguel	Jacob	Gonzalez	Laguna Hills
+boys	113	74	Champ. Round 1	0	M	10-1	Joseph	Cortez	Victor Valley	Cortez	Holguin	Centennial  (Corona)
+boys	113	75	Champ. Round 1	0	F	3-0	Alexander	Butler	Villa Park	Kareem	Habashneh	Centennial  (Corona)
+boys	113	76	Champ. Round 1	0	F	7-0	Ryan	Corona	Highland  (Bakersfield)	Gustavo	Felix	Shadow Hills
+boys	113	77	Champ. Round 1	0	T	17-0	Ryder	Basham	Redondo Union	Christopher	Marquez	King, Martin Luther Jr
+boys	113	78	Champ. Round 1	0	F	14-1	Roman	Hanes	La Quinta l (La Quinta)	Brian	Luna	La Mirada
+boys	113	79	Champ. Round 1	0	T	19-1	Elias	Kashou	Yorba Linda	Isaiah	Dixon	Paloma Valley
+boys	113	80	Champ. Round 1	0	F	9-2	Gabriel	Rodriguez	Huntington Beach	Omar	Trujillo	Trabuco Hills
+boys	113	81	Champ. Round 1	0	T	16-0	Grant	Everett	Santiago  (Corona)	Alex	Armijo	El Modena
+boys	113	82	Champ. Round 1	0	T	15-0	Dylan	Duszynski	Lutheran  (Orange County)	Isaac	Bandera	Centennial  (Corona)
+boys	120	83	Champ. Round 2	0	T	18-1	Andrew	Reyes Jr.	Pacifica  (Garden Grove)	Brandon	Arcos	Santiago  (Corona)
+boys	120	84	Champ. Round 2	0	D	3-1	Lazare	Imedashvili	Santa Monica	Trevor	Vaughan	Marina
+boys	120	85	Champ. Round 2	0	F	3-0	Andres	Hall	Corona Del Mar	Sebastian	Ochoa	La Quinta l (La Quinta)
+boys	120	86	Champ. Round 2	0	T	15-0	Brayden	Barr	Paloma Valley	Alcancia	Aiden	Troy
+boys	120	87	Champ. Round 2	0	M	10-0	Royce	Sanchez	Santa Ana	Nixsen	Dak	King, Martin Luther Jr
+boys	120	88	Champ. Round 2	0	T	19-2	Diego	Arias	La Mirada	Nathan	Abdullatif	Marina
+boys	120	89	Champ. Round 2	0	D	11-8	Jace	Castillo	Yorba Linda	Brayden	Lozano	Cypress
+boys	120	90	Champ. Round 2	0	F	11-0	Caz	Baca	Servite	Giovanni	Hernandez	El Modena
+boys	120	91	Champ. Round 2	0	F	3-0	Roman	Talavera	Villa Park	Romeo	Umana	Mayfair
+boys	120	92	Champ. Round 2	0	F	3-0	Brent	Golz	Trabuco Hills	Jay	Mena	Bishop Union
+boys	120	93	Champ. Round 2	0	F	9-11	Severiano	Julian Gomez	Victor Valley	Dylan	Duran	Marina
+boys	120	94	Champ. Round 2	0	F	10-3	Joel	Frias	North Torrance	Almadani	Yusuf	Troy
+boys	120	95	Champ. Round 2	0	F	3-0	Bradley	Pulvers	Redondo Union	Matthew	Flores-Morales	Marina
+boys	120	96	Champ. Round 2	0	T	19-3	William	Robbins	Fountain Valley	Liam	Jackson	Aliso Niguel
+boys	120	97	Champ. Round 2	0	F	3-0	Dylan	Tang	Westminster	Noah	Avila	Shadow Hills
+boys	120	98	Champ. Round 2	0	F	9-1	Francisco	Alvarado	Highland  (Bakersfield)	Adam	Mora	Servite
+boys	126	99	Champ. Round 2	0	F	3-0	Hawk	Alvarez	Mayfair	Linkin	Black	Huntington Beach
+boys	126	100	Champ. Round 2	0	T	18-3	Frans	Hanson	Corona Del Mar	Ernesto	Sanchez	Centennial  (Corona)
+boys	126	101	Champ. Round 2	0	T	23-3	Kingston	Tran	Trabuco Hills	Jaelen	Dixon	Paloma Valley
+boys	126	102	Champ. Round 2	0	F	0-0	Aaron	Gonzalez	Mater Dei	Luigi	Rosales	King, Martin Luther Jr
+boys	126	103	Champ. Round 2	0	F	9-2	Gael	Cueto	Westminster	Madan	Stoner	Royal
+boys	126	104	Champ. Round 2	0	M	11-3	Riley	Meza	Fountain Valley	Masen	Willert	Santa Monica
+boys	126	105	Champ. Round 2	0	T	20-4	Bronson	Mendez	La Mirada	Gavin	Nelms	Porterville
+boys	126	106	Champ. Round 2	0	T	19-4	Alek	Ramirez	Laguna Beach	Bowie	Brucher	Villa Park
+boys	126	107	Champ. Round 2	0	F	3-0	Zackery	Dickison	Pacifica  (Garden Grove)	Julian	Guzman	Santa Ana
+boys	126	108	Champ. Round 2	0	F	8-2	Jaiden	Purewal	Irvine	Arness	Garcia	Troy
+boys	126	109	Champ. Round 2	0	F	3-0	Jonah	Lucas	La Quinta l (La Quinta)	Finn	Drury	Marina
+boys	126	110	Champ. Round 2	0	T	17-2	Isaiah	Ramirez	North Torrance	Anthony	Cos	Redondo Union
+boys	126	111	Champ. Round 2	0	F	3-0	Dallas	Rojas	Villa Park	Michael	Valle	Bishop Union
+boys	126	112	Champ. Round 2	0	FF	0-0	Gael	Valdez	Servite	Matt	Han	Aliso Niguel
+boys	126	113	Champ. Round 2	0	F	11-0	Bryan	Avila	Laguna Hills	Alexander	Tao	Santiago  (Corona)
+boys	126	114	Champ. Round 2	0	T	22-3	Jordan	Duszynski	Lutheran  (Orange County)	Julian	Rincon	Westminster
+boys	132	115	Champ. Round 2	0	T	19-2	Massimo	Ortiz	Servite	Luis	Garcia	Victor Valley
+boys	132	116	Champ. Round 2	0	M	12-3	Joe	Phillips	Centennial  (Corona)	Micah	Nguyen	Irvine
+boys	132	117	Champ. Round 2	0	M	10-0	Jonah	Juergens	Fountain Valley	Josias	McLean	Los Alamitos
+boys	132	118	Champ. Round 2	0	F	19-6	Ashton	Richards	Paloma Valley	Benjamin	Cabrera	Cerritos
+boys	132	119	Champ. Round 2	0	M	13-2	Ivan	Gopar	Santa Monica	Kendrick	Vo Bao	Westminster
+boys	132	120	Champ. Round 2	0	T	15-0	Atlas	Windrath	Fountain Valley	Ivan	Rosas	Mayfair
+boys	132	121	Champ. Round 2	0	F	5-1	Cualli	Santizo	Villa Park	Cash	Ortiz	Trabuco Hills
+boys	132	122	Champ. Round 2	0	F	10-0	Joseph	Gonzales	Huntington Beach	Kacey	Niusuamalie	Redondo Union
+boys	132	123	Champ. Round 2	0	F	7-0	Steven	Velasco	Victor Valley	Aaron	Alcarioto	Irvine
+boys	132	124	Champ. Round 2	0	D	13-7	Royal	Morrison	Cypress	James	Burtonduron	Santa Monica
+boys	132	125	Champ. Round 2	0	T	21-5	Joshua	Velasco	North Torrance	Matthew	Tran	Villa Park
+boys	132	126	Champ. Round 2	0	D	6-5	Robert	Alcaraz	Paloma Valley	Briton	Brown	Aliso Niguel
+boys	132	127	Champ. Round 2	0	D	15-12	Edwin	Cevrero	La Quinta l (La Quinta)	Jesus	Ramirez	Foothill  (Santa Ana)
+boys	132	128	Champ. Round 2	0	F	10-5	Tyson	Trinh	Westminster	Ezra	Camacho	Servite
+boys	132	129	Champ. Round 2	0	T	19-1	Dallas	Reynoso	Buena Park	Elbert	Montoya	Bishop Union
+boys	132	130	Champ. Round 2	0	D	3-1	Jose	Casas	Highland  (Bakersfield)	Ethan	Villagran	Centennial  (Corona)
+boys	138	131	Champ. Round 2	0	F	13-1	Vinnie	Gutierrez	Fountain Valley	Josue	Juarez	Westminster
+boys	138	132	Champ. Round 2	0	F	5-0	Noah	Maneja	Royal	Landon	Rodriguez	Cypress
+boys	138	133	Champ. Round 2	0	T	22-4	Kaizen	Stirdivant	Lutheran  (Orange County)	Leo	Artherton	Villa Park
+boys	138	134	Champ. Round 2	0	D	10-3	Chase	Swan	Huntington Beach	Logan	Peck	Corona Del Mar
+boys	138	135	Champ. Round 2	0	M	14-4	Logan	Cervantes	Highland  (Bakersfield)	Jaden	Giddens	Paloma Valley
+boys	138	136	Champ. Round 2	0	D	9-6	Marcus	Carasa	Foothill  (Santa Ana)	Julian	Chavez	Santiago  (Corona)
+boys	138	137	Champ. Round 2	0	T	21-4	Davin	Iiams	Victor Valley	Clifton	Paco	Bishop Union
+boys	138	138	Champ. Round 2	0	M	20-8	David	Golz	Trabuco Hills	Cameron	Shinkai	Redondo Union
+boys	138	139	Champ. Round 2	0	F	3-0	Robert	Garcia	Servite	Jonas	Alvarado	La Mirada
+boys	138	140	Champ. Round 2	0	F	3-0	Matthew	Jasso	La Quinta l (La Quinta)	Dylan	Gomez	Laguna Beach
+boys	138	141	Champ. Round 2	0	D	9-8	Grant	Didio	Fountain Valley	Enzo	Dutra	Mater Dei
+boys	138	142	Champ. Round 2	0	F	3-0	Dylan	Brown	Redondo Union	Trajan	Cass	Paloma Valley
+boys	138	143	Champ. Round 2	0	F	7-0	Garrison	Choi	Cerritos	Brandon	Arimura	Irvine
+boys	138	144	Champ. Round 2	0	F	3-9	Dylan	Nguyen	Laguna Hills	Mukhammad	Madzhidov	Aliso Niguel
+boys	138	145	Champ. Round 2	0	F	20-9	Kaden	Dowler	Foothill  (Santa Ana)	Mason	Mora	Yorba Linda
+boys	138	146	Champ. Round 2	0	T	22-2	Raiden	Martinez	Aliso Niguel	Elijah	Rothert	Huntington Beach
+boys	144	147	Champ. Round 2	0	F	8-1	Joseph	Ramirez	El Modena	Ryan	Worley	Servite
+boys	144	148	Champ. Round 2	0	F	2-3	Nathan	Perez	Huntington Beach	Steven	Conway	Royal
+boys	144	149	Champ. Round 2	0	F	7-2	David	Gates	Mayfair	Austin	Lee	Irvine
+boys	144	150	Champ. Round 2	0	D	13-9	Jayden	Ruiz	La Quinta l (La Quinta)	Daniel	Cardenas	La Mirada
+boys	144	151	Champ. Round 2	0	INJ	0-0	Will	Creech	Laguna Hills	Milo	Ikeda	Redondo Union
+boys	144	152	Champ. Round 2	0	D	8-1	Nathan	Salmeron	Paloma Valley	Sam	Cordero	El Modena
+boys	144	153	Champ. Round 2	0	F	11-1	Urijah	Reymond	Victor Valley	Jayden	Salinas	Foothill  (Santa Ana)
+boys	144	154	Champ. Round 2	0	F	6-0	Ezra	Archuleta	Lutheran  (Orange County)	Steven	Villalobas	Santa Monica
+boys	144	155	Champ. Round 2	0	T	19-4	Sebastian	Cardona Perez	Santa Ana	Rex	Kent	Huntington Beach
+boys	144	156	Champ. Round 2	0	T	23-7	Lucas	Angulo	La Mirada	Christopher	Sevilla	Santiago  (Corona)
+boys	144	157	Champ. Round 2	0	T	17-2	Dominic	Bustos	Westminster	Andres	Bracamontes	Servite
+boys	144	158	Champ. Round 2	0	T	20-5	Rufus	Ekberg	Santa Monica	Isaac	Vasquez	Marina
+boys	144	159	Champ. Round 2	0	T	18-3	Yamin	Adi	University (Irvine)	Nathaniel	Perez	Foothill  (Santa Ana)
+boys	144	160	Champ. Round 2	0	M	16-5	Trent	Meraw	Aliso Niguel	Marcos	Florez	Centennial  (Corona)
+boys	144	161	Champ. Round 2	0	F	18-4	Elias	Delis	Paloma Valley	Adam	Stock	King, Martin Luther Jr
+boys	144	162	Champ. Round 2	0	T	17-2	Maddox	Dalebout	Beckman	Armando	Chavez	Highland  (Bakersfield)
+boys	150	163	Champ. Round 2	0	F	13-2	Kavi	Garvey	Fountain Valley	Dylan	DeVries	La Mirada
+boys	150	164	Champ. Round 2	0	D	8-1	Dominic	Hilario	Mayfair	Max	Stiller	Yorba Linda
+boys	150	165	Champ. Round 2	0	F	4-3	Jonathan	Barbosa	Redondo Union	David	Gonzalez	Beckman
+boys	150	166	Champ. Round 2	0	M	16-7	Dylan	Gojich	Paloma Valley	Roque	Galvan	Villa Park
+boys	150	167	Champ. Round 2	0	F	9-1	Brandon	Montes	El Toro	Elijah	Sanchez	Highland  (Bakersfield)
+boys	150	168	Champ. Round 2	0	F	12-1	Luke	Bruno Cook	Aliso Niguel	Evan	Martinez	Royal
+boys	150	169	Champ. Round 2	0	F	7-3	Aaron	Lee	Centennial  (Corona)	Jackson	Delight	Pacifica  (Garden Grove)
+boys	150	170	Champ. Round 2	0	F	7-2	Zakk	Daniel	El Modena	Harley	Ramos	Los Alamitos
+boys	150	171	Champ. Round 2	0	F	14-1	Caden	Camacho	Servite	Bruce	Tepox	El Modena
+boys	150	172	Champ. Round 2	0	F	6-1	Matthew	Torres	La Mirada	Nathan	Martinez	Marina
+boys	150	173	Champ. Round 2	0	D	9-4	Sylar	Welcome	Centennial  (Corona)	Wyatt	Greenwell	Lutheran  (Orange County)
+boys	150	174	Champ. Round 2	0	D	13-6	Jonathan	Cantoni	Santiago  (Corona)	Isaac	Rivas	Mater Dei
+boys	150	175	Champ. Round 2	0	M	17-7	Joshua	Rosas	North Torrance	Isaiah	Maldonado	Marina
+boys	150	176	Champ. Round 2	0	INJ	0-0	William	Dooley	Paloma Valley	Branden	Santos	Cypress
+boys	150	177	Champ. Round 2	0	F	3-0	Jeremiah	Flores	Victor Valley	Will	Ramirez	Laguna Hills
+boys	150	178	Champ. Round 2	0	F	6-1	Cameron	James	Centennial  (Corona)	Edwin	Garrido	Beckman
+boys	157	179	Champ. Round 1	0	T	18-3	Rasik	Garvey	Fountain Valley	Spencer	Clay	Villa Park
+boys	157	180	Champ. Round 1	0	F	0-3	Dylon	Lund	Victor Valley	Austin	Faggionato	Lutheran  (Orange County)
+boys	157	181	Champ. Round 1	0	F	6-0	Caleb	Marroquin	Beckman	Cole	Fremgen	Pacifica  (Garden Grove)
+boys	157	182	Champ. Round 1	0	D	12-9	Noah	B Mendez	Highland  (Bakersfield)	Kai	Birkelbach	Irvine
+boys	157	183	Champ. Round 1	0	D	17-11	Kevyn	Mendez	Santa Ana	Matt	Hayes	Aliso Niguel
+boys	157	184	Champ. Round 1	0	D	7-2	Logan	Byrne	Santiago  (Corona)	Jose	Toc	Centennial  (Corona)
+boys	157	185	Champ. Round 1	0	F	3-0	Daniel	Barrera	Foothill  (Santa Ana)	Matthew	Zabala	Cypress
+boys	157	186	Champ. Round 1	0	T	18-1	Niko	Bassiri	Beckman	Gabriel	Jatico	Paloma Valley
+boys	157	187	Champ. Round 1	0	T	17-1	Chase	McKay	Laguna Hills	Max	Nunez	Corona Del Mar
+boys	157	188	Champ. Round 1	0	F	10-2	Cael	Carrillo	Royal	Leon	Fekadu	Santa Monica
+boys	157	189	Champ. Round 1	0	F	7-2	Ryan	Farrell	Cerritos	Gonzalo	Atilano	Centennial  (Corona)
+boys	157	190	Champ. Round 1	0	F	6-1	Philip	Cabral	La Mirada	Greyson	Crespo	Yorba Linda
+boys	157	191	Champ. Round 1	0	M	11-1	Matthew	Montani	North Torrance	Gabriel	Ruiz	Troy
+boys	157	192	Champ. Round 1	0	F	3-0	William	Smorick	El Toro	Adam	Mariche	El Modena
+boys	157	193	Champ. Round 1	0	F	6-1	Seamus	Chesterton	Redondo Union	Josh	Cox	Trabuco Hills
+boys	157	194	Champ. Round 1	0	F	5-0	Hunter	Artim	Servite	Arslan	Isaiev	Irvine
+boys	165	195	Champ. Round 2	0	F	10-1	Christian	Stoeber	Fountain Valley	Carter	Steen	Centennial  (Corona)
+boys	165	196	Champ. Round 2	0	F	6-1	Sean	Ortiz	Buena Park	Nick	Mohandesi	University (Irvine)
+boys	165	197	Champ. Round 2	0	F	3-6	Pasha	Khorramian	Trabuco Hills	Roy	Bronola	Aliso Niguel
+boys	165	198	Champ. Round 2	0	F	12-4	Jimmie	Lutes	Foothill  (Santa Ana)	Stephen	Kook	Cypress
+boys	165	199	Champ. Round 2	0	F	7-0	Bryan	Garcia	Yorba Linda	Ian	Hogan	Redondo Union
+boys	165	200	Champ. Round 2	0	F	3-0	Jacob	Higuera	Victor Valley	Elias	Agustin	Santa Ana
+boys	165	201	Champ. Round 2	0	D	13-10	Cash	Wiemero	Royal	Joseph	Peralta	Laguna Hills
+boys	165	202	Champ. Round 2	0	F	7-0	Alexsander	Mendoza	Corona Del Mar	Raymond	Arteaga	Mayfair
+boys	165	203	Champ. Round 2	0	M	13-4	Javan	Bishara	Royal	Daniel	Navarro	Servite
+boys	165	204	Champ. Round 2	0	F	3-1	Benen	Camp	Lutheran  (Orange County)	Adrian	Cabrera	Paloma Valley
+boys	165	205	Champ. Round 2	0	F	3-0	Jeffrey	Kim	Troy	Kahn	Braunson	Fountain Valley
+boys	165	206	Champ. Round 2	0	F	7-1	Toby	Lucas	Huntington Beach	Joel	Ortiz	Santiago  (Corona)
+boys	165	207	Champ. Round 2	0	M	13-5	Gabriel	De Haro	Centennial  (Corona)	Benjamin	Smith	Highland  (Bakersfield)
+boys	165	208	Champ. Round 2	0	M	14-6	Bui	Quang	Beckman	Anthony	Moreno	Yorba Linda
+boys	165	209	Champ. Round 2	0	F	3-0	Joshua	Ruiz	King, Martin Luther Jr	Tyler	Glick	Laguna Beach
+boys	165	210	Champ. Round 2	0	F	9-2	Lincoln	Casas	El Modena	Matthew	Orozco	North Torrance
+boys	175	211	Champ. Round 1	0	T	16-1	Chase	Long	Pacifica  (Garden Grove)	Joshua	Lee	University (Irvine)
+boys	175	212	Champ. Round 1	0	D	14-9	Evert	Miller	Fountain Valley	Kosijo	Mariscal	Redondo Union
+boys	175	213	Champ. Round 1	0	T	18-2	Henry	Ching	North Torrance	Aiden	Mairena	El Modena
+boys	175	214	Champ. Round 1	0	D	2-0	Aidan	Lindsey	Centennial  (Corona)	Bram	Goodman	Royal
+boys	175	215	Champ. Round 1	0	F	3-0	Joshua	Villafana	Fountain Valley	Karev	Rufus Bautista	Santa Monica
+boys	175	216	Champ. Round 1	0	F	3-0	David	Medina	Trabuco Hills	Brodi	Holt	Laguna Beach
+boys	175	217	Champ. Round 1	0	D	16-11	Tyler	Wise	Centennial  (Corona)	Fisher	Liam	Troy
+boys	175	218	Champ. Round 1	0	F	11-6	Roberto	Galindo	Laguna Hills	Nate	Rodriguez	Porterville
+boys	190	219	Champ. Round 1	0	F	6-1	Leo	Mendez	Servite	Jerin	Gray	Royal
+boys	190	220	Champ. Round 1	0	F	6-1	Christian	Tan	Trabuco Hills	London	Castillo	Santiago  (Corona)
+boys	190	221	Champ. Round 1	0	D	11-10	Kaileb	Smith	Victor Valley	Nicholas	Macias	Pacifica  (Garden Grove)
+boys	190	222	Champ. Round 1	0	F	6-5	Jackson	Fesili	Marina	Jonah	Carrillo	King, Martin Luther Jr
+boys	190	223	Champ. Round 1	0	D	6-5	Aiden	Stoughton	Yorba Linda	Roy	Bouakar	Troy
+boys	190	224	Champ. Round 1	0	F	3-0	Wyatt	Vincent	Los Alamitos	Ryan	Higle	Villa Park
+boys	190	225	Champ. Round 1	0	F	5-5	Louis	Prieto	Servite	Enoc	Gutierrez	Paloma Valley
+boys	190	226	Champ. Round 1	0	F	6-1	Allan	Johnson	Yorba Linda	Brandon	Van	Marina
+boys	190	227	Champ. Round 1	0	D	9-2	Jack	Grant	Aliso Niguel	Fernandez	Aaron	Santa Ana
+boys	215	228	Champ. Round 1	0	F	0-0	Daniel	Sanchez	Pacifica  (Garden Grove)	Eric	Ortega	Marina
+boys	215	229	Champ. Round 1	0	D	14-10	Emiliano	Zarur	Laguna Hills	Maximiliano	Gutierrez	La Quinta l (La Quinta)
+boys	215	230	Champ. Round 1	0	F	6-1	Mikhail	Kmin	Aliso Niguel	Tallen	Rodriguez	Redondo Union
+boys	215	231	Champ. Round 1	0	F	9-1	Sebastian	Hamblet	Villa Park	Clark	Carmen	Trabuco Hills
+boys	215	232	Champ. Round 1	0	D	6-1	Evan	Carlos	Servite	Mauricio	Lozano	El Toro
+boys	215	233	Champ. Round 1	0	F	6-1	Nethaniel	Baranda	Troy	Arahj	Stoddart-Cordova	Fountain Valley
+boys	215	234	Champ. Round 1	0	F	3-0	Colt	Palacios	Mayfair	Rocco	Ramshaw	Yorba Linda
+boys	215	235	Champ. Round 1	0	M	11-1	Danny	Venegas- Rodriguez	Victor Valley	Isaiah	Couto	King, Martin Luther Jr
+boys	215	236	Champ. Round 1	0	D	1-0	Chris	Yanez	Corona Del Mar	Michael	Molinar	Centennial  (Corona)
+boys	215	237	Champ. Round 1	0	F	6-1	Jeremiah	Aboytes	Fountain Valley	Colin	Chase	University (Irvine)
+boys	215	238	Champ. Round 1	0	F	3-0	Justin	Wang	Yorba Linda	Santiago	Bahena	Laguna Hills
+boys	215	239	Champ. Round 1	0	F	3-0	Gabe	Huerta	El Modena	Andrew	Moreno	Paloma Valley
+boys	215	240	Champ. Round 1	0	D	8-4	Enrique	Chavez	Cypress	Alex	Rodriguez	Royal
+boys	215	241	Champ. Round 1	0	F	4-5	Jhovany	Polvo	Huntington Beach	Gomez	Jorge	Santa Ana
+boys	285	242	Champ. Round 1	0	D	8-1	Daniel	Reed	Redondo Union	Jacob	Watkin	Santiago  (Corona)
+boys	285	243	Champ. Round 1	0	F	3-0	JoseAngel	Fernandez	La Quinta l (La Quinta)	Aaron	Alvarado	Servite
+boys	285	244	Champ. Round 1	0	F	3-0	Jacob	Troncoso	Mayfair	Lucas	Ingrao	Marina
+boys	285	245	Champ. Round 1	0	F	3-0	Arian	Hamedany	Aliso Niguel	Maxx	Martin	Huntington Beach
+boys	285	246	Champ. Round 1	0	F	9-1	Maximilano	Bustamante	Paloma Valley	Jesus	Hernandez	Centennial  (Corona)
+boys	285	247	Champ. Round 1	0	F	3-0	Zackary	Thomas	Royal	Matthew	Velasco	El Modena
+boys	285	248	Champ. Round 1	0	F	3-0	Ishaan	Poojary	Beckman	Ari	Barnes	Troy
+boys	285	249	Champ. Round 1	0	F	0-0	Aiden	VillaSenor-Rosario	Trabuco Hills	Oliver	Abdalmalak	Marina
+boys	285	250	Champ. Round 1	0	D	3-0	Nicolas	Fegan	El Toro	Khriz	Rios	Santa Ana
+boys	120	251	Cons. Round 2	1	T	16-0	Adam	Mora	Servite	Cash	Torres	Foothill  (Santa Ana)
+boys	126	252	Cons. Round 2	1	M	12-4	Julian	Rincon	Westminster	Abdullah	Ahmed	Laguna Hills
+boys	126	253	Cons. Round 2	1	FF	0-0	Holden	Muscat	Yorba Linda	Matt	Han	Aliso Niguel
+boys	126	254	Cons. Round 2	1	MF	0-0	Ian	Kim	Cypress	Michael	Valle	Bishop Union
+boys	126	255	Cons. Round 2	1	M	13-1	Ryder	Tran	Foothill  (Santa Ana)	Anthony	Cos	Redondo Union
+boys	126	256	Cons. Round 2	1	F	6-1	Royce	Panopio	Cerritos	Finn	Drury	Marina
+boys	126	257	Cons. Round 2	1	F	5-0	Miguel	Calderon	El Toro	Arness	Garcia	Troy
+boys	126	258	Cons. Round 2	1	F	5-0	Jacob	Scheaffer	Servite	Julian	Guzman	Santa Ana
+boys	126	259	Cons. Round 2	1	D	15-8	Bowie	Brucher	Villa Park	Evan	Villagran	Centennial  (Corona)
+boys	126	260	Cons. Round 2	1	M	10-0	Gavin	Nelms	Porterville	Aiden	Rowland	Fountain Valley
+boys	126	261	Cons. Round 2	1	F	6-0	Masen	Willert	Santa Monica	Paul	Aldrete	Cypress
+boys	126	262	Cons. Round 2	1	F	9-2	Madan	Stoner	Royal	Nikolai	Brunson	University (Irvine)
+boys	126	263	Cons. Round 2	1	D	8-7	Luigi	Rosales	King, Martin Luther Jr	Mario	Ramirez	Royal
+boys	126	264	Cons. Round 2	1	F	3-0	Jaelen	Dixon	Paloma Valley	Aaron	Mendoza	Victor Valley
+boys	126	265	Cons. Round 2	1	F	8-12	Ernesto	Sanchez	Centennial  (Corona)	Fidel	De La Torre	Santa Monica
+boys	126	266	Cons. Round 2	1	F	7-6	Damian	Palad	La Mirada	Linkin	Black	Huntington Beach
+boys	132	267	Cons. Round 2	1	D	3-2	Jose	Suazo Jr.	El Modena	Ethan	Villagran	Centennial  (Corona)
+boys	132	268	Cons. Round 2	1	T	16-1	Ezra	Camacho	Servite	Logan	Romero	Royal
+boys	132	269	Cons. Round 2	1	INJ	0-0	Adrian	Meza	Santiago  (Corona)	Jesus	Ramirez	Foothill  (Santa Ana)
+boys	132	270	Cons. Round 2	1	F	6-1	Briton	Brown	Aliso Niguel	Jayden	Rodriguez	Shadow Hills
+boys	132	271	Cons. Round 2	1	T	20-3	Matthew	Tran	Villa Park	Sean	Arimura	Irvine
+boys	132	272	Cons. Round 2	1	M	9-0	Aaron	Alcarioto	Irvine	Angel	Garcia	Laguna Hills
+boys	132	273	Cons. Round 2	1	D	8-5	Kacey	Niusuamalie	Redondo Union	Mason	Weber	Los Alamitos
+boys	132	274	Cons. Round 2	1	T	16-1	Ivan	Rosas	Mayfair	Matt	Murphy	Troy
+boys	132	275	Cons. Round 2	1	T	17-1	Kendrick	Vo Bao	Westminster	Riley	Schulz	El Modena
+boys	132	276	Cons. Round 2	1	F	10-0	Liam	Vohnout	Corona Del Mar	Benjamin	Cabrera	Cerritos
+boys	132	277	Cons. Round 2	1	T	21-3	Josias	McLean	Los Alamitos	Liam	Roman	King, Martin Luther Jr
+boys	132	278	Cons. Round 2	1	F	13-0	Luis	Garcia	Victor Valley	Daniel	Uriostegui	Pacifica  (Garden Grove)
+boys	138	279	Cons. Round 2	1	F	16-2	Elijah	Rothert	Huntington Beach	Leonardo	Khatib	Los Alamitos
+boys	138	280	Cons. Round 2	1	T	17-0	Jonas	Alvarado	La Mirada	Andrew	Stevens	Marina
+boys	138	281	Cons. Round 2	1	F	7-8	Cameron	Shinkai	Redondo Union	Roberto	Urbina	Centennial  (Corona)
+boys	138	282	Cons. Round 2	1	F	5-0	Josue	Juarez	Westminster	Kuzey	Kiziltan	Troy
+boys	144	283	Cons. Round 2	1	F	7-0	Armando	Chavez	Highland  (Bakersfield)	Jack	Groves	Laguna Beach
+boys	144	284	Cons. Round 2	1	M	16-4	Marcos	Florez	Centennial  (Corona)	Xavian	San Nicolas	Paloma Valley
+boys	144	285	Cons. Round 2	1	F	6-1	Nathaniel	Perez	Foothill  (Santa Ana)	Luzio	Zuniga	Cypress
+boys	144	286	Cons. Round 2	1	F	11-1	Isaac	Vasquez	Marina	Daniel	Wanis	Marina
+boys	144	287	Cons. Round 2	1	T	16-1	Ethan	Jirsa	Beckman	Andres	Bracamontes	Servite
+boys	144	288	Cons. Round 2	1	D	4-1	Christopher	Sevilla	Santiago  (Corona)	Kayden	Mezquita	Corona Del Mar
+boys	144	289	Cons. Round 2	1	F	3-0	Steven	Villalobas	Santa Monica	Omar	Landeros	Pacifica  (Garden Grove)
+boys	144	290	Cons. Round 2	1	F	5-0	Sam	Cordero	El Modena	Logan	Anderson	Laguna Beach
+boys	144	291	Cons. Round 2	1	INJ	0-0	Jesus	Moreno	Shadow Hills	Milo	Ikeda	Redondo Union
+boys	144	292	Cons. Round 2	1	M	15-2	Daniel	Cardenas	La Mirada	Brandon	Rivera	Villa Park
+boys	144	293	Cons. Round 2	1	T	17-0	Austin	Lee	Irvine	Yoseph	Kang	Troy
+boys	144	294	Cons. Round 2	1	F	4-3	Ryan	Worley	Servite	Drake	Hatcher	Trabuco Hills
+boys	150	295	Cons. Round 2	1	F	16-4	Edwin	Garrido	Beckman	Vincent	Torres	Marina
+boys	150	296	Cons. Round 2	1	INJ	0-0	Samuel	Munoz	Cerritos	Branden	Santos	Cypress
+boys	150	297	Cons. Round 2	1	D	6-5	Isaiah	Maldonado	Marina	Jacob	Ravelo	North Torrance
+boys	150	298	Cons. Round 2	1	F	12-4	Isaac	Rivas	Mater Dei	Kai	Schoeller	Marina
+boys	150	299	Cons. Round 2	1	INJ	0-0	Bruce	Tepox	El Modena	Nguyen	Ta	Marina
+boys	150	300	Cons. Round 2	1	INJ	0-0	Kamran	Rahimi	University (Irvine)	Harley	Ramos	Los Alamitos
+boys	150	301	Cons. Round 2	1	T	17-2	Elijah	Sanchez	Highland  (Bakersfield)	Logan	Gilbert	Troy
+boys	150	302	Cons. Round 2	1	T	15-0	Roque	Galvan	Villa Park	Ashton	Ma	Irvine
+boys	150	303	Cons. Round 2	1	D	7-1	Dylan	DeVries	La Mirada	Gianni	Gulati	Trabuco Hills
+boys	165	304	Cons. Round 2	1	F	4-7	Matthew	Orozco	North Torrance	Emmanuel	Cobian	Servite
+boys	165	305	Cons. Round 2	1	D	9-2	Joel	Ortiz	Santiago  (Corona)	Jacob	Zadeh	Marina
+boys	165	306	Cons. Round 2	1	F	9-1	Daniel	Navarro	Servite	Joel	Alarcon	Bishop Union
+boys	165	307	Cons. Round 2	1	F	9-2	Raymond	Arteaga	Mayfair	Jonathan	Cao	University (Irvine)
+boys	165	308	Cons. Round 2	1	T	15-0	Carter	Steen	Centennial  (Corona)	Dana	Riddle	Pacifica  (Garden Grove)
+boys	106	309	Champ. Round 2	0	T	20-3	Daniel	Acuna	Servite	Aaron	Chun	University (Irvine)
+boys	106	310	Champ. Round 2	0	D	11-10	Alexandro	Cruz-Quintero	Shadow Hills	Emmanuel	Ruiz	Centennial  (Corona)
+boys	106	311	Champ. Round 2	0	D	8-5	Jacob	Isordia	Los Alamitos	John	Plascencia	Santa Ana
+boys	106	312	Champ. Round 2	0	F	7-0	Evan	Delgado	Beckman	Nathan	Hunt	La Mirada
+boys	106	313	Champ. Round 2	0	D	13-10	Jorge	Moreno	Paloma Valley	Dempsey	Mitthof	Laguna Hills
+boys	106	314	Champ. Round 2	0	M	15-7	Fernando	Hernandez	Victor Valley	Isaih	Garcia	Cerritos
+boys	106	315	Champ. Round 2	0	D	14-8	Jaxon	Alvarez	Yorba Linda	Ezai	Torres	Foothill  (Santa Ana)
+boys	106	316	Champ. Round 2	0	F	3-0	David	Cheltsov	Fountain Valley	Timothy	Burrola	King, Martin Luther Jr
+boys	113	317	Champ. Round 2	0	T	15-0	Jaden	Yacuta	Porterville	Santino	Uriostegui	Villa Park
+boys	113	318	Champ. Round 2	0	D	11-5	Jesse	Velasco	Fountain Valley	Joshua	Alvarado	Irvine
+boys	113	319	Champ. Round 2	0	M	12-2	Justin	Asbury	Trabuco Hills	Adan	Diaz	Beckman
+boys	113	320	Champ. Round 2	0	F	14-4	Joseph	Cortez	Victor Valley	Kyle	Iwohara	Aliso Niguel
+boys	113	321	Champ. Round 2	0	D	11-9	Ryan	Corona	Highland  (Bakersfield)	Alexander	Butler	Villa Park
+boys	113	322	Champ. Round 2	0	M	12-1	Roman	Hanes	La Quinta l (La Quinta)	Ryder	Basham	Redondo Union
+boys	113	323	Champ. Round 2	0	INJ	0-0	Elias	Kashou	Yorba Linda	Gabriel	Rodriguez	Huntington Beach
+boys	113	324	Champ. Round 2	0	F	8-0	Grant	Everett	Santiago  (Corona)	Dylan	Duszynski	Lutheran  (Orange County)
+boys	113	325	Cons. Round 1	1	M	11-1	Brayden	Sanchez	Highland  (Bakersfield)	Dylan	Beltran	Royal
+boys	113	326	Cons. Round 1	1	F	9-0	Nathan	Mix	Mater Dei	Michael	Lou	University (Irvine)
+boys	113	327	Cons. Round 1	1	F	9-1	Abel	Gutierrez	Troy	Leo	Niederberger	Laguna Beach
+boys	113	328	Cons. Round 1	1	M	16-2	Cortez	Holguin	Centennial  (Corona)	Jacob	Gonzalez	Laguna Hills
+boys	113	329	Cons. Round 1	1	F	5-5	Gustavo	Felix	Shadow Hills	Kareem	Habashneh	Centennial  (Corona)
+boys	113	330	Cons. Round 1	1	F	9-1	Brian	Luna	La Mirada	Christopher	Marquez	King, Martin Luther Jr
+boys	113	331	Cons. Round 1	1	T	20-4	Omar	Trujillo	Trabuco Hills	Isaiah	Dixon	Paloma Valley
+boys	113	332	Cons. Round 1	1	D	4-1	Alex	Armijo	El Modena	Isaac	Bandera	Centennial  (Corona)
+boys	120	333	Champ. Round 3	0	M	15-1	Andrew	Reyes Jr.	Pacifica  (Garden Grove)	Lazare	Imedashvili	Santa Monica
+boys	120	334	Champ. Round 3	0	M	15-7	Andres	Hall	Corona Del Mar	Brayden	Barr	Paloma Valley
+boys	120	335	Champ. Round 3	0	F	12-1	Diego	Arias	La Mirada	Royce	Sanchez	Santa Ana
+boys	120	336	Champ. Round 3	0	T	16-0	Caz	Baca	Servite	Jace	Castillo	Yorba Linda
+boys	120	337	Champ. Round 3	0	D	9-3	Roman	Talavera	Villa Park	Brent	Golz	Trabuco Hills
+boys	120	338	Champ. Round 3	0	M	11-1	Joel	Frias	North Torrance	Severiano	Julian Gomez	Victor Valley
+boys	120	339	Champ. Round 3	0	D	7-2	William	Robbins	Fountain Valley	Bradley	Pulvers	Redondo Union
+boys	120	340	Champ. Round 3	0	T	17-2	Francisco	Alvarado	Highland  (Bakersfield)	Dylan	Tang	Westminster
+boys	120	341	Cons. Round 3	1	F	10-0	Adam	Mora	Servite	Noah	Avila	Shadow Hills
+boys	120	342	Cons. Round 3	1	F	6-1	Liam	Jackson	Aliso Niguel	Matthew	Flores-Morales	Marina
+boys	120	343	Cons. Round 3	1	T	17-0	Dylan	Duran	Marina	Almadani	Yusuf	Troy
+boys	120	344	Cons. Round 3	1	F	15-8	Romeo	Umana	Mayfair	Jay	Mena	Bishop Union
+boys	120	345	Cons. Round 3	1	M	9-1	Brayden	Lozano	Cypress	Giovanni	Hernandez	El Modena
+boys	120	346	Cons. Round 3	1	F	6-0	Nixsen	Dak	King, Martin Luther Jr	Nathan	Abdullatif	Marina
+boys	120	347	Cons. Round 3	1	T	20-3	Sebastian	Ochoa	La Quinta l (La Quinta)	Alcancia	Aiden	Troy
+boys	120	348	Cons. Round 3	1	D	10-5	Brandon	Arcos	Santiago  (Corona)	Trevor	Vaughan	Marina
+boys	126	349	Champ. Round 3	0	T	15-0	Hawk	Alvarez	Mayfair	Frans	Hanson	Corona Del Mar
+boys	126	350	Champ. Round 3	0	M	11-3	Aaron	Gonzalez	Mater Dei	Kingston	Tran	Trabuco Hills
+boys	126	351	Champ. Round 3	0	M	17-9	Gael	Cueto	Westminster	Riley	Meza	Fountain Valley
+boys	126	352	Champ. Round 3	0	INJ	11-3	Alek	Ramirez	Laguna Beach	Bronson	Mendez	La Mirada
+boys	126	353	Champ. Round 3	0	F	6-0	Zackery	Dickison	Pacifica  (Garden Grove)	Jaiden	Purewal	Irvine
+boys	126	354	Champ. Round 3	0	M	11-3	Isaiah	Ramirez	North Torrance	Jonah	Lucas	La Quinta l (La Quinta)
+boys	126	355	Champ. Round 3	0	T	20-2	Dallas	Rojas	Villa Park	Gael	Valdez	Servite
+boys	126	356	Champ. Round 3	0	T	20-3	Jordan	Duszynski	Lutheran  (Orange County)	Bryan	Avila	Laguna Hills
+boys	126	357	Cons. Round 3	1	T	15-0	Julian	Rincon	Westminster	Alexander	Tao	Santiago  (Corona)
+boys	126	358	Cons. Round 3	1	F	0-0	Holden	Muscat	Yorba Linda	Ian	Kim	Cypress
+boys	126	359	Cons. Round 3	1	F	11-0	Ryder	Tran	Foothill  (Santa Ana)	Royce	Panopio	Cerritos
+boys	126	360	Cons. Round 3	1	D	4-2	Jacob	Scheaffer	Servite	Miguel	Calderon	El Toro
+boys	126	361	Cons. Round 3	1	D	9-7	Bowie	Brucher	Villa Park	Gavin	Nelms	Porterville
+boys	126	362	Cons. Round 3	1	F	3-0	Madan	Stoner	Royal	Masen	Willert	Santa Monica
+boys	126	363	Cons. Round 3	1	T	16-1	Jaelen	Dixon	Paloma Valley	Luigi	Rosales	King, Martin Luther Jr
+boys	126	364	Cons. Round 3	1	M	12-3	Ernesto	Sanchez	Centennial  (Corona)	Damian	Palad	La Mirada
+boys	132	365	Champ. Round 3	0	F	12-3	Massimo	Ortiz	Servite	Joe	Phillips	Centennial  (Corona)
+boys	132	366	Champ. Round 3	0	F	7-3	Jonah	Juergens	Fountain Valley	Ashton	Richards	Paloma Valley
+boys	132	367	Champ. Round 3	0	D	15-11	Ivan	Gopar	Santa Monica	Atlas	Windrath	Fountain Valley
+boys	132	368	Champ. Round 3	0	T	16-1	Joseph	Gonzales	Huntington Beach	Cualli	Santizo	Villa Park
+boys	132	369	Champ. Round 3	0	T	18-0	Steven	Velasco	Victor Valley	Royal	Morrison	Cypress
+boys	132	370	Champ. Round 3	0	F	10-0	Robert	Alcaraz	Paloma Valley	Joshua	Velasco	North Torrance
+boys	132	371	Champ. Round 3	0	F	2-6	Edwin	Cevrero	La Quinta l (La Quinta)	Tyson	Trinh	Westminster
+boys	132	372	Champ. Round 3	0	F	3-0	Jose	Casas	Highland  (Bakersfield)	Dallas	Reynoso	Buena Park
+boys	132	373	Cons. Round 3	1	M	11-0	Jose	Suazo Jr.	El Modena	Elbert	Montoya	Bishop Union
+boys	132	374	Cons. Round 3	1	M	13-1	Ezra	Camacho	Servite	Adrian	Meza	Santiago  (Corona)
+boys	132	375	Cons. Round 3	1	T	20-3	Briton	Brown	Aliso Niguel	Matthew	Tran	Villa Park
+boys	132	376	Cons. Round 3	1	D	10-3	James	Burtonduron	Santa Monica	Aaron	Alcarioto	Irvine
+boys	132	377	Cons. Round 3	1	D	9-3	Kacey	Niusuamalie	Redondo Union	Cash	Ortiz	Trabuco Hills
+boys	132	378	Cons. Round 3	1	T	18-0	Kendrick	Vo Bao	Westminster	Ivan	Rosas	Mayfair
+boys	132	379	Cons. Round 3	1	T	16-1	Josias	McLean	Los Alamitos	Liam	Vohnout	Corona Del Mar
+boys	132	380	Cons. Round 3	1	D	7-2	Micah	Nguyen	Irvine	Luis	Garcia	Victor Valley
+boys	138	381	Champ. Round 3	0	T	17-2	Vinnie	Gutierrez	Fountain Valley	Noah	Maneja	Royal
+boys	138	382	Champ. Round 3	0	D	4-3	Chase	Swan	Huntington Beach	Kaizen	Stirdivant	Lutheran  (Orange County)
+boys	138	383	Champ. Round 3	0	D	17-13	Marcus	Carasa	Foothill  (Santa Ana)	Logan	Cervantes	Highland  (Bakersfield)
+boys	138	384	Champ. Round 3	0	F	4-10	David	Golz	Trabuco Hills	Davin	Iiams	Victor Valley
+boys	138	385	Champ. Round 3	0	F	9-2	Robert	Garcia	Servite	Matthew	Jasso	La Quinta l (La Quinta)
+boys	138	386	Champ. Round 3	0	F	3-0	Dylan	Brown	Redondo Union	Grant	Didio	Fountain Valley
+boys	138	387	Champ. Round 3	0	F	3-0	Garrison	Choi	Cerritos	Dylan	Nguyen	Laguna Hills
+boys	138	388	Champ. Round 3	0	F	10-0	Raiden	Martinez	Aliso Niguel	Kaden	Dowler	Foothill  (Santa Ana)
+boys	138	389	Cons. Round 3	1	M	10-2	Elijah	Rothert	Huntington Beach	Mason	Mora	Yorba Linda
+boys	138	390	Cons. Round 3	1	F	6-1	Mukhammad	Madzhidov	Aliso Niguel	Brandon	Arimura	Irvine
+boys	138	391	Cons. Round 3	1	F	6-0	Trajan	Cass	Paloma Valley	Enzo	Dutra	Mater Dei
+boys	138	392	Cons. Round 3	1	F	7-3	Jonas	Alvarado	La Mirada	Dylan	Gomez	Laguna Beach
+boys	138	393	Cons. Round 3	1	F	6-0	Cameron	Shinkai	Redondo Union	Clifton	Paco	Bishop Union
+boys	138	394	Cons. Round 3	1	F	3-7	Julian	Chavez	Santiago  (Corona)	Jaden	Giddens	Paloma Valley
+boys	138	395	Cons. Round 3	1	T	17-0	Logan	Peck	Corona Del Mar	Leo	Artherton	Villa Park
+boys	138	396	Cons. Round 3	1	M	11-3	Josue	Juarez	Westminster	Landon	Rodriguez	Cypress
+boys	144	397	Champ. Round 3	0	M	11-0	Joseph	Ramirez	El Modena	Nathan	Perez	Huntington Beach
+boys	144	398	Champ. Round 3	0	D	10-9	David	Gates	Mayfair	Jayden	Ruiz	La Quinta l (La Quinta)
+boys	144	399	Champ. Round 3	0	F	7-0	Will	Creech	Laguna Hills	Nathan	Salmeron	Paloma Valley
+boys	144	400	Champ. Round 3	0	M	14-6	Ezra	Archuleta	Lutheran  (Orange County)	Urijah	Reymond	Victor Valley
+boys	144	401	Champ. Round 3	0	F	20-5	Sebastian	Cardona Perez	Santa Ana	Lucas	Angulo	La Mirada
+boys	144	402	Champ. Round 3	0	F	3-0	Rufus	Ekberg	Santa Monica	Dominic	Bustos	Westminster
+boys	144	403	Champ. Round 3	0	F	6-3	Trent	Meraw	Aliso Niguel	Yamin	Adi	University (Irvine)
+boys	144	404	Champ. Round 3	0	F	10-1	Maddox	Dalebout	Beckman	Elias	Delis	Paloma Valley
+boys	144	405	Cons. Round 3	1	T	17-1	Armando	Chavez	Highland  (Bakersfield)	Adam	Stock	King, Martin Luther Jr
+boys	144	406	Cons. Round 3	1	F	12-4	Marcos	Florez	Centennial  (Corona)	Nathaniel	Perez	Foothill  (Santa Ana)
+boys	144	407	Cons. Round 3	1	D	16-11	Isaac	Vasquez	Marina	Ethan	Jirsa	Beckman
+boys	144	408	Cons. Round 3	1	F	11-1	Rex	Kent	Huntington Beach	Christopher	Sevilla	Santiago  (Corona)
+boys	144	409	Cons. Round 3	1	F	3-0	Jayden	Salinas	Foothill  (Santa Ana)	Steven	Villalobas	Santa Monica
+boys	144	410	Cons. Round 3	1	F	14-0	Sam	Cordero	El Modena	Jesus	Moreno	Shadow Hills
+boys	144	411	Cons. Round 3	1	M	16-8	Daniel	Cardenas	La Mirada	Austin	Lee	Irvine
+boys	144	412	Cons. Round 3	1	D	8-1	Ryan	Worley	Servite	Steven	Conway	Royal
+boys	150	413	Champ. Round 3	0	F	9-2	Kavi	Garvey	Fountain Valley	Dominic	Hilario	Mayfair
+boys	150	414	Champ. Round 3	0	F	5-10	Jonathan	Barbosa	Redondo Union	Dylan	Gojich	Paloma Valley
+boys	150	415	Champ. Round 3	0	T	18-2	Brandon	Montes	El Toro	Luke	Bruno Cook	Aliso Niguel
+boys	150	416	Champ. Round 3	0	F	14-1	Zakk	Daniel	El Modena	Aaron	Lee	Centennial  (Corona)
+boys	150	417	Champ. Round 3	0	F	15-3	Caden	Camacho	Servite	Matthew	Torres	La Mirada
+boys	150	418	Champ. Round 3	0	M	10-2	Jonathan	Cantoni	Santiago  (Corona)	Sylar	Welcome	Centennial  (Corona)
+boys	150	419	Champ. Round 3	0	M	11-3	Joshua	Rosas	North Torrance	William	Dooley	Paloma Valley
+boys	150	420	Champ. Round 3	0	D	8-5	Cameron	James	Centennial  (Corona)	Jeremiah	Flores	Victor Valley
+boys	150	421	Cons. Round 3	1	M	11-1	Edwin	Garrido	Beckman	Will	Ramirez	Laguna Hills
+boys	150	422	Cons. Round 3	1	F	3-0	Isaiah	Maldonado	Marina	Samuel	Munoz	Cerritos
+boys	150	423	Cons. Round 3	1	F	8-3	Isaac	Rivas	Mater Dei	Wyatt	Greenwell	Lutheran  (Orange County)
+boys	150	424	Cons. Round 3	1	F	3-4	Bruce	Tepox	El Modena	Nathan	Martinez	Marina
+boys	150	425	Cons. Round 3	1	F	6-0	Jackson	Delight	Pacifica  (Garden Grove)	Kamran	Rahimi	University (Irvine)
+boys	150	426	Cons. Round 3	1	D	4-0	Elijah	Sanchez	Highland  (Bakersfield)	Evan	Martinez	Royal
+boys	150	427	Cons. Round 3	1	F	6-0	Roque	Galvan	Villa Park	David	Gonzalez	Beckman
+boys	150	428	Cons. Round 3	1	D	7-5	Dylan	DeVries	La Mirada	Max	Stiller	Yorba Linda
+boys	157	429	Champ. Round 2	0	T	19-3	Rasik	Garvey	Fountain Valley	Dylon	Lund	Victor Valley
+boys	157	430	Champ. Round 2	0	F	3-0	Caleb	Marroquin	Beckman	Noah	B Mendez	Highland  (Bakersfield)
+boys	157	431	Champ. Round 2	0	T	19-3	Kevyn	Mendez	Santa Ana	Logan	Byrne	Santiago  (Corona)
+boys	157	432	Champ. Round 2	0	F	12-3	Niko	Bassiri	Beckman	Daniel	Barrera	Foothill  (Santa Ana)
+boys	157	433	Champ. Round 2	0	M	9-1	Chase	McKay	Laguna Hills	Cael	Carrillo	Royal
+boys	157	434	Champ. Round 2	0	T	16-1	Philip	Cabral	La Mirada	Ryan	Farrell	Cerritos
+boys	157	435	Champ. Round 2	0	F	6-2	William	Smorick	El Toro	Matthew	Montani	North Torrance
+boys	157	436	Champ. Round 2	0	F	17-5	Hunter	Artim	Servite	Seamus	Chesterton	Redondo Union
+boys	157	437	Cons. Round 1	1	D	7-3	Spencer	Clay	Villa Park	Austin	Faggionato	Lutheran  (Orange County)
+boys	157	438	Cons. Round 1	1	D	10-5	Kai	Birkelbach	Irvine	Cole	Fremgen	Pacifica  (Garden Grove)
+boys	157	439	Cons. Round 1	1	F	13-0	Matt	Hayes	Aliso Niguel	Jose	Toc	Centennial  (Corona)
+boys	157	440	Cons. Round 1	1	F	12-0	Gabriel	Jatico	Paloma Valley	Matthew	Zabala	Cypress
+boys	157	441	Cons. Round 1	1	D	6-2	Max	Nunez	Corona Del Mar	Leon	Fekadu	Santa Monica
+boys	157	442	Cons. Round 1	1	F	5-3	Gonzalo	Atilano	Centennial  (Corona)	Greyson	Crespo	Yorba Linda
+boys	157	443	Cons. Round 1	1	F	9-5	Adam	Mariche	El Modena	Gabriel	Ruiz	Troy
+boys	157	444	Cons. Round 1	1	T	16-0	Arslan	Isaiev	Irvine	Josh	Cox	Trabuco Hills
+boys	165	445	Champ. Round 3	0	F	5-0	Christian	Stoeber	Fountain Valley	Sean	Ortiz	Buena Park
+boys	165	446	Champ. Round 3	0	M	21-13	Jimmie	Lutes	Foothill  (Santa Ana)	Pasha	Khorramian	Trabuco Hills
+boys	165	447	Champ. Round 3	0	F	9-5	Bryan	Garcia	Yorba Linda	Jacob	Higuera	Victor Valley
+boys	165	448	Champ. Round 3	0	F	3-0	Alexsander	Mendoza	Corona Del Mar	Cash	Wiemero	Royal
+boys	165	449	Champ. Round 3	0	F	3-0	Javan	Bishara	Royal	Benen	Camp	Lutheran  (Orange County)
+boys	165	450	Champ. Round 3	0	F	3-0	Toby	Lucas	Huntington Beach	Jeffrey	Kim	Troy
+boys	165	451	Champ. Round 3	0	F	20-9	Gabriel	De Haro	Centennial  (Corona)	Bui	Quang	Beckman
+boys	165	452	Champ. Round 3	0	T	15-0	Lincoln	Casas	El Modena	Joshua	Ruiz	King, Martin Luther Jr
+boys	165	453	Cons. Round 3	1	F	15-1	Matthew	Orozco	North Torrance	Tyler	Glick	Laguna Beach
+boys	165	454	Cons. Round 3	1	F	3-0	Benjamin	Smith	Highland  (Bakersfield)	Anthony	Moreno	Yorba Linda
+boys	165	455	Cons. Round 3	1	D	9-5	Kahn	Braunson	Fountain Valley	Joel	Ortiz	Santiago  (Corona)
+boys	165	456	Cons. Round 3	1	T	19-3	Daniel	Navarro	Servite	Adrian	Cabrera	Paloma Valley
+boys	165	457	Cons. Round 3	1	F	0-3	Joseph	Peralta	Laguna Hills	Raymond	Arteaga	Mayfair
+boys	165	458	Cons. Round 3	1	INJ	0-0	Elias	Agustin	Santa Ana	Ian	Hogan	Redondo Union
+boys	165	459	Cons. Round 3	1	F	9-3	Roy	Bronola	Aliso Niguel	Stephen	Kook	Cypress
+boys	165	460	Cons. Round 3	1	F	3-0	Carter	Steen	Centennial  (Corona)	Nick	Mohandesi	University (Irvine)
+boys	175	461	Champ. Round 2	0	F	5-0	Adam	Salas	Los Alamitos	Chase	Long	Pacifica  (Garden Grove)
+boys	175	462	Champ. Round 2	0	D	14-8	Coby	Busick	Laguna Beach	Evert	Miller	Fountain Valley
+boys	175	463	Champ. Round 2	0	F	5-0	Lucas	Michel	Aliso Niguel	Henry	Ching	North Torrance
+boys	175	464	Champ. Round 2	0	F	20-6	John	Venegas	Victor Valley	Aidan	Lindsey	Centennial  (Corona)
+boys	175	465	Champ. Round 2	0	F	14-3	Lennon	Tinahui	Paloma Valley	Joshua	Villafana	Fountain Valley
+boys	175	466	Champ. Round 2	0	F	5-0	Preston	Holtzman	Huntington Beach	David	Medina	Trabuco Hills
+boys	175	467	Champ. Round 2	0	F	6-0	Yonus	Mojaddidi	Santiago  (Corona)	Tyler	Wise	Centennial  (Corona)
+boys	175	468	Champ. Round 2	0	T	21-6	Jeremy	Valdez	Servite	Roberto	Galindo	Laguna Hills
+boys	190	469	Champ. Round 2	0	T	17-2	Mason	McDonnell	Fountain Valley	Leo	Mendez	Servite
+boys	190	470	Champ. Round 2	0	F	3-0	Christian	Tan	Trabuco Hills	Kaileb	Smith	Victor Valley
+boys	190	471	Champ. Round 2	0	T	20-4	Michael	Mack	Redondo Union	Jackson	Fesili	Marina
+boys	190	472	Champ. Round 2	0	M	16-3	Ethan	Arnold	Mayfair	Aiden	Stoughton	Yorba Linda
+boys	190	473	Champ. Round 2	0	F	5-0	Dimitry	Sirotnik	Santa Monica	Wyatt	Vincent	Los Alamitos
+boys	190	474	Champ. Round 2	0	F	8-2	Louis	Prieto	Servite	Ethan	Guzman	Mater Dei
+boys	190	475	Champ. Round 2	0	F	6-3	Allan	Johnson	Yorba Linda	Anthony	Velazquez	Cerritos
+boys	190	476	Champ. Round 2	0	F	7-0	William	Schindele	El Toro	Jack	Grant	Aliso Niguel
+boys	190	477	Cons. Round 1	1	D	13-6	Nicholas	Macias	Pacifica  (Garden Grove)	London	Castillo	Santiago  (Corona)
+boys	215	478	Champ. Round 2	0	F	3-0	Christian	Tapia	Porterville	Daniel	Sanchez	Pacifica  (Garden Grove)
+boys	215	479	Champ. Round 2	0	F	6-0	Mikhail	Kmin	Aliso Niguel	Emiliano	Zarur	Laguna Hills
+boys	215	480	Champ. Round 2	0	F	9-3	Sebastian	Hamblet	Villa Park	Evan	Carlos	Servite
+boys	215	481	Champ. Round 2	0	F	7-0	Colt	Palacios	Mayfair	Nethaniel	Baranda	Troy
+boys	215	482	Champ. Round 2	0	F	6-1	Danny	Venegas- Rodriguez	Victor Valley	Chris	Yanez	Corona Del Mar
+boys	215	483	Champ. Round 2	0	D	5-4	Justin	Wang	Yorba Linda	Jeremiah	Aboytes	Fountain Valley
+boys	215	484	Champ. Round 2	0	F	3-0	Gabe	Huerta	El Modena	Enrique	Chavez	Cypress
+boys	215	485	Champ. Round 2	0	F	9-2	Lewis	Goff	Lutheran  (Orange County)	Jhovany	Polvo	Huntington Beach
+boys	215	486	Cons. Round 1	1	F	3-0	Maximiliano	Gutierrez	La Quinta l (La Quinta)	Tallen	Rodriguez	Redondo Union
+boys	215	487	Cons. Round 1	1	F	6-8	Clark	Carmen	Trabuco Hills	Mauricio	Lozano	El Toro
+boys	215	488	Cons. Round 1	1	INJ	0-0	Arahj	Stoddart-Cordova	Fountain Valley	Rocco	Ramshaw	Yorba Linda
+boys	215	489	Cons. Round 1	1	D	8-5	Michael	Molinar	Centennial  (Corona)	Isaiah	Couto	King, Martin Luther Jr
+boys	215	490	Cons. Round 1	1	F	3-0	Santiago	Bahena	Laguna Hills	Colin	Chase	University (Irvine)
+boys	215	491	Cons. Round 1	1	MF	3-2	Andrew	Moreno	Paloma Valley	Alex	Rodriguez	Royal
+boys	285	492	Champ. Round 2	0	F	3-0	Zander	West	Victor Valley	Daniel	Reed	Redondo Union
+boys	285	493	Champ. Round 2	0	F	3-0	JoseAngel	Fernandez	La Quinta l (La Quinta)	Jacob	Troncoso	Mayfair
+boys	285	494	Champ. Round 2	0	F	6-0	Booker	Gamboa Jr.	El Modena	Arian	Hamedany	Aliso Niguel
+boys	285	495	Champ. Round 2	0	F	0-2	Jason	Ponce	Laguna Hills	Maximilano	Bustamante	Paloma Valley
+boys	285	496	Champ. Round 2	0	D	4-2	Maximus	Madrigal	Servite	Zackary	Thomas	Royal
+boys	285	497	Champ. Round 2	0	D	5-1	Hayden	Sheridan	Fountain Valley	Ishaan	Poojary	Beckman
+boys	285	498	Champ. Round 2	0	D	4-1	Aiden	VillaSenor-Rosario	Trabuco Hills	Jesus	Rodriguez	Fountain Valley
+boys	285	499	Champ. Round 2	0	D	3-0	Garrett	Hines	Lutheran  (Orange County)	Nicolas	Fegan	El Toro
+boys	285	500	Cons. Round 1	1	D	10-6	Aaron	Alvarado	Servite	Lucas	Ingrao	Marina
+boys	106	501	Cons. Round 2	1	M	8-0	Dominic	Santos	Mayfair	Timothy	Burrola	King, Martin Luther Jr
+boys	106	502	Cons. Round 2	1	INJ	0-0	Ezai	Torres	Foothill  (Santa Ana)	Dominic	Flores	Santiago  (Corona)
+boys	106	503	Cons. Round 2	1	F	3-0	Isaih	Garcia	Cerritos	Luca	White	Royal
+boys	106	504	Cons. Round 2	1	F	6-0	Dempsey	Mitthof	Laguna Hills	Crosby	Myers	Laguna Beach
+boys	106	505	Cons. Round 2	1	M	10-0	Nathan	Hunt	La Mirada	Ryan	Pulvers	Redondo Union
+boys	106	506	Cons. Round 2	1	D	10-4	John	Plascencia	Santa Ana	Brandon	Taylor	Lutheran  (Orange County)
+boys	106	507	Cons. Round 2	1	T	18-3	Emmanuel	Ruiz	Centennial  (Corona)	Aiden	Espinosa	Beckman
+boys	106	508	Cons. Round 2	1	F	5-0	Aaron	Chun	University (Irvine)	Everett	Manning	Bishop Union
+boys	113	509	Cons. Round 2	1	M	19-9	Dylan	Duszynski	Lutheran  (Orange County)	Brayden	Sanchez	Highland  (Bakersfield)
+boys	113	510	Cons. Round 2	1	INJ	0-0	Nathan	Mix	Mater Dei	Gabriel	Rodriguez	Huntington Beach
+boys	113	511	Cons. Round 2	1	F	9-0	Ryder	Basham	Redondo Union	Abel	Gutierrez	Troy
+boys	113	512	Cons. Round 2	1	M	8-0	Alexander	Butler	Villa Park	Cortez	Holguin	Centennial  (Corona)
+boys	113	513	Cons. Round 2	1	D	7-5	Kyle	Iwohara	Aliso Niguel	Gustavo	Felix	Shadow Hills
+boys	113	514	Cons. Round 2	1	T	16-1	Adan	Diaz	Beckman	Brian	Luna	La Mirada
+boys	113	515	Cons. Round 2	1	F	7-0	Joshua	Alvarado	Irvine	Omar	Trujillo	Trabuco Hills
+boys	113	516	Cons. Round 2	1	FF	0-0	Santino	Uriostegui	Villa Park	Alex	Armijo	El Modena
+boys	120	517	Cons. Round 4	1	M	10-0	Adam	Mora	Servite	Royce	Sanchez	Santa Ana
+boys	120	518	Cons. Round 4	1	M	10-2	Liam	Jackson	Aliso Niguel	Jace	Castillo	Yorba Linda
+boys	120	519	Cons. Round 4	1	F	3-0	Dylan	Duran	Marina	Lazare	Imedashvili	Santa Monica
+boys	120	520	Cons. Round 4	1	T	17-0	Brayden	Barr	Paloma Valley	Romeo	Umana	Mayfair
+boys	120	521	Cons. Round 4	1	T	19-4	Bradley	Pulvers	Redondo Union	Brayden	Lozano	Cypress
+boys	120	522	Cons. Round 4	1	F	12-1	Dylan	Tang	Westminster	Nixsen	Dak	King, Martin Luther Jr
+boys	120	523	Cons. Round 4	1	M	16-7	Brent	Golz	Trabuco Hills	Sebastian	Ochoa	La Quinta l (La Quinta)
+boys	120	524	Cons. Round 4	1	D	5-4	Brandon	Arcos	Santiago  (Corona)	Severiano	Julian Gomez	Victor Valley
+boys	126	525	Cons. Round 4	1	F	6-0	Riley	Meza	Fountain Valley	Julian	Rincon	Westminster
+boys	126	527	Cons. Round 4	1	M	15-4	Frans	Hanson	Corona Del Mar	Ryder	Tran	Foothill  (Santa Ana)
+boys	126	528	Cons. Round 4	1	T	15-0	Kingston	Tran	Trabuco Hills	Jacob	Scheaffer	Servite
+boys	126	529	Cons. Round 4	1	M	18-7	Bowie	Brucher	Villa Park	Gael	Valdez	Servite
+boys	126	530	Cons. Round 4	1	F	9-0	Madan	Stoner	Royal	Bryan	Avila	Laguna Hills
+boys	126	531	Cons. Round 4	1	INJ	0-0	Jaelen	Dixon	Paloma Valley	Jaiden	Purewal	Irvine
+boys	126	532	Cons. Round 4	1	D	4-0	Jonah	Lucas	La Quinta l (La Quinta)	Ernesto	Sanchez	Centennial  (Corona)
+boys	132	533	Cons. Round 4	1	INJ	0-0	Atlas	Windrath	Fountain Valley	Jose	Suazo Jr.	El Modena
+boys	132	534	Cons. Round 4	1	D	8-4	Cualli	Santizo	Villa Park	Ezra	Camacho	Servite
+boys	132	535	Cons. Round 4	1	D	7-6	Joe	Phillips	Centennial  (Corona)	Briton	Brown	Aliso Niguel
+boys	132	536	Cons. Round 4	1	D	9-5	James	Burtonduron	Santa Monica	Ashton	Richards	Paloma Valley
+boys	132	537	Cons. Round 4	1	T	18-3	Tyson	Trinh	Westminster	Kacey	Niusuamalie	Redondo Union
+boys	132	538	Cons. Round 4	1	M	14-4	Kendrick	Vo Bao	Westminster	Dallas	Reynoso	Buena Park
+boys	132	539	Cons. Round 4	1	M	11-3	Josias	McLean	Los Alamitos	Royal	Morrison	Cypress
+boys	132	540	Cons. Round 4	1	M	15-4	Joshua	Velasco	North Torrance	Micah	Nguyen	Irvine
+boys	138	541	Cons. Round 4	1	M	8-0	Logan	Cervantes	Highland  (Bakersfield)	Elijah	Rothert	Huntington Beach
+boys	138	542	Cons. Round 4	1	F	9-10	Davin	Iiams	Victor Valley	Mukhammad	Madzhidov	Aliso Niguel
+boys	138	543	Cons. Round 4	1	M	14-3	Noah	Maneja	Royal	Trajan	Cass	Paloma Valley
+boys	138	544	Cons. Round 4	1	F	3-0	Kaizen	Stirdivant	Lutheran  (Orange County)	Jonas	Alvarado	La Mirada
+boys	138	545	Cons. Round 4	1	D	7-4	Cameron	Shinkai	Redondo Union	Dylan	Nguyen	Laguna Hills
+boys	138	546	Cons. Round 4	1	F	0-0	Julian	Chavez	Santiago  (Corona)	Kaden	Dowler	Foothill  (Santa Ana)
+boys	138	547	Cons. Round 4	1	M	9-0	Logan	Peck	Corona Del Mar	Matthew	Jasso	La Quinta l (La Quinta)
+boys	138	548	Cons. Round 4	1	F	9-0	Josue	Juarez	Westminster	Grant	Didio	Fountain Valley
+boys	144	549	Cons. Round 4	1	M	14-6	Nathan	Salmeron	Paloma Valley	Armando	Chavez	Highland  (Bakersfield)
+boys	144	550	Cons. Round 4	1	T	16-0	Urijah	Reymond	Victor Valley	Marcos	Florez	Centennial  (Corona)
+boys	144	551	Cons. Round 4	1	F	0-3	Nathan	Perez	Huntington Beach	Isaac	Vasquez	Marina
+boys	144	552	Cons. Round 4	1	D	11-4	Jayden	Ruiz	La Quinta l (La Quinta)	Rex	Kent	Huntington Beach
+boys	144	553	Cons. Round 4	1	M	12-0	Yamin	Adi	University (Irvine)	Jayden	Salinas	Foothill  (Santa Ana)
+boys	144	554	Cons. Round 4	1	M	11-0	Sam	Cordero	El Modena	Elias	Delis	Paloma Valley
+boys	144	555	Cons. Round 4	1	INJ	0-0	Daniel	Cardenas	La Mirada	Lucas	Angulo	La Mirada
+boys	144	556	Cons. Round 4	1	F	13-0	Dominic	Bustos	Westminster	Ryan	Worley	Servite
+boys	150	557	Cons. Round 4	1	F	3-7	Luke	Bruno Cook	Aliso Niguel	Edwin	Garrido	Beckman
+boys	150	558	Cons. Round 4	1	D	8-3	Aaron	Lee	Centennial  (Corona)	Isaiah	Maldonado	Marina
+boys	150	559	Cons. Round 4	1	F	6-2	Dominic	Hilario	Mayfair	Isaac	Rivas	Mater Dei
+boys	150	560	Cons. Round 4	1	T	16-1	Dylan	Gojich	Paloma Valley	Bruce	Tepox	El Modena
+boys	150	561	Cons. Round 4	1	F	7-0	Jackson	Delight	Pacifica  (Garden Grove)	William	Dooley	Paloma Valley
+boys	150	562	Cons. Round 4	1	F	7-0	Jeremiah	Flores	Victor Valley	Elijah	Sanchez	Highland  (Bakersfield)
+boys	150	563	Cons. Round 4	1	F	10-0	Roque	Galvan	Villa Park	Matthew	Torres	La Mirada
+boys	150	564	Cons. Round 4	1	M	8-0	Sylar	Welcome	Centennial  (Corona)	Dylan	DeVries	La Mirada
+boys	157	565	Cons. Round 2	1	D	9-5	Seamus	Chesterton	Redondo Union	Spencer	Clay	Villa Park
+boys	157	566	Cons. Round 2	1	F	8-0	Matthew	Montani	North Torrance	Kai	Birkelbach	Irvine
+boys	157	567	Cons. Round 2	1	M	13-3	Matt	Hayes	Aliso Niguel	Ryan	Farrell	Cerritos
+boys	157	568	Cons. Round 2	1	F	8-1	Cael	Carrillo	Royal	Gabriel	Jatico	Paloma Valley
+boys	157	569	Cons. Round 2	1	F	6-0	Daniel	Barrera	Foothill  (Santa Ana)	Max	Nunez	Corona Del Mar
+boys	157	570	Cons. Round 2	1	INJ	0-0	Gonzalo	Atilano	Centennial  (Corona)	Logan	Byrne	Santiago  (Corona)
+boys	157	571	Cons. Round 2	1	M	11-1	Adam	Mariche	El Modena	Noah	B Mendez	Highland  (Bakersfield)
+boys	157	572	Cons. Round 2	1	D	5-0	Arslan	Isaiev	Irvine	Dylon	Lund	Victor Valley
+boys	165	573	Cons. Round 4	1	F	3-0	Jacob	Higuera	Victor Valley	Matthew	Orozco	North Torrance
+boys	165	574	Cons. Round 4	1	F	8-1	Benjamin	Smith	Highland  (Bakersfield)	Cash	Wiemero	Royal
+boys	165	575	Cons. Round 4	1	D	8-7	Kahn	Braunson	Fountain Valley	Sean	Ortiz	Buena Park
+boys	165	576	Cons. Round 4	1	T	22-6	Daniel	Navarro	Servite	Pasha	Khorramian	Trabuco Hills
+boys	165	577	Cons. Round 4	1	T	18-3	Bui	Quang	Beckman	Joseph	Peralta	Laguna Hills
+boys	165	578	Cons. Round 4	1	D	9-6	Elias	Agustin	Santa Ana	Joshua	Ruiz	King, Martin Luther Jr
+boys	165	579	Cons. Round 4	1	T	18-2	Roy	Bronola	Aliso Niguel	Benen	Camp	Lutheran  (Orange County)
+boys	165	580	Cons. Round 4	1	F	3-0	Carter	Steen	Centennial  (Corona)	Jeffrey	Kim	Troy
+boys	175	581	Cons. Round 2	1	FF	0-0	Roberto	Galindo	Laguna Hills	Joshua	Lee	University (Irvine)
+boys	175	582	Cons. Round 2	1	F	6-2	Tyler	Wise	Centennial  (Corona)	Kosijo	Mariscal	Redondo Union
+boys	175	583	Cons. Round 2	1	F	5-10	Aiden	Mairena	El Modena	David	Medina	Trabuco Hills
+boys	175	584	Cons. Round 2	1	T	18-3	Joshua	Villafana	Fountain Valley	Bram	Goodman	Royal
+boys	175	585	Cons. Round 2	1	F	3-0	Aidan	Lindsey	Centennial  (Corona)	Karev	Rufus Bautista	Santa Monica
+boys	175	586	Cons. Round 2	1	F	4-0	Henry	Ching	North Torrance	Brodi	Holt	Laguna Beach
+boys	175	587	Cons. Round 2	1	F	5-11	Fisher	Liam	Troy	Evert	Miller	Fountain Valley
+boys	175	588	Cons. Round 2	1	F	5-4	Chase	Long	Pacifica  (Garden Grove)	Nate	Rodriguez	Porterville
+boys	190	589	Cons. Round 2	1	F	8-4	Jerin	Gray	Royal	Jack	Grant	Aliso Niguel
+boys	190	590	Cons. Round 2	1	F	6-0	Anthony	Velazquez	Cerritos	Nicholas	Macias	Pacifica  (Garden Grove)
+boys	190	591	Cons. Round 2	1	F	5-0	Ethan	Guzman	Mater Dei	Jonah	Carrillo	King, Martin Luther Jr
+boys	190	592	Cons. Round 2	1	F	4-3	Wyatt	Vincent	Los Alamitos	Roy	Bouakar	Troy
+boys	190	593	Cons. Round 2	1	F	3-0	Aiden	Stoughton	Yorba Linda	Ryan	Higle	Villa Park
+boys	190	594	Cons. Round 2	1	D	9-7	Enoc	Gutierrez	Paloma Valley	Jackson	Fesili	Marina
+boys	190	595	Cons. Round 2	1	F	7-0	Kaileb	Smith	Victor Valley	Brandon	Van	Marina
+boys	190	596	Cons. Round 2	1	FF	0-0	Leo	Mendez	Servite	Fernandez	Aaron	Santa Ana
+boys	215	597	Cons. Round 2	1	D	2-1	Jhovany	Polvo	Huntington Beach	Eric	Ortega	Marina
+boys	215	598	Cons. Round 2	1	F	7-0	Maximiliano	Gutierrez	La Quinta l (La Quinta)	Enrique	Chavez	Cypress
+boys	215	599	Cons. Round 2	1	D	10-5	Jeremiah	Aboytes	Fountain Valley	Clark	Carmen	Trabuco Hills
+boys	215	600	Cons. Round 2	1	D	3-1	Chris	Yanez	Corona Del Mar	Arahj	Stoddart-Cordova	Fountain Valley
+boys	215	601	Cons. Round 2	1	F	12-6	Michael	Molinar	Centennial  (Corona)	Nethaniel	Baranda	Troy
+boys	215	602	Cons. Round 2	1	D	7-0	Evan	Carlos	Servite	Santiago	Bahena	Laguna Hills
+boys	215	603	Cons. Round 2	1	F	9-2	Andrew	Moreno	Paloma Valley	Emiliano	Zarur	Laguna Hills
+boys	215	604	Cons. Round 2	1	F	4-3	Daniel	Sanchez	Pacifica  (Garden Grove)	Gomez	Jorge	Santa Ana
+boys	285	605	Cons. Round 2	1	INJ	0-0	Nicolas	Fegan	El Toro	Jacob	Watkin	Santiago  (Corona)
+boys	285	606	Cons. Round 2	1	F	5-1	Jesus	Rodriguez	Fountain Valley	Aaron	Alvarado	Servite
+boys	285	607	Cons. Round 2	1	F	3-0	Ishaan	Poojary	Beckman	Maxx	Martin	Huntington Beach
+boys	285	608	Cons. Round 2	1	F	4-0	Zackary	Thomas	Royal	Jesus	Hernandez	Centennial  (Corona)
+boys	285	609	Cons. Round 2	1	F	7-0	Maximilano	Bustamante	Paloma Valley	Matthew	Velasco	El Modena
+boys	285	610	Cons. Round 2	1	F	4-0	Arian	Hamedany	Aliso Niguel	Ari	Barnes	Troy
+boys	285	611	Cons. Round 2	1	F	4-1	Jacob	Troncoso	Mayfair	Oliver	Abdalmalak	Marina
+boys	285	612	Cons. Round 2	1	F	0-6	Daniel	Reed	Redondo Union	Khriz	Rios	Santa Ana
+boys	106	613	Quarterfinal	0	T	19-2	Daniel	Acuna	Servite	Alexandro	Cruz-Quintero	Shadow Hills
+boys	106	614	Quarterfinal	0	F	10-1	Jacob	Isordia	Los Alamitos	Evan	Delgado	Beckman
+boys	106	615	Quarterfinal	0	M	13-2	Jorge	Moreno	Paloma Valley	Fernando	Hernandez	Victor Valley
+boys	106	616	Quarterfinal	0	T	17-1	David	Cheltsov	Fountain Valley	Jaxon	Alvarez	Yorba Linda
+boys	106	617	Cons. Round 3	1	F	10-1	Ezai	Torres	Foothill  (Santa Ana)	Dominic	Santos	Mayfair
+boys	106	618	Cons. Round 3	1	M	12-4	Dempsey	Mitthof	Laguna Hills	Isaih	Garcia	Cerritos
+boys	106	619	Cons. Round 3	1	M	12-3	Nathan	Hunt	La Mirada	John	Plascencia	Santa Ana
+boys	106	620	Cons. Round 3	1	M	14-3	Aaron	Chun	University (Irvine)	Emmanuel	Ruiz	Centennial  (Corona)
+boys	113	621	Quarterfinal	0	M	11-0	Jesse	Velasco	Fountain Valley	Jaden	Yacuta	Porterville
+boys	113	622	Quarterfinal	0	F	9-1	Justin	Asbury	Trabuco Hills	Joseph	Cortez	Victor Valley
+boys	113	623	Quarterfinal	0	D	9-6	Roman	Hanes	La Quinta l (La Quinta)	Ryan	Corona	Highland  (Bakersfield)
+boys	113	624	Quarterfinal	0	D	8-2	Grant	Everett	Santiago  (Corona)	Elias	Kashou	Yorba Linda
+boys	113	625	Cons. Round 3	1	F	8-0	Dylan	Duszynski	Lutheran  (Orange County)	Nathan	Mix	Mater Dei
+boys	113	626	Cons. Round 3	1	D	6-4	Alexander	Butler	Villa Park	Ryder	Basham	Redondo Union
+boys	113	627	Cons. Round 3	1	F	9-1	Adan	Diaz	Beckman	Kyle	Iwohara	Aliso Niguel
+boys	113	628	Cons. Round 3	1	T	17-0	Joshua	Alvarado	Irvine	Santino	Uriostegui	Villa Park
+boys	120	629	Quarterfinal	0	M	10-2	Andrew	Reyes Jr.	Pacifica  (Garden Grove)	Andres	Hall	Corona Del Mar
+boys	120	630	Quarterfinal	0	F	3-0	Diego	Arias	La Mirada	Caz	Baca	Servite
+boys	120	631	Quarterfinal	0	D	7-4	Roman	Talavera	Villa Park	Joel	Frias	North Torrance
+boys	120	632	Quarterfinal	0	M	10-2	Francisco	Alvarado	Highland  (Bakersfield)	William	Robbins	Fountain Valley
+boys	120	633	Cons. Round 5	1	F	11-3	Adam	Mora	Servite	Liam	Jackson	Aliso Niguel
+boys	120	634	Cons. Round 5	1	T	19-3	Dylan	Duran	Marina	Brayden	Barr	Paloma Valley
+boys	120	635	Cons. Round 5	1	D	5-0	Bradley	Pulvers	Redondo Union	Dylan	Tang	Westminster
+boys	120	636	Cons. Round 5	1	F	7-0	Brent	Golz	Trabuco Hills	Brandon	Arcos	Santiago  (Corona)
+boys	126	637	Quarterfinal	0	D	15-8	Aaron	Gonzalez	Mater Dei	Hawk	Alvarez	Mayfair
+boys	126	638	Quarterfinal	0	D	5-4	Alek	Ramirez	Laguna Beach	Gael	Cueto	Westminster
+boys	126	639	Quarterfinal	0	M	15-7	Zackery	Dickison	Pacifica  (Garden Grove)	Isaiah	Ramirez	North Torrance
+boys	126	640	Quarterfinal	0	D	6-4	Jordan	Duszynski	Lutheran  (Orange County)	Dallas	Rojas	Villa Park
+boys	126	641	Cons. Round 5	1	FF	0-0	Riley	Meza	Fountain Valley	Forfeit		
+boys	126	642	Cons. Round 5	1	D	12-10	Kingston	Tran	Trabuco Hills	Frans	Hanson	Corona Del Mar
+boys	126	643	Cons. Round 5	1	F	6-0	Madan	Stoner	Royal	Bowie	Brucher	Villa Park
+boys	126	644	Cons. Round 5	1	F	9-3	Jaelen	Dixon	Paloma Valley	Jonah	Lucas	La Quinta l (La Quinta)
+boys	132	645	Quarterfinal	0	T	19-3	Massimo	Ortiz	Servite	Jonah	Juergens	Fountain Valley
+boys	132	646	Quarterfinal	0	M	12-4	Joseph	Gonzales	Huntington Beach	Ivan	Gopar	Santa Monica
+boys	132	647	Quarterfinal	0	M	14-6	Steven	Velasco	Victor Valley	Robert	Alcaraz	Paloma Valley
+boys	132	648	Quarterfinal	0	M	12-2	Jose	Casas	Highland  (Bakersfield)	Edwin	Cevrero	La Quinta l (La Quinta)
+boys	132	649	Cons. Round 5	1	M	15-4	Atlas	Windrath	Fountain Valley	Cualli	Santizo	Villa Park
+boys	132	650	Cons. Round 5	1	D	7-0	Joe	Phillips	Centennial  (Corona)	James	Burtonduron	Santa Monica
+boys	132	651	Cons. Round 5	1	D	10-4	Tyson	Trinh	Westminster	Kendrick	Vo Bao	Westminster
+boys	132	652	Cons. Round 5	1	D	8-1	Joshua	Velasco	North Torrance	Josias	McLean	Los Alamitos
+boys	138	653	Quarterfinal	0	T	18-2	Vinnie	Gutierrez	Fountain Valley	Chase	Swan	Huntington Beach
+boys	138	654	Quarterfinal	0	F	8-2	David	Golz	Trabuco Hills	Marcus	Carasa	Foothill  (Santa Ana)
+boys	138	655	Quarterfinal	0	M	16-8	Robert	Garcia	Servite	Dylan	Brown	Redondo Union
+boys	138	656	Quarterfinal	0	T	16-1	Raiden	Martinez	Aliso Niguel	Garrison	Choi	Cerritos
+boys	138	657	Cons. Round 5	1	D	7-4	Davin	Iiams	Victor Valley	Logan	Cervantes	Highland  (Bakersfield)
+boys	138	658	Cons. Round 5	1	T	21-3	Kaizen	Stirdivant	Lutheran  (Orange County)	Noah	Maneja	Royal
+boys	138	659	Cons. Round 5	1	F	6-8	Cameron	Shinkai	Redondo Union	Julian	Chavez	Santiago  (Corona)
+boys	138	660	Cons. Round 5	1	D	11-5	Logan	Peck	Corona Del Mar	Josue	Juarez	Westminster
+boys	144	661	Quarterfinal	0	F	3-0	Joseph	Ramirez	El Modena	David	Gates	Mayfair
+boys	144	662	Quarterfinal	0	D	4-0	Ezra	Archuleta	Lutheran  (Orange County)	Will	Creech	Laguna Hills
+boys	144	663	Quarterfinal	0	M	16-4	Sebastian	Cardona Perez	Santa Ana	Rufus	Ekberg	Santa Monica
+boys	144	664	Quarterfinal	0	T	17-2	Maddox	Dalebout	Beckman	Trent	Meraw	Aliso Niguel
+boys	144	665	Cons. Round 5	1	M	15-4	Urijah	Reymond	Victor Valley	Nathan	Salmeron	Paloma Valley
+boys	144	666	Cons. Round 5	1	F	13-1	Jayden	Ruiz	La Quinta l (La Quinta)	Nathan	Perez	Huntington Beach
+boys	144	667	Cons. Round 5	1	D	8-5	Yamin	Adi	University (Irvine)	Sam	Cordero	El Modena
+boys	144	668	Cons. Round 5	1	M	14-6	Dominic	Bustos	Westminster	Daniel	Cardenas	La Mirada
+boys	150	669	Quarterfinal	0	F	13-2	Kavi	Garvey	Fountain Valley	Jonathan	Barbosa	Redondo Union
+boys	150	670	Quarterfinal	0	D	9-4	Brandon	Montes	El Toro	Zakk	Daniel	El Modena
+boys	150	671	Quarterfinal	0	M	10-1	Caden	Camacho	Servite	Jonathan	Cantoni	Santiago  (Corona)
+boys	150	672	Quarterfinal	0	F	7-0	Cameron	James	Centennial  (Corona)	Joshua	Rosas	North Torrance
+boys	150	673	Cons. Round 5	1	F	6-0	Luke	Bruno Cook	Aliso Niguel	Aaron	Lee	Centennial  (Corona)
+boys	150	674	Cons. Round 5	1	F	11-0	Dylan	Gojich	Paloma Valley	Dominic	Hilario	Mayfair
+boys	150	675	Cons. Round 5	1	F	2-0	Jeremiah	Flores	Victor Valley	Jackson	Delight	Pacifica  (Garden Grove)
+boys	150	676	Cons. Round 5	1	F	7-0	Roque	Galvan	Villa Park	Sylar	Welcome	Centennial  (Corona)
+boys	157	677	Quarterfinal	0	F	6-1	Rasik	Garvey	Fountain Valley	Caleb	Marroquin	Beckman
+boys	157	678	Quarterfinal	0	INJ	0-0	Kevyn	Mendez	Santa Ana	Niko	Bassiri	Beckman
+boys	157	679	Quarterfinal	0	F	3-0	Chase	McKay	Laguna Hills	Philip	Cabral	La Mirada
+boys	157	680	Quarterfinal	0	T	17-2	Hunter	Artim	Servite	William	Smorick	El Toro
+boys	157	681	Cons. Round 3	1	F	2-1	Seamus	Chesterton	Redondo Union	Matthew	Montani	North Torrance
+boys	157	682	Cons. Round 3	1	F	12-3	Cael	Carrillo	Royal	Matt	Hayes	Aliso Niguel
+boys	157	683	Cons. Round 3	1	T	17-0	Daniel	Barrera	Foothill  (Santa Ana)	Gonzalo	Atilano	Centennial  (Corona)
+boys	157	684	Cons. Round 3	1	M	12-3	Adam	Mariche	El Modena	Arslan	Isaiev	Irvine
+boys	165	685	Quarterfinal	0	F	3-0	Christian	Stoeber	Fountain Valley	Jimmie	Lutes	Foothill  (Santa Ana)
+boys	165	686	Quarterfinal	0	D	10-5	Bryan	Garcia	Yorba Linda	Alexsander	Mendoza	Corona Del Mar
+boys	165	687	Quarterfinal	0	F	14-4	Javan	Bishara	Royal	Toby	Lucas	Huntington Beach
+boys	165	688	Quarterfinal	0	T	15-0	Lincoln	Casas	El Modena	Gabriel	De Haro	Centennial  (Corona)
+boys	165	689	Cons. Round 5	1	D	5-1	Benjamin	Smith	Highland  (Bakersfield)	Jacob	Higuera	Victor Valley
+boys	165	690	Cons. Round 5	1	F	10-1	Daniel	Navarro	Servite	Kahn	Braunson	Fountain Valley
+boys	165	691	Cons. Round 5	1	M	18-8	Bui	Quang	Beckman	Elias	Agustin	Santa Ana
+boys	165	692	Cons. Round 5	1	F	9-8	Carter	Steen	Centennial  (Corona)	Roy	Bronola	Aliso Niguel
+boys	175	693	Quarterfinal	0	F	13-2	Adam	Salas	Los Alamitos	Coby	Busick	Laguna Beach
+boys	175	694	Quarterfinal	0	F	5-3	John	Venegas	Victor Valley	Lucas	Michel	Aliso Niguel
+boys	175	695	Quarterfinal	0	INJ	10-9	Lennon	Tinahui	Paloma Valley	Preston	Holtzman	Huntington Beach
+boys	175	696	Quarterfinal	0	F	11-1	Jeremy	Valdez	Servite	Yonus	Mojaddidi	Santiago  (Corona)
+boys	175	697	Cons. Round 3	1	T	19-4	Tyler	Wise	Centennial  (Corona)	Roberto	Galindo	Laguna Hills
+boys	175	698	Cons. Round 3	1	T	18-3	Joshua	Villafana	Fountain Valley	Aiden	Mairena	El Modena
+boys	175	699	Cons. Round 3	1	D	8-6	Henry	Ching	North Torrance	Aidan	Lindsey	Centennial  (Corona)
+boys	175	700	Cons. Round 3	1	F	3-0	Fisher	Liam	Troy	Chase	Long	Pacifica  (Garden Grove)
+boys	190	701	Quarterfinal	0	F	9-2	Mason	McDonnell	Fountain Valley	Christian	Tan	Trabuco Hills
+boys	190	702	Quarterfinal	0	F	6-6	Ethan	Arnold	Mayfair	Michael	Mack	Redondo Union
+boys	190	703	Quarterfinal	0	F	0-0	Dimitry	Sirotnik	Santa Monica	Louis	Prieto	Servite
+boys	190	704	Quarterfinal	0	F	6-1	William	Schindele	El Toro	Allan	Johnson	Yorba Linda
+boys	190	705	Cons. Round 3	1	F	5-0	Anthony	Velazquez	Cerritos	Jerin	Gray	Royal
+boys	190	706	Cons. Round 3	1	F	3-0	Ethan	Guzman	Mater Dei	Wyatt	Vincent	Los Alamitos
+boys	190	707	Cons. Round 3	1	D	8-4	Aiden	Stoughton	Yorba Linda	Enoc	Gutierrez	Paloma Valley
+boys	190	708	Cons. Round 3	1	F	6-0	Leo	Mendez	Servite	Kaileb	Smith	Victor Valley
+boys	215	709	Quarterfinal	0	D	8-3	Christian	Tapia	Porterville	Mikhail	Kmin	Aliso Niguel
+boys	215	710	Quarterfinal	0	T	16-1	Sebastian	Hamblet	Villa Park	Colt	Palacios	Mayfair
+boys	215	711	Quarterfinal	0	D	4-3	Justin	Wang	Yorba Linda	Danny	Venegas- Rodriguez	Victor Valley
+boys	215	712	Quarterfinal	0	D	7-0	Lewis	Goff	Lutheran  (Orange County)	Gabe	Huerta	El Modena
+boys	215	713	Cons. Round 3	1	F	3-0	Maximiliano	Gutierrez	La Quinta l (La Quinta)	Jhovany	Polvo	Huntington Beach
+boys	215	714	Cons. Round 3	1	D	2-1	Jeremiah	Aboytes	Fountain Valley	Chris	Yanez	Corona Del Mar
+boys	215	715	Cons. Round 3	1	D	4-2	Michael	Molinar	Centennial  (Corona)	Evan	Carlos	Servite
+boys	215	716	Cons. Round 3	1	F	3-3	Andrew	Moreno	Paloma Valley	Daniel	Sanchez	Pacifica  (Garden Grove)
+boys	285	717	Quarterfinal	0	F	3-0	Zander	West	Victor Valley	JoseAngel	Fernandez	La Quinta l (La Quinta)
+boys	285	718	Quarterfinal	0	D	4-2	Booker	Gamboa Jr.	El Modena	Jason	Ponce	Laguna Hills
+boys	285	719	Quarterfinal	0	D	5-1	Maximus	Madrigal	Servite	Hayden	Sheridan	Fountain Valley
+boys	285	720	Quarterfinal	0	D	1-0	Garrett	Hines	Lutheran  (Orange County)	Aiden	VillaSenor-Rosario	Trabuco Hills
+boys	285	721	Cons. Round 3	1	F	6-0	Jesus	Rodriguez	Fountain Valley	Nicolas	Fegan	El Toro
+boys	285	722	Cons. Round 3	1	D	7-2	Ishaan	Poojary	Beckman	Zackary	Thomas	Royal
+boys	285	723	Cons. Round 3	1	F	9-1	Maximilano	Bustamante	Paloma Valley	Arian	Hamedany	Aliso Niguel
+boys	285	724	Cons. Round 3	1	D	1-0	Jacob	Troncoso	Mayfair	Daniel	Reed	Redondo Union
+boys	106	725	Cons. Round 4	1	D	15-14	Evan	Delgado	Beckman	Ezai	Torres	Foothill  (Santa Ana)
+boys	106	726	Cons. Round 4	1	F	3-0	Dempsey	Mitthof	Laguna Hills	Alexandro	Cruz-Quintero	Shadow Hills
+boys	106	727	Cons. Round 4	1	F	9-3	Jaxon	Alvarez	Yorba Linda	Nathan	Hunt	La Mirada
+boys	106	728	Cons. Round 4	1	F	0-0	Fernando	Hernandez	Victor Valley	Aaron	Chun	University (Irvine)
+boys	113	729	Cons. Round 4	1	F	13-9	Dylan	Duszynski	Lutheran  (Orange County)	Joseph	Cortez	Victor Valley
+boys	113	730	Cons. Round 4	1	D	3-1	Jaden	Yacuta	Porterville	Alexander	Butler	Villa Park
+boys	113	731	Cons. Round 4	1	T	16-1	Adan	Diaz	Beckman	Elias	Kashou	Yorba Linda
+boys	113	732	Cons. Round 4	1	D	13-6	Joshua	Alvarado	Irvine	Ryan	Corona	Highland  (Bakersfield)
+boys	120	733	Cons. Round 6	1	F	3-3	Joel	Frias	North Torrance	Adam	Mora	Servite
+boys	120	734	Cons. Round 6	1	D	8-6	William	Robbins	Fountain Valley	Dylan	Duran	Marina
+boys	120	735	Cons. Round 6	1	M	10-1	Andres	Hall	Corona Del Mar	Bradley	Pulvers	Redondo Union
+boys	120	736	Cons. Round 6	1	F	3-0	Caz	Baca	Servite	Brent	Golz	Trabuco Hills
+boys	126	737	Cons. Round 6	1	F	7-0	Isaiah	Ramirez	North Torrance	Riley	Meza	Fountain Valley
+boys	126	738	Cons. Round 6	1	M	16-2	Kingston	Tran	Trabuco Hills	Dallas	Rojas	Villa Park
+boys	126	739	Cons. Round 6	1	T	15-0	Hawk	Alvarez	Mayfair	Madan	Stoner	Royal
+boys	126	740	Cons. Round 6	1	F	12-3	Gael	Cueto	Westminster	Jaelen	Dixon	Paloma Valley
+boys	132	741	Cons. Round 6	1	D	7-5	Atlas	Windrath	Fountain Valley	Robert	Alcaraz	Paloma Valley
+boys	132	742	Cons. Round 6	1	M	9-0	Joe	Phillips	Centennial  (Corona)	Edwin	Cevrero	La Quinta l (La Quinta)
+boys	132	743	Cons. Round 6	1	D	12-10	Jonah	Juergens	Fountain Valley	Tyson	Trinh	Westminster
+boys	132	744	Cons. Round 6	1	F	12-1	Ivan	Gopar	Santa Monica	Joshua	Velasco	North Torrance
+boys	138	745	Cons. Round 6	1	M	12-4	Dylan	Brown	Redondo Union	Davin	Iiams	Victor Valley
+boys	138	746	Cons. Round 6	1	M	9-1	Garrison	Choi	Cerritos	Kaizen	Stirdivant	Lutheran  (Orange County)
+boys	138	747	Cons. Round 6	1	M	10-0	Chase	Swan	Huntington Beach	Cameron	Shinkai	Redondo Union
+boys	138	748	Cons. Round 6	1	D	10-5	Marcus	Carasa	Foothill  (Santa Ana)	Logan	Peck	Corona Del Mar
+boys	144	749	Cons. Round 6	1	D	4-1	Rufus	Ekberg	Santa Monica	Urijah	Reymond	Victor Valley
+boys	144	750	Cons. Round 6	1	D	11-7	Jayden	Ruiz	La Quinta l (La Quinta)	Trent	Meraw	Aliso Niguel
+boys	144	751	Cons. Round 6	1	D	6-1	David	Gates	Mayfair	Yamin	Adi	University (Irvine)
+boys	144	752	Cons. Round 6	1	T	19-3	Will	Creech	Laguna Hills	Dominic	Bustos	Westminster
+boys	150	753	Cons. Round 6	1	T	17-1	Luke	Bruno Cook	Aliso Niguel	Jonathan	Cantoni	Santiago  (Corona)
+boys	150	754	Cons. Round 6	1	D	10-4	Dylan	Gojich	Paloma Valley	Joshua	Rosas	North Torrance
+boys	150	755	Cons. Round 6	1	F	2-5	Jonathan	Barbosa	Redondo Union	Jeremiah	Flores	Victor Valley
+boys	150	756	Cons. Round 6	1	F	20-12	Zakk	Daniel	El Modena	Roque	Galvan	Villa Park
+boys	157	757	Cons. Round 4	1	INJ	0-0	Seamus	Chesterton	Redondo Union	Niko	Bassiri	Beckman
+boys	157	758	Cons. Round 4	1	D	10-4	Caleb	Marroquin	Beckman	Cael	Carrillo	Royal
+boys	157	759	Cons. Round 4	1	F	3-1	William	Smorick	El Toro	Daniel	Barrera	Foothill  (Santa Ana)
+boys	157	760	Cons. Round 4	1	F	10-0	Philip	Cabral	La Mirada	Adam	Mariche	El Modena
+boys	165	761	Cons. Round 6	1	F	3-0	Toby	Lucas	Huntington Beach	Benjamin	Smith	Highland  (Bakersfield)
+boys	165	762	Cons. Round 6	1	T	19-3	Daniel	Navarro	Servite	Gabriel	De Haro	Centennial  (Corona)
+boys	165	763	Cons. Round 6	1	F	10-0	Jimmie	Lutes	Foothill  (Santa Ana)	Bui	Quang	Beckman
+boys	165	764	Cons. Round 6	1	F	15-9	Alexsander	Mendoza	Corona Del Mar	Carter	Steen	Centennial  (Corona)
+boys	175	765	Cons. Round 4	1	F	3-0	Lucas	Michel	Aliso Niguel	Tyler	Wise	Centennial  (Corona)
+boys	175	766	Cons. Round 4	1	T	19-4	Joshua	Villafana	Fountain Valley	Coby	Busick	Laguna Beach
+boys	175	767	Cons. Round 4	1	D	3-1	Yonus	Mojaddidi	Santiago  (Corona)	Henry	Ching	North Torrance
+boys	175	768	Cons. Round 4	1	INJ	0-0	Fisher	Liam	Troy	Preston	Holtzman	Huntington Beach
+boys	190	769	Cons. Round 4	1	T	16-1	Michael	Mack	Redondo Union	Anthony	Velazquez	Cerritos
+boys	190	770	Cons. Round 4	1	T	16-1	Christian	Tan	Trabuco Hills	Ethan	Guzman	Mater Dei
+boys	190	771	Cons. Round 4	1	M	11-1	Allan	Johnson	Yorba Linda	Aiden	Stoughton	Yorba Linda
+boys	190	772	Cons. Round 4	1	D	2-0	Leo	Mendez	Servite	Louis	Prieto	Servite
+boys	215	773	Cons. Round 4	1	F	13-2	Colt	Palacios	Mayfair	Maximiliano	Gutierrez	La Quinta l (La Quinta)
+boys	215	774	Cons. Round 4	1	F	3-0	Mikhail	Kmin	Aliso Niguel	Jeremiah	Aboytes	Fountain Valley
+boys	215	775	Cons. Round 4	1	D	6-1	Gabe	Huerta	El Modena	Michael	Molinar	Centennial  (Corona)
+boys	215	776	Cons. Round 4	1	F	3-0	Danny	Venegas- Rodriguez	Victor Valley	Andrew	Moreno	Paloma Valley
+boys	285	777	Cons. Round 4	1	D	4-1	Jesus	Rodriguez	Fountain Valley	Jason	Ponce	Laguna Hills
+boys	285	778	Cons. Round 4	1	F	2-2	JoseAngel	Fernandez	La Quinta l (La Quinta)	Ishaan	Poojary	Beckman
+boys	285	779	Cons. Round 4	1	D	4-0	Aiden	VillaSenor-Rosario	Trabuco Hills	Maximilano	Bustamante	Paloma Valley
+boys	285	780	Cons. Round 4	1	D	1-0	Hayden	Sheridan	Fountain Valley	Jacob	Troncoso	Mayfair
+boys	106	781	Semifinal	0	F	3-0	Daniel	Acuna	Servite	Jacob	Isordia	Los Alamitos
+boys	106	782	Semifinal	0	F	7-0	David	Cheltsov	Fountain Valley	Jorge	Moreno	Paloma Valley
+boys	106	783	Cons. Round 5	1	D	8-3	Dempsey	Mitthof	Laguna Hills	Evan	Delgado	Beckman
+boys	106	784	Cons. Round 5	1	F	0-0	Fernando	Hernandez	Victor Valley	Jaxon	Alvarez	Yorba Linda
+boys	113	785	Semifinal	0	F	6-0	Jesse	Velasco	Fountain Valley	Justin	Asbury	Trabuco Hills
+boys	113	786	Semifinal	0	F	5-0	Grant	Everett	Santiago  (Corona)	Roman	Hanes	La Quinta l (La Quinta)
+boys	113	787	Cons. Round 5	1	D	5-2	Dylan	Duszynski	Lutheran  (Orange County)	Jaden	Yacuta	Porterville
+boys	113	788	Cons. Round 5	1	T	20-5	Joshua	Alvarado	Irvine	Adan	Diaz	Beckman
+boys	120	789	Semifinal	0	D	8-4	Andrew	Reyes Jr.	Pacifica  (Garden Grove)	Diego	Arias	La Mirada
+boys	120	790	Semifinal	0	F	3-0	Roman	Talavera	Villa Park	Francisco	Alvarado	Highland  (Bakersfield)
+boys	120	791	Cons. Round 7	1	D	6-3	William	Robbins	Fountain Valley	Joel	Frias	North Torrance
+boys	120	792	Cons. Round 7	1	F	3-0	Caz	Baca	Servite	Andres	Hall	Corona Del Mar
+boys	126	793	Semifinal	0	D	13-9	Aaron	Gonzalez	Mater Dei	Alek	Ramirez	Laguna Beach
+boys	126	794	Semifinal	0	D	14-8	Zackery	Dickison	Pacifica  (Garden Grove)	Jordan	Duszynski	Lutheran  (Orange County)
+boys	126	795	Cons. Round 7	1	F	3-0	Kingston	Tran	Trabuco Hills	Isaiah	Ramirez	North Torrance
+boys	126	796	Cons. Round 7	1	F	11-0	Hawk	Alvarez	Mayfair	Gael	Cueto	Westminster
+boys	132	797	Semifinal	0	M	16-3	Massimo	Ortiz	Servite	Joseph	Gonzales	Huntington Beach
+boys	132	798	Semifinal	0	D	7-1	Steven	Velasco	Victor Valley	Jose	Casas	Highland  (Bakersfield)
+boys	132	799	Cons. Round 7	1	D	8-6	Atlas	Windrath	Fountain Valley	Joe	Phillips	Centennial  (Corona)
+boys	132	800	Cons. Round 7	1	D	13-12	Jonah	Juergens	Fountain Valley	Ivan	Gopar	Santa Monica
+boys	138	801	Semifinal	0	F	16-3	Vinnie	Gutierrez	Fountain Valley	David	Golz	Trabuco Hills
+boys	138	802	Semifinal	0	MF	0-0	Robert	Garcia	Servite	Raiden	Martinez	Aliso Niguel
+boys	138	803	Cons. Round 7	1	D	10-6	Dylan	Brown	Redondo Union	Garrison	Choi	Cerritos
+boys	138	804	Cons. Round 7	1	M	12-3	Chase	Swan	Huntington Beach	Marcus	Carasa	Foothill  (Santa Ana)
+boys	144	805	Semifinal	0	D	8-4	Joseph	Ramirez	El Modena	Ezra	Archuleta	Lutheran  (Orange County)
+boys	144	806	Semifinal	0	M	15-5	Maddox	Dalebout	Beckman	Sebastian	Cardona Perez	Santa Ana
+boys	144	807	Cons. Round 7	1	F	0-0	Rufus	Ekberg	Santa Monica	Jayden	Ruiz	La Quinta l (La Quinta)
+boys	144	808	Cons. Round 7	1	F	3-3	Will	Creech	Laguna Hills	David	Gates	Mayfair
+boys	150	809	Semifinal	0	T	18-3	Kavi	Garvey	Fountain Valley	Brandon	Montes	El Toro
+boys	150	810	Semifinal	0	T	19-2	Cameron	James	Centennial  (Corona)	Caden	Camacho	Servite
+boys	150	811	Cons. Round 7	1	F	3-0	Luke	Bruno Cook	Aliso Niguel	Dylan	Gojich	Paloma Valley
+boys	150	812	Cons. Round 7	1	F	11-0	Zakk	Daniel	El Modena	Jonathan	Barbosa	Redondo Union
+boys	157	813	Semifinal	0	F	6-1	Rasik	Garvey	Fountain Valley	Kevyn	Mendez	Santa Ana
+boys	157	814	Semifinal	0	D	11-4	Hunter	Artim	Servite	Chase	McKay	Laguna Hills
+boys	157	815	Cons. Round 5	1	D	13-10	Seamus	Chesterton	Redondo Union	Caleb	Marroquin	Beckman
+boys	157	816	Cons. Round 5	1	D	7-4	William	Smorick	El Toro	Philip	Cabral	La Mirada
+boys	165	817	Semifinal	0	T	18-0	Christian	Stoeber	Fountain Valley	Bryan	Garcia	Yorba Linda
+boys	165	818	Semifinal	0	D	19-16	Lincoln	Casas	El Modena	Javan	Bishara	Royal
+boys	165	819	Cons. Round 7	1	MF	9-9	Daniel	Navarro	Servite	Toby	Lucas	Huntington Beach
+boys	165	820	Cons. Round 7	1	F	6-10	Alexsander	Mendoza	Corona Del Mar	Jimmie	Lutes	Foothill  (Santa Ana)
+boys	175	821	Semifinal	0	F	14-7	Adam	Salas	Los Alamitos	John	Venegas	Victor Valley
+boys	175	822	Semifinal	0	F	6-0	Jeremy	Valdez	Servite	Lennon	Tinahui	Paloma Valley
+boys	175	823	Cons. Round 5	1	T	16-1	Lucas	Michel	Aliso Niguel	Joshua	Villafana	Fountain Valley
+boys	175	824	Cons. Round 5	1	M	16-4	Yonus	Mojaddidi	Santiago  (Corona)	Fisher	Liam	Troy
+boys	190	825	Semifinal	0	T	19-3	Mason	McDonnell	Fountain Valley	Ethan	Arnold	Mayfair
+boys	190	826	Semifinal	0	D	11-4	William	Schindele	El Toro	Dimitry	Sirotnik	Santa Monica
+boys	190	827	Cons. Round 5	1	INJ	1-9	Michael	Mack	Redondo Union	Christian	Tan	Trabuco Hills
+boys	190	828	Cons. Round 5	1	D	5-4	Allan	Johnson	Yorba Linda	Leo	Mendez	Servite
+boys	215	829	Semifinal	0	F	10-5	Christian	Tapia	Porterville	Sebastian	Hamblet	Villa Park
+boys	215	830	Semifinal	0	D	7-2	Lewis	Goff	Lutheran  (Orange County)	Justin	Wang	Yorba Linda
+boys	215	831	Cons. Round 5	1	F	2-3	Colt	Palacios	Mayfair	Mikhail	Kmin	Aliso Niguel
+boys	215	832	Cons. Round 5	1	M	12-1	Gabe	Huerta	El Modena	Danny	Venegas- Rodriguez	Victor Valley
+boys	285	833	Semifinal	0	F	3-0	Zander	West	Victor Valley	Booker	Gamboa Jr.	El Modena
+boys	285	834	Semifinal	0	D	8-2	Maximus	Madrigal	Servite	Garrett	Hines	Lutheran  (Orange County)
+boys	285	835	Cons. Round 5	1	D	4-0	Jesus	Rodriguez	Fountain Valley	JoseAngel	Fernandez	La Quinta l (La Quinta)
+boys	285	836	Cons. Round 5	1	D	1-0	Hayden	Sheridan	Fountain Valley	Aiden	VillaSenor-Rosario	Trabuco Hills
+boys	106	837	Cons. Semi	1	F	5-0	Jorge	Moreno	Paloma Valley	Dempsey	Mitthof	Laguna Hills
+boys	106	838	Cons. Semi	1	M	10-0	Jacob	Isordia	Los Alamitos	Fernando	Hernandez	Victor Valley
+boys	113	839	Cons. Semi	1	D	7-3	Dylan	Duszynski	Lutheran  (Orange County)	Roman	Hanes	La Quinta l (La Quinta)
+boys	113	840	Cons. Semi	1	D	5-2	Justin	Asbury	Trabuco Hills	Joshua	Alvarado	Irvine
+boys	120	841	Cons. Semi	1	F	6-0	Diego	Arias	La Mirada	William	Robbins	Fountain Valley
+boys	120	842	Cons. Semi	1	F	3-3	Caz	Baca	Servite	Francisco	Alvarado	Highland  (Bakersfield)
+boys	126	843	Cons. Semi	1	F	10-3	Kingston	Tran	Trabuco Hills	Alek	Ramirez	Laguna Beach
+boys	126	844	Cons. Semi	1	F	2-0	Hawk	Alvarez	Mayfair	Jordan	Duszynski	Lutheran  (Orange County)
+boys	132	845	Cons. Semi	1	T	16-1	Joseph	Gonzales	Huntington Beach	Atlas	Windrath	Fountain Valley
+boys	132	846	Cons. Semi	1	F	13-14	Jonah	Juergens	Fountain Valley	Jose	Casas	Highland  (Bakersfield)
+boys	138	847	Cons. Semi	1	D	7-2	Dylan	Brown	Redondo Union	David	Golz	Trabuco Hills
+boys	138	848	Cons. Semi	1	MF	0-0	Chase	Swan	Huntington Beach	Raiden	Martinez	Aliso Niguel
+boys	144	849	Cons. Semi	1	M	9-0	Ezra	Archuleta	Lutheran  (Orange County)	Rufus	Ekberg	Santa Monica
+boys	144	850	Cons. Semi	1	D	7-5	Sebastian	Cardona Perez	Santa Ana	Will	Creech	Laguna Hills
+boys	150	851	Cons. Semi	1	D	12-9	Brandon	Montes	El Toro	Luke	Bruno Cook	Aliso Niguel
+boys	150	852	Cons. Semi	1	F	10-6	Caden	Camacho	Servite	Zakk	Daniel	El Modena
+boys	157	853	Cons. Semi	1	T	20-5	Chase	McKay	Laguna Hills	Seamus	Chesterton	Redondo Union
+boys	157	854	Cons. Semi	1	T	16-1	Kevyn	Mendez	Santa Ana	William	Smorick	El Toro
+boys	165	855	Cons. Semi	1	D	11-5	Daniel	Navarro	Servite	Bryan	Garcia	Yorba Linda
+boys	165	856	Cons. Semi	1	M	18-4	Javan	Bishara	Royal	Alexsander	Mendoza	Corona Del Mar
+boys	175	857	Cons. Semi	1	M	14-6	Lennon	Tinahui	Paloma Valley	Lucas	Michel	Aliso Niguel
+boys	175	858	Cons. Semi	1	T	17-1	John	Venegas	Victor Valley	Yonus	Mojaddidi	Santiago  (Corona)
+boys	190	859	Cons. Semi	1	T	16-1	Dimitry	Sirotnik	Santa Monica	Michael	Mack	Redondo Union
+boys	190	860	Cons. Semi	1	D	7-1	Ethan	Arnold	Mayfair	Allan	Johnson	Yorba Linda
+boys	215	861	Cons. Semi	1	D	2-2	Colt	Palacios	Mayfair	Justin	Wang	Yorba Linda
+boys	215	862	Cons. Semi	1	T	18-3	Sebastian	Hamblet	Villa Park	Gabe	Huerta	El Modena
+boys	285	863	Cons. Semi	1	D	2-1	Jesus	Rodriguez	Fountain Valley	Garrett	Hines	Lutheran  (Orange County)
+boys	285	864	Cons. Semi	1	D	2-0	Hayden	Sheridan	Fountain Valley	Booker	Gamboa Jr.	El Modena
+boys	106	865	1st Place Match	0	D	9-8	Daniel	Acuna	Servite	David	Cheltsov	Fountain Valley
+boys	106	866	3rd Place Match	1	T	16-0	Jacob	Isordia	Los Alamitos	Jorge	Moreno	Paloma Valley
+boys	106	867	5th Place Match	1	F	3-0	Fernando	Hernandez	Victor Valley	Dempsey	Mitthof	Laguna Hills
+boys	106	868	7th Place Match	1	F	4-6	Evan	Delgado	Beckman	Jaxon	Alvarez	Yorba Linda
+boys	113	869	1st Place Match	0	M	14-2	Jesse	Velasco	Fountain Valley	Grant	Everett	Santiago  (Corona)
+boys	113	870	3rd Place Match	1	F	11-6	Dylan	Duszynski	Lutheran  (Orange County)	Justin	Asbury	Trabuco Hills
+boys	113	871	5th Place Match	1	F	10-5	Joshua	Alvarado	Irvine	Roman	Hanes	La Quinta l (La Quinta)
+boys	113	872	7th Place Match	1	MF	0-0	Adan	Diaz	Beckman	Jaden	Yacuta	Porterville
+boys	120	873	1st Place Match	0	M	13-0	Andrew	Reyes Jr.	Pacifica  (Garden Grove)	Roman	Talavera	Villa Park
+boys	120	874	3rd Place Match	1	MF	0-0	Caz	Baca	Servite	Diego	Arias	La Mirada
+boys	120	875	5th Place Match	1	D	6-0	Francisco	Alvarado	Highland  (Bakersfield)	William	Robbins	Fountain Valley
+boys	120	876	7th Place Match	1	D	4-3	Joel	Frias	North Torrance	Andres	Hall	Corona Del Mar
+boys	126	877	1st Place Match	0	F	7-8	Zackery	Dickison	Pacifica  (Garden Grove)	Aaron	Gonzalez	Mater Dei
+boys	126	878	3rd Place Match	1	F	3-0	Kingston	Tran	Trabuco Hills	Hawk	Alvarez	Mayfair
+boys	126	879	5th Place Match	1	D	7-5	Alek	Ramirez	Laguna Beach	Jordan	Duszynski	Lutheran  (Orange County)
+boys	126	880	7th Place Match	1	M	14-1	Isaiah	Ramirez	North Torrance	Gael	Cueto	Westminster
+boys	132	881	1st Place Match	0	F	15-4	Massimo	Ortiz	Servite	Steven	Velasco	Victor Valley
+boys	132	882	3rd Place Match	1	MF	0-0	Joseph	Gonzales	Huntington Beach	Jonah	Juergens	Fountain Valley
+boys	132	883	5th Place Match	1	D	7-1	Atlas	Windrath	Fountain Valley	Jose	Casas	Highland  (Bakersfield)
+boys	132	884	7th Place Match	1	M	11-0	Joe	Phillips	Centennial  (Corona)	Ivan	Gopar	Santa Monica
+boys	138	885	1st Place Match	0	T	22-4	Vinnie	Gutierrez	Fountain Valley	Robert	Garcia	Servite
+boys	138	886	3rd Place Match	1	D	10-3	Dylan	Brown	Redondo Union	Chase	Swan	Huntington Beach
+boys	138	887	5th Place Match	1	MF	0-0	David	Golz	Trabuco Hills	Raiden	Martinez	Aliso Niguel
+boys	138	888	7th Place Match	1	T	16-0	Garrison	Choi	Cerritos	Marcus	Carasa	Foothill  (Santa Ana)
+boys	144	889	1st Place Match	0	INJ	12-0	Maddox	Dalebout	Beckman	Joseph	Ramirez	El Modena
+boys	144	890	3rd Place Match	1	D	6-3	Sebastian	Cardona Perez	Santa Ana	Ezra	Archuleta	Lutheran  (Orange County)
+boys	144	891	5th Place Match	1	D	3-2	Will	Creech	Laguna Hills	Rufus	Ekberg	Santa Monica
+boys	144	892	7th Place Match	1	D	7-3	Jayden	Ruiz	La Quinta l (La Quinta)	David	Gates	Mayfair
+boys	150	893	1st Place Match	0	F	9-0	Kavi	Garvey	Fountain Valley	Cameron	James	Centennial  (Corona)
+boys	150	894	3rd Place Match	1	D	12-7	Caden	Camacho	Servite	Brandon	Montes	El Toro
+boys	150	895	5th Place Match	1	M	19-5	Zakk	Daniel	El Modena	Luke	Bruno Cook	Aliso Niguel
+boys	150	896	7th Place Match	1	T	18-3	Dylan	Gojich	Paloma Valley	Jonathan	Barbosa	Redondo Union
+boys	157	897	1st Place Match	0	T	22-6	Rasik	Garvey	Fountain Valley	Hunter	Artim	Servite
+boys	157	898	3rd Place Match	1	M	19-7	Chase	McKay	Laguna Hills	Kevyn	Mendez	Santa Ana
+boys	157	899	5th Place Match	1	F	12-2	William	Smorick	El Toro	Seamus	Chesterton	Redondo Union
+boys	157	900	7th Place Match	1	FF	0-0	Philip	Cabral	La Mirada	Caleb	Marroquin	Beckman
+boys	165	901	1st Place Match	0	M	10-0	Christian	Stoeber	Fountain Valley	Lincoln	Casas	El Modena
+boys	165	902	3rd Place Match	1	D	8-1	Javan	Bishara	Royal	Daniel	Navarro	Servite
+boys	165	903	5th Place Match	1	D	4-2	Bryan	Garcia	Yorba Linda	Alexsander	Mendoza	Corona Del Mar
+boys	165	904	7th Place Match	1	FF	0-0	Jimmie	Lutes	Foothill  (Santa Ana)	Toby	Lucas	Huntington Beach
+boys	175	905	1st Place Match	0	F	3-0	Adam	Salas	Los Alamitos	Jeremy	Valdez	Servite
+boys	175	906	3rd Place Match	1	F	7-3	John	Venegas	Victor Valley	Lennon	Tinahui	Paloma Valley
+boys	175	907	5th Place Match	1	F	7-4	Lucas	Michel	Aliso Niguel	Yonus	Mojaddidi	Santiago  (Corona)
+boys	175	908	7th Place Match	1	M	15-6	Joshua	Villafana	Fountain Valley	Fisher	Liam	Troy
+boys	190	909	1st Place Match	0	M	11-1	Mason	McDonnell	Fountain Valley	William	Schindele	El Toro
+boys	190	910	3rd Place Match	1	M	14-0	Dimitry	Sirotnik	Santa Monica	Ethan	Arnold	Mayfair
+boys	190	911	5th Place Match	1	D	8-4	Allan	Johnson	Yorba Linda	Michael	Mack	Redondo Union
+boys	190	912	7th Place Match	1	MF	0-0	Leo	Mendez	Servite	Christian	Tan	Trabuco Hills
+boys	215	913	1st Place Match	0	F	3-0	Lewis	Goff	Lutheran  (Orange County)	Christian	Tapia	Porterville
+boys	215	914	3rd Place Match	1	F	13-1	Sebastian	Hamblet	Villa Park	Colt	Palacios	Mayfair
+boys	215	915	5th Place Match	1	M	8-0	Gabe	Huerta	El Modena	Justin	Wang	Yorba Linda
+boys	215	916	7th Place Match	1	MF	0-0	Danny	Venegas- Rodriguez	Victor Valley	Mikhail	Kmin	Aliso Niguel
+boys	285	917	1st Place Match	0	F	3-0	Zander	West	Victor Valley	Maximus	Madrigal	Servite
+boys	285	918	3rd Place Match	1	M	10-2	Hayden	Sheridan	Fountain Valley	Jesus	Rodriguez	Fountain Valley
+boys	285	919	5th Place Match	1	M	11-2	Booker	Gamboa Jr.	El Modena	Garrett	Hines	Lutheran  (Orange County)
+boys	285	920	7th Place Match	1	F	10-0	Aiden	VillaSenor-Rosario	Trabuco Hills	JoseAngel	Fernandez	La Quinta l (La Quinta)

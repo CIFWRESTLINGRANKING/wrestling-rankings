@@ -1,0 +1,396 @@
+# event: King of the Mountain (Rancho Cucamonga HS)
+# date: 2026-11-21
+# source: flowrestling event-hub 16379734, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	F	11-1	Benny	Martinez	Rancho Cucamonga	Mattix	Johnson	Los Osos
+boys	106	2	Champ. Round 1	0	T	25-9	Ethan	Gonzalez	Rancho Verde	Anthony	Luna	Oak Hills
+boys	106	3	Champ. Round 1	0	F	3-0	Sebastian	Rico	California (Whittier)	Emilliano	Aguirre Veloz	Pacific
+boys	106	4	Champ. Round 1	0	F	16-6	Andrew	Martinez	Rancho Cucamonga	Benjamin	Wheeler	Silver Valley
+boys	106	5	Champ. Round 1	0	F	3-0	Garrett	Clay	Santa Rosa Academy	Bradley	Pacheco	Rialto
+boys	106	6	Champ. Round 1	0	F	4-3	Jason	Barrios	Fontana	Austin	Grant	Westlake
+boys	113	7	Champ. Round 1	0	F	6-6	Anthony	Garcia	Redlands	Omar	Rangel Nunez	Covina
+boys	113	8	Champ. Round 1	0	F	7-0	Maddox	Delgado	Santa Rosa Academy	Manuel	Ortiz	Fontana
+boys	120	9	Champ. Round 1	0	F	7-0	Marko	Oropeza	Chaffey	Marcus	Hernandez	Santa Rosa Academy
+boys	120	10	Champ. Round 1	0	F	8-0	Carter	Cafaro	Santa Rosa Academy	Arsen	Rincon	South El Monte
+boys	126	11	Champ. Round 1	0	F	7-0	Bodhi	Freimuth	Redlands	Manuel	Zapata	Covina
+boys	126	12	Champ. Round 1	0	F	6-0	Ethan	Reyes	Fontana	Tyler	Do	Rancho Cucamonga
+boys	126	13	Champ. Round 1	0	F	0-0	Caleb	Jemison	Rancho Cucamonga	Abel	Gonzalez	Rialto
+boys	126	14	Champ. Round 1	0	F	15-1	Alex	Munoz	Covina	Derick	Alvarado	Fontana
+boys	126	15	Champ. Round 1	0	F	12-3	Vincent	Garcia	Serrano	Daniel	Cuellar	Rialto
+boys	126	16	Champ. Round 1	0	F	10-1	Silas	Martin	Rancho Cucamonga	Jason	Medina	Los Osos
+boys	132	17	Champ. Round 1	0	F	3-0	Daniel	Camarena	Chaffey	Gavin	Garcia	South El Monte
+boys	138	18	Champ. Round 1	0	F	15-3	Santos	Montoya	Oak Hills	Francisco	Sifuentes	Rialto
+boys	138	19	Champ. Round 1	0	F	7-0	Adrian	Muro	Rancho Cucamonga	David	Cuapio Quintana	South El Monte
+boys	138	20	Champ. Round 1	0	F	6-1	Steven	Almanza	Fontana	Joshua	Gonzales	Baldwin Park High Shcool
+boys	138	21	Champ. Round 1	0	D	12-7	Gian	Hernandez	Mark Keppel	Brian	Gutierrez	Pacific
+boys	138	22	Champ. Round 1	0	F	3-0	Brayden	Flores	Santa Rosa Academy	Caleb	Howard	Rancho Cucamonga
+boys	138	23	Champ. Round 1	0	T	15-0	Adam	Garcia	Oak Hills	Luis	Torres Abonce	Ontario High School
+boys	144	24	Champ. Round 1	0	F	3-0	Raul	Jauregui Iii	Redlands	Daniel	Munoz	Covina
+boys	144	25	Champ. Round 1	0	D	13-6	Aaiden	Gonzalez	Rancho Verde	Sam	De Fazio	Oak Hills
+boys	144	26	Champ. Round 1	0	F	10-1	Xuan	Zhou	Rancho Cucamonga	Xavier	Cordero	South El Monte B
+boys	144	27	Champ. Round 1	0	T	16-1	Jacob	Aranda	Chaffey	Kevin	Sanchez	Fontana
+boys	144	28	Champ. Round 1	0	F	5-4	Blas	Daloia	Chaffey	Mitchell	Bowlan	Silver Valley
+boys	144	29	Champ. Round 1	0	F	18-9	Angelo	Martinez	Serrano	Matthew	Ruiz	South El Monte
+boys	144	30	Champ. Round 1	0	F	3-0	Cody	Lee	Los Osos	Asher	Morgan	Santa Rosa Academy
+boys	144	31	Champ. Round 1	0	F	2-0	Chris	Solano	Redlands	Andrew	Garcia	Fontana
+boys	150	32	Champ. Round 1	0	F	3-1	Alan	Mendieta	Los Osos	Zachary	Rongavilla	Mark Keppel
+boys	150	33	Champ. Round 1	0	F	6-0	Paxton	Monreal	Chaffey	Jordan	Wright	Santa Rosa Academy
+boys	157	34	Champ. Round 1	0	F	8-0	Reese	Fields	Serrano	D`Angelo	Alvarado-Mata	Fontana
+boys	157	35	Champ. Round 1	0	F	6-6	Bryan	Villa	Fontana	Cody	Jiang	Rancho Cucamonga
+boys	157	36	Champ. Round 1	0	FF	0-0	Adrian	Martinez	Oak Hills	Andres	Samano	Pacific
+boys	165	37	Champ. Round 1	0	F	7-3	Isaac	Martinez	Oak Hills	Michael	Darr	Baldwin Park High Shcool
+boys	165	38	Champ. Round 1	0	F	17-5	Alexis	Carranza	Covina	William	Flores	Westlake
+boys	165	39	Champ. Round 1	0	F	3-0	Anthony	Herrera	South El Monte	Alejandro	Cabral	Fontana
+boys	165	40	Champ. Round 1	0	T	19-4	Daniel	Ruiz	Covina	Jorge	Gaeta	Santa Rosa Academy
+boys	165	41	Champ. Round 1	0	F	3-0	Nicholas	Linton	Oak Hills	Oliver	Diaz	Westlake
+boys	175	42	Champ. Round 1	0	F	7-0	Colton	Davis	Rancho Cucamonga	Ronnie	Reyes	Covina
+boys	175	43	Champ. Round 1	0	INJ	5-2	Wade	Russo	Oak Hills	Nathan	Estrada	Ontario High School
+boys	175	44	Champ. Round 1	0	F	3-1	Elisha	Duran	Redlands	Arley	Zamora	Silver Valley
+boys	175	45	Champ. Round 1	0	F	3-0	Andrew	Quesada	Rancho Verde	Aaron	Oropeza	Chaffey
+boys	175	46	Champ. Round 1	0	D	17-11	Jacob	Vega	Redlands	Mario	Hartford	Serrano
+boys	175	47	Champ. Round 1	0	F	3-0	Dominic	Reyes	Baldwin Park High Shcool	Jackson	Herrera-Luna	Covina
+boys	175	48	Champ. Round 1	0	F	3-0	Alfredo	Martinez	Rialto	Elijah	Mariscal	Santa Rosa Academy
+boys	175	49	Champ. Round 1	0	F	2-3	King	Jones	Rancho Cucamonga	Leo	Amaya	Pacific
+boys	190	50	Champ. Round 1	0	F	9-0	Zachary	Ortiz	Rancho Verde	Elias	Menjivar	Rancho Cucamonga
+boys	190	51	Champ. Round 1	0	F	3-0	Andy	Ly	Mark Keppel	Julian	Martinez	Baldwin Park High Shcool
+boys	190	52	Champ. Round 1	0	F	15-6	Richard	Hernandez	South El Monte	Antonio	Lopez Herrera	Palm Springs
+boys	190	53	Champ. Round 1	0	F	6-1	Jahaziel	Sanchez	Oak Hills	Alex	Hernandez	Santa Rosa Academy
+boys	190	54	Champ. Round 1	0	F	11-0	Owen	Laundis	Redlands	Johnathan	Chadwick	Silver Valley
+boys	190	55	Champ. Round 1	0	F	0-0	Josiah	Herrera	Santa Rosa Academy	Jeremiah	Okoro	Rancho Cucamonga
+boys	190	56	Champ. Round 1	0	M	12-3	David	Zamorano	Palm Springs	Axel	Veloz-Youshimatz	South El Monte B
+boys	190	57	Champ. Round 1	0	F	17-3	Jullen	Garcia-Apodaca	Los Osos	Andrew	Sanchez	Rialto
+boys	215	58	Champ. Round 1	0	F	6-1	Xavier	Ramos	Oak Hills	Jayden	George	Serrano
+boys	215	59	Champ. Round 1	0	F	3-0	Nathan	Sotelo	Rialto	Kahlil	Ashmeade	Redlands
+boys	215	60	Champ. Round 1	0	F	0-0	Bryen	Serrano	California (Whittier)	Jayden	Villanueva	Rancho Cucamonga
+boys	215	61	Champ. Round 1	0	F	0-1	Daniel	Nabor	Oak Hills	Landon	Wu	Mark Keppel
+boys	215	62	Champ. Round 1	0	F	6-1	Nathan	Hernandez	Fontana	Jaxon	Auzenne	Los Osos
+boys	285	63	Champ. Round 1	0	F	3-0	Shane	Groubert	Silver Valley	Tyler	Granger	Los Osos
+boys	285	64	Champ. Round 1	0	F	3-0	Paul	Granillo	Oak Hills	Andrew	Jimenez Morales	South El Monte B
+boys	285	65	Champ. Round 1	0	F	4-3	Lamond	Nash	Pacific	Quinn	Ayson	Rancho Cucamonga
+boys	285	66	Champ. Round 1	0	F	8-2	Caleb	Oliver	Los Osos	Aundre	Araiza	Mark Keppel
+boys	285	67	Champ. Round 1	0	F	7-0	Alex	Guzman	California (Whittier)	Angel	Ortiz Garcia	Fontana
+boys	285	68	Champ. Round 1	0	F	7-3	Isaac	Hurlock	Rancho Cucamonga	Jonathan	Castro	Pacific
+boys	106	69	Quarterfinal	0	F	8-4	Trystan	Luu	Westlake	Benny	Martinez	Rancho Cucamonga
+boys	106	70	Quarterfinal	0	D	9-5	Ethan	Gonzalez	Rancho Verde	Sebastian	Rico	California (Whittier)
+boys	106	71	Cons. Round 1	1	F	3-0	Anthony	Luna	Oak Hills	Emilliano	Aguirre Veloz	Pacific
+boys	106	72	Quarterfinal	0	F	3-0	Jude	Meza	Redlands	Andrew	Martinez	Rancho Cucamonga
+boys	106	73	Quarterfinal	0	F	3-0	Garrett	Clay	Santa Rosa Academy	Jason	Barrios	Fontana
+boys	106	74	Cons. Round 1	1	F	6-0	Bradley	Pacheco	Rialto	Austin	Grant	Westlake
+boys	113	75	Quarterfinal	0	F	3-0	Thomas	King	Los Osos	Fernardo	Barrios	South El Monte
+boys	113	76	Quarterfinal	0	D	5-1	Joshua	Quinonez	Rialto	Anthony	Garcia	Redlands
+boys	113	77	Quarterfinal	0	F	8-4	Maddox	Delgado	Santa Rosa Academy	Matthew	Malagon	Los Osos
+boys	113	78	Quarterfinal	0	T	15-0	Martin	Anthony Del Rio	Rancho Verde	Tristan	Bragg	Westlake
+boys	120	79	Champ. Round 2	0	F	6-1	Jude	Jemison	Rancho Cucamonga	King	Kennon	Pacific
+boys	120	80	Champ. Round 2	0	T	18-2	Thomas	Macias	Rialto	Noah	Hollingsworth	Silver Valley
+boys	120	81	Champ. Round 2	0	F	5-18	Andrew	Medina	Palm Springs	Marko	Oropeza	Chaffey
+boys	120	82	Champ. Round 2	0	F	7-0	Isaiah	Lira	Mark Keppel	Josiah	Matthews	Oak Hills
+boys	120	83	Champ. Round 2	0	F	3-0	Angel	Villalta	Baldwin Park High Shcool	Vincent	Ledesma	Covina
+boys	120	84	Champ. Round 2	0	M	12-0	Joshua	Medina	Los Osos	Matthew	Moreno	Rancho Verde
+boys	120	85	Champ. Round 2	0	F	15-7	Deco	Puente	Rancho Cucamonga	Carter	Cafaro	Santa Rosa Academy
+boys	126	86	Quarterfinal	0	D	5-4	Bodhi	Freimuth	Redlands	Ethan	Reyes	Fontana
+boys	126	87	Cons. Round 1	1	F	6-0	Manuel	Zapata	Covina	Tyler	Do	Rancho Cucamonga
+boys	126	88	Quarterfinal	0	T	19-3	Caleb	Jemison	Rancho Cucamonga	Jayden	Hanna	Oak Hills
+boys	126	89	Quarterfinal	0	M	11-3	Alex	Munoz	Covina	Vincent	Garcia	Serrano
+boys	126	90	Cons. Round 1	1	F	7-3	Derick	Alvarado	Fontana	Daniel	Cuellar	Rialto
+boys	126	91	Quarterfinal	0	T	17-1	Silas	Martin	Rancho Cucamonga	Adrian	Lopez	Pacific
+boys	132	92	Champ. Round 2	0	F	8-0	Luke	Vo	Redlands	Oscar	Trujillo	Pacific
+boys	132	93	Champ. Round 2	0	M	13-5	Adrian	Enciso	California (Whittier)	Alekzander	Chevalier	Mark Keppel
+boys	132	94	Champ. Round 2	0	F	3-0	Andrew	Villalpando	Redlands	N`drani	Barajas	Silver Valley
+boys	132	95	Champ. Round 2	0	F	11-0	Raul	Arambula-Testa	Pacific	Francisco	Corzo	South El Monte B
+boys	132	96	Champ. Round 2	0	F	10-0	Joseph	Hernandez	Redlands	Juan	Camacho	Rialto
+boys	132	97	Champ. Round 2	0	F	3-0	Dominick	Barraza	Covina	Raul	Sanches	Palm Springs
+boys	132	98	Champ. Round 2	0	F	3-0	Bruce	Gonzalez	Mark Keppel	Steven	Mendez	Pacific
+boys	132	99	Champ. Round 2	0	T	18-3	Daniel	Camarena	Chaffey	Evan	Schmidt	California (Whittier)
+boys	138	100	Champ. Round 2	0	F	3-0	Santos	Montoya	Oak Hills	Tyler	Stephenson	Los Osos
+boys	138	101	Champ. Round 2	0	M	8-0	Shane	Eskay	Redlands	Xavier	Rodriguez	Rancho Cucamonga
+boys	138	102	Champ. Round 2	0	F	11-7	Adrian	Muro	Rancho Cucamonga	Landon	Sunseri	Westlake
+boys	138	103	Champ. Round 2	0	F	6-2	Owen	Abenes	Los Osos	Steven	Almanza	Fontana
+boys	138	104	Champ. Round 2	0	FF	0-0	Elijah	Chavez	Fontana	Gian	Hernandez	Mark Keppel
+boys	138	105	Champ. Round 2	0	D	14-11	Brayden	Flores	Santa Rosa Academy	Rodrigo	Hernandez	Redlands
+boys	138	106	Champ. Round 2	0	F	7-2	Adam	Garcia	Oak Hills	Daniel	Gonzalez	Serrano
+boys	138	107	Champ. Round 2	0	F	3-0	Jesus	Melendrez	Los Osos	Steven	Martinez	Rialto
+boys	144	108	Quarterfinal	0	T	16-1	Raul	Jauregui Iii	Redlands	Aaiden	Gonzalez	Rancho Verde
+boys	144	109	Cons. Round 1	1	F	3-0	Sam	De Fazio	Oak Hills	Daniel	Munoz	Covina
+boys	144	110	Quarterfinal	0	F	6-1	Xuan	Zhou	Rancho Cucamonga	Jacob	Aranda	Chaffey
+boys	144	111	Cons. Round 1	1	D	16-12	Kevin	Sanchez	Fontana	Xavier	Cordero	South El Monte B
+boys	144	112	Quarterfinal	0	F	3-0	Angelo	Martinez	Serrano	Blas	Daloia	Chaffey
+boys	144	113	Cons. Round 1	1	F	6-1	Matthew	Ruiz	South El Monte	Mitchell	Bowlan	Silver Valley
+boys	144	114	Quarterfinal	0	F	6-1	Chris	Solano	Redlands	Cody	Lee	Los Osos
+boys	144	115	Cons. Round 1	1	F	4-2	Andrew	Garcia	Fontana	Asher	Morgan	Santa Rosa Academy
+boys	150	116	Champ. Round 2	0	F	3-0	Alan	Mendieta	Los Osos	Daniel	Vasquez	Chaffey
+boys	150	117	Champ. Round 2	0	F	3-0	Khale	Alston	Oak Hills	Liam	Arce	Covina
+boys	150	118	Champ. Round 2	0	F	3-0	Camilo	Ortiz	Palm Springs	Michael	Reiss	Redlands
+boys	150	119	Champ. Round 2	0	F	9-5	Joseph	Condon	Serrano	Isaiah	Hernandez	South El Monte B
+boys	150	120	Champ. Round 2	0	D	12-9	Marco	Albino	Baldwin Park High Shcool	Aaron	Ha	Los Osos
+boys	150	121	Champ. Round 2	0	F	2-8	Ramses	Vasquez	Redlands	Steven	Hernandez	California (Whittier)
+boys	150	122	Champ. Round 2	0	T	17-2	Diego	Zaragoza	South El Monte	Rylan	Dokie	Silver Valley
+boys	150	123	Champ. Round 2	0	F	10-11	Clyde	Streeter	Serrano	Paxton	Monreal	Chaffey
+boys	157	124	Champ. Round 2	0	F	15-5	Zaedan	Holmes	Redlands	Christopher	Green	Los Osos
+boys	157	125	Champ. Round 2	0	T	19-3	Reese	Fields	Serrano	Isaiah	Gomez	Covina
+boys	157	126	Champ. Round 2	0	F	10-0	Julian	Daloia	Chaffey	Bryan	Villa	Fontana
+boys	157	127	Champ. Round 2	0	F	2-3	Jayden	Lindahl	Santa Rosa Academy	Dilver	Ramirez	Palm Springs
+boys	157	128	Champ. Round 2	0	M	13-1	Marcus	Peters	Chaffey	Joshua	Manguin	Rancho Cucamonga
+boys	157	129	Champ. Round 2	0	F	3-0	Adrian	Martinez	Oak Hills	luke	fornelli	Redlands
+boys	157	130	Champ. Round 2	0	F	7-0	Adrian	Jimenez	Fontana	Feng	Han	Mark Keppel
+boys	157	131	Champ. Round 2	0	F	7-1	Adam	Hebbert	Rancho Cucamonga	Jaycob	Martinez,	South El Monte
+boys	165	132	Quarterfinal	0	F	6-0	Dominick	Gates	Rancho Cucamonga	Isaac	Martinez	Oak Hills
+boys	165	133	Quarterfinal	0	T	19-4	Alexis	Carranza	Covina	Anthony	Herrera	South El Monte
+boys	165	134	Cons. Round 1	1	T	23-5	Alejandro	Cabral	Fontana	William	Flores	Westlake
+boys	165	135	Quarterfinal	0	D	10-3	Robert	Perez	California (Whittier)	Daniel	Ruiz	Covina
+boys	165	136	Quarterfinal	0	F	14-1	Nicholas	Linton	Oak Hills	Noah	Gonzalez	Mark Keppel
+boys	175	137	Quarterfinal	0	F	12-3	Colton	Davis	Rancho Cucamonga	Wade	Russo	Oak Hills
+boys	175	138	Cons. Round 1	1	FF	0-0	Ronnie	Reyes	Covina	Nathan	Estrada	Ontario High School
+boys	175	139	Quarterfinal	0	F	10-0	Andrew	Quesada	Rancho Verde	Elisha	Duran	Redlands
+boys	175	140	Cons. Round 1	1	F	9-1	Aaron	Oropeza	Chaffey	Arley	Zamora	Silver Valley
+boys	175	141	Quarterfinal	0	F	10-7	Dominic	Reyes	Baldwin Park High Shcool	Jacob	Vega	Redlands
+boys	175	142	Cons. Round 1	1	M	22-10	Mario	Hartford	Serrano	Jackson	Herrera-Luna	Covina
+boys	175	143	Quarterfinal	0	F	12-8	Alfredo	Martinez	Rialto	King	Jones	Rancho Cucamonga
+boys	175	144	Cons. Round 1	1	F	7-0	Leo	Amaya	Pacific	Elijah	Mariscal	Santa Rosa Academy
+boys	190	145	Quarterfinal	0	F	4-3	Zachary	Ortiz	Rancho Verde	Andy	Ly	Mark Keppel
+boys	190	146	Cons. Round 1	1	F	3-1	Elias	Menjivar	Rancho Cucamonga	Julian	Martinez	Baldwin Park High Shcool
+boys	190	147	Quarterfinal	0	F	5-0	Jahaziel	Sanchez	Oak Hills	Richard	Hernandez	South El Monte
+boys	190	148	Cons. Round 1	1	F	3-0	Alex	Hernandez	Santa Rosa Academy	Antonio	Lopez Herrera	Palm Springs
+boys	190	149	Quarterfinal	0	F	3-0	Owen	Laundis	Redlands	Josiah	Herrera	Santa Rosa Academy
+boys	190	150	Cons. Round 1	1	F	14-3	Johnathan	Chadwick	Silver Valley	Jeremiah	Okoro	Rancho Cucamonga
+boys	190	151	Quarterfinal	0	F	13-2	Jullen	Garcia-Apodaca	Los Osos	David	Zamorano	Palm Springs
+boys	190	152	Cons. Round 1	1	F	7-5	Andrew	Sanchez	Rialto	Axel	Veloz-Youshimatz	South El Monte B
+boys	215	153	Quarterfinal	0	F	3-0	Xavier	Ramos	Oak Hills	Rocco	DePhillippo	Santa Rosa Academy
+boys	215	154	Quarterfinal	0	D	7-1	Xavier	Gomez	Pacific	Nathan	Sotelo	Rialto
+boys	215	155	Quarterfinal	0	F	3-0	Bryen	Serrano	California (Whittier)	Ely	Parra	Pacific
+boys	215	156	Quarterfinal	0	D	11-6	Nathan	Hernandez	Fontana	Daniel	Nabor	Oak Hills
+boys	215	157	Cons. Round 1	1	F	7-2	Jaxon	Auzenne	Los Osos	Landon	Wu	Mark Keppel
+boys	285	158	Quarterfinal	0	F	5-0	Emiliano	Martinez	Redlands	Shane	Groubert	Silver Valley
+boys	285	159	Quarterfinal	0	F	12-3	Paul	Granillo	Oak Hills	Lamond	Nash	Pacific
+boys	285	160	Cons. Round 1	1	F	11-0	Quinn	Ayson	Rancho Cucamonga	Andrew	Jimenez Morales	South El Monte B
+boys	285	161	Quarterfinal	0	INJ	7-1	Caleb	Oliver	Los Osos	Jonathan	Gonzalez	South El Monte
+boys	285	162	Quarterfinal	0	F	3-1	Isaac	Hurlock	Rancho Cucamonga	Alex	Guzman	California (Whittier)
+boys	285	163	Cons. Round 1	1	F	3-0	Jonathan	Castro	Pacific	Angel	Ortiz Garcia	Fontana
+boys	106	164	Cons. Round 2	1	F	3-1	Mattix	Johnson	Los Osos	Jason	Barrios	Fontana
+boys	106	165	Cons. Round 2	1	D	16-9	Anthony	Luna	Oak Hills	Andrew	Martinez	Rancho Cucamonga
+boys	106	166	Cons. Round 2	1	F	3-0	Sebastian	Rico	California (Whittier)	Benjamin	Wheeler	Silver Valley
+boys	106	167	Cons. Round 2	1	M	9-0	Benny	Martinez	Rancho Cucamonga	Bradley	Pacheco	Rialto
+boys	113	168	Cons. Round 2	1	F	3-0	Matthew	Malagon	Los Osos	Omar	Rangel Nunez	Covina
+boys	113	169	Cons. Round 2	1	D	7-3	Manuel	Ortiz	Fontana	Anthony	Garcia	Redlands
+boys	120	170	Quarterfinal	0	T	16-1	Jude	Jemison	Rancho Cucamonga	Devin	Morales	Serrano
+boys	120	171	Quarterfinal	0	D	13-11	Thomas	Macias	Rialto	Andrew	Medina	Palm Springs
+boys	120	172	Cons. Round 2	1	T	16-1	Josiah	Matthews	Oak Hills	Marcus	Hernandez	Santa Rosa Academy
+boys	120	173	Quarterfinal	0	F	3-0	Isaiah	Lira	Mark Keppel	Angel	Villalta	Baldwin Park High Shcool
+boys	120	174	Quarterfinal	0	F	6-5	Deco	Puente	Rancho Cucamonga	Joshua	Medina	Los Osos
+boys	120	175	Cons. Round 2	1	T	20-2	Arsen	Rincon	South El Monte	King	Kennon	Pacific
+boys	126	176	Cons. Round 2	1	F	3-0	Manuel	Zapata	Covina	Adrian	Lopez	Pacific
+boys	126	177	Cons. Round 2	1	T	21-6	Vincent	Garcia	Serrano	Abel	Gonzalez	Rialto
+boys	126	178	Cons. Round 2	1	F	3-0	Jayden	Hanna	Oak Hills	Derick	Alvarado	Fontana
+boys	126	179	Cons. Round 2	1	F	4-0	Ethan	Reyes	Fontana	Jason	Medina	Los Osos
+boys	132	180	Quarterfinal	0	F	6-0	Luke	Vo	Redlands	Adrian	Enciso	California (Whittier)
+boys	132	181	Quarterfinal	0	F	7-1	Andrew	Villalpando	Redlands	Raul	Arambula-Testa	Pacific
+boys	132	182	Quarterfinal	0	F	10-3	Joseph	Hernandez	Redlands	Dominick	Barraza	Covina
+boys	132	183	Quarterfinal	0	F	7-3	Daniel	Camarena	Chaffey	Bruce	Gonzalez	Mark Keppel
+boys	132	184	Cons. Round 2	1	F	3-5	Oscar	Trujillo	Pacific	Gavin	Garcia	South El Monte
+boys	138	185	Quarterfinal	0	F	3-0	Santos	Montoya	Oak Hills	Shane	Eskay	Redlands
+boys	138	186	Cons. Round 2	1	F	13-0	Francisco	Sifuentes	Rialto	Steven	Martinez	Rialto
+boys	138	187	Quarterfinal	0	F	11-2	Owen	Abenes	Los Osos	Adrian	Muro	Rancho Cucamonga
+boys	138	188	Cons. Round 2	1	F	16-4	Rodrigo	Hernandez	Redlands	David	Cuapio Quintana	South El Monte
+boys	138	189	Cons. Round 2	1	FF	0-0	Joshua	Gonzales	Baldwin Park High Shcool	Gian	Hernandez	Mark Keppel
+boys	138	190	Quarterfinal	0	F	3-1	Brayden	Flores	Santa Rosa Academy	Elijah	Chavez	Fontana
+boys	138	191	Cons. Round 2	1	F	3-0	Brian	Gutierrez	Pacific	Steven	Almanza	Fontana
+boys	138	192	Cons. Round 2	1	F	11-0	Landon	Sunseri	Westlake	Caleb	Howard	Rancho Cucamonga
+boys	138	193	Quarterfinal	0	T	15-0	Jesus	Melendrez	Los Osos	Adam	Garcia	Oak Hills
+boys	138	194	Cons. Round 2	1	F	5-7	Luis	Torres Abonce	Ontario High School	Xavier	Rodriguez	Rancho Cucamonga
+boys	144	195	Cons. Round 2	1	D	7-6	Cody	Lee	Los Osos	Sam	De Fazio	Oak Hills
+boys	144	196	Cons. Round 2	1	F	0-0	Blas	Daloia	Chaffey	Kevin	Sanchez	Fontana
+boys	144	197	Cons. Round 2	1	F	5-1	Matthew	Ruiz	South El Monte	Jacob	Aranda	Chaffey
+boys	144	198	Cons. Round 2	1	F	13-1	Aaiden	Gonzalez	Rancho Verde	Andrew	Garcia	Fontana
+boys	150	199	Quarterfinal	0	F	3-0	Alan	Mendieta	Los Osos	Khale	Alston	Oak Hills
+boys	150	200	Cons. Round 2	1	F	2-5	Paxton	Monreal	Chaffey	Zachary	Rongavilla	Mark Keppel
+boys	150	201	Quarterfinal	0	M	11-2	Camilo	Ortiz	Palm Springs	Joseph	Condon	Serrano
+boys	150	202	Quarterfinal	0	F	9-2	Marco	Albino	Baldwin Park High Shcool	Ramses	Vasquez	Redlands
+boys	150	203	Quarterfinal	0	T	18-3	Clyde	Streeter	Serrano	Diego	Zaragoza	South El Monte
+boys	150	204	Cons. Round 2	1	F	3-0	Daniel	Vasquez	Chaffey	Jordan	Wright	Santa Rosa Academy
+boys	157	205	Quarterfinal	0	F	3-0	Zaedan	Holmes	Redlands	Reese	Fields	Serrano
+boys	157	206	Cons. Round 2	1	F	3-0	D`Angelo	Alvarado-Mata	Fontana	Feng	Han	Mark Keppel
+boys	157	207	Quarterfinal	0	T	19-3	Julian	Daloia	Chaffey	Jayden	Lindahl	Santa Rosa Academy
+boys	157	208	Cons. Round 2	1	F	11-2	Cody	Jiang	Rancho Cucamonga	luke	fornelli	Redlands
+boys	157	210	Cons. Round 2	1	F	6-0	Bryan	Villa	Fontana	Andres	Samano	Pacific
+boys	157	211	Quarterfinal	0	D	10-9	Adam	Hebbert	Rancho Cucamonga	Adrian	Jimenez	Fontana
+boys	165	212	Cons. Round 2	1	F	7-4	Michael	Darr	Baldwin Park High Shcool	Noah	Gonzalez	Mark Keppel
+boys	165	213	Cons. Round 2	1	F	0-3	Daniel	Ruiz	Covina	Alejandro	Cabral	Fontana
+boys	165	214	Cons. Round 2	1	F	6-3	Anthony	Herrera	South El Monte	Jorge	Gaeta	Santa Rosa Academy
+boys	165	215	Cons. Round 2	1	F	8-0	Isaac	Martinez	Oak Hills	Oliver	Diaz	Westlake
+boys	175	216	Cons. Round 2	1	F	4-4	King	Jones	Rancho Cucamonga	Ronnie	Reyes	Covina
+boys	175	217	Cons. Round 2	1	F	8-0	Jacob	Vega	Redlands	Aaron	Oropeza	Chaffey
+boys	175	218	Cons. Round 2	1	F	19-6	Mario	Hartford	Serrano	Elisha	Duran	Redlands
+boys	175	219	Cons. Round 2	1	F	9-8	Wade	Russo	Oak Hills	Leo	Amaya	Pacific
+boys	190	220	Cons. Round 2	1	F	11-3	Elias	Menjivar	Rancho Cucamonga	David	Zamorano	Palm Springs
+boys	190	221	Cons. Round 2	1	F	12-6	Alex	Hernandez	Santa Rosa Academy	Josiah	Herrera	Santa Rosa Academy
+boys	190	222	Cons. Round 2	1	F	9-2	Johnathan	Chadwick	Silver Valley	Richard	Hernandez	South El Monte
+boys	190	223	Cons. Round 2	1	F	3-0	Andy	Ly	Mark Keppel	Andrew	Sanchez	Rialto
+boys	215	224	Cons. Round 2	1	M	15-7	Jayden	George	Serrano	Daniel	Nabor	Oak Hills
+boys	215	225	Cons. Round 2	1	F	3-0	Kahlil	Ashmeade	Redlands	Ely	Parra	Pacific
+boys	215	226	Cons. Round 2	1	D	14-12	Jayden	Villanueva	Rancho Cucamonga	Nathan	Sotelo	Rialto
+boys	215	227	Cons. Round 2	1	F	9-0	Jaxon	Auzenne	Los Osos	Rocco	DePhillippo	Santa Rosa Academy
+boys	285	228	Cons. Round 2	1	F	3-0	Alex	Guzman	California (Whittier)	Tyler	Granger	Los Osos
+boys	285	229	Cons. Round 2	1	MF	0-0	Quinn	Ayson	Rancho Cucamonga	Jonathan	Gonzalez	South El Monte
+boys	285	230	Cons. Round 2	1	F	9-0	Lamond	Nash	Pacific	Aundre	Araiza	Mark Keppel
+boys	285	231	Cons. Round 2	1	F	4-8	Jonathan	Castro	Pacific	Shane	Groubert	Silver Valley
+boys	106	232	Semifinal	0	F	9-1	Trystan	Luu	Westlake	Ethan	Gonzalez	Rancho Verde
+boys	106	233	Semifinal	0	F	7-4	Garrett	Clay	Santa Rosa Academy	Jude	Meza	Redlands
+boys	106	234	Cons. Round 3	1	F	3-0	Mattix	Johnson	Los Osos	Anthony	Luna	Oak Hills
+boys	106	235	Cons. Round 3	1	F	6-0	Benny	Martinez	Rancho Cucamonga	Sebastian	Rico	California (Whittier)
+boys	113	236	Semifinal	0	D	8-5	Joshua	Quinonez	Rialto	Thomas	King	Los Osos
+boys	113	237	Semifinal	0	T	16-0	Martin	Anthony Del Rio	Rancho Verde	Maddox	Delgado	Santa Rosa Academy
+boys	113	238	Cons. Round 3	1	F	7-12	Tristan	Bragg	Westlake	Matthew	Malagon	Los Osos
+boys	113	239	Cons. Round 3	1	F	0-8	Manuel	Ortiz	Fontana	Fernardo	Barrios	South El Monte
+boys	120	240	Semifinal	0	F	12-2	Jude	Jemison	Rancho Cucamonga	Thomas	Macias	Rialto
+boys	120	241	Semifinal	0	F	6-0	Deco	Puente	Rancho Cucamonga	Isaiah	Lira	Mark Keppel
+boys	120	242	Cons. Round 3	1	F	2-3	Andrew	Medina	Palm Springs	Devin	Morales	Serrano
+boys	120	243	Cons. Round 3	1	F	3-0	Joshua	Medina	Los Osos	Angel	Villalta	Baldwin Park High Shcool
+boys	120	244	Cons. Round 3	1	F	7-15	Matthew	Moreno	Rancho Verde	Carter	Cafaro	Santa Rosa Academy
+boys	120	245	Cons. Round 3	1	T	16-1	Josiah	Matthews	Oak Hills	Vincent	Ledesma	Covina
+boys	120	246	Cons. Round 3	1	F	3-0	Marko	Oropeza	Chaffey	Noah	Hollingsworth	Silver Valley
+boys	126	247	Semifinal	0	T	16-0	Bodhi	Freimuth	Redlands	Caleb	Jemison	Rancho Cucamonga
+boys	126	248	Semifinal	0	F	3-0	Alex	Munoz	Covina	Silas	Martin	Rancho Cucamonga
+boys	126	249	Cons. Round 3	1	INJ	3-0	Vincent	Garcia	Serrano	Manuel	Zapata	Covina
+boys	126	250	Cons. Round 3	1	F	7-0	Ethan	Reyes	Fontana	Jayden	Hanna	Oak Hills
+boys	132	251	Semifinal	0	FF	0-0	Luke	Vo	Redlands	Andrew	Villalpando	Redlands
+boys	132	252	Semifinal	0	F	18-7	Daniel	Camarena	Chaffey	Joseph	Hernandez	Redlands
+boys	132	253	Cons. Round 3	1	F	10-1	Adrian	Enciso	California (Whittier)	Raul	Arambula-Testa	Pacific
+boys	132	254	Cons. Round 3	1	F	3-0	Bruce	Gonzalez	Mark Keppel	Dominick	Barraza	Covina
+boys	132	255	Cons. Round 3	1	F	0-0	Evan	Schmidt	California (Whittier)	Steven	Mendez	Pacific
+boys	132	256	Cons. Round 3	1	F	0-0	Juan	Camacho	Rialto	Raul	Sanches	Palm Springs
+boys	132	257	Cons. Round 3	1	F	4-3	Francisco	Corzo	South El Monte B	N`drani	Barajas	Silver Valley
+boys	132	258	Cons. Round 3	1	D	7-6	Alekzander	Chevalier	Mark Keppel	Oscar	Trujillo	Pacific
+boys	138	259	Semifinal	0	F	2-3	Santos	Montoya	Oak Hills	Owen	Abenes	Los Osos
+boys	138	260	Semifinal	0	F	2-3	Jesus	Melendrez	Los Osos	Brayden	Flores	Santa Rosa Academy
+boys	138	261	Cons. Round 3	1	F	6-1	Adrian	Muro	Rancho Cucamonga	Shane	Eskay	Redlands
+boys	138	262	Cons. Round 3	1	F	3-0	Adam	Garcia	Oak Hills	Elijah	Chavez	Fontana
+boys	138	263	Cons. Round 3	1	F	6-0	Francisco	Sifuentes	Rialto	Daniel	Gonzalez	Serrano
+boys	138	264	Cons. Round 3	1	F	5-4	Rodrigo	Hernandez	Redlands	Joshua	Gonzales	Baldwin Park High Shcool
+boys	138	265	Cons. Round 3	1	M	9-1	Brian	Gutierrez	Pacific	Landon	Sunseri	Westlake
+boys	138	266	Cons. Round 3	1	T	21-3	Tyler	Stephenson	Los Osos	Luis	Torres Abonce	Ontario High School
+boys	144	267	Semifinal	0	F	7-9	Raul	Jauregui Iii	Redlands	Xuan	Zhou	Rancho Cucamonga
+boys	144	268	Semifinal	0	T	17-0	Angelo	Martinez	Serrano	Chris	Solano	Redlands
+boys	144	269	Cons. Round 3	1	M	14-1	Blas	Daloia	Chaffey	Cody	Lee	Los Osos
+boys	144	270	Cons. Round 3	1	F	6-1	Matthew	Ruiz	South El Monte	Aaiden	Gonzalez	Rancho Verde
+boys	150	271	Semifinal	0	T	16-1	Alan	Mendieta	Los Osos	Camilo	Ortiz	Palm Springs
+boys	150	272	Semifinal	0	F	3-0	Marco	Albino	Baldwin Park High Shcool	Clyde	Streeter	Serrano
+boys	150	273	Cons. Round 3	1	F	3-0	Khale	Alston	Oak Hills	Joseph	Condon	Serrano
+boys	150	274	Cons. Round 3	1	F	4-0	Ramses	Vasquez	Redlands	Diego	Zaragoza	South El Monte
+boys	150	275	Cons. Round 3	1	F	6-1	Paxton	Monreal	Chaffey	Rylan	Dokie	Silver Valley
+boys	150	276	Cons. Round 3	1	F	11-2	Aaron	Ha	Los Osos	Steven	Hernandez	California (Whittier)
+boys	150	277	Cons. Round 3	1	F	3-0	Isaiah	Hernandez	South El Monte B	Michael	Reiss	Redlands
+boys	150	278	Cons. Round 3	1	D	19-18	Daniel	Vasquez	Chaffey	Liam	Arce	Covina
+boys	157	279	Semifinal	0	M	14-6	Zaedan	Holmes	Redlands	Julian	Daloia	Chaffey
+boys	157	280	Semifinal	0	D	9-2	Adam	Hebbert	Rancho Cucamonga	Adrian	Martinez	Oak Hills
+boys	157	281	Cons. Round 3	1	F	3-0	Reese	Fields	Serrano	Jayden	Lindahl	Santa Rosa Academy
+boys	157	282	Cons. Round 3	1	F	0-3	Marcus	Peters	Chaffey	Adrian	Jimenez	Fontana
+boys	157	283	Cons. Round 3	1	F	3-0	D`Angelo	Alvarado-Mata	Fontana	Jaycob	Martinez,	South El Monte
+boys	157	284	Cons. Round 3	1	F	3-0	Joshua	Manguin	Rancho Cucamonga	Cody	Jiang	Rancho Cucamonga
+boys	157	285	Cons. Round 3	1	M	11-3	Bryan	Villa	Fontana	Dilver	Ramirez	Palm Springs
+boys	157	286	Cons. Round 3	1	MF	0-0	Isaiah	Gomez	Covina	Christopher	Green	Los Osos
+boys	165	287	Semifinal	0	F	3-0	Dominick	Gates	Rancho Cucamonga	Alexis	Carranza	Covina
+boys	165	288	Semifinal	0	F	9-1	Nicholas	Linton	Oak Hills	Robert	Perez	California (Whittier)
+boys	165	289	Cons. Round 3	1	F	3-9	Michael	Darr	Baldwin Park High Shcool	Daniel	Ruiz	Covina
+boys	165	290	Cons. Round 3	1	F	7-0	Isaac	Martinez	Oak Hills	Anthony	Herrera	South El Monte
+boys	175	291	Semifinal	0	F	3-0	Colton	Davis	Rancho Cucamonga	Andrew	Quesada	Rancho Verde
+boys	175	292	Semifinal	0	D	10-7	Dominic	Reyes	Baldwin Park High Shcool	Alfredo	Martinez	Rialto
+boys	175	293	Cons. Round 3	1	M	17-9	Jacob	Vega	Redlands	King	Jones	Rancho Cucamonga
+boys	175	294	Cons. Round 3	1	F	11-0	Wade	Russo	Oak Hills	Mario	Hartford	Serrano
+boys	190	295	Semifinal	0	M	12-3	Zachary	Ortiz	Rancho Verde	Jahaziel	Sanchez	Oak Hills
+boys	190	296	Semifinal	0	M	14-3	Jullen	Garcia-Apodaca	Los Osos	Owen	Laundis	Redlands
+boys	190	297	Cons. Round 3	1	F	3-0	Alex	Hernandez	Santa Rosa Academy	Elias	Menjivar	Rancho Cucamonga
+boys	190	298	Cons. Round 3	1	F	11-4	Andy	Ly	Mark Keppel	Johnathan	Chadwick	Silver Valley
+boys	215	299	Semifinal	0	F	14-1	Xavier	Ramos	Oak Hills	Xavier	Gomez	Pacific
+boys	215	300	Semifinal	0	F	5-3	Nathan	Hernandez	Fontana	Bryen	Serrano	California (Whittier)
+boys	215	301	Cons. Round 3	1	F	3-0	Jayden	George	Serrano	Kahlil	Ashmeade	Redlands
+boys	215	302	Cons. Round 3	1	F	3-0	Jayden	Villanueva	Rancho Cucamonga	Jaxon	Auzenne	Los Osos
+boys	285	303	Semifinal	0	F	5-3	Emiliano	Martinez	Redlands	Paul	Granillo	Oak Hills
+boys	285	304	Semifinal	0	F	1-3	Isaac	Hurlock	Rancho Cucamonga	Caleb	Oliver	Los Osos
+boys	285	305	Cons. Round 3	1	F	7-0	Alex	Guzman	California (Whittier)	Quinn	Ayson	Rancho Cucamonga
+boys	285	306	Cons. Round 3	1	F	8-5	Lamond	Nash	Pacific	Jonathan	Castro	Pacific
+boys	106	307	Cons. Semi	1	F	10-0	Mattix	Johnson	Los Osos	Ethan	Gonzalez	Rancho Verde
+boys	106	308	Cons. Semi	1	D	14-7	Jude	Meza	Redlands	Benny	Martinez	Rancho Cucamonga
+boys	113	309	Cons. Semi	1	F	9-4	Thomas	King	Los Osos	Tristan	Bragg	Westlake
+boys	113	310	Cons. Semi	1	F	5-0	Maddox	Delgado	Santa Rosa Academy	Manuel	Ortiz	Fontana
+boys	120	311	Cons. Round 4	1	F	9-0	Isaiah	Lira	Mark Keppel	Andrew	Medina	Palm Springs
+boys	120	312	Cons. Round 4	1	F	3-1	Joshua	Medina	Los Osos	Thomas	Macias	Rialto
+boys	120	313	Cons. Round 4	1	D	8-2	Josiah	Matthews	Oak Hills	Matthew	Moreno	Rancho Verde
+boys	120	314	Cons. Round 4	1	F	8-0	Marko	Oropeza	Chaffey	Arsen	Rincon	South El Monte
+boys	126	315	Cons. Semi	1	F	2-3	Vincent	Garcia	Serrano	Caleb	Jemison	Rancho Cucamonga
+boys	126	316	Cons. Semi	1	F	6-1	Ethan	Reyes	Fontana	Silas	Martin	Rancho Cucamonga
+boys	132	317	Cons. Round 4	1	F	8-5	Adrian	Enciso	California (Whittier)	Joseph	Hernandez	Redlands
+boys	132	318	Cons. Round 4	1	T	17-1	Bruce	Gonzalez	Mark Keppel	Andrew	Villalpando	Redlands
+boys	132	319	Cons. Round 4	1	F	3-0	Evan	Schmidt	California (Whittier)	Juan	Camacho	Rialto
+boys	132	320	Cons. Round 4	1	F	3-0	Alekzander	Chevalier	Mark Keppel	Francisco	Corzo	South El Monte B
+boys	138	321	Cons. Round 4	1	F	8-2	Adrian	Muro	Rancho Cucamonga	Brayden	Flores	Santa Rosa Academy
+boys	138	322	Cons. Round 4	1	F	6-0	Owen	Abenes	Los Osos	Adam	Garcia	Oak Hills
+boys	138	323	Cons. Round 4	1	F	9-1	Francisco	Sifuentes	Rialto	Rodrigo	Hernandez	Redlands
+boys	138	324	Cons. Round 4	1	F	3-0	Brian	Gutierrez	Pacific	Tyler	Stephenson	Los Osos
+boys	144	325	Cons. Semi	1	T	16-1	Xuan	Zhou	Rancho Cucamonga	Blas	Daloia	Chaffey
+boys	144	326	Cons. Semi	1	D	13-9	Matthew	Ruiz	South El Monte	Chris	Solano	Redlands
+boys	150	327	Cons. Round 4	1	F	3-0	Khale	Alston	Oak Hills	Clyde	Streeter	Serrano
+boys	150	328	Cons. Round 4	1	F	12-6	Camilo	Ortiz	Palm Springs	Ramses	Vasquez	Redlands
+boys	150	329	Cons. Round 4	1	F	0-1	Paxton	Monreal	Chaffey	Aaron	Ha	Los Osos
+boys	150	330	Cons. Round 4	1	F	3-0	Isaiah	Hernandez	South El Monte B	Daniel	Vasquez	Chaffey
+boys	157	331	Cons. Round 4	1	D	8-4	Adrian	Martinez	Oak Hills	Reese	Fields	Serrano
+boys	157	332	Cons. Round 4	1	T	16-1	Julian	Daloia	Chaffey	Marcus	Peters	Chaffey
+boys	157	333	Cons. Round 4	1	F	12-1	D`Angelo	Alvarado-Mata	Fontana	Joshua	Manguin	Rancho Cucamonga
+boys	157	334	Cons. Round 4	1	F	11-7	Bryan	Villa	Fontana	Isaiah	Gomez	Covina
+boys	165	335	Cons. Semi	1	F	9-2	Alexis	Carranza	Covina	Michael	Darr	Baldwin Park High Shcool
+boys	165	336	Cons. Semi	1	F	3-12	Isaac	Martinez	Oak Hills	Robert	Perez	California (Whittier)
+boys	175	337	Cons. Semi	1	F	3-0	Andrew	Quesada	Rancho Verde	Jacob	Vega	Redlands
+boys	175	338	Cons. Semi	1	D	13-10	Alfredo	Martinez	Rialto	Wade	Russo	Oak Hills
+boys	190	339	Cons. Semi	1	F	7-0	Jahaziel	Sanchez	Oak Hills	Alex	Hernandez	Santa Rosa Academy
+boys	190	340	Cons. Semi	1	F	3-0	Owen	Laundis	Redlands	Andy	Ly	Mark Keppel
+boys	215	341	Cons. Semi	1	F	3-0	Jayden	George	Serrano	Xavier	Gomez	Pacific
+boys	215	342	Cons. Semi	1	F	3-0	Bryen	Serrano	California (Whittier)	Jayden	Villanueva	Rancho Cucamonga
+boys	285	343	Cons. Semi	1	F	3-0	Paul	Granillo	Oak Hills	Alex	Guzman	California (Whittier)
+boys	285	344	Cons. Semi	1	F	3-0	Lamond	Nash	Pacific	Caleb	Oliver	Los Osos
+boys	106	345	1st Place Match	0	M	16-7	Garrett	Clay	Santa Rosa Academy	Trystan	Luu	Westlake
+boys	106	346	3rd Place Match	1	F	2-0	Mattix	Johnson	Los Osos	Jude	Meza	Redlands
+boys	106	347	5th Place Match	1	F	14-0	Benny	Martinez	Rancho Cucamonga	Ethan	Gonzalez	Rancho Verde
+boys	113	348	1st Place Match	0	F	11-0	Martin	Anthony Del Rio	Rancho Verde	Joshua	Quinonez	Rialto
+boys	113	349	3rd Place Match	1	F	7-11	Thomas	King	Los Osos	Maddox	Delgado	Santa Rosa Academy
+boys	113	350	5th Place Match	1	F	4-0	Tristan	Bragg	Westlake	Manuel	Ortiz	Fontana
+boys	120	351	1st Place Match	0	D	15-8	Jude	Jemison	Rancho Cucamonga	Deco	Puente	Rancho Cucamonga
+boys	120	352	3rd Place Match	1	F	11-3	Isaiah	Lira	Mark Keppel	Joshua	Medina	Los Osos
+boys	120	353	5th Place Match	1	T	21-3	Andrew	Medina	Palm Springs	Thomas	Macias	Rialto
+boys	120	354	Consolation 1st	1	F	10-8	Josiah	Matthews	Oak Hills	Marko	Oropeza	Chaffey
+boys	126	355	1st Place Match	0	D	8-1	Bodhi	Freimuth	Redlands	Alex	Munoz	Covina
+boys	126	356	3rd Place Match	1	T	16-0	Ethan	Reyes	Fontana	Vincent	Garcia	Serrano
+boys	126	357	5th Place Match	1	F	10-0	Silas	Martin	Rancho Cucamonga	Caleb	Jemison	Rancho Cucamonga
+boys	132	358	1st Place Match	0	F	3-0	Luke	Vo	Redlands	Daniel	Camarena	Chaffey
+boys	132	359	3rd Place Match	1	F	3-0	Adrian	Enciso	California (Whittier)	Bruce	Gonzalez	Mark Keppel
+boys	132	360	5th Place Match	1	F	3-0	Andrew	Villalpando	Redlands	Joseph	Hernandez	Redlands
+boys	132	361	Consolation 1st	1	D	9-5	Evan	Schmidt	California (Whittier)	Alekzander	Chevalier	Mark Keppel
+boys	138	362	1st Place Match	0	F	4-9	Santos	Montoya	Oak Hills	Jesus	Melendrez	Los Osos
+boys	138	363	3rd Place Match	1	F	9-0	Owen	Abenes	Los Osos	Adrian	Muro	Rancho Cucamonga
+boys	138	364	5th Place Match	1	F	3-0	Adam	Garcia	Oak Hills	Brayden	Flores	Santa Rosa Academy
+boys	138	365	Consolation 1st	1	F	8-0	Brian	Gutierrez	Pacific	Francisco	Sifuentes	Rialto
+boys	144	366	1st Place Match	0	T	17-2	Raul	Jauregui Iii	Redlands	Angelo	Martinez	Serrano
+boys	144	367	3rd Place Match	1	F	7-3	Xuan	Zhou	Rancho Cucamonga	Matthew	Ruiz	South El Monte
+boys	144	368	5th Place Match	1	F	6-0	Chris	Solano	Redlands	Blas	Daloia	Chaffey
+boys	150	369	1st Place Match	0	F	13-3	Alan	Mendieta	Los Osos	Marco	Albino	Baldwin Park High Shcool
+boys	150	370	3rd Place Match	1	F	7-0	Khale	Alston	Oak Hills	Camilo	Ortiz	Palm Springs
+boys	150	371	5th Place Match	1	F	6-3	Clyde	Streeter	Serrano	Ramses	Vasquez	Redlands
+boys	150	372	Consolation 1st	1	T	15-0	Paxton	Monreal	Chaffey	Isaiah	Hernandez	South El Monte B
+boys	157	373	1st Place Match	0	D	3-2	Adam	Hebbert	Rancho Cucamonga	Zaedan	Holmes	Redlands
+boys	157	374	3rd Place Match	1	F	3-0	Julian	Daloia	Chaffey	Adrian	Martinez	Oak Hills
+boys	157	375	5th Place Match	1	M	15-2	Reese	Fields	Serrano	Marcus	Peters	Chaffey
+boys	157	376	Consolation 1st	1	D	9-7	D`Angelo	Alvarado-Mata	Fontana	Bryan	Villa	Fontana
+boys	165	377	1st Place Match	0	F	6-1	Dominick	Gates	Rancho Cucamonga	Nicholas	Linton	Oak Hills
+boys	165	378	3rd Place Match	1	F	4-3	Alexis	Carranza	Covina	Isaac	Martinez	Oak Hills
+boys	165	379	5th Place Match	1	MF	0-0	Michael	Darr	Baldwin Park High Shcool	Robert	Perez	California (Whittier)
+boys	175	380	1st Place Match	0	T	16-1	Colton	Davis	Rancho Cucamonga	Dominic	Reyes	Baldwin Park High Shcool
+boys	175	381	3rd Place Match	1	D	3-2	Andrew	Quesada	Rancho Verde	Alfredo	Martinez	Rialto
+boys	175	382	5th Place Match	1	F	0-6	Jacob	Vega	Redlands	Wade	Russo	Oak Hills
+boys	190	383	1st Place Match	0	D	4-2	Jullen	Garcia-Apodaca	Los Osos	Zachary	Ortiz	Rancho Verde
+boys	190	384	3rd Place Match	1	FF	0-0	Owen	Laundis	Redlands	Jahaziel	Sanchez	Oak Hills
+boys	190	385	5th Place Match	1	F	2-3	Andy	Ly	Mark Keppel	Alex	Hernandez	Santa Rosa Academy
+boys	215	386	1st Place Match	0	F	5-2	Xavier	Ramos	Oak Hills	Nathan	Hernandez	Fontana
+boys	215	387	3rd Place Match	1	D	9-6	Bryen	Serrano	California (Whittier)	Jayden	George	Serrano
+boys	215	388	5th Place Match	1	F	6-1	Xavier	Gomez	Pacific	Jayden	Villanueva	Rancho Cucamonga
+boys	285	389	1st Place Match	0	F	6-1	Emiliano	Martinez	Redlands	Isaac	Hurlock	Rancho Cucamonga
+boys	285	390	3rd Place Match	1	F	12-1	Paul	Granillo	Oak Hills	Lamond	Nash	Pacific
+boys	285	391	5th Place Match	1	F	2-0	Alex	Guzman	California (Whittier)	Caleb	Oliver	Los Osos

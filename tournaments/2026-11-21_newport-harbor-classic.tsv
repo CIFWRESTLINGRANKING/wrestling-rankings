@@ -1,0 +1,407 @@
+# event: Newport Harbor Classic
+# date: 2026-11-21
+# source: flowrestling event-hub 16379725, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	T	16-0	Jaden	Curameng	Valencia	Kristoffer	Colins	Heritage (Romoland)
+boys	106	2	Champ. Round 1	0	M	15-2	Robert	Miner	Tesoro	Angel	Salinas	Estancia
+boys	113	3	Champ. Round 1	0	F	15-0	Keen	Velasco	Marshall Thurgood School	Ace	That	Downey
+boys	120	4	Champ. Round 1	0	F	3-0	Bladimir	Hernandez	Palisades Charter	Ivan	Martinez	Magnolia
+boys	120	5	Champ. Round 1	0	F	14-6	Christopher	Cacho	Estancia	Crew	Williams	Newport Harbor
+boys	120	6	Champ. Round 1	0	T	21-6	Josiah	Vasquez	Downey	Liam	Vohnout	Corona Del Mar
+boys	120	7	Champ. Round 1	0	T	17-1	Noah	Carrillo	Orange Vista	Anthony	Covarrubias	Downey
+boys	120	8	Champ. Round 1	0	F	11-0	Andres	Hall	Corona Del Mar	Arno	Hakobyan	San Marcos (San Marcos)
+boys	126	9	Champ. Round 1	0	D	8-6	Saul	Daneshvar	Palisades Charter	Deven	Anderson	Downey
+boys	126	10	Champ. Round 1	0	F	7-0	Christopher	Jimenez	Downey	Ryan	Ortiz	Marshall Thurgood School
+boys	126	11	Champ. Round 1	0	D	9-8	Isaac	Ortega	Costa Mesa	Frans	Hanson	Corona Del Mar
+boys	132	12	Champ. Round 1	0	F	3-0	Alex	Flores	Temescal Canyon Asb	Sayed	Kabir Sadat	Tustin
+boys	132	13	Champ. Round 1	0	F	11-0	Gavin	Fuerst	Tesoro	Cezar	Mendez	Heritage (Romoland)
+boys	132	14	Champ. Round 1	0	F	11-3	Dylan	Simangan	Costa Mesa	Drew	Coggins	Edison (Huntington Beach)
+boys	132	15	Champ. Round 1	0	F	7-0	Emmanuel	Jimenez	Downey	Manuel	Mauricio	Marshall Thurgood School
+boys	138	16	Champ. Round 1	0	F	3-0	Noah	Hvidsten	Heritage (Romoland)	Anthony	Pacheco	Estancia
+boys	138	17	Champ. Round 1	0	F	7-4	Ethan	Almeida	Costa Mesa	Jacob	Anthony	Tustin
+boys	144	18	Champ. Round 1	0	F	6-0	Merric	Carnes	Temescal Canyon Asb	Victor	Garcia	Orange Vista
+boys	144	19	Champ. Round 1	0	F	7-4	Ryan	Nasseri	Palisades Charter	Kenji	Payne	Marshall Thurgood School
+boys	144	20	Champ. Round 1	0	F	10-0	Jeremy	Whitehead	San Marcos (San Marcos)	Jordan	Olivo	Tustin
+boys	144	21	Champ. Round 1	0	D	15-8	Logan	Peck	Corona Del Mar	Benjamin	Turley	Costa Mesa
+boys	144	22	Champ. Round 1	0	T	16-1	Anthony	Gutierrez	Heritage (Romoland)	Gavin	Fisher	San Marcos (San Marcos)
+boys	144	23	Champ. Round 1	0	D	13-10	Nash	Wade	Laguna Beach	Sawyer	Moiseshyn	Downey
+boys	144	24	Champ. Round 1	0	F	9-3	Kayden	Mezquita	Corona Del Mar	Sebastian	Salmeron	John F Kennedy
+boys	144	25	Champ. Round 1	0	F	4-0	Mason	Clowminzer	San Marcos (San Marcos)	Ruben	Mejia	Newport Harbor
+boys	150	26	Champ. Round 1	0	F	2-3	Kyle	Christopher	Heritage (Romoland)	Riley	Cubias	Valencia
+boys	150	27	Champ. Round 1	0	F	3-0	Noah	Hewett	San Marcos (San Marcos)	Artem	Ovechkin	Laguna Beach
+boys	150	28	Champ. Round 1	0	F	10-1	Elijah	Cherry	Valencia	Santiago	Rodriguez	John F Kennedy
+boys	150	29	Champ. Round 1	0	F	7-3	Chris	Vasquez Reyes	Newport Harbor	Nicolas	Hidalgo	Tustin
+boys	150	30	Champ. Round 1	0	F	3-0	Uriel	Ruiz	Costa Mesa	Preston	Smith	Laguna Beach
+boys	157	31	Champ. Round 1	0	F	14-9	Jack	Burmahln	Valencia	Daniel	Pedroza	Orange Vista
+boys	157	32	Champ. Round 1	0	D	15-8	Miguel	Toledo	Santa Ana	David	Zokirov	University City
+boys	157	33	Champ. Round 1	0	F	6-0	Kash	Shayegh	Temescal Canyon Asb	Max	Nunez	Corona Del Mar
+boys	157	34	Champ. Round 1	0	F	6-2	Julian	Rojas	Downey	Brayan	Rios	Santa Ana
+boys	157	35	Champ. Round 1	0	F	7-0	Maximus	Gonzalez	Tustin	Ulises	Feria Perez	Santa Ana
+boys	157	36	Champ. Round 1	0	T	18-2	Kyle	Watanabe	San Marcos (San Marcos)	Alfredo	Salinas	Estancia
+boys	157	37	Champ. Round 1	0	F	7-0	Nery	Larin	Downey	Joseph	Alongi	Valencia
+boys	157	38	Champ. Round 1	0	F	6-1	Felix	Gutierrez	Heritage (Romoland)	Pedro	Rocha	Newport Harbor
+boys	165	39	Champ. Round 1	0	M	15-6	Jorge	Soria	Downey	Damon	Sepulveda	Temescal Canyon Asb
+boys	165	40	Champ. Round 1	0	F	3-0	Adrian	Zarate	Tustin	Tyler	Glick	Laguna Beach
+boys	165	41	Champ. Round 1	0	F	8-1	Erick	Olalde	Valencia	Ian	Angelo Layosa	Heritage (Romoland)
+boys	165	42	Champ. Round 1	0	F	12-10	Jose	Gomez	Valencia	Jacob	Pulliam	Temescal Canyon Asb
+boys	165	43	Champ. Round 1	0	F	3-0	Andres	Torres	Newport Harbor	Brodi	Holt	Laguna Beach
+boys	175	44	Champ. Round 1	0	F	5-0	Oscar	Linwang	Valencia	Pedro	Garcia	Tustin
+boys	175	45	Champ. Round 1	0	F	6-1	Mathew	Estevez	Marshall Thurgood School	Daniel	Chassagne	Tesoro
+boys	175	46	Champ. Round 1	0	F	6-0	Octavio	Cardona	Orange Vista	Ayden	Rodriguez	Heritage (Romoland)
+boys	175	47	Champ. Round 1	0	F	4-3	Moises	Chavez	Heritage (Romoland)	Jonathan	Nava	Tustin
+boys	175	48	Champ. Round 1	0	D	12-6	Leonardo	Gaytan	Temescal Canyon Asb	Ben	Jennings	Edison (Huntington Beach)
+boys	175	49	Champ. Round 1	0	F	3-10	Samson	Allen	Marshall Thurgood School	Tristan	Arambula	Magnolia
+boys	190	50	Champ. Round 1	0	F	14-1	Julian	Oropeza	Orange Vista	Aaron	Fernandez	Santa Ana
+boys	190	51	Champ. Round 1	0	M	11-0	Freddy	Larios	Valencia	Isaac	Barron	Costa Mesa
+boys	215	52	Champ. Round 1	0	F	3-0	Aidan	Tovar	Downey	Nicholaus	Godinez	Heritage (Romoland)
+boys	215	53	Champ. Round 1	0	M	16-6	Christian	Pham	Valencia	David	Pung	Newport Harbor
+boys	215	54	Champ. Round 1	0	D	3-1	Justen	Messiha	John F Kennedy	Julian	Del Toro	Downey
+boys	215	55	Champ. Round 1	0	F	9-0	Chris	Yanez	Corona Del Mar	Isaak	Garcia	Orange Vista
+boys	215	56	Champ. Round 1	0	F	3-0	Jorge	Castro	Temescal Canyon Asb	Anmar	Ibrahim	Magnolia
+boys	285	57	Champ. Round 1	0	F	3-0	Liam	Valdez	Orange Vista	Khris	Rios	Santa Ana
+boys	106	58	Quarterfinal	0	F	3-0	Jaden	Curameng	Valencia	Crosby	Myers	Laguna Beach
+boys	106	59	Quarterfinal	0	F	3-0	Samuel	Barajas	Downey	Henry	Gillespie	Marshall Thurgood School
+boys	106	60	Quarterfinal	0	F	14-3	Joseph	Soto	Orange Vista	Joseph	Enciso	Newport Harbor
+boys	106	61	Quarterfinal	0	D	10-7	Diego	Perez	Downey	Robert	Miner	Tesoro
+boys	113	62	Champ. Round 2	0	F	6-0	Keen	Velasco	Marshall Thurgood School	John	Plascencia	Santa Ana
+boys	113	63	Champ. Round 2	0	F	7-0	Panyachot	Yachara	Palisades Charter	Matthew	Calderwood	Temescal Canyon Asb
+boys	113	64	Champ. Round 2	0	F	6-0	Jason	Torres	University City	Leo	Niederberger	Laguna Beach
+boys	113	65	Champ. Round 2	0	F	6-1	Max	Fate	Edison (Huntington Beach)	Jake	Rubin	Newport Harbor
+boys	113	66	Champ. Round 2	0	F	6-1	Julian	Bermudez	Heritage (Romoland)	Alexandro	Hernandez	Orange Vista
+boys	113	67	Champ. Round 2	0	T	19-3	Nicholas	Geragi	Tesoro	Rey	Mestaz	Valencia
+boys	113	68	Champ. Round 2	0	T	15-0	Brody	Giron	Laguna Beach	Brantsen	OBrien	Temescal Canyon Asb
+boys	113	69	Champ. Round 2	0	F	3-1	Aiden	Valencia	San Marcos (San Marcos)	Enrique	Garrido	Marshall Thurgood School
+boys	120	70	Quarterfinal	0	F	12-1	Bladimir	Hernandez	Palisades Charter	Abdul-Baseer	Ansari	John F Kennedy
+boys	120	71	Quarterfinal	0	F	15-5	Josiah	Vasquez	Downey	Christopher	Cacho	Estancia
+boys	120	72	Cons. Round 1	1	F	5-0	Liam	Vohnout	Corona Del Mar	Crew	Williams	Newport Harbor
+boys	120	73	Quarterfinal	0	M	9-0	Isaac	Castro	Heritage (Romoland)	Noah	Carrillo	Orange Vista
+boys	120	74	Quarterfinal	0	M	11-2	Andres	Hall	Corona Del Mar	Jace	Cornish	Tesoro
+boys	126	75	Champ. Round 2	0	D	14-10	Andrew	Yance	Valencia	Saul	Daneshvar	Palisades Charter
+boys	126	76	Champ. Round 2	0	T	19-4	Jericho	Rodriguez	John F Kennedy	Andrew	Rodriquez	Santa Ana
+boys	126	77	Champ. Round 2	0	F	3-0	Julian	Guzman	Santa Ana	Edgar	Castillo	Tustin
+boys	126	78	Champ. Round 2	0	D	12-7	Nathaniel	Hernandez	Magnolia	Jared	Flores	Costa Mesa
+boys	126	79	Champ. Round 2	0	M	16-4	Christopher	Jimenez	Downey	Chace	Medina	Tesoro
+boys	126	80	Champ. Round 2	0	D	12-6	Jacob	Ayala	Heritage (Romoland)	Carlos	Bernal	John F Kennedy
+boys	126	81	Champ. Round 2	0	M	9-0	Miguel	Solarzano	Temescal Canyon Asb	Royce	Sanchez	Santa Ana
+boys	126	82	Champ. Round 2	0	F	11-5	Isaac	Ortega	Costa Mesa	Jazer	Velasquez	San Marcos (San Marcos)
+boys	132	83	Champ. Round 2	0	F	3-0	Alek	Ramirez	Laguna Beach	Jerry	Mandujano	Santa Ana
+boys	132	84	Champ. Round 2	0	F	3-0	Alex	Flores	Temescal Canyon Asb	Randy	Martinez	Magnolia
+boys	132	85	Champ. Round 2	0	D	6-0	Bentley	Lozano	Downey	Gavin	Fuerst	Tesoro
+boys	132	86	Champ. Round 2	0	D	13-10	Jacob	Maldonado-Cruz	Palisades Charter	Seth	Jones	Orange Vista
+boys	132	87	Champ. Round 2	0	D	7-3	Rilan	Marson	San Marcos (San Marcos)	Dylan	Simangan	Costa Mesa
+boys	132	88	Champ. Round 2	0	T	17-1	Jayden	Jaime	Orange Vista	Jonathan	Yoo	John F Kennedy
+boys	132	89	Champ. Round 2	0	F	3-0	Cj	Baer	Newport Harbor	Juan	Mujica	Santa Ana
+boys	132	90	Champ. Round 2	0	F	5-0	Andrew	Amio	Valencia	Emmanuel	Jimenez	Downey
+boys	138	91	Champ. Round 2	0	F	3-0	Sebastien	La Compte	Marshall Thurgood School	Alessandro	Temoche	Tustin
+boys	138	92	Champ. Round 2	0	F	9-4	Aiden	Southerland	Temescal Canyon Asb	Joel	Morales	Magnolia
+boys	138	93	Champ. Round 2	0	F	7-2	Naphat	Butler	Palisades Charter	Evgenii	Tsepennikov	Corona Del Mar
+boys	138	94	Champ. Round 2	0	F	3-0	Malakhy	Rodriguez	Downey	Noah	Hvidsten	Heritage (Romoland)
+boys	138	95	Champ. Round 2	0	F	2-3	Matthew	Villalobos	Downey	Kevin	Chavez	Valencia
+boys	138	96	Champ. Round 2	0	F	3-0	Ethan	Almeida	Costa Mesa	Luca	Blandino	Laguna Beach
+boys	138	97	Champ. Round 2	0	F	3-1	Gabriel	Warner	Newport Harbor	Jaden	Almoete	Marshall Thurgood School
+boys	138	98	Champ. Round 2	0	F	10-0	Connor	Kang	Palisades Charter	Gerardo	Sanchez	Santa Ana
+boys	144	99	Champ. Round 2	0	T	17-1	Sebastian	Cardona Perez	Santa Ana	Merric	Carnes	Temescal Canyon Asb
+boys	144	100	Champ. Round 2	0	F	3-0	Ryan	Nasseri	Palisades Charter	Logan	Anderson	Laguna Beach
+boys	144	101	Champ. Round 2	0	F	3-0	Aiden	Fuerst	Tesoro	Jeremy	Whitehead	San Marcos (San Marcos)
+boys	144	102	Champ. Round 2	0	D	8-5	Logan	Peck	Corona Del Mar	Luke	Bansil	John F Kennedy
+boys	144	103	Champ. Round 2	0	F	9-1	Jason	Martinez	Valencia	Anthony	Gutierrez	Heritage (Romoland)
+boys	144	104	Champ. Round 2	0	F	4-0	Nash	Wade	Laguna Beach	Brandon	Santiago	Estancia
+boys	144	105	Champ. Round 2	0	F	7-5	Kayden	Mezquita	Corona Del Mar	Adrian	Zepeda	Tustin
+boys	144	106	Champ. Round 2	0	F	2-0	Mason	Clowminzer	San Marcos (San Marcos)	Jacob	Gomez	Santa Ana
+boys	150	107	Champ. Round 2	0	F	10-0	Kyle	Christopher	Heritage (Romoland)	Noah	Castro	Downey
+boys	150	108	Champ. Round 2	0	F	7-0	James	Nunez	John F Kennedy	Ruben	Jaime	Orange Vista
+boys	150	109	Champ. Round 2	0	D	16-10	Jack	White	Tesoro	Shane	Brenan	Edison (Huntington Beach)
+boys	150	110	Champ. Round 2	0	F	9-0	Noah	Hewett	San Marcos (San Marcos)	Oliver	Case	University City
+boys	150	111	Champ. Round 2	0	F	6-0	Elijah	Cherry	Valencia	Daniel	Sotherland	Temescal Canyon Asb
+boys	150	112	Champ. Round 2	0	F	11-1	Logan	Covert	San Marcos (San Marcos)	Chris	Vasquez Reyes	Newport Harbor
+boys	150	113	Champ. Round 2	0	F	3-0	Jaden	Rahbarpan	Palisades Charter	Rowan	Kibbee	Marshall Thurgood School
+boys	150	114	Champ. Round 2	0	T	18-1	David	Monroy	Downey	Uriel	Ruiz	Costa Mesa
+boys	157	115	Quarterfinal	0	F	3-0	Jack	Burmahln	Valencia	Miguel	Toledo	Santa Ana
+boys	157	116	Cons. Round 1	1	F	5-3	Daniel	Pedroza	Orange Vista	David	Zokirov	University City
+boys	157	117	Quarterfinal	0	D	6-1	Julian	Rojas	Downey	Kash	Shayegh	Temescal Canyon Asb
+boys	157	118	Cons. Round 1	1	D	8-5	Max	Nunez	Corona Del Mar	Brayan	Rios	Santa Ana
+boys	157	119	Quarterfinal	0	F	3-0	Maximus	Gonzalez	Tustin	Kyle	Watanabe	San Marcos (San Marcos)
+boys	157	120	Cons. Round 1	1	F	17-4	Ulises	Feria Perez	Santa Ana	Alfredo	Salinas	Estancia
+boys	157	121	Quarterfinal	0	T	19-2	Nery	Larin	Downey	Felix	Gutierrez	Heritage (Romoland)
+boys	157	122	Cons. Round 1	1	MF	0-0	Pedro	Rocha	Newport Harbor	Joseph	Alongi	Valencia
+boys	165	123	Quarterfinal	0	M	12-3	Jorge	Soria	Downey	Javier	Romualdo	Estancia
+boys	165	124	Quarterfinal	0	D	7-4	Adrian	Zarate	Tustin	Erick	Olalde	Valencia
+boys	165	125	Cons. Round 1	1	F	5-2	Ian	Angelo Layosa	Heritage (Romoland)	Tyler	Glick	Laguna Beach
+boys	165	126	Quarterfinal	0	F	5-0	Dylan	Tang	John F Kennedy	Jose	Gomez	Valencia
+boys	165	127	Quarterfinal	0	F	7-0	Alexsander	Mendoza	Corona Del Mar	Andres	Torres	Newport Harbor
+boys	175	128	Champ. Round 2	0	F	10-1	Oscar	Linwang	Valencia	Daveed	Geyfman	Edison (Huntington Beach)
+boys	175	129	Champ. Round 2	0	M	10-1	Damien	Gonzalez	Temescal Canyon Asb	Isaiah	Canales	John F Kennedy
+boys	175	130	Champ. Round 2	0	F	0-4	Mathew	Estevez	Marshall Thurgood School	Ricardo	Alonso	Downey
+boys	175	131	Champ. Round 2	0	F	6-0	Adalberto	Cortes Ruiz	Newport Harbor	Octavio	Cardona	Orange Vista
+boys	175	132	Champ. Round 2	0	T	16-1	Moises	Chavez	Heritage (Romoland)	Nicholas	Arriaga	Orange Vista
+boys	175	133	Champ. Round 2	0	T	19-3	Coby	Busick	Laguna Beach	Leonardo	Gaytan	Temescal Canyon Asb
+boys	175	134	Champ. Round 2	0	F	6-2	Robert	Enhasjan	John F Kennedy	Jacob	August	Corona Del Mar
+boys	175	135	Champ. Round 2	0	F	4-3	Samson	Allen	Marshall Thurgood School	Omar	Pineda	Downey
+boys	190	136	Quarterfinal	0	D	8-4	Kevin	Zhao	Valencia	Julian	Oropeza	Orange Vista
+boys	190	137	Quarterfinal	0	F	0-3	Mason	Bagley	Temescal Canyon Asb	Klaus	Hinkle	Costa Mesa
+boys	190	138	Quarterfinal	0	F	6-0	Leopold	Troedsson	Palisades Charter	Jacob	Mendoza	Temescal Canyon Asb
+boys	190	139	Quarterfinal	0	F	3-7	Hoseyn	Saeedymanesh	University City	Freddy	Larios	Valencia
+boys	215	140	Quarterfinal	0	F	7-1	Aidan	Tovar	Downey	Jorge	Gomez	Santa Ana
+boys	215	141	Quarterfinal	0	F	5-6	Christian	Pham	Valencia	Simione	Ahomana	John F Kennedy
+boys	215	142	Quarterfinal	0	F	12-0	Justen	Messiha	John F Kennedy	Enriquez	Vargas	University City
+boys	215	143	Quarterfinal	0	F	10-11	Jorge	Castro	Temescal Canyon Asb	Chris	Yanez	Corona Del Mar
+boys	215	144	Cons. Round 1	1	F	7-3	Isaak	Garcia	Orange Vista	Anmar	Ibrahim	Magnolia
+boys	285	145	Quarterfinal	0	F	0-0	Alexandro	Rodriguez	Heritage (Romoland)	Mason	Mahorney	John F Kennedy
+boys	285	146	Quarterfinal	0	F	3-0	Pasha	Fatemi	Palisades Charter	Liam	Valdez	Orange Vista
+boys	285	147	Quarterfinal	0	M	16-2	Steven	Saucedo	Orange Vista	Cade	Maroney	Edison (Huntington Beach)
+boys	285	148	Quarterfinal	0	F	9-2	Adrian	Ramirez	Tustin	Dean	Martinez	Valencia
+boys	106	149	Cons. Round 2	1	D	8-4	Robert	Miner	Tesoro	Kristoffer	Colins	Heritage (Romoland)
+boys	106	150	Cons. Round 2	1	F	0-1	Angel	Salinas	Estancia	Crosby	Myers	Laguna Beach
+boys	113	151	Quarterfinal	0	F	3-0	Keen	Velasco	Marshall Thurgood School	Panyachot	Yachara	Palisades Charter
+boys	113	152	Cons. Round 2	1	T	17-0	Ace	That	Downey	Enrique	Garrido	Marshall Thurgood School
+boys	113	153	Quarterfinal	0	F	10-0	Max	Fate	Edison (Huntington Beach)	Jason	Torres	University City
+boys	113	154	Quarterfinal	0	D	8-6	Nicholas	Geragi	Tesoro	Julian	Bermudez	Heritage (Romoland)
+boys	113	155	Quarterfinal	0	F	3-0	Aiden	Valencia	San Marcos (San Marcos)	Brody	Giron	Laguna Beach
+boys	120	156	Cons. Round 2	1	T	21-3	Jace	Cornish	Tesoro	Ivan	Martinez	Magnolia
+boys	120	157	Cons. Round 2	1	F	4-0	Liam	Vohnout	Corona Del Mar	Noah	Carrillo	Orange Vista
+boys	120	158	Cons. Round 2	1	F	6-0	Anthony	Covarrubias	Downey	Christopher	Cacho	Estancia
+boys	120	159	Cons. Round 2	1	F	6-2	Abdul-Baseer	Ansari	John F Kennedy	Arno	Hakobyan	San Marcos (San Marcos)
+boys	126	160	Quarterfinal	0	T	17-1	Andrew	Yance	Valencia	Jericho	Rodriguez	John F Kennedy
+boys	126	161	Cons. Round 2	1	F	3-0	Deven	Anderson	Downey	Jazer	Velasquez	San Marcos (San Marcos)
+boys	126	162	Quarterfinal	0	F	3-0	Nathaniel	Hernandez	Magnolia	Julian	Guzman	Santa Ana
+boys	126	163	Quarterfinal	0	F	3-0	Christopher	Jimenez	Downey	Jacob	Ayala	Heritage (Romoland)
+boys	126	164	Cons. Round 2	1	F	6-0	Jared	Flores	Costa Mesa	Ryan	Ortiz	Marshall Thurgood School
+boys	126	165	Quarterfinal	0	F	2-3	Miguel	Solarzano	Temescal Canyon Asb	Isaac	Ortega	Costa Mesa
+boys	126	166	Cons. Round 2	1	F	6-3	Frans	Hanson	Corona Del Mar	Saul	Daneshvar	Palisades Charter
+boys	132	167	Quarterfinal	0	F	13-0	Alek	Ramirez	Laguna Beach	Alex	Flores	Temescal Canyon Asb
+boys	132	168	Cons. Round 2	1	M	17-3	Sayed	Kabir Sadat	Tustin	Juan	Mujica	Santa Ana
+boys	132	169	Quarterfinal	0	D	1-0	Bentley	Lozano	Downey	Jacob	Maldonado-Cruz	Palisades Charter
+boys	132	170	Cons. Round 2	1	F	13-2	Cezar	Mendez	Heritage (Romoland)	Jonathan	Yoo	John F Kennedy
+boys	132	171	Quarterfinal	0	F	9-2	Rilan	Marson	San Marcos (San Marcos)	Jayden	Jaime	Orange Vista
+boys	132	172	Cons. Round 2	1	T	18-3	Seth	Jones	Orange Vista	Drew	Coggins	Edison (Huntington Beach)
+boys	132	173	Quarterfinal	0	D	5-4	Andrew	Amio	Valencia	Cj	Baer	Newport Harbor
+boys	132	174	Cons. Round 2	1	F	6-1	Jerry	Mandujano	Santa Ana	Manuel	Mauricio	Marshall Thurgood School
+boys	138	175	Quarterfinal	0	F	3-0	Sebastien	La Compte	Marshall Thurgood School	Aiden	Southerland	Temescal Canyon Asb
+boys	138	176	Quarterfinal	0	F	5-5	Malakhy	Rodriguez	Downey	Naphat	Butler	Palisades Charter
+boys	138	177	Cons. Round 2	1	F	3-0	Kevin	Chavez	Valencia	Anthony	Pacheco	Estancia
+boys	138	178	Quarterfinal	0	F	3-0	Matthew	Villalobos	Downey	Ethan	Almeida	Costa Mesa
+boys	138	179	Cons. Round 2	1	F	3-3	Jacob	Anthony	Tustin	Evgenii	Tsepennikov	Corona Del Mar
+boys	138	180	Quarterfinal	0	F	10-0	Connor	Kang	Palisades Charter	Gabriel	Warner	Newport Harbor
+boys	144	181	Quarterfinal	0	T	20-3	Sebastian	Cardona Perez	Santa Ana	Ryan	Nasseri	Palisades Charter
+boys	144	182	Cons. Round 2	1	T	17-1	Victor	Garcia	Orange Vista	Jacob	Gomez	Santa Ana
+boys	144	183	Cons. Round 2	1	F	16-10	Adrian	Zepeda	Tustin	Kenji	Payne	Marshall Thurgood School
+boys	144	184	Quarterfinal	0	F	3-4	Aiden	Fuerst	Tesoro	Logan	Peck	Corona Del Mar
+boys	144	185	Cons. Round 2	1	T	22-6	Brandon	Santiago	Estancia	Jordan	Olivo	Tustin
+boys	144	186	Cons. Round 2	1	T	18-1	Anthony	Gutierrez	Heritage (Romoland)	Benjamin	Turley	Costa Mesa
+boys	144	187	Quarterfinal	0	T	19-1	Jason	Martinez	Valencia	Nash	Wade	Laguna Beach
+boys	144	188	Cons. Round 2	1	T	19-3	Gavin	Fisher	San Marcos (San Marcos)	Luke	Bansil	John F Kennedy
+boys	144	189	Cons. Round 2	1	F	3-0	Sawyer	Moiseshyn	Downey	Jeremy	Whitehead	San Marcos (San Marcos)
+boys	144	190	Quarterfinal	0	F	6-0	Mason	Clowminzer	San Marcos (San Marcos)	Kayden	Mezquita	Corona Del Mar
+boys	144	191	Cons. Round 2	1	F	5-15	Sebastian	Salmeron	John F Kennedy	Logan	Anderson	Laguna Beach
+boys	144	192	Cons. Round 2	1	M	10-0	Merric	Carnes	Temescal Canyon Asb	Ruben	Mejia	Newport Harbor
+boys	150	193	Quarterfinal	0	F	15-2	Kyle	Christopher	Heritage (Romoland)	James	Nunez	John F Kennedy
+boys	150	194	Cons. Round 2	1	F	0-0	Riley	Cubias	Valencia	Uriel	Ruiz	Costa Mesa
+boys	150	195	Quarterfinal	0	F	2-4	Noah	Hewett	San Marcos (San Marcos)	Jack	White	Tesoro
+boys	150	196	Cons. Round 2	1	F	3-0	Daniel	Sotherland	Temescal Canyon Asb	Artem	Ovechkin	Laguna Beach
+boys	150	197	Quarterfinal	0	F	3-0	Elijah	Cherry	Valencia	Logan	Covert	San Marcos (San Marcos)
+boys	150	198	Cons. Round 2	1	F	3-0	Oliver	Case	University City	Santiago	Rodriguez	John F Kennedy
+boys	150	199	Cons. Round 2	1	F	3-0	Shane	Brenan	Edison (Huntington Beach)	Nicolas	Hidalgo	Tustin
+boys	150	200	Quarterfinal	0	F	10-0	David	Monroy	Downey	Jaden	Rahbarpan	Palisades Charter
+boys	150	201	Cons. Round 2	1	F	3-0	Noah	Castro	Downey	Preston	Smith	Laguna Beach
+boys	157	202	Cons. Round 2	1	F	9-1	Daniel	Pedroza	Orange Vista	Felix	Gutierrez	Heritage (Romoland)
+boys	157	203	Cons. Round 2	1	M	9-0	Kyle	Watanabe	San Marcos (San Marcos)	Max	Nunez	Corona Del Mar
+boys	157	204	Cons. Round 2	1	F	6-0	Kash	Shayegh	Temescal Canyon Asb	Ulises	Feria Perez	Santa Ana
+boys	157	205	Cons. Round 2	1	T	17-2	Miguel	Toledo	Santa Ana	Pedro	Rocha	Newport Harbor
+boys	165	206	Cons. Round 2	1	D	17-12	Andres	Torres	Newport Harbor	Damon	Sepulveda	Temescal Canyon Asb
+boys	165	207	Cons. Round 2	1	F	4-0	Jose	Gomez	Valencia	Ian	Angelo Layosa	Heritage (Romoland)
+boys	165	208	Cons. Round 2	1	F	10-4	Erick	Olalde	Valencia	Jacob	Pulliam	Temescal Canyon Asb
+boys	165	209	Cons. Round 2	1	T	16-1	Javier	Romualdo	Estancia	Brodi	Holt	Laguna Beach
+boys	175	210	Quarterfinal	0	F	3-0	Oscar	Linwang	Valencia	Damien	Gonzalez	Temescal Canyon Asb
+boys	175	211	Cons. Round 2	1	F	4-0	Omar	Pineda	Downey	Pedro	Garcia	Tustin
+boys	175	212	Quarterfinal	0	T	16-0	Mathew	Estevez	Marshall Thurgood School	Adalberto	Cortes Ruiz	Newport Harbor
+boys	175	213	Cons. Round 2	1	D	7-3	Daniel	Chassagne	Tesoro	Leonardo	Gaytan	Temescal Canyon Asb
+boys	175	214	Cons. Round 2	1	F	3-2	Ayden	Rodriguez	Heritage (Romoland)	Nicholas	Arriaga	Orange Vista
+boys	175	215	Quarterfinal	0	D	13-8	Coby	Busick	Laguna Beach	Moises	Chavez	Heritage (Romoland)
+boys	175	216	Cons. Round 2	1	F	13-0	Jonathan	Nava	Tustin	Octavio	Cardona	Orange Vista
+boys	175	217	Cons. Round 2	1	F	6-0	Ricardo	Alonso	Downey	Ben	Jennings	Edison (Huntington Beach)
+boys	175	218	Quarterfinal	0	F	4-3	Samson	Allen	Marshall Thurgood School	Robert	Enhasjan	John F Kennedy
+boys	175	219	Cons. Round 2	1	F	7-2	Daveed	Geyfman	Edison (Huntington Beach)	Tristan	Arambula	Magnolia
+boys	190	220	Cons. Round 2	1	F	10-0	Freddy	Larios	Valencia	Aaron	Fernandez	Santa Ana
+boys	190	221	Cons. Round 2	1	M	19-8	Julian	Oropeza	Orange Vista	Isaac	Barron	Costa Mesa
+boys	215	222	Cons. Round 2	1	F	3-0	Chris	Yanez	Corona Del Mar	Nicholaus	Godinez	Heritage (Romoland)
+boys	215	223	Cons. Round 2	1	F	15-2	David	Pung	Newport Harbor	Enriquez	Vargas	University City
+boys	215	224	Cons. Round 2	1	F	3-0	Simione	Ahomana	John F Kennedy	Julian	Del Toro	Downey
+boys	215	225	Cons. Round 2	1	F	5-9	Isaak	Garcia	Orange Vista	Jorge	Gomez	Santa Ana
+boys	285	226	Cons. Round 2	1	F	11-0	Khris	Rios	Santa Ana	Cade	Maroney	Edison (Huntington Beach)
+boys	106	227	Semifinal	0	F	0-5	Samuel	Barajas	Downey	Jaden	Curameng	Valencia
+boys	106	228	Semifinal	0	T	22-5	Joseph	Soto	Orange Vista	Diego	Perez	Downey
+boys	106	229	Cons. Round 3	1	M	21-10	Robert	Miner	Tesoro	Joseph	Enciso	Newport Harbor
+boys	106	230	Cons. Round 3	1	F	3-0	Angel	Salinas	Estancia	Henry	Gillespie	Marshall Thurgood School
+boys	113	231	Semifinal	0	D	10-9	Keen	Velasco	Marshall Thurgood School	Max	Fate	Edison (Huntington Beach)
+boys	113	232	Semifinal	0	D	6-1	Nicholas	Geragi	Tesoro	Aiden	Valencia	San Marcos (San Marcos)
+boys	113	233	Cons. Round 3	1	F	6-0	Panyachot	Yachara	Palisades Charter	Jason	Torres	University City
+boys	113	234	Cons. Round 3	1	F	5-0	Julian	Bermudez	Heritage (Romoland)	Brody	Giron	Laguna Beach
+boys	113	235	Cons. Round 3	1	F	3-0	Ace	That	Downey	Brantsen	OBrien	Temescal Canyon Asb
+boys	113	236	Cons. Round 3	1	F	8-0	Rey	Mestaz	Valencia	Alexandro	Hernandez	Orange Vista
+boys	113	237	Cons. Round 3	1	F	3-0	Jake	Rubin	Newport Harbor	Leo	Niederberger	Laguna Beach
+boys	113	238	Cons. Round 3	1	F	13-0	John	Plascencia	Santa Ana	Matthew	Calderwood	Temescal Canyon Asb
+boys	120	239	Semifinal	0	T	17-1	Josiah	Vasquez	Downey	Bladimir	Hernandez	Palisades Charter
+boys	120	240	Semifinal	0	M	9-1	Isaac	Castro	Heritage (Romoland)	Andres	Hall	Corona Del Mar
+boys	120	241	Cons. Round 3	1	M	14-4	Jace	Cornish	Tesoro	Liam	Vohnout	Corona Del Mar
+boys	120	242	Cons. Round 3	1	F	8-0	Anthony	Covarrubias	Downey	Abdul-Baseer	Ansari	John F Kennedy
+boys	126	243	Semifinal	0	F	4-3	Nathaniel	Hernandez	Magnolia	Andrew	Yance	Valencia
+boys	126	244	Semifinal	0	D	16-15	Miguel	Solarzano	Temescal Canyon Asb	Christopher	Jimenez	Downey
+boys	126	245	Cons. Round 3	1	D	9-5	Jericho	Rodriguez	John F Kennedy	Julian	Guzman	Santa Ana
+boys	126	246	Cons. Round 3	1	F	3-0	Isaac	Ortega	Costa Mesa	Jacob	Ayala	Heritage (Romoland)
+boys	126	247	Cons. Round 3	1	M	17-6	Deven	Anderson	Downey	Royce	Sanchez	Santa Ana
+boys	126	248	Cons. Round 3	1	F	10-0	Chace	Medina	Tesoro	Carlos	Bernal	John F Kennedy
+boys	126	249	Cons. Round 3	1	F	10-0	Jared	Flores	Costa Mesa	Edgar	Castillo	Tustin
+boys	126	250	Cons. Round 3	1	F	6-0	Frans	Hanson	Corona Del Mar	Andrew	Rodriquez	Santa Ana
+boys	132	251	Semifinal	0	F	12-2	Alek	Ramirez	Laguna Beach	Bentley	Lozano	Downey
+boys	132	252	Semifinal	0	M	9-1	Andrew	Amio	Valencia	Rilan	Marson	San Marcos (San Marcos)
+boys	132	253	Cons. Round 3	1	M	15-3	Jacob	Maldonado-Cruz	Palisades Charter	Alex	Flores	Temescal Canyon Asb
+boys	132	254	Cons. Round 3	1	F	3-0	Cj	Baer	Newport Harbor	Jayden	Jaime	Orange Vista
+boys	132	255	Cons. Round 3	1	F	3-0	Emmanuel	Jimenez	Downey	Sayed	Kabir Sadat	Tustin
+boys	132	256	Cons. Round 3	1	F	2-0	Dylan	Simangan	Costa Mesa	Cezar	Mendez	Heritage (Romoland)
+boys	132	257	Cons. Round 3	1	D	8-6	Seth	Jones	Orange Vista	Gavin	Fuerst	Tesoro
+boys	132	258	Cons. Round 3	1	F	6-4	Jerry	Mandujano	Santa Ana	Randy	Martinez	Magnolia
+boys	138	259	Semifinal	0	T	18-2	Sebastien	La Compte	Marshall Thurgood School	Malakhy	Rodriguez	Downey
+boys	138	260	Semifinal	0	M	12-0	Matthew	Villalobos	Downey	Connor	Kang	Palisades Charter
+boys	138	261	Cons. Round 3	1	M	15-1	Naphat	Butler	Palisades Charter	Aiden	Southerland	Temescal Canyon Asb
+boys	138	262	Cons. Round 3	1	D	13-10	Gabriel	Warner	Newport Harbor	Ethan	Almeida	Costa Mesa
+boys	138	263	Cons. Round 3	1	F	10-1	Gerardo	Sanchez	Santa Ana	Jaden	Almoete	Marshall Thurgood School
+boys	138	264	Cons. Round 3	1	FF	0-0	Kevin	Chavez	Valencia	Luca	Blandino	Laguna Beach
+boys	138	265	Cons. Round 3	1	T	16-1	Noah	Hvidsten	Heritage (Romoland)	Jacob	Anthony	Tustin
+boys	138	266	Cons. Round 3	1	F	10-0	Joel	Morales	Magnolia	Alessandro	Temoche	Tustin
+boys	144	267	Semifinal	0	F	3-0	Sebastian	Cardona Perez	Santa Ana	Aiden	Fuerst	Tesoro
+boys	144	268	Semifinal	0	T	16-0	Jason	Martinez	Valencia	Mason	Clowminzer	San Marcos (San Marcos)
+boys	144	269	Cons. Round 3	1	D	10-7	Logan	Peck	Corona Del Mar	Ryan	Nasseri	Palisades Charter
+boys	144	270	Cons. Round 3	1	F	3-0	Nash	Wade	Laguna Beach	Kayden	Mezquita	Corona Del Mar
+boys	144	271	Cons. Round 3	1	T	19-2	Victor	Garcia	Orange Vista	Adrian	Zepeda	Tustin
+boys	144	272	Cons. Round 3	1	F	3-0	Anthony	Gutierrez	Heritage (Romoland)	Brandon	Santiago	Estancia
+boys	144	273	Cons. Round 3	1	D	9-3	Gavin	Fisher	San Marcos (San Marcos)	Sawyer	Moiseshyn	Downey
+boys	144	274	Cons. Round 3	1	T	17-0	Merric	Carnes	Temescal Canyon Asb	Sebastian	Salmeron	John F Kennedy
+boys	150	275	Semifinal	0	F	3-4	Kyle	Christopher	Heritage (Romoland)	Noah	Hewett	San Marcos (San Marcos)
+boys	150	276	Semifinal	0	D	11-4	Elijah	Cherry	Valencia	David	Monroy	Downey
+boys	150	277	Cons. Round 3	1	T	21-3	Jack	White	Tesoro	James	Nunez	John F Kennedy
+boys	150	278	Cons. Round 3	1	F	4-3	Jaden	Rahbarpan	Palisades Charter	Logan	Covert	San Marcos (San Marcos)
+boys	150	279	Cons. Round 3	1	M	15-3	Riley	Cubias	Valencia	Rowan	Kibbee	Marshall Thurgood School
+boys	150	280	Cons. Round 3	1	F	9-2	Daniel	Sotherland	Temescal Canyon Asb	Chris	Vasquez Reyes	Newport Harbor
+boys	150	281	Cons. Round 3	1	F	3-0	Shane	Brenan	Edison (Huntington Beach)	Oliver	Case	University City
+boys	150	282	Cons. Round 3	1	F	10-4	Noah	Castro	Downey	Ruben	Jaime	Orange Vista
+boys	157	283	Semifinal	0	T	17-1	Jack	Burmahln	Valencia	Julian	Rojas	Downey
+boys	157	284	Semifinal	0	F	5-4	Nery	Larin	Downey	Maximus	Gonzalez	Tustin
+boys	157	285	Cons. Round 3	1	F	7-2	Daniel	Pedroza	Orange Vista	Kyle	Watanabe	San Marcos (San Marcos)
+boys	157	286	Cons. Round 3	1	T	21-5	Miguel	Toledo	Santa Ana	Kash	Shayegh	Temescal Canyon Asb
+boys	165	287	Semifinal	0	M	16-4	Adrian	Zarate	Tustin	Jorge	Soria	Downey
+boys	165	288	Semifinal	0	F	3-0	Alexsander	Mendoza	Corona Del Mar	Dylan	Tang	John F Kennedy
+boys	165	289	Cons. Round 3	1	F	4-5	Jose	Gomez	Valencia	Andres	Torres	Newport Harbor
+boys	165	290	Cons. Round 3	1	F	3-0	Erick	Olalde	Valencia	Javier	Romualdo	Estancia
+boys	175	291	Semifinal	0	D	8-3	Oscar	Linwang	Valencia	Mathew	Estevez	Marshall Thurgood School
+boys	175	292	Semifinal	0	INJ	12-2	Coby	Busick	Laguna Beach	Samson	Allen	Marshall Thurgood School
+boys	175	293	Cons. Round 3	1	D	14-12	Damien	Gonzalez	Temescal Canyon Asb	Adalberto	Cortes Ruiz	Newport Harbor
+boys	175	294	Cons. Round 3	1	F	3-0	Moises	Chavez	Heritage (Romoland)	Robert	Enhasjan	John F Kennedy
+boys	175	295	Cons. Round 3	1	D	8-5	Omar	Pineda	Downey	Jacob	August	Corona Del Mar
+boys	175	296	Cons. Round 3	1	F	3-0	Daniel	Chassagne	Tesoro	Ayden	Rodriguez	Heritage (Romoland)
+boys	175	297	Cons. Round 3	1	F	6-6	Ricardo	Alonso	Downey	Jonathan	Nava	Tustin
+boys	175	298	Cons. Round 3	1	F	3-0	Daveed	Geyfman	Edison (Huntington Beach)	Isaiah	Canales	John F Kennedy
+boys	190	299	Semifinal	0	F	10-0	Kevin	Zhao	Valencia	Mason	Bagley	Temescal Canyon Asb
+boys	190	300	Semifinal	0	F	10-7	Leopold	Troedsson	Palisades Charter	Hoseyn	Saeedymanesh	University City
+boys	190	301	Cons. Round 3	1	F	9-2	Freddy	Larios	Valencia	Jacob	Mendoza	Temescal Canyon Asb
+boys	190	302	Cons. Round 3	1	F	6-9	Julian	Oropeza	Orange Vista	Klaus	Hinkle	Costa Mesa
+boys	215	303	Semifinal	0	M	12-4	Aidan	Tovar	Downey	Christian	Pham	Valencia
+boys	215	304	Semifinal	0	F	3-0	Jorge	Castro	Temescal Canyon Asb	Justen	Messiha	John F Kennedy
+boys	215	305	Cons. Round 3	1	F	6-0	Chris	Yanez	Corona Del Mar	David	Pung	Newport Harbor
+boys	215	306	Cons. Round 3	1	F	4-3	Simione	Ahomana	John F Kennedy	Isaak	Garcia	Orange Vista
+boys	285	307	Semifinal	0	D	6-0	Alexandro	Rodriguez	Heritage (Romoland)	Pasha	Fatemi	Palisades Charter
+boys	285	308	Semifinal	0	D	7-3	Steven	Saucedo	Orange Vista	Adrian	Ramirez	Tustin
+boys	285	309	Cons. Round 3	1	F	6-0	Khris	Rios	Santa Ana	Dean	Martinez	Valencia
+boys	285	310	Cons. Round 3	1	F	4-3	Liam	Valdez	Orange Vista	Mason	Mahorney	John F Kennedy
+boys	106	311	Cons. Semi	1	MF	0-0	Jaden	Curameng	Valencia	Robert	Miner	Tesoro
+boys	106	312	Cons. Semi	1	F	10-0	Diego	Perez	Downey	Angel	Salinas	Estancia
+boys	113	313	Cons. Round 4	1	T	22-6	Panyachot	Yachara	Palisades Charter	Aiden	Valencia	San Marcos (San Marcos)
+boys	113	314	Cons. Round 4	1	F	9-0	Max	Fate	Edison (Huntington Beach)	Julian	Bermudez	Heritage (Romoland)
+boys	113	315	Cons. Round 4	1	T	15-0	Ace	That	Downey	Rey	Mestaz	Valencia
+boys	113	316	Cons. Round 4	1	D	11-6	Jake	Rubin	Newport Harbor	John	Plascencia	Santa Ana
+boys	120	317	Cons. Semi	1	M	14-2	Jace	Cornish	Tesoro	Bladimir	Hernandez	Palisades Charter
+boys	120	318	Cons. Semi	1	F	12-0	Andres	Hall	Corona Del Mar	Anthony	Covarrubias	Downey
+boys	126	319	Cons. Round 4	1	M	10-0	Christopher	Jimenez	Downey	Jericho	Rodriguez	John F Kennedy
+boys	126	320	Cons. Round 4	1	F	1-3	Isaac	Ortega	Costa Mesa	Andrew	Yance	Valencia
+boys	126	321	Cons. Round 4	1	T	15-0	Chace	Medina	Tesoro	Deven	Anderson	Downey
+boys	126	322	Cons. Round 4	1	T	21-5	Frans	Hanson	Corona Del Mar	Jared	Flores	Costa Mesa
+boys	132	323	Cons. Round 4	1	D	4-1	Rilan	Marson	San Marcos (San Marcos)	Jacob	Maldonado-Cruz	Palisades Charter
+boys	132	324	Cons. Round 4	1	D	10-7	Cj	Baer	Newport Harbor	Bentley	Lozano	Downey
+boys	132	325	Cons. Round 4	1	F	8-5	Emmanuel	Jimenez	Downey	Dylan	Simangan	Costa Mesa
+boys	132	326	Cons. Round 4	1	M	15-3	Seth	Jones	Orange Vista	Jerry	Mandujano	Santa Ana
+boys	138	327	Cons. Round 4	1	D	4-0	Connor	Kang	Palisades Charter	Naphat	Butler	Palisades Charter
+boys	138	328	Cons. Round 4	1	F	14-0	Malakhy	Rodriguez	Downey	Gabriel	Warner	Newport Harbor
+boys	138	329	Cons. Round 4	1	F	3-3	Gerardo	Sanchez	Santa Ana	Kevin	Chavez	Valencia
+boys	138	330	Cons. Round 4	1	F	4-7	Noah	Hvidsten	Heritage (Romoland)	Joel	Morales	Magnolia
+boys	144	331	Cons. Round 4	1	F	7-5	Mason	Clowminzer	San Marcos (San Marcos)	Logan	Peck	Corona Del Mar
+boys	144	332	Cons. Round 4	1	F	10-0	Nash	Wade	Laguna Beach	Aiden	Fuerst	Tesoro
+boys	144	333	Cons. Round 4	1	M	12-1	Anthony	Gutierrez	Heritage (Romoland)	Victor	Garcia	Orange Vista
+boys	144	334	Cons. Round 4	1	D	13-11	Gavin	Fisher	San Marcos (San Marcos)	Merric	Carnes	Temescal Canyon Asb
+boys	150	335	Cons. Round 4	1	F	3-0	David	Monroy	Downey	Jack	White	Tesoro
+boys	150	336	Cons. Round 4	1	F	2-0	Noah	Hewett	San Marcos (San Marcos)	Jaden	Rahbarpan	Palisades Charter
+boys	150	337	Cons. Round 4	1	M	12-3	Daniel	Sotherland	Temescal Canyon Asb	Riley	Cubias	Valencia
+boys	150	338	Cons. Round 4	1	F	6-0	Shane	Brenan	Edison (Huntington Beach)	Noah	Castro	Downey
+boys	157	339	Cons. Semi	1	M	15-3	Daniel	Pedroza	Orange Vista	Julian	Rojas	Downey
+boys	157	340	Cons. Semi	1	MF	0-0	Miguel	Toledo	Santa Ana	Maximus	Gonzalez	Tustin
+boys	165	341	Cons. Semi	1	F	0-0	Jorge	Soria	Downey	Jose	Gomez	Valencia
+boys	165	342	Cons. Semi	1	D	10-4	Erick	Olalde	Valencia	Dylan	Tang	John F Kennedy
+boys	175	343	Cons. Round 4	1	MF	0-0	Damien	Gonzalez	Temescal Canyon Asb	Samson	Allen	Marshall Thurgood School
+boys	175	344	Cons. Round 4	1	F	3-2	Mathew	Estevez	Marshall Thurgood School	Moises	Chavez	Heritage (Romoland)
+boys	175	345	Cons. Round 4	1	M	16-7	Omar	Pineda	Downey	Daniel	Chassagne	Tesoro
+boys	175	346	Cons. Round 4	1	F	3-0	Daveed	Geyfman	Edison (Huntington Beach)	Ricardo	Alonso	Downey
+boys	190	347	Cons. Semi	1	F	3-0	Mason	Bagley	Temescal Canyon Asb	Freddy	Larios	Valencia
+boys	190	348	Cons. Semi	1	MF	0-0	Julian	Oropeza	Orange Vista	Hoseyn	Saeedymanesh	University City
+boys	215	349	Cons. Semi	1	D	8-7	Chris	Yanez	Corona Del Mar	Christian	Pham	Valencia
+boys	215	350	Cons. Semi	1	F	5-3	Simione	Ahomana	John F Kennedy	Justen	Messiha	John F Kennedy
+boys	285	351	Cons. Semi	1	F	3-0	Pasha	Fatemi	Palisades Charter	Khris	Rios	Santa Ana
+boys	285	352	Cons. Semi	1	F	10-6	Liam	Valdez	Orange Vista	Adrian	Ramirez	Tustin
+boys	106	353	1st Place Match	0	F	6-12	Samuel	Barajas	Downey	Joseph	Soto	Orange Vista
+boys	106	354	3rd Place Match	1	F	3-2	Diego	Perez	Downey	Jaden	Curameng	Valencia
+boys	106	355	5th Place Match	1	FF	0-0	Angel	Salinas	Estancia	Robert	Miner	Tesoro
+boys	113	356	1st Place Match	0	T	17-1	Keen	Velasco	Marshall Thurgood School	Nicholas	Geragi	Tesoro
+boys	113	357	3rd Place Match	1	T	18-0	Max	Fate	Edison (Huntington Beach)	Panyachot	Yachara	Palisades Charter
+boys	113	358	5th Place Match	1	F	9-2	Aiden	Valencia	San Marcos (San Marcos)	Julian	Bermudez	Heritage (Romoland)
+boys	113	359	Consolation 1st	1	F	3-0	Ace	That	Downey	Jake	Rubin	Newport Harbor
+boys	120	360	1st Place Match	0	M	20-7	Isaac	Castro	Heritage (Romoland)	Josiah	Vasquez	Downey
+boys	120	361	3rd Place Match	1	M	13-5	Andres	Hall	Corona Del Mar	Jace	Cornish	Tesoro
+boys	120	362	5th Place Match	1	M	12-4	Bladimir	Hernandez	Palisades Charter	Anthony	Covarrubias	Downey
+boys	126	363	1st Place Match	0	T	17-0	Miguel	Solarzano	Temescal Canyon Asb	Nathaniel	Hernandez	Magnolia
+boys	126	364	3rd Place Match	1	F	5-3	Isaac	Ortega	Costa Mesa	Christopher	Jimenez	Downey
+boys	126	365	5th Place Match	1	F	5-0	Andrew	Yance	Valencia	Jericho	Rodriguez	John F Kennedy
+boys	126	366	Consolation 1st	1	M	14-5	Frans	Hanson	Corona Del Mar	Chace	Medina	Tesoro
+boys	132	367	1st Place Match	0	M	13-2	Alek	Ramirez	Laguna Beach	Andrew	Amio	Valencia
+boys	132	368	3rd Place Match	1	D	11-6	Cj	Baer	Newport Harbor	Rilan	Marson	San Marcos (San Marcos)
+boys	132	369	5th Place Match	1	D	4-0	Bentley	Lozano	Downey	Jacob	Maldonado-Cruz	Palisades Charter
+boys	132	370	Consolation 1st	1	D	11-7	Emmanuel	Jimenez	Downey	Seth	Jones	Orange Vista
+boys	138	371	1st Place Match	0	D	12-9	Sebastien	La Compte	Marshall Thurgood School	Matthew	Villalobos	Downey
+boys	138	372	3rd Place Match	1	D	3-0	Malakhy	Rodriguez	Downey	Connor	Kang	Palisades Charter
+boys	138	373	5th Place Match	1	F	3-0	Naphat	Butler	Palisades Charter	Gabriel	Warner	Newport Harbor
+boys	138	374	Consolation 1st	1	D	12-6	Gerardo	Sanchez	Santa Ana	Noah	Hvidsten	Heritage (Romoland)
+boys	144	375	1st Place Match	0	T	19-4	Sebastian	Cardona Perez	Santa Ana	Jason	Martinez	Valencia
+boys	144	376	3rd Place Match	1	F	2-1	Nash	Wade	Laguna Beach	Mason	Clowminzer	San Marcos (San Marcos)
+boys	144	377	5th Place Match	1	F	12-5	Logan	Peck	Corona Del Mar	Aiden	Fuerst	Tesoro
+boys	144	378	Consolation 1st	1	F	6-0	Anthony	Gutierrez	Heritage (Romoland)	Gavin	Fisher	San Marcos (San Marcos)
+boys	150	379	1st Place Match	0	T	17-2	Elijah	Cherry	Valencia	Kyle	Christopher	Heritage (Romoland)
+boys	150	380	3rd Place Match	1	D	10-6	David	Monroy	Downey	Noah	Hewett	San Marcos (San Marcos)
+boys	150	381	5th Place Match	1	F	7-0	Jack	White	Tesoro	Jaden	Rahbarpan	Palisades Charter
+boys	150	382	Consolation 1st	1	M	12-3	Daniel	Sotherland	Temescal Canyon Asb	Shane	Brenan	Edison (Huntington Beach)
+boys	157	383	1st Place Match	0	F	3-0	Jack	Burmahln	Valencia	Nery	Larin	Downey
+boys	157	384	3rd Place Match	1	D	3-0	Daniel	Pedroza	Orange Vista	Miguel	Toledo	Santa Ana
+boys	157	385	5th Place Match	1	FF	0-0	Julian	Rojas	Downey	Maximus	Gonzalez	Tustin
+boys	165	386	1st Place Match	0	F	17-7	Adrian	Zarate	Tustin	Alexsander	Mendoza	Corona Del Mar
+boys	165	387	3rd Place Match	1	M	11-3	Jorge	Soria	Downey	Erick	Olalde	Valencia
+boys	165	388	5th Place Match	1	F	3-0	Dylan	Tang	John F Kennedy	Jose	Gomez	Valencia
+boys	175	389	1st Place Match	0	F	10-0	Oscar	Linwang	Valencia	Coby	Busick	Laguna Beach
+boys	175	390	3rd Place Match	1	M	9-1	Mathew	Estevez	Marshall Thurgood School	Damien	Gonzalez	Temescal Canyon Asb
+boys	175	391	5th Place Match	1	FF	0-0	Moises	Chavez	Heritage (Romoland)	Samson	Allen	Marshall Thurgood School
+boys	175	392	Consolation 1st	1	F	4-6	Daveed	Geyfman	Edison (Huntington Beach)	Omar	Pineda	Downey
+boys	190	393	1st Place Match	0	F	3-0	Kevin	Zhao	Valencia	Leopold	Troedsson	Palisades Charter
+boys	190	394	3rd Place Match	1	F	3-0	Mason	Bagley	Temescal Canyon Asb	Julian	Oropeza	Orange Vista
+boys	190	395	5th Place Match	1	FF	0-0	Freddy	Larios	Valencia	Hoseyn	Saeedymanesh	University City
+boys	215	396	1st Place Match	0	F	5-0	Aidan	Tovar	Downey	Jorge	Castro	Temescal Canyon Asb
+boys	215	397	3rd Place Match	1	F	3-0	Simione	Ahomana	John F Kennedy	Chris	Yanez	Corona Del Mar
+boys	215	398	5th Place Match	1	F	2-0	Justen	Messiha	John F Kennedy	Christian	Pham	Valencia
+boys	285	399	1st Place Match	0	M	17-3	Alexandro	Rodriguez	Heritage (Romoland)	Steven	Saucedo	Orange Vista
+boys	285	400	3rd Place Match	1	F	8-0	Pasha	Fatemi	Palisades Charter	Liam	Valdez	Orange Vista
+boys	285	401	5th Place Match	1	F	7-3	Adrian	Ramirez	Tustin	Khris	Rios	Santa Ana

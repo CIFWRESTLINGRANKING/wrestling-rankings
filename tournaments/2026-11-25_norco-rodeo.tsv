@@ -1,0 +1,449 @@
+# event: Norco Rodeo Boys Wrestling Challenge
+# date: 2026-11-25
+# source: flowrestling event-hub 16402809, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	F	3-0	Jesiah	Castillo	West Covina	Ariel	Carrera	Moreno Valley
+boys	113	2	Champ. Round 1	0	D	13-11	Christopher	Kooner	Norte Vista	Esteban	Saravia	San Jacinto
+boys	113	3	Champ. Round 1	0	F	3-0	Eli	Silva	Norte Vista	Pedro	Torres Lopez	Moreno Valley
+boys	113	4	Champ. Round 1	0	F	6-0	Jacob	Rivera	Norco	Derrick	Gomez	Aquinas
+boys	113	5	Champ. Round 1	0	F	3-0	Matthew	Medina	Eleanor Roosevelt	Liam	Schottler	Millikan High School
+boys	113	6	Champ. Round 1	0	T	19-2	Nolan	Montelongo	Norte Vista	Luis	Jaimes	Bishop Amat
+boys	120	7	Champ. Round 1	0	F	3-0	Daniel	Cullen	Millikan High School	Isaiah	Rodriguez	Tahquitz
+boys	120	8	Champ. Round 1	0	F	3-0	Greyson	Oshiro	Norco	Hayden	Montano	West Covina
+boys	120	9	Champ. Round 1	0	F	27-16	Gabriel	Gonzalez	Apple Valley	Muizz	Qaadri	Norte Vista
+boys	120	10	Champ. Round 1	0	D	12-8	Carlos	Sandoval	Hillcrest	Danilo	Martinez	Arlington
+boys	120	11	Champ. Round 1	0	F	14-7	Jacob	Lopez	Don Antonio Lugo	Leo	Barwela	La Quinta l (La Quinta)
+boys	120	12	Champ. Round 1	0	F	3-0	Preston	Schreck	Eleanor Roosevelt	Emmanuel	Zegarra	Aquinas
+boys	120	13	Champ. Round 1	0	F	3-0	Elijah	Acuna	Tahquitz	Elijah	Zambrano	Colony
+boys	120	14	Champ. Round 1	0	T	16-0	Daniel	Manley	Arlington	Joaquin	Sayre	Norco
+boys	126	15	Champ. Round 1	0	T	19-3	Benicio	Thome	Bishop Amat	Donovan	Pilola	Colony
+boys	126	16	Champ. Round 1	0	D	7-2	Abraham	Ayala	Hillcrest	Jordan	Lozano	Eleanor Roosevelt
+boys	126	17	Champ. Round 1	0	F	3-0	Ashtin	Bindner	Apple Valley	Efren	Montenegro	Damien
+boys	126	18	Champ. Round 1	0	F	9-0	Elijah	Madera	Norco	Nathan	LaTurco	West Covina
+boys	126	19	Champ. Round 1	0	F	3-4	Nolan	Stennett	Eleanor Roosevelt	Chaz	Johnson	Don Antonio Lugo
+boys	126	20	Champ. Round 1	0	F	3-0	Kai	Backstrom	Millikan High School	Vondrick	Boyd	Tahquitz
+boys	126	21	Champ. Round 1	0	D	6-0	Jonah	Lucas	La Quinta l (La Quinta)	Aric	Mendoza	Norte Vista
+boys	126	22	Champ. Round 1	0	T	15-0	Nathaniel	Solorio	Damien	Armani	Guzman	Hillcrest
+boys	132	23	Champ. Round 1	0	F	8-1	Robert	Mendoza	Hillcrest	Cedrick	Kennedy	Arlington
+boys	132	24	Champ. Round 1	0	F	3-1	Jason	Acuna	Tahquitz	Xavier	Colon	Aquinas
+boys	138	25	Champ. Round 1	0	F	9-2	Jimmy	Alvarez Jr	Millikan High School	Jason	Mateo	Arlington
+boys	138	26	Champ. Round 1	0	F	0-0	Isaac	Ihmud	Eleanor Roosevelt	Joshua	Franklin	Cabrillo/Long Beach
+boys	138	27	Champ. Round 1	0	T	25-5	Abraham	Gomez	Cabrillo/Long Beach	Raymond	Munoz	Bishop Amat
+boys	138	28	Champ. Round 1	0	F	6-0	James	Geraurd	Norco	Adrian	Vargs	West Covina
+boys	138	29	Champ. Round 1	0	F	14-6	Damien	Pinedo	West Covina	Ethan	Wilson	Colony
+boys	138	30	Champ. Round 1	0	F	12-3	Jesse	Campau	Arlington	Nick	Chagolla	Hillcrest
+boys	138	31	Champ. Round 1	0	T	17-0	Matthew	Jasso	La Quinta l (La Quinta)	Alex	Rodriquez	Aquinas
+boys	138	32	Champ. Round 1	0	T	17-0	Jesus	Gonzalez	Apple Valley	Adam	Rey-Maximus Grano	San Jacinto
+boys	144	33	Champ. Round 1	0	T	16-0	Elijah	Vazquez	Eleanor Roosevelt	Owen	Coppenrath	Colony
+boys	144	34	Champ. Round 1	0	F	15-19	Michael	Miranda	Eleanor Roosevelt	Adrian	Arredondo	Norco
+boys	144	35	Champ. Round 1	0	F	9-2	Milad	Sharif	Millikan High School	Nathan	Alvarez	Hillcrest
+boys	150	36	Champ. Round 1	0	T	17-2	Joey	Nava	Eleanor Roosevelt	Emmanuel	Perez	San Jacinto
+boys	157	37	Champ. Round 1	0	F	9-0	Anthony	Gonzalez	Norco	Gus	Arellano	Arlington
+boys	157	38	Champ. Round 1	0	T	16-1	Owen	Usher	Eleanor Roosevelt	Alexander	Gyulnazaryan	Hillcrest
+boys	157	39	Champ. Round 1	0	F	13-8	Diego	Islas	Damien	Noah	Millan	San Jacinto
+boys	157	40	Champ. Round 1	0	F	3-0	Eric	Marentes	Moreno Valley	Vincent	Ruiz	Don Antonio Lugo
+boys	165	41	Champ. Round 1	0	F	7-0	Wyatt	Durst	Millikan High School	Maxwell	Joelson	Tahquitz
+boys	175	42	Champ. Round 1	0	F	7-0	Aiden	Zuniga	Tahquitz	Richard	Martinez	Damien
+boys	175	43	Champ. Round 1	0	F	3-0	Zachary	Bailey	Apple Valley	Daniel	Godoy	Norte Vista
+boys	175	44	Champ. Round 1	0	D	7-1	Mario	Alvaradejo	Hillcrest	Aiden	Kennedy	Eleanor Roosevelt
+boys	175	45	Champ. Round 1	0	F	2-3	Joshua	Medina	Don Antonio Lugo	Jaiden	Douglas	Tahquitz
+boys	175	46	Champ. Round 1	0	F	2-3	Jocsan	Cruz	Colony	Daniel	Guillen	Damien
+boys	175	47	Champ. Round 1	0	F	3-0	Xavier	Roman	La Quinta l (La Quinta)	Caleb	Vargas	Aquinas
+boys	190	48	Champ. Round 1	0	F	3-0	Tyson	Dabu	Millikan High School	Jacob	Faller	Moreno Valley
+boys	190	49	Champ. Round 1	0	F	3-0	Dylan	Doniz	Apple Valley	Joshua	Gogue	Cabrillo/Long Beach
+boys	190	50	Champ. Round 1	0	F	7-0	Matthew	Cauble	Eleanor Roosevelt	Adam	Chan	La Quinta l (La Quinta)
+boys	215	51	Champ. Round 1	0	F	9-3	Steffano	Molina	Eleanor Roosevelt	Xavier	Phillips	Don Antonio Lugo
+boys	215	52	Champ. Round 1	0	F	3-0	Justin	Richardson	Damien	Adam	Sanchez	Moreno Valley
+boys	215	53	Champ. Round 1	0	F	6-1	Gabriel	Cazares	Colony	Ethan	Rhodes	Eleanor Roosevelt
+boys	215	54	Champ. Round 1	0	F	3-0	Eddy	Rivera	Norco	Rudy	Victorino	Aquinas
+boys	215	55	Champ. Round 1	0	F	6-1	Jesus	Hernandez	Bishop Amat	Elias	Miramontes	Eleanor Roosevelt
+boys	285	56	Champ. Round 1	0	F	7-0	Ricardo	Talavera	Norco	Arian	Gobea	Colony
+boys	285	57	Champ. Round 1	0	D	16-9	Raul	Diaz	Damien	Robert	Puente	Bishop Amat
+boys	285	58	Champ. Round 1	0	F	3-0	Evander	Martinez	Loyola HS	Jayden	Lopez	Tahquitz
+boys	285	59	Champ. Round 1	0	F	6-1	Liam	Ellett	Eleanor Roosevelt	Mark	Batrez	Don Antonio Lugo
+boys	285	60	Champ. Round 1	0	F	5-0	Aldo	Dimas	Cabrillo/Long Beach	Zaiden	Smith	Don Antonio Lugo
+boys	285	61	Champ. Round 1	0	F	10-2	Jon	Scott	Eleanor Roosevelt	Xavier	Soto	La Quinta l (La Quinta)
+boys	285	62	Champ. Round 1	0	F	3-0	Eduardo	Orellana	Arlington	Abraham	Aguiar	Damien
+boys	285	63	Champ. Round 1	0	F	3-0	Ben	Paz	Hillcrest	Benjamin	Crouch	Tahquitz
+boys	106	64	Champ. Round 2	0	F	3-0	Antonio	Quiros	Eleanor Roosevelt	Nicholas	Arena	Damien
+boys	106	65	Champ. Round 2	0	F	9-2	Jair	Gonzalez	Hillcrest	Jesiah	Castillo	West Covina
+boys	106	66	Champ. Round 2	0	F	3-0	David	Barcenes	Colony	Raphael	Beltran	Norte Vista
+boys	106	67	Champ. Round 2	0	F	3-0	Anthony	Avelar	Millikan High School	Luis	Valdez	Aquinas
+boys	106	68	Champ. Round 2	0	T	16-0	Nevin	Lopez	Hillcrest	Luke	Paez	Bishop Amat
+boys	106	69	Champ. Round 2	0	F	6-0	Vincent	Arteaga	Eleanor Roosevelt	Asher	Speer	Apple Valley
+boys	106	70	Champ. Round 2	0	T	18-0	Diego	Barajas	La Quinta l (La Quinta)	Jayden	Soto	Arlington
+boys	106	71	Champ. Round 2	0	T	18-2	Matt	Peraza	Tahquitz	Isaac	Wozniak	Norco
+boys	113	72	Quarterfinal	0	F	7-0	Ricardo	Quiros	Eleanor Roosevelt	Christopher	Kooner	Norte Vista
+boys	113	73	Quarterfinal	0	T	22-6	Jesse	Hernandez	Apple Valley	Eli	Silva	Norte Vista
+boys	113	74	Quarterfinal	0	F	4-0	Roman	Hanes	La Quinta l (La Quinta)	Jacob	Rivera	Norco
+boys	113	75	Quarterfinal	0	M	19-9	Nolan	Montelongo	Norte Vista	Matthew	Medina	Eleanor Roosevelt
+boys	113	76	Cons. Round 1	1	F	4-0	Luis	Jaimes	Bishop Amat	Liam	Schottler	Millikan High School
+boys	120	77	Quarterfinal	0	T	20-2	Daniel	Cullen	Millikan High School	Greyson	Oshiro	Norco
+boys	120	78	Cons. Round 1	1	F	3-0	Hayden	Montano	West Covina	Isaiah	Rodriguez	Tahquitz
+boys	120	79	Quarterfinal	0	F	3-0	Carlos	Sandoval	Hillcrest	Gabriel	Gonzalez	Apple Valley
+boys	120	80	Cons. Round 1	1	D	9-4	Danilo	Martinez	Arlington	Muizz	Qaadri	Norte Vista
+boys	120	81	Quarterfinal	0	T	16-1	Preston	Schreck	Eleanor Roosevelt	Jacob	Lopez	Don Antonio Lugo
+boys	120	82	Cons. Round 1	1	F	6-3	Leo	Barwela	La Quinta l (La Quinta)	Emmanuel	Zegarra	Aquinas
+boys	120	83	Quarterfinal	0	F	14-4	Elijah	Acuna	Tahquitz	Daniel	Manley	Arlington
+boys	120	84	Cons. Round 1	1	F	3-0	Joaquin	Sayre	Norco	Elijah	Zambrano	Colony
+boys	126	85	Quarterfinal	0	M	17-3	Benicio	Thome	Bishop Amat	Abraham	Ayala	Hillcrest
+boys	126	86	Cons. Round 1	1	D	11-7	Donovan	Pilola	Colony	Jordan	Lozano	Eleanor Roosevelt
+boys	126	87	Quarterfinal	0	T	16-0	Elijah	Madera	Norco	Ashtin	Bindner	Apple Valley
+boys	126	88	Cons. Round 1	1	D	9-2	Nathan	LaTurco	West Covina	Efren	Montenegro	Damien
+boys	126	89	Quarterfinal	0	T	15-0	Nolan	Stennett	Eleanor Roosevelt	Kai	Backstrom	Millikan High School
+boys	126	90	Cons. Round 1	1	INJ	5-5	Vondrick	Boyd	Tahquitz	Chaz	Johnson	Don Antonio Lugo
+boys	126	91	Quarterfinal	0	T	15-0	Nathaniel	Solorio	Damien	Jonah	Lucas	La Quinta l (La Quinta)
+boys	126	92	Cons. Round 1	1	D	7-3	Aric	Mendoza	Norte Vista	Armani	Guzman	Hillcrest
+boys	132	93	Champ. Round 2	0	F	13-1	Zeke	Sandoval	Bishop Amat	Kai	Thordsen	Eleanor Roosevelt
+boys	132	94	Champ. Round 2	0	D	10-7	Juan	Duran	Colony	Peter	Galan	Damien
+boys	132	95	Champ. Round 2	0	F	3-0	Robert	Mendoza	Hillcrest	Jack	Shields	Tahquitz
+boys	132	96	Champ. Round 2	0	F	3-0	Logan	Rocha	Don Antonio Lugo	Finn	Musser	Aquinas
+boys	132	97	Champ. Round 2	0	F	7-0	Nicholas	Garrett	Apple Valley	Lucas	Dimopoulos	Don Antonio Lugo
+boys	132	98	Champ. Round 2	0	F	15-3	Edwin	Cevrero	La Quinta l (La Quinta)	Gabriel	Caso	Damien
+boys	132	99	Champ. Round 2	0	F	8-0	Jason	Ho	Colony	Jason	Acuna	Tahquitz
+boys	132	100	Champ. Round 2	0	F	9-5	Andre	Simpliciano	Hillcrest	Wes	Cortez	Millikan High School
+boys	138	101	Champ. Round 2	0	T	18-3	Jimmy	Alvarez Jr	Millikan High School	Anthony	Garcia	Bishop Amat
+boys	138	102	Champ. Round 2	0	T	16-1	Isaac	Ihmud	Eleanor Roosevelt	Jose	Munguia	Aquinas
+boys	138	103	Champ. Round 2	0	T	19-2	Abraham	Gomez	Cabrillo/Long Beach	Cesar	Aburto Iii	Don Antonio Lugo
+boys	138	104	Champ. Round 2	0	D	5-4	Nathan	Le	Hillcrest	James	Geraurd	Norco
+boys	138	105	Champ. Round 2	0	F	11-1	Damien	Pinedo	West Covina	Jesus	Ubrano Quintina	Tahquitz
+boys	138	106	Champ. Round 2	0	T	16-1	Jesse	Campau	Arlington	Edward	Lopez	Bishop Amat
+boys	138	107	Champ. Round 2	0	F	13-1	Matthew	Jasso	La Quinta l (La Quinta)	Gavin	Cayot	Eleanor Roosevelt
+boys	138	108	Champ. Round 2	0	T	18-0	Ruben	Herrera	Norte Vista	Jesus	Gonzalez	Apple Valley
+boys	144	109	Champ. Round 2	0	F	3-0	Jeremy	De Alba	Bishop Amat	Jacob	Luviano	West Covina
+boys	144	110	Champ. Round 2	0	F	3-0	Andrew	Cuadra	Norco	Mason	Mejorado	Tahquitz
+boys	144	111	Champ. Round 2	0	T	18-3	Ryder	Stockbarger	San Jacinto	Gavin	Hernandez	Hillcrest
+boys	144	112	Champ. Round 2	0	F	3-0	Elijah	Vazquez	Eleanor Roosevelt	Nathaniel	Vasquez	Aquinas
+boys	144	113	Champ. Round 2	0	T	16-0	Jayden	Ruiz	La Quinta l (La Quinta)	Michael	Miranda	Eleanor Roosevelt
+boys	144	114	Champ. Round 2	0	F	6-4	Lucas	Guillen	Damien	Anthony	Hernandez Bin	West Covina
+boys	144	115	Champ. Round 2	0	F	9-4	Tyler	Rowe	Arlington	Eddie	Abrego	Apple Valley
+boys	144	116	Champ. Round 2	0	F	11-1	Milad	Sharif	Millikan High School	Marcos	Penaloza	Norte Vista
+boys	150	117	Champ. Round 2	0	F	3-0	Lucas	Wozniak	Norco	Anthony	Hristofidis	Apple Valley
+boys	150	118	Champ. Round 2	0	F	3-0	Dylan	Tluczek	Damien	Christopher	Jimenez	Arlington
+boys	150	119	Champ. Round 2	0	F	10-8	Joey	Nava	Eleanor Roosevelt	Josiah	De Alba	Bishop Amat
+boys	150	120	Champ. Round 2	0	F	3-0	Esteban	Oregal	Hillcrest	Omar	Ochoa	West Covina
+boys	150	121	Champ. Round 2	0	F	6-1	Bilal	Nabi	Norco	Eli	Ledesma	Hillcrest
+boys	150	122	Champ. Round 2	0	F	3-0	Jacob	Ortiz	Bishop Amat	Marcos	Jimenez	La Quinta l (La Quinta)
+boys	150	123	Champ. Round 2	0	F	3-0	Rion	Barrera	Millikan High School	Joshua	Diaz	Damien
+boys	150	124	Champ. Round 2	0	F	3-0	Oscar	Gonzalez	West Covina	Luke	Yaden	Eleanor Roosevelt
+boys	157	125	Champ. Round 2	0	F	10-1	Anthony	Gonzalez	Norco	Andrew	Caballero	Tahquitz
+boys	157	126	Champ. Round 2	0	F	3-0	Bodhi	Morgan	Loyola HS	Frank	Aragon	Damien
+boys	157	127	Champ. Round 2	0	F	9-1	Aaron	Cubias	Aquinas	Joseph	Fields	Millikan High School
+boys	157	128	Champ. Round 2	0	T	21-4	Matthias	Guzman	Colony	Owen	Usher	Eleanor Roosevelt
+boys	157	129	Champ. Round 2	0	F	3-0	Sam	Coxe	Hillcrest	Jimmy	Rojas	Colony
+boys	157	130	Champ. Round 2	0	F	3-0	Dylan	Ito	Eleanor Roosevelt	Diego	Islas	Damien
+boys	157	131	Champ. Round 2	0	F	13-3	William	Egerton	Arlington	Patrick	Patolot	Bishop Amat
+boys	157	132	Champ. Round 2	0	F	3-0	Miguel	DeLaHerran	La Quinta l (La Quinta)	Eric	Marentes	Moreno Valley
+boys	165	133	Champ. Round 2	0	D	9-3	Earnest	Davis	Cabrillo/Long Beach	Luke	Farwell	Eleanor Roosevelt
+boys	165	134	Champ. Round 2	0	F	6-3	Alfred	Contreras	Colony	Davian	Pena	Hillcrest
+boys	165	135	Champ. Round 2	0	F	3-0	Elias	Huerta	West Covina	Derek	Rhodes	Damien
+boys	165	136	Champ. Round 2	0	F	13-1	Oscar	Barrios	Arlington	Andrew	Jauregui	Norco
+boys	165	137	Champ. Round 2	0	F	16-4	Julian	Villalobos	Damien	Jaxson	Arellano	Eleanor Roosevelt
+boys	165	138	Champ. Round 2	0	M	21-11	Adrian	B	San Jacinto Valley Academy	Benson	Jiang	Colony
+boys	165	139	Champ. Round 2	0	F	6-4	David	Robledo	Hillcrest	Luis	Garcia	Cabrillo/Long Beach
+boys	165	140	Champ. Round 2	0	F	6-0	Wyatt	Durst	Millikan High School	Cristiano	Mendez	La Quinta l (La Quinta)
+boys	175	141	Champ. Round 2	0	F	3-0	Chris	Anguiano	Millikan High School	Aiden	Zuniga	Tahquitz
+boys	175	142	Champ. Round 2	0	M	9-1	Nolan	Harry	Hillcrest	Zachary	Bailey	Apple Valley
+boys	175	143	Champ. Round 2	0	F	3-0	Travis	Alfaro	Bishop Amat	Levi	Smitherman	Tahquitz
+boys	175	144	Champ. Round 2	0	F	3-0	Mario	Alvaradejo	Hillcrest	Iancarlo	Islas Mata	Arlington
+boys	175	145	Champ. Round 2	0	F	13-1	Peter	Schwab	Loyola HS	Manuel	Carrillo	Moreno Valley
+boys	175	146	Champ. Round 2	0	T	16-0	Dallas	Pasik	Norco	Joshua	Medina	Don Antonio Lugo
+boys	175	147	Champ. Round 2	0	D	3-1	Jocsan	Cruz	Colony	Andrew	Galan	Colony
+boys	175	148	Champ. Round 2	0	T	20-3	Jonsea	Garcia	Eleanor Roosevelt	Xavier	Roman	La Quinta l (La Quinta)
+boys	190	149	Quarterfinal	0	F	3-1	Tyson	Dabu	Millikan High School	Jose	Estrada	San Jacinto
+boys	190	150	Quarterfinal	0	F	3-0	Marley	Mora	Eleanor Roosevelt	Jeremiah	Green	Tahquitz
+boys	190	151	Quarterfinal	0	F	6-0	Dylan	Doniz	Apple Valley	Christian	Lopez	Bishop Amat
+boys	190	152	Quarterfinal	0	D	10-6	Matthew	Cauble	Eleanor Roosevelt	Jaiden	Valencia	Hillcrest
+boys	215	153	Champ. Round 2	0	F	6-0	Daniel	Caso	Damien	Ethan	Navarette	Arlington
+boys	215	154	Champ. Round 2	0	F	12-2	Steffano	Molina	Eleanor Roosevelt	Damon	Davison	Tahquitz
+boys	215	155	Champ. Round 2	0	F	14-1	Justin	Richardson	Damien	Gage	Appel	Norco
+boys	215	156	Champ. Round 2	0	T	21-3	Daniel	Escobedo	Millikan High School	Gabriel	Cazares	Colony
+boys	215	157	Champ. Round 2	0	F	9-1	Eddy	Rivera	Norco	Jonathan	Gonzalez	Arlington
+boys	215	158	Champ. Round 2	0	F	13-4	Ethan	Yao	Colony	Hilario	Arciga	Tahquitz
+boys	215	159	Champ. Round 2	0	F	7-0	Maximiliano	Gutierrez	La Quinta l (La Quinta)	Eric	Palavecino	Don Antonio Lugo
+boys	215	160	Champ. Round 2	0	F	6-0	Jesus	Hernandez	Bishop Amat	Paul	Campos	Apple Valley
+boys	285	161	Quarterfinal	0	F	1-11	Raul	Diaz	Damien	Ricardo	Talavera	Norco
+boys	285	162	Cons. Round 1	1	F	7-0	Robert	Puente	Bishop Amat	Arian	Gobea	Colony
+boys	285	163	Quarterfinal	0	F	7-1	Liam	Ellett	Eleanor Roosevelt	Evander	Martinez	Loyola HS
+boys	285	164	Cons. Round 1	1	F	4-7	Mark	Batrez	Don Antonio Lugo	Jayden	Lopez	Tahquitz
+boys	285	165	Quarterfinal	0	F	2-5	Aldo	Dimas	Cabrillo/Long Beach	Jon	Scott	Eleanor Roosevelt
+boys	285	166	Cons. Round 1	1	F	3-0	Xavier	Soto	La Quinta l (La Quinta)	Zaiden	Smith	Don Antonio Lugo
+boys	285	167	Quarterfinal	0	D	4-0	Eduardo	Orellana	Arlington	Ben	Paz	Hillcrest
+boys	285	168	Cons. Round 1	1	F	3-0	Abraham	Aguiar	Damien	Benjamin	Crouch	Tahquitz
+boys	106	169	Quarterfinal	0	F	10-8	Antonio	Quiros	Eleanor Roosevelt	Jair	Gonzalez	Hillcrest
+boys	106	170	Cons. Round 2	1	F	18-4	Ariel	Carrera	Moreno Valley	Jayden	Soto	Arlington
+boys	106	171	Quarterfinal	0	F	16-8	Anthony	Avelar	Millikan High School	David	Barcenes	Colony
+boys	106	172	Quarterfinal	0	T	17-1	Nevin	Lopez	Hillcrest	Vincent	Arteaga	Eleanor Roosevelt
+boys	106	173	Quarterfinal	0	F	3-0	Matt	Peraza	Tahquitz	Diego	Barajas	La Quinta l (La Quinta)
+boys	113	174	Cons. Round 2	1	F	5-6	Matthew	Medina	Eleanor Roosevelt	Esteban	Saravia	San Jacinto
+boys	113	175	Cons. Round 2	1	F	0-0	Jacob	Rivera	Norco	Pedro	Torres Lopez	Moreno Valley
+boys	113	176	Cons. Round 2	1	F	3-6	Eli	Silva	Norte Vista	Derrick	Gomez	Aquinas
+boys	113	177	Cons. Round 2	1	F	5-0	Luis	Jaimes	Bishop Amat	Christopher	Kooner	Norte Vista
+boys	120	178	Cons. Round 2	1	F	0-0	Daniel	Manley	Arlington	Hayden	Montano	West Covina
+boys	120	179	Cons. Round 2	1	F	6-3	Jacob	Lopez	Don Antonio Lugo	Danilo	Martinez	Arlington
+boys	120	180	Cons. Round 2	1	F	6-1	Leo	Barwela	La Quinta l (La Quinta)	Gabriel	Gonzalez	Apple Valley
+boys	120	181	Cons. Round 2	1	F	6-8	Greyson	Oshiro	Norco	Joaquin	Sayre	Norco
+boys	126	182	Cons. Round 2	1	F	8-1	Jonah	Lucas	La Quinta l (La Quinta)	Donovan	Pilola	Colony
+boys	126	183	Cons. Round 2	1	F	3-0	Kai	Backstrom	Millikan High School	Nathan	LaTurco	West Covina
+boys	126	184	Cons. Round 2	1	F	3-0	Ashtin	Bindner	Apple Valley	Vondrick	Boyd	Tahquitz
+boys	126	185	Cons. Round 2	1	D	7-0	Aric	Mendoza	Norte Vista	Abraham	Ayala	Hillcrest
+boys	132	186	Quarterfinal	0	F	1-0	Zeke	Sandoval	Bishop Amat	Juan	Duran	Colony
+boys	132	187	Quarterfinal	0	F	5-0	Robert	Mendoza	Hillcrest	Logan	Rocha	Don Antonio Lugo
+boys	132	188	Cons. Round 2	1	F	11-7	Cedrick	Kennedy	Arlington	Gabriel	Caso	Damien
+boys	132	189	Quarterfinal	0	D	8-5	Nicholas	Garrett	Apple Valley	Edwin	Cevrero	La Quinta l (La Quinta)
+boys	132	190	Quarterfinal	0	F	3-0	Andre	Simpliciano	Hillcrest	Jason	Ho	Colony
+boys	132	191	Cons. Round 2	1	F	3-0	Peter	Galan	Damien	Xavier	Colon	Aquinas
+boys	138	192	Quarterfinal	0	T	24-3	Jimmy	Alvarez Jr	Millikan High School	Isaac	Ihmud	Eleanor Roosevelt
+boys	138	193	Cons. Round 2	1	F	5-0	Jesus	Gonzalez	Apple Valley	Jason	Mateo	Arlington
+boys	138	194	Cons. Round 2	1	INJ	1-3	Gavin	Cayot	Eleanor Roosevelt	Joshua	Franklin	Cabrillo/Long Beach
+boys	138	195	Quarterfinal	0	F	7-3	Nathan	Le	Hillcrest	Abraham	Gomez	Cabrillo/Long Beach
+boys	138	196	Cons. Round 2	1	F	13-1	Raymond	Munoz	Bishop Amat	Edward	Lopez	Bishop Amat
+boys	138	197	Cons. Round 2	1	F	3-0	Jesus	Ubrano Quintina	Tahquitz	Adrian	Vargs	West Covina
+boys	138	198	Quarterfinal	0	INJ	4-6	Jesse	Campau	Arlington	Damien	Pinedo	West Covina
+boys	138	199	Cons. Round 2	1	T	17-1	Ethan	Wilson	Colony	James	Geraurd	Norco
+boys	138	200	Cons. Round 2	1	F	7-4	Nick	Chagolla	Hillcrest	Cesar	Aburto Iii	Don Antonio Lugo
+boys	138	201	Quarterfinal	0	F	2-3	Matthew	Jasso	La Quinta l (La Quinta)	Ruben	Herrera	Norte Vista
+boys	138	202	Cons. Round 2	1	F	9-2	Jose	Munguia	Aquinas	Alex	Rodriquez	Aquinas
+boys	138	203	Cons. Round 2	1	T	17-0	Anthony	Garcia	Bishop Amat	Adam	Rey-Maximus Grano	San Jacinto
+boys	144	204	Quarterfinal	0	T	20-0	Jeremy	De Alba	Bishop Amat	Andrew	Cuadra	Norco
+boys	144	205	Quarterfinal	0	F	13-6	Elijah	Vazquez	Eleanor Roosevelt	Ryder	Stockbarger	San Jacinto
+boys	144	206	Cons. Round 2	1	F	10-4	Michael	Miranda	Eleanor Roosevelt	Owen	Coppenrath	Colony
+boys	144	207	Quarterfinal	0	T	24-8	Jayden	Ruiz	La Quinta l (La Quinta)	Lucas	Guillen	Damien
+boys	144	208	Cons. Round 2	1	F	6-0	Adrian	Arredondo	Norco	Nathaniel	Vasquez	Aquinas
+boys	144	209	Quarterfinal	0	T	15-0	Milad	Sharif	Millikan High School	Tyler	Rowe	Arlington
+boys	144	210	Cons. Round 2	1	F	10-0	Jacob	Luviano	West Covina	Nathan	Alvarez	Hillcrest
+boys	150	211	Quarterfinal	0	F	7-0	Lucas	Wozniak	Norco	Dylan	Tluczek	Damien
+boys	150	212	Quarterfinal	0	F	10-0	Joey	Nava	Eleanor Roosevelt	Esteban	Oregal	Hillcrest
+boys	150	213	Cons. Round 2	1	T	18-1	Emmanuel	Perez	San Jacinto	Marcos	Jimenez	La Quinta l (La Quinta)
+boys	150	214	Quarterfinal	0	F	9-3	Jacob	Ortiz	Bishop Amat	Bilal	Nabi	Norco
+boys	150	215	Quarterfinal	0	F	11-1	Oscar	Gonzalez	West Covina	Rion	Barrera	Millikan High School
+boys	157	216	Quarterfinal	0	F	8-0	Anthony	Gonzalez	Norco	Bodhi	Morgan	Loyola HS
+boys	157	217	Cons. Round 2	1	F	7-2	Gus	Arellano	Arlington	Eric	Marentes	Moreno Valley
+boys	157	218	Quarterfinal	0	D	12-9	Aaron	Cubias	Aquinas	Matthias	Guzman	Colony
+boys	157	219	Cons. Round 2	1	F	7-4	Alexander	Gyulnazaryan	Hillcrest	Jimmy	Rojas	Colony
+boys	157	220	Quarterfinal	0	D	8-6	Dylan	Ito	Eleanor Roosevelt	Sam	Coxe	Hillcrest
+boys	157	221	Cons. Round 2	1	T	17-1	Joseph	Fields	Millikan High School	Noah	Millan	San Jacinto
+boys	157	222	Quarterfinal	0	F	3-0	Miguel	DeLaHerran	La Quinta l (La Quinta)	William	Egerton	Arlington
+boys	157	223	Cons. Round 2	1	F	2-8	Andrew	Caballero	Tahquitz	Vincent	Ruiz	Don Antonio Lugo
+boys	165	224	Quarterfinal	0	F	12-1	Earnest	Davis	Cabrillo/Long Beach	Alfred	Contreras	Colony
+boys	165	225	Quarterfinal	0	F	6-0	Oscar	Barrios	Arlington	Elias	Huerta	West Covina
+boys	165	226	Quarterfinal	0	F	9-0	Julian	Villalobos	Damien	Adrian	B	San Jacinto Valley Academy
+boys	165	227	Quarterfinal	0	F	14-0	Wyatt	Durst	Millikan High School	David	Robledo	Hillcrest
+boys	165	228	Cons. Round 2	1	T	15-0	Luke	Farwell	Eleanor Roosevelt	Maxwell	Joelson	Tahquitz
+boys	175	229	Quarterfinal	0	F	3-0	Chris	Anguiano	Millikan High School	Nolan	Harry	Hillcrest
+boys	175	230	Cons. Round 2	1	D	19-16	Richard	Martinez	Damien	Xavier	Roman	La Quinta l (La Quinta)
+boys	175	231	Cons. Round 2	1	F	10-0	Andrew	Galan	Colony	Daniel	Godoy	Norte Vista
+boys	175	232	Quarterfinal	0	D	10-3	Mario	Alvaradejo	Hillcrest	Travis	Alfaro	Bishop Amat
+boys	175	233	Cons. Round 2	1	F	3-0	Aiden	Kennedy	Eleanor Roosevelt	Manuel	Carrillo	Moreno Valley
+boys	175	234	Quarterfinal	0	M	14-3	Peter	Schwab	Loyola HS	Dallas	Pasik	Norco
+boys	175	235	Cons. Round 2	1	T	18-3	Levi	Smitherman	Tahquitz	Jaiden	Douglas	Tahquitz
+boys	175	236	Quarterfinal	0	F	18-4	Jonsea	Garcia	Eleanor Roosevelt	Jocsan	Cruz	Colony
+boys	175	237	Cons. Round 2	1	T	19-4	Zachary	Bailey	Apple Valley	Daniel	Guillen	Damien
+boys	175	238	Cons. Round 2	1	F	3-0	Aiden	Zuniga	Tahquitz	Caleb	Vargas	Aquinas
+boys	190	239	Cons. Round 2	1	F	6-0	Jaiden	Valencia	Hillcrest	Jacob	Faller	Moreno Valley
+boys	190	240	Cons. Round 2	1	F	8-0	Joshua	Gogue	Cabrillo/Long Beach	Jeremiah	Green	Tahquitz
+boys	190	241	Cons. Round 2	1	F	6-0	Jose	Estrada	San Jacinto	Adam	Chan	La Quinta l (La Quinta)
+boys	215	242	Quarterfinal	0	F	10-0	Daniel	Caso	Damien	Steffano	Molina	Eleanor Roosevelt
+boys	215	243	Cons. Round 2	1	F	3-0	Eric	Palavecino	Don Antonio Lugo	Xavier	Phillips	Don Antonio Lugo
+boys	215	244	Quarterfinal	0	F	10-1	Daniel	Escobedo	Millikan High School	Justin	Richardson	Damien
+boys	215	245	Cons. Round 2	1	FF	0-0	Hilario	Arciga	Tahquitz	Adam	Sanchez	Moreno Valley
+boys	215	246	Cons. Round 2	1	F	4-0	Ethan	Rhodes	Eleanor Roosevelt	Jonathan	Gonzalez	Arlington
+boys	215	247	Quarterfinal	0	T	16-1	Eddy	Rivera	Norco	Ethan	Yao	Colony
+boys	215	248	Cons. Round 2	1	F	15-3	Gabriel	Cazares	Colony	Rudy	Victorino	Aquinas
+boys	215	249	Quarterfinal	0	F	2-3	Jesus	Hernandez	Bishop Amat	Maximiliano	Gutierrez	La Quinta l (La Quinta)
+boys	215	250	Cons. Round 2	1	F	10-0	Elias	Miramontes	Eleanor Roosevelt	Ethan	Navarette	Arlington
+boys	285	251	Cons. Round 2	1	M	10-0	Robert	Puente	Bishop Amat	Ben	Paz	Hillcrest
+boys	285	252	Cons. Round 2	1	F	3-0	Mark	Batrez	Don Antonio Lugo	Jon	Scott	Eleanor Roosevelt
+boys	285	253	Cons. Round 2	1	F	3-0	Evander	Martinez	Loyola HS	Xavier	Soto	La Quinta l (La Quinta)
+boys	285	254	Cons. Round 2	1	F	7-0	Ricardo	Talavera	Norco	Abraham	Aguiar	Damien
+boys	106	255	Semifinal	0	F	11-0	Antonio	Quiros	Eleanor Roosevelt	Anthony	Avelar	Millikan High School
+boys	106	256	Semifinal	0	F	4-3	Matt	Peraza	Tahquitz	Nevin	Lopez	Hillcrest
+boys	106	257	Cons. Round 3	1	F	6-1	Jair	Gonzalez	Hillcrest	David	Barcenes	Colony
+boys	106	258	Cons. Round 3	1	F	3-6	Diego	Barajas	La Quinta l (La Quinta)	Vincent	Arteaga	Eleanor Roosevelt
+boys	106	259	Cons. Round 3	1	F	9-0	Isaac	Wozniak	Norco	Ariel	Carrera	Moreno Valley
+boys	106	260	Cons. Round 3	1	F	3-0	Luke	Paez	Bishop Amat	Asher	Speer	Apple Valley
+boys	106	261	Cons. Round 3	1	T	16-1	Raphael	Beltran	Norte Vista	Luis	Valdez	Aquinas
+boys	106	262	Cons. Round 3	1	F	3-0	Jesiah	Castillo	West Covina	Nicholas	Arena	Damien
+boys	113	263	Semifinal	0	T	16-1	Ricardo	Quiros	Eleanor Roosevelt	Jesse	Hernandez	Apple Valley
+boys	113	264	Semifinal	0	D	12-11	Nolan	Montelongo	Norte Vista	Roman	Hanes	La Quinta l (La Quinta)
+boys	113	265	Cons. Round 3	1	D	13-8	Matthew	Medina	Eleanor Roosevelt	Jacob	Rivera	Norco
+boys	113	266	Cons. Round 3	1	D	4-1	Luis	Jaimes	Bishop Amat	Eli	Silva	Norte Vista
+boys	120	267	Semifinal	0	F	7-0	Daniel	Cullen	Millikan High School	Carlos	Sandoval	Hillcrest
+boys	120	268	Semifinal	0	M	12-4	Preston	Schreck	Eleanor Roosevelt	Elijah	Acuna	Tahquitz
+boys	120	269	Cons. Round 3	1	T	20-3	Daniel	Manley	Arlington	Jacob	Lopez	Don Antonio Lugo
+boys	120	270	Cons. Round 3	1	F	14-4	Greyson	Oshiro	Norco	Leo	Barwela	La Quinta l (La Quinta)
+boys	126	271	Semifinal	0	T	20-4	Benicio	Thome	Bishop Amat	Elijah	Madera	Norco
+boys	126	272	Semifinal	0	M	14-1	Nathaniel	Solorio	Damien	Nolan	Stennett	Eleanor Roosevelt
+boys	126	273	Cons. Round 3	1	D	10-7	Jonah	Lucas	La Quinta l (La Quinta)	Kai	Backstrom	Millikan High School
+boys	126	274	Cons. Round 3	1	D	11-10	Aric	Mendoza	Norte Vista	Ashtin	Bindner	Apple Valley
+boys	132	275	Semifinal	0	F	12-3	Zeke	Sandoval	Bishop Amat	Robert	Mendoza	Hillcrest
+boys	132	276	Semifinal	0	F	3-0	Andre	Simpliciano	Hillcrest	Nicholas	Garrett	Apple Valley
+boys	132	277	Cons. Round 3	1	D	12-10	Logan	Rocha	Don Antonio Lugo	Juan	Duran	Colony
+boys	132	278	Cons. Round 3	1	D	15-13	Jason	Ho	Colony	Edwin	Cevrero	La Quinta l (La Quinta)
+boys	132	279	Cons. Round 3	1	F	11-2	Wes	Cortez	Millikan High School	Jason	Acuna	Tahquitz
+boys	132	280	Cons. Round 3	1	D	10-4	Lucas	Dimopoulos	Don Antonio Lugo	Cedrick	Kennedy	Arlington
+boys	132	281	Cons. Round 3	1	F	3-0	Jack	Shields	Tahquitz	Finn	Musser	Aquinas
+boys	132	282	Cons. Round 3	1	T	19-4	Kai	Thordsen	Eleanor Roosevelt	Peter	Galan	Damien
+boys	138	283	Semifinal	0	T	17-2	Jimmy	Alvarez Jr	Millikan High School	Nathan	Le	Hillcrest
+boys	138	284	Semifinal	0	F	5-0	Jesse	Campau	Arlington	Matthew	Jasso	La Quinta l (La Quinta)
+boys	138	285	Cons. Round 3	1	D	13-7	Isaac	Ihmud	Eleanor Roosevelt	Abraham	Gomez	Cabrillo/Long Beach
+boys	138	286	Cons. Round 3	1	FF	0-0	Ruben	Herrera	Norte Vista	Damien	Pinedo	West Covina
+boys	138	287	Cons. Round 3	1	F	8-1	Jesus	Gonzalez	Apple Valley	Gavin	Cayot	Eleanor Roosevelt
+boys	138	288	Cons. Round 3	1	F	10-1	Raymond	Munoz	Bishop Amat	Jesus	Ubrano Quintina	Tahquitz
+boys	138	289	Cons. Round 3	1	F	3-0	Ethan	Wilson	Colony	Nick	Chagolla	Hillcrest
+boys	138	290	Cons. Round 3	1	F	6-0	Anthony	Garcia	Bishop Amat	Jose	Munguia	Aquinas
+boys	144	291	Semifinal	0	F	7-2	Jeremy	De Alba	Bishop Amat	Elijah	Vazquez	Eleanor Roosevelt
+boys	144	292	Semifinal	0	T	18-1	Milad	Sharif	Millikan High School	Jayden	Ruiz	La Quinta l (La Quinta)
+boys	144	293	Cons. Round 3	1	F	8-0	Ryder	Stockbarger	San Jacinto	Andrew	Cuadra	Norco
+boys	144	294	Cons. Round 3	1	D	10-4	Tyler	Rowe	Arlington	Lucas	Guillen	Damien
+boys	144	295	Cons. Round 3	1	D	7-0	Marcos	Penaloza	Norte Vista	Eddie	Abrego	Apple Valley
+boys	144	296	Cons. Round 3	1	F	3-0	Anthony	Hernandez Bin	West Covina	Michael	Miranda	Eleanor Roosevelt
+boys	144	297	Cons. Round 3	1	D	7-6	Adrian	Arredondo	Norco	Gavin	Hernandez	Hillcrest
+boys	144	298	Cons. Round 3	1	F	3-0	Jacob	Luviano	West Covina	Mason	Mejorado	Tahquitz
+boys	150	299	Semifinal	0	F	3-0	Lucas	Wozniak	Norco	Joey	Nava	Eleanor Roosevelt
+boys	150	300	Semifinal	0	D	9-2	Oscar	Gonzalez	West Covina	Jacob	Ortiz	Bishop Amat
+boys	150	301	Cons. Round 3	1	F	7-0	Esteban	Oregal	Hillcrest	Dylan	Tluczek	Damien
+boys	150	302	Cons. Round 3	1	F	0-0	Bilal	Nabi	Norco	Rion	Barrera	Millikan High School
+boys	150	303	Cons. Round 3	1	F	3-0	Joshua	Diaz	Damien	Luke	Yaden	Eleanor Roosevelt
+boys	150	304	Cons. Round 3	1	T	18-0	Eli	Ledesma	Hillcrest	Emmanuel	Perez	San Jacinto
+boys	150	305	Cons. Round 3	1	F	3-0	Josiah	De Alba	Bishop Amat	Omar	Ochoa	West Covina
+boys	150	306	Cons. Round 3	1	M	23-15	Christopher	Jimenez	Arlington	Anthony	Hristofidis	Apple Valley
+boys	157	307	Semifinal	0	F	4-0	Anthony	Gonzalez	Norco	Aaron	Cubias	Aquinas
+boys	157	308	Semifinal	0	D	3-1	Dylan	Ito	Eleanor Roosevelt	Miguel	DeLaHerran	La Quinta l (La Quinta)
+boys	157	309	Cons. Round 3	1	F	3-0	Bodhi	Morgan	Loyola HS	Matthias	Guzman	Colony
+boys	157	310	Cons. Round 3	1	F	9-0	Sam	Coxe	Hillcrest	William	Egerton	Arlington
+boys	157	311	Cons. Round 3	1	F	3-0	Patrick	Patolot	Bishop Amat	Gus	Arellano	Arlington
+boys	157	312	Cons. Round 3	1	F	8-3	Alexander	Gyulnazaryan	Hillcrest	Diego	Islas	Damien
+boys	157	313	Cons. Round 3	1	F	3-3	Joseph	Fields	Millikan High School	Owen	Usher	Eleanor Roosevelt
+boys	157	314	Cons. Round 3	1	D	8-1	Frank	Aragon	Damien	Andrew	Caballero	Tahquitz
+boys	165	315	Semifinal	0	F	4-3	Oscar	Barrios	Arlington	Earnest	Davis	Cabrillo/Long Beach
+boys	165	316	Semifinal	0	F	10-2	Julian	Villalobos	Damien	Wyatt	Durst	Millikan High School
+boys	165	317	Cons. Round 3	1	F	3-0	Alfred	Contreras	Colony	Elias	Huerta	West Covina
+boys	165	318	Cons. Round 3	1	F	9-1	Adrian	B	San Jacinto Valley Academy	David	Robledo	Hillcrest
+boys	165	319	Cons. Round 3	1	F	3-0	Cristiano	Mendez	La Quinta l (La Quinta)	Luis	Garcia	Cabrillo/Long Beach
+boys	165	320	Cons. Round 3	1	F	6-0	Jaxson	Arellano	Eleanor Roosevelt	Benson	Jiang	Colony
+boys	165	321	Cons. Round 3	1	F	3-0	Derek	Rhodes	Damien	Andrew	Jauregui	Norco
+boys	165	322	Cons. Round 3	1	D	9-8	Davian	Pena	Hillcrest	Luke	Farwell	Eleanor Roosevelt
+boys	175	323	Semifinal	0	M	11-2	Chris	Anguiano	Millikan High School	Mario	Alvaradejo	Hillcrest
+boys	175	324	Semifinal	0	F	14-6	Jonsea	Garcia	Eleanor Roosevelt	Peter	Schwab	Loyola HS
+boys	175	325	Cons. Round 3	1	F	10-1	Travis	Alfaro	Bishop Amat	Nolan	Harry	Hillcrest
+boys	175	326	Cons. Round 3	1	F	7-0	Dallas	Pasik	Norco	Jocsan	Cruz	Colony
+boys	175	327	Cons. Round 3	1	F	10-2	Andrew	Galan	Colony	Richard	Martinez	Damien
+boys	175	328	Cons. Round 3	1	F	10-2	Aiden	Kennedy	Eleanor Roosevelt	Joshua	Medina	Don Antonio Lugo
+boys	175	329	Cons. Round 3	1	INJ	7-2	Levi	Smitherman	Tahquitz	Iancarlo	Islas Mata	Arlington
+boys	175	330	Cons. Round 3	1	D	8-4	Zachary	Bailey	Apple Valley	Aiden	Zuniga	Tahquitz
+boys	190	331	Semifinal	0	MF	19-9	Marley	Mora	Eleanor Roosevelt	Tyson	Dabu	Millikan High School
+boys	190	332	Semifinal	0	F	14-5	Dylan	Doniz	Apple Valley	Matthew	Cauble	Eleanor Roosevelt
+boys	190	333	Cons. Round 3	1	F	10-3	Jaiden	Valencia	Hillcrest	Christian	Lopez	Bishop Amat
+boys	190	334	Cons. Round 3	1	T	17-0	Jose	Estrada	San Jacinto	Joshua	Gogue	Cabrillo/Long Beach
+boys	215	335	Semifinal	0	F	2-3	Daniel	Caso	Damien	Daniel	Escobedo	Millikan High School
+boys	215	336	Semifinal	0	M	15-6	Eddy	Rivera	Norco	Jesus	Hernandez	Bishop Amat
+boys	215	337	Cons. Round 3	1	D	7-4	Justin	Richardson	Damien	Steffano	Molina	Eleanor Roosevelt
+boys	215	338	Cons. Round 3	1	F	3-0	Maximiliano	Gutierrez	La Quinta l (La Quinta)	Ethan	Yao	Colony
+boys	215	339	Cons. Round 3	1	D	10-4	Eric	Palavecino	Don Antonio Lugo	Paul	Campos	Apple Valley
+boys	215	340	Cons. Round 3	1	F	3-0	Ethan	Rhodes	Eleanor Roosevelt	Hilario	Arciga	Tahquitz
+boys	215	341	Cons. Round 3	1	F	10-4	Gage	Appel	Norco	Gabriel	Cazares	Colony
+boys	215	342	Cons. Round 3	1	D	7-3	Elias	Miramontes	Eleanor Roosevelt	Damon	Davison	Tahquitz
+boys	285	343	Semifinal	0	F	3-3	Raul	Diaz	Damien	Liam	Ellett	Eleanor Roosevelt
+boys	285	344	Semifinal	0	F	3-0	Eduardo	Orellana	Arlington	Aldo	Dimas	Cabrillo/Long Beach
+boys	285	345	Cons. Round 3	1	F	7-0	Robert	Puente	Bishop Amat	Mark	Batrez	Don Antonio Lugo
+boys	285	346	Cons. Round 3	1	F	3-0	Ricardo	Talavera	Norco	Evander	Martinez	Loyola HS
+boys	106	347	Cons. Round 4	1	FF	0-0	Nevin	Lopez	Hillcrest	Jair	Gonzalez	Hillcrest
+boys	106	348	Cons. Round 4	1	F	6-10	Anthony	Avelar	Millikan High School	Diego	Barajas	La Quinta l (La Quinta)
+boys	106	349	Cons. Round 4	1	F	5-1	Isaac	Wozniak	Norco	Luke	Paez	Bishop Amat
+boys	106	350	Cons. Round 4	1	F	3-0	Jesiah	Castillo	West Covina	Raphael	Beltran	Norte Vista
+boys	113	351	Cons. Semi	1	F	3-0	Jesse	Hernandez	Apple Valley	Matthew	Medina	Eleanor Roosevelt
+boys	113	352	Cons. Semi	1	D	4-2	Roman	Hanes	La Quinta l (La Quinta)	Luis	Jaimes	Bishop Amat
+boys	120	353	Cons. Semi	1	F	9-3	Daniel	Manley	Arlington	Carlos	Sandoval	Hillcrest
+boys	120	354	Cons. Semi	1	F	4-1	Elijah	Acuna	Tahquitz	Greyson	Oshiro	Norco
+boys	126	355	Cons. Semi	1	F	3-0	Elijah	Madera	Norco	Jonah	Lucas	La Quinta l (La Quinta)
+boys	126	356	Cons. Semi	1	F	3-0	Nolan	Stennett	Eleanor Roosevelt	Aric	Mendoza	Norte Vista
+boys	132	357	Cons. Round 4	1	F	9-0	Nicholas	Garrett	Apple Valley	Logan	Rocha	Don Antonio Lugo
+boys	132	358	Cons. Round 4	1	F	3-0	Robert	Mendoza	Hillcrest	Jason	Ho	Colony
+boys	132	359	Cons. Round 4	1	M	13-2	Wes	Cortez	Millikan High School	Lucas	Dimopoulos	Don Antonio Lugo
+boys	132	360	Cons. Round 4	1	F	3-0	Kai	Thordsen	Eleanor Roosevelt	Jack	Shields	Tahquitz
+boys	138	361	Cons. Round 4	1	MF	0-0	Isaac	Ihmud	Eleanor Roosevelt	Matthew	Jasso	La Quinta l (La Quinta)
+boys	138	362	Cons. Round 4	1	M	10-0	Ruben	Herrera	Norte Vista	Nathan	Le	Hillcrest
+boys	138	363	Cons. Round 4	1	F	13-0	Raymond	Munoz	Bishop Amat	Jesus	Gonzalez	Apple Valley
+boys	138	364	Cons. Round 4	1	F	7-4	Ethan	Wilson	Colony	Anthony	Garcia	Bishop Amat
+boys	144	365	Cons. Round 4	1	D	13-11	Jayden	Ruiz	La Quinta l (La Quinta)	Ryder	Stockbarger	San Jacinto
+boys	144	366	Cons. Round 4	1	D	8-5	Elijah	Vazquez	Eleanor Roosevelt	Tyler	Rowe	Arlington
+boys	144	367	Cons. Round 4	1	T	15-0	Marcos	Penaloza	Norte Vista	Anthony	Hernandez Bin	West Covina
+boys	144	368	Cons. Round 4	1	F	3-1	Jacob	Luviano	West Covina	Adrian	Arredondo	Norco
+boys	150	369	Cons. Round 4	1	F	9-3	Esteban	Oregal	Hillcrest	Jacob	Ortiz	Bishop Amat
+boys	150	370	Cons. Round 4	1	F	7-6	Bilal	Nabi	Norco	Joey	Nava	Eleanor Roosevelt
+boys	150	371	Cons. Round 4	1	F	2-9	Eli	Ledesma	Hillcrest	Joshua	Diaz	Damien
+boys	150	372	Cons. Round 4	1	F	3-0	Josiah	De Alba	Bishop Amat	Christopher	Jimenez	Arlington
+boys	157	373	Cons. Round 4	1	M	12-1	Miguel	DeLaHerran	La Quinta l (La Quinta)	Bodhi	Morgan	Loyola HS
+boys	157	374	Cons. Round 4	1	F	6-7	Sam	Coxe	Hillcrest	Aaron	Cubias	Aquinas
+boys	157	375	Cons. Round 4	1	D	11-8	Alexander	Gyulnazaryan	Hillcrest	Patrick	Patolot	Bishop Amat
+boys	157	376	Cons. Round 4	1	F	6-1	Joseph	Fields	Millikan High School	Frank	Aragon	Damien
+boys	165	377	Cons. Round 4	1	F	9-4	Wyatt	Durst	Millikan High School	Alfred	Contreras	Colony
+boys	165	378	Cons. Round 4	1	F	3-0	Earnest	Davis	Cabrillo/Long Beach	Adrian	B	San Jacinto Valley Academy
+boys	165	379	Cons. Round 4	1	F	6-8	Jaxson	Arellano	Eleanor Roosevelt	Cristiano	Mendez	La Quinta l (La Quinta)
+boys	165	380	Cons. Round 4	1	F	3-0	Davian	Pena	Hillcrest	Derek	Rhodes	Damien
+boys	175	381	Cons. Round 4	1	M	13-3	Peter	Schwab	Loyola HS	Travis	Alfaro	Bishop Amat
+boys	175	382	Cons. Round 4	1	T	17-0	Mario	Alvaradejo	Hillcrest	Dallas	Pasik	Norco
+boys	175	383	Cons. Round 4	1	D	14-11	Andrew	Galan	Colony	Aiden	Kennedy	Eleanor Roosevelt
+boys	175	384	Cons. Round 4	1	F	3-0	Zachary	Bailey	Apple Valley	Levi	Smitherman	Tahquitz
+boys	190	385	Cons. Semi	1	MF	0-0	Jaiden	Valencia	Hillcrest	Tyson	Dabu	Millikan High School
+boys	190	386	Cons. Semi	1	F	16-2	Matthew	Cauble	Eleanor Roosevelt	Jose	Estrada	San Jacinto
+boys	215	387	Cons. Round 4	1	D	3-2	Justin	Richardson	Damien	Jesus	Hernandez	Bishop Amat
+boys	215	388	Cons. Round 4	1	F	5-1	Daniel	Escobedo	Millikan High School	Maximiliano	Gutierrez	La Quinta l (La Quinta)
+boys	215	389	Cons. Round 4	1	F	13-3	Ethan	Rhodes	Eleanor Roosevelt	Eric	Palavecino	Don Antonio Lugo
+boys	215	390	Cons. Round 4	1	T	19-4	Elias	Miramontes	Eleanor Roosevelt	Gage	Appel	Norco
+boys	285	391	Cons. Semi	1	F	5-0	Robert	Puente	Bishop Amat	Liam	Ellett	Eleanor Roosevelt
+boys	285	392	Cons. Semi	1	F	9-4	Ricardo	Talavera	Norco	Aldo	Dimas	Cabrillo/Long Beach
+boys	106	393	1st Place Match	0	D	9-8	Matt	Peraza	Tahquitz	Antonio	Quiros	Eleanor Roosevelt
+boys	106	394	3rd Place Match	1	D	9-7	Nevin	Lopez	Hillcrest	Anthony	Avelar	Millikan High School
+boys	106	395	5th Place Match	1	D	11-6	Jair	Gonzalez	Hillcrest	Diego	Barajas	La Quinta l (La Quinta)
+boys	106	396	Consolation 1st	1	D	13-6	Jesiah	Castillo	West Covina	Isaac	Wozniak	Norco
+boys	113	397	1st Place Match	0	T	19-3	Nolan	Montelongo	Norte Vista	Ricardo	Quiros	Eleanor Roosevelt
+boys	113	398	3rd Place Match	1	D	11-6	Roman	Hanes	La Quinta l (La Quinta)	Jesse	Hernandez	Apple Valley
+boys	113	399	5th Place Match	1	D	4-1	Matthew	Medina	Eleanor Roosevelt	Luis	Jaimes	Bishop Amat
+boys	120	400	1st Place Match	0	M	11-3	Daniel	Cullen	Millikan High School	Preston	Schreck	Eleanor Roosevelt
+boys	120	401	3rd Place Match	1	F	3-0	Elijah	Acuna	Tahquitz	Daniel	Manley	Arlington
+boys	120	402	5th Place Match	1	F	3-0	Greyson	Oshiro	Norco	Carlos	Sandoval	Hillcrest
+boys	126	403	1st Place Match	0	D	3-2	Benicio	Thome	Bishop Amat	Nathaniel	Solorio	Damien
+boys	126	404	3rd Place Match	1	D	6-5	Nolan	Stennett	Eleanor Roosevelt	Elijah	Madera	Norco
+boys	126	405	5th Place Match	1	M	8-0	Jonah	Lucas	La Quinta l (La Quinta)	Aric	Mendoza	Norte Vista
+boys	132	406	1st Place Match	0	D	12-11	Andre	Simpliciano	Hillcrest	Zeke	Sandoval	Bishop Amat
+boys	132	407	3rd Place Match	1	M	12-0	Nicholas	Garrett	Apple Valley	Robert	Mendoza	Hillcrest
+boys	132	408	5th Place Match	1	F	3-8	Logan	Rocha	Don Antonio Lugo	Jason	Ho	Colony
+boys	132	409	Consolation 1st	1	F	0-0	Kai	Thordsen	Eleanor Roosevelt	Wes	Cortez	Millikan High School
+boys	138	410	1st Place Match	0	F	14-0	Jimmy	Alvarez Jr	Millikan High School	Jesse	Campau	Arlington
+boys	138	411	3rd Place Match	1	F	6-0	Ruben	Herrera	Norte Vista	Isaac	Ihmud	Eleanor Roosevelt
+boys	138	412	5th Place Match	1	MF	0-0	Nathan	Le	Hillcrest	Matthew	Jasso	La Quinta l (La Quinta)
+boys	138	413	Consolation 1st	1	F	3-2	Raymond	Munoz	Bishop Amat	Ethan	Wilson	Colony
+boys	144	414	1st Place Match	0	D	5-1	Milad	Sharif	Millikan High School	Jeremy	De Alba	Bishop Amat
+boys	144	415	3rd Place Match	1	D	10-5	Jayden	Ruiz	La Quinta l (La Quinta)	Elijah	Vazquez	Eleanor Roosevelt
+boys	144	416	5th Place Match	1	D	6-5	Ryder	Stockbarger	San Jacinto	Tyler	Rowe	Arlington
+boys	144	417	Consolation 1st	1	F	5-3	Marcos	Penaloza	Norte Vista	Jacob	Luviano	West Covina
+boys	150	418	1st Place Match	0	F	2-3	Lucas	Wozniak	Norco	Oscar	Gonzalez	West Covina
+boys	150	419	3rd Place Match	1	F	9-4	Esteban	Oregal	Hillcrest	Bilal	Nabi	Norco
+boys	150	420	5th Place Match	1	D	12-5	Joey	Nava	Eleanor Roosevelt	Jacob	Ortiz	Bishop Amat
+boys	150	421	Consolation 1st	1	F	8-1	Josiah	De Alba	Bishop Amat	Eli	Ledesma	Hillcrest
+boys	157	422	1st Place Match	0	F	7-1	Anthony	Gonzalez	Norco	Dylan	Ito	Eleanor Roosevelt
+boys	157	423	3rd Place Match	1	F	6-7	Miguel	DeLaHerran	La Quinta l (La Quinta)	Sam	Coxe	Hillcrest
+boys	157	424	5th Place Match	1	MF	0-0	Bodhi	Morgan	Loyola HS	Aaron	Cubias	Aquinas
+boys	157	425	Consolation 1st	1	F	12-9	Alexander	Gyulnazaryan	Hillcrest	Joseph	Fields	Millikan High School
+boys	165	426	1st Place Match	0	F	9-1	Julian	Villalobos	Damien	Oscar	Barrios	Arlington
+boys	165	427	3rd Place Match	1	M	16-5	Wyatt	Durst	Millikan High School	Earnest	Davis	Cabrillo/Long Beach
+boys	165	428	5th Place Match	1	F	2-3	Alfred	Contreras	Colony	Adrian	B	San Jacinto Valley Academy
+boys	165	429	Consolation 1st	1	F	3-0	Davian	Pena	Hillcrest	Jaxson	Arellano	Eleanor Roosevelt
+boys	175	430	1st Place Match	0	M	15-5	Chris	Anguiano	Millikan High School	Jonsea	Garcia	Eleanor Roosevelt
+boys	175	431	3rd Place Match	1	D	13-10	Mario	Alvaradejo	Hillcrest	Peter	Schwab	Loyola HS
+boys	175	432	5th Place Match	1	D	8-5	Dallas	Pasik	Norco	Travis	Alfaro	Bishop Amat
+boys	175	433	Consolation 1st	1	M	18-5	Andrew	Galan	Colony	Zachary	Bailey	Apple Valley
+boys	190	434	1st Place Match	0	D	8-3	Dylan	Doniz	Apple Valley	Marley	Mora	Eleanor Roosevelt
+boys	190	435	3rd Place Match	1	MF	1-0	Matthew	Cauble	Eleanor Roosevelt	Jaiden	Valencia	Hillcrest
+boys	190	436	5th Place Match	1	MF	0-0	Jose	Estrada	San Jacinto	Tyson	Dabu	Millikan High School
+boys	215	437	1st Place Match	0	F	13-5	Daniel	Caso	Damien	Eddy	Rivera	Norco
+boys	215	438	3rd Place Match	1	F	8-0	Daniel	Escobedo	Millikan High School	Justin	Richardson	Damien
+boys	215	439	5th Place Match	1	D	8-3	Jesus	Hernandez	Bishop Amat	Maximiliano	Gutierrez	La Quinta l (La Quinta)
+boys	215	440	Consolation 1st	1	F	0-0	Ethan	Rhodes	Eleanor Roosevelt	Elias	Miramontes	Eleanor Roosevelt
+boys	285	441	1st Place Match	0	F	6-0	Raul	Diaz	Damien	Eduardo	Orellana	Arlington
+boys	285	442	3rd Place Match	1	D	10-3	Robert	Puente	Bishop Amat	Ricardo	Talavera	Norco
+boys	285	443	5th Place Match	1	F	3-0	Liam	Ellett	Eleanor Roosevelt	Aldo	Dimas	Cabrillo/Long Beach

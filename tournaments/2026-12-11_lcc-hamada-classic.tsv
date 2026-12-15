@@ -1,0 +1,1099 @@
+# event: LCC Hamada Classic (La Costa Canyon HS)
+# date: 2026-12-11
+# source: flowrestling event-hub 16277644, scraped 2026-12-15
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	F	8-4	Damian	Ocampo	Helix	Max	Wegener	Casteel
+boys	106	2	Champ. Round 1	0	F	0-0	Crosby	Mathews	Cherokee Trail	Payton	Ng	Scripps Ranch
+boys	113	3	Champ. Round 1	0	T	16-1	Jose	Fuerte	Brawley	Isaiah	Carter	SLAM! NEVADA
+boys	113	4	Champ. Round 1	0	M	15-5	Luke	Moreno	Bonita Vista	Logan	Padilla	Lakeside
+boys	113	5	Champ. Round 1	0	F	12-0	Giavonni	Watkins	Great Oak	Cameron	Bogaski	La Costa Canyon
+boys	120	6	Champ. Round 1	0	T	19-2	Jordan	Lawson	Vista Murrieta	Benjamin	Fronczak	Carlsbad
+boys	120	7	Champ. Round 1	0	M	19-7	Niccolo	Villegas	Bonita Vista	Victor	Flores	Ramona
+boys	120	8	Champ. Round 1	0	F	13-0	Ethan	Burbano	Walnut	Evan	Farabaugh	West Hills
+boys	120	9	Champ. Round 1	0	T	17-0	Gavin	Barron	Steele Canyon	Liam	Murphy	Scripps Ranch
+boys	120	10	Champ. Round 1	0	F	15-0	Sam	Larson	Christian	Zachary	Dickey	Casteel
+boys	120	11	Champ. Round 1	0	F	5-3	Jazer	Velasquez	San Marcos  (San Marcos)	Naithen	Smith	Monte Vista  (Spring Valley)
+boys	120	12	Champ. Round 1	0	F	0-7	Cooper	Young	Casteel	Phillip	Balmenti	Del Norte
+boys	120	13	Champ. Round 1	0	F	7-2	Marco	Quirante	Walnut	Juneor	Bernal	Lincoln
+boys	120	14	Champ. Round 1	0	F	13-1	Sawyer	Evans	Spanish Springs	Rylan	Kirby	Rancho Buena Vista
+boys	120	15	Champ. Round 1	0	D	14-9	Jayden	Malouf	Rim Of The World	Finn	Loughery	Carlsbad
+boys	120	16	Champ. Round 1	0	F	6-1	Mason	Gonzales	Brawley	Kai	Buonomo	La Costa Canyon
+boys	126	17	Champ. Round 1	0	F	10-3	Shane	Vysocky	Cherokee Trail	Liam	Peiro	Point Loma
+boys	126	18	Champ. Round 1	0	D	11-10	Jack	Steele	Christian	Urijah	Chavez	South Hills Hs
+boys	126	19	Champ. Round 1	0	F	3-0	Maximus	Yepis	Bonita Vista	Ian	Combs	Del Norte
+boys	126	20	Champ. Round 1	0	F	11-8	Lyndon	Serrato	Rim Of The World	Lucas	Lindell	La Costa Canyon
+boys	126	21	Champ. Round 1	0	M	13-0	Huxley	Engstrom	Mission Viejo	Masen	Pinedo	Brawley
+boys	126	22	Champ. Round 1	0	T	23-7	Anthony	Rodriguez	Lakeside	Barron	Luna	Arroyo
+boys	126	23	Champ. Round 1	0	F	16-5	Uriah	Holiday	Esperanza	Aaron	Balvaneda	Olympian
+boys	126	24	Champ. Round 1	0	F	6-1	Nakoa	Cortes	Rancho Bernardo	Drew	Cahill	Helix
+boys	126	25	Champ. Round 1	0	F	2-12	Maddexcain	Vallejo	Otay Ranch	Jack	Duncan	San Clemente
+boys	126	26	Champ. Round 1	0	F	8-0	Isaac	Danielson	Centennial	Thomas	Smith	Rim Of The World
+boys	126	27	Champ. Round 1	0	F	9-2	Tye	Johson	Casteel	Aidan	Pasamonte	La Costa Canyon
+boys	126	28	Champ. Round 1	0	T	18-2	Lorenzo	Dukes	Centennial	Dominick	Pavone	Patrick Henry
+boys	126	29	Champ. Round 1	0	T	18-1	Rudy	Galima	Vista Murrieta	Jacob	Gutierrez	Ramona
+boys	126	30	Champ. Round 1	0	T	16-1	Frankie	De Leon	Rancho Bernardo	Talen	Rosario	Great Oak
+boys	126	31	Champ. Round 1	0	F	3-0	Diego	Gonzalez Suarez	Rancho Buena Vista	Sebastain	Lopez	Rim Of The World
+boys	126	32	Champ. Round 1	0	F	3-0	Landon	Jaski	SLAM! NEVADA	Jack	Garrison	Eastlake
+boys	126	33	Champ. Round 1	0	F	1-9	Dino	Taxon	Mission Viejo	Isaac	Agustin	Olympian
+boys	126	34	Champ. Round 1	0	F	19-9	Ibn	Edwards	Lincoln	Cole	Richmond	Christian
+boys	126	35	Champ. Round 1	0	F	6-1	Hayden	Blue	San Clemente	Jaycob	Sanchez	Bonita Vista
+boys	126	36	Champ. Round 1	0	F	9-2	Brandon	Tan	Del Norte	Cayden	Hasby	Point Loma
+boys	132	37	Champ. Round 1	0	F	3-0	Christian	Marquez	West Hills	Brian	Toro	Casteel
+boys	132	38	Champ. Round 1	0	D	16-10	Ryder	D Hardesty	Ramona	Juan	Basilio	Mission Hills
+boys	132	39	Champ. Round 1	0	F	7-0	Dylan	Naylor	Scripps Ranch	Santiago	Toledo	Holtville
+boys	132	40	Champ. Round 1	0	F	3-0	Dominic	Glorioso	Helix	Beau	Thomas	La Costa Canyon
+boys	132	41	Champ. Round 1	0	F	14-1	Isaiah	Rabago-Ibana	Centennial	Andres	Aleman	Brawley
+boys	132	42	Champ. Round 1	0	F	6-1	Zephyr	Becerra	San Clemente	Remy	Sterrett	Murrieta Valley
+boys	132	43	Champ. Round 1	0	D	9-6	Kayne	Vasquez	Bonita Vista	Sava	Bojicic	La Costa Canyon
+boys	132	44	Champ. Round 1	0	MF	0-0	Russell	Ergood	Casteel	Odin	Young	Torrey Pines
+boys	132	45	Champ. Round 1	0	D	9-5	Gavin	Rodriguez	Esperanza	Keenan	Paz	SLAM! NEVADA
+boys	138	46	Champ. Round 1	0	D	8-3	Dominique	Moore	Mission Vista	Jonathan	Vazquez	Mission Hills
+boys	138	47	Champ. Round 1	0	M	13-2	George	Eustaquio	Patrick Henry	Troy	Santana	West Hills
+boys	138	48	Champ. Round 1	0	F	3-0	Mason	De Joya	Vista Murrieta	Robert	Bernal	Rancho Buena Vista
+boys	138	49	Champ. Round 1	0	F	12-0	Reid	Savarese	Rancho Bernardo	Quan	Nguyen	Arroyo
+boys	138	50	Champ. Round 1	0	M	13-0	Daniel	Arrues	Point Loma	Matthew	Cass	South Hills Hs
+boys	138	51	Champ. Round 1	0	F	3-0	Huntley	Hollis	Centennial	Michael	Valadez	Mar Vista
+boys	138	52	Champ. Round 1	0	T	15-0	Rikuto	Takahashi	Carlsbad	Cooper	Hayden	La Costa Canyon
+boys	138	53	Champ. Round 1	0	T	18-3	Michael	Gomez	Esperanza	Jacob	Velarde	Brawley
+boys	138	54	Champ. Round 1	0	F	15-5	Nick	Busher	La Costa Canyon	Shayne	Bean	SLAM! NEVADA
+boys	138	55	Champ. Round 1	0	T	22-4	Dionicio	DePaolo	Casteel	Caleb	Thompson	San Clemente
+boys	138	56	Champ. Round 1	0	T	16-1	Eric	Han	Torrey Pines	Davin	Hughen	La Costa Canyon
+boys	138	57	Champ. Round 1	0	M	16-6	Joaquin	Jacobo	Eastlake	Benjamin	Esparza	Esperanza
+boys	138	58	Champ. Round 1	0	F	2-0	Cash	Fields	Granite Hills	Mark	Azhocar	Steele Canyon
+boys	138	59	Champ. Round 1	0	T	17-0	Breckin	Moyer	Del Norte	Zeth	McCaskill	Mission Hills
+boys	138	60	Champ. Round 1	0	F	3-0	Gavin	Fisher	San Marcos  (San Marcos)	Ethan	Sanchez	La Costa Canyon
+boys	138	61	Champ. Round 1	0	M	21-10	Sean	Ernst	Carlsbad	Quentin	Finley	Helix
+boys	138	62	Champ. Round 1	0	F	11-3	Logan	Tracy	Spanish Springs	Artur	Ohansian	Mission Viejo
+boys	138	63	Champ. Round 1	0	F	15-4	Brady	Jones	Rancho Bernardo	Miguel	Medina Ii	Mar Vista
+boys	138	64	Champ. Round 1	0	T	22-4	Christopher	Ryan	Point Loma	Aaron	G Worthen	Ramona
+boys	144	65	Champ. Round 1	0	F	7-0	Landon	Salling	Christian	Parker	Valterria	Rim Of The World
+boys	144	66	Champ. Round 1	0	D	8-6	Mason	Van Dyk	Granite Hills	Braxton	Bean	San Clemente
+boys	144	67	Champ. Round 1	0	F	12-2	Owen	McHenry	Steele Canyon	Allen	Lee	Lincoln
+boys	144	68	Champ. Round 1	0	D	7-0	Liam	Dodds	Point Loma	Zachery	Tran	Torrey Pines
+boys	144	69	Champ. Round 1	0	F	9-0	Carlos	Gonzalez	Arroyo	Roman	Martin-Aguilar	South Hills Hs
+boys	144	70	Champ. Round 1	0	F	3-0	Alfredo	Ricalde	Otay Ranch	Evan	Penabella	Del Norte
+boys	144	71	Champ. Round 1	0	F	7-0	Diego	Garduno	Centennial	Jedediah	Munoz	Rim Of The World
+boys	144	72	Champ. Round 1	0	F	3-0	Jason	Hastings	Boulder City	Trevor	Berlanga	Rim Of The World
+boys	144	73	Champ. Round 1	0	F	4-14	Austin	John Fernandez	Mission Viejo	Thomas	Mcnulty	Ramona
+boys	144	74	Champ. Round 1	0	F	7-9	Jaden	Crutchley	Centennial	Maddox	Murakami	Great Oak
+boys	144	75	Champ. Round 1	0	D	13-8	Jaemin	Jang	Torrey Pines	Michael	Kasaboski	Rim Of The World
+boys	144	76	Champ. Round 1	0	T	19-3	Jethro	Holiday	Esperanza	Logan	Edgett	La Costa Canyon
+boys	144	77	Champ. Round 1	0	F	7-12	Luke	Yang	Army & Navy Academy	Ganghwi	Park	Scripps Ranch
+boys	150	78	Champ. Round 1	0	F	7-0	Austin	Parker	Centennial	Nicholas	Miiller	Del Norte
+boys	150	79	Champ. Round 1	0	M	16-8	Noah	Chalfant	Vista Murrieta	Gabriel	Rodriguez	Great Oak
+boys	150	80	Champ. Round 1	0	F	4-4	Branden	Auren	Brawley	Seth	Carling	Patrick Henry
+boys	150	81	Champ. Round 1	0	M	8-0	Brian	Mansour	Christian	Sayed	Sadat	Del Norte
+boys	150	82	Champ. Round 1	0	T	17-0	Daniel	Espitia	South Hills Hs	John	J. Vitulli	Mission Vista
+boys	150	83	Champ. Round 1	0	T	22-4	Lucca	Abrigo	Rancho Bernardo	Alberto	Ramirez	Rancho Buena Vista
+boys	157	84	Champ. Round 1	0	D	10-6	Brandon	Scharer	Christian	John	Krage	Helix
+boys	157	85	Champ. Round 1	0	F	6-7	Porter	James	Vista Murrieta	Nicholas	Martinez	Esperanza
+boys	157	86	Champ. Round 1	0	F	10-1	Keoni	Bumanglag	Granite Hills	Marvin	Gutierrez Dominguez	Rancho Buena Vista
+boys	157	87	Champ. Round 1	0	D	16-13	Bryson	Redmon	Green Valley	Ekim	Engin	Scripps Ranch
+boys	157	88	Champ. Round 1	0	F	6-1	Ivan	Bon	Arroyo	Luca	Bernal	Point Loma
+boys	157	89	Champ. Round 1	0	F	10-3	Ivan	Nevarez	Steele Canyon	Louie	Garreffa	Cherokee Trail
+boys	157	90	Champ. Round 1	0	F	11-3	Elijah	Voce	Rim Of The World	Jeremiah	Nosce	SLAM! NEVADA
+boys	157	91	Champ. Round 1	0	F	8-1	Knoxx	Guerrero	Eastlake	Dominic	Nelson	Olympian
+boys	157	92	Champ. Round 1	0	F	10-1	Kyle	Watanabe	San Marcos  (San Marcos)	Hudson	Cummins	Murrieta Valley
+boys	157	93	Champ. Round 1	0	M	22-10	Lui	Uribe	Monte Vista  (Spring Valley)	Edward	Riley	Green Valley
+boys	165	94	Champ. Round 1	0	T	18-2	Chris	Bunting	Lincoln	Rhider	Ramirez	San Marcos  (San Marcos)
+boys	165	95	Champ. Round 1	0	F	3-0	Sebastian	Arias	Brawley	Angel	Mena	Dana Hills
+boys	165	96	Champ. Round 1	0	F	3-0	Tyson	Seeger	Granite Hills	Julian	Abundis	Arroyo
+boys	165	97	Champ. Round 1	0	F	0-3	Moises	Rojas	Patrick Henry	Henry	Allen	Rancho Buena Vista
+boys	165	98	Champ. Round 1	0	D	8-3	Skyler	Guillermo	Casteel	Matthew	Yerena	South Hills Hs
+boys	165	99	Champ. Round 1	0	T	17-1	Siraj	Rutledge	SLAM! NEVADA	Carson	Sheil	Cherokee Trail
+boys	165	100	Champ. Round 1	0	F	6-1	Cole	Koenen	Army & Navy Academy	Cason	Krahling	Esperanza
+boys	165	101	Champ. Round 1	0	F	3-0	Wolf	Rodriguez	Helix	Jameson	Pagano	Dana Hills
+boys	165	102	Champ. Round 1	0	M	15-3	Alejandro	Torrero	Scripps Ranch	Lukas	Custenborder	Steele Canyon
+boys	165	103	Champ. Round 1	0	F	10-5	Jeremiah	Chavez	Green Valley	Austin	Lucas Thrasher	Cherokee Trail
+boys	165	104	Champ. Round 1	0	T	19-3	Damascus	Bradford	Centennial	Maximus	Sawyer	Mar Vista
+boys	165	105	Champ. Round 1	0	F	5-0	Austin	Dick	Casteel	Ian	Barrientos	Holtville
+boys	165	106	Champ. Round 1	0	D	7-0	Giovanni	Vazquez	Otay Ranch	Aiden	Martinez	Dana Hills
+boys	165	107	Champ. Round 1	0	M	21-9	Andres	Villatoro	Mission Viejo	Adrian	Soto	West Hills
+boys	165	108	Champ. Round 1	0	F	10-7	Oahn	Magadan	Rancho Bernardo	Dage	Ferko	Esperanza
+boys	165	109	Champ. Round 1	0	F	3-0	Marlin	Hoffman	Mission Vista	Jakub	Hordejuk	La Costa Canyon
+boys	165	110	Champ. Round 1	0	F	16-3	David	Daniels	Granite Hills	Jedidiah	Schroeder	Monte Vista  (Spring Valley)
+boys	175	111	Champ. Round 1	0	M	14-3	Nolan	Howard	Casteel	Ben	Noesen	Cherokee Trail
+boys	175	112	Champ. Round 1	0	F	6-0	Noah	Hudkins	Mar Vista	Dominic	Wilhelms	La Costa Canyon
+boys	175	113	Champ. Round 1	0	F	8-0	Dane	Loya	Rim Of The World	Ethan	Baggerly	Scripps Ranch
+boys	175	114	Champ. Round 1	0	F	3-0	Isaiah	Brooks	Green Valley	Gage	Scott	Christian
+boys	175	115	Champ. Round 1	0	D	14-8	Steven	Kizer	Rim Of The World	Evan	Anderson	Point Loma
+boys	175	116	Champ. Round 1	0	M	12-4	Jesse	Fonseca	Vista Murrieta	Isaiah	Richardson	Rancho Buena Vista
+boys	175	117	Champ. Round 1	0	F	6-3	Xavier	Jackson	Helix	Ozzy	Leff	Murrieta Valley
+boys	175	118	Champ. Round 1	0	T	17-1	Bradley	Weis	Carlsbad	Logan	Wells	West Hills
+boys	106	119	Champ. Round 2	0	T	21-4	Ryder	Bareng	Mar Vista	Damian	Ocampo	Helix
+boys	106	120	Champ. Round 2	0	F	7-0	Rianno	Oropallo	Rancho Bernardo	Noah	Juarez	La Costa Canyon
+boys	106	121	Champ. Round 2	0	F	8-0	Donovan	O`neill	Great Oak	Nathaniel	Bravo	Arroyo
+boys	106	122	Champ. Round 2	0	T	20-3	Riley	Ramirez	Walnut	Phillip	Bonshire	South Hills Hs
+boys	106	123	Champ. Round 2	0	F	9-1	Ayden	Hyska	Cherokee Trail	Layne	Sleight	Steele Canyon
+boys	106	124	Champ. Round 2	0	F	3-0	Jesus	Flores	Brawley	Lucas	Eguez	Granite Hills
+boys	106	125	Champ. Round 2	0	F	3-0	Sean	Lin	Mission Viejo	Paxton	Gardner	Torrey Pines
+boys	106	126	Champ. Round 2	0	F	14-2	Abiel	Rangel	Eastlake	Connor	Foster	Carlsbad
+boys	106	127	Champ. Round 2	0	T	21-5	Maverick	Sanchez	Esperanza	Hayden	Wegener	Casteel
+boys	106	128	Champ. Round 2	0	D	8-4	Joseph	Gean	Eastlake	Isreal	Garcia	San Marcos  (San Marcos)
+boys	106	129	Champ. Round 2	0	F	3-0	Dominick	Fuerte	Brawley	Enzo	Balmenti	Del Norte
+boys	106	130	Champ. Round 2	0	T	16-0	Thomas	I Cambell	Ramona	Joel	Powell	San Clemente
+boys	106	131	Champ. Round 2	0	F	7-0	Zane	De Leon	Rancho Bernardo	Mushtaq	Zakeri	West Hills
+boys	106	132	Champ. Round 2	0	M	12-2	Jax	Jamison	La Costa Canyon	Adan	Cervantes	Orange Glen
+boys	106	133	Champ. Round 2	0	F	4-4	Hayden	De Leon	Otay Ranch	Abolfazi	Gholami	Monte Vista  (Spring Valley)
+boys	106	134	Champ. Round 2	0	T	22-6	Emery	Lewallen	Spanish Springs	Crosby	Mathews	Cherokee Trail
+boys	113	135	Champ. Round 2	0	F	14-0	Elijah	Van Horn	Cherokee Trail	Jose	Fuerte	Brawley
+boys	113	136	Champ. Round 2	0	T	20-4	Joey	Gizzo	Scripps Ranch	Diego	Vera	Holtville
+boys	113	137	Champ. Round 2	0	F	3-0	Aiden	Valencia	San Marcos  (San Marcos)	Dane	Christiansen	Point Loma
+boys	113	138	Champ. Round 2	0	F	9-3	Jj	Webster	Monte Vista  (Spring Valley)	Domenic	Ruggiero	Del Norte
+boys	113	139	Champ. Round 2	0	F	11-2	Andrew	Garcia	Esperanza	Masao	Parsons	San Clemente
+boys	113	140	Champ. Round 2	0	T	18-3	Brody	Jarrell	Granite Hills	Adrien	Newman	Steele Canyon
+boys	113	141	Champ. Round 2	0	F	3-0	Chris	Cardiel	Rancho Bernardo	Jaxon	Jacobo	Murrieta Valley
+boys	113	142	Champ. Round 2	0	F	13-1	Isaiah	Flores	Walnut	Jon	Francis Asuncion	Otay Ranch
+boys	113	143	Champ. Round 2	0	D	13-7	Elijah	Ramirez	Mission Viejo	Luke	Moreno	Bonita Vista
+boys	113	144	Champ. Round 2	0	D	6-1	Maxwell	Palaoro-Lujan	Casteel	Ilai	Friedman	Torrey Pines
+boys	113	145	Champ. Round 2	0	M	11-3	Victor	Lugo	Brawley	Christian	Gonzalez	Rancho Bernardo
+boys	113	146	Champ. Round 2	0	MF	0-0	Aiden	Garcia	Esperanza	Alexander	Jackson	Vista Murrieta
+boys	113	147	Champ. Round 2	0	T	22-6	Ayden	Pendergraft	Mar Vista	Fredrick	Hickey	Eastlake
+boys	113	148	Champ. Round 2	0	F	7-0	Anthony	Hernandez	Otay Ranch	Greg	Ward	Spanish Springs
+boys	113	149	Champ. Round 2	0	T	17-1	Logan	Musgrave	Rim Of The World	Robby	Paulson	Mission Hills
+boys	113	150	Champ. Round 2	0	T	19-3	Aydann	Correa	Brawley	Giavonni	Watkins	Great Oak
+boys	120	151	Champ. Round 2	0	F	16-3	Cash	McClurg	Granite Hills	Jordan	Lawson	Vista Murrieta
+boys	120	152	Champ. Round 2	0	M	12-4	Joshua	Gonzalez	Murrieta Valley	Jahaziel	Perez	Rancho Buena Vista
+boys	120	153	Champ. Round 2	0	F	3-0	Tyler	Millward	Cherokee Trail	Niccolo	Villegas	Bonita Vista
+boys	120	154	Champ. Round 2	0	F	9-7	Sid	Cohen	Rancho Bernardo	Ethan	Burbano	Walnut
+boys	120	155	Champ. Round 2	0	T	15-0	Vander	Tran	SLAM! NEVADA	Gavin	Barron	Steele Canyon
+boys	120	156	Champ. Round 2	0	F	2-3	Frank	Ramirez	Brawley	Brad	Fleming	La Costa Canyon
+boys	120	157	Champ. Round 2	0	F	11-4	Chase	Bell	San Marcos  (San Marcos)	Adrienjose	Perez	Monte Vista  (Spring Valley)
+boys	120	158	Champ. Round 2	0	T	19-3	Kash	Moore	SLAM! NEVADA	Sam	Larson	Christian
+boys	120	159	Champ. Round 2	0	F	6-1	Eli	Sandoval	SLAM! NEVADA	Jazer	Velasquez	San Marcos  (San Marcos)
+boys	120	160	Champ. Round 2	0	M	14-6	Oliver	Garcia	Bonita Vista	Cruz	Ayala	Helix
+boys	120	161	Champ. Round 2	0	D	16-10	Eli	Herrera	Olympian	Cooper	Young	Casteel
+boys	120	162	Champ. Round 2	0	D	8-4	Braiden	Foster	Centennial	Marco	Quirante	Walnut
+boys	120	163	Champ. Round 2	0	F	7-0	Sawyer	Evans	Spanish Springs	Boden	Bradshaw	Boulder City
+boys	120	164	Champ. Round 2	0	T	16-0	John	Paredes	South Hills Hs	Jayden	Malouf	Rim Of The World
+boys	120	165	Champ. Round 2	0	T	16-1	Berdj	Serrano	SLAM! NEVADA	Marley	Jacob Padua	Otay Ranch
+boys	120	166	Champ. Round 2	0	F	15-0	Jaxon	Sanchez	Esperanza	Mason	Gonzales	Brawley
+boys	126	167	Champ. Round 2	0	F	6-1	Anthony	Strahm	Holtville	Shane	Vysocky	Cherokee Trail
+boys	126	168	Champ. Round 2	0	T	15-0	Maximus	Yepis	Bonita Vista	Jack	Steele	Christian
+boys	126	169	Champ. Round 2	0	F	14-2	Brandon	Valenzuela	Walnut	Lyndon	Serrato	Rim Of The World
+boys	126	170	Champ. Round 2	0	F	5-1	Zephyr	Aubuchon	Carlsbad	Huxley	Engstrom	Mission Viejo
+boys	126	171	Champ. Round 2	0	F	3-0	Bronx	Hanlon	SLAM! NEVADA	Anthony	Rodriguez	Lakeside
+boys	126	172	Champ. Round 2	0	T	18-0	Uriah	Holiday	Esperanza	Chris	Escutia	Mission Hills
+boys	126	173	Champ. Round 2	0	F	14-1	Nakoa	Cortes	Rancho Bernardo	Maddexcain	Vallejo	Otay Ranch
+boys	126	174	Champ. Round 2	0	D	8-2	Elias	Pedroza	Granite Hills	Isaac	Danielson	Centennial
+boys	126	175	Champ. Round 2	0	T	20-3	Jahryzen	Pagaragan	SLAM! NEVADA	Tye	Johson	Casteel
+boys	126	176	Champ. Round 2	0	F	8-0	Rudy	Galima	Vista Murrieta	Lorenzo	Dukes	Centennial
+boys	126	177	Champ. Round 2	0	F	3-0	Kole	Crafton	Spanish Springs	Frankie	De Leon	Rancho Bernardo
+boys	126	178	Champ. Round 2	0	F	14-9	Ethan	Escobar	Granite Hills	Diego	Gonzalez Suarez	Rancho Buena Vista
+boys	126	179	Champ. Round 2	0	F	3-0	Nickolas	Ortiz	Brawley	Landon	Jaski	SLAM! NEVADA
+boys	126	180	Champ. Round 2	0	D	3-1	Isaac	Tessier	South Hills Hs	Dino	Taxon	Mission Viejo
+boys	126	181	Champ. Round 2	0	F	11-1	Hayden	Blue	San Clemente	Ibn	Edwards	Lincoln
+boys	126	182	Champ. Round 2	0	F	12-3	Kaiden	Lepe	Walnut	Brandon	Tan	Del Norte
+boys	132	183	Champ. Round 2	0	T	18-1	Samuel	Sanchez	Esperanza	Christian	Marquez	West Hills
+boys	132	184	Champ. Round 2	0	M	8-0	Jonathan	Turner	St Augustine	Eshan	Murrell	Patrick Henry
+boys	132	185	Champ. Round 2	0	T	16-0	Waymond	Liggins	Rancho Bernardo	Ryder	D Hardesty	Ramona
+boys	132	186	Champ. Round 2	0	M	18-7	Andre	Alvarez	Otay Ranch	Dylan	Naylor	Scripps Ranch
+boys	132	187	Champ. Round 2	0	F	6-2	Adrian	Tapia	Bonita Vista	Dominic	Glorioso	Helix
+boys	132	188	Champ. Round 2	0	F	10-0	Santiago	Valdez-Pinon	San Clemente	Victor	Romero	Steele Canyon
+boys	132	189	Champ. Round 2	0	F	3-0	Rilan	Marson	San Marcos  (San Marcos)	Jacob	Jordan	Del Norte
+boys	132	190	Champ. Round 2	0	D	5-3	Isaiah	Rabago-Ibana	Centennial	Eric	Bice	SLAM! NEVADA
+boys	132	191	Champ. Round 2	0	F	16-2	Uriah	Hawkins	Granite Hills	Zephyr	Becerra	San Clemente
+boys	132	192	Champ. Round 2	0	F	3-0	Nathan	Uhde	Great Oak	Roan	Benson	Del Norte
+boys	132	193	Champ. Round 2	0	F	9-0	Nicholas	Cardiel	Rancho Bernardo	Drake	Finch	Mission Viejo
+boys	132	194	Champ. Round 2	0	F	3-0	Mason	Kendall	Spanish Springs	Kayne	Vasquez	Bonita Vista
+boys	132	195	Champ. Round 2	0	T	15-0	Noah	Steele	St Augustine	Russell	Ergood	Casteel
+boys	132	196	Champ. Round 2	0	F	6-0	Israel	Morales	Walnut	Joshua	Huslig	Green Valley
+boys	132	197	Champ. Round 2	0	M	23-9	Nathan	Abalos	Olympian	Alistar	Santos	Patrick Henry
+boys	132	198	Champ. Round 2	0	F	16-7	Charlie	Rider	Cherokee Trail	Gavin	Rodriguez	Esperanza
+boys	138	199	Champ. Round 2	0	T	21-6	Cooper	Mathews	Cherokee Trail	Dominique	Moore	Mission Vista
+boys	138	200	Champ. Round 2	0	F	3-0	Mason	De Joya	Vista Murrieta	George	Eustaquio	Patrick Henry
+boys	138	201	Champ. Round 2	0	M	16-2	Reid	Savarese	Rancho Bernardo	Charlie	Jamison	La Costa Canyon
+boys	138	202	Champ. Round 2	0	F	3-0	Cooper	Hughes	Casteel	Daniel	Arrues	Point Loma
+boys	138	203	Champ. Round 2	0	M	12-3	Danial	Erfani	Steele Canyon	Huntley	Hollis	Centennial
+boys	138	204	Champ. Round 2	0	M	20-10	Jayden	Ruiz	Granite Hills	Rikuto	Takahashi	Carlsbad
+boys	138	205	Champ. Round 2	0	M	8-0	Michael	Gomez	Esperanza	Troy	Ervin	Boulder City
+boys	138	206	Champ. Round 2	0	D	2-1	Nick	Busher	La Costa Canyon	Luke	Hansen	Mission Viejo
+boys	138	207	Champ. Round 2	0	D	4-1	Frank	Soliz	SLAM! NEVADA	Dionicio	DePaolo	Casteel
+boys	138	208	Champ. Round 2	0	F	8-3	Joaquin	Jacobo	Eastlake	Eric	Han	Torrey Pines
+boys	138	209	Champ. Round 2	0	F	7-0	Ethan	Mosso	Murrieta Valley	Cash	Fields	Granite Hills
+boys	138	210	Champ. Round 2	0	T	15-0	Nicholas	Tuatoo	Olympian	Breckin	Moyer	Del Norte
+boys	138	211	Champ. Round 2	0	M	12-1	Elijah	Paddock	Green Valley	Gavin	Fisher	San Marcos  (San Marcos)
+boys	138	212	Champ. Round 2	0	F	13-2	Trevor	Nicholson	Great Oak	Sean	Ernst	Carlsbad
+boys	138	213	Champ. Round 2	0	T	19-3	Brady	Jones	Rancho Bernardo	Logan	Tracy	Spanish Springs
+boys	138	214	Champ. Round 2	0	F	8-0	Zander	Rogers	Walnut	Christopher	Ryan	Point Loma
+boys	144	215	Champ. Round 2	0	T	17-2	Jonah	Guerra	Walnut	Landon	Salling	Christian
+boys	144	216	Champ. Round 2	0	F	3-1	Asher	LaCoursiere	St Augustine	Logan	Covert	San Marcos  (San Marcos)
+boys	144	217	Champ. Round 2	0	F	9-3	Evan	Kruntchev	La Costa Canyon	Mason	Van Dyk	Granite Hills
+boys	144	218	Champ. Round 2	0	F	17-3	Jameson	Williams	SLAM! NEVADA	Owen	McHenry	Steele Canyon
+boys	144	219	Champ. Round 2	0	F	8-0	Luis	Bue	Olympian	Liam	Dodds	Point Loma
+boys	144	220	Champ. Round 2	0	T	21-5	Kaden	Bedsole	Helix	Carlos	Gonzalez	Arroyo
+boys	144	221	Champ. Round 2	0	F	10-1	David	Villeda	Orange Glen	Alfredo	Ricalde	Otay Ranch
+boys	144	222	Champ. Round 2	0	M	8-0	Makiah	Villa	Spanish Springs	Diego	Garduno	Centennial
+boys	144	223	Champ. Round 2	0	F	3-0	Blake	Sexton	Cherokee Trail	Jason	Hastings	Boulder City
+boys	144	224	Champ. Round 2	0	F	6-1	Noah	Reese	San Clemente	Benjamin	Yarczower	Green Valley
+boys	144	225	Champ. Round 2	0	F	13-1	Terry	Spivey	Rancho Bernardo	Austin	John Fernandez	Mission Viejo
+boys	144	226	Champ. Round 2	0	D	8-2	Marcus	Busse	Del Norte	Jaden	Crutchley	Centennial
+boys	144	227	Champ. Round 2	0	F	3-0	James	Zumwalt	St Augustine	Jaemin	Jang	Torrey Pines
+boys	144	228	Champ. Round 2	0	F	15-6	Jethro	Holiday	Esperanza	Adam	Winter-Smith	Granite Hills
+boys	144	229	Champ. Round 2	0	T	18-2	Charles	Collins	Carlsbad	Rowan	Hook	Vista Murrieta
+boys	144	230	Champ. Round 2	0	F	6-1	Mahlon	Pobstman	Casteel	Luke	Yang	Army & Navy Academy
+boys	150	231	Champ. Round 2	0	F	12-4	Roman	Zelenka	Carlsbad	Austin	Parker	Centennial
+boys	150	232	Champ. Round 2	0	F	7-1	Owen	Hamilton	Casteel	Gabriel	Saldanha	Rancho Bernardo
+boys	150	233	Champ. Round 2	0	F	11-0	Raul	Pasillas	Holtville	Liam	Barcenas	Christian
+boys	150	234	Champ. Round 2	0	D	3-2	Marcus	Mansour	Granite Hills	Brody	Boscovich	Spanish Springs
+boys	150	235	Champ. Round 2	0	F	14-9	Noah	Chalfant	Vista Murrieta	Eduardo	Casasola	Dana Hills
+boys	150	236	Champ. Round 2	0	F	6-1	Eric	Castellanos	Walnut	Cade	Tiburzio	Murrieta Valley
+boys	150	237	Champ. Round 2	0	F	13-0	Nathan	Reyes	La Costa Canyon	Jaryn	Castro	Otay Ranch
+boys	150	238	Champ. Round 2	0	F	3-0	Weston	Manuel	Cherokee Trail	Branden	Auren	Brawley
+boys	150	239	Champ. Round 2	0	F	8-0	Otis	Ruth	Boulder City	Brian	Mansour	Christian
+boys	150	240	Champ. Round 2	0	F	10-2	Edgar	Flores	Bonita Vista	Atierre	Smith	Green Valley
+boys	150	241	Champ. Round 2	0	F	14-1	Bryson	Floyd	San Clemente	Kevin	Ngwanyia	Olympian
+boys	150	242	Champ. Round 2	0	T	16-1	Moses	Marsh	Casteel	Daniel	Espitia	South Hills Hs
+boys	150	243	Champ. Round 2	0	M	17-5	Noah	Hewett	San Marcos  (San Marcos)	Jackson	Buettner	Boulder City
+boys	150	244	Champ. Round 2	0	F	12-0	Nicholas	Arambula	Patrick Henry	Lucas	Eriksen	Dana Hills
+boys	150	245	Champ. Round 2	0	D	16-13	Jose	Flores	Esperanza	Matthew	Chairez	Monte Vista  (Spring Valley)
+boys	150	246	Champ. Round 2	0	F	11-1	Marcus	Kuo	Arroyo	Lucca	Abrigo	Rancho Bernardo
+boys	157	247	Champ. Round 2	0	F	6-1	Landon	Nelms	Carlsbad	Jameson	Poer	Mission Viejo
+boys	157	248	Champ. Round 2	0	D	11-10	Landon	Pandes	Walnut	Jayden	Bastidas	Holtville
+boys	157	249	Champ. Round 2	0	F	3-0	Daniel	Malloy	Great Oak	Brandon	Scharer	Christian
+boys	157	250	Champ. Round 2	0	F	10-0	Jesus	Galindo	Brawley	Porter	James	Vista Murrieta
+boys	157	251	Champ. Round 2	0	M	13-5	Liam	Dayton	Cherokee Trail	Keoni	Bumanglag	Granite Hills
+boys	157	252	Champ. Round 2	0	D	12-9	Derrick	Johnston	Ramona	Landen	Mitchell	Army & Navy Academy
+boys	157	253	Champ. Round 2	0	T	17-2	Ian	Thompson	San Clemente	Emiliano	Toro	Casteel
+boys	157	254	Champ. Round 2	0	F	6-1	Trey	Thomas	La Costa Canyon	Bryson	Redmon	Green Valley
+boys	157	255	Champ. Round 2	0	M	12-1	Ivan	Bon	Arroyo	Drew	Kellum	Holtville
+boys	157	256	Champ. Round 2	0	F	11-1	Santiago	Camacho	Otay Ranch	Julius	Meza	South Hills Hs
+boys	157	257	Champ. Round 2	0	M	9-0	Fabian	Rivas	Spanish Springs	Ivan	Nevarez	Steele Canyon
+boys	157	258	Champ. Round 2	0	F	2-3	Elijah	Voce	Rim Of The World	Kash	Steilen	Boulder City
+boys	157	259	Champ. Round 2	0	T	15-0	Ayden	Ventura	Patrick Henry	Knoxx	Guerrero	Eastlake
+boys	157	260	Champ. Round 2	0	F	13-1	Kyson	Kroeger	Granite Hills	Kyle	Watanabe	San Marcos  (San Marcos)
+boys	157	261	Champ. Round 2	0	F	8-0	Matthew	Garibay	Esperanza	Sebastian	Bustos	Christian
+boys	157	262	Champ. Round 2	0	F	3-0	Mitchell	Monte	Casteel	Lui	Uribe	Monte Vista  (Spring Valley)
+boys	165	263	Champ. Round 2	0	F	6-1	Skylar	Groke	La Costa Canyon	Chris	Bunting	Lincoln
+boys	165	264	Champ. Round 2	0	M	10-0	Tyson	Seeger	Granite Hills	Sebastian	Arias	Brawley
+boys	165	265	Champ. Round 2	0	T	16-0	Illia	Bekh	Mission Viejo	Moises	Rojas	Patrick Henry
+boys	165	266	Champ. Round 2	0	F	3-12	Skyler	Guillermo	Casteel	David	Velasco	Walnut
+boys	165	267	Champ. Round 2	0	T	16-1	Siraj	Rutledge	SLAM! NEVADA	Ryan	Peck	Ramona
+boys	165	268	Champ. Round 2	0	F	8-0	Isaac	Hanson	Murrieta Valley	Cole	Koenen	Army & Navy Academy
+boys	165	269	Champ. Round 2	0	M	13-3	Wolf	Rodriguez	Helix	Erik	Woll	Green Valley
+boys	165	270	Champ. Round 2	0	T	17-1	Coen	Burrows	Boulder City	Alejandro	Torrero	Scripps Ranch
+boys	165	271	Champ. Round 2	0	F	3-0	Frankie	Carrasco	SLAM! NEVADA	Jeremiah	Chavez	Green Valley
+boys	165	272	Champ. Round 2	0	F	8-0	Damascus	Bradford	Centennial	Jayden	Padilla	Olympian
+boys	165	273	Champ. Round 2	0	F	15-9	Dorian	Luna	Mission Hills	Austin	Dick	Casteel
+boys	165	274	Champ. Round 2	0	M	10-0	Sahib	Sharma	Spanish Springs	Giovanni	Vazquez	Otay Ranch
+boys	165	275	Champ. Round 2	0	M	13-0	Joseph	Iredell	Carlsbad	Andres	Villatoro	Mission Viejo
+boys	165	276	Champ. Round 2	0	F	12-2	Wiliam	Soares	Patrick Henry	Oahn	Magadan	Rancho Bernardo
+boys	165	277	Champ. Round 2	0	F	10-0	Marlin	Hoffman	Mission Vista	Sergio	Robles	Bonita Vista
+boys	165	278	Champ. Round 2	0	D	6-4	David	Daniels	Granite Hills	Dario	Ruiz	South Hills Hs
+boys	175	279	Champ. Round 2	0	F	16-2	Jesus	Guzman	Lakeside	Nolan	Howard	Casteel
+boys	175	280	Champ. Round 2	0	F	3-0	Douglas	Barrientos	Esperanza	Chance	McGinley-Kase	Point Loma
+boys	175	281	Champ. Round 2	0	T	19-4	Diego	Medina-Lavin	Torrey Pines	Lucas	Pilcher	Army & Navy Academy
+boys	175	282	Champ. Round 2	0	F	3-0	Isaiah	Boelk	Helix	Noah	Hudkins	Mar Vista
+boys	175	283	Champ. Round 2	0	M	12-2	Liam	Gonzalez	Ramona	Dane	Loya	Rim Of The World
+boys	175	284	Champ. Round 2	0	F	3-0	Blaine	Claypool	Boulder City	Daniel	Carrasco Reyes	Lincoln
+boys	175	285	Champ. Round 2	0	T	18-3	Crosby	Lane	Del Norte	Leonardo	Riebling Nour	Holtville
+boys	175	286	Champ. Round 2	0	F	12-3	Santiago	Cabrera	SLAM! NEVADA	Isaiah	Brooks	Green Valley
+boys	175	287	Champ. Round 2	0	F	6-0	Rex	Topete	South Hills Hs	Steven	Kizer	Rim Of The World
+boys	175	288	Champ. Round 2	0	D	20-13	Ivan	Hinojosa	Holtville	Julian	Hernandez Vargas	Orange Glen
+boys	175	289	Champ. Round 2	0	F	0-0	Mark	Robolloso	Mission Vista	Ibrahim	Alrawe	Granite Hills
+boys	175	290	Champ. Round 2	0	F	13-2	Ty	Thompson	Walnut	Jesse	Fonseca	Vista Murrieta
+boys	175	291	Champ. Round 2	0	T	15-0	Carlos	Zaragoza	Brawley	Xavier	Jackson	Helix
+boys	175	292	Champ. Round 2	0	F	11-1	Joaquin	Almendariz	Arroyo	Luis	Medina	Steele Canyon
+boys	175	293	Champ. Round 2	0	T	16-0	Feodor	Rubstov	Torrey Pines	Steven	Yepiz	Mission Hills
+boys	175	294	Champ. Round 2	0	F	15-4	James	Holiday	Esperanza	Bradley	Weis	Carlsbad
+boys	190	295	Champ. Round 1	0	F	4-3	Jude	Holiday	Esperanza	Andre	Lipford	Bonita Vista
+boys	190	296	Champ. Round 1	0	T	20-4	Diego	Abellar	Orange Glen	Austin	Wilson	Cherokee Trail
+boys	190	297	Champ. Round 1	0	F	9-0	Daniel	Beling	Dana Hills	Michael	Heredia	Arroyo
+boys	190	298	Champ. Round 1	0	F	0-0	Eli	Roy	Patrick Henry	Nathan	Hernandez	Rim Of The World
+boys	190	299	Champ. Round 1	0	M	12-3	Kyle	Paulino	West Hills	Evan	Rodriguez	St Augustine
+boys	190	300	Champ. Round 1	0	D	10-3	Ryan	Yamasaki Jr	Eastlake	Sajivan	Suranthiran	Rancho Bernardo
+boys	190	301	Champ. Round 1	0	F	14-3	Heath	Smith	Centennial	Briggs	Gilliam	Vista Murrieta
+boys	190	302	Champ. Round 1	0	F	11-0	Andrew	Corea	Spanish Springs	Gavin	Streeter	Bonita Vista
+boys	190	303	Champ. Round 1	0	T	15-0	Dane	Blair	La Costa Canyon	Cody	Cummins	Murrieta Valley
+boys	190	304	Champ. Round 1	0	T	17-1	Olukolade	Gbadebo	Mission Vista	Kyle	Tellez	Lincoln
+boys	190	305	Champ. Round 1	0	F	9-9	Oliver	Light	Scripps Ranch	Owen	Glick	Cherokee Trail
+boys	190	306	Champ. Round 1	0	F	3-0	Jesse	E. Sims	Ramona	Luke	Neri	Great Oak
+boys	190	307	Champ. Round 1	0	F	3-0	Michael	Jorgensen	Olympian	Tristan	Rickert	Christian
+boys	190	308	Champ. Round 1	0	F	6-0	Alexander	Alvarez	Monte Vista  (Spring Valley)	Alejandro	Trujillo	Brawley
+boys	190	309	Champ. Round 1	0	F	3-0	John	Santos	Bonita Vista	Mateo	Agdeppa	Del Norte
+boys	190	310	Champ. Round 1	0	F	13-2	Jovanni	Mansour	Granite Hills	Antonio	Jaramillo	Otay Ranch
+boys	215	311	Champ. Round 1	0	M	14-3	Aaron	Rivas	Arroyo	Tony	Zhang	Great Oak
+boys	215	312	Champ. Round 1	0	F	5-0	Juan	Lopez	Murrieta Valley	Naythan	Garcia	Lincoln
+boys	215	313	Champ. Round 1	0	F	11-0	Aiden	Garcia	Mission Viejo	Edwin	McGee	Granite Hills
+boys	215	314	Champ. Round 1	0	F	0-0	Rodolfo	Pena	Brawley	Nathan	Maldonado	Eastlake
+boys	215	315	Champ. Round 1	0	F	12-0	Raphael	Ramos Jr.	Ramona	Colton	Van Nooijen	Steele Canyon
+boys	215	316	Champ. Round 1	0	F	3-1	Tyrus	Zavala	Lakeside	Alex	Benitez	Dana Hills
+boys	215	317	Champ. Round 1	0	F	12-1	Jack	Hellman	Torrey Pines	Federico	Bush	Holtville
+boys	215	318	Champ. Round 1	0	F	4-0	Kolten	Silbernagel	Centennial	Antione	Lewis	Granite Hills
+boys	215	319	Champ. Round 1	0	F	3-0	Dallas	Andrade	La Costa Canyon	Christopher	Angeles	Otay Ranch
+boys	215	320	Champ. Round 1	0	F	10-0	Dalton	Verkest	West Hills	Jacob	Hale	Casteel
+boys	215	321	Champ. Round 1	0	M	12-2	Austin	Hanson	Dana Hills	Amanii	Dottin	Mission Viejo
+boys	215	322	Champ. Round 1	0	F	3-5	Vince	Rodarte	South Hills Hs	William	Miles	Vista Murrieta
+boys	215	323	Champ. Round 1	0	F	10-0	Diego	Macias	Bonita Vista	Brendon	Capshaw	Patrick Henry
+boys	215	324	Champ. Round 1	0	D	12-6	Joseph	Aranda	Cherokee Trail	Caleb	Dandeneau	Steele Canyon
+boys	285	325	Champ. Round 1	0	F	3-0	Rayan	Shrooki	Bonita Vista	Cameron	Bell	West Hills
+boys	285	326	Champ. Round 1	0	F	3-0	Benjamin	Miranda	Helix	Zin	Aghouiles	Cherokee Trail
+boys	285	327	Champ. Round 1	0	F	8-0	Zen	Wissler	Dana Hills	Kaden	Thomposon	Murrieta Valley
+boys	285	328	Champ. Round 1	0	F	3-0	Isaiah	Sary	Otay Ranch	Axel	Tellez Beltran	Holtville
+boys	285	329	Champ. Round 1	0	F	3-4	Ezekiel	Ruiz	Brawley	Ryan	Berry	Christian
+boys	285	330	Champ. Round 1	0	F	6-0	Edwin	Cruz	Rancho Bernardo	Saith	Romero	Steele Canyon
+boys	285	331	Champ. Round 1	0	F	3-0	Noah	Lopez	South Hills Hs	Jackson	Culver	Centennial
+boys	285	332	Champ. Round 1	0	F	3-0	Ace	Esparza	Esperanza	Everette	Morales	Green Valley
+boys	285	333	Champ. Round 1	0	F	0-0	Jonathan	James	Monte Vista  (Spring Valley)	Citi	Bongo	Torrey Pines
+boys	285	334	Champ. Round 1	0	D	10-5	Carson	Senger	Boulder City	Nicolas	Fernandez	Holtville
+boys	285	335	Champ. Round 1	0	F	3-0	Oscar	Moreno	Holtville	Roberto	Nunez	Orange Glen
+boys	285	336	Champ. Round 1	0	F	3-0	Roman	DeLaTorre	Granite Hills	Cyrus	Vasquez	Rim Of The World
+boys	285	337	Champ. Round 1	0	F	7-8	Nathen	Rivera	Walnut	Antonio	Villarreal De Leon	Eastlake
+boys	126	338	Cons. Round 1	1	F	0-0	Ian	Combs	Del Norte	Urijah	Chavez	South Hills Hs
+boys	126	339	Cons. Round 1	1	F	11-0	Jack	Duncan	San Clemente	Drew	Cahill	Helix
+boys	126	340	Cons. Round 1	1	F	4-11	Jacob	Gutierrez	Ramona	Dominick	Pavone	Patrick Henry
+boys	126	341	Cons. Round 1	1	F	3-0	Jaycob	Sanchez	Bonita Vista	Cole	Richmond	Christian
+boys	138	342	Cons. Round 1	1	MF	0-0	Troy	Santana	West Hills	Robert	Bernal	Rancho Buena Vista
+boys	138	343	Cons. Round 1	1	F	10-0	Benjamin	Esparza	Esperanza	Davin	Hughen	La Costa Canyon
+boys	138	344	Cons. Round 1	1	F	10-0	Artur	Ohansian	Mission Viejo	Miguel	Medina Ii	Mar Vista
+boys	165	345	Cons. Round 1	1	T	18-2	Julian	Abundis	Arroyo	Angel	Mena	Dana Hills
+boys	106	346	Cons. Round 2	1	T	17-1	Crosby	Mathews	Cherokee Trail	Max	Wegener	Casteel
+boys	106	347	Cons. Round 2	1	M	15-3	Payton	Ng	Scripps Ranch	Damian	Ocampo	Helix
+boys	113	348	Cons. Round 2	1	F	6-0	Giavonni	Watkins	Great Oak	Isaiah	Carter	SLAM! NEVADA
+boys	113	349	Cons. Round 2	1	T	17-1	Logan	Padilla	Lakeside	Jon	Francis Asuncion	Otay Ranch
+boys	113	350	Cons. Round 2	1	F	3-0	Jose	Fuerte	Brawley	Cameron	Bogaski	La Costa Canyon
+boys	120	351	Cons. Round 2	1	F	3-0	Mason	Gonzales	Brawley	Benjamin	Fronczak	Carlsbad
+boys	120	352	Cons. Round 2	1	D	13-12	Jayden	Malouf	Rim Of The World	Victor	Flores	Ramona
+boys	120	353	Cons. Round 2	1	F	9-0	Boden	Bradshaw	Boulder City	Evan	Farabaugh	West Hills
+boys	120	354	Cons. Round 2	1	F	11-0	Marco	Quirante	Walnut	Liam	Murphy	Scripps Ranch
+boys	120	355	Cons. Round 2	1	T	18-0	Jazer	Velasquez	San Marcos  (San Marcos)	Zachary	Dickey	Casteel
+boys	120	356	Cons. Round 2	1	F	8-1	Sam	Larson	Christian	Naithen	Smith	Monte Vista  (Spring Valley)
+boys	120	357	Cons. Round 2	1	F	9-3	Phillip	Balmenti	Del Norte	Brad	Fleming	La Costa Canyon
+boys	120	358	Cons. Round 2	1	M	16-3	Juneor	Bernal	Lincoln	Gavin	Barron	Steele Canyon
+boys	120	359	Cons. Round 2	1	T	18-1	Ethan	Burbano	Walnut	Rylan	Kirby	Rancho Buena Vista
+boys	120	360	Cons. Round 2	1	M	18-8	Niccolo	Villegas	Bonita Vista	Finn	Loughery	Carlsbad
+boys	120	361	Cons. Round 2	1	F	11-1	Jordan	Lawson	Vista Murrieta	Kai	Buonomo	La Costa Canyon
+boys	126	362	Cons. Round 2	1	M	18-6	Brandon	Tan	Del Norte	Liam	Peiro	Point Loma
+boys	126	363	Cons. Round 2	1	F	12-0	Ian	Combs	Del Norte	Ibn	Edwards	Lincoln
+boys	126	364	Cons. Round 2	1	F	8-0	Dino	Taxon	Mission Viejo	Lucas	Lindell	La Costa Canyon
+boys	126	365	Cons. Round 2	1	T	16-1	Landon	Jaski	SLAM! NEVADA	Masen	Pinedo	Brawley
+boys	126	366	Cons. Round 2	1	T	20-2	Barron	Luna	Arroyo	Diego	Gonzalez Suarez	Rancho Buena Vista
+boys	126	367	Cons. Round 2	1	M	12-3	Frankie	De Leon	Rancho Bernardo	Aaron	Balvaneda	Olympian
+boys	126	368	Cons. Round 2	1	INJ	12-12	Lorenzo	Dukes	Centennial	Jack	Duncan	San Clemente
+boys	126	369	Cons. Round 2	1	F	3-0	Tye	Johson	Casteel	Thomas	Smith	Rim Of The World
+boys	126	370	Cons. Round 2	1	D	7-6	Aidan	Pasamonte	La Costa Canyon	Isaac	Danielson	Centennial
+boys	126	371	Cons. Round 2	1	F	3-0	Maddexcain	Vallejo	Otay Ranch	Jacob	Gutierrez	Ramona
+boys	126	372	Cons. Round 2	1	D	13-8	Talen	Rosario	Great Oak	Chris	Escutia	Mission Hills
+boys	126	373	Cons. Round 2	1	T	17-2	Anthony	Rodriguez	Lakeside	Sebastain	Lopez	Rim Of The World
+boys	126	374	Cons. Round 2	1	F	10-1	Huxley	Engstrom	Mission Viejo	Jack	Garrison	Eastlake
+boys	126	375	Cons. Round 2	1	F	6-0	Isaac	Agustin	Olympian	Lyndon	Serrato	Rim Of The World
+boys	126	376	Cons. Round 2	1	F	8-18	Jack	Steele	Christian	Jaycob	Sanchez	Bonita Vista
+boys	126	377	Cons. Round 2	1	F	7-0	Shane	Vysocky	Cherokee Trail	Cayden	Hasby	Point Loma
+boys	132	378	Cons. Round 2	1	T	25-7	Gavin	Rodriguez	Esperanza	Brian	Toro	Casteel
+boys	132	379	Cons. Round 2	1	FF	0-0	Joshua	Huslig	Green Valley	Juan	Basilio	Mission Hills
+boys	132	380	Cons. Round 2	1	F	6-0	Santiago	Toledo	Holtville	Russell	Ergood	Casteel
+boys	132	381	Cons. Round 2	1	MF	3-0	Kayne	Vasquez	Bonita Vista	Beau	Thomas	La Costa Canyon
+boys	132	382	Cons. Round 2	1	F	6-4	Zephyr	Becerra	San Clemente	Andres	Aleman	Brawley
+boys	132	383	Cons. Round 2	1	F	11-1	Eric	Bice	SLAM! NEVADA	Remy	Sterrett	Murrieta Valley
+boys	132	384	Cons. Round 2	1	F	3-0	Dominic	Glorioso	Helix	Sava	Bojicic	La Costa Canyon
+boys	132	385	Cons. Round 2	1	MF	0-0	Dylan	Naylor	Scripps Ranch	Odin	Young	Torrey Pines
+boys	132	386	Cons. Round 2	1	MF	0-0	Christian	Marquez	West Hills	Keenan	Paz	SLAM! NEVADA
+boys	138	387	Cons. Round 2	1	F	13-1	Christopher	Ryan	Point Loma	Jonathan	Vazquez	Mission Hills
+boys	138	388	Cons. Round 2	1	F	8-0	Logan	Tracy	Spanish Springs	Troy	Santana	West Hills
+boys	138	389	Cons. Round 2	1	F	9-0	Quan	Nguyen	Arroyo	Sean	Ernst	Carlsbad
+boys	138	390	Cons. Round 2	1	M	11-0	Gavin	Fisher	San Marcos  (San Marcos)	Matthew	Cass	South Hills Hs
+boys	138	391	Cons. Round 2	1	D	11-7	Breckin	Moyer	Del Norte	Michael	Valadez	Mar Vista
+boys	138	392	Cons. Round 2	1	T	17-1	Cash	Fields	Granite Hills	Cooper	Hayden	La Costa Canyon
+boys	138	393	Cons. Round 2	1	F	3-0	Eric	Han	Torrey Pines	Jacob	Velarde	Brawley
+boys	138	394	Cons. Round 2	1	T	20-2	Dionicio	DePaolo	Casteel	Shayne	Bean	SLAM! NEVADA
+boys	138	395	Cons. Round 2	1	D	2-0	Caleb	Thompson	San Clemente	Luke	Hansen	Mission Viejo
+boys	138	396	Cons. Round 2	1	M	12-4	Benjamin	Esparza	Esperanza	Troy	Ervin	Boulder City
+boys	138	397	Cons. Round 2	1	F	13-2	Mark	Azhocar	Steele Canyon	Rikuto	Takahashi	Carlsbad
+boys	138	398	Cons. Round 2	1	F	8-1	Huntley	Hollis	Centennial	Zeth	McCaskill	Mission Hills
+boys	138	399	Cons. Round 2	1	F	7-0	Daniel	Arrues	Point Loma	Ethan	Sanchez	La Costa Canyon
+boys	138	400	Cons. Round 2	1	F	11-0	Charlie	Jamison	La Costa Canyon	Quentin	Finley	Helix
+boys	138	401	Cons. Round 2	1	D	15-12	Artur	Ohansian	Mission Viejo	George	Eustaquio	Patrick Henry
+boys	138	402	Cons. Round 2	1	F	9-4	Dominique	Moore	Mission Vista	Aaron	G Worthen	Ramona
+boys	144	403	Cons. Round 2	1	F	11-0	Parker	Valterria	Rim Of The World	Luke	Yang	Army & Navy Academy
+boys	144	404	Cons. Round 2	1	F	6-3	Adam	Winter-Smith	Granite Hills	Braxton	Bean	San Clemente
+boys	144	405	Cons. Round 2	1	F	3-1	Jaemin	Jang	Torrey Pines	Allen	Lee	Lincoln
+boys	144	406	Cons. Round 2	1	F	4-3	Zachery	Tran	Torrey Pines	Jaden	Crutchley	Centennial
+boys	144	407	Cons. Round 2	1	F	7-0	Roman	Martin-Aguilar	South Hills Hs	Austin	John Fernandez	Mission Viejo
+boys	144	408	Cons. Round 2	1	MF	0-0	Benjamin	Yarczower	Green Valley	Evan	Penabella	Del Norte
+boys	144	409	Cons. Round 2	1	T	17-1	Jason	Hastings	Boulder City	Jedediah	Munoz	Rim Of The World
+boys	144	410	Cons. Round 2	1	MF	0-0	Trevor	Berlanga	Rim Of The World	Diego	Garduno	Centennial
+boys	144	411	Cons. Round 2	1	F	8-0	Carlos	Gonzalez	Arroyo	Thomas	Mcnulty	Ramona
+boys	144	412	Cons. Round 2	1	F	6-8	Liam	Dodds	Point Loma	Maddox	Murakami	Great Oak
+boys	144	413	Cons. Round 2	1	F	4-4	Michael	Kasaboski	Rim Of The World	Owen	McHenry	Steele Canyon
+boys	144	414	Cons. Round 2	1	D	6-0	Mason	Van Dyk	Granite Hills	Logan	Edgett	La Costa Canyon
+boys	144	415	Cons. Round 2	1	F	6-1	Landon	Salling	Christian	Ganghwi	Park	Scripps Ranch
+boys	150	416	Cons. Round 2	1	MF	0-0	Lucca	Abrigo	Rancho Bernardo	Nicholas	Miiller	Del Norte
+boys	150	417	Cons. Round 2	1	D	6-0	Daniel	Espitia	South Hills Hs	Gabriel	Rodriguez	Great Oak
+boys	150	418	Cons. Round 2	1	F	8-0	Seth	Carling	Patrick Henry	Brian	Mansour	Christian
+boys	150	419	Cons. Round 2	1	F	10-0	Branden	Auren	Brawley	Sayed	Sadat	Del Norte
+boys	150	420	Cons. Round 2	1	D	4-1	Eduardo	Casasola	Dana Hills	John	J. Vitulli	Mission Vista
+boys	150	421	Cons. Round 2	1	F	9-0	Austin	Parker	Centennial	Alberto	Ramirez	Rancho Buena Vista
+boys	157	422	Cons. Round 2	1	D	4-3	John	Krage	Helix	Kyle	Watanabe	San Marcos  (San Marcos)
+boys	157	423	Cons. Round 2	1	F	7-6	Knoxx	Guerrero	Eastlake	Nicholas	Martinez	Esperanza
+boys	157	424	Cons. Round 2	1	F	5-5	Marvin	Gutierrez Dominguez	Rancho Buena Vista	Kash	Steilen	Boulder City
+boys	157	425	Cons. Round 2	1	F	6-0	Drew	Kellum	Holtville	Ekim	Engin	Scripps Ranch
+boys	157	426	Cons. Round 2	1	D	19-16	Bryson	Redmon	Green Valley	Luca	Bernal	Point Loma
+boys	157	427	Cons. Round 2	1	D	17-15	Louie	Garreffa	Cherokee Trail	Landen	Mitchell	Army & Navy Academy
+boys	157	428	Cons. Round 2	1	F	12-2	Jeremiah	Nosce	SLAM! NEVADA	Keoni	Bumanglag	Granite Hills
+boys	157	429	Cons. Round 2	1	F	13-3	Porter	James	Vista Murrieta	Dominic	Nelson	Olympian
+boys	157	430	Cons. Round 2	1	F	10-6	Brandon	Scharer	Christian	Hudson	Cummins	Murrieta Valley
+boys	157	431	Cons. Round 2	1	MF	0-0	Edward	Riley	Green Valley	Jameson	Poer	Mission Viejo
+boys	165	432	Cons. Round 2	1	T	16-0	Dario	Ruiz	South Hills Hs	Rhider	Ramirez	San Marcos  (San Marcos)
+boys	165	433	Cons. Round 2	1	M	16-3	Sergio	Robles	Bonita Vista	Julian	Abundis	Arroyo
+boys	165	434	Cons. Round 2	1	T	17-1	Henry	Allen	Rancho Buena Vista	Oahn	Magadan	Rancho Bernardo
+boys	165	435	Cons. Round 2	1	M	13-1	Andres	Villatoro	Mission Viejo	Matthew	Yerena	South Hills Hs
+boys	165	436	Cons. Round 2	1	F	7-0	Carson	Sheil	Cherokee Trail	Giovanni	Vazquez	Otay Ranch
+boys	165	437	Cons. Round 2	1	M	17-3	Austin	Dick	Casteel	Cason	Krahling	Esperanza
+boys	165	438	Cons. Round 2	1	D	10-4	Jameson	Pagano	Dana Hills	Jayden	Padilla	Olympian
+boys	165	439	Cons. Round 2	1	F	0-0	Jeremiah	Chavez	Green Valley	Lukas	Custenborder	Steele Canyon
+boys	165	440	Cons. Round 2	1	T	16-1	Alejandro	Torrero	Scripps Ranch	Austin	Lucas Thrasher	Cherokee Trail
+boys	165	441	Cons. Round 2	1	M	14-5	Maximus	Sawyer	Mar Vista	Erik	Woll	Green Valley
+boys	165	442	Cons. Round 2	1	F	7-0	Cole	Koenen	Army & Navy Academy	Ian	Barrientos	Holtville
+boys	165	443	Cons. Round 2	1	F	3-0	Ryan	Peck	Ramona	Aiden	Martinez	Dana Hills
+boys	165	444	Cons. Round 2	1	T	19-4	David	Velasco	Walnut	Adrian	Soto	West Hills
+boys	165	445	Cons. Round 2	1	F	12-1	Dage	Ferko	Esperanza	Moises	Rojas	Patrick Henry
+boys	165	446	Cons. Round 2	1	F	6-1	Sebastian	Arias	Brawley	Jakub	Hordejuk	La Costa Canyon
+boys	165	447	Cons. Round 2	1	F	12-4	Chris	Bunting	Lincoln	Jedidiah	Schroeder	Monte Vista  (Spring Valley)
+boys	175	448	Cons. Round 2	1	F	10-1	Ben	Noesen	Cherokee Trail	Bradley	Weis	Carlsbad
+boys	175	449	Cons. Round 2	1	F	12-3	Xavier	Jackson	Helix	Dominic	Wilhelms	La Costa Canyon
+boys	175	450	Cons. Round 2	1	M	12-4	Jesse	Fonseca	Vista Murrieta	Ethan	Baggerly	Scripps Ranch
+boys	175	451	Cons. Round 2	1	F	8-2	Steven	Kizer	Rim Of The World	Gage	Scott	Christian
+boys	175	452	Cons. Round 2	1	F	15-4	Isaiah	Brooks	Green Valley	Evan	Anderson	Point Loma
+boys	175	453	Cons. Round 2	1	F	3-3	Dane	Loya	Rim Of The World	Isaiah	Richardson	Rancho Buena Vista
+boys	175	454	Cons. Round 2	1	F	5-4	Noah	Hudkins	Mar Vista	Ozzy	Leff	Murrieta Valley
+boys	175	455	Cons. Round 2	1	D	11-6	Nolan	Howard	Casteel	Logan	Wells	West Hills
+boys	106	456	Champ. Round 3	0	D	7-2	Ryder	Bareng	Mar Vista	Rianno	Oropallo	Rancho Bernardo
+boys	106	457	Champ. Round 3	0	T	19-2	Riley	Ramirez	Walnut	Donovan	O`neill	Great Oak
+boys	106	458	Champ. Round 3	0	F	9-0	Jesus	Flores	Brawley	Ayden	Hyska	Cherokee Trail
+boys	106	459	Champ. Round 3	0	D	13-6	Abiel	Rangel	Eastlake	Sean	Lin	Mission Viejo
+boys	106	460	Champ. Round 3	0	F	10-1	Maverick	Sanchez	Esperanza	Joseph	Gean	Eastlake
+boys	106	461	Champ. Round 3	0	F	6-5	Thomas	I Cambell	Ramona	Dominick	Fuerte	Brawley
+boys	106	462	Champ. Round 3	0	F	3-0	Zane	De Leon	Rancho Bernardo	Jax	Jamison	La Costa Canyon
+boys	106	463	Champ. Round 3	0	F	5-0	Emery	Lewallen	Spanish Springs	Hayden	De Leon	Otay Ranch
+boys	113	464	Champ. Round 3	0	F	15-3	Elijah	Van Horn	Cherokee Trail	Joey	Gizzo	Scripps Ranch
+boys	113	465	Champ. Round 3	0	D	8-5	Aiden	Valencia	San Marcos  (San Marcos)	Jj	Webster	Monte Vista  (Spring Valley)
+boys	113	466	Champ. Round 3	0	D	11-5	Andrew	Garcia	Esperanza	Brody	Jarrell	Granite Hills
+boys	113	467	Champ. Round 3	0	F	3-0	Isaiah	Flores	Walnut	Chris	Cardiel	Rancho Bernardo
+boys	113	468	Champ. Round 3	0	F	3-0	Elijah	Ramirez	Mission Viejo	Maxwell	Palaoro-Lujan	Casteel
+boys	113	469	Champ. Round 3	0	INJ	0-0	Aiden	Garcia	Esperanza	Victor	Lugo	Brawley
+boys	113	470	Champ. Round 3	0	F	8-0	Anthony	Hernandez	Otay Ranch	Ayden	Pendergraft	Mar Vista
+boys	113	471	Champ. Round 3	0	F	3-0	Aydann	Correa	Brawley	Logan	Musgrave	Rim Of The World
+boys	120	472	Champ. Round 3	0	T	19-1	Cash	McClurg	Granite Hills	Joshua	Gonzalez	Murrieta Valley
+boys	120	473	Champ. Round 3	0	D	5-4	Sid	Cohen	Rancho Bernardo	Tyler	Millward	Cherokee Trail
+boys	120	474	Champ. Round 3	0	D	7-6	Frank	Ramirez	Brawley	Vander	Tran	SLAM! NEVADA
+boys	120	475	Champ. Round 3	0	T	20-5	Kash	Moore	SLAM! NEVADA	Chase	Bell	San Marcos  (San Marcos)
+boys	120	476	Champ. Round 3	0	F	8-1	Eli	Sandoval	SLAM! NEVADA	Oliver	Garcia	Bonita Vista
+boys	120	477	Champ. Round 3	0	F	14-0	Braiden	Foster	Centennial	Eli	Herrera	Olympian
+boys	120	478	Champ. Round 3	0	M	10-2	John	Paredes	South Hills Hs	Sawyer	Evans	Spanish Springs
+boys	120	479	Champ. Round 3	0	T	17-0	Jaxon	Sanchez	Esperanza	Berdj	Serrano	SLAM! NEVADA
+boys	126	480	Champ. Round 3	0	F	6-0	Anthony	Strahm	Holtville	Maximus	Yepis	Bonita Vista
+boys	126	481	Champ. Round 3	0	M	18-7	Brandon	Valenzuela	Walnut	Zephyr	Aubuchon	Carlsbad
+boys	126	482	Champ. Round 3	0	M	11-3	Bronx	Hanlon	SLAM! NEVADA	Uriah	Holiday	Esperanza
+boys	126	483	Champ. Round 3	0	F	6-0	Nakoa	Cortes	Rancho Bernardo	Elias	Pedroza	Granite Hills
+boys	126	484	Champ. Round 3	0	D	8-7	Jahryzen	Pagaragan	SLAM! NEVADA	Rudy	Galima	Vista Murrieta
+boys	126	485	Champ. Round 3	0	F	7-4	Ethan	Escobar	Granite Hills	Kole	Crafton	Spanish Springs
+boys	126	486	Champ. Round 3	0	F	12-0	Isaac	Tessier	South Hills Hs	Nickolas	Ortiz	Brawley
+boys	126	487	Champ. Round 3	0	F	3-0	Kaiden	Lepe	Walnut	Hayden	Blue	San Clemente
+boys	132	488	Champ. Round 3	0	T	15-0	Samuel	Sanchez	Esperanza	Jonathan	Turner	St Augustine
+boys	132	489	Champ. Round 3	0	F	9-0	Waymond	Liggins	Rancho Bernardo	Andre	Alvarez	Otay Ranch
+boys	132	490	Champ. Round 3	0	F	9-8	Santiago	Valdez-Pinon	San Clemente	Adrian	Tapia	Bonita Vista
+boys	132	491	Champ. Round 3	0	T	17-1	Isaiah	Rabago-Ibana	Centennial	Rilan	Marson	San Marcos  (San Marcos)
+boys	132	492	Champ. Round 3	0	F	3-0	Uriah	Hawkins	Granite Hills	Nathan	Uhde	Great Oak
+boys	132	493	Champ. Round 3	0	F	3-0	Mason	Kendall	Spanish Springs	Nicholas	Cardiel	Rancho Bernardo
+boys	132	494	Champ. Round 3	0	T	18-1	Noah	Steele	St Augustine	Israel	Morales	Walnut
+boys	132	495	Champ. Round 3	0	F	3-0	Charlie	Rider	Cherokee Trail	Nathan	Abalos	Olympian
+boys	138	496	Champ. Round 3	0	F	16-3	Cooper	Mathews	Cherokee Trail	Mason	De Joya	Vista Murrieta
+boys	138	497	Champ. Round 3	0	F	5-0	Cooper	Hughes	Casteel	Reid	Savarese	Rancho Bernardo
+boys	138	498	Champ. Round 3	0	F	6-4	Danial	Erfani	Steele Canyon	Jayden	Ruiz	Granite Hills
+boys	138	499	Champ. Round 3	0	M	15-4	Michael	Gomez	Esperanza	Nick	Busher	La Costa Canyon
+boys	138	500	Champ. Round 3	0	F	3-0	Frank	Soliz	SLAM! NEVADA	Joaquin	Jacobo	Eastlake
+boys	138	501	Champ. Round 3	0	D	17-13	Nicholas	Tuatoo	Olympian	Ethan	Mosso	Murrieta Valley
+boys	138	502	Champ. Round 3	0	D	8-4	Elijah	Paddock	Green Valley	Trevor	Nicholson	Great Oak
+boys	138	503	Champ. Round 3	0	F	0-0	Zander	Rogers	Walnut	Brady	Jones	Rancho Bernardo
+boys	144	504	Champ. Round 3	0	F	25-3	Jonah	Guerra	Walnut	Asher	LaCoursiere	St Augustine
+boys	144	505	Champ. Round 3	0	T	16-1	Jameson	Williams	SLAM! NEVADA	Evan	Kruntchev	La Costa Canyon
+boys	144	506	Champ. Round 3	0	F	3-0	Kaden	Bedsole	Helix	Luis	Bue	Olympian
+boys	144	507	Champ. Round 3	0	F	15-2	Makiah	Villa	Spanish Springs	David	Villeda	Orange Glen
+boys	144	508	Champ. Round 3	0	M	16-4	Blake	Sexton	Cherokee Trail	Noah	Reese	San Clemente
+boys	144	509	Champ. Round 3	0	F	6-2	Marcus	Busse	Del Norte	Terry	Spivey	Rancho Bernardo
+boys	144	510	Champ. Round 3	0	T	27-9	Jethro	Holiday	Esperanza	James	Zumwalt	St Augustine
+boys	144	511	Champ. Round 3	0	F	3-0	Mahlon	Pobstman	Casteel	Charles	Collins	Carlsbad
+boys	150	512	Champ. Round 3	0	T	16-0	Roman	Zelenka	Carlsbad	Owen	Hamilton	Casteel
+boys	150	513	Champ. Round 3	0	F	6-0	Marcus	Mansour	Granite Hills	Raul	Pasillas	Holtville
+boys	150	514	Champ. Round 3	0	F	3-0	Eric	Castellanos	Walnut	Noah	Chalfant	Vista Murrieta
+boys	150	515	Champ. Round 3	0	F	3-0	Weston	Manuel	Cherokee Trail	Nathan	Reyes	La Costa Canyon
+boys	150	516	Champ. Round 3	0	F	3-0	Otis	Ruth	Boulder City	Edgar	Flores	Bonita Vista
+boys	150	517	Champ. Round 3	0	F	5-3	Bryson	Floyd	San Clemente	Moses	Marsh	Casteel
+boys	150	518	Champ. Round 3	0	D	7-1	Noah	Hewett	San Marcos  (San Marcos)	Nicholas	Arambula	Patrick Henry
+boys	150	519	Champ. Round 3	0	F	11-0	Marcus	Kuo	Arroyo	Jose	Flores	Esperanza
+boys	157	520	Champ. Round 3	0	F	6-0	Landon	Nelms	Carlsbad	Landon	Pandes	Walnut
+boys	157	521	Champ. Round 3	0	F	15-2	Daniel	Malloy	Great Oak	Jesus	Galindo	Brawley
+boys	157	522	Champ. Round 3	0	F	3-2	Liam	Dayton	Cherokee Trail	Derrick	Johnston	Ramona
+boys	157	523	Champ. Round 3	0	D	8-6	Ian	Thompson	San Clemente	Trey	Thomas	La Costa Canyon
+boys	157	524	Champ. Round 3	0	D	5-2	Ivan	Bon	Arroyo	Santiago	Camacho	Otay Ranch
+boys	157	525	Champ. Round 3	0	F	3-1	Elijah	Voce	Rim Of The World	Fabian	Rivas	Spanish Springs
+boys	157	526	Champ. Round 3	0	D	5-4	Ayden	Ventura	Patrick Henry	Kyson	Kroeger	Granite Hills
+boys	157	527	Champ. Round 3	0	T	22-5	Mitchell	Monte	Casteel	Matthew	Garibay	Esperanza
+boys	165	528	Champ. Round 3	0	F	7-0	Skylar	Groke	La Costa Canyon	Tyson	Seeger	Granite Hills
+boys	165	529	Champ. Round 3	0	F	3-0	Illia	Bekh	Mission Viejo	Skyler	Guillermo	Casteel
+boys	165	530	Champ. Round 3	0	F	13-1	Siraj	Rutledge	SLAM! NEVADA	Isaac	Hanson	Murrieta Valley
+boys	165	531	Champ. Round 3	0	F	3-0	Coen	Burrows	Boulder City	Wolf	Rodriguez	Helix
+boys	165	532	Champ. Round 3	0	D	4-0	Frankie	Carrasco	SLAM! NEVADA	Damascus	Bradford	Centennial
+boys	165	533	Champ. Round 3	0	D	11-5	Dorian	Luna	Mission Hills	Sahib	Sharma	Spanish Springs
+boys	165	534	Champ. Round 3	0	M	13-3	Joseph	Iredell	Carlsbad	Wiliam	Soares	Patrick Henry
+boys	165	535	Champ. Round 3	0	T	19-4	David	Daniels	Granite Hills	Marlin	Hoffman	Mission Vista
+boys	175	536	Champ. Round 3	0	T	17-0	Jesus	Guzman	Lakeside	Douglas	Barrientos	Esperanza
+boys	175	537	Champ. Round 3	0	D	12-10	Isaiah	Boelk	Helix	Diego	Medina-Lavin	Torrey Pines
+boys	175	538	Champ. Round 3	0	T	17-2	Liam	Gonzalez	Ramona	Blaine	Claypool	Boulder City
+boys	175	539	Champ. Round 3	0	F	3-0	Santiago	Cabrera	SLAM! NEVADA	Crosby	Lane	Del Norte
+boys	175	540	Champ. Round 3	0	F	3-0	Rex	Topete	South Hills Hs	Ivan	Hinojosa	Holtville
+boys	175	541	Champ. Round 3	0	F	3-0	Ty	Thompson	Walnut	Mark	Robolloso	Mission Vista
+boys	175	542	Champ. Round 3	0	D	1-0	Carlos	Zaragoza	Brawley	Joaquin	Almendariz	Arroyo
+boys	175	543	Champ. Round 3	0	F	18-6	James	Holiday	Esperanza	Feodor	Rubstov	Torrey Pines
+boys	190	544	Champ. Round 2	0	F	16-3	Jude	Holiday	Esperanza	Diego	Abellar	Orange Glen
+boys	190	545	Champ. Round 2	0	F	10-7	Eli	Roy	Patrick Henry	Daniel	Beling	Dana Hills
+boys	190	546	Champ. Round 2	0	F	4-3	Kyle	Paulino	West Hills	Ryan	Yamasaki Jr	Eastlake
+boys	190	547	Champ. Round 2	0	F	11-5	Andrew	Corea	Spanish Springs	Heath	Smith	Centennial
+boys	190	548	Champ. Round 2	0	T	15-0	Dane	Blair	La Costa Canyon	Olukolade	Gbadebo	Mission Vista
+boys	190	549	Champ. Round 2	0	F	3-0	Jesse	E. Sims	Ramona	Oliver	Light	Scripps Ranch
+boys	190	550	Champ. Round 2	0	M	21-10	Michael	Jorgensen	Olympian	Alexander	Alvarez	Monte Vista  (Spring Valley)
+boys	190	551	Champ. Round 2	0	F	3-0	Jovanni	Mansour	Granite Hills	John	Santos	Bonita Vista
+boys	215	552	Champ. Round 2	0	F	3-0	Jj	Martinez	Helix	Aaron	Rivas	Arroyo
+boys	215	553	Champ. Round 2	0	F	8-3	Aiden	Garcia	Mission Viejo	Juan	Lopez	Murrieta Valley
+boys	215	554	Champ. Round 2	0	M	10-2	Rodolfo	Pena	Brawley	Raphael	Ramos Jr.	Ramona
+boys	215	555	Champ. Round 2	0	F	3-0	Jack	Hellman	Torrey Pines	Tyrus	Zavala	Lakeside
+boys	215	556	Champ. Round 2	0	F	3-0	Kolten	Silbernagel	Centennial	Dallas	Andrade	La Costa Canyon
+boys	215	557	Champ. Round 2	0	T	18-2	Austin	Hanson	Dana Hills	Dalton	Verkest	West Hills
+boys	215	558	Champ. Round 2	0	F	3-3	Diego	Macias	Bonita Vista	Vince	Rodarte	South Hills Hs
+boys	215	559	Champ. Round 2	0	F	3-3	Jayden	Chavez Brown	SLAM! NEVADA	Joseph	Aranda	Cherokee Trail
+boys	285	560	Champ. Round 2	0	F	3-0	Liam	Cavaness	Ramona	Rayan	Shrooki	Bonita Vista
+boys	285	561	Champ. Round 2	0	F	3-9	Benjamin	Miranda	Helix	Zen	Wissler	Dana Hills
+boys	285	562	Champ. Round 2	0	F	8-0	Isaiah	Sary	Otay Ranch	Ezekiel	Ruiz	Brawley
+boys	285	563	Champ. Round 2	0	F	3-0	Noah	Lopez	South Hills Hs	Edwin	Cruz	Rancho Bernardo
+boys	285	564	Champ. Round 2	0	D	4-1	Armando	Alvarado	Lakeside	Ace	Esparza	Esperanza
+boys	285	565	Champ. Round 2	0	F	3-0	Jonathan	James	Monte Vista  (Spring Valley)	Carson	Senger	Boulder City
+boys	285	566	Champ. Round 2	0	M	12-4	Roman	DeLaTorre	Granite Hills	Oscar	Moreno	Holtville
+boys	285	567	Champ. Round 2	0	F	3-0	Elijah	Gustavson	Spanish Springs	Nathen	Rivera	Walnut
+boys	106	568	Cons. Round 3	1	F	8-4	Crosby	Mathews	Cherokee Trail	Abolfazi	Gholami	Monte Vista  (Spring Valley)
+boys	106	569	Cons. Round 3	1	F	10-1	Adan	Cervantes	Orange Glen	Mushtaq	Zakeri	West Hills
+boys	106	570	Cons. Round 3	1	D	9-8	Enzo	Balmenti	Del Norte	Joel	Powell	San Clemente
+boys	106	571	Cons. Round 3	1	F	3-0	Hayden	Wegener	Casteel	Isreal	Garcia	San Marcos  (San Marcos)
+boys	106	572	Cons. Round 3	1	MF	0-0	Paxton	Gardner	Torrey Pines	Connor	Foster	Carlsbad
+boys	106	573	Cons. Round 3	1	M	11-2	Lucas	Eguez	Granite Hills	Layne	Sleight	Steele Canyon
+boys	106	574	Cons. Round 3	1	F	3-0	Phillip	Bonshire	South Hills Hs	Nathaniel	Bravo	Arroyo
+boys	106	575	Cons. Round 3	1	F	10-0	Payton	Ng	Scripps Ranch	Noah	Juarez	La Costa Canyon
+boys	113	576	Cons. Round 3	1	F	7-0	Giavonni	Watkins	Great Oak	Robby	Paulson	Mission Hills
+boys	113	577	Cons. Round 3	1	F	0-0	Fredrick	Hickey	Eastlake	Greg	Ward	Spanish Springs
+boys	113	578	Cons. Round 3	1	MF	0-0	Christian	Gonzalez	Rancho Bernardo	Alexander	Jackson	Vista Murrieta
+boys	113	579	Cons. Round 3	1	T	18-3	Luke	Moreno	Bonita Vista	Ilai	Friedman	Torrey Pines
+boys	113	580	Cons. Round 3	1	F	2-3	Logan	Padilla	Lakeside	Jaxon	Jacobo	Murrieta Valley
+boys	113	581	Cons. Round 3	1	F	8-0	Masao	Parsons	San Clemente	Adrien	Newman	Steele Canyon
+boys	113	582	Cons. Round 3	1	T	16-1	Domenic	Ruggiero	Del Norte	Dane	Christiansen	Point Loma
+boys	113	583	Cons. Round 3	1	T	16-0	Jose	Fuerte	Brawley	Diego	Vera	Holtville
+boys	120	584	Cons. Round 3	1	F	4-3	Mason	Gonzales	Brawley	Marley	Jacob Padua	Otay Ranch
+boys	120	585	Cons. Round 3	1	F	7-0	Boden	Bradshaw	Boulder City	Jayden	Malouf	Rim Of The World
+boys	120	586	Cons. Round 3	1	INJ	0-0	Cooper	Young	Casteel	Marco	Quirante	Walnut
+boys	120	587	Cons. Round 3	1	F	6-3	Jazer	Velasquez	San Marcos  (San Marcos)	Cruz	Ayala	Helix
+boys	120	588	Cons. Round 3	1	F	11-0	Sam	Larson	Christian	Adrienjose	Perez	Monte Vista  (Spring Valley)
+boys	120	589	Cons. Round 3	1	F	0-5	Juneor	Bernal	Lincoln	Phillip	Balmenti	Del Norte
+boys	120	590	Cons. Round 3	1	T	19-4	Ethan	Burbano	Walnut	Niccolo	Villegas	Bonita Vista
+boys	120	591	Cons. Round 3	1	F	6-6	Jahaziel	Perez	Rancho Buena Vista	Jordan	Lawson	Vista Murrieta
+boys	126	592	Cons. Round 3	1	F	3-0	Ian	Combs	Del Norte	Brandon	Tan	Del Norte
+boys	126	593	Cons. Round 3	1	F	3-0	Dino	Taxon	Mission Viejo	Landon	Jaski	SLAM! NEVADA
+boys	126	594	Cons. Round 3	1	M	14-2	Barron	Luna	Arroyo	Frankie	De Leon	Rancho Bernardo
+boys	126	595	Cons. Round 3	1	T	15-0	Tye	Johson	Casteel	Lorenzo	Dukes	Centennial
+boys	126	596	Cons. Round 3	1	F	10-0	Maddexcain	Vallejo	Otay Ranch	Aidan	Pasamonte	La Costa Canyon
+boys	126	597	Cons. Round 3	1	F	18-4	Anthony	Rodriguez	Lakeside	Talen	Rosario	Great Oak
+boys	126	598	Cons. Round 3	1	D	10-9	Isaac	Agustin	Olympian	Huxley	Engstrom	Mission Viejo
+boys	126	599	Cons. Round 3	1	F	7-2	Jack	Steele	Christian	Shane	Vysocky	Cherokee Trail
+boys	132	600	Cons. Round 3	1	D	9-3	Gavin	Rodriguez	Esperanza	Alistar	Santos	Patrick Henry
+boys	132	601	Cons. Round 3	1	F	13-1	Joshua	Huslig	Green Valley	Santiago	Toledo	Holtville
+boys	132	602	Cons. Round 3	1	MF	0-0	Kayne	Vasquez	Bonita Vista	Drake	Finch	Mission Viejo
+boys	132	603	Cons. Round 3	1	F	7-1	Zephyr	Becerra	San Clemente	Roan	Benson	Del Norte
+boys	132	604	Cons. Round 3	1	F	6-1	Eric	Bice	SLAM! NEVADA	Jacob	Jordan	Del Norte
+boys	132	605	Cons. Round 3	1	F	5-3	Victor	Romero	Steele Canyon	Dominic	Glorioso	Helix
+boys	132	606	Cons. Round 3	1	T	25-6	Dylan	Naylor	Scripps Ranch	Ryder	D Hardesty	Ramona
+boys	132	607	Cons. Round 3	1	F	1-9	Christian	Marquez	West Hills	Eshan	Murrell	Patrick Henry
+boys	138	608	Cons. Round 3	1	T	18-0	Christopher	Ryan	Point Loma	Logan	Tracy	Spanish Springs
+boys	138	609	Cons. Round 3	1	F	0-0	Quan	Nguyen	Arroyo	Gavin	Fisher	San Marcos  (San Marcos)
+boys	138	610	Cons. Round 3	1	T	15-0	Cash	Fields	Granite Hills	Breckin	Moyer	Del Norte
+boys	138	611	Cons. Round 3	1	F	4-0	Dionicio	DePaolo	Casteel	Eric	Han	Torrey Pines
+boys	138	612	Cons. Round 3	1	D	10-4	Benjamin	Esparza	Esperanza	Caleb	Thompson	San Clemente
+boys	138	613	Cons. Round 3	1	F	10-1	Mark	Azhocar	Steele Canyon	Huntley	Hollis	Centennial
+boys	138	614	Cons. Round 3	1	F	3-0	Daniel	Arrues	Point Loma	Charlie	Jamison	La Costa Canyon
+boys	138	615	Cons. Round 3	1	F	2-7	Dominique	Moore	Mission Vista	Artur	Ohansian	Mission Viejo
+boys	144	616	Cons. Round 3	1	F	6-0	Rowan	Hook	Vista Murrieta	Parker	Valterria	Rim Of The World
+boys	144	617	Cons. Round 3	1	T	19-2	Jaemin	Jang	Torrey Pines	Adam	Winter-Smith	Granite Hills
+boys	144	618	Cons. Round 3	1	F	5-0	Zachery	Tran	Torrey Pines	Roman	Martin-Aguilar	South Hills Hs
+boys	144	619	Cons. Round 3	1	F	7-1	Jason	Hastings	Boulder City	Benjamin	Yarczower	Green Valley
+boys	144	620	Cons. Round 3	1	T	16-0	Alfredo	Ricalde	Otay Ranch	Trevor	Berlanga	Rim Of The World
+boys	144	621	Cons. Round 3	1	M	15-3	Liam	Dodds	Point Loma	Carlos	Gonzalez	Arroyo
+boys	144	622	Cons. Round 3	1	F	3-0	Michael	Kasaboski	Rim Of The World	Mason	Van Dyk	Granite Hills
+boys	144	623	Cons. Round 3	1	F	7-0	Landon	Salling	Christian	Logan	Covert	San Marcos  (San Marcos)
+boys	150	624	Cons. Round 3	1	D	11-6	Lucca	Abrigo	Rancho Bernardo	Matthew	Chairez	Monte Vista  (Spring Valley)
+boys	150	625	Cons. Round 3	1	F	7-5	Jackson	Buettner	Boulder City	Lucas	Eriksen	Dana Hills
+boys	150	626	Cons. Round 3	1	F	9-0	Daniel	Espitia	South Hills Hs	Kevin	Ngwanyia	Olympian
+boys	150	627	Cons. Round 3	1	F	11-3	Seth	Carling	Patrick Henry	Atierre	Smith	Green Valley
+boys	150	628	Cons. Round 3	1	M	8-0	Branden	Auren	Brawley	Jaryn	Castro	Otay Ranch
+boys	150	629	Cons. Round 3	1	F	17-3	Cade	Tiburzio	Murrieta Valley	Eduardo	Casasola	Dana Hills
+boys	150	630	Cons. Round 3	1	F	3-0	Brody	Boscovich	Spanish Springs	Liam	Barcenas	Christian
+boys	150	631	Cons. Round 3	1	F	6-2	Austin	Parker	Centennial	Gabriel	Saldanha	Rancho Bernardo
+boys	157	632	Cons. Round 3	1	F	3-0	Lui	Uribe	Monte Vista  (Spring Valley)	Sebastian	Bustos	Christian
+boys	157	633	Cons. Round 3	1	F	4-3	John	Krage	Helix	Knoxx	Guerrero	Eastlake
+boys	157	634	Cons. Round 3	1	M	14-0	Ivan	Nevarez	Steele Canyon	Marvin	Gutierrez Dominguez	Rancho Buena Vista
+boys	157	635	Cons. Round 3	1	D	1-0	Drew	Kellum	Holtville	Julius	Meza	South Hills Hs
+boys	157	636	Cons. Round 3	1	F	4-0	Emiliano	Toro	Casteel	Bryson	Redmon	Green Valley
+boys	157	637	Cons. Round 3	1	T	19-2	Jeremiah	Nosce	SLAM! NEVADA	Louie	Garreffa	Cherokee Trail
+boys	157	638	Cons. Round 3	1	D	19-13	Porter	James	Vista Murrieta	Brandon	Scharer	Christian
+boys	157	639	Cons. Round 3	1	F	5-15	Edward	Riley	Green Valley	Jayden	Bastidas	Holtville
+boys	165	640	Cons. Round 3	1	F	7-0	Dario	Ruiz	South Hills Hs	Sergio	Robles	Bonita Vista
+boys	165	641	Cons. Round 3	1	F	9-3	Andres	Villatoro	Mission Viejo	Henry	Allen	Rancho Buena Vista
+boys	165	642	Cons. Round 3	1	T	15-0	Austin	Dick	Casteel	Carson	Sheil	Cherokee Trail
+boys	165	643	Cons. Round 3	1	F	10-1	Jeremiah	Chavez	Green Valley	Jameson	Pagano	Dana Hills
+boys	165	644	Cons. Round 3	1	F	9-1	Alejandro	Torrero	Scripps Ranch	Maximus	Sawyer	Mar Vista
+boys	165	645	Cons. Round 3	1	F	3-0	Ryan	Peck	Ramona	Cole	Koenen	Army & Navy Academy
+boys	165	646	Cons. Round 3	1	F	9-5	Dage	Ferko	Esperanza	David	Velasco	Walnut
+boys	165	647	Cons. Round 3	1	M	13-4	Sebastian	Arias	Brawley	Chris	Bunting	Lincoln
+boys	175	648	Cons. Round 3	1	F	6-1	Ben	Noesen	Cherokee Trail	Steven	Yepiz	Mission Hills
+boys	175	649	Cons. Round 3	1	D	8-4	Xavier	Jackson	Helix	Luis	Medina	Steele Canyon
+boys	175	650	Cons. Round 3	1	F	8-0	Ibrahim	Alrawe	Granite Hills	Jesse	Fonseca	Vista Murrieta
+boys	175	651	Cons. Round 3	1	MF	0-0	Steven	Kizer	Rim Of The World	Julian	Hernandez Vargas	Orange Glen
+boys	175	652	Cons. Round 3	1	F	3-0	Leonardo	Riebling Nour	Holtville	Isaiah	Brooks	Green Valley
+boys	175	653	Cons. Round 3	1	F	3-0	Dane	Loya	Rim Of The World	Daniel	Carrasco Reyes	Lincoln
+boys	175	654	Cons. Round 3	1	F	6-2	Lucas	Pilcher	Army & Navy Academy	Noah	Hudkins	Mar Vista
+boys	175	655	Cons. Round 3	1	T	19-1	Chance	McGinley-Kase	Point Loma	Nolan	Howard	Casteel
+boys	190	656	Cons. Round 1	1	T	18-2	Andre	Lipford	Bonita Vista	Austin	Wilson	Cherokee Trail
+boys	190	657	Cons. Round 1	1	M	17-8	Michael	Heredia	Arroyo	Nathan	Hernandez	Rim Of The World
+boys	190	658	Cons. Round 1	1	T	17-2	Evan	Rodriguez	St Augustine	Sajivan	Suranthiran	Rancho Bernardo
+boys	190	659	Cons. Round 1	1	F	3-0	Briggs	Gilliam	Vista Murrieta	Gavin	Streeter	Bonita Vista
+boys	190	660	Cons. Round 1	1	F	9-1	Cody	Cummins	Murrieta Valley	Kyle	Tellez	Lincoln
+boys	190	661	Cons. Round 1	1	F	3-0	Owen	Glick	Cherokee Trail	Luke	Neri	Great Oak
+boys	190	662	Cons. Round 1	1	T	16-0	Tristan	Rickert	Christian	Alejandro	Trujillo	Brawley
+boys	190	663	Cons. Round 1	1	F	10-0	Antonio	Jaramillo	Otay Ranch	Mateo	Agdeppa	Del Norte
+boys	215	664	Cons. Round 1	1	F	9-3	Naythan	Garcia	Lincoln	Edwin	McGee	Granite Hills
+boys	215	665	Cons. Round 1	1	F	7-0	Colton	Van Nooijen	Steele Canyon	Nathan	Maldonado	Eastlake
+boys	215	666	Cons. Round 1	1	F	7-0	Federico	Bush	Holtville	Alex	Benitez	Dana Hills
+boys	215	667	Cons. Round 1	1	F	7-1	Antione	Lewis	Granite Hills	Christopher	Angeles	Otay Ranch
+boys	215	668	Cons. Round 1	1	D	9-8	Amanii	Dottin	Mission Viejo	Jacob	Hale	Casteel
+boys	215	669	Cons. Round 1	1	F	7-0	William	Miles	Vista Murrieta	Brendon	Capshaw	Patrick Henry
+boys	285	670	Cons. Round 1	1	F	1-0	Kaden	Thomposon	Murrieta Valley	Zin	Aghouiles	Cherokee Trail
+boys	285	671	Cons. Round 1	1	F	7-0	Axel	Tellez Beltran	Holtville	Ryan	Berry	Christian
+boys	285	672	Cons. Round 1	1	D	4-0	Jackson	Culver	Centennial	Saith	Romero	Steele Canyon
+boys	285	673	Cons. Round 1	1	FF	0-0	Nicolas	Fernandez	Holtville	Citi	Bongo	Torrey Pines
+boys	285	674	Cons. Round 1	1	F	3-0	Roberto	Nunez	Orange Glen	Cyrus	Vasquez	Rim Of The World
+boys	106	675	Cons. Round 4	1	D	10-6	Ayden	Hyska	Cherokee Trail	Crosby	Mathews	Cherokee Trail
+boys	106	676	Cons. Round 4	1	T	17-0	Sean	Lin	Mission Viejo	Adan	Cervantes	Orange Glen
+boys	106	677	Cons. Round 4	1	T	16-1	Rianno	Oropallo	Rancho Bernardo	Enzo	Balmenti	Del Norte
+boys	106	678	Cons. Round 4	1	T	16-1	Donovan	O`neill	Great Oak	Hayden	Wegener	Casteel
+boys	106	679	Cons. Round 4	1	F	2-0	Paxton	Gardner	Torrey Pines	Jax	Jamison	La Costa Canyon
+boys	106	680	Cons. Round 4	1	DQ	0-0	Lucas	Eguez	Granite Hills	Hayden	De Leon	Otay Ranch
+boys	106	681	Cons. Round 4	1	F	9-0	Phillip	Bonshire	South Hills Hs	Joseph	Gean	Eastlake
+boys	106	682	Cons. Round 4	1	F	10-0	Dominick	Fuerte	Brawley	Payton	Ng	Scripps Ranch
+boys	113	683	Cons. Round 4	1	M	9-0	Brody	Jarrell	Granite Hills	Giavonni	Watkins	Great Oak
+boys	113	684	Cons. Round 4	1	F	12-3	Chris	Cardiel	Rancho Bernardo	Fredrick	Hickey	Eastlake
+boys	113	685	Cons. Round 4	1	F	15-1	Christian	Gonzalez	Rancho Bernardo	Joey	Gizzo	Scripps Ranch
+boys	113	686	Cons. Round 4	1	F	3-0	Luke	Moreno	Bonita Vista	Jj	Webster	Monte Vista  (Spring Valley)
+boys	113	687	Cons. Round 4	1	D	12-11	Logan	Padilla	Lakeside	Ayden	Pendergraft	Mar Vista
+boys	113	688	Cons. Round 4	1	F	7-0	Masao	Parsons	San Clemente	Logan	Musgrave	Rim Of The World
+boys	113	689	Cons. Round 4	1	F	3-0	Domenic	Ruggiero	Del Norte	Maxwell	Palaoro-Lujan	Casteel
+boys	113	690	Cons. Round 4	1	DQ	0-0	Jose	Fuerte	Brawley	Victor	Lugo	Brawley
+boys	120	691	Cons. Round 4	1	F	7-2	Vander	Tran	SLAM! NEVADA	Mason	Gonzales	Brawley
+boys	120	692	Cons. Round 4	1	F	2-0	Boden	Bradshaw	Boulder City	Chase	Bell	San Marcos  (San Marcos)
+boys	120	693	Cons. Round 4	1	F	6-1	Joshua	Gonzalez	Murrieta Valley	Cooper	Young	Casteel
+boys	120	694	Cons. Round 4	1	F	5-0	Tyler	Millward	Cherokee Trail	Jazer	Velasquez	San Marcos  (San Marcos)
+boys	120	695	Cons. Round 4	1	F	6-0	Sawyer	Evans	Spanish Springs	Sam	Larson	Christian
+boys	120	696	Cons. Round 4	1	T	16-1	Berdj	Serrano	SLAM! NEVADA	Juneor	Bernal	Lincoln
+boys	120	697	Cons. Round 4	1	M	12-4	Ethan	Burbano	Walnut	Oliver	Garcia	Bonita Vista
+boys	120	698	Cons. Round 4	1	M	12-2	Jahaziel	Perez	Rancho Buena Vista	Eli	Herrera	Olympian
+boys	126	699	Cons. Round 4	1	DQ	0-0	Uriah	Holiday	Esperanza	Ian	Combs	Del Norte
+boys	126	700	Cons. Round 4	1	D	1-0	Dino	Taxon	Mission Viejo	Elias	Pedroza	Granite Hills
+boys	126	701	Cons. Round 4	1	F	0-0	Maximus	Yepis	Bonita Vista	Barron	Luna	Arroyo
+boys	126	702	Cons. Round 4	1	D	11-10	Zephyr	Aubuchon	Carlsbad	Tye	Johson	Casteel
+boys	126	703	Cons. Round 4	1	T	19-2	Nickolas	Ortiz	Brawley	Maddexcain	Vallejo	Otay Ranch
+boys	126	704	Cons. Round 4	1	DQ	0-0	Anthony	Rodriguez	Lakeside	Hayden	Blue	San Clemente
+boys	126	706	Cons. Round 4	1	F	3-0	Kole	Crafton	Spanish Springs	Jack	Steele	Christian
+boys	132	707	Cons. Round 4	1	D	11-4	Adrian	Tapia	Bonita Vista	Gavin	Rodriguez	Esperanza
+boys	132	708	Cons. Round 4	1	D	13-11	Joshua	Huslig	Green Valley	Rilan	Marson	San Marcos  (San Marcos)
+boys	132	709	Cons. Round 4	1	F	9-0	Jonathan	Turner	St Augustine	Kayne	Vasquez	Bonita Vista
+boys	132	710	Cons. Round 4	1	F	3-3	Andre	Alvarez	Otay Ranch	Zephyr	Becerra	San Clemente
+boys	132	711	Cons. Round 4	1	F	6-0	Eric	Bice	SLAM! NEVADA	Israel	Morales	Walnut
+boys	132	712	Cons. Round 4	1	F	3-0	Nathan	Abalos	Olympian	Victor	Romero	Steele Canyon
+boys	132	713	Cons. Round 4	1	F	15-3	Nathan	Uhde	Great Oak	Dylan	Naylor	Scripps Ranch
+boys	132	714	Cons. Round 4	1	F	6-0	Nicholas	Cardiel	Rancho Bernardo	Christian	Marquez	West Hills
+boys	138	715	Cons. Round 4	1	D	6-1	Christopher	Ryan	Point Loma	Jayden	Ruiz	Granite Hills
+boys	138	716	Cons. Round 4	1	F	6-0	Nick	Busher	La Costa Canyon	Quan	Nguyen	Arroyo
+boys	138	717	Cons. Round 4	1	F	8-0	Cash	Fields	Granite Hills	Mason	De Joya	Vista Murrieta
+boys	138	718	Cons. Round 4	1	T	18-3	Dionicio	DePaolo	Casteel	Reid	Savarese	Rancho Bernardo
+boys	138	719	Cons. Round 4	1	M	10-1	Trevor	Nicholson	Great Oak	Benjamin	Esparza	Esperanza
+boys	138	720	Cons. Round 4	1	F	7-1	Brady	Jones	Rancho Bernardo	Mark	Azhocar	Steele Canyon
+boys	138	721	Cons. Round 4	1	F	8-0	Joaquin	Jacobo	Eastlake	Daniel	Arrues	Point Loma
+boys	138	722	Cons. Round 4	1	F	7-0	Ethan	Mosso	Murrieta Valley	Dominique	Moore	Mission Vista
+boys	144	723	Cons. Round 4	1	D	14-8	Luis	Bue	Olympian	Rowan	Hook	Vista Murrieta
+boys	144	724	Cons. Round 4	1	D	11-10	Jaemin	Jang	Torrey Pines	David	Villeda	Orange Glen
+boys	144	725	Cons. Round 4	1	M	9-0	Asher	LaCoursiere	St Augustine	Zachery	Tran	Torrey Pines
+boys	144	726	Cons. Round 4	1	M	13-2	Evan	Kruntchev	La Costa Canyon	Jason	Hastings	Boulder City
+boys	144	727	Cons. Round 4	1	MF	0-0	James	Zumwalt	St Augustine	Alfredo	Ricalde	Otay Ranch
+boys	144	728	Cons. Round 4	1	F	8-3	Liam	Dodds	Point Loma	Charles	Collins	Carlsbad
+boys	144	729	Cons. Round 4	1	F	11-0	Noah	Reese	San Clemente	Michael	Kasaboski	Rim Of The World
+boys	144	730	Cons. Round 4	1	F	3-0	Terry	Spivey	Rancho Bernardo	Landon	Salling	Christian
+boys	150	731	Cons. Round 4	1	M	15-6	Noah	Chalfant	Vista Murrieta	Lucca	Abrigo	Rancho Bernardo
+boys	150	732	Cons. Round 4	1	D	8-3	Nathan	Reyes	La Costa Canyon	Jackson	Buettner	Boulder City
+boys	150	733	Cons. Round 4	1	F	13-7	Owen	Hamilton	Casteel	Daniel	Espitia	South Hills Hs
+boys	150	734	Cons. Round 4	1	D	7-3	Raul	Pasillas	Holtville	Seth	Carling	Patrick Henry
+boys	150	735	Cons. Round 4	1	F	7-3	Branden	Auren	Brawley	Nicholas	Arambula	Patrick Henry
+boys	150	736	Cons. Round 4	1	F	10-0	Cade	Tiburzio	Murrieta Valley	Jose	Flores	Esperanza
+boys	150	737	Cons. Round 4	1	DQ	0-0	Brody	Boscovich	Spanish Springs	Edgar	Flores	Bonita Vista
+boys	150	738	Cons. Round 4	1	M	10-2	Moses	Marsh	Casteel	Austin	Parker	Centennial
+boys	157	739	Cons. Round 4	1	INJ	13-4	Derrick	Johnston	Ramona	Lui	Uribe	Monte Vista  (Spring Valley)
+boys	157	740	Cons. Round 4	1	M	16-7	Trey	Thomas	La Costa Canyon	John	Krage	Helix
+boys	157	741	Cons. Round 4	1	F	12-1	Ivan	Nevarez	Steele Canyon	Landon	Pandes	Walnut
+boys	157	742	Cons. Round 4	1	D	6-4	Drew	Kellum	Holtville	Jesus	Galindo	Brawley
+boys	157	743	Cons. Round 4	1	F	3-2	Kyson	Kroeger	Granite Hills	Emiliano	Toro	Casteel
+boys	157	744	Cons. Round 4	1	F	6-1	Matthew	Garibay	Esperanza	Jeremiah	Nosce	SLAM! NEVADA
+boys	157	745	Cons. Round 4	1	D	10-4	Santiago	Camacho	Otay Ranch	Porter	James	Vista Murrieta
+boys	157	746	Cons. Round 4	1	F	10-0	Fabian	Rivas	Spanish Springs	Edward	Riley	Green Valley
+boys	165	747	Cons. Round 4	1	F	5-0	Dario	Ruiz	South Hills Hs	Isaac	Hanson	Murrieta Valley
+boys	165	748	Cons. Round 4	1	DQ	0-0	Wolf	Rodriguez	Helix	Andres	Villatoro	Mission Viejo
+boys	165	749	Cons. Round 4	1	T	17-2	Tyson	Seeger	Granite Hills	Austin	Dick	Casteel
+boys	165	750	Cons. Round 4	1	F	2-3	Jeremiah	Chavez	Green Valley	Skyler	Guillermo	Casteel
+boys	165	751	Cons. Round 4	1	D	16-10	Wiliam	Soares	Patrick Henry	Alejandro	Torrero	Scripps Ranch
+boys	165	752	Cons. Round 4	1	D	4-1	Ryan	Peck	Ramona	Marlin	Hoffman	Mission Vista
+boys	165	753	Cons. Round 4	1	T	21-6	Damascus	Bradford	Centennial	Dage	Ferko	Esperanza
+boys	165	754	Cons. Round 4	1	D	6-0	Sebastian	Arias	Brawley	Sahib	Sharma	Spanish Springs
+boys	175	755	Cons. Round 4	1	F	3-0	Blaine	Claypool	Boulder City	Ben	Noesen	Cherokee Trail
+boys	175	756	Cons. Round 4	1	T	22-7	Crosby	Lane	Del Norte	Xavier	Jackson	Helix
+boys	175	757	Cons. Round 4	1	F	10-3	Douglas	Barrientos	Esperanza	Ibrahim	Alrawe	Granite Hills
+boys	175	758	Cons. Round 4	1	DQ	0-0	Steven	Kizer	Rim Of The World	Diego	Medina-Lavin	Torrey Pines
+boys	175	759	Cons. Round 4	1	F	7-0	Joaquin	Almendariz	Arroyo	Leonardo	Riebling Nour	Holtville
+boys	175	760	Cons. Round 4	1	F	0-7	Dane	Loya	Rim Of The World	Feodor	Rubstov	Torrey Pines
+boys	175	761	Cons. Round 4	1	F	13-5	Lucas	Pilcher	Army & Navy Academy	Ivan	Hinojosa	Holtville
+boys	175	762	Cons. Round 4	1	FF	0-0	Mark	Robolloso	Mission Vista	Chance	McGinley-Kase	Point Loma
+boys	190	763	Cons. Round 2	1	F	10-2	Andre	Lipford	Bonita Vista	John	Santos	Bonita Vista
+boys	190	764	Cons. Round 2	1	F	8-0	Alexander	Alvarez	Monte Vista  (Spring Valley)	Michael	Heredia	Arroyo
+boys	190	765	Cons. Round 2	1	F	1-13	Oliver	Light	Scripps Ranch	Evan	Rodriguez	St Augustine
+boys	190	766	Cons. Round 2	1	F	13-3	Olukolade	Gbadebo	Mission Vista	Briggs	Gilliam	Vista Murrieta
+boys	190	767	Cons. Round 2	1	M	15-6	Heath	Smith	Centennial	Cody	Cummins	Murrieta Valley
+boys	190	768	Cons. Round 2	1	F	6-0	Owen	Glick	Cherokee Trail	Ryan	Yamasaki Jr	Eastlake
+boys	190	769	Cons. Round 2	1	F	5-4	Daniel	Beling	Dana Hills	Tristan	Rickert	Christian
+boys	190	770	Cons. Round 2	1	F	16-2	Diego	Abellar	Orange Glen	Antonio	Jaramillo	Otay Ranch
+boys	215	771	Cons. Round 2	1	F	7-1	Joseph	Aranda	Cherokee Trail	Tony	Zhang	Great Oak
+boys	215	772	Cons. Round 2	1	DQ	0-0	Vince	Rodarte	South Hills Hs	Naythan	Garcia	Lincoln
+boys	215	773	Cons. Round 2	1	F	4-3	Colton	Van Nooijen	Steele Canyon	Dalton	Verkest	West Hills
+boys	215	774	Cons. Round 2	1	F	8-3	Dallas	Andrade	La Costa Canyon	Federico	Bush	Holtville
+boys	215	775	Cons. Round 2	1	F	4-0	Antione	Lewis	Granite Hills	Tyrus	Zavala	Lakeside
+boys	215	776	Cons. Round 2	1	F	3-0	Raphael	Ramos Jr.	Ramona	Amanii	Dottin	Mission Viejo
+boys	215	777	Cons. Round 2	1	F	3-0	Juan	Lopez	Murrieta Valley	William	Miles	Vista Murrieta
+boys	215	778	Cons. Round 2	1	M	13-5	Caleb	Dandeneau	Steele Canyon	Aaron	Rivas	Arroyo
+boys	285	779	Cons. Round 2	1	F	2-2	Nathen	Rivera	Walnut	Cameron	Bell	West Hills
+boys	285	780	Cons. Round 2	1	F	9-0	Oscar	Moreno	Holtville	Kaden	Thomposon	Murrieta Valley
+boys	285	781	Cons. Round 2	1	DQ	13-9	Carson	Senger	Boulder City	Axel	Tellez Beltran	Holtville
+boys	285	782	Cons. Round 2	1	F	3-0	Ace	Esparza	Esperanza	Jackson	Culver	Centennial
+boys	285	783	Cons. Round 2	1	DQ	0-0	Edwin	Cruz	Rancho Bernardo	Everette	Morales	Green Valley
+boys	285	784	Cons. Round 2	1	F	2-0	Nicolas	Fernandez	Holtville	Ezekiel	Ruiz	Brawley
+boys	285	785	Cons. Round 2	1	F	5-0	Zen	Wissler	Dana Hills	Roberto	Nunez	Orange Glen
+boys	285	786	Cons. Round 2	1	F	3-6	Rayan	Shrooki	Bonita Vista	Antonio	Villarreal De Leon	Eastlake
+boys	106	787	Quarterfinal	0	T	16-0	Riley	Ramirez	Walnut	Ryder	Bareng	Mar Vista
+boys	106	788	Quarterfinal	0	INJ	9-3	Jesus	Flores	Brawley	Abiel	Rangel	Eastlake
+boys	106	789	Quarterfinal	0	F	3-0	Maverick	Sanchez	Esperanza	Thomas	I Cambell	Ramona
+boys	106	790	Quarterfinal	0	F	5-0	Emery	Lewallen	Spanish Springs	Zane	De Leon	Rancho Bernardo
+boys	106	791	Cons. Round 5	1	F	3-0	Ayden	Hyska	Cherokee Trail	Sean	Lin	Mission Viejo
+boys	106	792	Cons. Round 5	1	D	7-1	Rianno	Oropallo	Rancho Bernardo	Donovan	O`neill	Great Oak
+boys	106	793	Cons. Round 5	1	M	8-0	Lucas	Eguez	Granite Hills	Paxton	Gardner	Torrey Pines
+boys	106	794	Cons. Round 5	1	F	9-0	Phillip	Bonshire	South Hills Hs	Dominick	Fuerte	Brawley
+boys	113	795	Quarterfinal	0	T	20-4	Elijah	Van Horn	Cherokee Trail	Aiden	Valencia	San Marcos  (San Marcos)
+boys	113	796	Quarterfinal	0	D	4-0	Andrew	Garcia	Esperanza	Isaiah	Flores	Walnut
+boys	113	797	Quarterfinal	0	D	9-6	Aiden	Garcia	Esperanza	Elijah	Ramirez	Mission Viejo
+boys	113	798	Quarterfinal	0	F	8-0	Aydann	Correa	Brawley	Anthony	Hernandez	Otay Ranch
+boys	113	799	Cons. Round 5	1	M	8-0	Brody	Jarrell	Granite Hills	Chris	Cardiel	Rancho Bernardo
+boys	113	800	Cons. Round 5	1	D	9-4	Luke	Moreno	Bonita Vista	Christian	Gonzalez	Rancho Bernardo
+boys	113	801	Cons. Round 5	1	F	11-1	Masao	Parsons	San Clemente	Logan	Padilla	Lakeside
+boys	113	802	Cons. Round 5	1	F	3-1	Jose	Fuerte	Brawley	Domenic	Ruggiero	Del Norte
+boys	120	803	Quarterfinal	0	T	17-1	Cash	McClurg	Granite Hills	Sid	Cohen	Rancho Bernardo
+boys	120	804	Quarterfinal	0	T	21-4	Kash	Moore	SLAM! NEVADA	Frank	Ramirez	Brawley
+boys	120	805	Quarterfinal	0	F	6-0	Eli	Sandoval	SLAM! NEVADA	Braiden	Foster	Centennial
+boys	120	806	Quarterfinal	0	F	10-0	Jaxon	Sanchez	Esperanza	John	Paredes	South Hills Hs
+boys	120	807	Cons. Round 5	1	F	5-0	Vander	Tran	SLAM! NEVADA	Boden	Bradshaw	Boulder City
+boys	120	808	Cons. Round 5	1	D	7-0	Tyler	Millward	Cherokee Trail	Joshua	Gonzalez	Murrieta Valley
+boys	120	809	Cons. Round 5	1	T	16-1	Berdj	Serrano	SLAM! NEVADA	Sawyer	Evans	Spanish Springs
+boys	120	810	Cons. Round 5	1	D	9-4	Ethan	Burbano	Walnut	Jahaziel	Perez	Rancho Buena Vista
+boys	126	811	Quarterfinal	0	D	2-0	Anthony	Strahm	Holtville	Brandon	Valenzuela	Walnut
+boys	126	812	Quarterfinal	0	F	3-1	Bronx	Hanlon	SLAM! NEVADA	Nakoa	Cortes	Rancho Bernardo
+boys	126	813	Quarterfinal	0	M	15-2	Jahryzen	Pagaragan	SLAM! NEVADA	Ethan	Escobar	Granite Hills
+boys	126	814	Quarterfinal	0	D	8-2	Kaiden	Lepe	Walnut	Isaac	Tessier	South Hills Hs
+boys	126	815	Cons. Round 5	1	M	15-6	Dino	Taxon	Mission Viejo	Uriah	Holiday	Esperanza
+boys	126	816	Cons. Round 5	1	T	19-3	Zephyr	Aubuchon	Carlsbad	Maximus	Yepis	Bonita Vista
+boys	126	817	Cons. Round 5	1	F	11-10	Anthony	Rodriguez	Lakeside	Nickolas	Ortiz	Brawley
+boys	126	818	Cons. Round 5	1	FF	0-0	Kole	Crafton	Spanish Springs	Forfeit		
+boys	132	819	Quarterfinal	0	T	17-1	Samuel	Sanchez	Esperanza	Waymond	Liggins	Rancho Bernardo
+boys	132	820	Quarterfinal	0	F	2-5	Santiago	Valdez-Pinon	San Clemente	Isaiah	Rabago-Ibana	Centennial
+boys	132	821	Quarterfinal	0	T	20-4	Uriah	Hawkins	Granite Hills	Mason	Kendall	Spanish Springs
+boys	132	822	Quarterfinal	0	D	7-0	Charlie	Rider	Cherokee Trail	Noah	Steele	St Augustine
+boys	132	823	Cons. Round 5	1	T	18-0	Adrian	Tapia	Bonita Vista	Joshua	Huslig	Green Valley
+boys	132	824	Cons. Round 5	1	F	8-7	Jonathan	Turner	St Augustine	Andre	Alvarez	Otay Ranch
+boys	132	825	Cons. Round 5	1	F	10-3	Eric	Bice	SLAM! NEVADA	Nathan	Abalos	Olympian
+boys	132	826	Cons. Round 5	1	D	14-10	Nicholas	Cardiel	Rancho Bernardo	Nathan	Uhde	Great Oak
+boys	138	827	Quarterfinal	0	T	19-4	Cooper	Mathews	Cherokee Trail	Cooper	Hughes	Casteel
+boys	138	828	Quarterfinal	0	D	13-10	Michael	Gomez	Esperanza	Danial	Erfani	Steele Canyon
+boys	138	829	Quarterfinal	0	T	17-0	Frank	Soliz	SLAM! NEVADA	Nicholas	Tuatoo	Olympian
+boys	138	830	Quarterfinal	0	DQ	0-0	Elijah	Paddock	Green Valley	Zander	Rogers	Walnut
+boys	138	831	Cons. Round 5	1	F	2-12	Nick	Busher	La Costa Canyon	Christopher	Ryan	Point Loma
+boys	138	832	Cons. Round 5	1	T	18-3	Dionicio	DePaolo	Casteel	Cash	Fields	Granite Hills
+boys	138	833	Cons. Round 5	1	F	4-0	Brady	Jones	Rancho Bernardo	Trevor	Nicholson	Great Oak
+boys	138	834	Cons. Round 5	1	F	13-1	Joaquin	Jacobo	Eastlake	Ethan	Mosso	Murrieta Valley
+boys	144	835	Quarterfinal	0	F	9-2	Jameson	Williams	SLAM! NEVADA	Jonah	Guerra	Walnut
+boys	144	836	Quarterfinal	0	D	12-9	Makiah	Villa	Spanish Springs	Kaden	Bedsole	Helix
+boys	144	837	Quarterfinal	0	D	5-3	Blake	Sexton	Cherokee Trail	Marcus	Busse	Del Norte
+boys	144	838	Quarterfinal	0	T	16-1	Mahlon	Pobstman	Casteel	Jethro	Holiday	Esperanza
+boys	144	839	Cons. Round 5	1	F	6-0	Luis	Bue	Olympian	Jaemin	Jang	Torrey Pines
+boys	144	840	Cons. Round 5	1	F	0-6	Evan	Kruntchev	La Costa Canyon	Asher	LaCoursiere	St Augustine
+boys	144	841	Cons. Round 5	1	M	13-0	Liam	Dodds	Point Loma	James	Zumwalt	St Augustine
+boys	144	842	Cons. Round 5	1	F	12-6	Noah	Reese	San Clemente	Terry	Spivey	Rancho Bernardo
+boys	150	843	Quarterfinal	0	F	11-0	Roman	Zelenka	Carlsbad	Marcus	Mansour	Granite Hills
+boys	150	844	Quarterfinal	0	D	12-7	Eric	Castellanos	Walnut	Weston	Manuel	Cherokee Trail
+boys	150	845	Quarterfinal	0	D	5-0	Otis	Ruth	Boulder City	Bryson	Floyd	San Clemente
+boys	150	846	Quarterfinal	0	T	16-0	Marcus	Kuo	Arroyo	Noah	Hewett	San Marcos  (San Marcos)
+boys	150	847	Cons. Round 5	1	M	10-2	Nathan	Reyes	La Costa Canyon	Noah	Chalfant	Vista Murrieta
+boys	150	848	Cons. Round 5	1	F	17-9	Owen	Hamilton	Casteel	Raul	Pasillas	Holtville
+boys	150	849	Cons. Round 5	1	F	9-6	Branden	Auren	Brawley	Cade	Tiburzio	Murrieta Valley
+boys	150	850	Cons. Round 5	1	F	3-1	Brody	Boscovich	Spanish Springs	Moses	Marsh	Casteel
+boys	157	851	Quarterfinal	0	M	11-3	Landon	Nelms	Carlsbad	Daniel	Malloy	Great Oak
+boys	157	852	Quarterfinal	0	D	6-5	Liam	Dayton	Cherokee Trail	Ian	Thompson	San Clemente
+boys	157	853	Quarterfinal	0	D	7-6	Ivan	Bon	Arroyo	Elijah	Voce	Rim Of The World
+boys	157	854	Quarterfinal	0	F	19-9	Mitchell	Monte	Casteel	Ayden	Ventura	Patrick Henry
+boys	157	855	Cons. Round 5	1	MF	0-0	Derrick	Johnston	Ramona	Trey	Thomas	La Costa Canyon
+boys	157	856	Cons. Round 5	1	F	3-0	Ivan	Nevarez	Steele Canyon	Drew	Kellum	Holtville
+boys	157	857	Cons. Round 5	1	F	4-0	Kyson	Kroeger	Granite Hills	Matthew	Garibay	Esperanza
+boys	157	858	Cons. Round 5	1	M	10-0	Fabian	Rivas	Spanish Springs	Santiago	Camacho	Otay Ranch
+boys	165	859	Quarterfinal	0	F	7-3	Skylar	Groke	La Costa Canyon	Illia	Bekh	Mission Viejo
+boys	165	860	Quarterfinal	0	D	6-5	Siraj	Rutledge	SLAM! NEVADA	Coen	Burrows	Boulder City
+boys	165	861	Quarterfinal	0	F	5-0	Frankie	Carrasco	SLAM! NEVADA	Dorian	Luna	Mission Hills
+boys	165	862	Quarterfinal	0	D	14-11	David	Daniels	Granite Hills	Joseph	Iredell	Carlsbad
+boys	165	863	Cons. Round 5	1	F	3-0	Dario	Ruiz	South Hills Hs	Wolf	Rodriguez	Helix
+boys	165	864	Cons. Round 5	1	T	15-0	Tyson	Seeger	Granite Hills	Jeremiah	Chavez	Green Valley
+boys	165	865	Cons. Round 5	1	F	3-3	Ryan	Peck	Ramona	Wiliam	Soares	Patrick Henry
+boys	165	866	Cons. Round 5	1	D	5-4	Damascus	Bradford	Centennial	Sebastian	Arias	Brawley
+boys	175	867	Quarterfinal	0	M	14-2	Jesus	Guzman	Lakeside	Isaiah	Boelk	Helix
+boys	175	868	Quarterfinal	0	T	15-0	Santiago	Cabrera	SLAM! NEVADA	Liam	Gonzalez	Ramona
+boys	175	869	Quarterfinal	0	M	15-6	Rex	Topete	South Hills Hs	Ty	Thompson	Walnut
+boys	175	870	Quarterfinal	0	F	10-0	James	Holiday	Esperanza	Carlos	Zaragoza	Brawley
+boys	175	871	Cons. Round 5	1	D	12-10	Blaine	Claypool	Boulder City	Crosby	Lane	Del Norte
+boys	175	872	Cons. Round 5	1	M	10-0	Douglas	Barrientos	Esperanza	Steven	Kizer	Rim Of The World
+boys	175	873	Cons. Round 5	1	D	7-3	Joaquin	Almendariz	Arroyo	Dane	Loya	Rim Of The World
+boys	175	874	Cons. Round 5	1	D	8-6	Lucas	Pilcher	Army & Navy Academy	Mark	Robolloso	Mission Vista
+boys	190	875	Quarterfinal	0	F	9-1	Jude	Holiday	Esperanza	Eli	Roy	Patrick Henry
+boys	190	876	Quarterfinal	0	F	3-0	Andrew	Corea	Spanish Springs	Kyle	Paulino	West Hills
+boys	190	877	Quarterfinal	0	F	10-0	Dane	Blair	La Costa Canyon	Jesse	E. Sims	Ramona
+boys	190	878	Quarterfinal	0	F	12-6	Jovanni	Mansour	Granite Hills	Michael	Jorgensen	Olympian
+boys	190	879	Cons. Round 3	1	T	17-2	Andre	Lipford	Bonita Vista	Alexander	Alvarez	Monte Vista  (Spring Valley)
+boys	190	880	Cons. Round 3	1	D	7-6	Oliver	Light	Scripps Ranch	Olukolade	Gbadebo	Mission Vista
+boys	190	881	Cons. Round 3	1	T	16-1	Heath	Smith	Centennial	Owen	Glick	Cherokee Trail
+boys	190	882	Cons. Round 3	1	F	7-1	Daniel	Beling	Dana Hills	Diego	Abellar	Orange Glen
+boys	215	883	Quarterfinal	0	F	3-0	Jj	Martinez	Helix	Aiden	Garcia	Mission Viejo
+boys	215	884	Quarterfinal	0	F	3-0	Jack	Hellman	Torrey Pines	Rodolfo	Pena	Brawley
+boys	215	885	Quarterfinal	0	M	16-5	Kolten	Silbernagel	Centennial	Austin	Hanson	Dana Hills
+boys	215	886	Quarterfinal	0	F	3-0	Jayden	Chavez Brown	SLAM! NEVADA	Diego	Macias	Bonita Vista
+boys	215	887	Cons. Round 3	1	D	12-8	Joseph	Aranda	Cherokee Trail	Vince	Rodarte	South Hills Hs
+boys	215	888	Cons. Round 3	1	F	6-3	Dallas	Andrade	La Costa Canyon	Colton	Van Nooijen	Steele Canyon
+boys	215	889	Cons. Round 3	1	F	9-0	Raphael	Ramos Jr.	Ramona	Antione	Lewis	Granite Hills
+boys	215	890	Cons. Round 3	1	D	12-7	Juan	Lopez	Murrieta Valley	Caleb	Dandeneau	Steele Canyon
+boys	285	891	Quarterfinal	0	F	6-1	Liam	Cavaness	Ramona	Benjamin	Miranda	Helix
+boys	285	892	Quarterfinal	0	MF	0-0	Noah	Lopez	South Hills Hs	Isaiah	Sary	Otay Ranch
+boys	285	893	Quarterfinal	0	F	9-1	Armando	Alvarado	Lakeside	Jonathan	James	Monte Vista  (Spring Valley)
+boys	285	894	Quarterfinal	0	F	4-0	Elijah	Gustavson	Spanish Springs	Roman	DeLaTorre	Granite Hills
+boys	285	895	Cons. Round 3	1	F	3-0	Oscar	Moreno	Holtville	Nathen	Rivera	Walnut
+boys	285	896	Cons. Round 3	1	F	3-0	Carson	Senger	Boulder City	Ace	Esparza	Esperanza
+boys	285	897	Cons. Round 3	1	F	3-0	Nicolas	Fernandez	Holtville	Edwin	Cruz	Rancho Bernardo
+boys	285	898	Cons. Round 3	1	F	9-11	Zen	Wissler	Dana Hills	Rayan	Shrooki	Bonita Vista
+boys	106	899	Cons. Round 6	1	F	11-0	Ayden	Hyska	Cherokee Trail	Thomas	I Cambell	Ramona
+boys	106	900	Cons. Round 6	1	F	6-6	Zane	De Leon	Rancho Bernardo	Rianno	Oropallo	Rancho Bernardo
+boys	106	901	Cons. Round 6	1	T	20-3	Ryder	Bareng	Mar Vista	Lucas	Eguez	Granite Hills
+boys	106	902	Cons. Round 6	1	M	15-6	Abiel	Rangel	Eastlake	Phillip	Bonshire	South Hills Hs
+boys	113	903	Cons. Round 6	1	M	17-8	Elijah	Ramirez	Mission Viejo	Brody	Jarrell	Granite Hills
+boys	113	904	Cons. Round 6	1	F	12-3	Anthony	Hernandez	Otay Ranch	Luke	Moreno	Bonita Vista
+boys	113	905	Cons. Round 6	1	T	16-1	Masao	Parsons	San Clemente	Aiden	Valencia	San Marcos  (San Marcos)
+boys	113	906	Cons. Round 6	1	F	10-0	Isaiah	Flores	Walnut	Jose	Fuerte	Brawley
+boys	120	907	Cons. Round 6	1	D	6-3	Vander	Tran	SLAM! NEVADA	Braiden	Foster	Centennial
+boys	120	908	Cons. Round 6	1	F	10-3	Tyler	Millward	Cherokee Trail	John	Paredes	South Hills Hs
+boys	120	909	Cons. Round 6	1	D	5-1	Berdj	Serrano	SLAM! NEVADA	Sid	Cohen	Rancho Bernardo
+boys	120	910	Cons. Round 6	1	D	8-3	Ethan	Burbano	Walnut	Frank	Ramirez	Brawley
+boys	126	911	Cons. Round 6	1	F	10-0	Ethan	Escobar	Granite Hills	Dino	Taxon	Mission Viejo
+boys	126	912	Cons. Round 6	1	D	10-7	Isaac	Tessier	South Hills Hs	Zephyr	Aubuchon	Carlsbad
+boys	126	913	Cons. Round 6	1	F	2-0	Brandon	Valenzuela	Walnut	Anthony	Rodriguez	Lakeside
+boys	126	914	Cons. Round 6	1	T	19-1	Nakoa	Cortes	Rancho Bernardo	Kole	Crafton	Spanish Springs
+boys	132	915	Cons. Round 6	1	F	7-0	Mason	Kendall	Spanish Springs	Adrian	Tapia	Bonita Vista
+boys	132	916	Cons. Round 6	1	M	8-0	Noah	Steele	St Augustine	Jonathan	Turner	St Augustine
+boys	132	917	Cons. Round 6	1	F	4-0	Eric	Bice	SLAM! NEVADA	Waymond	Liggins	Rancho Bernardo
+boys	132	918	Cons. Round 6	1	F	3-1	Nicholas	Cardiel	Rancho Bernardo	Isaiah	Rabago-Ibana	Centennial
+boys	138	919	Cons. Round 6	1	F	3-0	Nicholas	Tuatoo	Olympian	Nick	Busher	La Costa Canyon
+boys	138	920	Cons. Round 6	1	DQ	0-0	Dionicio	DePaolo	Casteel	Zander	Rogers	Walnut
+boys	138	921	Cons. Round 6	1	F	4-2	Cooper	Hughes	Casteel	Brady	Jones	Rancho Bernardo
+boys	138	922	Cons. Round 6	1	D	11-8	Joaquin	Jacobo	Eastlake	Danial	Erfani	Steele Canyon
+boys	144	923	Cons. Round 6	1	F	6-3	Luis	Bue	Olympian	Marcus	Busse	Del Norte
+boys	144	924	Cons. Round 6	1	D	3-0	Jethro	Holiday	Esperanza	Evan	Kruntchev	La Costa Canyon
+boys	144	925	Cons. Round 6	1	T	17-1	Jonah	Guerra	Walnut	Liam	Dodds	Point Loma
+boys	144	926	Cons. Round 6	1	D	3-1	Kaden	Bedsole	Helix	Noah	Reese	San Clemente
+boys	150	927	Cons. Round 6	1	F	3-0	Bryson	Floyd	San Clemente	Nathan	Reyes	La Costa Canyon
+boys	150	928	Cons. Round 6	1	D	4-1	Noah	Hewett	San Marcos  (San Marcos)	Owen	Hamilton	Casteel
+boys	150	929	Cons. Round 6	1	F	6-1	Marcus	Mansour	Granite Hills	Branden	Auren	Brawley
+boys	150	930	Cons. Round 6	1	M	13-2	Weston	Manuel	Cherokee Trail	Brody	Boscovich	Spanish Springs
+boys	157	931	Cons. Round 6	1	D	7-0	Derrick	Johnston	Ramona	Elijah	Voce	Rim Of The World
+boys	157	932	Cons. Round 6	1	F	10-0	Ayden	Ventura	Patrick Henry	Ivan	Nevarez	Steele Canyon
+boys	157	933	Cons. Round 6	1	D	6-1	Daniel	Malloy	Great Oak	Kyson	Kroeger	Granite Hills
+boys	157	934	Cons. Round 6	1	M	13-1	Ian	Thompson	San Clemente	Fabian	Rivas	Spanish Springs
+boys	165	935	Cons. Round 6	1	T	15-0	Dario	Ruiz	South Hills Hs	Dorian	Luna	Mission Hills
+boys	165	936	Cons. Round 6	1	F	9-0	Tyson	Seeger	Granite Hills	Joseph	Iredell	Carlsbad
+boys	165	937	Cons. Round 6	1	F	2-13	Illia	Bekh	Mission Viejo	Ryan	Peck	Ramona
+boys	165	938	Cons. Round 6	1	F	7-3	Coen	Burrows	Boulder City	Damascus	Bradford	Centennial
+boys	175	939	Cons. Round 6	1	F	3-0	Ty	Thompson	Walnut	Blaine	Claypool	Boulder City
+boys	175	940	Cons. Round 6	1	F	2-3	Carlos	Zaragoza	Brawley	Douglas	Barrientos	Esperanza
+boys	175	941	Cons. Round 6	1	F	7-0	Isaiah	Boelk	Helix	Joaquin	Almendariz	Arroyo
+boys	175	942	Cons. Round 6	1	F	3-0	Liam	Gonzalez	Ramona	Lucas	Pilcher	Army & Navy Academy
+boys	190	943	Cons. Round 4	1	D	10-3	Kyle	Paulino	West Hills	Andre	Lipford	Bonita Vista
+boys	190	944	Cons. Round 4	1	F	10-9	Oliver	Light	Scripps Ranch	Eli	Roy	Patrick Henry
+boys	190	945	Cons. Round 4	1	F	13-1	Heath	Smith	Centennial	Michael	Jorgensen	Olympian
+boys	190	946	Cons. Round 4	1	D	2-1	Jesse	E. Sims	Ramona	Daniel	Beling	Dana Hills
+boys	215	947	Cons. Round 4	1	F	9-1	Rodolfo	Pena	Brawley	Joseph	Aranda	Cherokee Trail
+boys	215	948	Cons. Round 4	1	F	5-3	Dallas	Andrade	La Costa Canyon	Aiden	Garcia	Mission Viejo
+boys	215	949	Cons. Round 4	1	F	0-0	Raphael	Ramos Jr.	Ramona	Diego	Macias	Bonita Vista
+boys	215	950	Cons. Round 4	1	D	2-1	Juan	Lopez	Murrieta Valley	Austin	Hanson	Dana Hills
+boys	285	951	Cons. Round 4	1	MF	0-0	Oscar	Moreno	Holtville	Isaiah	Sary	Otay Ranch
+boys	285	952	Cons. Round 4	1	F	9-2	Carson	Senger	Boulder City	Benjamin	Miranda	Helix
+boys	285	953	Cons. Round 4	1	MF	0-0	Nicolas	Fernandez	Holtville	Roman	DeLaTorre	Granite Hills
+boys	285	954	Cons. Round 4	1	M	18-7	Zen	Wissler	Dana Hills	Jonathan	James	Monte Vista  (Spring Valley)
+boys	106	955	Semifinal	0	F	10-1	Riley	Ramirez	Walnut	Jesus	Flores	Brawley
+boys	106	956	Semifinal	0	F	7-0	Maverick	Sanchez	Esperanza	Emery	Lewallen	Spanish Springs
+boys	106	957	Cons. Round 7	1	F	4-0	Zane	De Leon	Rancho Bernardo	Ayden	Hyska	Cherokee Trail
+boys	106	958	Cons. Round 7	1	T	19-4	Ryder	Bareng	Mar Vista	Abiel	Rangel	Eastlake
+boys	113	959	Semifinal	0	D	5-4	Andrew	Garcia	Esperanza	Elijah	Van Horn	Cherokee Trail
+boys	113	960	Semifinal	0	D	5-0	Aiden	Garcia	Esperanza	Aydann	Correa	Brawley
+boys	113	961	Cons. Round 7	1	D	10-3	Elijah	Ramirez	Mission Viejo	Anthony	Hernandez	Otay Ranch
+boys	113	962	Cons. Round 7	1	M	11-3	Isaiah	Flores	Walnut	Masao	Parsons	San Clemente
+boys	120	963	Semifinal	0	INJ	1-15	Kash	Moore	SLAM! NEVADA	Cash	McClurg	Granite Hills
+boys	120	964	Semifinal	0	D	4-1	Jaxon	Sanchez	Esperanza	Eli	Sandoval	SLAM! NEVADA
+boys	120	965	Cons. Round 7	1	F	0-0	Tyler	Millward	Cherokee Trail	Vander	Tran	SLAM! NEVADA
+boys	120	966	Cons. Round 7	1	D	4-2	Ethan	Burbano	Walnut	Berdj	Serrano	SLAM! NEVADA
+boys	126	967	Semifinal	0	D	4-0	Bronx	Hanlon	SLAM! NEVADA	Anthony	Strahm	Holtville
+boys	126	968	Semifinal	0	D	13-10	Jahryzen	Pagaragan	SLAM! NEVADA	Kaiden	Lepe	Walnut
+boys	126	969	Cons. Round 7	1	D	6-1	Ethan	Escobar	Granite Hills	Isaac	Tessier	South Hills Hs
+boys	126	970	Cons. Round 7	1	D	9-2	Nakoa	Cortes	Rancho Bernardo	Brandon	Valenzuela	Walnut
+boys	132	971	Semifinal	0	F	16-1	Samuel	Sanchez	Esperanza	Santiago	Valdez-Pinon	San Clemente
+boys	132	972	Semifinal	0	M	11-1	Uriah	Hawkins	Granite Hills	Charlie	Rider	Cherokee Trail
+boys	132	973	Cons. Round 7	1	D	6-0	Noah	Steele	St Augustine	Mason	Kendall	Spanish Springs
+boys	132	974	Cons. Round 7	1	T	19-2	Eric	Bice	SLAM! NEVADA	Nicholas	Cardiel	Rancho Bernardo
+boys	138	975	Semifinal	0	T	19-4	Cooper	Mathews	Cherokee Trail	Michael	Gomez	Esperanza
+boys	138	976	Semifinal	0	D	10-4	Frank	Soliz	SLAM! NEVADA	Elijah	Paddock	Green Valley
+boys	138	977	Cons. Round 7	1	T	21-5	Dionicio	DePaolo	Casteel	Nicholas	Tuatoo	Olympian
+boys	138	978	Cons. Round 7	1	F	2-3	Cooper	Hughes	Casteel	Joaquin	Jacobo	Eastlake
+boys	144	979	Semifinal	0	T	17-2	Jameson	Williams	SLAM! NEVADA	Makiah	Villa	Spanish Springs
+boys	144	980	Semifinal	0	T	15-0	Mahlon	Pobstman	Casteel	Blake	Sexton	Cherokee Trail
+boys	144	981	Cons. Round 7	1	D	7-4	Luis	Bue	Olympian	Jethro	Holiday	Esperanza
+boys	144	982	Cons. Round 7	1	D	7-4	Jonah	Guerra	Walnut	Kaden	Bedsole	Helix
+boys	150	983	Semifinal	0	INJ	3-0	Roman	Zelenka	Carlsbad	Eric	Castellanos	Walnut
+boys	150	984	Semifinal	0	M	12-3	Marcus	Kuo	Arroyo	Otis	Ruth	Boulder City
+boys	150	985	Cons. Round 7	1	F	0-3	Bryson	Floyd	San Clemente	Noah	Hewett	San Marcos  (San Marcos)
+boys	150	986	Cons. Round 7	1	F	6-0	Weston	Manuel	Cherokee Trail	Marcus	Mansour	Granite Hills
+boys	157	987	Semifinal	0	T	17-1	Landon	Nelms	Carlsbad	Liam	Dayton	Cherokee Trail
+boys	157	988	Semifinal	0	F	17-3	Mitchell	Monte	Casteel	Ivan	Bon	Arroyo
+boys	157	989	Cons. Round 7	1	F	3-0	Derrick	Johnston	Ramona	Ayden	Ventura	Patrick Henry
+boys	157	990	Cons. Round 7	1	F	10-4	Ian	Thompson	San Clemente	Daniel	Malloy	Great Oak
+boys	165	991	Semifinal	0	T	15-0	Skylar	Groke	La Costa Canyon	Siraj	Rutledge	SLAM! NEVADA
+boys	165	992	Semifinal	0	MF	0-0	David	Daniels	Granite Hills	Frankie	Carrasco	SLAM! NEVADA
+boys	165	993	Cons. Round 7	1	F	4-4	Dario	Ruiz	South Hills Hs	Tyson	Seeger	Granite Hills
+boys	165	994	Cons. Round 7	1	F	6-4	Coen	Burrows	Boulder City	Illia	Bekh	Mission Viejo
+boys	175	995	Semifinal	0	F	13-1	Jesus	Guzman	Lakeside	Santiago	Cabrera	SLAM! NEVADA
+boys	175	996	Semifinal	0	MF	0-0	Rex	Topete	South Hills Hs	James	Holiday	Esperanza
+boys	175	997	Cons. Round 7	1	F	3-0	Ty	Thompson	Walnut	Carlos	Zaragoza	Brawley
+boys	175	998	Cons. Round 7	1	D	11-9	Liam	Gonzalez	Ramona	Isaiah	Boelk	Helix
+boys	190	999	Semifinal	0	M	17-4	Jude	Holiday	Esperanza	Andrew	Corea	Spanish Springs
+boys	190	1000	Semifinal	0	D	8-7	Jovanni	Mansour	Granite Hills	Dane	Blair	La Costa Canyon
+boys	190	1001	Cons. Round 5	1	T	16-1	Kyle	Paulino	West Hills	Oliver	Light	Scripps Ranch
+boys	190	1002	Cons. Round 5	1	D	5-3	Heath	Smith	Centennial	Jesse	E. Sims	Ramona
+boys	215	1003	Semifinal	0	M	19-8	Jack	Hellman	Torrey Pines	Jj	Martinez	Helix
+boys	215	1004	Semifinal	0	D	10-3	Jayden	Chavez Brown	SLAM! NEVADA	Kolten	Silbernagel	Centennial
+boys	215	1005	Cons. Round 5	1	F	3-1	Rodolfo	Pena	Brawley	Dallas	Andrade	La Costa Canyon
+boys	215	1006	Cons. Round 5	1	D	11-6	Raphael	Ramos Jr.	Ramona	Juan	Lopez	Murrieta Valley
+boys	285	1007	Semifinal	0	F	6-1	Liam	Cavaness	Ramona	Noah	Lopez	South Hills Hs
+boys	285	1008	Semifinal	0	F	8-5	Elijah	Gustavson	Spanish Springs	Armando	Alvarado	Lakeside
+boys	285	1009	Cons. Round 5	1	F	9-4	Oscar	Moreno	Holtville	Carson	Senger	Boulder City
+boys	285	1010	Cons. Round 5	1	F	12-6	Zen	Wissler	Dana Hills	Nicolas	Fernandez	Holtville
+boys	106	1011	Cons. Semi	1	F	2-3	Jesus	Flores	Brawley	Zane	De Leon	Rancho Bernardo
+boys	106	1012	Cons. Semi	1	F	7-8	Ryder	Bareng	Mar Vista	Emery	Lewallen	Spanish Springs
+boys	113	1013	Cons. Semi	1	MF	10-1	Elijah	Van Horn	Cherokee Trail	Elijah	Ramirez	Mission Viejo
+boys	113	1014	Cons. Semi	1	D	8-4	Aydann	Correa	Brawley	Isaiah	Flores	Walnut
+boys	120	1015	Cons. Semi	1	MF	0-0	Tyler	Millward	Cherokee Trail	Cash	McClurg	Granite Hills
+boys	120	1016	Cons. Semi	1	F	7-0	Eli	Sandoval	SLAM! NEVADA	Ethan	Burbano	Walnut
+boys	126	1017	Cons. Semi	1	F	4-0	Anthony	Strahm	Holtville	Ethan	Escobar	Granite Hills
+boys	126	1018	Cons. Semi	1	MF	14-7	Nakoa	Cortes	Rancho Bernardo	Kaiden	Lepe	Walnut
+boys	132	1019	Cons. Semi	1	D	8-2	Noah	Steele	St Augustine	Santiago	Valdez-Pinon	San Clemente
+boys	132	1020	Cons. Semi	1	D	7-3	Eric	Bice	SLAM! NEVADA	Charlie	Rider	Cherokee Trail
+boys	138	1021	Cons. Semi	1	T	19-4	Dionicio	DePaolo	Casteel	Michael	Gomez	Esperanza
+boys	138	1022	Cons. Semi	1	F	8-7	Elijah	Paddock	Green Valley	Cooper	Hughes	Casteel
+boys	144	1023	Cons. Semi	1	D	8-1	Luis	Bue	Olympian	Makiah	Villa	Spanish Springs
+boys	144	1024	Cons. Semi	1	T	17-1	Jonah	Guerra	Walnut	Blake	Sexton	Cherokee Trail
+boys	150	1025	Cons. Semi	1	MF	0-0	Bryson	Floyd	San Clemente	Eric	Castellanos	Walnut
+boys	150	1026	Cons. Semi	1	D	9-3	Otis	Ruth	Boulder City	Weston	Manuel	Cherokee Trail
+boys	157	1027	Cons. Semi	1	F	5-0	Derrick	Johnston	Ramona	Liam	Dayton	Cherokee Trail
+boys	157	1028	Cons. Semi	1	F	5-0	Ian	Thompson	San Clemente	Ivan	Bon	Arroyo
+boys	165	1029	Cons. Semi	1	D	6-5	Siraj	Rutledge	SLAM! NEVADA	Dario	Ruiz	South Hills Hs
+boys	165	1030	Cons. Semi	1	MF	0-0	Coen	Burrows	Boulder City	Frankie	Carrasco	SLAM! NEVADA
+boys	175	1031	Cons. Semi	1	D	11-10	Santiago	Cabrera	SLAM! NEVADA	Ty	Thompson	Walnut
+boys	175	1032	Cons. Semi	1	MF	0-0	Liam	Gonzalez	Ramona	James	Holiday	Esperanza
+boys	190	1033	Cons. Semi	1	F	7-0	Dane	Blair	La Costa Canyon	Kyle	Paulino	West Hills
+boys	190	1034	Cons. Semi	1	T	15-0	Andrew	Corea	Spanish Springs	Heath	Smith	Centennial
+boys	215	1035	Cons. Semi	1	D	7-4	Kolten	Silbernagel	Centennial	Rodolfo	Pena	Brawley
+boys	215	1036	Cons. Semi	1	F	7-0	Jj	Martinez	Helix	Raphael	Ramos Jr.	Ramona
+boys	285	1037	Cons. Semi	1	D	6-4	Oscar	Moreno	Holtville	Armando	Alvarado	Lakeside
+boys	285	1038	Cons. Semi	1	F	3-0	Noah	Lopez	South Hills Hs	Zen	Wissler	Dana Hills
+boys	106	1039	3rd Place Match	1	D	10-5	Ryder	Bareng	Mar Vista	Jesus	Flores	Brawley
+boys	106	1040	5th Place Match	1	F	10-0	Emery	Lewallen	Spanish Springs	Zane	De Leon	Rancho Bernardo
+boys	106	1041	7th Place Match	1	F	7-5	Ayden	Hyska	Cherokee Trail	Abiel	Rangel	Eastlake
+boys	113	1042	3rd Place Match	1	D	7-5	Elijah	Van Horn	Cherokee Trail	Aydann	Correa	Brawley
+boys	113	1043	5th Place Match	1	MF	0-0	Isaiah	Flores	Walnut	Elijah	Ramirez	Mission Viejo
+boys	113	1044	7th Place Match	1	F	3-6	Anthony	Hernandez	Otay Ranch	Masao	Parsons	San Clemente
+boys	120	1045	3rd Place Match	1	M	13-3	Eli	Sandoval	SLAM! NEVADA	Tyler	Millward	Cherokee Trail
+boys	120	1046	5th Place Match	1	MF	0-0	Ethan	Burbano	Walnut	Cash	McClurg	Granite Hills
+boys	120	1047	7th Place Match	1	F	0-0	Berdj	Serrano	SLAM! NEVADA	Vander	Tran	SLAM! NEVADA
+boys	126	1048	3rd Place Match	1	F	4-1	Anthony	Strahm	Holtville	Nakoa	Cortes	Rancho Bernardo
+boys	126	1049	5th Place Match	1	M	19-7	Kaiden	Lepe	Walnut	Ethan	Escobar	Granite Hills
+boys	126	1050	7th Place Match	1	D	7-5	Isaac	Tessier	South Hills Hs	Brandon	Valenzuela	Walnut
+boys	132	1051	3rd Place Match	1	D	7-1	Eric	Bice	SLAM! NEVADA	Noah	Steele	St Augustine
+boys	132	1052	5th Place Match	1	D	12-11	Charlie	Rider	Cherokee Trail	Santiago	Valdez-Pinon	San Clemente
+boys	132	1053	7th Place Match	1	F	3-0	Mason	Kendall	Spanish Springs	Nicholas	Cardiel	Rancho Bernardo
+boys	138	1054	3rd Place Match	1	INJ	3-0	Elijah	Paddock	Green Valley	Dionicio	DePaolo	Casteel
+boys	138	1055	5th Place Match	1	D	5-4	Michael	Gomez	Esperanza	Cooper	Hughes	Casteel
+boys	138	1056	7th Place Match	1	F	9-1	Nicholas	Tuatoo	Olympian	Joaquin	Jacobo	Eastlake
+boys	144	1057	3rd Place Match	1	M	13-4	Jonah	Guerra	Walnut	Luis	Bue	Olympian
+boys	144	1058	5th Place Match	1	F	3-0	Blake	Sexton	Cherokee Trail	Makiah	Villa	Spanish Springs
+boys	144	1059	7th Place Match	1	MF	0-0	Jethro	Holiday	Esperanza	Kaden	Bedsole	Helix
+boys	150	1060	3rd Place Match	1	F	0-0	Otis	Ruth	Boulder City	Bryson	Floyd	San Clemente
+boys	150	1061	5th Place Match	1	MF	0-0	Weston	Manuel	Cherokee Trail	Eric	Castellanos	Walnut
+boys	150	1062	7th Place Match	1	D	4-3	Noah	Hewett	San Marcos  (San Marcos)	Marcus	Mansour	Granite Hills
+boys	157	1063	3rd Place Match	1	D	10-5	Ian	Thompson	San Clemente	Derrick	Johnston	Ramona
+boys	157	1064	5th Place Match	1	T	18-3	Ivan	Bon	Arroyo	Liam	Dayton	Cherokee Trail
+boys	157	1065	7th Place Match	1	D	6-3	Ayden	Ventura	Patrick Henry	Daniel	Malloy	Great Oak
+boys	165	1066	3rd Place Match	1	D	6-1	Siraj	Rutledge	SLAM! NEVADA	Coen	Burrows	Boulder City
+boys	165	1067	5th Place Match	1	MF	0-0	Dario	Ruiz	South Hills Hs	Frankie	Carrasco	SLAM! NEVADA
+boys	165	1068	7th Place Match	1	FF	0-0	Tyson	Seeger	Granite Hills	Illia	Bekh	Mission Viejo
+boys	175	1069	3rd Place Match	1	M	13-4	Santiago	Cabrera	SLAM! NEVADA	Liam	Gonzalez	Ramona
+boys	175	1070	5th Place Match	1	MF	0-0	Ty	Thompson	Walnut	James	Holiday	Esperanza
+boys	175	1071	7th Place Match	1	D	11-5	Isaiah	Boelk	Helix	Carlos	Zaragoza	Brawley
+boys	190	1072	3rd Place Match	1	D	9-7	Dane	Blair	La Costa Canyon	Andrew	Corea	Spanish Springs
+boys	190	1073	5th Place Match	1	MF	0-0	Heath	Smith	Centennial	Kyle	Paulino	West Hills
+boys	190	1074	7th Place Match	1	M	14-0	Jesse	E. Sims	Ramona	Oliver	Light	Scripps Ranch
+boys	215	1075	3rd Place Match	1	F	8-2	Jj	Martinez	Helix	Kolten	Silbernagel	Centennial
+boys	215	1076	5th Place Match	1	T	20-3	Rodolfo	Pena	Brawley	Raphael	Ramos Jr.	Ramona
+boys	215	1077	7th Place Match	1	M	12-4	Dallas	Andrade	La Costa Canyon	Juan	Lopez	Murrieta Valley
+boys	285	1078	3rd Place Match	1	MF	0-0	Noah	Lopez	South Hills Hs	Oscar	Moreno	Holtville
+boys	285	1079	5th Place Match	1	F	3-0	Armando	Alvarado	Lakeside	Zen	Wissler	Dana Hills
+boys	285	1080	7th Place Match	1	F	5-1	Carson	Senger	Boulder City	Nicolas	Fernandez	Holtville
+boys	106	1081	1st Place Match	0	D	4-2	Riley	Ramirez	Walnut	Maverick	Sanchez	Esperanza
+boys	113	1082	1st Place Match	0	F	4-1	Andrew	Garcia	Esperanza	Aiden	Garcia	Esperanza
+boys	120	1083	1st Place Match	0	M	13-1	Jaxon	Sanchez	Esperanza	Kash	Moore	SLAM! NEVADA
+boys	126	1084	1st Place Match	0	FF	0-0	Jahryzen	Pagaragan	SLAM! NEVADA	Bronx	Hanlon	SLAM! NEVADA
+boys	132	1085	1st Place Match	0	T	16-0	Samuel	Sanchez	Esperanza	Uriah	Hawkins	Granite Hills
+boys	138	1086	1st Place Match	0	M	13-5	Cooper	Mathews	Cherokee Trail	Frank	Soliz	SLAM! NEVADA
+boys	144	1087	1st Place Match	0	D	4-2	Jameson	Williams	SLAM! NEVADA	Mahlon	Pobstman	Casteel
+boys	150	1088	1st Place Match	0	F	11-0	Roman	Zelenka	Carlsbad	Marcus	Kuo	Arroyo
+boys	157	1089	1st Place Match	0	F	7-0	Landon	Nelms	Carlsbad	Mitchell	Monte	Casteel
+boys	165	1090	1st Place Match	0	M	15-4	David	Daniels	Granite Hills	Skylar	Groke	La Costa Canyon
+boys	175	1091	1st Place Match	0	M	11-1	Jesus	Guzman	Lakeside	Rex	Topete	South Hills Hs
+boys	190	1092	1st Place Match	0	M	16-4	Jude	Holiday	Esperanza	Jovanni	Mansour	Granite Hills
+boys	215	1093	1st Place Match	0	D	8-6	Jack	Hellman	Torrey Pines	Jayden	Chavez Brown	SLAM! NEVADA
+boys	285	1094	1st Place Match	0	F	9-2	Liam	Cavaness	Ramona	Elijah	Gustavson	Spanish Springs

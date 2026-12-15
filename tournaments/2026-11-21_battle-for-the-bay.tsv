@@ -1,0 +1,668 @@
+# event: Santa Monica's Battle for the Bay
+# date: 2026-11-21
+# source: flowrestling event-hub 16379661, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	113	1	Champ. Round 1	0	T	17-2	Junior	Lopez	Banning Senior	Jack	Testerman	Woodbridge
+boys	113	2	Champ. Round 1	0	F	4-3	Kyler	Graves	Channel Islands	Kaiden	Aquinde	Torrance
+boys	113	3	Champ. Round 1	0	F	3-0	Ryder	Basham	Redondo Union	Aung	Myat	Granada Hills Charter
+boys	113	4	Champ. Round 1	0	F	6-0	Jacob	Miranda	Banning Senior	Matthew	Claustro	Torrance
+boys	113	5	Champ. Round 1	0	F	3-2	Roni	Manas	Burbank	Aiden	Davidson	Calabasas
+boys	120	6	Champ. Round 1	0	F	6-0	Diego	Luna	Franklin	Sebastian	Olarra	Torrance
+boys	120	7	Champ. Round 1	0	T	17-2	Joel	Frias	North Torrance	Isack	Flores	Barstow
+boys	120	8	Champ. Round 1	0	F	3-0	Jake	Hart	Calabasas	Arman	Musakhanyan	Burbank
+boys	120	9	Champ. Round 1	0	F	6-7	Bryant	Evans	Cathedral City	Illia	Shlapak	Beverly Hills
+boys	120	10	Champ. Round 1	0	T	18-0	Milan	Patrias	North Torrance	Jun	Kim	Woodbridge
+boys	120	11	Champ. Round 1	0	F	10-2	Eduardo	Sanchez	Banning Senior	Kaiden	Takeuchi	Burbank
+boys	126	12	Champ. Round 1	0	T	16-0	Sawyer	Ross	South Torrance	Angel	Palencia	Torrance
+boys	126	13	Champ. Round 1	0	F	8-3	Nicholas	Matsuoka	West Torrance	Jacob	Trujillo	Chatsworth
+boys	126	14	Champ. Round 1	0	F	6-1	Kain	Kelley	North	Jooseong	Nam	Torrance
+boys	126	15	Champ. Round 1	0	F	9-3	Cash	Blackwell	Granite Hills	Lazare	Imedashvili	Santa Monica
+boys	132	16	Champ. Round 1	0	D	2-0	Aidan	Avedissian	Harvard Westlake	Justin	Libby	Mira Costa
+boys	132	17	Champ. Round 1	0	T	20-4	Caleb	Cornejo	Franklin	Charles	Daw	Torrance
+boys	132	18	Champ. Round 1	0	D	6-5	James	Burtondoron	Santa Monica	Anthony	Cos	Redondo Union
+boys	138	19	Champ. Round 1	0	F	3-0	Jad	Sufian	Woodbridge	Aidan	Adams	Granite Hills
+boys	138	20	Champ. Round 1	0	F	6-0	Emmanuel	Yegarian	Burbank	Mauricio	Becerra	Cathedral City
+boys	138	21	Champ. Round 1	0	M	9-0	Aiden	Haghani	South Torrance	John	Jimenez	West Torrance
+boys	138	22	Champ. Round 1	0	F	3-0	Alexander	Turvey	Banning Senior	Hamza	Hikal	Torrance
+boys	138	23	Champ. Round 1	0	F	0-0	Daniel	Upper	North Torrance	Andrew	Yun	Torrance
+boys	138	24	Champ. Round 1	0	T	15-0	Joshua	Velasco	North Torrance	Tytan	Denton	North
+boys	138	25	Champ. Round 1	0	D	7-2	Kiran	King	South Torrance	Landon	Coleman	Calabasas
+boys	138	26	Champ. Round 1	0	T	24-8	Erickson	Lopez	Banning Senior	Mark	Verlan	Granada Hills Charter
+boys	138	27	Champ. Round 1	0	F	3-0	Jacob	Franco	Santa Monica	Matias	Segura	Franklin
+boys	138	28	Champ. Round 1	0	F	3-0	Dylan	Brown	Redondo Union	Scott	Limon	Santa Monica
+boys	144	29	Champ. Round 1	0	F	9-1	Paul	Valdes	Redondo Union	Cole	Bunch	South Torrance
+boys	144	30	Champ. Round 1	0	F	3-0	Samuel	Perez	Barstow	Derian	Hernandez	Channel Islands
+boys	144	31	Champ. Round 1	0	F	3-0	Christian	Kalfayan	Agoura	Dayton	Patterson	Santa Monica
+boys	144	32	Champ. Round 1	0	F	3-0	Aaron	Tabeshpour	Calabasas	Leo	Kalel (B) Farrales	Carson
+boys	144	33	Champ. Round 1	0	F	18-5	Myles	Halphin	North	Rocco	Webb	South Torrance
+boys	144	34	Champ. Round 1	0	T	16-1	Rabiullah	Mujadidi	Woodbridge	Chase	Austin	Mira Costa
+boys	144	35	Champ. Round 1	0	F	5-0	Julius	Alvarez	Banning Senior	Gianni	Hernandez	Carson
+boys	144	36	Champ. Round 1	0	F	3-0	Amin	Zarghampour	Agoura	Jose	Vela	Barstow
+boys	144	37	Champ. Round 1	0	M	10-2	Bayley	Warren	South Torrance	Milo	Ikeda	Redondo Union
+boys	144	38	Champ. Round 1	0	D	8-2	John	Paul De Leon	West Torrance	Patrick	Nazarian	Granada Hills Charter
+boys	144	39	Champ. Round 1	0	F	21-10	Anthony	Fishoff	Franklin	Emiliano	Gutierrez	Barstow
+boys	144	40	Champ. Round 1	0	F	8-0	Rufus	Ekberg	Santa Monica	Antonio	Vallejo	Panorama
+boys	150	41	Champ. Round 1	0	F	3-0	Jonathan	Barbosa	Redondo Union	Pete	Franz-Wilson	Cathedral City
+boys	157	42	Champ. Round 1	0	F	16-3	John	Iskander	South Torrance	Julio	Ocotecatl	Channel Islands
+boys	157	43	Champ. Round 1	0	T	16-0	Matthew	Montani	North Torrance	Leobardo	Durado	Franklin
+boys	157	44	Champ. Round 1	0	F	2-3	Isaac	Madrid	Torrance	Joaquin	Cueva	North Torrance
+boys	157	45	Champ. Round 1	0	F	10-1	Salikh	Sagiev	Woodbridge	Tristan	Franz	Cathedral City
+boys	157	46	Champ. Round 1	0	F	14-1	Brody	Coleman	Calabasas	Spencer	Goodman	Agoura
+boys	165	47	Champ. Round 1	0	F	6-1	Teagan	McRae	Mira Costa	Alexander	Niazi	Burbank
+boys	165	48	Champ. Round 1	0	F	13-9	Bode	Lind	Agoura	Alfredo	Arroyo	Torrance
+boys	165	49	Champ. Round 1	0	F	3-0	Bethel	Anyaeto	Banning Senior	Samvel	Arjikyan	Burbank
+boys	165	50	Champ. Round 1	0	F	10-5	Samer	Sahli	South Torrance	Ian	Hogan	Redondo Union
+boys	165	51	Champ. Round 1	0	F	3-0	Andrew	Soliz	Granite Hills	James	Soriano	Barstow
+boys	165	52	Champ. Round 1	0	T	21-6	Leonidas	Nava	Barstow	Aaron	Godoy	Redondo Union
+boys	165	53	Champ. Round 1	0	D	18-17	Miguel	Silva	Lawndale	Alexander	Aguinaga	Chatsworth
+boys	165	54	Champ. Round 1	0	F	5-0	Darey	Ceballos	Barstow	Daniel	Gonzalez	Lawndale
+boys	165	55	Champ. Round 1	0	F	3-0	Brian	Battulga	South Torrance	Daniel	Mushiegan	Burbank
+boys	175	56	Champ. Round 1	0	F	3-0	Ishaan	Sekhon	Woodbridge	Kosiji	Mariscal	Redondo Union
+boys	175	57	Champ. Round 1	0	F	3-0	Santiago	Rodriguez	Barstow	Moises	Soltero	Granite Hills
+boys	175	58	Champ. Round 1	0	F	3-0	Brandon	Hernandez	Barstow	Noah	Gamez	Carson
+boys	175	59	Champ. Round 1	0	F	3-0	Daniel	Jones	Mira Costa	Diego	Tall	Chatsworth
+boys	175	60	Champ. Round 1	0	F	3-0	Kyle	O`neal	Barstow	Aaron	Delgado	Lawndale
+boys	175	61	Champ. Round 1	0	F	10-0	Malachi	Ioimo	South Torrance	Martin	Aghababyan	Burbank
+boys	175	62	Champ. Round 1	0	F	3-0	Logan	Duldulao	West Torrance	Joaquin	Carr	Franklin
+boys	175	63	Champ. Round 1	0	F	3-0	Kyle	Melville	Redondo Union	Troy	Walker	Barstow
+boys	175	64	Champ. Round 1	0	F	3-0	Gio	Maggiotto	Loyola HS	Emamanuel	Lomeli	Banning Senior
+boys	175	65	Champ. Round 1	0	F	7-0	Tyler	Mansfeld	Agoura	Eric	Garcia	Torrance
+boys	175	66	Champ. Round 1	0	T	16-1	Peter	Schwab	Loyola HS	Cyrus	(B) Macauling	Carson
+boys	190	67	Champ. Round 1	0	F	16-16	Michael	Hayrapetyan	Burbank	Grabriel	Monzalvo	Panorama
+boys	190	68	Champ. Round 1	0	M	17-6	Roel	Alvand	Calabasas	Elijah	Chavarria	Franklin
+boys	190	69	Champ. Round 1	0	T	15-0	Mason	Cheng	Woodbridge	Jayden	Drewry	Redondo Union
+boys	190	70	Champ. Round 1	0	D	12-8	Emanuel	Gomez	West Torrance	Taj	Granger	Agoura
+boys	190	71	Champ. Round 1	0	F	3-0	Daniel	Nafeh	Beverly Hills	Riley	Caldwell	South Torrance
+boys	190	72	Champ. Round 1	0	F	0-0	Jesus	Vasquez	Cathedral City	Lexx	Kim	Granada Hills Charter
+boys	190	73	Champ. Round 1	0	F	3-0	Benjamin	Harmon	Torrance	Zachary	Duffy-Sweeney	Harvard Westlake
+boys	190	74	Champ. Round 1	0	T	16-0	Henry	Ching	North Torrance	Yoav	Kavon	Agoura
+boys	190	75	Champ. Round 1	0	F	3-0	Dimitry	Sirotnik	Santa Monica	Christopher	Ventura	Panorama
+boys	190	76	Champ. Round 1	0	F	3-0	Damien	Pacheco	Carson	Armen	Simonian	Burbank
+boys	215	77	Champ. Round 1	0	F	3-0	Maximo	Nava	Barstow	Charlie	Khopshanosov	Burbank
+boys	215	78	Champ. Round 1	0	F	3-2	Max	Cortes	West Torrance	Jaden	Lohr	Carson
+boys	215	79	Champ. Round 1	0	F	9-2	Aiden	Moreno	Barstow	Steve	(B) Galang	Carson
+boys	215	80	Champ. Round 1	0	F	3-0	Juan	Gonzalez	Cathedral City	Hugo	Villa	Channel Islands
+boys	285	81	Champ. Round 1	0	T	18-2	Raiden	Omid	University High School (Irvine)	Ruben	Khudyan	Granada Hills Charter
+boys	285	82	Champ. Round 1	0	F	3-1	Rocco	Simpson	Harvard Westlake	Julian	Nieves	Cathedral City
+girls	105	83	Champ. Round 1	0	F	3-0	Kailani	Figueroa	Chatsworth	Rileigh	Land	Granite Hills
+girls	110	84	Champ. Round 1	0	F	3-0	Adalyn	Lam-Lo	Woodbridge	Miranda	Zapata	Barstow
+girls	110	85	Champ. Round 1	0	T	19-3	Elizabeth	Conaway	Barstow	Natalia	Pena	Redondo Union
+girls	115	86	Champ. Round 1	0	F	3-0	Alexia	Ruiz	Banning Senior	Norina	Saita	Santa Monica
+girls	125	87	Champ. Round 1	0	F	15-0	Natalie	Cortez	North Torrance	Morgan	Godfrey	Granite Hills
+girls	125	88	Champ. Round 1	0	F	5-0	Hazel	Figueroa Ruiz	Chatsworth	Jocelyn	Banuelos	Banning Senior
+girls	125	89	Champ. Round 1	0	F	17-5	Trinity	Haro	Cathedral City	Audrey	Sandoval	West Torrance
+girls	135	90	Champ. Round 1	0	T	16-0	Zoey	Meyers	North Torrance	Ruby	Jasso	Panorama
+girls	135	91	Champ. Round 1	0	F	3-0	Caluhjay	Hardaway	Banning Senior	Jaymee	Torres	Granite Hills
+girls	170	94	Champ. Round 1	0	F	3-0	Nourane	Dhouib	South Torrance	Summar	Zaki	Agoura
+boys	106	97	Quarterfinal	0	M	12-1	Dwyane	Nguyen	Woodbridge	Greysen	Labang	North Torrance
+boys	106	98	Quarterfinal	0	M	10-1	Azul	Carrillo	Franklin	Johnny	Lopez	Carson
+boys	106	99	Quarterfinal	0	F	3-0	Ishmael	Mendez	South Torrance	Ryan	Pulvers	Redondo Union
+boys	106	100	Quarterfinal	0	F	15-3	Kayne	Dadivas	West Torrance	Eli	Fuentes Reyes	Granite Hills
+boys	113	101	Quarterfinal	0	F	3-0	Junior	Lopez	Banning Senior	Kyler	Graves	Channel Islands
+boys	113	102	Cons. Round 1	1	F	9-1	Jack	Testerman	Woodbridge	Kaiden	Aquinde	Torrance
+boys	113	103	Quarterfinal	0	T	20-3	Ryder	Basham	Redondo Union	Vincent	Gastelum	Calabasas
+boys	113	104	Quarterfinal	0	M	9-0	Jacob	Miranda	Banning Senior	Xavi	Franco	Barstow
+boys	113	105	Quarterfinal	0	T	17-0	Issa	Saito	West Torrance	Roni	Manas	Burbank
+boys	120	106	Champ. Round 2	0	T	16-1	Bradley	Pulvers	Redondo Union	Luis	Huanca	Chatsworth
+boys	120	107	Champ. Round 2	0	F	3-0	Diego	Luna	Franklin	Dean	Martinez	Granite Hills
+boys	120	108	Champ. Round 2	0	F	6-0	Joel	Frias	North Torrance	Rylan	Fernandez	West Torrance
+boys	120	109	Champ. Round 2	0	M	16-5	Roberto	Delgado	Banning Senior	Jake	Hart	Calabasas
+boys	120	110	Champ. Round 2	0	F	4-3	Bryant	Evans	Cathedral City	David	Hernandez	Granite Hills
+boys	120	111	Champ. Round 2	0	M	17-3	Jacob	Ratana	South Torrance	Daniel	Asiss	Beverly Hills
+boys	120	112	Champ. Round 2	0	T	19-3	David	Bravo	Carson	Milan	Patrias	North Torrance
+boys	120	113	Champ. Round 2	0	M	8-0	Eduardo	Sanchez	Banning Senior	Anderson	Lentz	Redondo Union
+boys	126	114	Champ. Round 2	0	M	15-3	Sawyer	Ross	South Torrance	Hamilton	Leon	Mira Costa
+boys	126	115	Champ. Round 2	0	D	6-0	Jose	Escobar	Banning Senior	Avan	Cuevas	Redondo Union
+boys	126	116	Champ. Round 2	0	M	13-2	Andrew	Rodriguez	Franklin	Hins	Fang	Harvard Westlake
+boys	126	117	Champ. Round 2	0	M	21-13	Jude	Brewer	Woodbridge	Nicholas	Matsuoka	West Torrance
+boys	126	118	Champ. Round 2	0	F	7-0	Ethan	Santos	South Torrance	Lazaro	Gonzalez	Franklin
+boys	126	119	Champ. Round 2	0	F	6-1	Kain	Kelley	North	Wyatt	Richardson	Cathedral City
+boys	126	120	Champ. Round 2	0	T	21-3	Yussef	Bassam	South Torrance	Idan	Franco	Calabasas
+boys	126	121	Champ. Round 2	0	T	15-0	Cash	Blackwell	Granite Hills	Aslan	Nurkenov	Burbank
+boys	132	122	Champ. Round 2	0	F	15-1	Christopher	Roos	Calabasas	Emmett	Williams	Granite Hills
+boys	132	123	Champ. Round 2	0	T	15-0	Aidan	Avedissian	Harvard Westlake	Ever	Menjivar	Panorama
+boys	132	124	Champ. Round 2	0	F	3-0	Ivan	Gopar	Santa Monica	Kacey	Niusuamalie	Redondo Union
+boys	132	125	Champ. Round 2	0	F	6-1	Kiefer	Frick	Woodbridge	Kevin	Krikor	Burbank
+boys	132	126	Champ. Round 2	0	T	21-6	Caleb	Cornejo	Franklin	Pedro	Lucas De Souza Assen	West Torrance
+boys	132	127	Champ. Round 2	0	T	17-1	Alex	Pereira	Burbank	Christian	Cordova	Cathedral City
+boys	132	128	Champ. Round 2	0	F	3-0	Andre	Hernandez	Banning Senior	Jonathan	Reyes	Granada Hills Charter
+boys	132	129	Champ. Round 2	0	D	7-3	Isaiah	Ramirez	North Torrance	James	Burtondoron	Santa Monica
+boys	138	130	Champ. Round 2	0	T	17-2	Caden	Garriott	South Torrance	Jad	Sufian	Woodbridge
+boys	138	131	Champ. Round 2	0	F	7-0	Cameron	Shinkai	Redondo Union	Emmanuel	Yegarian	Burbank
+boys	138	132	Champ. Round 2	0	F	9-5	Steffen	Rodgers	Agoura	Aiden	Haghani	South Torrance
+boys	138	133	Champ. Round 2	0	F	3-0	Alexander	Turvey	Banning Senior	Daniel	Upper	North Torrance
+boys	138	134	Cons. Round 1	1	F	4-0	Hamza	Hikal	Torrance	Andrew	Yun	Torrance
+boys	138	135	Champ. Round 2	0	T	19-3	Joshua	Velasco	North Torrance	Henry	Margolis	Harvard Westlake
+boys	138	136	Champ. Round 2	0	F	2-5	Julian	Bello	Cathedral City	Kiran	King	South Torrance
+boys	138	137	Champ. Round 2	0	M	20-8	Julian	Kim	South Torrance	Erickson	Lopez	Banning Senior
+boys	138	138	Champ. Round 2	0	F	7-0	Dylan	Brown	Redondo Union	Jacob	Franco	Santa Monica
+boys	138	139	Cons. Round 1	1	D	4-0	Matias	Segura	Franklin	Scott	Limon	Santa Monica
+boys	144	140	Champ. Round 2	0	F	8-2	Samuel	Perez	Barstow	Christian	Kalfayan	Agoura
+boys	144	141	Cons. Round 1	1	F	9-2	Derian	Hernandez	Channel Islands	Dayton	Patterson	Santa Monica
+boys	144	142	Champ. Round 2	0	F	4-3	Aaron	Tabeshpour	Calabasas	Juan	Bello	Cathedral City
+boys	144	143	Champ. Round 2	0	F	10-0	Rabiullah	Mujadidi	Woodbridge	Myles	Halphin	North
+boys	144	144	Cons. Round 1	1	D	10-5	Rocco	Webb	South Torrance	Chase	Austin	Mira Costa
+boys	144	145	Champ. Round 2	0	F	3-0	Julius	Alvarez	Banning Senior	Jack	Mena	Torrance
+boys	144	146	Champ. Round 2	0	D	13-7	Bayley	Warren	South Torrance	Amin	Zarghampour	Agoura
+boys	144	147	Cons. Round 1	1	F	6-0	Milo	Ikeda	Redondo Union	Jose	Vela	Barstow
+boys	144	148	Champ. Round 2	0	T	21-4	Anthony	Fishoff	Franklin	John	Paul De Leon	West Torrance
+boys	144	149	Cons. Round 1	1	D	2-1	Patrick	Nazarian	Granada Hills Charter	Emiliano	Gutierrez	Barstow
+boys	144	150	Champ. Round 2	0	F	4-0	Rufus	Ekberg	Santa Monica	Arjan	Singh	Calabasas
+boys	150	151	Champ. Round 2	0	F	3-0	Joshua	Rosas	North Torrance	Carlos	Marroquin	Granada Hills Charter
+boys	150	152	Champ. Round 2	0	F	12-1	Arman	Martisoyan	Burbank	Carlos	Salazar	Carson
+boys	150	153	Champ. Round 2	0	F	4-0	Finn	Sandoval	Mira Costa	Christian	Miranda	Torrance
+boys	150	154	Champ. Round 2	0	D	2-0	Troy	Dwyer	Santa Monica	Isaac	Perez	Barstow
+boys	150	155	Champ. Round 2	0	F	7-0	Noah	Trujillo	Calabasas	Lhelan	Medina-Mokay	Franklin
+boys	150	156	Champ. Round 2	0	F	2-3	Sonny	Gomez	Torrance	Magomed-emin	Dzhukalaev	Woodbridge
+boys	150	157	Champ. Round 2	0	F	3-0	Danny	Torres Jr.	Chatsworth	Quinten	Samuels	Mira Costa
+boys	150	158	Champ. Round 2	0	F	3-0	Jonathan	Barbosa	Redondo Union	Alfonso	Galvan	Banning Senior
+boys	157	159	Champ. Round 2	0	F	3-0	Ethan	Ezra	Beverly Hills	Jacob	Ravelo	North Torrance
+boys	157	160	Champ. Round 2	0	T	18-2	Seamus	Chesterton	Redondo Union	John	Iskander	South Torrance
+boys	157	161	Champ. Round 2	0	F	7-0	Matthew	Montani	North Torrance	Stanley	Taase	Barstow
+boys	157	162	Champ. Round 2	0	M	17-5	Colton	McEnroe	West Torrance	Tilden	Monick	Agoura
+boys	157	163	Champ. Round 2	0	F	3-0	Arman	Gukasov	Granada Hills Charter	Gabriel	Arevalo	Panorama
+boys	157	164	Champ. Round 2	0	F	3-0	Joseph	Palestino	Lawndale	Isaac	Madrid	Torrance
+boys	157	165	Champ. Round 2	0	F	6-1	Salikh	Sagiev	Woodbridge	Colton	Linnebur	Redondo Union
+boys	157	166	Champ. Round 2	0	F	3-0	Brody	Coleman	Calabasas	Issac	Perez Martinez	Carson
+boys	165	167	Champ. Round 2	0	F	6-1	Teagan	McRae	Mira Costa	Andres	Hernandez	Franklin
+boys	165	168	Champ. Round 2	0	F	8-3	Bode	Lind	Agoura	Maximus	Chavez-Holpuch	Barstow
+boys	165	169	Champ. Round 2	0	F	5-4	Bethel	Anyaeto	Banning Senior	Samer	Sahli	South Torrance
+boys	165	170	Cons. Round 1	1	F	3-0	Ian	Hogan	Redondo Union	Samvel	Arjikyan	Burbank
+boys	165	171	Champ. Round 2	0	T	17-2	Andrew	Soliz	Granite Hills	Juan	Diego Gomez Victoria	Granada Hills Charter
+boys	165	172	Champ. Round 2	0	T	20-4	Leonidas	Nava	Barstow	Christian	Belleza	Carson
+boys	165	173	Champ. Round 2	0	F	4-1	Miguel	Silva	Lawndale	Kole	Fitzl	Mira Costa
+boys	165	174	Champ. Round 2	0	M	11-3	Darey	Ceballos	Barstow	Jonathan	Almog	Agoura
+boys	165	175	Champ. Round 2	0	F	3-0	Brian	Battulga	South Torrance	Josiah	Gomez	Cathedral City
+boys	175	176	Champ. Round 2	0	F	5-0	Santiago	Rodriguez	Barstow	Brandon	Hernandez	Barstow
+boys	175	177	Cons. Round 1	1	F	4-3	Moises	Soltero	Granite Hills	Noah	Gamez	Carson
+boys	175	178	Champ. Round 2	0	F	11-6	David	Tuozo	Granada Hills Charter	Daniel	Jones	Mira Costa
+boys	175	179	Champ. Round 2	0	F	5-4	Malachi	Ioimo	South Torrance	Kyle	O`neal	Barstow
+boys	175	180	Cons. Round 1	1	F	8-8	Martin	Aghababyan	Burbank	Aaron	Delgado	Lawndale
+boys	175	181	Champ. Round 2	0	FF	0-0	Logan	Duldulao	West Torrance	Tymur	Hubskyi	Burbank
+boys	175	182	Champ. Round 2	0	F	2-3	Kyle	Melville	Redondo Union	Gio	Maggiotto	Loyola HS
+boys	175	183	Cons. Round 1	1	D	9-7	Troy	Walker	Barstow	Emamanuel	Lomeli	Banning Senior
+boys	175	184	Champ. Round 2	0	M	12-3	Elijah	Soliz	Granite Hills	Tyler	Mansfeld	Agoura
+boys	175	185	Champ. Round 2	0	F	3-0	Peter	Schwab	Loyola HS	Jerriko	Benito	North Torrance
+boys	190	186	Champ. Round 2	0	T	20-3	Melvin	Cartagena	South Torrance	Michael	Hayrapetyan	Burbank
+boys	190	187	Champ. Round 2	0	F	6-2	Aiden	Carranza	Chatsworth	Daniel	Severiano	Channel Islands
+boys	190	188	Champ. Round 2	0	F	8-2	Mason	Cheng	Woodbridge	Roel	Alvand	Calabasas
+boys	190	189	Cons. Round 1	1	T	21-6	Elijah	Chavarria	Franklin	Jayden	Drewry	Redondo Union
+boys	190	190	Champ. Round 2	0	F	3-0	Davit	Sargsyan	Burbank	Emanuel	Gomez	West Torrance
+boys	190	191	Champ. Round 2	0	T	19-4	Daniel	Nafeh	Beverly Hills	Davit	Aipayan	Burbank
+boys	190	192	Champ. Round 2	0	F	5-0	Benjamin	Harmon	Torrance	Jesus	Vasquez	Cathedral City
+boys	190	193	Cons. Round 1	1	F	3-0	Lexx	Kim	Granada Hills Charter	Zachary	Duffy-Sweeney	Harvard Westlake
+boys	190	194	Champ. Round 2	0	F	3-0	Dimitry	Sirotnik	Santa Monica	Henry	Ching	North Torrance
+boys	190	195	Cons. Round 1	1	F	3-0	Yoav	Kavon	Agoura	Christopher	Ventura	Panorama
+boys	190	196	Champ. Round 2	0	F	3-0	Damien	Pacheco	Carson	Daniel	Macias	Barstow
+boys	215	197	Champ. Round 2	0	F	9-1	Maximo	Nava	Barstow	Aiden	Sharif	Agoura
+boys	215	198	Champ. Round 2	0	D	11-10	Christopher	Estevez	Banning Senior	Santiago	Lara	Cathedral City
+boys	215	199	Champ. Round 2	0	F	3-0	Raymond	Braxton	Granite Hills	William	Castillo	Barstow
+boys	215	200	Champ. Round 2	0	F	11-2	Michael	Mack	Redondo Union	Max	Cortes	West Torrance
+boys	215	201	Champ. Round 2	0	F	9-2	Samyar	Mohseni	Woodbridge	Tallen	Rodriguez	Redondo Union
+boys	215	202	Champ. Round 2	0	F	3-0	Juan	Portillo	Chatsworth	Aiden	Moreno	Barstow
+boys	215	203	Champ. Round 2	0	F	12-0	Berk	Turkgench	Mira Costa	Juan	Gonzalez	Cathedral City
+boys	215	204	Champ. Round 2	0	F	3-0	Jhamed	Babatunde-Bey	Granada Hills Charter	Cesar	Rodriguez	Barstow
+boys	285	205	Quarterfinal	0	F	3-0	Raiden	Omid	University High School (Irvine)	Liam	Shenon	Chatsworth
+boys	285	206	Quarterfinal	0	D	13-7	Rohan	Chougule	Redondo Union	Evander	Martinez	Loyola HS
+boys	285	207	Quarterfinal	0	F	3-0	Isaiah	Hernandez	Granite Hills	Daniel	Reed	Redondo Union
+boys	285	208	Quarterfinal	0	F	2-0	Estevan	Vilchis	Franklin	Rocco	Simpson	Harvard Westlake
+girls	100	209	Quarterfinal	0	F	3-0	Ivana	Rueda	North Torrance	Gracie	Sanchez	Granada Hills Charter
+girls	100	210	Quarterfinal	0	F	3-1	Madison	Smith	Redondo Union	Emberlyn	Seiler	Granite Hills
+girls	100	211	Quarterfinal	0	F	11-2	Lucy	Warren	Redondo Union	Kiannah	Quintana	Cathedral City
+girls	100	212	Quarterfinal	0	F	11-4	Leily	Alvarez	Banning Senior	Lana	Alsharif	West Torrance
+girls	105	213	Quarterfinal	0	F	3-0	Addison	Renshaw	North	Hailey	Ruiz	Agoura
+girls	105	214	Quarterfinal	0	F	1-3	Kailani	Figueroa	Chatsworth	Sophia	Shinkai	Redondo Union
+girls	105	215	Quarterfinal	0	F	8-3	Kendall	Martinez	Redondo Union	Jay	Yap	South Torrance
+girls	105	216	Quarterfinal	0	D	10-3	Esmeralda	Vega	North Torrance	Roxanna	Toscano	Banning Senior
+girls	110	217	Quarterfinal	0	F	3-0	Jocelyn	Laman	North Torrance	Leila	Machado	Granada Hills Charter
+girls	110	218	Quarterfinal	0	F	10-0	Adalyn	Lam-Lo	Woodbridge	Natalia	Ferreyra	Banning Senior
+girls	110	219	Quarterfinal	0	F	9-0	Alana	Crispino	Agoura	Dannet	Perez	Lawndale
+girls	110	220	Quarterfinal	0	F	6-1	Elizabeth	Conaway	Barstow	Amira	Chyngyz	Woodbridge
+girls	115	221	Quarterfinal	0	F	9-3	Emily	Lopez	North	Maia	Tinchank	Agoura
+girls	115	222	Quarterfinal	0	F	3-13	Isabella	Hillier	Santa Monica	Samatha	Portillo	Chatsworth
+girls	115	223	Quarterfinal	0	F	3-1	Keira	Sumner	Redondo Union	Olive	Hoffman	Agoura
+girls	115	224	Quarterfinal	0	F	3-0	Alexia	Ruiz	Banning Senior	Finley	Fushman	Woodbridge
+girls	120	225	Quarterfinal	0	F	3-0	Kilee	Velasco	North Torrance	Amaya	Garcia	Granite Hills
+girls	120	226	Quarterfinal	0	F	6-0	Bella	Leon	Granada Hills Charter	Allison	Garcia	West Torrance
+girls	120	227	Quarterfinal	0	F	7-0	Destiny	MontVerde	North Torrance	Roxy	Garcia	Banning Senior
+girls	125	228	Quarterfinal	0	F	3-0	Ziva	Jansen	Redondo Union	Abigail	Guzman	Barstow
+girls	125	229	Quarterfinal	0	F	15-6	Sofia	Rivera	South Torrance	Natalie	Cortez	North Torrance
+girls	125	230	Quarterfinal	0	F	7-0	Hazel	Figueroa Ruiz	Chatsworth	Genesis	Hernandez	Lawndale
+girls	125	231	Quarterfinal	0	F	2-3	Trinity	Haro	Cathedral City	Niki	Starina	Agoura
+girls	130	232	Quarterfinal	0	F	16-2	Lily	Grajeda	Banning Senior	Katelin	Aguinaga	Chatsworth
+girls	130	233	Quarterfinal	0	F	3-0	Bella	Arzuaga	Redondo Union	Evita	Machuca	Barstow
+girls	135	234	Quarterfinal	0	F	5-0	Zoey	Meyers	North Torrance	Mia	Lopez	Agoura
+girls	135	235	Quarterfinal	0	F	10-0	Caluhjay	Hardaway	Banning Senior	Makayla	Pulido	Chatsworth
+girls	135	236	Quarterfinal	0	F	3-0	Aleksa	Fuentes	Panorama	Kiani	Soto	Granite Hills
+girls	145	239	Quarterfinal	0	F	4-5	Zoe	Macias	Banning Senior	Gianna	Jordan	South Torrance
+girls	155	240	Quarterfinal	0	F	3-0	Rebeka	Pizano	North	Runo	Okagbare	South Torrance
+girls	155	241	Quarterfinal	0	T	16-0	Josseline	Chavez	Lawndale	Bahar	Singh	Calabasas
+girls	155	242	Quarterfinal	0	F	3-0	Edith	Rivera	Granada Hills Charter	Alexa	Rivera	Cathedral City
+girls	170	243	Quarterfinal	0	F	3-0	Maya	Magana	Granada Hills Charter	Mia	Chavez	Redondo Union
+girls	170	244	Quarterfinal	0	F	3-0	Karissa	Garcia	Banning Senior	Nourane	Dhouib	South Torrance
+girls	170	245	Quarterfinal	0	F	6-0	Claire	Garcia	Granite Hills	Samantha	Bae	West Torrance
+girls	170	246	Quarterfinal	0	F	7-4	Morgan	Neill	Woodbridge	Acieea	Lambert	Barstow
+girls	235	249	Quarterfinal	0	F	3-0	Brylyn	Bell	North	Justice	Jones	Lawndale
+girls	235	250	Quarterfinal	0	F	4-3	Layla	Marquez	Redondo Union	Olivia	Folsom	West Torrance
+boys	113	251	Cons. Round 2	1	F	10-6	Roni	Manas	Burbank	Jack	Testerman	Woodbridge
+boys	113	252	Cons. Round 2	1	F	9-0	Xavi	Franco	Barstow	Aung	Myat	Granada Hills Charter
+boys	113	253	Cons. Round 2	1	F	14-2	Vincent	Gastelum	Calabasas	Matthew	Claustro	Torrance
+boys	113	254	Cons. Round 2	1	MF	0-0	Kyler	Graves	Channel Islands	Aiden	Davidson	Calabasas
+boys	120	255	Quarterfinal	0	T	19-2	Bradley	Pulvers	Redondo Union	Diego	Luna	Franklin
+boys	120	256	Cons. Round 2	1	F	7-0	Milan	Patrias	North Torrance	Sebastian	Olarra	Torrance
+boys	120	257	Quarterfinal	0	D	10-3	Joel	Frias	North Torrance	Roberto	Delgado	Banning Senior
+boys	120	258	Cons. Round 2	1	F	8-2	Daniel	Asiss	Beverly Hills	Isack	Flores	Barstow
+boys	120	259	Cons. Round 2	1	F	3-0	Arman	Musakhanyan	Burbank	David	Hernandez	Granite Hills
+boys	120	260	Quarterfinal	0	F	3-0	Jacob	Ratana	South Torrance	Bryant	Evans	Cathedral City
+boys	120	261	Cons. Round 2	1	F	9-6	Jake	Hart	Calabasas	Illia	Shlapak	Beverly Hills
+boys	120	262	Quarterfinal	0	T	25-7	David	Bravo	Carson	Eduardo	Sanchez	Banning Senior
+boys	120	263	Cons. Round 2	1	F	11-11	Dean	Martinez	Granite Hills	Jun	Kim	Woodbridge
+boys	120	264	Cons. Round 2	1	F	8-2	Kaiden	Takeuchi	Burbank	Luis	Huanca	Chatsworth
+boys	126	265	Quarterfinal	0	F	3-0	Sawyer	Ross	South Torrance	Jose	Escobar	Banning Senior
+boys	126	266	Cons. Round 2	1	F	12-3	Aslan	Nurkenov	Burbank	Angel	Palencia	Torrance
+boys	126	267	Quarterfinal	0	F	8-0	Jude	Brewer	Woodbridge	Andrew	Rodriguez	Franklin
+boys	126	268	Cons. Round 2	1	F	10-1	Jacob	Trujillo	Chatsworth	Lazaro	Gonzalez	Franklin
+boys	126	269	Quarterfinal	0	D	12-8	Kain	Kelley	North	Ethan	Santos	South Torrance
+boys	126	270	Cons. Round 2	1	F	4-4	Jooseong	Nam	Torrance	Hins	Fang	Harvard Westlake
+boys	126	271	Quarterfinal	0	F	3-0	Cash	Blackwell	Granite Hills	Yussef	Bassam	South Torrance
+boys	126	272	Cons. Round 2	1	D	7-2	Lazare	Imedashvili	Santa Monica	Hamilton	Leon	Mira Costa
+boys	132	273	Quarterfinal	0	F	3-0	Christopher	Roos	Calabasas	Aidan	Avedissian	Harvard Westlake
+boys	132	274	Cons. Round 2	1	F	5-0	Jonathan	Reyes	Granada Hills Charter	Justin	Libby	Mira Costa
+boys	132	275	Quarterfinal	0	M	11-3	Ivan	Gopar	Santa Monica	Kiefer	Frick	Woodbridge
+boys	132	276	Quarterfinal	0	T	20-5	Caleb	Cornejo	Franklin	Alex	Pereira	Burbank
+boys	132	277	Cons. Round 2	1	T	17-2	Kevin	Krikor	Burbank	Charles	Daw	Torrance
+boys	132	278	Quarterfinal	0	T	20-4	Isaiah	Ramirez	North Torrance	Andre	Hernandez	Banning Senior
+boys	132	279	Cons. Round 2	1	T	15-0	Anthony	Cos	Redondo Union	Emmett	Williams	Granite Hills
+boys	138	280	Quarterfinal	0	T	18-1	Caden	Garriott	South Torrance	Cameron	Shinkai	Redondo Union
+boys	138	281	Cons. Round 2	1	T	16-0	Jacob	Franco	Santa Monica	Aidan	Adams	Granite Hills
+boys	138	282	Cons. Round 2	1	T	18-2	Erickson	Lopez	Banning Senior	Mauricio	Becerra	Cathedral City
+boys	138	283	Quarterfinal	0	F	4-3	Steffen	Rodgers	Agoura	Alexander	Turvey	Banning Senior
+boys	138	284	Cons. Round 2	1	F	3-0	Kiran	King	South Torrance	John	Jimenez	West Torrance
+boys	138	285	Cons. Round 2	1	M	15-7	Hamza	Hikal	Torrance	Henry	Margolis	Harvard Westlake
+boys	138	286	Quarterfinal	0	T	17-1	Joshua	Velasco	North Torrance	Julian	Bello	Cathedral City
+boys	138	287	Cons. Round 2	1	M	11-3	Daniel	Upper	North Torrance	Tytan	Denton	North
+boys	138	288	Cons. Round 2	1	D	9-5	Aiden	Haghani	South Torrance	Landon	Coleman	Calabasas
+boys	138	289	Quarterfinal	0	F	3-0	Dylan	Brown	Redondo Union	Julian	Kim	South Torrance
+boys	138	290	Cons. Round 2	1	F	3-0	Emmanuel	Yegarian	Burbank	Mark	Verlan	Granada Hills Charter
+boys	138	291	Cons. Round 2	1	F	3-0	Jad	Sufian	Woodbridge	Matias	Segura	Franklin
+boys	144	292	Quarterfinal	0	F	10-3	Paul	Valdes	Redondo Union	Samuel	Perez	Barstow
+boys	144	293	Cons. Round 2	1	F	20-18	Arjan	Singh	Calabasas	Cole	Bunch	South Torrance
+boys	144	294	Cons. Round 2	1	F	14-1	John	Paul De Leon	West Torrance	Derian	Hernandez	Channel Islands
+boys	144	295	Quarterfinal	0	D	9-2	Aaron	Tabeshpour	Calabasas	Rabiullah	Mujadidi	Woodbridge
+boys	144	296	Cons. Round 2	1	F	3-0	Amin	Zarghampour	Agoura	Leo	Kalel (B) Farrales	Carson
+boys	144	297	Cons. Round 2	1	F	10-0	Rocco	Webb	South Torrance	Jack	Mena	Torrance
+boys	144	298	Quarterfinal	0	F	18-6	Bayley	Warren	South Torrance	Julius	Alvarez	Banning Senior
+boys	144	299	Cons. Round 2	1	F	4-0	Myles	Halphin	North	Gianni	Hernandez	Carson
+boys	144	300	Cons. Round 2	1	T	15-0	Milo	Ikeda	Redondo Union	Juan	Bello	Cathedral City
+boys	144	301	Quarterfinal	0	F	3-0	Rufus	Ekberg	Santa Monica	Anthony	Fishoff	Franklin
+boys	144	302	Cons. Round 2	1	D	2-0	Patrick	Nazarian	Granada Hills Charter	Christian	Kalfayan	Agoura
+boys	150	304	Quarterfinal	0	T	17-1	Joshua	Rosas	North Torrance	Arman	Martisoyan	Burbank
+boys	150	305	Quarterfinal	0	F	3-0	Finn	Sandoval	Mira Costa	Troy	Dwyer	Santa Monica
+boys	150	306	Quarterfinal	0	F	9-2	Noah	Trujillo	Calabasas	Sonny	Gomez	Torrance
+boys	150	307	Quarterfinal	0	F	3-0	Jonathan	Barbosa	Redondo Union	Danny	Torres Jr.	Chatsworth
+boys	150	308	Cons. Round 2	1	F	13-14	Pete	Franz-Wilson	Cathedral City	Carlos	Marroquin	Granada Hills Charter
+boys	157	309	Quarterfinal	0	F	12-7	Ethan	Ezra	Beverly Hills	Seamus	Chesterton	Redondo Union
+boys	157	310	Cons. Round 2	1	F	14-0	Colton	Linnebur	Redondo Union	Julio	Ocotecatl	Channel Islands
+boys	157	311	Quarterfinal	0	D	11-10	Matthew	Montani	North Torrance	Colton	McEnroe	West Torrance
+boys	157	312	Cons. Round 2	1	F	5-0	Isaac	Madrid	Torrance	Leobardo	Durado	Franklin
+boys	157	313	Quarterfinal	0	F	15-2	Arman	Gukasov	Granada Hills Charter	Joseph	Palestino	Lawndale
+boys	157	314	Cons. Round 2	1	F	7-0	Joaquin	Cueva	North Torrance	Stanley	Taase	Barstow
+boys	157	315	Quarterfinal	0	M	22-14	Salikh	Sagiev	Woodbridge	Brody	Coleman	Calabasas
+boys	157	316	Cons. Round 2	1	F	17-3	John	Iskander	South Torrance	Tristan	Franz	Cathedral City
+boys	157	317	Cons. Round 2	1	F	10-4	Jacob	Ravelo	North Torrance	Spencer	Goodman	Agoura
+boys	165	318	Quarterfinal	0	F	11-0	Teagan	McRae	Mira Costa	Bode	Lind	Agoura
+boys	165	319	Cons. Round 2	1	F	7-0	Josiah	Gomez	Cathedral City	Alexander	Niazi	Burbank
+boys	165	320	Cons. Round 2	1	F	13-1	Jonathan	Almog	Agoura	Alfredo	Arroyo	Torrance
+boys	165	321	Quarterfinal	0	F	9-13	Bethel	Anyaeto	Banning Senior	Andrew	Soliz	Granite Hills
+boys	165	322	Cons. Round 2	1	T	21-5	Ian	Hogan	Redondo Union	Kole	Fitzl	Mira Costa
+boys	165	323	Cons. Round 2	1	INJ	3-0	James	Soriano	Barstow	Christian	Belleza	Carson
+boys	165	324	Quarterfinal	0	T	19-4	Leonidas	Nava	Barstow	Miguel	Silva	Lawndale
+boys	165	325	Cons. Round 2	1	F	3-0	Aaron	Godoy	Redondo Union	Juan	Diego Gomez Victoria	Granada Hills Charter
+boys	165	326	Cons. Round 2	1	F	9-2	Alexander	Aguinaga	Chatsworth	Samer	Sahli	South Torrance
+boys	165	327	Quarterfinal	0	F	7-0	Brian	Battulga	South Torrance	Darey	Ceballos	Barstow
+boys	165	328	Cons. Round 2	1	F	7-1	Daniel	Gonzalez	Lawndale	Maximus	Chavez-Holpuch	Barstow
+boys	165	329	Cons. Round 2	1	M	14-1	Daniel	Mushiegan	Burbank	Andres	Hernandez	Franklin
+boys	175	330	Quarterfinal	0	T	15-0	Ishaan	Sekhon	Woodbridge	Santiago	Rodriguez	Barstow
+boys	175	331	Cons. Round 2	1	D	4-1	Kosiji	Mariscal	Redondo Union	Jerriko	Benito	North Torrance
+boys	175	332	Cons. Round 2	1	F	12-1	Tyler	Mansfeld	Agoura	Moises	Soltero	Granite Hills
+boys	175	333	Quarterfinal	0	F	7-0	Malachi	Ioimo	South Torrance	David	Tuozo	Granada Hills Charter
+boys	175	334	Cons. Round 2	1	F	3-0	Gio	Maggiotto	Loyola HS	Diego	Tall	Chatsworth
+boys	175	335	Cons. Round 2	1	MF	0-0	Martin	Aghababyan	Burbank	Tymur	Hubskyi	Burbank
+boys	175	336	Quarterfinal	0	F	5-2	Logan	Duldulao	West Torrance	Kyle	Melville	Redondo Union
+boys	175	337	Cons. Round 2	1	D	14-10	Joaquin	Carr	Franklin	Kyle	O`neal	Barstow
+boys	175	338	Cons. Round 2	1	F	3-0	Daniel	Jones	Mira Costa	Troy	Walker	Barstow
+boys	175	339	Quarterfinal	0	F	9-1	Peter	Schwab	Loyola HS	Elijah	Soliz	Granite Hills
+boys	175	340	Cons. Round 2	1	F	3-0	Brandon	Hernandez	Barstow	Eric	Garcia	Torrance
+boys	190	342	Quarterfinal	0	F	9-2	Melvin	Cartagena	South Torrance	Aiden	Carranza	Chatsworth
+boys	190	343	Cons. Round 2	1	F	4-0	Grabriel	Monzalvo	Panorama	Daniel	Macias	Barstow
+boys	190	344	Quarterfinal	0	F	7-0	Mason	Cheng	Woodbridge	Davit	Sargsyan	Burbank
+boys	190	345	Cons. Round 2	1	F	11-4	Elijah	Chavarria	Franklin	Jesus	Vasquez	Cathedral City
+boys	190	346	Cons. Round 2	1	F	3-0	Taj	Granger	Agoura	Davit	Aipayan	Burbank
+boys	190	347	Quarterfinal	0	F	14-2	Daniel	Nafeh	Beverly Hills	Benjamin	Harmon	Torrance
+boys	190	348	Cons. Round 2	1	T	19-2	Riley	Caldwell	South Torrance	Emanuel	Gomez	West Torrance
+boys	190	349	Cons. Round 2	1	D	6-2	Lexx	Kim	Granada Hills Charter	Roel	Alvand	Calabasas
+boys	190	350	Quarterfinal	0	F	3-0	Dimitry	Sirotnik	Santa Monica	Damien	Pacheco	Carson
+boys	190	351	Cons. Round 2	1	F	3-0	Daniel	Severiano	Channel Islands	Yoav	Kavon	Agoura
+boys	190	352	Cons. Round 2	1	F	1-0	Armen	Simonian	Burbank	Michael	Hayrapetyan	Burbank
+boys	215	353	Quarterfinal	0	F	6-0	Maximo	Nava	Barstow	Christopher	Estevez	Banning Senior
+boys	215	354	Cons. Round 2	1	F	3-0	Charlie	Khopshanosov	Burbank	Cesar	Rodriguez	Barstow
+boys	215	355	Quarterfinal	0	F	9-1	Michael	Mack	Redondo Union	Raymond	Braxton	Granite Hills
+boys	215	356	Cons. Round 2	1	F	0-0	Tallen	Rodriguez	Redondo Union	Jaden	Lohr	Carson
+boys	215	357	Quarterfinal	0	F	3-0	Samyar	Mohseni	Woodbridge	Juan	Portillo	Chatsworth
+boys	215	358	Cons. Round 2	1	F	6-0	William	Castillo	Barstow	Steve	(B) Galang	Carson
+boys	215	359	Quarterfinal	0	MF	0-0	Jhamed	Babatunde-Bey	Granada Hills Charter	Berk	Turkgench	Mira Costa
+boys	215	360	Cons. Round 2	1	F	3-0	Santiago	Lara	Cathedral City	Hugo	Villa	Channel Islands
+boys	285	361	Cons. Round 2	1	M	12-2	Rocco	Simpson	Harvard Westlake	Ruben	Khudyan	Granada Hills Charter
+boys	285	362	Cons. Round 2	1	F	3-0	Julian	Nieves	Cathedral City	Liam	Shenon	Chatsworth
+girls	105	363	Cons. Round 2	1	F	10-0	Jay	Yap	South Torrance	Rileigh	Land	Granite Hills
+girls	110	364	Cons. Round 2	1	F	12-0	Miranda	Zapata	Barstow	Dannet	Perez	Lawndale
+girls	110	365	Cons. Round 2	1	F	9-1	Leila	Machado	Granada Hills Charter	Natalia	Pena	Redondo Union
+girls	115	366	Cons. Round 2	1	F	7-0	Norina	Saita	Santa Monica	Maia	Tinchank	Agoura
+girls	125	367	Cons. Round 2	1	F	6-2	Genesis	Hernandez	Lawndale	Morgan	Godfrey	Granite Hills
+girls	125	368	Cons. Round 2	1	F	8-6	Natalie	Cortez	North Torrance	Jocelyn	Banuelos	Banning Senior
+girls	125	369	Cons. Round 2	1	F	3-0	Audrey	Sandoval	West Torrance	Abigail	Guzman	Barstow
+girls	135	370	Cons. Round 2	1	F	4-3	Ruby	Jasso	Panorama	Kiani	Soto	Granite Hills
+girls	170	371	Cons. Round 2	1	F	4-0	Samantha	Bae	West Torrance	Summar	Zaki	Agoura
+boys	106	372	Semifinal	0	M	12-1	Dwyane	Nguyen	Woodbridge	Azul	Carrillo	Franklin
+boys	106	373	Semifinal	0	F	9-2	Kayne	Dadivas	West Torrance	Ishmael	Mendez	South Torrance
+boys	106	374	Cons. Round 1	1	F	6-0	Greysen	Labang	North Torrance	Johnny	Lopez	Carson
+boys	106	375	Cons. Round 1	1	F	7-0	Eli	Fuentes Reyes	Granite Hills	Ryan	Pulvers	Redondo Union
+boys	113	376	Semifinal	0	T	18-3	Junior	Lopez	Banning Senior	Ryder	Basham	Redondo Union
+boys	113	377	Semifinal	0	D	6-5	Issa	Saito	West Torrance	Jacob	Miranda	Banning Senior
+boys	113	378	Cons. Round 3	1	F	5-4	Xavi	Franco	Barstow	Roni	Manas	Burbank
+boys	113	379	Cons. Round 3	1	F	3-0	Vincent	Gastelum	Calabasas	Kyler	Graves	Channel Islands
+boys	120	380	Semifinal	0	D	0-0	Joel	Frias	North Torrance	Bradley	Pulvers	Redondo Union
+boys	120	381	Semifinal	0	INJ	8-1	David	Bravo	Carson	Jacob	Ratana	South Torrance
+boys	120	382	Cons. Round 3	1	D	7-5	Diego	Luna	Franklin	Roberto	Delgado	Banning Senior
+boys	120	383	Cons. Round 3	1	F	6-0	Eduardo	Sanchez	Banning Senior	Bryant	Evans	Cathedral City
+boys	120	384	Cons. Round 3	1	M	9-1	Milan	Patrias	North Torrance	Anderson	Lentz	Redondo Union
+boys	120	385	Cons. Round 3	1	F	3-2	Daniel	Asiss	Beverly Hills	Arman	Musakhanyan	Burbank
+boys	120	386	Cons. Round 3	1	F	6-0	Jake	Hart	Calabasas	Rylan	Fernandez	West Torrance
+boys	120	387	Cons. Round 3	1	F	3-0	Kaiden	Takeuchi	Burbank	Dean	Martinez	Granite Hills
+boys	126	388	Semifinal	0	D	7-0	Sawyer	Ross	South Torrance	Jude	Brewer	Woodbridge
+boys	126	389	Semifinal	0	F	2-3	Cash	Blackwell	Granite Hills	Kain	Kelley	North
+boys	126	390	Cons. Round 3	1	F	14-0	Jose	Escobar	Banning Senior	Andrew	Rodriguez	Franklin
+boys	126	391	Cons. Round 3	1	F	2-6	Ethan	Santos	South Torrance	Yussef	Bassam	South Torrance
+boys	126	392	Cons. Round 3	1	F	10-0	Idan	Franco	Calabasas	Aslan	Nurkenov	Burbank
+boys	126	393	Cons. Round 3	1	F	10-15	Jacob	Trujillo	Chatsworth	Wyatt	Richardson	Cathedral City
+boys	126	394	Cons. Round 3	1	T	18-2	Nicholas	Matsuoka	West Torrance	Jooseong	Nam	Torrance
+boys	126	395	Cons. Round 3	1	D	6-2	Lazare	Imedashvili	Santa Monica	Avan	Cuevas	Redondo Union
+boys	132	396	Semifinal	0	F	6-3	Christopher	Roos	Calabasas	Ivan	Gopar	Santa Monica
+boys	132	397	Semifinal	0	D	13-11	Caleb	Cornejo	Franklin	Isaiah	Ramirez	North Torrance
+boys	132	398	Cons. Round 3	1	D	13-9	Aidan	Avedissian	Harvard Westlake	Kiefer	Frick	Woodbridge
+boys	132	399	Cons. Round 3	1	F	9-1	Alex	Pereira	Burbank	Andre	Hernandez	Banning Senior
+boys	132	400	Cons. Round 3	1	F	3-0	James	Burtondoron	Santa Monica	Jonathan	Reyes	Granada Hills Charter
+boys	132	401	Cons. Round 3	1	T	18-3	Pedro	Lucas De Souza Assen	West Torrance	Christian	Cordova	Cathedral City
+boys	132	402	Cons. Round 3	1	F	4-3	Kacey	Niusuamalie	Redondo Union	Kevin	Krikor	Burbank
+boys	132	403	Cons. Round 3	1	M	10-2	Anthony	Cos	Redondo Union	Ever	Menjivar	Panorama
+boys	138	404	Semifinal	0	T	16-1	Caden	Garriott	South Torrance	Steffen	Rodgers	Agoura
+boys	138	405	Semifinal	0	M	14-0	Dylan	Brown	Redondo Union	Joshua	Velasco	North Torrance
+boys	138	406	Cons. Round 3	1	F	2-5	Cameron	Shinkai	Redondo Union	Alexander	Turvey	Banning Senior
+boys	138	407	Cons. Round 3	1	M	25-13	Julian	Kim	South Torrance	Julian	Bello	Cathedral City
+boys	138	408	Cons. Round 3	1	F	3-0	Erickson	Lopez	Banning Senior	Jacob	Franco	Santa Monica
+boys	138	409	Cons. Round 3	1	F	3-0	Kiran	King	South Torrance	Hamza	Hikal	Torrance
+boys	138	410	Cons. Round 3	1	D	13-7	Daniel	Upper	North Torrance	Aiden	Haghani	South Torrance
+boys	138	411	Cons. Round 3	1	F	12-4	Jad	Sufian	Woodbridge	Emmanuel	Yegarian	Burbank
+boys	144	412	Semifinal	0	F	8-0	Paul	Valdes	Redondo Union	Aaron	Tabeshpour	Calabasas
+boys	144	413	Semifinal	0	F	0-0	Rufus	Ekberg	Santa Monica	Bayley	Warren	South Torrance
+boys	144	414	Cons. Round 3	1	F	8-1	Rabiullah	Mujadidi	Woodbridge	Samuel	Perez	Barstow
+boys	144	415	Cons. Round 3	1	T	25-8	Anthony	Fishoff	Franklin	Julius	Alvarez	Banning Senior
+boys	144	416	Cons. Round 3	1	M	15-5	Arjan	Singh	Calabasas	John	Paul De Leon	West Torrance
+boys	144	417	Cons. Round 3	1	F	6-3	Amin	Zarghampour	Agoura	Rocco	Webb	South Torrance
+boys	144	418	Cons. Round 3	1	F	7-0	Milo	Ikeda	Redondo Union	Myles	Halphin	North
+boys	144	419	Cons. Round 3	1	M	10-0	Patrick	Nazarian	Granada Hills Charter	Antonio	Vallejo	Panorama
+boys	150	420	Semifinal	0	D	15-11	Joshua	Rosas	North Torrance	Finn	Sandoval	Mira Costa
+boys	150	421	Semifinal	0	T	15-0	Noah	Trujillo	Calabasas	Jonathan	Barbosa	Redondo Union
+boys	150	422	Cons. Round 3	1	F	3-1	Arman	Martisoyan	Burbank	Troy	Dwyer	Santa Monica
+boys	150	423	Cons. Round 3	1	M	17-6	Danny	Torres Jr.	Chatsworth	Sonny	Gomez	Torrance
+boys	150	424	Cons. Round 3	1	F	6-4	Alfonso	Galvan	Banning Senior	Quinten	Samuels	Mira Costa
+boys	150	425	Cons. Round 3	1	F	5-2	Magomed-emin	Dzhukalaev	Woodbridge	Lhelan	Medina-Mokay	Franklin
+boys	150	426	Cons. Round 3	1	F	3-1	Isaac	Perez	Barstow	Christian	Miranda	Torrance
+boys	150	427	Cons. Round 3	1	F	8-1	Carlos	Salazar	Carson	Pete	Franz-Wilson	Cathedral City
+boys	157	428	Semifinal	0	D	5-3	Ethan	Ezra	Beverly Hills	Matthew	Montani	North Torrance
+boys	157	429	Semifinal	0	D	13-12	Salikh	Sagiev	Woodbridge	Arman	Gukasov	Granada Hills Charter
+boys	157	430	Cons. Round 3	1	INJ	2-3	Colton	McEnroe	West Torrance	Seamus	Chesterton	Redondo Union
+boys	157	431	Cons. Round 3	1	F	6-0	Brody	Coleman	Calabasas	Joseph	Palestino	Lawndale
+boys	157	432	Cons. Round 3	1	F	2-6	Issac	Perez Martinez	Carson	Colton	Linnebur	Redondo Union
+boys	157	433	Cons. Round 3	1	F	6-0	Isaac	Madrid	Torrance	Gabriel	Arevalo	Panorama
+boys	157	434	Cons. Round 3	1	F	6-3	Tilden	Monick	Agoura	Joaquin	Cueva	North Torrance
+boys	157	435	Cons. Round 3	1	F	7-6	John	Iskander	South Torrance	Jacob	Ravelo	North Torrance
+boys	165	436	Semifinal	0	T	19-4	Teagan	McRae	Mira Costa	Bethel	Anyaeto	Banning Senior
+boys	165	437	Semifinal	0	D	7-4	Leonidas	Nava	Barstow	Brian	Battulga	South Torrance
+boys	165	438	Cons. Round 3	1	F	6-0	Andrew	Soliz	Granite Hills	Bode	Lind	Agoura
+boys	165	439	Cons. Round 3	1	D	7-6	Miguel	Silva	Lawndale	Darey	Ceballos	Barstow
+boys	165	440	Cons. Round 3	1	F	5-1	Jonathan	Almog	Agoura	Josiah	Gomez	Cathedral City
+boys	165	441	Cons. Round 3	1	F	3-0	Ian	Hogan	Redondo Union	James	Soriano	Barstow
+boys	165	442	Cons. Round 3	1	T	15-0	Alexander	Aguinaga	Chatsworth	Aaron	Godoy	Redondo Union
+boys	165	443	Cons. Round 3	1	T	16-1	Daniel	Mushiegan	Burbank	Daniel	Gonzalez	Lawndale
+boys	175	444	Semifinal	0	F	3-0	Ishaan	Sekhon	Woodbridge	Malachi	Ioimo	South Torrance
+boys	175	445	Semifinal	0	F	3-0	Peter	Schwab	Loyola HS	Logan	Duldulao	West Torrance
+boys	175	446	Cons. Round 3	1	F	9-0	Santiago	Rodriguez	Barstow	David	Tuozo	Granada Hills Charter
+boys	175	447	Cons. Round 3	1	F	9-0	Kyle	Melville	Redondo Union	Elijah	Soliz	Granite Hills
+boys	175	448	Cons. Round 3	1	D	4-3	Kosiji	Mariscal	Redondo Union	Tyler	Mansfeld	Agoura
+boys	175	449	Cons. Round 3	1	F	7-2	Gio	Maggiotto	Loyola HS	Martin	Aghababyan	Burbank
+boys	175	450	Cons. Round 3	1	F	13-1	Daniel	Jones	Mira Costa	Joaquin	Carr	Franklin
+boys	175	451	Cons. Round 3	1	F	15-4	Brandon	Hernandez	Barstow	Cyrus	(B) Macauling	Carson
+boys	190	452	Semifinal	0	MF	0-0	Melvin	Cartagena	South Torrance	Mason	Cheng	Woodbridge
+boys	190	453	Semifinal	0	F	4-0	Dimitry	Sirotnik	Santa Monica	Daniel	Nafeh	Beverly Hills
+boys	190	454	Cons. Round 3	1	M	21-8	Aiden	Carranza	Chatsworth	Davit	Sargsyan	Burbank
+boys	190	455	Cons. Round 3	1	F	2-0	Benjamin	Harmon	Torrance	Damien	Pacheco	Carson
+boys	190	456	Cons. Round 3	1	F	9-0	Henry	Ching	North Torrance	Grabriel	Monzalvo	Panorama
+boys	190	457	Cons. Round 3	1	T	20-5	Elijah	Chavarria	Franklin	Taj	Granger	Agoura
+boys	190	458	Cons. Round 3	1	D	5-2	Riley	Caldwell	South Torrance	Lexx	Kim	Granada Hills Charter
+boys	190	459	Cons. Round 3	1	F	4-3	Daniel	Severiano	Channel Islands	Armen	Simonian	Burbank
+boys	215	460	Semifinal	0	D	6-5	Maximo	Nava	Barstow	Michael	Mack	Redondo Union
+boys	215	461	Semifinal	0	D	6-0	Jhamed	Babatunde-Bey	Granada Hills Charter	Samyar	Mohseni	Woodbridge
+boys	215	462	Cons. Round 3	1	F	8-5	Raymond	Braxton	Granite Hills	Christopher	Estevez	Banning Senior
+boys	215	463	Cons. Round 3	1	FF	0-0	Juan	Portillo	Chatsworth	Berk	Turkgench	Mira Costa
+boys	215	464	Cons. Round 3	1	F	11-0	Charlie	Khopshanosov	Burbank	Juan	Gonzalez	Cathedral City
+boys	215	465	Cons. Round 3	1	F	2-0	Tallen	Rodriguez	Redondo Union	Aiden	Moreno	Barstow
+boys	215	466	Cons. Round 3	1	F	3-2	Max	Cortes	West Torrance	William	Castillo	Barstow
+boys	215	467	Cons. Round 3	1	F	6-4	Santiago	Lara	Cathedral City	Aiden	Sharif	Agoura
+boys	285	468	Semifinal	0	F	9-2	Raiden	Omid	University High School (Irvine)	Rohan	Chougule	Redondo Union
+boys	285	469	Semifinal	0	D	2-1	Estevan	Vilchis	Franklin	Isaiah	Hernandez	Granite Hills
+boys	285	470	Cons. Round 3	1	F	3-0	Rocco	Simpson	Harvard Westlake	Daniel	Reed	Redondo Union
+boys	285	471	Cons. Round 3	1	F	3-0	Julian	Nieves	Cathedral City	Evander	Martinez	Loyola HS
+girls	100	472	Semifinal	0	F	10-1	Ivana	Rueda	North Torrance	Madison	Smith	Redondo Union
+girls	100	473	Semifinal	0	F	7-0	Leily	Alvarez	Banning Senior	Lucy	Warren	Redondo Union
+girls	100	474	Cons. Round 1	1	MF	0-0	Emberlyn	Seiler	Granite Hills	Gracie	Sanchez	Granada Hills Charter
+girls	100	475	Cons. Round 1	1	F	6-2	Kiannah	Quintana	Cathedral City	Lana	Alsharif	West Torrance
+girls	105	476	Semifinal	0	F	3-0	Addison	Renshaw	North	Kailani	Figueroa	Chatsworth
+girls	105	477	Semifinal	0	M	14-1	Esmeralda	Vega	North Torrance	Kendall	Martinez	Redondo Union
+girls	105	478	Cons. Round 3	1	F	8-0	Roxanna	Toscano	Banning Senior	Jay	Yap	South Torrance
+girls	105	479	Cons. Round 3	1	F	6-0	Hailey	Ruiz	Agoura	Sophia	Shinkai	Redondo Union
+girls	110	480	Semifinal	0	F	12-0	Adalyn	Lam-Lo	Woodbridge	Jocelyn	Laman	North Torrance
+girls	110	481	Semifinal	0	F	10-3	Elizabeth	Conaway	Barstow	Alana	Crispino	Agoura
+girls	110	482	Cons. Round 3	1	M	22-8	Miranda	Zapata	Barstow	Amira	Chyngyz	Woodbridge
+girls	110	483	Cons. Round 3	1	F	4-0	Natalia	Ferreyra	Banning Senior	Leila	Machado	Granada Hills Charter
+girls	115	484	Semifinal	0	F	2-3	Isabella	Hillier	Santa Monica	Emily	Lopez	North
+girls	115	485	Semifinal	0	T	25-8	Keira	Sumner	Redondo Union	Alexia	Ruiz	Banning Senior
+girls	115	486	Cons. Round 3	1	F	0-3	Olive	Hoffman	Agoura	Finley	Fushman	Woodbridge
+girls	115	487	Cons. Round 3	1	F	2-3	Samatha	Portillo	Chatsworth	Norina	Saita	Santa Monica
+girls	120	488	Semifinal	0	F	3-2	Kilee	Velasco	North Torrance	Bella	Leon	Granada Hills Charter
+girls	120	489	Semifinal	0	F	5-3	Destiny	MontVerde	North Torrance	Addison	Aoki	North Torrance
+girls	120	490	Cons. Round 1	1	F	3-0	Allison	Garcia	West Torrance	Amaya	Garcia	Granite Hills
+girls	125	491	Semifinal	0	F	3-0	Ziva	Jansen	Redondo Union	Sofia	Rivera	South Torrance
+girls	125	492	Semifinal	0	F	7-0	Trinity	Haro	Cathedral City	Hazel	Figueroa Ruiz	Chatsworth
+girls	125	493	Cons. Round 3	1	F	3-0	Niki	Starina	Agoura	Genesis	Hernandez	Lawndale
+girls	125	494	Cons. Round 3	1	F	16-4	Audrey	Sandoval	West Torrance	Natalie	Cortez	North Torrance
+girls	130	495	Semifinal	0	F	3-0	Lily	Grajeda	Banning Senior	Adheilyn	Perez	Granite Hills
+girls	130	496	Semifinal	0	F	3-0	Bella	Arzuaga	Redondo Union	Samantha	Adefna	Chatsworth
+girls	135	497	Semifinal	0	F	6-0	Zoey	Meyers	North Torrance	Caluhjay	Hardaway	Banning Senior
+girls	135	498	Semifinal	0	F	3-0	Ilinca	Nedelcu	Agoura	Aleksa	Fuentes	Panorama
+girls	135	499	Cons. Round 3	1	F	3-0	Ruby	Jasso	Panorama	Jaymee	Torres	Granite Hills
+girls	135	500	Cons. Round 3	1	F	3-0	Makayla	Pulido	Chatsworth	Mia	Lopez	Agoura
+girls	145	503	Semifinal	0	F	3-0	Abby	Varela	Woodbridge	Amber	Maya	Banning Senior
+girls	145	504	Semifinal	0	F	18-14	Zoe	Macias	Banning Senior	Gisselle	Navarro	North Torrance
+girls	155	505	Semifinal	0	F	3-0	Rebeka	Pizano	North	Leilah	Mojica	Banning Senior
+girls	155	506	Semifinal	0	F	3-0	Edith	Rivera	Granada Hills Charter	Josseline	Chavez	Lawndale
+girls	155	507	Cons. Round 1	1	F	3-0	Bahar	Singh	Calabasas	Alexa	Rivera	Cathedral City
+girls	170	508	Semifinal	0	F	3-0	Maya	Magana	Granada Hills Charter	Karissa	Garcia	Banning Senior
+girls	170	509	Semifinal	0	F	4-3	Morgan	Neill	Woodbridge	Claire	Garcia	Granite Hills
+girls	170	510	Cons. Round 3	1	F	9-2	Acieea	Lambert	Barstow	Samantha	Bae	West Torrance
+girls	170	511	Cons. Round 3	1	F	6-0	Mia	Chavez	Redondo Union	Nourane	Dhouib	South Torrance
+girls	235	514	Semifinal	0	F	3-0	Brylyn	Bell	North	Marisol	Acosta	Banning Senior
+girls	235	515	Semifinal	0	F	7-2	Layla	Marquez	Redondo Union	Miabella	Chavez	Banning Senior
+boys	106	516	Cons. Semi	1	T	16-1	Ishmael	Mendez	South Torrance	Greysen	Labang	North Torrance
+boys	106	517	Cons. Semi	1	T	18-0	Eli	Fuentes Reyes	Granite Hills	Azul	Carrillo	Franklin
+boys	113	518	Cons. Semi	1	T	18-1	Ryder	Basham	Redondo Union	Xavi	Franco	Barstow
+boys	113	519	Cons. Semi	1	M	12-3	Jacob	Miranda	Banning Senior	Vincent	Gastelum	Calabasas
+boys	120	520	Cons. Round 4	1	MF	0-0	Diego	Luna	Franklin	Jacob	Ratana	South Torrance
+boys	120	521	Cons. Round 4	1	F	10-0	Bradley	Pulvers	Redondo Union	Eduardo	Sanchez	Banning Senior
+boys	120	522	Cons. Round 4	1	F	5-2	Daniel	Asiss	Beverly Hills	Milan	Patrias	North Torrance
+boys	120	523	Cons. Round 4	1	F	4-3	Jake	Hart	Calabasas	Kaiden	Takeuchi	Burbank
+boys	126	524	Cons. Round 4	1	F	14-13	Jose	Escobar	Banning Senior	Kain	Kelley	North
+boys	126	525	Cons. Round 4	1	D	9-4	Jude	Brewer	Woodbridge	Ethan	Santos	South Torrance
+boys	126	526	Cons. Round 4	1	F	10-10	Jacob	Trujillo	Chatsworth	Idan	Franco	Calabasas
+boys	126	527	Cons. Round 4	1	D	10-4	Lazare	Imedashvili	Santa Monica	Nicholas	Matsuoka	West Torrance
+boys	132	528	Cons. Round 4	1	F	0-0	Isaiah	Ramirez	North Torrance	Aidan	Avedissian	Harvard Westlake
+boys	132	529	Cons. Round 4	1	M	13-3	Ivan	Gopar	Santa Monica	Alex	Pereira	Burbank
+boys	132	530	Cons. Round 4	1	D	8-6	James	Burtondoron	Santa Monica	Pedro	Lucas De Souza Assen	West Torrance
+boys	132	531	Cons. Round 4	1	D	10-6	Kacey	Niusuamalie	Redondo Union	Anthony	Cos	Redondo Union
+boys	138	532	Cons. Round 4	1	D	3-2	Cameron	Shinkai	Redondo Union	Joshua	Velasco	North Torrance
+boys	138	533	Cons. Round 4	1	F	14-6	Steffen	Rodgers	Agoura	Julian	Kim	South Torrance
+boys	138	534	Cons. Round 4	1	F	3-0	Kiran	King	South Torrance	Erickson	Lopez	Banning Senior
+boys	138	535	Cons. Round 4	1	F	9-9	Daniel	Upper	North Torrance	Jad	Sufian	Woodbridge
+boys	144	536	Cons. Round 4	1	F	3-0	Rabiullah	Mujadidi	Woodbridge	Bayley	Warren	South Torrance
+boys	144	537	Cons. Round 4	1	FF	0-0	Anthony	Fishoff	Franklin	Aaron	Tabeshpour	Calabasas
+boys	144	538	Cons. Round 4	1	D	14-7	Arjan	Singh	Calabasas	Amin	Zarghampour	Agoura
+boys	144	539	Cons. Round 4	1	D	6-2	Milo	Ikeda	Redondo Union	Patrick	Nazarian	Granada Hills Charter
+boys	150	540	Cons. Round 4	1	F	12-2	Jonathan	Barbosa	Redondo Union	Arman	Martisoyan	Burbank
+boys	150	541	Cons. Round 4	1	F	9-2	Danny	Torres Jr.	Chatsworth	Finn	Sandoval	Mira Costa
+boys	150	542	Cons. Round 4	1	F	7-0	Alfonso	Galvan	Banning Senior	Magomed-emin	Dzhukalaev	Woodbridge
+boys	150	543	Cons. Round 4	1	F	9-0	Isaac	Perez	Barstow	Carlos	Salazar	Carson
+boys	157	544	Cons. Round 4	1	D	10-6	Colton	McEnroe	West Torrance	Arman	Gukasov	Granada Hills Charter
+boys	157	545	Cons. Round 4	1	F	0-0	Brody	Coleman	Calabasas	Matthew	Montani	North Torrance
+boys	157	546	Cons. Round 4	1	F	5-1	Isaac	Madrid	Torrance	Issac	Perez Martinez	Carson
+boys	157	547	Cons. Round 4	1	D	8-6	John	Iskander	South Torrance	Tilden	Monick	Agoura
+boys	165	548	Cons. Round 4	1	F	6-0	Brian	Battulga	South Torrance	Andrew	Soliz	Granite Hills
+boys	165	549	Cons. Round 4	1	F	6-0	Bethel	Anyaeto	Banning Senior	Miguel	Silva	Lawndale
+boys	165	550	Cons. Round 4	1	F	3-0	Jonathan	Almog	Agoura	Ian	Hogan	Redondo Union
+boys	165	551	Cons. Round 4	1	M	13-4	Alexander	Aguinaga	Chatsworth	Daniel	Mushiegan	Burbank
+boys	175	552	Cons. Round 4	1	F	4-16	Santiago	Rodriguez	Barstow	Logan	Duldulao	West Torrance
+boys	175	553	Cons. Round 4	1	F	3-0	Malachi	Ioimo	South Torrance	Kyle	Melville	Redondo Union
+boys	175	554	Cons. Round 4	1	M	12-4	Kosiji	Mariscal	Redondo Union	Gio	Maggiotto	Loyola HS
+boys	175	555	Cons. Round 4	1	F	7-3	Daniel	Jones	Mira Costa	Brandon	Hernandez	Barstow
+boys	190	556	Cons. Round 4	1	D	5-0	Daniel	Nafeh	Beverly Hills	Aiden	Carranza	Chatsworth
+boys	190	557	Cons. Round 4	1	F	16-0	Mason	Cheng	Woodbridge	Benjamin	Harmon	Torrance
+boys	190	558	Cons. Round 4	1	F	9-2	Henry	Ching	North Torrance	Elijah	Chavarria	Franklin
+boys	190	559	Cons. Round 4	1	F	4-0	Daniel	Severiano	Channel Islands	Riley	Caldwell	South Torrance
+boys	215	560	Cons. Round 4	1	F	11-2	Samyar	Mohseni	Woodbridge	Raymond	Braxton	Granite Hills
+boys	215	561	Cons. Round 4	1	MF	0-0	Juan	Portillo	Chatsworth	Michael	Mack	Redondo Union
+boys	215	562	Cons. Round 4	1	D	9-5	Charlie	Khopshanosov	Burbank	Tallen	Rodriguez	Redondo Union
+boys	215	563	Cons. Round 4	1	F	2-0	Santiago	Lara	Cathedral City	Max	Cortes	West Torrance
+boys	285	564	Cons. Semi	1	F	0-0	Rohan	Chougule	Redondo Union	Rocco	Simpson	Harvard Westlake
+boys	285	565	Cons. Semi	1	F	3-0	Julian	Nieves	Cathedral City	Isaiah	Hernandez	Granite Hills
+girls	100	566	Cons. Semi	1	F	3-0	Lucy	Warren	Redondo Union	Emberlyn	Seiler	Granite Hills
+girls	100	567	Cons. Semi	1	F	0-0	Kiannah	Quintana	Cathedral City	Madison	Smith	Redondo Union
+girls	105	568	Cons. Semi	1	F	7-3	Kailani	Figueroa	Chatsworth	Roxanna	Toscano	Banning Senior
+girls	105	569	Cons. Semi	1	D	11-5	Kendall	Martinez	Redondo Union	Hailey	Ruiz	Agoura
+girls	110	570	Cons. Semi	1	D	5-2	Jocelyn	Laman	North Torrance	Miranda	Zapata	Barstow
+girls	110	571	Cons. Semi	1	F	4-0	Natalia	Ferreyra	Banning Senior	Alana	Crispino	Agoura
+girls	115	572	Cons. Semi	1	F	6-0	Emily	Lopez	North	Olive	Hoffman	Agoura
+girls	115	573	Cons. Semi	1	F	10-4	Samatha	Portillo	Chatsworth	Alexia	Ruiz	Banning Senior
+girls	120	574	Cons. Semi	1	F	4-3	Addison	Aoki	North Torrance	Allison	Garcia	West Torrance
+girls	120	575	Cons. Semi	1	F	3-0	Bella	Leon	Granada Hills Charter	Roxy	Garcia	Banning Senior
+girls	125	576	Cons. Semi	1	F	9-4	Sofia	Rivera	South Torrance	Niki	Starina	Agoura
+girls	125	577	Cons. Semi	1	F	3-0	Hazel	Figueroa Ruiz	Chatsworth	Audrey	Sandoval	West Torrance
+girls	130	578	Cons. Semi	1	F	6-0	Samantha	Adefna	Chatsworth	Katelin	Aguinaga	Chatsworth
+girls	130	579	Cons. Semi	1	F	0-0	Adheilyn	Perez	Granite Hills	Evita	Machuca	Barstow
+girls	135	580	Cons. Semi	1	F	3-0	Ruby	Jasso	Panorama	Caluhjay	Hardaway	Banning Senior
+girls	135	581	Cons. Semi	1	F	7-1	Aleksa	Fuentes	Panorama	Makayla	Pulido	Chatsworth
+girls	145	582	Cons. Semi	1	M	18-6	Amber	Maya	Banning Senior	Gianna	Jordan	South Torrance
+girls	155	583	Cons. Semi	1	F	7-0	Josseline	Chavez	Lawndale	Runo	Okagbare	South Torrance
+girls	155	584	Cons. Semi	1	F	10-6	Bahar	Singh	Calabasas	Leilah	Mojica	Banning Senior
+girls	170	585	Cons. Semi	1	F	2-3	Karissa	Garcia	Banning Senior	Acieea	Lambert	Barstow
+girls	170	586	Cons. Semi	1	F	3-0	Claire	Garcia	Granite Hills	Mia	Chavez	Redondo Union
+girls	235	587	Cons. Semi	1	F	3-1	Miabella	Chavez	Banning Senior	Justice	Jones	Lawndale
+girls	235	588	Cons. Semi	1	F	3-4	Marisol	Acosta	Banning Senior	Olivia	Folsom	West Torrance
+boys	106	589	1st Place Match	0	F	12-2	Kayne	Dadivas	West Torrance	Dwyane	Nguyen	Woodbridge
+boys	106	590	3rd Place Match	1	D	9-5	Ishmael	Mendez	South Torrance	Eli	Fuentes Reyes	Granite Hills
+boys	106	591	5th Place Match	1	D	2-1	Greysen	Labang	North Torrance	Azul	Carrillo	Franklin
+boys	113	592	1st Place Match	0	T	19-3	Junior	Lopez	Banning Senior	Issa	Saito	West Torrance
+boys	113	593	3rd Place Match	1	M	12-1	Ryder	Basham	Redondo Union	Jacob	Miranda	Banning Senior
+boys	113	594	5th Place Match	1	D	11-5	Vincent	Gastelum	Calabasas	Xavi	Franco	Barstow
+boys	120	595	1st Place Match	0	T	18-3	David	Bravo	Carson	Joel	Frias	North Torrance
+boys	120	596	3rd Place Match	1	M	16-3	Bradley	Pulvers	Redondo Union	Diego	Luna	Franklin
+boys	120	597	5th Place Match	1	MF	0-0	Eduardo	Sanchez	Banning Senior	Jacob	Ratana	South Torrance
+boys	120	598	Consolation 1st	1	F	0-3	Jake	Hart	Calabasas	Daniel	Asiss	Beverly Hills
+boys	126	599	1st Place Match	0	F	0-0	Cash	Blackwell	Granite Hills	Sawyer	Ross	South Torrance
+boys	126	600	3rd Place Match	1	D	9-2	Jose	Escobar	Banning Senior	Jude	Brewer	Woodbridge
+boys	126	601	5th Place Match	1	D	13-7	Kain	Kelley	North	Ethan	Santos	South Torrance
+boys	126	602	Consolation 1st	1	MF	0-0	Jacob	Trujillo	Chatsworth	Lazare	Imedashvili	Santa Monica
+boys	132	603	1st Place Match	0	T	18-3	Christopher	Roos	Calabasas	Caleb	Cornejo	Franklin
+boys	132	604	3rd Place Match	1	M	17-7	Ivan	Gopar	Santa Monica	Isaiah	Ramirez	North Torrance
+boys	132	605	5th Place Match	1	M	9-1	Alex	Pereira	Burbank	Aidan	Avedissian	Harvard Westlake
+boys	132	606	Consolation 1st	1	F	12-8	Kacey	Niusuamalie	Redondo Union	James	Burtondoron	Santa Monica
+boys	138	607	1st Place Match	0	T	17-2	Caden	Garriott	South Torrance	Dylan	Brown	Redondo Union
+boys	138	608	3rd Place Match	1	F	3-0	Cameron	Shinkai	Redondo Union	Steffen	Rodgers	Agoura
+boys	138	609	5th Place Match	1	T	17-2	Joshua	Velasco	North Torrance	Julian	Kim	South Torrance
+boys	138	610	Consolation 1st	1	F	11-1	Kiran	King	South Torrance	Daniel	Upper	North Torrance
+boys	144	611	1st Place Match	0	F	2-3	Rufus	Ekberg	Santa Monica	Paul	Valdes	Redondo Union
+boys	144	612	3rd Place Match	1	D	10-8	Anthony	Fishoff	Franklin	Rabiullah	Mujadidi	Woodbridge
+boys	144	613	5th Place Match	1	FF	0-0	Bayley	Warren	South Torrance	Aaron	Tabeshpour	Calabasas
+boys	144	614	Consolation 1st	1	F	8-15	Milo	Ikeda	Redondo Union	Arjan	Singh	Calabasas
+boys	150	615	1st Place Match	0	T	16-1	Joshua	Rosas	North Torrance	Noah	Trujillo	Calabasas
+boys	150	616	3rd Place Match	1	F	5-5	Jonathan	Barbosa	Redondo Union	Danny	Torres Jr.	Chatsworth
+boys	150	617	5th Place Match	1	MF	0-0	Arman	Martisoyan	Burbank	Finn	Sandoval	Mira Costa
+boys	150	618	Consolation 1st	1	T	17-2	Alfonso	Galvan	Banning Senior	Isaac	Perez	Barstow
+boys	157	619	1st Place Match	0	D	7-2	Salikh	Sagiev	Woodbridge	Ethan	Ezra	Beverly Hills
+boys	157	620	3rd Place Match	1	F	3-0	Brody	Coleman	Calabasas	Colton	McEnroe	West Torrance
+boys	157	621	5th Place Match	1	D	7-1	Arman	Gukasov	Granada Hills Charter	Matthew	Montani	North Torrance
+boys	157	622	Consolation 1st	1	F	7-5	John	Iskander	South Torrance	Isaac	Madrid	Torrance
+boys	165	623	1st Place Match	0	D	11-6	Teagan	McRae	Mira Costa	Leonidas	Nava	Barstow
+boys	165	624	3rd Place Match	1	F	10-1	Brian	Battulga	South Torrance	Bethel	Anyaeto	Banning Senior
+boys	165	625	5th Place Match	1	T	16-0	Andrew	Soliz	Granite Hills	Miguel	Silva	Lawndale
+boys	165	626	Consolation 1st	1	D	7-6	Jonathan	Almog	Agoura	Alexander	Aguinaga	Chatsworth
+boys	175	627	1st Place Match	0	D	8-1	Ishaan	Sekhon	Woodbridge	Peter	Schwab	Loyola HS
+boys	175	628	3rd Place Match	1	F	6-5	Santiago	Rodriguez	Barstow	Malachi	Ioimo	South Torrance
+boys	175	629	5th Place Match	1	F	3-0	Logan	Duldulao	West Torrance	Kyle	Melville	Redondo Union
+boys	175	630	Consolation 1st	1	D	4-3	Kosiji	Mariscal	Redondo Union	Daniel	Jones	Mira Costa
+boys	190	631	1st Place Match	0	F	8-3	Melvin	Cartagena	South Torrance	Dimitry	Sirotnik	Santa Monica
+boys	190	632	3rd Place Match	1	MF	0-0	Daniel	Nafeh	Beverly Hills	Mason	Cheng	Woodbridge
+boys	190	633	5th Place Match	1	F	10-5	Benjamin	Harmon	Torrance	Aiden	Carranza	Chatsworth
+boys	190	634	Consolation 1st	1	F	7-0	Henry	Ching	North Torrance	Daniel	Severiano	Channel Islands
+boys	215	635	1st Place Match	0	D	4-0	Jhamed	Babatunde-Bey	Granada Hills Charter	Maximo	Nava	Barstow
+boys	215	636	3rd Place Match	1	F	5-0	Samyar	Mohseni	Woodbridge	Juan	Portillo	Chatsworth
+boys	215	637	5th Place Match	1	F	1-0	Raymond	Braxton	Granite Hills	Michael	Mack	Redondo Union
+boys	215	638	Consolation 1st	1	F	8-1	Charlie	Khopshanosov	Burbank	Santiago	Lara	Cathedral City
+boys	285	639	1st Place Match	0	F	3-0	Raiden	Omid	University High School (Irvine)	Estevan	Vilchis	Franklin
+boys	285	640	3rd Place Match	1	F	3-2	Julian	Nieves	Cathedral City	Rohan	Chougule	Redondo Union
+boys	285	641	5th Place Match	1	MF	0-0	Rocco	Simpson	Harvard Westlake	Isaiah	Hernandez	Granite Hills
+girls	100	642	1st Place Match	0	T	18-3	Ivana	Rueda	North Torrance	Leily	Alvarez	Banning Senior
+girls	100	643	3rd Place Match	1	M	10-0	Lucy	Warren	Redondo Union	Kiannah	Quintana	Cathedral City
+girls	100	644	5th Place Match	1	F	6-1	Madison	Smith	Redondo Union	Emberlyn	Seiler	Granite Hills
+girls	105	645	1st Place Match	0	M	14-3	Addison	Renshaw	North	Esmeralda	Vega	North Torrance
+girls	105	646	3rd Place Match	1	F	3-0	Kendall	Martinez	Redondo Union	Kailani	Figueroa	Chatsworth
+girls	105	647	5th Place Match	1	F	3-0	Roxanna	Toscano	Banning Senior	Hailey	Ruiz	Agoura
+girls	110	648	1st Place Match	0	F	3-0	Adalyn	Lam-Lo	Woodbridge	Elizabeth	Conaway	Barstow
+girls	110	649	3rd Place Match	1	M	16-3	Jocelyn	Laman	North Torrance	Natalia	Ferreyra	Banning Senior
+girls	110	650	5th Place Match	1	D	9-4	Miranda	Zapata	Barstow	Alana	Crispino	Agoura
+girls	115	651	1st Place Match	0	D	10-8	Keira	Sumner	Redondo Union	Isabella	Hillier	Santa Monica
+girls	115	652	3rd Place Match	1	T	16-0	Samatha	Portillo	Chatsworth	Emily	Lopez	North
+girls	115	653	5th Place Match	1	F	3-0	Alexia	Ruiz	Banning Senior	Olive	Hoffman	Agoura
+girls	120	654	1st Place Match	0	F	5-0	Kilee	Velasco	North Torrance	Destiny	MontVerde	North Torrance
+girls	120	655	3rd Place Match	1	F	5-0	Bella	Leon	Granada Hills Charter	Addison	Aoki	North Torrance
+girls	120	656	5th Place Match	1	F	3-0	Roxy	Garcia	Banning Senior	Allison	Garcia	West Torrance
+girls	125	657	1st Place Match	0	M	12-0	Ziva	Jansen	Redondo Union	Trinity	Haro	Cathedral City
+girls	125	658	3rd Place Match	1	F	9-6	Hazel	Figueroa Ruiz	Chatsworth	Sofia	Rivera	South Torrance
+girls	125	659	5th Place Match	1	F	12-3	Audrey	Sandoval	West Torrance	Niki	Starina	Agoura
+girls	130	660	1st Place Match	0	F	3-3	Bella	Arzuaga	Redondo Union	Lily	Grajeda	Banning Senior
+girls	130	661	3rd Place Match	1	F	8-0	Samantha	Adefna	Chatsworth	Adheilyn	Perez	Granite Hills
+girls	130	662	5th Place Match	1	F	4-0	Katelin	Aguinaga	Chatsworth	Evita	Machuca	Barstow
+girls	135	663	1st Place Match	0	F	3-0	Zoey	Meyers	North Torrance	Ilinca	Nedelcu	Agoura
+girls	135	664	3rd Place Match	1	F	10-1	Ruby	Jasso	Panorama	Aleksa	Fuentes	Panorama
+girls	135	665	5th Place Match	1	F	8-0	Caluhjay	Hardaway	Banning Senior	Makayla	Pulido	Chatsworth
+girls	145	666	1st Place Match	0	F	3-0	Abby	Varela	Woodbridge	Zoe	Macias	Banning Senior
+girls	145	667	3rd Place Match	1	F	0-0	Gisselle	Navarro	North Torrance	Amber	Maya	Banning Senior
+girls	155	669	1st Place Match	0	F	3-1	Edith	Rivera	Granada Hills Charter	Rebeka	Pizano	North
+girls	155	670	3rd Place Match	1	F	3-0	Josseline	Chavez	Lawndale	Bahar	Singh	Calabasas
+girls	155	671	5th Place Match	1	F	5-6	Leilah	Mojica	Banning Senior	Runo	Okagbare	South Torrance
+girls	170	672	1st Place Match	0	F	5-0	Maya	Magana	Granada Hills Charter	Morgan	Neill	Woodbridge
+girls	170	673	3rd Place Match	1	F	4-5	Claire	Garcia	Granite Hills	Karissa	Garcia	Banning Senior
+girls	170	674	5th Place Match	1	F	6-0	Acieea	Lambert	Barstow	Mia	Chavez	Redondo Union
+girls	235	675	1st Place Match	0	F	3-0	Brylyn	Bell	North	Layla	Marquez	Redondo Union
+girls	235	676	3rd Place Match	1	F	3-0	Miabella	Chavez	Banning Senior	Marisol	Acosta	Banning Senior
+girls	235	677	5th Place Match	1	F	4-0	Olivia	Folsom	West Torrance	Justice	Jones	Lawndale

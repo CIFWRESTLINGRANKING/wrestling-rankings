@@ -1,0 +1,355 @@
+# event: Glendora Girls Thanksgiving Throwdown
+# date: 2026-11-21
+# source: flowrestling event-hub 16379720, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	3	Champ. Round 1	0	F	3-0	Maverick	Allen	Cerritos	Arleth	Leon	Glendora
+girls	100	4	Champ. Round 1	0	F	7-0	Jana	Al Achkar	Torrance	Inaaya	Kahn	Chaffey
+girls	100	5	Champ. Round 1	0	D	10-7	Eva	Cigarroa	Imperial	Samantha	Ramirez	Torrance
+girls	100	6	Champ. Round 1	0	M	20-7	Selena	Ayala	Imperial	Gennesis	Ortiz	Cabrillo/Long Beach
+girls	100	7	Champ. Round 1	0	T	19-2	Lilah	Steinberg	Aliso Niguel	Emilia	Arellano	Alta Loma
+girls	105	8	Champ. Round 1	0	F	6-2	Hayley	Pascua	Aliso Niguel	Cheyenne	Kelly	Diamond Ranch
+girls	105	9	Champ. Round 1	0	F	3-0	Malia	S. Quirante	Walnut	Arianna	Salcido	San Bernardino
+girls	110	10	Champ. Round 1	0	M	19-9	Ashley	Mariano	Ayala	Alizee	Garcia Arrieta	Aliso Niguel
+girls	110	11	Champ. Round 1	0	F	11-3	Charlotte	Graham	El Camino Real	Madison	Person	Cajon
+girls	110	12	Champ. Round 1	0	T	17-2	Savannah	Ruiz-Heller	Simi Valley	Miranda	Ayu Pop	Valencia (Placentia)
+girls	110	13	Champ. Round 1	0	D	9-2	Noriko	Alvarez	Walnut	Liberty	Ramirez	Bonita
+girls	115	14	Champ. Round 1	0	F	3-0	Lily	Garcia	Torrance	Maya	Marquez	Walnut
+girls	115	15	Champ. Round 1	0	F	4-0	Leah	Perez	San Dimas	Ursula	Mongai	Aliso Niguel
+girls	115	16	Champ. Round 1	0	D	7-4	Mia	Vasquez	Walnut	Yeva	Tam	Irvine
+girls	115	17	Champ. Round 1	0	M	16-5	Jaylyn	Gonzales	Ayala	Makenna	Clark	Diamond Ranch
+girls	115	18	Champ. Round 1	0	F	3-0	Olivia	Attanasio	Walnut	Sophia	Canete	Torrance
+girls	120	19	Champ. Round 1	0	F	5-0	Jaylene	Bedran	El Camino Real	Leala	Mikhailidis	Chaffey
+girls	120	20	Champ. Round 1	0	F	3-0	Alyssa	Alcala	Simi Valley	Bella	Martinez-Huerta	Glendora
+girls	120	21	Champ. Round 1	0	F	10-3	Stella	Paniagua	Torrance	Alicia	Perez	San Dimas
+girls	120	22	Champ. Round 1	0	T	21-5	Addison	Chaires	Bonita	Jennifer	Vasquez	Sierra Vista
+girls	120	23	Champ. Round 1	0	F	10-1	Emma	Trevino	Aliso Niguel	Jade	Mendez	San Dimas
+girls	120	24	Champ. Round 1	0	F	3-0	Carys	Fitisemanu	Torrance	Chloe	Shi	Mark Keppel
+girls	120	25	Champ. Round 1	0	F	11-1	Ashley	Chiang	Irvine	Taaliah	Ali	Simi Valley
+girls	125	26	Champ. Round 1	0	F	3-0	Zoe	Lopez	Charter Oak	Jessie	Cleveland	Alta Loma
+girls	125	27	Champ. Round 1	0	M	13-4	Izara	Anguiano	Bonita	Zoe	Artia	Ayala
+girls	125	28	Champ. Round 1	0	F	7-0	Natalia	Carchi	Simi Valley	Samantha	Ruiz	Cajon
+girls	125	29	Champ. Round 1	0	F	8-0	Emma	Kanazawa-Wood	Irvine	Jenessy	Abasta	San Dimas
+girls	125	30	Champ. Round 1	0	F	3-0	Emily	Huerta	Chaffey	Daisy	Armenta Cruz	San Bernardino
+girls	125	31	Champ. Round 1	0	F	3-1	Alice	Kim	Cypress	Sofia	Quintana	Glendora
+girls	125	32	Champ. Round 1	0	F	5-4	Isabelle	Gomez	Torrance	Jaylene	Lopez	Cajon
+girls	125	33	Champ. Round 1	0	F	3-0	Wanyu	Chen	Valencia (Placentia)	Xilai	Jin	Cerritos
+girls	130	34	Champ. Round 1	0	F	3-0	Ainiya	Davis	Irvine	Emarie	Ramirez	Chaffey
+girls	130	35	Champ. Round 1	0	F	3-0	Dalilah	Villasenor	Torrance	Carlie	Veas	San Dimas
+girls	130	36	Champ. Round 1	0	F	3-0	Emma	Quepons	Walnut	Ryan	Simily	Simi Valley
+girls	130	37	Champ. Round 1	0	F	6-0	Sommer	Aossey	Aliso Niguel	Makenzie	Mccowan	Cypress
+girls	135	38	Champ. Round 1	0	F	3-0	Olivia	Cervantes	Bonita	Amber	Ko	Ayala
+girls	135	39	Champ. Round 1	0	F	3-0	Vienna	Meshkati	Aliso Niguel	Marley	Keating	El Camino Real
+girls	135	40	Champ. Round 1	0	F	6-0	Dakota	Duran	San Dimas	Vasquez	Gybanzia	Imperial
+girls	135	41	Champ. Round 1	0	F	3-1	Delaney	McGowwan	Alta Loma	Saige	Souza	Cypress
+girls	135	42	Champ. Round 1	0	F	3-0	Faith	Endres	La Quinta l (La Quinta)	Cloe	Phung	Mark Keppel
+girls	135	43	Champ. Round 1	0	F	10-1	Briana	Mendez	San Bernardino	Rosa	Ordorica	Sierra Vista
+girls	135	44	Champ. Round 1	0	F	7-0	Zhaylee	Yamanashi	Cerritos	Ebony	Smith	San Dimas
+girls	135	45	Champ. Round 1	0	F	6-1	Solano	Alana	Alta Loma	Sepi	Gheibollah	Aliso Niguel
+girls	140	46	Champ. Round 1	0	F	3-0	Camila	Partida	Imperial	Madison	Moore	San Dimas
+girls	140	47	Champ. Round 1	0	F	3-0	Iris	Allman	Buena Park	Amaris	Reyes	La Quinta l (La Quinta)
+girls	155	48	Champ. Round 1	0	F	3-0	Trinity	Khanna	Simi Valley	Jakailah	Horne	Cabrillo/Long Beach
+girls	170	49	Champ. Round 1	0	F	3-0	Guadalupe	Abarca	Valencia (Placentia)	Kallie	Ramirez	San Bernardino
+girls	170	50	Champ. Round 1	0	F	11-8	Raven	Apodaca	Cypress	Ireland	Skadron-Willmon	El Camino Real
+girls	170	51	Champ. Round 1	0	F	4-3	Sarah	Aviles	Aliso Niguel	Eden	Williams	Glendora
+girls	170	52	Champ. Round 1	0	F	3-0	Izabella	Uriarte	San Bernardino	Izabella	Aguilar	Alta Loma
+girls	235	53	Champ. Round 1	0	F	7-0	Yarely	Vasquez	Imperial	Aurora	Viera-Montoya	Diamond Ranch
+girls	235	54	Champ. Round 1	0	F	3-0	Emma	Hines	Cypress	Rosalie	Hernandez	Cerritos
+girls	235	55	Champ. Round 1	0	F	3-0	Ailish	Nawawieh	Buena Park	Allison	Lopez-Cortes	Torrance
+girls	235	56	Champ. Round 1	0	F	5-0	Lacey	Hernandez	Walnut	Valentina	Gallegos	Chaffey
+girls	235	57	Champ. Round 1	0	F	5-0	Trinity	Bryant	San Bernardino	Emily	Morales	Sierra Vista
+girls	100	60	Quarterfinal	0	T	19-4	Maverick	Allen	Cerritos	Jana	Al Achkar	Torrance
+girls	100	61	Cons. Round 1	1	F	7-0	Arleth	Leon	Glendora	Inaaya	Kahn	Chaffey
+girls	100	62	Quarterfinal	0	F	4-8	Eva	Cigarroa	Imperial	Marissa	Ampude	Cabrillo/Long Beach
+girls	100	63	Quarterfinal	0	D	12-7	Summer	Do	Walnut	Selena	Ayala	Imperial
+girls	100	64	Quarterfinal	0	F	10-1	Lilah	Steinberg	Aliso Niguel	Serena	Delgado	El Camino Real
+girls	105	65	Champ. Round 2	0	F	10-4	Emily	Prince	Irvine	Audrey	De La Rosa	Bonita
+girls	105	66	Champ. Round 2	0	F	7-7	Maile	Anantasin	Mark Keppel	Giselle	Vera	San Dimas
+girls	105	67	Champ. Round 2	0	T	17-0	Camiel	Guizar	La Quinta l (La Quinta)	Elianna	Saculles	El Camino Real
+girls	105	68	Champ. Round 2	0	T	15-0	Malia	S. Quirante	Walnut	Mia	Leyva	Sierra Vista
+girls	105	69	Champ. Round 2	0	F	13-1	Kamilah	Ocasio	Charter Oak	Isabel	Bain	Torrance
+girls	105	70	Champ. Round 2	0	T	19-4	Tracy	Ogbodu	El Camino Real	Alaina	Aguilar	Bonita
+girls	105	71	Champ. Round 2	0	F	3-0	Sophia	Zubia	Ayala	Misha	Vahdat	Aliso Niguel
+girls	110	72	Champ. Round 2	0	F	13-3	Juliana	Reyes	Cabrillo/Long Beach	Jazlyn	Torres	San Dimas
+girls	110	73	Champ. Round 2	0	F	3-0	Kendra	Galvez	Torrance	Ashley	Mariano	Ayala
+girls	110	74	Champ. Round 2	0	F	5-0	Sienna	Guzman	Bonita	Gisele	Duran	La Quinta l (La Quinta)
+girls	110	75	Champ. Round 2	0	F	8-2	Lacey	Sua	Simi Valley	Charlotte	Graham	El Camino Real
+girls	110	76	Champ. Round 2	0	F	6-1	Savannah	Ruiz-Heller	Simi Valley	Amelia	Vuong	Mark Keppel
+girls	110	77	Champ. Round 2	0	F	3-0	Abby	Nunez	Alta Loma	Violet	Gomez	Cabrillo/Long Beach
+girls	110	78	Champ. Round 2	0	F	3-0	Emma	Navarro	Ayala	Layla	Reed-Santoy	Simi Valley
+girls	110	79	Champ. Round 2	0	F	13-2	Ashley	Gomez	Imperial	Noriko	Alvarez	Walnut
+girls	115	80	Champ. Round 2	0	F	3-0	Rosalinda	Santos Martinez	Imperial	Averi	Torres	Ayala
+girls	115	81	Champ. Round 2	0	F	3-0	Lily	Garcia	Torrance	Jayla	Iraeta	San Dimas
+girls	115	82	Champ. Round 2	0	F	6-1	Avery	Tessandore	La Quinta l (La Quinta)	Leah	Perez	San Dimas
+girls	115	83	Champ. Round 2	0	F	3-0	Mia	Vasquez	Walnut	Alice	Benedict	Alta Loma
+girls	115	84	Champ. Round 2	0	F	3-0	Jaylyn	Gonzales	Ayala	Allison	Ruiz	Alta Loma
+girls	115	85	Champ. Round 2	0	F	7-3	Arianna	Contreras	San Dimas	Karina	Pinto	Simi Valley
+girls	115	86	Champ. Round 2	0	F	9-0	Natalee	Lopez	Alta Loma	Iris	Sanchez	Sierra Vista
+girls	115	87	Champ. Round 2	0	F	3-0	Olivia	Attanasio	Walnut	Cymphoni	Patterson	Aliso Niguel
+girls	120	88	Quarterfinal	0	F	3-0	Jaylene	Bedran	El Camino Real	Alyssa	Alcala	Simi Valley
+girls	120	89	Cons. Round 1	1	F	8-6	Leala	Mikhailidis	Chaffey	Bella	Martinez-Huerta	Glendora
+girls	120	90	Quarterfinal	0	F	3-0	Sadie	Tandy	Aliso Niguel	Stella	Paniagua	Torrance
+girls	120	91	Quarterfinal	0	F	3-0	Addison	Chaires	Bonita	Emma	Trevino	Aliso Niguel
+girls	120	92	Cons. Round 1	1	F	11-2	Jennifer	Vasquez	Sierra Vista	Jade	Mendez	San Dimas
+girls	120	93	Quarterfinal	0	F	11-0	Ashley	Chiang	Irvine	Carys	Fitisemanu	Torrance
+girls	120	94	Cons. Round 1	1	F	10-0	Chloe	Shi	Mark Keppel	Taaliah	Ali	Simi Valley
+girls	125	95	Quarterfinal	0	F	3-0	Zoe	Lopez	Charter Oak	Izara	Anguiano	Bonita
+girls	125	96	Cons. Round 1	1	F	3-0	Zoe	Artia	Ayala	Jessie	Cleveland	Alta Loma
+girls	125	97	Quarterfinal	0	F	4-6	Emma	Kanazawa-Wood	Irvine	Natalia	Carchi	Simi Valley
+girls	125	98	Cons. Round 1	1	F	9-7	Jenessy	Abasta	San Dimas	Samantha	Ruiz	Cajon
+girls	125	99	Quarterfinal	0	F	9-0	Emily	Huerta	Chaffey	Alice	Kim	Cypress
+girls	125	100	Cons. Round 1	1	F	6-1	Daisy	Armenta Cruz	San Bernardino	Sofia	Quintana	Glendora
+girls	125	101	Quarterfinal	0	F	3-0	Wanyu	Chen	Valencia (Placentia)	Isabelle	Gomez	Torrance
+girls	125	102	Cons. Round 1	1	T	17-1	Jaylene	Lopez	Cajon	Xilai	Jin	Cerritos
+girls	130	103	Quarterfinal	0	F	13-2	Ainiya	Davis	Irvine	Alma	Avina	Alta Loma
+girls	130	104	Quarterfinal	0	F	6-0	Dalilah	Villasenor	Torrance	Vanessa	Gutierrez	Walnut
+girls	130	105	Quarterfinal	0	D	10-8	Emma	Quepons	Walnut	Myla	Stiteler	Bonita
+girls	130	106	Quarterfinal	0	F	6-1	Sommer	Aossey	Aliso Niguel	Jasmine	Jimenez	Cabrillo/Long Beach
+girls	135	107	Quarterfinal	0	F	3-3	Vienna	Meshkati	Aliso Niguel	Olivia	Cervantes	Bonita
+girls	135	108	Cons. Round 1	1	F	5-3	Amber	Ko	Ayala	Marley	Keating	El Camino Real
+girls	135	109	Quarterfinal	0	F	14-2	Delaney	McGowwan	Alta Loma	Dakota	Duran	San Dimas
+girls	135	110	Cons. Round 1	1	F	9-11	Saige	Souza	Cypress	Vasquez	Gybanzia	Imperial
+girls	135	111	Quarterfinal	0	F	15-4	Faith	Endres	La Quinta l (La Quinta)	Briana	Mendez	San Bernardino
+girls	135	112	Cons. Round 1	1	F	8-0	Cloe	Phung	Mark Keppel	Rosa	Ordorica	Sierra Vista
+girls	135	113	Quarterfinal	0	F	6-0	Zhaylee	Yamanashi	Cerritos	Solano	Alana	Alta Loma
+girls	135	114	Cons. Round 1	1	F	5-0	Ebony	Smith	San Dimas	Sepi	Gheibollah	Aliso Niguel
+girls	140	115	Quarterfinal	0	F	3-0	Alison	Chavez	Walnut	Lilly	Costante	Alta Loma
+girls	140	116	Quarterfinal	0	F	6-1	Danna	Marquez	Aliso Niguel	Camila	Partida	Imperial
+girls	140	117	Quarterfinal	0	F	3-0	Iris	Allman	Buena Park	Youstina	Shokry	Alta Loma
+girls	140	118	Quarterfinal	0	F	5-0	Sarah	Selby	Bonita	Melanie	Ledesma	Cabrillo/Long Beach
+girls	145	119	Quarterfinal	0	F	9-1	Bella	Lyrse	Cypress	Paulina	Reyes	Sierra Vista
+girls	145	120	Quarterfinal	0	F	5-0	Kami	Zavaleta	Aliso Niguel	Kaidynn	Ramirez	Imperial
+girls	145	121	Quarterfinal	0	F	3-1	Bella	Barrera	Alta Loma	Prabhpreet	Kaur	Walnut
+girls	145	122	Quarterfinal	0	F	3-0	Leilani	Reyes	Glendora	Hyun	Jin Kim	Irvine
+girls	155	123	Champ. Round 2	0	T	21-6	Andie	Munoz	La Quinta l (La Quinta)	Kaysi	Diaz	Glendora
+girls	155	124	Champ. Round 2	0	F	3-0	Isabella	Chavarin	Ayala	Alexah	Figueroa	Sierra Vista
+girls	155	125	Champ. Round 2	0	F	11-3	Yasmeen	Aossey	Aliso Niguel	Nel	Flores	San Bernardino
+girls	155	126	Champ. Round 2	0	F	3-0	Trinity	Khanna	Simi Valley	Julia	Vargas	Imperial
+girls	155	127	Champ. Round 2	0	F	18-4	Karina	Camera	San Dimas	Aubrey	Montoya	Sierra Vista
+girls	155	128	Champ. Round 2	0	F	9-1	Isela	Montes	Chaffey	Nancy	Nguyen	Cypress
+girls	155	129	Champ. Round 2	0	F	4-0	Emily	Infante	Covina	Jizzelle	Falcon	Alta Loma
+girls	155	130	Champ. Round 2	0	F	11-0	Katherine	Perez-Patron	Ayala	Channing	Torrianni	Aliso Niguel
+girls	170	131	Quarterfinal	0	F	6-1	Aubreyelle	Baeza	San Dimas	Guadalupe	Abarca	Valencia (Placentia)
+girls	170	132	Quarterfinal	0	F	3-0	Raven	Apodaca	Cypress	Destiny	Garcia	Sierra Vista
+girls	170	133	Quarterfinal	0	F	3-0	Andeolina	Romero	Ayala	Sarah	Aviles	Aliso Niguel
+girls	170	134	Quarterfinal	0	F	10-0	Izabella	Uriarte	San Bernardino	Tatiana	Ricca	Sierra Vista
+girls	190	135	Quarterfinal	0	F	3-0	Fernanda	Solis	Walnut	Sofia	Acosta	Sierra Vista
+girls	190	136	Quarterfinal	0	F	2-3	Shianne	Russell	Alta Loma	Anaya	Bonilla	Imperial
+girls	190	137	Quarterfinal	0	F	7-0	Aubree	Gonzalez	San Dimas	Sharleen	Bhattarai	Cerritos
+girls	190	138	Quarterfinal	0	F	14-0	Zoe	Beltran	Imperial	Adamari	Aguilar	Mark Keppel
+girls	235	139	Quarterfinal	0	F	3-0	Yarely	Vasquez	Imperial	Stone	Torres	Mark Keppel
+girls	235	140	Quarterfinal	0	F	3-0	Kayla	Sanchez	La Quinta l (La Quinta)	Emma	Hines	Cypress
+girls	235	141	Quarterfinal	0	F	3-0	Ailish	Nawawieh	Buena Park	Lacey	Hernandez	Walnut
+girls	235	142	Cons. Round 1	1	D	4-0	Valentina	Gallegos	Chaffey	Allison	Lopez-Cortes	Torrance
+girls	235	143	Quarterfinal	0	F	12-2	Ny’Kierra	Jackson	Cerritos	Trinity	Bryant	San Bernardino
+girls	100	146	Cons. Round 2	1	T	17-1	Arleth	Leon	Glendora	Serena	Delgado	El Camino Real
+girls	100	147	Cons. Round 2	1	M	13-0	Samantha	Ramirez	Torrance	Selena	Ayala	Imperial
+girls	100	148	Cons. Round 2	1	F	3-0	Marissa	Ampude	Cabrillo/Long Beach	Gennesis	Ortiz	Cabrillo/Long Beach
+girls	100	149	Cons. Round 2	1	D	7-3	Jana	Al Achkar	Torrance	Emilia	Arellano	Alta Loma
+girls	105	150	Quarterfinal	0	F	3-0	Hayley	Pascua	Aliso Niguel	Emily	Prince	Irvine
+girls	105	151	Cons. Round 2	1	D	10-8	Cheyenne	Kelly	Diamond Ranch	Misha	Vahdat	Aliso Niguel
+girls	105	152	Quarterfinal	0	F	15-3	Camiel	Guizar	La Quinta l (La Quinta)	Maile	Anantasin	Mark Keppel
+girls	105	153	Quarterfinal	0	F	3-0	Malia	S. Quirante	Walnut	Kamilah	Ocasio	Charter Oak
+girls	105	154	Cons. Round 2	1	F	13-0	Elianna	Saculles	El Camino Real	Arianna	Salcido	San Bernardino
+girls	105	155	Quarterfinal	0	F	3-0	Sophia	Zubia	Ayala	Tracy	Ogbodu	El Camino Real
+girls	110	156	Quarterfinal	0	T	17-0	Juliana	Reyes	Cabrillo/Long Beach	Kendra	Galvez	Torrance
+girls	110	157	Cons. Round 2	1	F	3-0	Alizee	Garcia Arrieta	Aliso Niguel	Layla	Reed-Santoy	Simi Valley
+girls	110	159	Cons. Round 2	1	F	3-0	Madison	Person	Cajon	Amelia	Vuong	Mark Keppel
+girls	110	160	Quarterfinal	0	T	18-3	Savannah	Ruiz-Heller	Simi Valley	Abby	Nunez	Alta Loma
+girls	110	161	Cons. Round 2	1	F	3-0	Miranda	Ayu Pop	Valencia (Placentia)	Charlotte	Graham	El Camino Real
+girls	110	162	Quarterfinal	0	F	6-0	Ashley	Gomez	Imperial	Emma	Navarro	Ayala
+girls	110	163	Cons. Round 2	1	F	3-0	Jazlyn	Torres	San Dimas	Liberty	Ramirez	Bonita
+girls	115	164	Quarterfinal	0	F	3-0	Rosalinda	Santos Martinez	Imperial	Lily	Garcia	Torrance
+girls	115	165	Cons. Round 2	1	F	0-12	Maya	Marquez	Walnut	Iris	Sanchez	Sierra Vista
+girls	115	166	Quarterfinal	0	F	10-2	Mia	Vasquez	Walnut	Avery	Tessandore	La Quinta l (La Quinta)
+girls	115	167	Cons. Round 2	1	F	6-8	Karina	Pinto	Simi Valley	Ursula	Mongai	Aliso Niguel
+girls	115	168	Cons. Round 2	1	F	3-7	Yeva	Tam	Irvine	Allison	Ruiz	Alta Loma
+girls	115	169	Quarterfinal	0	F	3-0	Jaylyn	Gonzales	Ayala	Arianna	Contreras	San Dimas
+girls	115	170	Cons. Round 2	1	F	3-0	Makenna	Clark	Diamond Ranch	Alice	Benedict	Alta Loma
+girls	115	171	Quarterfinal	0	F	6-1	Olivia	Attanasio	Walnut	Natalee	Lopez	Alta Loma
+girls	115	172	Cons. Round 2	1	T	16-0	Averi	Torres	Ayala	Sophia	Canete	Torrance
+girls	120	173	Cons. Round 2	1	F	3-1	Carys	Fitisemanu	Torrance	Leala	Mikhailidis	Chaffey
+girls	120	174	Cons. Round 2	1	F	6-0	Emma	Trevino	Aliso Niguel	Alicia	Perez	San Dimas
+girls	120	175	Cons. Round 2	1	F	3-0	Stella	Paniagua	Torrance	Jennifer	Vasquez	Sierra Vista
+girls	120	176	Cons. Round 2	1	F	3-0	Chloe	Shi	Mark Keppel	Alyssa	Alcala	Simi Valley
+girls	125	177	Cons. Round 2	1	F	6-6	Zoe	Artia	Ayala	Isabelle	Gomez	Torrance
+girls	125	178	Cons. Round 2	1	F	3-0	Alice	Kim	Cypress	Jenessy	Abasta	San Dimas
+girls	125	179	Cons. Round 2	1	F	3-0	Natalia	Carchi	Simi Valley	Daisy	Armenta Cruz	San Bernardino
+girls	125	180	Cons. Round 2	1	T	19-4	Izara	Anguiano	Bonita	Jaylene	Lopez	Cajon
+girls	130	181	Cons. Round 2	1	F	6-6	Emarie	Ramirez	Chaffey	Jasmine	Jimenez	Cabrillo/Long Beach
+girls	130	182	Cons. Round 2	1	F	2-3	Myla	Stiteler	Bonita	Carlie	Veas	San Dimas
+girls	130	183	Cons. Round 2	1	F	3-0	Vanessa	Gutierrez	Walnut	Ryan	Simily	Simi Valley
+girls	130	184	Cons. Round 2	1	F	7-2	Alma	Avina	Alta Loma	Makenzie	Mccowan	Cypress
+girls	135	185	Cons. Round 2	1	F	9-2	Solano	Alana	Alta Loma	Amber	Ko	Ayala
+girls	135	186	Cons. Round 2	1	F	10-0	Briana	Mendez	San Bernardino	Saige	Souza	Cypress
+girls	135	187	Cons. Round 2	1	M	12-1	Cloe	Phung	Mark Keppel	Dakota	Duran	San Dimas
+girls	135	188	Cons. Round 2	1	F	10-0	Olivia	Cervantes	Bonita	Ebony	Smith	San Dimas
+girls	140	189	Cons. Round 2	1	T	18-0	Youstina	Shokry	Alta Loma	Madison	Moore	San Dimas
+girls	140	190	Cons. Round 2	1	F	9-0	Amaris	Reyes	La Quinta l (La Quinta)	Camila	Partida	Imperial
+girls	155	191	Quarterfinal	0	F	3-0	Andie	Munoz	La Quinta l (La Quinta)	Isabella	Chavarin	Ayala
+girls	155	192	Quarterfinal	0	F	9-0	Trinity	Khanna	Simi Valley	Yasmeen	Aossey	Aliso Niguel
+girls	155	193	Cons. Round 2	1	F	3-0	Jakailah	Horne	Cabrillo/Long Beach	Aubrey	Montoya	Sierra Vista
+girls	155	194	Quarterfinal	0	F	10-5	Karina	Camera	San Dimas	Isela	Montes	Chaffey
+girls	155	195	Quarterfinal	0	F	7-0	Katherine	Perez-Patron	Ayala	Emily	Infante	Covina
+girls	170	196	Cons. Round 2	1	F	4-3	Kallie	Ramirez	San Bernardino	Tatiana	Ricca	Sierra Vista
+girls	170	197	Cons. Round 2	1	F	9-7	Ireland	Skadron-Willmon	El Camino Real	Sarah	Aviles	Aliso Niguel
+girls	170	198	Cons. Round 2	1	F	0-0	Eden	Williams	Glendora	Destiny	Garcia	Sierra Vista
+girls	170	199	Cons. Round 2	1	F	3-0	Guadalupe	Abarca	Valencia (Placentia)	Izabella	Aguilar	Alta Loma
+girls	235	200	Cons. Round 2	1	D	5-3	Aurora	Viera-Montoya	Diamond Ranch	Trinity	Bryant	San Bernardino
+girls	235	201	Cons. Round 2	1	F	3-0	Lacey	Hernandez	Walnut	Rosalie	Hernandez	Cerritos
+girls	235	202	Cons. Round 2	1	F	3-0	Emma	Hines	Cypress	Valentina	Gallegos	Chaffey
+girls	235	203	Cons. Round 2	1	F	3-0	Stone	Torres	Mark Keppel	Emily	Morales	Sierra Vista
+girls	100	206	Semifinal	0	F	6-1	Maverick	Allen	Cerritos	Eva	Cigarroa	Imperial
+girls	100	207	Semifinal	0	F	3-0	Lilah	Steinberg	Aliso Niguel	Summer	Do	Walnut
+girls	100	208	Cons. Round 3	1	F	7-3	Arleth	Leon	Glendora	Samantha	Ramirez	Torrance
+girls	100	209	Cons. Round 3	1	D	11-10	Jana	Al Achkar	Torrance	Marissa	Ampude	Cabrillo/Long Beach
+girls	105	210	Semifinal	0	D	10-9	Hayley	Pascua	Aliso Niguel	Camiel	Guizar	La Quinta l (La Quinta)
+girls	105	211	Cons. Round 3	1	F	13-2	Maile	Anantasin	Mark Keppel	Emily	Prince	Irvine
+girls	105	212	Semifinal	0	F	6-0	Malia	S. Quirante	Walnut	Sophia	Zubia	Ayala
+girls	105	213	Cons. Round 3	1	T	22-6	Kamilah	Ocasio	Charter Oak	Tracy	Ogbodu	El Camino Real
+girls	105	214	Cons. Round 3	1	T	16-0	Cheyenne	Kelly	Diamond Ranch	Alaina	Aguilar	Bonita
+girls	105	215	Cons. Round 3	1	F	7-3	Isabel	Bain	Torrance	Mia	Leyva	Sierra Vista
+girls	105	216	Cons. Round 3	1	D	6-3	Giselle	Vera	San Dimas	Elianna	Saculles	El Camino Real
+girls	110	218	Semifinal	0	F	3-0	Juliana	Reyes	Cabrillo/Long Beach	Sienna	Guzman	Bonita
+girls	110	219	Cons. Round 3	1	F	3-0	Kendra	Galvez	Torrance	Lacey	Sua	Simi Valley
+girls	110	220	Semifinal	0	F	11-1	Ashley	Gomez	Imperial	Savannah	Ruiz-Heller	Simi Valley
+girls	110	221	Cons. Round 3	1	F	2-3	Abby	Nunez	Alta Loma	Emma	Navarro	Ayala
+girls	110	222	Cons. Round 3	1	F	0-3	Alizee	Garcia Arrieta	Aliso Niguel	Noriko	Alvarez	Walnut
+girls	110	223	Cons. Round 3	1	F	3-0	Madison	Person	Cajon	Violet	Gomez	Cabrillo/Long Beach
+girls	110	224	Cons. Round 3	1	F	5-2	Gisele	Duran	La Quinta l (La Quinta)	Miranda	Ayu Pop	Valencia (Placentia)
+girls	110	225	Cons. Round 3	1	F	1-5	Jazlyn	Torres	San Dimas	Ashley	Mariano	Ayala
+girls	115	226	Semifinal	0	F	3-0	Rosalinda	Santos Martinez	Imperial	Mia	Vasquez	Walnut
+girls	115	227	Cons. Round 3	1	F	8-6	Avery	Tessandore	La Quinta l (La Quinta)	Lily	Garcia	Torrance
+girls	115	228	Semifinal	0	F	16-2	Olivia	Attanasio	Walnut	Jaylyn	Gonzales	Ayala
+girls	115	229	Cons. Round 3	1	F	8-10	Arianna	Contreras	San Dimas	Natalee	Lopez	Alta Loma
+girls	115	230	Cons. Round 3	1	F	3-0	Cymphoni	Patterson	Aliso Niguel	Maya	Marquez	Walnut
+girls	115	231	Cons. Round 3	1	F	0-0	Yeva	Tam	Irvine	Karina	Pinto	Simi Valley
+girls	115	232	Cons. Round 3	1	F	3-0	Makenna	Clark	Diamond Ranch	Leah	Perez	San Dimas
+girls	115	233	Cons. Round 3	1	F	3-0	Averi	Torres	Ayala	Jayla	Iraeta	San Dimas
+girls	120	234	Semifinal	0	F	3-0	Jaylene	Bedran	El Camino Real	Sadie	Tandy	Aliso Niguel
+girls	120	235	Semifinal	0	F	3-0	Ashley	Chiang	Irvine	Addison	Chaires	Bonita
+girls	120	236	Cons. Round 3	1	D	18-16	Emma	Trevino	Aliso Niguel	Carys	Fitisemanu	Torrance
+girls	120	237	Cons. Round 3	1	F	3-0	Chloe	Shi	Mark Keppel	Stella	Paniagua	Torrance
+girls	125	238	Semifinal	0	F	5-2	Zoe	Lopez	Charter Oak	Emma	Kanazawa-Wood	Irvine
+girls	125	239	Semifinal	0	F	3-0	Emily	Huerta	Chaffey	Wanyu	Chen	Valencia (Placentia)
+girls	125	240	Cons. Round 3	1	F	11-3	Alice	Kim	Cypress	Zoe	Artia	Ayala
+girls	125	241	Cons. Round 3	1	F	6-13	Izara	Anguiano	Bonita	Natalia	Carchi	Simi Valley
+girls	130	242	Semifinal	0	F	5-0	Ainiya	Davis	Irvine	Dalilah	Villasenor	Torrance
+girls	130	243	Semifinal	0	D	10-4	Emma	Quepons	Walnut	Sommer	Aossey	Aliso Niguel
+girls	130	244	Cons. Round 3	1	F	3-0	Myla	Stiteler	Bonita	Emarie	Ramirez	Chaffey
+girls	130	245	Cons. Round 3	1	F	6-0	Alma	Avina	Alta Loma	Vanessa	Gutierrez	Walnut
+girls	135	246	Semifinal	0	F	0-0	Vienna	Meshkati	Aliso Niguel	Delaney	McGowwan	Alta Loma
+girls	135	247	Semifinal	0	F	9-1	Zhaylee	Yamanashi	Cerritos	Faith	Endres	La Quinta l (La Quinta)
+girls	135	248	Cons. Round 3	1	F	3-0	Solano	Alana	Alta Loma	Briana	Mendez	San Bernardino
+girls	135	249	Cons. Round 3	1	F	6-0	Olivia	Cervantes	Bonita	Cloe	Phung	Mark Keppel
+girls	140	250	Semifinal	0	F	3-0	Alison	Chavez	Walnut	Danna	Marquez	Aliso Niguel
+girls	140	251	Semifinal	0	F	5-2	Iris	Allman	Buena Park	Sarah	Selby	Bonita
+girls	140	252	Cons. Round 3	1	F	3-7	Melanie	Ledesma	Cabrillo/Long Beach	Youstina	Shokry	Alta Loma
+girls	140	253	Cons. Round 3	1	F	5-1	Lilly	Costante	Alta Loma	Amaris	Reyes	La Quinta l (La Quinta)
+girls	145	254	Semifinal	0	F	3-0	Bella	Lyrse	Cypress	Kami	Zavaleta	Aliso Niguel
+girls	145	255	Cons. Round 1	1	F	6-0	Kaidynn	Ramirez	Imperial	Paulina	Reyes	Sierra Vista
+girls	145	256	Semifinal	0	M	8-0	Leilani	Reyes	Glendora	Bella	Barrera	Alta Loma
+girls	145	257	Cons. Round 1	1	F	5-0	Prabhpreet	Kaur	Walnut	Hyun	Jin Kim	Irvine
+girls	155	258	Semifinal	0	F	3-0	Andie	Munoz	La Quinta l (La Quinta)	Trinity	Khanna	Simi Valley
+girls	155	259	Cons. Round 3	1	F	1-7	Yasmeen	Aossey	Aliso Niguel	Isabella	Chavarin	Ayala
+girls	155	260	Semifinal	0	F	11-0	Katherine	Perez-Patron	Ayala	Karina	Camera	San Dimas
+girls	155	261	Cons. Round 3	1	F	5-5	Isela	Montes	Chaffey	Emily	Infante	Covina
+girls	155	262	Cons. Round 3	1	F	3-0	Channing	Torrianni	Aliso Niguel	Jizzelle	Falcon	Alta Loma
+girls	155	263	Cons. Round 3	1	D	1-0	Nancy	Nguyen	Cypress	Jakailah	Horne	Cabrillo/Long Beach
+girls	155	264	Cons. Round 3	1	F	11-3	Nel	Flores	San Bernardino	Julia	Vargas	Imperial
+girls	155	265	Cons. Round 3	1	F	3-0	Alexah	Figueroa	Sierra Vista	Kaysi	Diaz	Glendora
+girls	170	266	Semifinal	0	F	3-0	Aubreyelle	Baeza	San Dimas	Raven	Apodaca	Cypress
+girls	170	267	Semifinal	0	F	9-7	Izabella	Uriarte	San Bernardino	Andeolina	Romero	Ayala
+girls	170	268	Cons. Round 3	1	F	6-0	Ireland	Skadron-Willmon	El Camino Real	Kallie	Ramirez	San Bernardino
+girls	170	269	Cons. Round 3	1	F	3-0	Guadalupe	Abarca	Valencia (Placentia)	Eden	Williams	Glendora
+girls	190	270	Semifinal	0	F	3-0	Fernanda	Solis	Walnut	Shianne	Russell	Alta Loma
+girls	190	271	Cons. Round 1	1	F	7-2	Anaya	Bonilla	Imperial	Sofia	Acosta	Sierra Vista
+girls	190	272	Semifinal	0	F	3-0	Zoe	Beltran	Imperial	Aubree	Gonzalez	San Dimas
+girls	190	273	Cons. Round 1	1	F	6-0	Adamari	Aguilar	Mark Keppel	Sharleen	Bhattarai	Cerritos
+girls	235	274	Semifinal	0	D	13-9	Yarely	Vasquez	Imperial	Kayla	Sanchez	La Quinta l (La Quinta)
+girls	235	275	Semifinal	0	F	6-1	Ny’Kierra	Jackson	Cerritos	Ailish	Nawawieh	Buena Park
+girls	235	276	Cons. Round 3	1	F	0-0	Lacey	Hernandez	Walnut	Aurora	Viera-Montoya	Diamond Ranch
+girls	235	277	Cons. Round 3	1	F	3-12	Emma	Hines	Cypress	Stone	Torres	Mark Keppel
+girls	100	280	Cons. Semi	1	F	3-0	Eva	Cigarroa	Imperial	Arleth	Leon	Glendora
+girls	100	281	Cons. Semi	1	D	8-6	Jana	Al Achkar	Torrance	Summer	Do	Walnut
+girls	105	282	Cons. Round 4	1	F	3-0	Sophia	Zubia	Ayala	Maile	Anantasin	Mark Keppel
+girls	105	283	Cons. Round 4	1	F	9-1	Camiel	Guizar	La Quinta l (La Quinta)	Kamilah	Ocasio	Charter Oak
+girls	105	284	Cons. Round 4	1	F	6-0	Isabel	Bain	Torrance	Cheyenne	Kelly	Diamond Ranch
+girls	105	285	Cons. Round 4	1	F	10-0	Giselle	Vera	San Dimas	Audrey	De La Rosa	Bonita
+girls	110	286	Cons. Round 4	1	D	19-14	Kendra	Galvez	Torrance	Savannah	Ruiz-Heller	Simi Valley
+girls	110	287	Cons. Round 4	1	F	9-0	Sienna	Guzman	Bonita	Abby	Nunez	Alta Loma
+girls	110	288	Cons. Round 4	1	F	3-0	Alizee	Garcia Arrieta	Aliso Niguel	Madison	Person	Cajon
+girls	110	289	Cons. Round 4	1	F	9-0	Jazlyn	Torres	San Dimas	Gisele	Duran	La Quinta l (La Quinta)
+girls	115	290	Cons. Round 4	1	F	7-0	Jaylyn	Gonzales	Ayala	Avery	Tessandore	La Quinta l (La Quinta)
+girls	115	291	Cons. Round 4	1	F	3-0	Mia	Vasquez	Walnut	Arianna	Contreras	San Dimas
+girls	115	292	Cons. Round 4	1	F	4-0	Yeva	Tam	Irvine	Cymphoni	Patterson	Aliso Niguel
+girls	115	293	Cons. Round 4	1	F	3-0	Makenna	Clark	Diamond Ranch	Averi	Torres	Ayala
+girls	120	294	Cons. Semi	1	F	6-0	Emma	Trevino	Aliso Niguel	Sadie	Tandy	Aliso Niguel
+girls	120	295	Cons. Semi	1	F	3-0	Addison	Chaires	Bonita	Chloe	Shi	Mark Keppel
+girls	125	296	Cons. Semi	1	F	3-4	Alice	Kim	Cypress	Emma	Kanazawa-Wood	Irvine
+girls	125	297	Cons. Semi	1	F	7-0	Wanyu	Chen	Valencia (Placentia)	Izara	Anguiano	Bonita
+girls	130	298	Cons. Semi	1	F	7-0	Myla	Stiteler	Bonita	Dalilah	Villasenor	Torrance
+girls	130	299	Cons. Semi	1	F	0-0	Sommer	Aossey	Aliso Niguel	Alma	Avina	Alta Loma
+girls	135	300	Cons. Semi	1	FF	0-0	Solano	Alana	Alta Loma	Delaney	McGowwan	Alta Loma
+girls	135	301	Cons. Semi	1	T	17-0	Olivia	Cervantes	Bonita	Faith	Endres	La Quinta l (La Quinta)
+girls	140	302	Cons. Semi	1	F	9-1	Danna	Marquez	Aliso Niguel	Melanie	Ledesma	Cabrillo/Long Beach
+girls	140	303	Cons. Semi	1	F	6-2	Sarah	Selby	Bonita	Lilly	Costante	Alta Loma
+girls	145	304	Cons. Semi	1	T	18-3	Bella	Barrera	Alta Loma	Kaidynn	Ramirez	Imperial
+girls	145	305	Cons. Semi	1	F	6-6	Kami	Zavaleta	Aliso Niguel	Prabhpreet	Kaur	Walnut
+girls	155	306	Cons. Round 4	1	F	11-0	Karina	Camera	San Dimas	Yasmeen	Aossey	Aliso Niguel
+girls	155	307	Cons. Round 4	1	F	3-0	Trinity	Khanna	Simi Valley	Isela	Montes	Chaffey
+girls	155	308	Cons. Round 4	1	D	5-4	Channing	Torrianni	Aliso Niguel	Nancy	Nguyen	Cypress
+girls	155	309	Cons. Round 4	1	F	3-0	Alexah	Figueroa	Sierra Vista	Nel	Flores	San Bernardino
+girls	170	310	Cons. Semi	1	F	15-3	Ireland	Skadron-Willmon	El Camino Real	Raven	Apodaca	Cypress
+girls	170	311	Cons. Semi	1	F	0-0	Guadalupe	Abarca	Valencia (Placentia)	Andeolina	Romero	Ayala
+girls	190	312	Cons. Semi	1	F	10-0	Aubree	Gonzalez	San Dimas	Anaya	Bonilla	Imperial
+girls	190	313	Cons. Semi	1	F	3-0	Shianne	Russell	Alta Loma	Adamari	Aguilar	Mark Keppel
+girls	235	314	Cons. Semi	1	F	3-0	Kayla	Sanchez	La Quinta l (La Quinta)	Lacey	Hernandez	Walnut
+girls	235	315	Cons. Semi	1	T	21-6	Ailish	Nawawieh	Buena Park	Emma	Hines	Cypress
+girls	100	316	5th Place Match	1	F	11-6	Arleth	Leon	Glendora	Summer	Do	Walnut
+girls	100	317	3rd Place Match	1	F	3-0	Eva	Cigarroa	Imperial	Jana	Al Achkar	Torrance
+girls	100	318	1st Place Match	0	F	6-3	Maverick	Allen	Cerritos	Lilah	Steinberg	Aliso Niguel
+girls	105	319	1st Place Match	0	F	6-0	Hayley	Pascua	Aliso Niguel	Malia	S. Quirante	Walnut
+girls	105	320	3rd Place Match	1	M	15-7	Camiel	Guizar	La Quinta l (La Quinta)	Sophia	Zubia	Ayala
+girls	105	321	5th Place Match	1	F	6-0	Kamilah	Ocasio	Charter Oak	Maile	Anantasin	Mark Keppel
+girls	105	322	Consolation 1st	1	F	2-8	Isabel	Bain	Torrance	Giselle	Vera	San Dimas
+girls	110	323	1st Place Match	0	F	12-6	Ashley	Gomez	Imperial	Juliana	Reyes	Cabrillo/Long Beach
+girls	110	324	3rd Place Match	1	T	22-6	Sienna	Guzman	Bonita	Kendra	Galvez	Torrance
+girls	110	325	5th Place Match	1	F	6-0	Savannah	Ruiz-Heller	Simi Valley	Abby	Nunez	Alta Loma
+girls	110	326	Consolation 1st	1	F	3-0	Jazlyn	Torres	San Dimas	Alizee	Garcia Arrieta	Aliso Niguel
+girls	115	327	1st Place Match	0	F	7-0	Olivia	Attanasio	Walnut	Rosalinda	Santos Martinez	Imperial
+girls	115	328	3rd Place Match	1	T	19-3	Jaylyn	Gonzales	Ayala	Mia	Vasquez	Walnut
+girls	115	329	5th Place Match	1	F	7-1	Avery	Tessandore	La Quinta l (La Quinta)	Arianna	Contreras	San Dimas
+girls	115	330	Consolation 1st	1	F	3-0	Makenna	Clark	Diamond Ranch	Yeva	Tam	Irvine
+girls	120	331	5th Place Match	1	F	5-0	Chloe	Shi	Mark Keppel	Sadie	Tandy	Aliso Niguel
+girls	120	332	3rd Place Match	1	F	3-0	Addison	Chaires	Bonita	Emma	Trevino	Aliso Niguel
+girls	120	333	1st Place Match	0	F	3-0	Ashley	Chiang	Irvine	Jaylene	Bedran	El Camino Real
+girls	125	334	5th Place Match	1	F	3-0	Izara	Anguiano	Bonita	Emma	Kanazawa-Wood	Irvine
+girls	125	335	3rd Place Match	1	F	4-1	Wanyu	Chen	Valencia (Placentia)	Alice	Kim	Cypress
+girls	125	336	1st Place Match	0	F	3-0	Emily	Huerta	Chaffey	Zoe	Lopez	Charter Oak
+girls	130	337	5th Place Match	1	F	7-0	Alma	Avina	Alta Loma	Dalilah	Villasenor	Torrance
+girls	130	338	3rd Place Match	1	M	16-4	Sommer	Aossey	Aliso Niguel	Myla	Stiteler	Bonita
+girls	130	339	1st Place Match	0	D	7-5	Ainiya	Davis	Irvine	Emma	Quepons	Walnut
+girls	135	340	5th Place Match	1	D	8-1	Delaney	McGowwan	Alta Loma	Faith	Endres	La Quinta l (La Quinta)
+girls	135	341	3rd Place Match	1	F	6-3	Solano	Alana	Alta Loma	Olivia	Cervantes	Bonita
+girls	135	342	1st Place Match	0	F	3-0	Zhaylee	Yamanashi	Cerritos	Vienna	Meshkati	Aliso Niguel
+girls	140	343	5th Place Match	1	F	5-4	Lilly	Costante	Alta Loma	Melanie	Ledesma	Cabrillo/Long Beach
+girls	140	344	3rd Place Match	1	F	10-0	Sarah	Selby	Bonita	Danna	Marquez	Aliso Niguel
+girls	140	345	1st Place Match	0	F	7-0	Alison	Chavez	Walnut	Iris	Allman	Buena Park
+girls	145	346	1st Place Match	0	F	3-0	Bella	Lyrse	Cypress	Leilani	Reyes	Glendora
+girls	145	347	3rd Place Match	1	F	3-0	Kami	Zavaleta	Aliso Niguel	Bella	Barrera	Alta Loma
+girls	145	348	5th Place Match	1	F	6-0	Prabhpreet	Kaur	Walnut	Kaidynn	Ramirez	Imperial
+girls	155	349	1st Place Match	0	D	10-7	Katherine	Perez-Patron	Ayala	Andie	Munoz	La Quinta l (La Quinta)
+girls	155	350	3rd Place Match	1	F	3-0	Karina	Camera	San Dimas	Trinity	Khanna	Simi Valley
+girls	155	351	5th Place Match	1	F	2-4	Yasmeen	Aossey	Aliso Niguel	Isela	Montes	Chaffey
+girls	155	352	Consolation 1st	1	F	4-3	Alexah	Figueroa	Sierra Vista	Channing	Torrianni	Aliso Niguel
+girls	170	353	5th Place Match	1	DQ	1-0	Raven	Apodaca	Cypress	Andeolina	Romero	Ayala
+girls	170	354	3rd Place Match	1	F	6-0	Guadalupe	Abarca	Valencia (Placentia)	Ireland	Skadron-Willmon	El Camino Real
+girls	170	355	1st Place Match	0	F	3-0	Aubreyelle	Baeza	San Dimas	Izabella	Uriarte	San Bernardino
+girls	190	356	1st Place Match	0	F	3-0	Fernanda	Solis	Walnut	Zoe	Beltran	Imperial
+girls	190	357	3rd Place Match	1	F	16-2	Aubree	Gonzalez	San Dimas	Shianne	Russell	Alta Loma
+girls	190	358	5th Place Match	1	F	2-6	Adamari	Aguilar	Mark Keppel	Anaya	Bonilla	Imperial
+girls	235	359	5th Place Match	1	F	2-0	Emma	Hines	Cypress	Lacey	Hernandez	Walnut
+girls	235	360	3rd Place Match	1	F	3-7	Ailish	Nawawieh	Buena Park	Kayla	Sanchez	La Quinta l (La Quinta)
+girls	235	361	1st Place Match	0	F	3-0	Ny’Kierra	Jackson	Cerritos	Yarely	Vasquez	Imperial

@@ -1,0 +1,304 @@
+# event: Rebel Classic (AB Miller HS, Fontana)
+# date: 2026-11-14
+# source: flowrestling event-hub 16347480, scraped 2026-12-09
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	113	1	Champ. Round 1	0	F	11-1	Eleazar	Pineda	Edgewood	Noah	Aguirre	Chaffey
+boys	113	2	Champ. Round 1	0	FF	0-0	Evan	Sanchez	Chino Hills	Xavier	Collins	Patriot
+boys	113	3	Champ. Round 1	0	F	8-2	Alio	Pernatoni	Citrus Hill	Jason	Barrios	Fontana
+boys	113	4	Champ. Round 1	0	D	8-7	Manuel	Ortiz	Fontana	Bryan	Moreno	Chino Hills
+boys	113	5	Champ. Round 1	0	INJ	0-0	Jason	Silvas	Carter	Julian	Briceno	Sierra Vista
+boys	113	6	Champ. Round 1	0	F	8-2	Riley	Ramirez	Walnut	Eliso	Guillen	Patriot
+boys	120	7	Champ. Round 1	0	F	9-2	Marco	Quirante	Walnut	Jayden	Ruiz	Citrus Hill
+boys	120	8	Champ. Round 1	0	F	2-6	Kolt	Sorrells	Patriot	Jesus	Palomino	Edgewood
+boys	120	9	Champ. Round 1	0	F	8-3	Isaiah	Flores	Walnut	Marko	Oropeza	Chaffey
+boys	126	10	Champ. Round 1	0	F	19-6	Brandon	Valenzuela	Walnut	Mathew	Contreras	San Bernardino
+boys	126	11	Champ. Round 1	0	INJ	3-1	Nicolas	Nunez	Rancho Verde	Saif	Alsal	Chino Hills
+boys	126	12	Champ. Round 1	0	F	3-0	Isaiah	Garcia	Patriot	Steven	Mendez	Pacific
+boys	126	13	Champ. Round 1	0	F	9-2	Ethan	Burbano	Walnut	Kyle	Sage	Carter
+boys	126	14	Champ. Round 1	0	F	3-0	Israel	Morales	Walnut	Jason	Fregoso	Indian Spring
+boys	132	15	Champ. Round 1	0	F	16-3	Kaiden	Lepe	Walnut	Jaren	Artienda	Chino Hills
+boys	132	16	Champ. Round 1	0	MF	0-0	Carlos	Casas	Chaffey	Adrian	Trujillo	Ontario High School
+boys	132	17	Champ. Round 1	0	D	12-10	Raul	Arambula-Testa	Pacific	Vicente	Caldera	Citrus Hill
+boys	132	18	Champ. Round 1	0	F	3-1	Carlos	Camacho	Rancho Verde	Jayson	Silvas	Carter
+boys	132	19	Champ. Round 1	0	T	17-1	Cristopher	Herrera Dominguez	Carter	Manuel	Caldera	Citrus Hill
+boys	132	20	Champ. Round 1	0	F	19-5	Jesus	Aristegui	San Bernardino	Jason	Herrera	Pacific
+boys	132	21	Champ. Round 1	0	M	14-1	Daniel	Camarena	Chaffey	Raein	Quintos	Ontario High School
+boys	132	22	Champ. Round 1	0	F	5-0	Eli	Cardenas	A B Miller	Mason	Figueroa	Carter
+boys	138	23	Champ. Round 1	0	F	13-5	John	Azyx Artienda	Chino Hills	Brian	Gutierrez	Pacific
+boys	138	24	Champ. Round 1	0	F	3-0	Alonso	Pantoja	Citrus Hill	Angel	Andrade	Ontario High School
+boys	138	25	Champ. Round 1	0	F	6-0	Aaiden	Conzalez	Rancho Verde	Ricardo	Gonzales	Carter
+boys	144	26	Champ. Round 1	0	F	6-1	Zander	Rogers	Walnut	Alsaac	Violette	Patriot
+boys	144	27	Champ. Round 1	0	F	9-2	Jaden	Butler	Chino Hills	Luis	Bautista	Citrus Hill
+boys	144	28	Champ. Round 1	0	F	3-0	Blas	Daloia	Chaffey	Alec	Baeza-Ortega	Pacific
+boys	144	29	Champ. Round 1	0	F	3-0	Jacob	Aranda	Chaffey	Angel	Lopez	San Bernardino
+boys	144	30	Champ. Round 1	0	F	16-2	Elijah	Vasquez	Patriot	Andy	Vigil	Pacific
+boys	144	31	Champ. Round 1	0	F	11-2	Rauses	Valuzude	Patriot	Martin	Perez	A B Miller
+boys	150	32	Champ. Round 1	0	F	11-2	Eric	Castellanos	Walnut	Angel	Vences	Pacific
+boys	150	33	Champ. Round 1	0	M	9-1	Axle	Mojica	Indian Spring	Rafael	Torres	Chaffey
+boys	150	34	Champ. Round 1	0	F	7-0	Axel	Cisneros	Sierra Vista	Jacob	Ceja	Indian Spring
+boys	150	35	Champ. Round 1	0	T	15-0	Paxton	Monreal	Chaffey	Jayden	Stocklin	A B Miller
+boys	150	36	Champ. Round 1	0	F	3-0	Mattias	Handley	Patriot	Eddie	Avelar	Pacific
+boys	157	37	Champ. Round 1	0	F	10-1	Landon	Pandes	Walnut	Jacob	Ramirez	Pacific
+boys	157	38	Champ. Round 1	0	F	7-0	Adrian	Jimenez	Fontana	Oscar	Nava	Citrus Hill
+boys	157	39	Champ. Round 1	0	F	3-7	Miguel	Barraza	Xavier College Preparatory	Ahmeire	Course	San Bernardino
+boys	157	40	Champ. Round 1	0	F	11-8	Anthony	Herrera Dominguez	Carter	Brandon	Vargas	Patriot
+boys	157	41	Champ. Round 1	0	T	20-2	Marcus	Peters	Chaffey	Andres	Samano	Pacific
+boys	157	42	Champ. Round 1	0	F	3-0	Julian	Daloia	Chaffey	Alan	Ahumada	Ontario High School
+boys	175	43	Champ. Round 1	0	F	13-2	Ty	Thompson	Walnut	Vincent	Calvario	Citrus Hill
+boys	175	44	Champ. Round 1	0	F	8-1	Nicholas	Becerra	Chino Hills	Mickey	Lopez-Plancarte	Carter
+boys	175	45	Champ. Round 1	0	F	11-0	Emiliano	Contreras	Sierra Vista	omar	Ceberos	Patriot
+boys	175	46	Champ. Round 1	0	F	14-0	Andrew	Quesada	Rancho Verde	Aaron	Oropeza	Chaffey
+boys	190	47	Champ. Round 1	0	F	3-0	Zachary	Ortiz	Rancho Verde	Ruebon	Hawley	Indian Spring
+boys	215	48	Champ. Round 1	0	F	3-0	Angel	Aguirre	Citrus Hill	Sheharyar	Adnan	Chino Hills
+boys	215	49	Champ. Round 1	0	F	3-0	Nathan	Hernandez	Fontana	Mateo	Lainez	Ontario High School
+boys	285	50	Champ. Round 1	0	F	3-0	Mike	Herrerra	A B Miller	Jason	Cortes	Patriot
+boys	285	51	Champ. Round 1	0	F	0-0	Andy	Perez	Citrus Hill	Jonathan	Castro	Pacific
+boys	285	52	Champ. Round 1	0	F	3-0	Roy	Fuentes-flores	San Bernardino	Luis	Camacho	Indian Spring
+boys	113	54	Quarterfinal	0	F	3-0	Eleazar	Pineda	Edgewood	Evan	Sanchez	Chino Hills
+boys	113	55	Quarterfinal	0	F	12-2	Martin	Anthony Del Rio	Rancho Verde	Alio	Pernatoni	Citrus Hill
+boys	113	56	Quarterfinal	0	D	7-6	Manuel	Ortiz	Fontana	Ethan	Gonzalez	Rancho Verde
+boys	113	57	Quarterfinal	0	F	9-1	Riley	Ramirez	Walnut	Jason	Silvas	Carter
+boys	113	58	Cons. Round 1	1	INJ	0-0	Noah	Aguirre	Chaffey	Xavier	Collins	Patriot
+boys	113	59	Cons. Round 1	1	F	9-1	Julian	Briceno	Sierra Vista	Eliso	Guillen	Patriot
+boys	120	60	Quarterfinal	0	T	19-4	Marco	Quirante	Walnut	Jason	Solt	Edgewood
+boys	120	61	Quarterfinal	0	F	3-0	Matthew	Moreno	Rancho Verde	Gabriiel	Diaz	Indian Spring
+boys	120	62	Quarterfinal	0	F	3-0	Kolt	Sorrells	Patriot	Diego	Gonzalez	Chino Hills
+boys	120	63	Quarterfinal	0	F	9-2	Isaiah	Flores	Walnut	Jonnathan	Mendivil	Carter
+boys	126	64	Quarterfinal	0	F	3-1	Brandon	Valenzuela	Walnut	Nicolas	Nunez	Rancho Verde
+boys	126	65	Quarterfinal	0	F	5-4	Sean	Magana	Citrus Hill	Isaiah	Garcia	Patriot
+boys	126	66	Quarterfinal	0	T	17-2	Ethan	Burbano	Walnut	Jaaziel	Ramirez	Pacific
+boys	126	67	Quarterfinal	0	F	6-1	Israel	Morales	Walnut	Cody	Mcgee	San Bernardino
+boys	126	68	Cons. Round 1	1	MF	0-0	Mathew	Contreras	San Bernardino	Saif	Alsal	Chino Hills
+boys	132	69	Quarterfinal	0	F	9-2	Kaiden	Lepe	Walnut	Carlos	Casas	Chaffey
+boys	132	70	Quarterfinal	0	F	15-10	Raul	Arambula-Testa	Pacific	Carlos	Camacho	Rancho Verde
+boys	132	71	Quarterfinal	0	T	18-1	Cristopher	Herrera Dominguez	Carter	Jesus	Aristegui	San Bernardino
+boys	132	72	Quarterfinal	0	F	6-1	Eli	Cardenas	A B Miller	Daniel	Camarena	Chaffey
+boys	132	73	Cons. Round 1	1	MF	0-0	Jaren	Artienda	Chino Hills	Adrian	Trujillo	Ontario High School
+boys	132	74	Cons. Round 1	1	F	9-0	Vicente	Caldera	Citrus Hill	Jayson	Silvas	Carter
+boys	132	75	Cons. Round 1	1	T	18-3	Manuel	Caldera	Citrus Hill	Jason	Herrera	Pacific
+boys	132	76	Cons. Round 1	1	M	14-1	Mason	Figueroa	Carter	Raein	Quintos	Ontario High School
+boys	138	77	Quarterfinal	0	F	5-0	John	Azyx Artienda	Chino Hills	Julian	Ruedas	A B Miller
+boys	138	78	Quarterfinal	0	F	6-8	Andrew	Gomez	Indian Spring	Luis	Torres Abonce	Ontario High School
+boys	138	79	Quarterfinal	0	F	6-0	Alonso	Pantoja	Citrus Hill	Ariel	Belman	Patriot
+boys	138	80	Quarterfinal	0	F	9-1	Aaiden	Conzalez	Rancho Verde	Oscar	Trujillo	Pacific
+boys	144	81	Quarterfinal	0	F	10-1	Zander	Rogers	Walnut	Jaden	Butler	Chino Hills
+boys	144	82	Quarterfinal	0	F	6-0	Blas	Daloia	Chaffey	Aiden	Carrillo	Ontario High School
+boys	144	83	Quarterfinal	0	D	9-6	Elijah	Vasquez	Patriot	Jacob	Aranda	Chaffey
+boys	144	84	Quarterfinal	0	F	1-3	Rauses	Valuzude	Patriot	Jacob	Arteaga	Rancho Verde
+boys	144	85	Cons. Round 1	1	F	13-0	Alsaac	Violette	Patriot	Luis	Bautista	Citrus Hill
+boys	144	86	Cons. Round 1	1	F	14-3	Andy	Vigil	Pacific	Angel	Lopez	San Bernardino
+boys	150	87	Quarterfinal	0	F	12-1	Eric	Castellanos	Walnut	Ayman	Jadallah	Citrus Hill
+boys	150	88	Quarterfinal	0	F	3-0	Axle	Mojica	Indian Spring	Antonio	Medina	A B Miller
+boys	150	89	Quarterfinal	0	F	9-0	Paxton	Monreal	Chaffey	Axel	Cisneros	Sierra Vista
+boys	150	90	Quarterfinal	0	F	7-0	Mattias	Handley	Patriot	Kevin	Sanchez	Fontana
+boys	150	91	Cons. Round 1	1	F	7-0	Jayden	Stocklin	A B Miller	Jacob	Ceja	Indian Spring
+boys	157	92	Quarterfinal	0	F	3-0	Landon	Pandes	Walnut	Isaac	Ortuno	Chaffey
+boys	157	93	Quarterfinal	0	F	3-0	Adrian	Jimenez	Fontana	Miguel	Barraza	Xavier College Preparatory
+boys	157	94	Quarterfinal	0	F	3-0	Anthony	Herrera Dominguez	Carter	Marcus	Peters	Chaffey
+boys	157	95	Quarterfinal	0	T	17-2	Julian	Daloia	Chaffey	Javier	Villagran Rios	Rancho Verde
+boys	157	96	Cons. Round 1	1	M	22-9	Ahmeire	Course	San Bernardino	Oscar	Nava	Citrus Hill
+boys	157	97	Cons. Round 1	1	F	5-0	Brandon	Vargas	Patriot	Andres	Samano	Pacific
+boys	175	98	Quarterfinal	0	F	9-2	Ty	Thompson	Walnut	Sabino	Gamboa Cruz	Carter
+boys	175	99	Quarterfinal	0	F	3-0	Leo	Amaya	Pacific	Nicholas	Becerra	Chino Hills
+boys	175	100	Quarterfinal	0	F	3-0	Emiliano	Contreras	Sierra Vista	Jayden	Gil	Carter
+boys	175	101	Quarterfinal	0	F	8-1	Andrew	Quesada	Rancho Verde	Vince	Renteria	Ontario High School
+boys	190	102	Quarterfinal	0	F	3-0	Zachary	Ortiz	Rancho Verde	Francisco	Solano	San Bernardino
+boys	190	103	Quarterfinal	0	F	8-2	Eric	Aguirre	Patriot	Stephen	Martinez	Chaffey
+boys	190	104	Quarterfinal	0	F	5-0	Alexis	Lopez	Carter	Mauricio	Flores	San Bernardino
+boys	190	105	Quarterfinal	0	F	2-3	Brandan	Sanchez	Pacific	Ian	Mazariegos	Indian Spring
+boys	215	106	Champ. Round 2	0	F	3-0	Alexander	Silvas	Carter	Andrew	Lovett	Patriot
+boys	215	107	Champ. Round 2	0	F	8-1	Diego	Ledesma	Rancho Verde	Angel	Aguirre	Citrus Hill
+boys	215	108	Champ. Round 2	0	M	11-3	Maximus	Klaysubun	Indian Spring	Bryan	Causor	Chaffey
+boys	215	109	Champ. Round 2	0	M	13-2	Marco	Franco	Patriot	Ely	Parra	Pacific
+boys	215	110	Champ. Round 2	0	F	3-0	Josue	Rodriguez	Sierra Vista	Kobe	Roberson	Chaffey
+boys	215	111	Champ. Round 2	0	F	4-3	Juan	Rodriguez	Chino Hills	Brandon	Venegas	Patriot
+boys	215	112	Champ. Round 2	0	D	8-3	Xavier	Gomez	Pacific	Emanuel	Alonso	Citrus Hill
+boys	215	113	Champ. Round 2	0	FF	0-0	Nathan	Hernandez	Fontana	Bye		
+boys	285	114	Quarterfinal	0	F	3-6	Mike	Herrerra	A B Miller	Mario	Martinez	San Bernardino
+boys	285	115	Quarterfinal	0	F	3-0	Kalel	Hudson	Indian Spring	Andy	Perez	Citrus Hill
+boys	285	116	Quarterfinal	0	F	3-0	Roy	Fuentes-flores	San Bernardino	Francisco	Belman	Patriot
+boys	285	117	Quarterfinal	0	F	5-0	Lorenzo	Valladez Serrato	Carter	David	Peneloza	Citrus Hill
+boys	106	118	Quarterfinal	0	T	17-1	Shawn	Conant	Sierra Vista	Henry	Carrillo	Citrus Hill
+boys	106	119	Quarterfinal	0	F	3-0	Robbie	Cruz	Patriot	Erick	Hernandez	Indian Spring
+boys	106	120	Quarterfinal	0	F	3-0	Blake	Jamar	Patriot	Jayden	Espinosa	Chino Hills
+boys	106	121	Quarterfinal	0	F	5-5	Jacob	Saldivar	Rancho Verde	Joan	Trenado	Citrus Hill
+boys	113	122	Cons. Round 2	1	D	12-9	Jason	Silvas	Carter	Noah	Aguirre	Chaffey
+boys	113	123	Cons. Round 2	1	F	13-0	Ethan	Gonzalez	Rancho Verde	Jason	Barrios	Fontana
+boys	113	124	Cons. Round 2	1	F	7-7	Alio	Pernatoni	Citrus Hill	Bryan	Moreno	Chino Hills
+boys	113	125	Cons. Round 2	1	F	14-4	Evan	Sanchez	Chino Hills	Julian	Briceno	Sierra Vista
+boys	120	126	Cons. Round 2	1	F	7-0	Jayden	Ruiz	Citrus Hill	Jonnathan	Mendivil	Carter
+boys	120	127	Cons. Round 2	1	F	8-1	Jesus	Palomino	Edgewood	Gabriiel	Diaz	Indian Spring
+boys	120	128	Cons. Round 2	1	M	17-8	Jason	Solt	Edgewood	Marko	Oropeza	Chaffey
+boys	126	129	Cons. Round 2	1	F	3-0	Mathew	Contreras	San Bernardino	Cody	Mcgee	San Bernardino
+boys	126	130	Cons. Round 2	1	M	22-9	Steven	Mendez	Pacific	Jaaziel	Ramirez	Pacific
+boys	126	131	Cons. Round 2	1	MF	10-0	Isaiah	Garcia	Patriot	Kyle	Sage	Carter
+boys	126	132	Cons. Round 2	1	F	3-0	Nicolas	Nunez	Rancho Verde	Jason	Fregoso	Indian Spring
+boys	132	133	Cons. Round 2	1	T	15-0	Daniel	Camarena	Chaffey	Jaren	Artienda	Chino Hills
+boys	132	134	Cons. Round 2	1	F	6-0	Vicente	Caldera	Citrus Hill	Jesus	Aristegui	San Bernardino
+boys	132	135	Cons. Round 2	1	F	7-3	Manuel	Caldera	Citrus Hill	Carlos	Camacho	Rancho Verde
+boys	132	136	Cons. Round 2	1	F	14-0	Mason	Figueroa	Carter	Carlos	Casas	Chaffey
+boys	138	137	Cons. Round 2	1	F	3-3	Brian	Gutierrez	Pacific	Oscar	Trujillo	Pacific
+boys	138	138	Cons. Round 2	1	F	9-1	Luis	Torres Abonce	Ontario High School	Angel	Andrade	Ontario High School
+boys	138	139	Cons. Round 2	1	F	3-0	Julian	Ruedas	A B Miller	Ricardo	Gonzales	Carter
+boys	144	140	Cons. Round 2	1	F	8-8	Alsaac	Violette	Patriot	Jacob	Arteaga	Rancho Verde
+boys	144	141	Cons. Round 2	1	F	3-0	Jacob	Aranda	Chaffey	Alec	Baeza-Ortega	Pacific
+boys	144	142	Cons. Round 2	1	F	3-1	Aiden	Carrillo	Ontario High School	Andy	Vigil	Pacific
+boys	144	143	Cons. Round 2	1	F	4-0	Jaden	Butler	Chino Hills	Martin	Perez	A B Miller
+boys	150	144	Cons. Round 2	1	F	16-11	Kevin	Sanchez	Fontana	Angel	Vences	Pacific
+boys	150	145	Cons. Round 2	1	F	7-5	Axel	Cisneros	Sierra Vista	Rafael	Torres	Chaffey
+boys	150	146	Cons. Round 2	1	F	7-0	Jayden	Stocklin	A B Miller	Antonio	Medina	A B Miller
+boys	150	147	Cons. Round 2	1	F	14-0	Ayman	Jadallah	Citrus Hill	Eddie	Avelar	Pacific
+boys	157	148	Cons. Round 2	1	F	3-0	Javier	Villagran Rios	Rancho Verde	Jacob	Ramirez	Pacific
+boys	157	149	Cons. Round 2	1	F	6-5	Ahmeire	Course	San Bernardino	Marcus	Peters	Chaffey
+boys	157	150	Cons. Round 2	1	T	17-0	Brandon	Vargas	Patriot	Miguel	Barraza	Xavier College Preparatory
+boys	157	151	Cons. Round 2	1	D	10-6	Isaac	Ortuno	Chaffey	Alan	Ahumada	Ontario High School
+boys	165	152	Quarterfinal	0	F	3-0	Elijah	Brown	Patriot	Marco	Rosete	Pacific
+boys	165	153	Quarterfinal	0	M	14-4	Kaden	Banner	Rancho Verde	Jovani	Ortiz	Sierra Vista
+boys	165	154	Quarterfinal	0	F	3-0	David	Velasco	Walnut	Vincent	Sandoval	Ontario High School
+boys	175	155	Cons. Round 2	1	F	5-6	Vince	Renteria	Ontario High School	Vincent	Calvario	Citrus Hill
+boys	175	156	Cons. Round 2	1	F	14-0	Jayden	Gil	Carter	Mickey	Lopez-Plancarte	Carter
+boys	175	157	Cons. Round 2	1	D	12-6	omar	Ceberos	Patriot	Nicholas	Becerra	Chino Hills
+boys	175	158	Cons. Round 2	1	T	18-1	Sabino	Gamboa Cruz	Carter	Aaron	Oropeza	Chaffey
+boys	190	159	Cons. Round 2	1	F	3-2	Ian	Mazariegos	Indian Spring	Ruebon	Hawley	Indian Spring
+boys	215	160	Quarterfinal	0	F	10-1	Diego	Ledesma	Rancho Verde	Alexander	Silvas	Carter
+boys	215	161	Quarterfinal	0	F	3-0	Maximus	Klaysubun	Indian Spring	Marco	Franco	Patriot
+boys	215	162	Quarterfinal	0	F	3-0	Juan	Rodriguez	Chino Hills	Josue	Rodriguez	Sierra Vista
+boys	215	163	Quarterfinal	0	F	0-3	Nathan	Hernandez	Fontana	Xavier	Gomez	Pacific
+boys	215	164	Cons. Round 2	1	MF	0-0	Emanuel	Alonso	Citrus Hill	Sheharyar	Adnan	Chino Hills
+boys	215	165	Cons. Round 2	1	F	4-7	Mateo	Lainez	Ontario High School	Andrew	Lovett	Patriot
+boys	285	166	Cons. Round 2	1	F	7-0	Jason	Cortes	Patriot	David	Peneloza	Citrus Hill
+boys	285	167	Cons. Round 2	1	F	3-0	Jonathan	Castro	Pacific	Francisco	Belman	Patriot
+boys	285	168	Cons. Round 2	1	F	0-0	Andy	Perez	Citrus Hill	Luis	Camacho	Indian Spring
+boys	106	170	Semifinal	0	F	3-0	Shawn	Conant	Sierra Vista	Robbie	Cruz	Patriot
+boys	106	171	Semifinal	0	F	10-0	Jacob	Saldivar	Rancho Verde	Blake	Jamar	Patriot
+boys	106	172	Cons. Round 1	1	F	1-5	Henry	Carrillo	Citrus Hill	Erick	Hernandez	Indian Spring
+boys	106	173	Cons. Round 1	1	F	13-1	Joan	Trenado	Citrus Hill	Jayden	Espinosa	Chino Hills
+boys	113	174	Semifinal	0	D	9-3	Martin	Anthony Del Rio	Rancho Verde	Eleazar	Pineda	Edgewood
+boys	113	175	Semifinal	0	F	17-4	Riley	Ramirez	Walnut	Manuel	Ortiz	Fontana
+boys	113	176	Cons. Round 3	1	M	20-8	Jason	Silvas	Carter	Ethan	Gonzalez	Rancho Verde
+boys	113	177	Cons. Round 3	1	F	6-0	Alio	Pernatoni	Citrus Hill	Evan	Sanchez	Chino Hills
+boys	120	178	Semifinal	0	F	4-3	Marco	Quirante	Walnut	Matthew	Moreno	Rancho Verde
+boys	120	179	Semifinal	0	F	3-0	Isaiah	Flores	Walnut	Kolt	Sorrells	Patriot
+boys	120	180	Cons. Round 3	1	F	3-0	Jayden	Ruiz	Citrus Hill	Diego	Gonzalez	Chino Hills
+boys	120	181	Cons. Round 3	1	D	23-17	Jesus	Palomino	Edgewood	Jason	Solt	Edgewood
+boys	126	182	Semifinal	0	F	6-1	Brandon	Valenzuela	Walnut	Sean	Magana	Citrus Hill
+boys	126	183	Semifinal	0	M	14-2	Ethan	Burbano	Walnut	Israel	Morales	Walnut
+boys	126	184	Cons. Round 3	1	F	3-0	Mathew	Contreras	San Bernardino	Steven	Mendez	Pacific
+boys	126	185	Cons. Round 3	1	F	5-0	Nicolas	Nunez	Rancho Verde	Isaiah	Garcia	Patriot
+boys	132	186	Semifinal	0	F	12-3	Kaiden	Lepe	Walnut	Raul	Arambula-Testa	Pacific
+boys	132	187	Semifinal	0	M	25-13	Eli	Cardenas	A B Miller	Cristopher	Herrera Dominguez	Carter
+boys	132	188	Cons. Round 3	1	F	3-0	Daniel	Camarena	Chaffey	Vicente	Caldera	Citrus Hill
+boys	132	189	Cons. Round 3	1	F	9-0	Mason	Figueroa	Carter	Manuel	Caldera	Citrus Hill
+boys	138	190	Semifinal	0	T	17-2	John	Azyx Artienda	Chino Hills	Andrew	Gomez	Indian Spring
+boys	138	191	Semifinal	0	F	6-1	Aaiden	Conzalez	Rancho Verde	Alonso	Pantoja	Citrus Hill
+boys	138	192	Cons. Round 3	1	F	15-4	Brian	Gutierrez	Pacific	Ariel	Belman	Patriot
+boys	138	193	Cons. Round 3	1	F	6-1	Julian	Ruedas	A B Miller	Luis	Torres Abonce	Ontario High School
+boys	144	194	Semifinal	0	F	6-1	Zander	Rogers	Walnut	Blas	Daloia	Chaffey
+boys	144	195	Semifinal	0	M	9-0	Rauses	Valuzude	Patriot	Elijah	Vasquez	Patriot
+boys	144	196	Cons. Round 3	1	M	16-7	Jacob	Aranda	Chaffey	Alsaac	Violette	Patriot
+boys	144	197	Cons. Round 3	1	F	3-0	Jaden	Butler	Chino Hills	Aiden	Carrillo	Ontario High School
+boys	150	198	Semifinal	0	F	3-0	Eric	Castellanos	Walnut	Axle	Mojica	Indian Spring
+boys	150	199	Semifinal	0	F	7-11	Paxton	Monreal	Chaffey	Mattias	Handley	Patriot
+boys	150	200	Cons. Round 3	1	F	8-3	Axel	Cisneros	Sierra Vista	Kevin	Sanchez	Fontana
+boys	150	201	Cons. Round 3	1	F	4-3	Ayman	Jadallah	Citrus Hill	Jayden	Stocklin	A B Miller
+boys	157	202	Semifinal	0	F	5-0	Adrian	Jimenez	Fontana	Landon	Pandes	Walnut
+boys	157	203	Semifinal	0	F	4-6	Anthony	Herrera Dominguez	Carter	Julian	Daloia	Chaffey
+boys	157	204	Cons. Round 3	1	D	11-10	Javier	Villagran Rios	Rancho Verde	Ahmeire	Course	San Bernardino
+boys	157	205	Cons. Round 3	1	F	5-0	Brandon	Vargas	Patriot	Isaac	Ortuno	Chaffey
+boys	165	206	Semifinal	0	F	4-3	Elijah	Brown	Patriot	Kaden	Banner	Rancho Verde
+boys	165	207	Semifinal	0	F	8-1	David	Velasco	Walnut	Bradley	Kahau	Patriot
+boys	165	208	Cons. Round 1	1	F	10-0	Jovani	Ortiz	Sierra Vista	Marco	Rosete	Pacific
+boys	175	209	Semifinal	0	F	11-2	Ty	Thompson	Walnut	Leo	Amaya	Pacific
+boys	175	210	Semifinal	0	F	9-6	Emiliano	Contreras	Sierra Vista	Andrew	Quesada	Rancho Verde
+boys	175	211	Cons. Round 3	1	F	3-0	Vince	Renteria	Ontario High School	Jayden	Gil	Carter
+boys	175	212	Cons. Round 3	1	F	3-0	Sabino	Gamboa Cruz	Carter	omar	Ceberos	Patriot
+boys	190	213	Semifinal	0	F	3-0	Zachary	Ortiz	Rancho Verde	Eric	Aguirre	Patriot
+boys	190	214	Semifinal	0	F	2-3	Brandan	Sanchez	Pacific	Alexis	Lopez	Carter
+boys	190	215	Cons. Round 3	1	F	3-0	Mauricio	Flores	San Bernardino	Ian	Mazariegos	Indian Spring
+boys	190	216	Cons. Round 3	1	F	0-0	Francisco	Solano	San Bernardino	Stephen	Martinez	Chaffey
+boys	215	217	Semifinal	0	F	8-0	Diego	Ledesma	Rancho Verde	Maximus	Klaysubun	Indian Spring
+boys	215	218	Semifinal	0	F	16-4	Nathan	Hernandez	Fontana	Juan	Rodriguez	Chino Hills
+boys	215	219	Cons. Round 3	1	F	9-1	Alexander	Silvas	Carter	Marco	Franco	Patriot
+boys	215	220	Cons. Round 3	1	F	0-5	Josue	Rodriguez	Sierra Vista	Xavier	Gomez	Pacific
+boys	215	222	Cons. Round 3	1	F	4-0	Brandon	Venegas	Patriot	Kobe	Roberson	Chaffey
+boys	215	223	Cons. Round 3	1	D	8-6	Bryan	Causor	Chaffey	Ely	Parra	Pacific
+boys	215	224	Cons. Round 3	1	F	3-0	Angel	Aguirre	Citrus Hill	Mateo	Lainez	Ontario High School
+boys	285	225	Semifinal	0	F	7-0	Mike	Herrerra	A B Miller	Kalel	Hudson	Indian Spring
+boys	285	226	Semifinal	0	F	6-4	Lorenzo	Valladez Serrato	Carter	Roy	Fuentes-flores	San Bernardino
+boys	285	227	Cons. Round 3	1	INJ	0-0	Jonathan	Castro	Pacific	Jason	Cortes	Patriot
+boys	285	228	Cons. Round 3	1	FF	0-0	Mario	Martinez	San Bernardino	Andy	Perez	Citrus Hill
+boys	106	229	Cons. Semi	1	F	5-3	Henry	Carrillo	Citrus Hill	Blake	Jamar	Patriot
+boys	106	230	Cons. Semi	1	F	3-0	Robbie	Cruz	Patriot	Joan	Trenado	Citrus Hill
+boys	113	231	Cons. Semi	1	F	13-1	Eleazar	Pineda	Edgewood	Jason	Silvas	Carter
+boys	113	232	Cons. Semi	1	F	2-3	Manuel	Ortiz	Fontana	Alio	Pernatoni	Citrus Hill
+boys	120	233	Cons. Semi	1	F	6-0	Jayden	Ruiz	Citrus Hill	Matthew	Moreno	Rancho Verde
+boys	120	234	Cons. Semi	1	F	17-6	Jesus	Palomino	Edgewood	Kolt	Sorrells	Patriot
+boys	126	235	Cons. Semi	1	F	5-2	Mathew	Contreras	San Bernardino	Sean	Magana	Citrus Hill
+boys	126	236	Cons. Semi	1	F	11-0	Israel	Morales	Walnut	Nicolas	Nunez	Rancho Verde
+boys	132	237	Cons. Semi	1	T	16-1	Daniel	Camarena	Chaffey	Raul	Arambula-Testa	Pacific
+boys	132	238	Cons. Semi	1	F	9-2	Cristopher	Herrera Dominguez	Carter	Mason	Figueroa	Carter
+boys	138	239	Cons. Semi	1	F	6-0	Brian	Gutierrez	Pacific	Andrew	Gomez	Indian Spring
+boys	138	240	Cons. Semi	1	F	3-0	Julian	Ruedas	A B Miller	Alonso	Pantoja	Citrus Hill
+boys	144	241	Cons. Semi	1	F	15-2	Blas	Daloia	Chaffey	Jacob	Aranda	Chaffey
+boys	144	242	Cons. Semi	1	F	3-0	Jaden	Butler	Chino Hills	Elijah	Vasquez	Patriot
+boys	150	243	Cons. Semi	1	F	11-4	Axle	Mojica	Indian Spring	Axel	Cisneros	Sierra Vista
+boys	150	244	Cons. Semi	1	F	7-3	Mattias	Handley	Patriot	Ayman	Jadallah	Citrus Hill
+boys	157	245	Cons. Semi	1	F	16-5	Landon	Pandes	Walnut	Javier	Villagran Rios	Rancho Verde
+boys	157	246	Cons. Semi	1	T	18-0	Julian	Daloia	Chaffey	Brandon	Vargas	Patriot
+boys	165	247	Cons. Semi	1	F	10-0	Jovani	Ortiz	Sierra Vista	Bradley	Kahau	Patriot
+boys	165	248	Cons. Semi	1	F	3-0	Kaden	Banner	Rancho Verde	Vincent	Sandoval	Ontario High School
+boys	175	249	Cons. Semi	1	F	6-0	Vince	Renteria	Ontario High School	Leo	Amaya	Pacific
+boys	175	250	Cons. Semi	1	F	5-3	Andrew	Quesada	Rancho Verde	Sabino	Gamboa Cruz	Carter
+boys	190	251	Cons. Semi	1	F	7-6	Mauricio	Flores	San Bernardino	Eric	Aguirre	Patriot
+boys	190	252	Cons. Semi	1	F	3-0	Francisco	Solano	San Bernardino	Alexis	Lopez	Carter
+boys	215	253	Cons. Round 4	1	F	3-0	Juan	Rodriguez	Chino Hills	Alexander	Silvas	Carter
+boys	215	254	Cons. Round 4	1	F	2-0	Maximus	Klaysubun	Indian Spring	Josue	Rodriguez	Sierra Vista
+boys	215	255	Cons. Round 4	1	M	8-0	Brandon	Venegas	Patriot	Emanuel	Alonso	Citrus Hill
+boys	215	256	Cons. Round 4	1	F	11-0	Angel	Aguirre	Citrus Hill	Bryan	Causor	Chaffey
+boys	285	257	Cons. Semi	1	F	10-1	Kalel	Hudson	Indian Spring	Jonathan	Castro	Pacific
+boys	285	258	Cons. Semi	1	F	3-0	Mario	Martinez	San Bernardino	Roy	Fuentes-flores	San Bernardino
+boys	106	259	1st Place Match	0	F	3-0	Shawn	Conant	Sierra Vista	Jacob	Saldivar	Rancho Verde
+boys	106	260	3rd Place Match	1	F	3-0	Robbie	Cruz	Patriot	Henry	Carrillo	Citrus Hill
+boys	106	261	5th Place Match	1	D	13-9	Blake	Jamar	Patriot	Joan	Trenado	Citrus Hill
+boys	113	262	1st Place Match	0	F	16-3	Riley	Ramirez	Walnut	Martin	Anthony Del Rio	Rancho Verde
+boys	113	263	3rd Place Match	1	F	7-0	Eleazar	Pineda	Edgewood	Manuel	Ortiz	Fontana
+boys	113	264	5th Place Match	1	F	3-3	Jason	Silvas	Carter	Alio	Pernatoni	Citrus Hill
+boys	120	265	1st Place Match	0	D	7-3	Isaiah	Flores	Walnut	Marco	Quirante	Walnut
+boys	120	266	3rd Place Match	1	F	9-1	Jayden	Ruiz	Citrus Hill	Jesus	Palomino	Edgewood
+boys	120	267	5th Place Match	1	F	15-2	Matthew	Moreno	Rancho Verde	Kolt	Sorrells	Patriot
+boys	126	268	1st Place Match	0	D	2-1	Brandon	Valenzuela	Walnut	Ethan	Burbano	Walnut
+boys	126	269	3rd Place Match	1	F	10-1	Israel	Morales	Walnut	Mathew	Contreras	San Bernardino
+boys	126	270	5th Place Match	1	F	6-1	Nicolas	Nunez	Rancho Verde	Sean	Magana	Citrus Hill
+boys	132	271	1st Place Match	0	F	17-4	Kaiden	Lepe	Walnut	Eli	Cardenas	A B Miller
+boys	132	272	3rd Place Match	1	D	7-0	Daniel	Camarena	Chaffey	Cristopher	Herrera Dominguez	Carter
+boys	132	273	5th Place Match	1	D	3-0	Mason	Figueroa	Carter	Raul	Arambula-Testa	Pacific
+boys	138	274	1st Place Match	0	F	13-0	John	Azyx Artienda	Chino Hills	Aaiden	Conzalez	Rancho Verde
+boys	138	275	3rd Place Match	1	M	8-0	Brian	Gutierrez	Pacific	Julian	Ruedas	A B Miller
+boys	138	276	5th Place Match	1	F	7-4	Andrew	Gomez	Indian Spring	Alonso	Pantoja	Citrus Hill
+boys	144	277	1st Place Match	0	F	6-1	Zander	Rogers	Walnut	Rauses	Valuzude	Patriot
+boys	144	278	3rd Place Match	1	M	16-3	Jaden	Butler	Chino Hills	Blas	Daloia	Chaffey
+boys	144	279	5th Place Match	1	D	10-7	Elijah	Vasquez	Patriot	Jacob	Aranda	Chaffey
+boys	150	280	1st Place Match	0	F	14-3	Eric	Castellanos	Walnut	Paxton	Monreal	Chaffey
+boys	150	281	3rd Place Match	1	F	3-0	Mattias	Handley	Patriot	Axle	Mojica	Indian Spring
+boys	150	282	5th Place Match	1	F	12-2	Ayman	Jadallah	Citrus Hill	Axel	Cisneros	Sierra Vista
+boys	157	283	1st Place Match	0	D	7-5	Anthony	Herrera Dominguez	Carter	Adrian	Jimenez	Fontana
+boys	157	284	3rd Place Match	1	D	8-1	Julian	Daloia	Chaffey	Landon	Pandes	Walnut
+boys	157	285	5th Place Match	1	D	12-8	Brandon	Vargas	Patriot	Javier	Villagran Rios	Rancho Verde
+boys	165	286	1st Place Match	0	F	3-0	David	Velasco	Walnut	Elijah	Brown	Patriot
+boys	165	287	3rd Place Match	1	D	5-3	Jovani	Ortiz	Sierra Vista	Kaden	Banner	Rancho Verde
+boys	165	288	5th Place Match	1	FF	0-0	Vincent	Sandoval	Ontario High School	Bradley	Kahau	Patriot
+boys	175	289	1st Place Match	0	F	3-0	Ty	Thompson	Walnut	Emiliano	Contreras	Sierra Vista
+boys	175	290	3rd Place Match	1	F	5-0	Vince	Renteria	Ontario High School	Andrew	Quesada	Rancho Verde
+boys	175	291	5th Place Match	1	F	3-0	Leo	Amaya	Pacific	Sabino	Gamboa Cruz	Carter
+boys	190	292	1st Place Match	0	F	3-0	Zachary	Ortiz	Rancho Verde	Brandan	Sanchez	Pacific
+boys	190	293	3rd Place Match	1	F	3-0	Mauricio	Flores	San Bernardino	Francisco	Solano	San Bernardino
+boys	190	294	5th Place Match	1	F	3-0	Alexis	Lopez	Carter	Eric	Aguirre	Patriot
+boys	215	295	1st Place Match	0	F	7-3	Nathan	Hernandez	Fontana	Diego	Ledesma	Rancho Verde
+boys	215	296	3rd Place Match	1	F	12-0	Juan	Rodriguez	Chino Hills	Maximus	Klaysubun	Indian Spring
+boys	215	297	5th Place Match	1	F	6-2	Alexander	Silvas	Carter	Josue	Rodriguez	Sierra Vista
+boys	215	298	Consolation 1st	1	F	3-0	Angel	Aguirre	Citrus Hill	Brandon	Venegas	Patriot
+boys	285	299	1st Place Match	0	D	7-6	Mike	Herrerra	A B Miller	Lorenzo	Valladez Serrato	Carter
+boys	285	300	3rd Place Match	1	F	3-0	Kalel	Hudson	Indian Spring	Mario	Martinez	San Bernardino
+boys	285	301	5th Place Match	1	F	7-3	Roy	Fuentes-flores	San Bernardino	Jonathan	Castro	Pacific
