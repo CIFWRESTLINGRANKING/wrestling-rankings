@@ -1,0 +1,109 @@
+# event: Louie Madrigal Lady West Coast Classic (Rosemead HS)
+# date: 2026-12-12
+# source: flowrestling event-hub 16486814, scraped 2026-12-15
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	115	1	Round 1	0	F	8-0	Darlynn	Estrada	Arroyo  (El Monte)	Natalia	Calamateos	Richard Gahr
+girls	120	2	Round 1	0	F	2-3	Jolie	Beyrooty	Wilson  (Long Beach)	Kaylee	Gonzalez	Arroyo  (El Monte)
+girls	125	3	Round 1	0	F	8-0	Bridgette	Soliz	San Fernando	Amanda	Lemus	Arroyo  (El Monte)
+girls	125	4	Round 1	0	F	3-0	Anaid	Mendia	Wilson  (Long Beach)	Alyssa	Medina	Rosemead
+girls	130	5	Round 1	0	F	8-0	Faith	Pangan	Richard Gahr	Mandy	Huang	Arroyo  (El Monte)
+girls	130	6	Round 1	0	F	14-1	Malia	Kuo	Arroyo  (El Monte)	Vanessa	Ramirez	Wilson  (Long Beach)
+girls	135	7	Round 1	0	F	8-2	Natalie	Castillejo	San Fernando	Aliah	Contreras	Richard Gahr
+girls	135	8	Round 1	0	F	3-0	Leidba	Cubias Franco	Wilson  (Long Beach)	Sianna	Garcia	Alta Loma
+girls	155	9	Round 1	0	F	8-0	Nixin	Herran	Wilson  (Long Beach)	Jizzelle	Falcon	Alta Loma
+girls	155	10	Round 1	0	F	3-0	Adrienne	Malsberger	Wilson  (Long Beach)	Cesia	Gisella Ajvix	Artesia
+girls	115	11	Round 2	0	F	3-0	Madi	Emigh	Wilson  (Long Beach)	Natalia	Calamateos	Richard Gahr
+girls	120	12	Round 2	0	F	3-0	Laurrel	Ann Rebullar	Richard Gahr	Jolie	Beyrooty	Wilson  (Long Beach)
+girls	125	13	Round 2	0	F	6-1	Bridgette	Soliz	San Fernando	Alyssa	Medina	Rosemead
+girls	125	14	Round 2	0	F	3-0	Anaid	Mendia	Wilson  (Long Beach)	Amanda	Lemus	Arroyo  (El Monte)
+girls	130	15	Round 2	0	F	9-2	Faith	Pangan	Richard Gahr	Vanessa	Ramirez	Wilson  (Long Beach)
+girls	130	16	Round 2	0	F	15-4	Malia	Kuo	Arroyo  (El Monte)	Mandy	Huang	Arroyo  (El Monte)
+girls	135	17	Round 2	0	F	3-0	Aliah	Contreras	Richard Gahr	Leidba	Cubias Franco	Wilson  (Long Beach)
+girls	135	18	Round 2	0	F	3-0	Natalie	Castillejo	San Fernando	Sianna	Garcia	Alta Loma
+girls	155	19	Round 2	0	F	3-0	Nixin	Herran	Wilson  (Long Beach)	Cesia	Gisella Ajvix	Artesia
+girls	155	20	Round 2	0	F	3-0	Adrienne	Malsberger	Wilson  (Long Beach)	Jizzelle	Falcon	Alta Loma
+girls	100	21	Quarterfinal	0	F	8-0	Isabella	Ramirez	San Fernando	Lanai	Garcia	Richard Gahr
+girls	100	22	Quarterfinal	0	F	3-0	Kylie	Vuong	Rosemead	Ashley	Zaruma	San Fernando
+girls	100	23	Quarterfinal	0	F	3-0	Chheaning	Hok	Artesia	Giuliana	Sok	Wilson  (Long Beach)
+girls	105	24	Quarterfinal	0	F	9-0	Emilia	Arellano	Alta Loma	Trinity	Rodriguez	Wilson  (Long Beach)
+girls	105	25	Quarterfinal	0	F	3-0	Zhiqi	Tan	Rosemead	Jamie	Hernandez	San Fernando
+girls	110	26	Quarterfinal	0	F	7-3	Alice	Benedict	Alta Loma	Pauline	Bianca Beceril	Wilson  (Long Beach)
+girls	110	27	Quarterfinal	0	F	2-3	Natalee	Lopez	Alta Loma	Genesis	Medina Rosas	Artesia
+girls	115	28	Round 3	0	F	3-0	Madi	Emigh	Wilson  (Long Beach)	Darlynn	Estrada	Arroyo  (El Monte)
+girls	120	29	Round 3	0	F	3-0	Laurrel	Ann Rebullar	Richard Gahr	Kaylee	Gonzalez	Arroyo  (El Monte)
+girls	125	30	Round 3	0	F	8-0	Bridgette	Soliz	San Fernando	Anaid	Mendia	Wilson  (Long Beach)
+girls	125	31	Round 3	0	F	9-1	Alyssa	Medina	Rosemead	Amanda	Lemus	Arroyo  (El Monte)
+girls	130	32	Round 3	0	F	8-0	Malia	Kuo	Arroyo  (El Monte)	Faith	Pangan	Richard Gahr
+girls	130	33	Round 3	0	F	3-0	Vanessa	Ramirez	Wilson  (Long Beach)	Mandy	Huang	Arroyo  (El Monte)
+girls	135	34	Round 3	0	F	3-0	Aliah	Contreras	Richard Gahr	Sianna	Garcia	Alta Loma
+girls	135	35	Round 3	0	F	2-3	Natalie	Castillejo	San Fernando	Leidba	Cubias Franco	Wilson  (Long Beach)
+girls	140	36	Quarterfinal	0	F	8-0	Vivienne	Winkler	Wilson  (Long Beach)	Maria	Cornejo	San Fernando
+girls	140	37	Quarterfinal	0	F	8-0	Melanie	Lopez	Arroyo  (El Monte)	Isobel	Uribe	Rosemead
+girls	140	38	Quarterfinal	0	F	3-0	Darlynne	Paniadua	San Fernando	Leah	Bermudez	Richard Gahr
+girls	145	39	Quarterfinal	0	F	4-3	Perla	Villegas	San Fernando	Emi	Tran	Rosemead
+girls	145	40	Quarterfinal	0	F	3-0	J`zel	Carmichael	Richard Gahr	Vivian	Tuma	Alta Loma
+girls	145	41	Quarterfinal	0	F	14-0	Liani	Mendoza	Arroyo  (El Monte)	Kayden	Plourde-Truehill	Wilson  (Long Beach)
+girls	155	42	Round 3	0	D	8-5	Nixin	Herran	Wilson  (Long Beach)	Adrienne	Malsberger	Wilson  (Long Beach)
+girls	155	43	Round 3	0	F	3-0	Cesia	Gisella Ajvix	Artesia	Jizzelle	Falcon	Alta Loma
+girls	170	44	Quarterfinal	0	F	3-0	Dahlia	Meza	San Fernando	Isabella	Flores	Wilson  (Long Beach)
+girls	170	45	Quarterfinal	0	F	5-0	Vielka	Reyes	San Fernando	Izabella	Aguilar	Alta Loma
+girls	190	46	Quarterfinal	0	F	3-0	Jazmin	Taylor	Richard Gahr	Shianne	Russell	Alta Loma
+girls	190	47	Quarterfinal	0	F	3-0	Kristina	Blanco	Arroyo  (El Monte)	Vanessa	Pina	Richard Gahr
+girls	190	48	Quarterfinal	0	F	3-0	Alejandra	Avila	Rosemead	Alyssa	González	Arroyo  (El Monte)
+girls	190	49	Quarterfinal	0	F	4-3	Madeline	Loza	Artesia	Amber	Duran	Wilson  (Long Beach)
+girls	100	50	Semifinal	0	F	14-0	Isabella	Ramirez	San Fernando	Kylie	Vuong	Rosemead
+girls	100	51	Semifinal	0	D	14-7	Chheaning	Hok	Artesia	Layla	Rose Rebullar	Richard Gahr
+girls	100	52	Cons. Round 1	1	F	3-0	Lanai	Garcia	Richard Gahr	Ashley	Zaruma	San Fernando
+girls	105	53	Semifinal	0	F	13-2	Nevaeh	Lansang	Richard Gahr	Emilia	Arellano	Alta Loma
+girls	105	54	Semifinal	0	F	11-2	Zhiqi	Tan	Rosemead	Camila	Andrade	Artesia
+girls	110	55	Semifinal	0	F	2-3	Layla	Quezada Alvarado	Wilson  (Long Beach)	Alice	Benedict	Alta Loma
+girls	110	56	Semifinal	0	M	13-1	Natalee	Lopez	Alta Loma	Chloe	Arnaldo	Wilson  (Long Beach)
+girls	140	57	Semifinal	0	F	8-2	Isabella	Jamison	Richard Gahr	Vivienne	Winkler	Wilson  (Long Beach)
+girls	140	58	Semifinal	0	D	10-7	Melanie	Lopez	Arroyo  (El Monte)	Darlynne	Paniadua	San Fernando
+girls	140	59	Cons. Round 1	1	INJ	5-3	Isobel	Uribe	Rosemead	Leah	Bermudez	Richard Gahr
+girls	145	60	Semifinal	0	F	3-0	Perla	Villegas	San Fernando	Lila	Ramos	Alta Loma
+girls	145	61	Semifinal	0	F	3-0	J`zel	Carmichael	Richard Gahr	Liani	Mendoza	Arroyo  (El Monte)
+girls	145	62	Cons. Round 1	1	F	6-0	Kayden	Plourde-Truehill	Wilson  (Long Beach)	Vivian	Tuma	Alta Loma
+girls	170	63	Semifinal	0	F	7-0	Maylin	Yeh	Rosemead	Dahlia	Meza	San Fernando
+girls	170	64	Semifinal	0	F	3-0	Vielka	Reyes	San Fernando	Maliya	Paris	Alta Loma
+girls	190	65	Semifinal	0	F	3-0	Jazmin	Taylor	Richard Gahr	Kristina	Blanco	Arroyo  (El Monte)
+girls	190	66	Semifinal	0	F	6-1	Madeline	Loza	Artesia	Alejandra	Avila	Rosemead
+girls	190	67	Cons. Round 1	1	F	3-11	Vanessa	Pina	Richard Gahr	Shianne	Russell	Alta Loma
+girls	190	68	Cons. Round 1	1	F	4-3	Amber	Duran	Wilson  (Long Beach)	Alyssa	González	Arroyo  (El Monte)
+girls	100	69	Cons. Semi	1	T	16-1	Layla	Rose Rebullar	Richard Gahr	Lanai	Garcia	Richard Gahr
+girls	100	70	Cons. Semi	1	F	5-0	Kylie	Vuong	Rosemead	Giuliana	Sok	Wilson  (Long Beach)
+girls	105	71	Cons. Semi	1	F	3-0	Trinity	Rodriguez	Wilson  (Long Beach)	Camila	Andrade	Artesia
+girls	105	72	Cons. Semi	1	T	15-0	Emilia	Arellano	Alta Loma	Jamie	Hernandez	San Fernando
+girls	110	73	Cons. Semi	1	F	7-2	Chloe	Arnaldo	Wilson  (Long Beach)	Pauline	Bianca Beceril	Wilson  (Long Beach)
+girls	110	74	Cons. Semi	1	F	0-0	Alice	Benedict	Alta Loma	Genesis	Medina Rosas	Artesia
+girls	140	75	Cons. Semi	1	F	3-0	Darlynne	Paniadua	San Fernando	Maria	Cornejo	San Fernando
+girls	140	76	Cons. Semi	1	F	6-0	Vivienne	Winkler	Wilson  (Long Beach)	Isobel	Uribe	Rosemead
+girls	145	77	Cons. Semi	1	F	4-0	Liani	Mendoza	Arroyo  (El Monte)	Emi	Tran	Rosemead
+girls	145	78	Cons. Semi	1	F	5-0	Kayden	Plourde-Truehill	Wilson  (Long Beach)	Lila	Ramos	Alta Loma
+girls	170	79	Cons. Semi	1	F	2-0	Maliya	Paris	Alta Loma	Isabella	Flores	Wilson  (Long Beach)
+girls	170	80	Cons. Semi	1	F	3-0	Dahlia	Meza	San Fernando	Izabella	Aguilar	Alta Loma
+girls	190	81	Cons. Semi	1	F	5-0	Alejandra	Avila	Rosemead	Vanessa	Pina	Richard Gahr
+girls	190	82	Cons. Semi	1	F	7-6	Kristina	Blanco	Arroyo  (El Monte)	Amber	Duran	Wilson  (Long Beach)
+girls	100	83	1st Place Match	0	F	3-0	Isabella	Ramirez	San Fernando	Chheaning	Hok	Artesia
+girls	100	84	3rd Place Match	1	F	6-1	Layla	Rose Rebullar	Richard Gahr	Kylie	Vuong	Rosemead
+girls	100	85	5th Place Match	1	F	13-2	Lanai	Garcia	Richard Gahr	Giuliana	Sok	Wilson  (Long Beach)
+girls	105	86	1st Place Match	0	T	17-2	Nevaeh	Lansang	Richard Gahr	Zhiqi	Tan	Rosemead
+girls	105	87	3rd Place Match	1	F	7-0	Emilia	Arellano	Alta Loma	Trinity	Rodriguez	Wilson  (Long Beach)
+girls	105	88	5th Place Match	1	D	7-5	Jamie	Hernandez	San Fernando	Camila	Andrade	Artesia
+girls	110	89	1st Place Match	0	F	3-7	Layla	Quezada Alvarado	Wilson  (Long Beach)	Natalee	Lopez	Alta Loma
+girls	110	90	3rd Place Match	1	F	3-0	Chloe	Arnaldo	Wilson  (Long Beach)	Alice	Benedict	Alta Loma
+girls	110	91	5th Place Match	1	F	0-3	Pauline	Bianca Beceril	Wilson  (Long Beach)	Genesis	Medina Rosas	Artesia
+girls	140	92	1st Place Match	0	F	3-0	Melanie	Lopez	Arroyo  (El Monte)	Isabella	Jamison	Richard Gahr
+girls	140	93	3rd Place Match	1	D	2-1	Darlynne	Paniadua	San Fernando	Vivienne	Winkler	Wilson  (Long Beach)
+girls	140	94	5th Place Match	1	F	5-0	Isobel	Uribe	Rosemead	Maria	Cornejo	San Fernando
+girls	145	95	1st Place Match	0	F	2-3	J`zel	Carmichael	Richard Gahr	Perla	Villegas	San Fernando
+girls	145	96	3rd Place Match	1	F	12-2	Liani	Mendoza	Arroyo  (El Monte)	Kayden	Plourde-Truehill	Wilson  (Long Beach)
+girls	145	97	5th Place Match	1	F	7-0	Emi	Tran	Rosemead	Lila	Ramos	Alta Loma
+girls	170	98	1st Place Match	0	F	3-0	Maylin	Yeh	Rosemead	Vielka	Reyes	San Fernando
+girls	170	99	3rd Place Match	1	F	7-0	Dahlia	Meza	San Fernando	Maliya	Paris	Alta Loma
+girls	170	100	5th Place Match	1	F	14-0	Izabella	Aguilar	Alta Loma	Isabella	Flores	Wilson  (Long Beach)
+girls	190	101	1st Place Match	0	F	4-3	Madeline	Loza	Artesia	Jazmin	Taylor	Richard Gahr
+girls	190	102	3rd Place Match	1	F	3-0	Alejandra	Avila	Rosemead	Kristina	Blanco	Arroyo  (El Monte)
+girls	190	103	5th Place Match	1	F	5-3	Amber	Duran	Wilson  (Long Beach)	Vanessa	Pina	Richard Gahr

@@ -1,0 +1,1813 @@
+# event: X-Damien Boys & Girls Classic (Damien HS)
+# date: 2026-12-11
+# source: flowrestling event-hub 16486751, scraped 2026-12-15
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	285	1	Champ. Round 1	0	F	9-0	George	Llamas	Montclair	Amir	Thomas	Burroughs
+boys	285	2	Champ. Round 1	0	F	3-0	Ty	Camou	Charter Oak	Lorenzo	Valdez Serrato	Carter
+boys	285	3	Champ. Round 1	0	F	4-3	Matthias	Malotumau	Oceanside	Quinn	Delfin	Rancho Cucamonga
+boys	285	4	Champ. Round 1	0	M	16-3	Joshua	Carvajal	Garey	Erick	Galdalmez Rojas	San Gorgonio
+boys	285	5	Champ. Round 1	0	F	7-3	Sean	Ponce	Bonita	Roberto	Valencia	Saddleback
+boys	285	6	Champ. Round 1	0	F	3-0	Christian	Partida	Rio Mesa	Zaiden	Smith	Don Antonio Lugo
+boys	285	7	Champ. Round 1	0	F	3-0	Kalel	Hudson	Indian Springs	Jayden	Lopez	Tahquitz
+boys	285	8	Champ. Round 1	0	F	3-0	David	Tapu	Rancho Cucamonga	Jose	Morales	San Gorgonio
+boys	285	9	Champ. Round 1	0	F	0-7	Nick	Sarmienta	Garey	Justin	Perez	Jordan High School
+boys	285	10	Champ. Round 1	0	F	8-0	Carlos	Pinal	Sierra Vista	Wyatt	Smith	Calvary Chapel  (Santa Ana)
+boys	285	11	Champ. Round 1	0	F	2-0	Jayden	Holguin	Montebello	Erik	Ortiz	Tahquitz
+boys	285	12	Champ. Round 1	0	F	3-0	Chris	Tellez	Indian Springs	Jeremiah	Felix	San Gorgonio
+boys	285	13	Champ. Round 1	0	F	10-1	Ryan	Silva	John Glenn	Andrew	Jimenez Morales	South El Monte
+boys	285	14	Champ. Round 1	0	D	10-6	Derek	Castellanos	Eagle Rock	Eddie	Martinez	Colton
+boys	285	15	Champ. Round 1	0	F	3-0	Arian	Gobea	Colony	Angel	Diaz	Nogales
+boys	285	16	Champ. Round 1	0	D	5-0	Brenden	Palacios	Carter	Kevin	Marcos Varela	West Valley  (Hemet)
+boys	285	17	Champ. Round 1	0	F	4-3	Isacc	Hurlock	Rancho Cucamonga	Jericho	Rodriguez	Lakewood
+boys	285	18	Champ. Round 1	0	F	6-1	Rodrigo	Iniguez	John Glenn	Eleazar	Vicente	Garey
+boys	285	19	Champ. Round 1	0	F	0-3	Keenan	Louis	San Marino	Damian	Gutierrez-Perez	Valencia  (Placentia)
+boys	215	20	Champ. Round 1	0	F	3-1	Hander	Fabian	Orange	Julio	Alvarado	Millikan
+boys	215	21	Champ. Round 1	0	F	3-0	Sheharyar	Adnan	Chino Hills	Kevin	Guevara	Jordan High School
+boys	215	22	Champ. Round 1	0	F	3-0	Anthony	Carbajal	Rio Mesa	Diego	Herrera	Cabrillo/Long Beach
+boys	215	23	Champ. Round 1	0	F	4-4	Cristofer	Lopez Tercero	San Gorgonio	Alfredo	Alcantar	Eastside
+boys	215	24	Champ. Round 1	0	D	16-9	Christian	Pham	Valencia  (Placentia)	Israel	Perez	Colton
+boys	215	25	Champ. Round 1	0	F	3-0	Ryan	Azpietia	Saddleback	Isaac	Esparza	Lakewood
+boys	215	26	Champ. Round 1	0	F	4-0	Stevem	Moreno	Quartz Hill	Xavier	Phillips	Don Antonio Lugo
+boys	215	27	Champ. Round 1	0	F	9-0	Hilario	Arciga	Tahquitz	Matthew	Franco	Eastside
+boys	215	28	Champ. Round 1	0	D	8-6	Paul	Campos	Apple Valley	Jesse	Herrera	Orange
+boys	215	29	Champ. Round 1	0	F	7-0	Dominick	Arredondo	West Valley  (Hemet)	Alexis	Herrera	Montclair
+boys	215	30	Champ. Round 1	0	F	3-0	Kristopher	Peralta	Eagle Rock	Roberto	Penido	Saddleback
+boys	215	31	Champ. Round 1	0	F	10-1	Maximus	Klaysubun	Indian Springs	Jacob	Turcios	Nogales
+boys	190	32	Champ. Round 1	0	F	9-7	Nicolas	De Jesus	Eastside	Richard	Hernandez	South El Monte
+boys	190	33	Champ. Round 1	0	F	5-0	Andrew	Salazar	Quartz Hill	Jacob	Mejia	Eagle Rock
+boys	190	34	Champ. Round 1	0	F	3-0	Isaiah	Lozano	Nogales	Axel	Veloz-Youshimatz	South El Monte B
+boys	190	35	Champ. Round 1	0	F	2-0	Santiago	Parra	Montebello	Nicolas	Ortega	Garey
+boys	190	36	Champ. Round 1	0	F	6-0	Alfonso	Figueroa	Montclair	Jeremiah	Green	Tahquitz
+boys	190	37	Champ. Round 1	0	F	14-9	Jose	Luna	Norwalk	Malachi	Truax	Calvary Chapel  (Santa Ana)
+boys	190	38	Champ. Round 1	0	F	11-2	Efrain	Gonzalez	Elsinore	Issac	Keb	Los Altos Hacienda Heights
+boys	190	39	Champ. Round 1	0	F	10-6	Aaron	Salinas	El Rancho	Ian	Mazariegos	Indian Springs
+boys	190	40	Champ. Round 1	0	F	2-3	Axel	Gutierrez	Montebello	Jameson	Kucera	Heritage  (Romoland)
+boys	190	41	Champ. Round 1	0	F	3-0	Paul	Borjas	Garey	Alexander	Silvas	Carter
+boys	190	42	Champ. Round 1	0	F	8-6	Brock	Russell	Calvary Chapel  (Santa Ana)	Jaiden	Douglas	Tahquitz
+boys	190	43	Champ. Round 1	0	T	18-0	Nathan	Peters	West Valley  (Hemet)	Christopher	Pesantez	Eastside
+boys	190	44	Champ. Round 1	0	F	4-1	Lucas	Hernandez	Colony	Max	Durand	Capistrano Valley
+boys	175	45	Champ. Round 1	0	F	3-0	Xzyvian	Ung	Poly Technic  (Long Beach)	Ayden	Rodriguez	Heritage  (Romoland)
+boys	175	46	Champ. Round 1	0	M	13-0	Joseph	Marquez	West Valley  (Hemet)	Aaron	Oropeza	Chaffey
+boys	175	47	Champ. Round 1	0	F	3-3	Carlos	Perez	Rio Mesa	Ethan	Beltran	Citrus Valley
+boys	175	48	Champ. Round 1	0	F	11-6	Rhian	Frazier	Burroughs	Jedediah	Villegas	Baldwin Park High Shcool
+boys	175	49	Champ. Round 1	0	T	18-3	Andrew	Galan	Colony	Richard	Martinez	Damien
+boys	175	50	Champ. Round 1	0	F	3-0	Giovanni	Robles	Valencia  (Placentia)	Dominick	Cordova	Edgewood
+boys	175	51	Champ. Round 1	0	D	4-3	Kevin	Morales	Nogales	Ethan	Garcia	Garey
+boys	175	52	Champ. Round 1	0	M	10-2	Aydenn	Proper	Oceanside	Andres	Cordoba	Santa Fe
+boys	175	53	Champ. Round 1	0	F	7-0	Alfred	Contreras	Colony	Fabian	Sevilla	San Gorgonio
+boys	175	54	Champ. Round 1	0	F	7-0	Brody	Horn	Damien	Damion	Hernandez	Eastside
+boys	165	55	Champ. Round 1	0	F	3-0	Giran	Matteo	Calvary Chapel  (Santa Ana)	Jahir	Sanchez	Santa Ana Valley
+boys	165	56	Champ. Round 1	0	F	7-0	John	Malilim	Canyon  (Anheim)	Derek	Rhodes	Damien
+boys	165	57	Champ. Round 1	0	F	3-0	Aiden	Vasquez	Colton	King	Jones	Rancho Cucamonga
+boys	165	58	Champ. Round 1	0	F	10-2	Max	Moroz	Burroughs	Jose	Villalon	Orange
+boys	165	59	Champ. Round 1	0	F	14-3	Aiden	Zuniga	Tahquitz	Ethan	Reitz	El Rancho
+boys	165	60	Champ. Round 1	0	F	8-7	Eric	Catalan	Quartz Hill	Daniel	Guillen	Damien
+boys	165	61	Champ. Round 1	0	F	15-13	Elias	Huerta	West Covina	Nicholas	Ulloa	Charter Oak
+boys	165	62	Champ. Round 1	0	F	0-0	Samuel	Pimental	West Valley  (Hemet)	Zadkiel	Ortega	San Gorgonio
+boys	165	63	Champ. Round 1	0	F	3-1	Dyson	Bramlet	Woodbridge	Ruben	Lagunes	Valencia  (Placentia)
+boys	165	64	Champ. Round 1	0	F	3-0	Luis	Garcia	Cabrillo/Long Beach	Logan	Rodriquez	Los Osos
+boys	165	65	Champ. Round 1	0	F	3-0	Emiliano	Contreras	Sierra Vista	Jeremy	Moreno	Saddleback
+boys	165	66	Champ. Round 1	0	F	11-0	Juan	Ixta	Calvary Chapel  (Santa Ana)	Jadrien	Moreno	Santa Fe
+boys	165	67	Champ. Round 1	0	F	3-0	Jorge	Trejo	Garey	Kapio	Cordeiro	Don Antonio Lugo
+boys	165	68	Champ. Round 1	0	F	14-0	Thiago	Cosio	Oxnard	Andrew	Funkhouser	Burroughs
+boys	157	69	Champ. Round 1	0	F	3-0	D`Angelo	Alvarado-Mata	Fontana	Benjamin	Hernandez	San Gorgonio
+boys	157	70	Champ. Round 1	0	F	3-0	Carlos	R. Medina	Santa Fe	Jesus	Ayala	Montebello
+boys	157	71	Champ. Round 1	0	F	4-3	Axel	Gallardo	Santa Ana Valley	Fabio	Adrianzen	Rosemead
+boys	157	72	Champ. Round 1	0	F	3-0	Luca	Hecht	Los Osos	Anthony	Herrera	South El Monte C
+boys	157	73	Champ. Round 1	0	F	10-0	Diego	Islas	Damien	Gonzalo	Guevara	Montclair
+boys	157	74	Champ. Round 1	0	F	5-3	Javier	Rodriguez	Orange	Dylan	Garrido	Diamond Ranch
+boys	157	75	Champ. Round 1	0	T	17-2	Matthew	Deller	Canyon  (Anheim)	Andres	Herrera	Cabrillo/Long Beach
+boys	157	76	Champ. Round 1	0	T	15-0	Julian	Daloia	Chaffey	Aiden	Duron	Colton
+boys	157	77	Champ. Round 1	0	F	12-4	Owen	Sarver	Bonita	Alex	Sims	Heritage  (Romoland)
+boys	157	78	Champ. Round 1	0	F	10-9	Zebastian	Garcia	West Covina	Jaycob	Martinez,	South El Monte
+boys	157	79	Champ. Round 1	0	F	3-0	Sebastian	Sanchez	Charter Oak	Sebastian	Mora	Garey
+boys	157	80	Champ. Round 1	0	D	9-4	Angel	Blanco	West Valley  (Hemet)	Kayden	Alford	Diamond Ranch
+boys	157	81	Champ. Round 1	0	F	3-0	Isaiah	Alarcon	Citrus Valley	William	Myers	Eagle Rock
+boys	157	82	Champ. Round 1	0	F	9-1	Jona	Peng	San Marino	Angel	Corona	Indian Springs
+boys	157	83	Champ. Round 1	0	F	3-0	Noah	Legesse	Chaparral	Chris	Osborne	Damien
+boys	157	84	Champ. Round 1	0	F	17-10	Joseph	Bennett	Los Osos	Cruz	Miramontes	Los Altos Hacienda Heights
+boys	157	85	Champ. Round 1	0	F	3-1	David	Oliver	Oceanside	Jose	Gomez	Valencia  (Placentia)
+boys	157	86	Champ. Round 1	0	F	3-0	Andrew	Stuart	Upland	Vincent	Sandoval	Ontario
+boys	157	87	Champ. Round 1	0	F	5-6	Rion	Barrera	Millikan	Tristan	Hays	Burroughs
+boys	157	88	Champ. Round 1	0	T	19-4	Max	Ordaz	Nogales	Christopher	German-Cuevas	Garey
+boys	157	89	Champ. Round 1	0	F	3-0	Naivan	Jackson	San Gorgonio	Manuel	Alvarado	Montebello
+boys	157	90	Champ. Round 1	0	M	11-2	Anthony	Herrera Dominquez	Carter	Bryan	Villa	Fontana
+boys	150	91	Champ. Round 1	0	F	8-9	Dylam	Zavala	Garey	Eli	Oudomhack	Rancho Cucamonga
+boys	150	92	Champ. Round 1	0	D	9-3	Francisco	Lopez	West Covina	Dominic	Siruno	San Marino
+boys	150	93	Champ. Round 1	0	F	12-2	Daniel	Usenko	West Valley  (Hemet)	Jameson	Silva	Jordan High School
+boys	150	94	Champ. Round 1	0	M	13-2	Emmanuel	Contreras	Santa Ana Valley	Frank	Aragon	Damien
+boys	150	95	Champ. Round 1	0	F	10-1	Elijah	Shannon	Eastside	Vincent	Ruiz	Don Antonio Lugo
+boys	150	96	Champ. Round 1	0	T	18-2	Brenden	Blane	Quartz Hill	Vicente	Murillo	Diamond Ranch
+boys	150	97	Champ. Round 1	0	F	11-1	Caleb	Perez	Oxnard	Angelo	De La Fuente Olivares	Capistrano Valley
+boys	150	98	Champ. Round 1	0	F	3-0	Joseph	Alongi	Valencia  (Placentia)	Jacob	Flores-Benitez	Lakewood
+boys	150	99	Champ. Round 1	0	F	3-0	Magomed-emin	Dzhukalaev	Woodbridge	Isaac	Ruiz	Nogales
+boys	150	100	Champ. Round 1	0	T	20-2	Santiago	Resendez	West Covina	Michael	Gutierrez	Garey
+boys	150	101	Champ. Round 1	0	F	10-9	Matthew	Latham	Upland	Uriah	McQueen	Tahquitz
+boys	150	102	Champ. Round 1	0	D	7-1	Dylan	Tluczek	Damien	Josiah	Vivas	Bonita
+boys	150	103	Champ. Round 1	0	D	7-4	Gustavo	Reyes	Diamond Ranch	Anthony	Gutierrez	Millikan
+boys	150	104	Champ. Round 1	0	F	14-5	Jeremiah	Fuentes	Calvary Chapel  (Santa Ana)	Eligh	Montoya	Charter Oak
+boys	150	105	Champ. Round 1	0	F	5-4	Marco	Albino	Baldwin Park High Shcool	Gustavo	Alarcon	South El Monte B
+boys	150	106	Champ. Round 1	0	F	6-1	Leonardo	Lopez	Indian Springs	Isaiah	Hernandez	South El Monte
+boys	150	107	Champ. Round 1	0	F	12-1	Aiden	Nguyen	Citrus Valley	Daniel	Aguilera	San Gorgonio
+boys	150	108	Champ. Round 1	0	T	17-2	Oscar	Gonzalez	West Covina	Andrew	Diaz	El Rancho
+boys	144	109	Champ. Round 1	0	F	6-7	Jaden	Butler	Chino Hills	Cody	Lee	Los Osos
+boys	144	110	Champ. Round 1	0	F	4-7	Erick	Valenzuela	Tahquitz	Esteban	Lopez	Charter Oak
+boys	144	111	Champ. Round 1	0	T	16-1	Axel	Mojica	Indian Springs	Julian	Hernandez	Heritage  (Romoland)
+boys	144	112	Champ. Round 1	0	F	6-1	Xuan	Zhou	Rancho Cucamonga	Blas	Daloia	Chaffey
+boys	144	113	Champ. Round 1	0	D	15-14	Jaiden	Chen	Citrus Valley	Matthew	Ruiz	South El Monte
+boys	144	114	Champ. Round 1	0	F	7-0	Alexavier	Malone	Eastside	Julian	Moreno	Montebello
+boys	144	115	Champ. Round 1	0	F	3-0	Levi	Katz	Capistrano Valley	Xavier	Cordero	South El Monte C
+boys	144	116	Champ. Round 1	0	F	14-3	Sean	Castillo	San Gorgonio	Marcel	Aguirre	Monrovia
+boys	144	117	Champ. Round 1	0	F	8-3	Prince	Pate	Canyon Springs	Diego	Zaragoza	South El Monte B
+boys	144	118	Champ. Round 1	0	M	20-10	Johnny	Bugarin	Colony	Abram	Juarez	Upland
+boys	144	119	Champ. Round 1	0	D	10-6	Jason	Saito	Canyon  (Anheim)	Max	Hurtado	Mark Keppel
+boys	144	120	Champ. Round 1	0	F	5-0	Elijah	Tippens	Citrus Valley	Ricardo	Anzures	Vista
+boys	144	121	Champ. Round 1	0	T	24-8	Tyler	Stephenson	Los Osos	Maximous	Villalta-Castillo	Diamond Ranch
+boys	144	122	Champ. Round 1	0	T	18-3	Abraham	Gomez	Cabrillo/Long Beach	David	Espinosa De Los Monteros	San Marino
+boys	144	123	Champ. Round 1	0	D	8-3	Lucas	Mojica	Rosemead	Jonas	Martinez	Fontana
+boys	144	124	Champ. Round 1	0	F	7-5	Isaiah	Nares	West Valley  (Hemet)	Jacob	Ross	Burroughs
+boys	144	125	Champ. Round 1	0	F	9-1	Daniel	Valdez	Poly Technic  (Long Beach)	Julian	Gutierrez	Montebello
+boys	144	126	Champ. Round 1	0	F	3-0	Henry	Tom	Millikan	Eddie	Abrego	Apple Valley
+boys	144	127	Champ. Round 1	0	F	6-1	Daniel	Quintanna	Elsinore	Kaidon	Brown	San Gorgonio
+boys	144	128	Champ. Round 1	0	F	4-0	Jacob	Luviano	West Covina	Loecadio	Romero	Monrovia
+boys	144	129	Champ. Round 1	0	F	3-0	Caleb	Estrada	Garey	Nathan	Kossuth	Norwalk
+boys	138	130	Champ. Round 1	0	F	10-1	Tai	Pham	Citrus Valley	Noah	Hvidsten	Heritage  (Romoland)
+boys	138	131	Champ. Round 1	0	F	6-0	Ace	Navarro	Vista	Angel	Andrade	Ontario
+boys	138	132	Champ. Round 1	0	F	11-1	Nery	Lopez	Burroughs	Joel	Loza	Canyon Springs
+boys	138	133	Champ. Round 1	0	M	16-3	Mason	Peralta	Poly Technic  (Long Beach)	Jesus	Gonzalez	Apple Valley
+boys	138	134	Champ. Round 1	0	F	11-6	Jonathan	Sanabria	Diamond Ranch	Mason	Lopez	Sierra Vista
+boys	138	135	Champ. Round 1	0	F	8-3	Emmanuel	Torres	Santa Ana Valley	Kaiden	Dirige	Rancho Cucamonga
+boys	138	136	Champ. Round 1	0	F	10-5	Kevin	Chavez	Valencia  (Placentia)	Jacob	Wu	Canyon  (Anheim)
+boys	138	137	Champ. Round 1	0	F	10-0	William	Travi	Montebello	Mason	Mejorado	Tahquitz
+boys	138	138	Champ. Round 1	0	F	3-3	Alekzander	Chevalier	Mark Keppel	Jad	Sufian	Woodbridge
+boys	138	139	Champ. Round 1	0	D	10-9	Gabriel	LeNorgant	Quartz Hill	Evan	Huang	Rosemead
+boys	138	140	Champ. Round 1	0	F	9-1	Andrew	Gomez	Indian Springs	Joshua	Franklin	Cabrillo/Long Beach
+boys	138	141	Champ. Round 1	0	F	6-1	Ulysses	Benitez	Colton	Darryl	Roberts	San Marino
+boys	138	142	Champ. Round 1	0	D	8-2	Athan	Garcia	Lakewood	Edmond	Akopyan	Village Christian
+boys	138	143	Champ. Round 1	0	T	24-7	Jason	Ho	Colony	Elijah	Arellanez	San Gorgonio
+boys	138	144	Champ. Round 1	0	F	18-5	Steven	Almanza	Fontana	Kyle	Arguello	Eagle Rock
+boys	138	145	Champ. Round 1	0	D	8-6	Kaleb	Shoumoumejad	West Valley  (Hemet)	Aidan	Diaz	El Rancho
+boys	138	146	Champ. Round 1	0	D	5-3	Mark	Baltazar	Santa Fe	Aaron	Long	Rosemead
+boys	138	147	Champ. Round 1	0	F	10-1	Josmar	Morales	Rio Mesa	David	Cuapio Quintana	South El Monte
+boys	138	148	Champ. Round 1	0	F	9-5	Jaren	Artienda	Chino Hills	Martin	Delgado	Colton
+boys	138	149	Champ. Round 1	0	F	9-1	Anthony	Hernandez Bin	West Covina	Anthony	Garcia	Nogales
+boys	138	150	Champ. Round 1	0	T	17-1	Michael	Castilla-Coanda	Elsinore	Julian	Escobedo	Valencia  (Placentia)
+boys	138	151	Champ. Round 1	0	F	7-0	Braden	Mendez-Grondin	Chaparral	Sebastian	Garcia	Eastside
+boys	138	152	Champ. Round 1	0	F	3-0	Uziel	Murillo	Colton	Joseph	Kline	Rosemead
+boys	138	153	Champ. Round 1	0	F	2-3	Magnum	Bird	Oceanside	Jesus	Ubrano Quintina	Tahquitz
+boys	138	154	Champ. Round 1	0	F	3-0	Ryan	Chong	Capistrano Valley	Eli	Zepeda	Diamond Ranch
+boys	138	155	Champ. Round 1	0	F	3-0	Eduardo	Trujillo	Montebello	Charlie	Garcia	Don Antonio Lugo
+boys	138	156	Champ. Round 1	0	F	6-1	Maximiliano	Diaz	Saddleback	Kayden	Rivera	Norwalk
+boys	138	157	Champ. Round 1	0	F	15-12	Ace	Martinez	Upland	Kiefer	Frick	Woodbridge
+boys	132	158	Champ. Round 1	0	F	3-1	Yaaziyel	Yasharahla	Chino Hills	Romeo	Hernandez	West Covina
+boys	132	159	Champ. Round 1	0	F	11-0	Juan	Aparicio	Santa Ana Valley	Kevin	Hinostroza	Jordan High School
+boys	132	160	Champ. Round 1	0	F	3-0	Gabriel	Caso	Damien	Salvador	Guerrero	Burroughs
+boys	132	161	Champ. Round 1	0	F	8-3	Adnan	Alnaddaf	Oxnard	Cezar	Mendez	Heritage  (Romoland)
+boys	132	162	Champ. Round 1	0	F	7-0	Elias	Michel	Santa Fe	Jayden	Yoquigua	Nogales
+boys	132	163	Champ. Round 1	0	T	16-0	Adam	Casas	Monrovia	Giovanni	Martinez	West Valley  (Hemet)
+boys	132	164	Champ. Round 1	0	F	3-0	Gibram	Barrera	Elsinore	Elijah	Hernandez	Montebello
+boys	132	165	Champ. Round 1	0	F	3-0	Cesar	Aburto Iii	Don Antonio Lugo	Carlos	Gastelum	Indian Springs
+boys	132	166	Champ. Round 1	0	T	16-1	Adrian	Muro	Rancho Cucamonga	Tanner	Takaha	Mark Keppel
+boys	132	167	Champ. Round 1	0	T	15-0	Jack	Shields	Tahquitz	Josh	Ebel	Bonita
+boys	132	168	Champ. Round 1	0	F	11-4	Royal	Campoverde	Diamond Ranch	Peter	Galan	Damien
+boys	132	169	Champ. Round 1	0	FF	0-0	Raein	Quintos	Ontario	Adrian	Garcia	Santa Ana Valley
+boys	132	170	Champ. Round 1	0	M	14-1	Bradley	Avila Vasquez	San Gorgonio	Andy	Curiel	Heritage  (Romoland)
+boys	132	171	Champ. Round 1	0	F	8-4	Bruce	Gonzalez	Mark Keppel	Alfred	Guadiana	Quartz Hill
+boys	132	172	Champ. Round 1	0	D	10-6	Ethan	Reyes	Fontana	Logan	Rocha	Don Antonio Lugo
+boys	132	173	Champ. Round 1	0	D	13-5	Mason	Aguilar	Saddleback	Gryphen	Huynh	Eagle Rock
+boys	132	174	Champ. Round 1	0	F	6-0	Alejandro	Garcia Rodriguez	Oceanside	Gavin	Garcia	South El Monte
+boys	126	175	Champ. Round 1	0	F	10-2	Damian	Leon	Millikan	Jose	Olmos	Carter
+boys	126	176	Champ. Round 1	0	F	3-0	Edwin	Mateo	Canyon Springs	Ryder	Gonzalez	Tahquitz
+boys	126	177	Champ. Round 1	0	T	16-1	Caleb	Jemison	Rancho Cucamonga	Arsen	Rincon	South El Monte
+boys	126	178	Champ. Round 1	0	T	20-4	Joseph	Graham	Burroughs	Ashtin	Bindner	Apple Valley
+boys	126	179	Champ. Round 1	0	T	18-1	Liam	Tucker	Elsinore	Roman	Pedroza	Bonita
+boys	126	180	Champ. Round 1	0	F	3-0	Silas	Martin	Rancho Cucamonga	Jason	Fregoso	Indian Springs
+boys	126	181	Champ. Round 1	0	F	8-1	Gabriel	Rodriguez	Santa Fe	Dominic	Gonzales	Carter
+boys	126	182	Champ. Round 1	0	F	7-0	Lucas	Dimopoulos	Don Antonio Lugo	Fabian	Romero	Garey
+boys	126	183	Champ. Round 1	0	F	10-0	Anthony	Reynoso	Upland	Chaz	Johnson	Don Antonio Lugo
+boys	126	184	Champ. Round 1	0	F	9-0	Mason	Figueroa	Carter	Jason	Acuna	Tahquitz
+boys	126	185	Champ. Round 1	0	F	8-1	Damon	Perkins	Calvary Chapel  (Santa Ana)	Diego	Gozalez	Chino Hills
+boys	126	186	Champ. Round 1	0	F	8-3	Cade	Esslinger	Capistrano Valley	Ethan	Garcia	Lakewood
+boys	126	187	Champ. Round 1	0	F	3-0	Jayden	Silvas	Carter	Joscar	Ramirez Zarate	Eastside
+boys	126	188	Champ. Round 1	0	F	2-9	Yarek	Flores	Garey	Omar	Ramirez	Norwalk
+boys	126	189	Champ. Round 1	0	D	10-6	Eliaz	Melchor	West Valley  (Hemet)	James	Weitzel	Bonita
+boys	126	190	Champ. Round 1	0	T	17-1	Jason	Medina	Los Osos	Jasiah	Alvarez	Nogales
+boys	120	191	Champ. Round 1	0	F	3-0	Nicolas	Gomez	Capistrano Valley	Nestor	Navarro	Nogales
+boys	120	192	Champ. Round 1	0	F	7-1	Fabian	Soto	Los Altos Hacienda Heights	Mateo	Chavez	Oxnard
+boys	120	193	Champ. Round 1	0	F	6-0	Joshua	Heard	Chaparral	Jonathan	Contreras	Norwalk
+boys	120	194	Champ. Round 1	0	T	23-7	Edwin	Tam-Sing	San Marino	Christian	Calle	Montclair
+boys	120	195	Champ. Round 1	0	T	22-6	Liam	Hernandez	Los Altos Hacienda Heights	Hayden	Montano	West Covina
+boys	120	196	Champ. Round 1	0	T	19-3	Junior	Calderon Rodriguez	Edgewood	Noah	Sandoval	San Gorgonio
+boys	120	197	Champ. Round 1	0	T	17-1	Ethan	Villanueva	Millikan	Bryan	Bergo	Quartz Hill
+boys	113	198	Champ. Round 1	0	T	22-1	Michael	Juan	Citrus Valley	Jonnathan	Mendivil	Carter
+boys	113	199	Champ. Round 1	0	M	14-2	Joshua	Pascual	Norwalk	Davis	Jack	Capistrano Valley
+boys	285	200	Champ. Round 2	0	F	0-0	George	Llamas	Montclair	Jayden	Chavarin	John Glenn
+boys	285	201	Champ. Round 2	0	F	9-0	Matthias	Malotumau	Oceanside	Ty	Camou	Charter Oak
+boys	285	202	Champ. Round 2	0	D	1-0	Aldo	Dimas	Cabrillo/Long Beach	Joshua	Carvajal	Garey
+boys	285	203	Champ. Round 2	0	F	3-0	Daniel	Park	Quartz Hill	Sean	Ponce	Bonita
+boys	285	204	Champ. Round 2	0	F	0-0	Alexandro	Rodriguez	Heritage  (Romoland)	Christian	Partida	Rio Mesa
+boys	285	205	Champ. Round 2	0	F	3-0	Kalel	Hudson	Indian Springs	Caleb	Oliver	Los Osos
+boys	285	206	Champ. Round 2	0	F	11-12	Izaiah	Reyes	Elsinore	David	Tapu	Rancho Cucamonga
+boys	285	207	Champ. Round 2	0	F	9-0	Ernest	Jones	Chaparral	Nick	Sarmienta	Garey
+boys	285	208	Champ. Round 2	0	F	10-1	Aidan	Abundis	Upland	Carlos	Pinal	Sierra Vista
+boys	285	209	Champ. Round 2	0	F	3-0	Chris	Tellez	Indian Springs	Jayden	Holguin	Montebello
+boys	285	210	Champ. Round 2	0	INJ	8-1	Ayden	Reuter	Citrus Valley	Ryan	Silva	John Glenn
+boys	285	211	Champ. Round 2	0	F	2-5	Derek	Castellanos	Eagle Rock	Raul	Diaz	Damien
+boys	285	212	Champ. Round 2	0	F	4-0	Jordan	Jara	Vista	Arian	Gobea	Colony
+boys	285	213	Champ. Round 2	0	F	3-0	Mark	Batrez	Don Antonio Lugo	Brenden	Palacios	Carter
+boys	285	214	Champ. Round 2	0	F	3-0	Isacc	Hurlock	Rancho Cucamonga	Rodrigo	Iniguez	John Glenn
+boys	285	215	Champ. Round 2	0	F	9-4	Aaron	Gonzalez	Canyon Springs	Keenan	Louis	San Marino
+boys	285	216	Cons. Round 1	1	F	6-0	Quinn	Delfin	Rancho Cucamonga	Lorenzo	Valdez Serrato	Carter
+boys	285	217	Cons. Round 1	1	F	2-0	Jeremiah	Felix	San Gorgonio	Erik	Ortiz	Tahquitz
+boys	285	218	Cons. Round 1	1	F	3-0	Jericho	Rodriguez	Lakewood	Eleazar	Vicente	Garey
+boys	215	219	Champ. Round 2	0	F	11-0	Daniel	Caso	Damien	Hander	Fabian	Orange
+boys	215	220	Champ. Round 2	0	F	3-0	Daniel	Martinez	Elsinore	Josue	Rodriguez	Sierra Vista
+boys	215	221	Champ. Round 2	0	F	6-0	Justin	Richardson	Damien	Sheharyar	Adnan	Chino Hills
+boys	215	222	Champ. Round 2	0	F	10-1	Maddox	Henderson El Haf	Canyon  (Anheim)	Anthony	Carbajal	Rio Mesa
+boys	215	223	Champ. Round 2	0	T	22-3	Brandon	Fajardo	Monrovia	Cristofer	Lopez Tercero	San Gorgonio
+boys	215	224	Champ. Round 2	0	T	18-2	Christian	Pham	Valencia  (Placentia)	Jacob	Ortega	Montebello
+boys	215	225	Champ. Round 2	0	F	6-2	Damon	Paulson	Tahquitz	Aleksander	Gonzalez	Garey
+boys	215	226	Champ. Round 2	0	F	9-1	Eli	Eggleston	Burroughs	Ryan	Azpietia	Saddleback
+boys	215	227	Champ. Round 2	0	F	3-0	Liam	Taylor	Chaparral	Stevem	Moreno	Quartz Hill
+boys	215	228	Champ. Round 2	0	F	3-0	Jaxon	Auzenne	Los Osos	Nicholaus	Godinez	Heritage  (Romoland)
+boys	215	229	Champ. Round 2	0	M	14-2	Jeremy	Juarez	Bonita	Hilario	Arciga	Tahquitz
+boys	215	230	Champ. Round 2	0	F	10-1	Samyar	Mohseni	Woodbridge	Paul	Campos	Apple Valley
+boys	215	231	Champ. Round 2	0	F	11-2	Emilio	Tzec	Upland	Dominick	Arredondo	West Valley  (Hemet)
+boys	215	232	Champ. Round 2	0	F	10-3	Kristopher	Peralta	Eagle Rock	Matthew	Linares	Norwalk
+boys	215	233	Champ. Round 2	0	F	13-11	Juan	Rodriguez	Chino Hills	Jarren	Arceneaux	Oceanside
+boys	215	234	Champ. Round 2	0	F	3-0	Daniel	Escobedo	Millikan	Maximus	Klaysubun	Indian Springs
+boys	190	235	Champ. Round 2	0	F	3-0	Michael	Martinez	Carter	Nicolas	De Jesus	Eastside
+boys	190	236	Champ. Round 2	0	F	3-0	Freddy	Larios	Valencia  (Placentia)	Jacob	Quezada	San Gorgonio
+boys	190	237	Champ. Round 2	0	F	7-0	Aden	Robin Evans	Upland	Andrew	Salazar	Quartz Hill
+boys	190	238	Champ. Round 2	0	F	3-0	Diego	Mescia	Chaparral	Isaiah	Lozano	Nogales
+boys	190	239	Champ. Round 2	0	F	3-0	Dylan	Doniz	Apple Valley	Santiago	Parra	Montebello
+boys	190	240	Champ. Round 2	0	F	2-3	Alfonso	Figueroa	Montclair	Michael	Perez	Colton
+boys	190	241	Champ. Round 2	0	F	5-6	Jose	Luna	Norwalk	Rocco	Cruz	Bonita
+boys	190	242	Champ. Round 2	0	F	3-0	Nolan	Steinkellner	Chaparral	Efrain	Gonzalez	Elsinore
+boys	190	243	Champ. Round 2	0	F	12-3	Jullen	Garcia-Apodaca	Los Osos	Aaron	Salinas	El Rancho
+boys	190	244	Champ. Round 2	0	F	7-0	Daniel	Sullivan	San Marino	Anthony	Martinez	Sierra Vista
+boys	190	245	Champ. Round 2	0	F	5-3	Tyson	Dabu	Millikan	Axel	Gutierrez	Montebello
+boys	190	246	Champ. Round 2	0	F	9-1	Kevin	Zhao	Valencia  (Placentia)	Paul	Borjas	Garey
+boys	190	247	Champ. Round 2	0	F	3-0	Harrison	Santos	Bonita	Brock	Russell	Calvary Chapel  (Santa Ana)
+boys	190	248	Champ. Round 2	0	D	14-10	Lucas	Bisping	Canyon  (Anheim)	Nathan	Peters	West Valley  (Hemet)
+boys	190	249	Champ. Round 2	0	F	12-0	Damian	Alvarez	Rio Mesa	Daniel	A Sanchez	Santa Fe
+boys	190	250	Champ. Round 2	0	F	3-0	Gideon	Vargas	Canyon Springs	Lucas	Hernandez	Colony
+boys	175	251	Champ. Round 2	0	F	3-0	Chris	Anguiano	Millikan	Xzyvian	Ung	Poly Technic  (Long Beach)
+boys	175	252	Champ. Round 2	0	F	6-0	Zander	Laduke	Chaparral	Samuel	Lopez	Canyon Springs
+boys	175	253	Champ. Round 2	0	F	7-3	Zachary	Bailey	Apple Valley	Joseph	Marquez	West Valley  (Hemet)
+boys	175	254	Champ. Round 2	0	F	3-0	Enrique	Hernandez	Elsinore	Carlos	Perez	Rio Mesa
+boys	175	255	Champ. Round 2	0	F	5-2	Oscar	Linwang	Valencia  (Placentia)	Rhian	Frazier	Burroughs
+boys	175	256	Champ. Round 2	0	F	3-1	Noah	Amaya	Colton	Zach	Cooprider	Bonita
+boys	175	257	Champ. Round 2	0	F	3-0	Elijah	Moran	West Covina	Troy	Huendo	Jordan High School
+boys	175	258	Champ. Round 2	0	F	12-2	Ishaan	Sekhon	Woodbridge	Andrew	Galan	Colony
+boys	175	259	Champ. Round 2	0	F	13-0	Ehren	Thompson	Chaparral	Giovanni	Robles	Valencia  (Placentia)
+boys	175	260	Champ. Round 2	0	F	9-2	Ben	Cox	Calvary Chapel  (Santa Ana)	Damien	Guerrero	Norwalk
+boys	175	261	Champ. Round 2	0	F	0-3	Teegan	McHenery	Upland	Jocsan	Cruz	Colony
+boys	175	262	Champ. Round 2	0	T	17-2	Noah	Vera	San Marino	Kevin	Morales	Nogales
+boys	175	263	Champ. Round 2	0	F	3-0	Matthew	Meza	Bonita	Aydenn	Proper	Oceanside
+boys	175	264	Champ. Round 2	0	F	5-0	Alfred	Contreras	Colony	Luca	Dossi	Capistrano Valley
+boys	175	265	Champ. Round 2	0	T	17-1	Levi	Smitherman	Tahquitz	Nicholas	Becerra	Chino Hills
+boys	175	266	Champ. Round 2	0	F	6-0	Peter	Brown	Canyon Springs	Brody	Horn	Damien
+boys	165	267	Champ. Round 2	0	F	9-1	Thomas	Jimenez	Bonita	Giran	Matteo	Calvary Chapel  (Santa Ana)
+boys	165	268	Champ. Round 2	0	T	21-5	Gabriel	Manriquez	Elsinore	Marcus	Peters	Chaffey
+boys	165	269	Champ. Round 2	0	F	5-3	Joseph	Oblea	Santa Fe	John	Malilim	Canyon  (Anheim)
+boys	165	270	Champ. Round 2	0	F	6-1	Robert	Garcia	Eagle Rock	Aiden	Vasquez	Colton
+boys	165	271	Champ. Round 2	0	T	18-1	Max	Moroz	Burroughs	Darian	De La Torre	Poly Technic  (Long Beach)
+boys	165	272	Champ. Round 2	0	F	7-0	Aiden	Zuniga	Tahquitz	Semaj	Triplett	Eastside
+boys	165	273	Champ. Round 2	0	F	1-8	Adrienn	Coyners	Rio Mesa	Eric	Catalan	Quartz Hill
+boys	165	274	Champ. Round 2	0	F	3-3	Earnest	Davis	Cabrillo/Long Beach	Elias	Huerta	West Covina
+boys	165	275	Champ. Round 2	0	F	3-0	Dylan	Simon	Village Christian	Samuel	Pimental	West Valley  (Hemet)
+boys	165	276	Champ. Round 2	0	F	3-0	Dyson	Bramlet	Woodbridge	Derek	Garcia	South El Monte
+boys	165	277	Champ. Round 2	0	F	6-4	Colton	Seitz	Chaparral	Luis	Garcia	Cabrillo/Long Beach
+boys	165	278	Champ. Round 2	0	F	7-7	Emiliano	Contreras	Sierra Vista	Alexis	Miranda	Norwalk
+boys	165	279	Champ. Round 2	0	F	10-0	Ryu	Juarez	Montebello	Juan	Ixta	Calvary Chapel  (Santa Ana)
+boys	165	280	Champ. Round 2	0	F	5-5	Jorge	Trejo	Garey	Moises	Chavez	Heritage  (Romoland)
+boys	165	281	Champ. Round 2	0	F	7-0	Michael	Darr	Baldwin Park High Shcool	Hilario	Magallanes-lepe	Jordan High School
+boys	165	282	Champ. Round 2	0	F	15-1	Julian	Villalobos	Damien	Thiago	Cosio	Oxnard
+boys	157	283	Champ. Round 2	0	F	8-0	Jack	Burmahln	Valencia  (Placentia)	D`Angelo	Alvarado-Mata	Fontana
+boys	157	284	Champ. Round 2	0	F	11-3	Carlos	R. Medina	Santa Fe	Axel	Gallardo	Santa Ana Valley
+boys	157	285	Champ. Round 2	0	F	7-0	Nathaniel	Vera	Citrus Valley	Luca	Hecht	Los Osos
+boys	157	286	Champ. Round 2	0	T	17-1	Matthias	Guzman	Colony	Diego	Islas	Damien
+boys	157	287	Champ. Round 2	0	F	3-0	Felix	Gutierrez	Heritage  (Romoland)	Javier	Rodriguez	Orange
+boys	157	288	Champ. Round 2	0	D	2-1	Julian	Daloia	Chaffey	Matthew	Deller	Canyon  (Anheim)
+boys	157	289	Champ. Round 2	0	F	5-0	Owen	Sarver	Bonita	Zebastian	Garcia	West Covina
+boys	157	290	Champ. Round 2	0	F	13-2	Salikh	Sagiev	Woodbridge	Sebastian	Sanchez	Charter Oak
+boys	157	291	Champ. Round 2	0	T	18-3	Isaac	Finder	Quartz Hill	Angel	Blanco	West Valley  (Hemet)
+boys	157	292	Champ. Round 2	0	F	9-1	Isaiah	Alarcon	Citrus Valley	Jona	Peng	San Marino
+boys	157	293	Champ. Round 2	0	F	3-0	Noah	Legesse	Chaparral	Joseph	Bennett	Los Osos
+boys	157	294	Champ. Round 2	0	T	21-6	Adam	Hebbert	Rancho Cucamonga	David	Oliver	Oceanside
+boys	157	295	Champ. Round 2	0	T	17-1	Ronin	Peguero	Norwalk	Andrew	Stuart	Upland
+boys	157	296	Champ. Round 2	0	MF	15-11	Rion	Barrera	Millikan	Christopher	Green	Los Osos
+boys	157	297	Champ. Round 2	0	F	7-0	Naivan	Jackson	San Gorgonio	Max	Ordaz	Nogales
+boys	157	298	Champ. Round 2	0	T	18-0	Logan	Mojica	Rosemead	Anthony	Herrera Dominquez	Carter
+boys	157	299	Cons. Round 1	1	F	10-8	Fabio	Adrianzen	Rosemead	Jesus	Ayala	Montebello
+boys	157	300	Cons. Round 1	1	D	15-9	Aiden	Duron	Colton	Andres	Herrera	Cabrillo/Long Beach
+boys	157	301	Cons. Round 1	1	F	3-0	Alex	Sims	Heritage  (Romoland)	Jaycob	Martinez,	South El Monte
+boys	157	302	Cons. Round 1	1	F	6-0	William	Myers	Eagle Rock	Angel	Corona	Indian Springs
+boys	157	303	Cons. Round 1	1	F	3-0	Chris	Osborne	Damien	Cruz	Miramontes	Los Altos Hacienda Heights
+boys	157	304	Cons. Round 1	1	F	7-0	Manuel	Alvarado	Montebello	Christopher	German-Cuevas	Garey
+boys	150	305	Champ. Round 2	0	F	7-0	Jacob	Fernandez	Bonita	Dylam	Zavala	Garey
+boys	150	306	Champ. Round 2	0	F	3-0	Daniel	Usenko	West Valley  (Hemet)	Francisco	Lopez	West Covina
+boys	150	307	Champ. Round 2	0	F	13-0	Jackson	Bouche	Upland	Emmanuel	Contreras	Santa Ana Valley
+boys	150	308	Champ. Round 2	0	F	3-0	Korben	Jackson-Smalley	Elsinore	Elijah	Shannon	Eastside
+boys	150	309	Champ. Round 2	0	F	8-13	Brenden	Blane	Quartz Hill	Paxton	Monreal	Chaffey
+boys	150	310	Champ. Round 2	0	T	18-2	Jimmy	Rojas	Colony	Caleb	Perez	Oxnard
+boys	150	311	Champ. Round 2	0	F	9-1	Adrian	Jimenez	Fontana	Joseph	Alongi	Valencia  (Placentia)
+boys	150	312	Champ. Round 2	0	F	14-0	Corbin	Abrego	Citrus Valley	Magomed-emin	Dzhukalaev	Woodbridge
+boys	150	313	Champ. Round 2	0	F	7-0	Jaicob	Trimble	Chaparral	Santiago	Resendez	West Covina
+boys	150	314	Champ. Round 2	0	D	10-4	Evann	Ruiz	Chaparral	Matthew	Latham	Upland
+boys	150	315	Champ. Round 2	0	M	17-6	Dylan	Tluczek	Damien	Arlo	Vasquez	Santa Fe
+boys	150	316	Champ. Round 2	0	F	3-0	Elijah	Cherry	Valencia  (Placentia)	Gustavo	Reyes	Diamond Ranch
+boys	150	317	Champ. Round 2	0	F	7-0	Charles	Ross	Poly Technic  (Long Beach)	Jeremiah	Fuentes	Calvary Chapel  (Santa Ana)
+boys	150	318	Champ. Round 2	0	F	9-0	Marco	Albino	Baldwin Park High Shcool	Matthew	Valenzuela	Colton
+boys	150	319	Champ. Round 2	0	T	16-0	Leonardo	Lopez	Indian Springs	Aiden	Nguyen	Citrus Valley
+boys	150	320	Champ. Round 2	0	D	9-5	Edward	Gutierrez	Heritage  (Romoland)	Oscar	Gonzalez	West Covina
+boys	150	321	Cons. Round 1	1	F	7-4	Jameson	Silva	Jordan High School	Dominic	Siruno	San Marino
+boys	150	322	Cons. Round 1	1	F	7-4	Daniel	Aguilera	San Gorgonio	Isaiah	Hernandez	South El Monte
+boys	144	323	Champ. Round 2	0	F	0-3	Milad	Sharif	Millikan	Jaden	Butler	Chino Hills
+boys	144	324	Champ. Round 2	0	T	16-0	Erick	Valenzuela	Tahquitz	Axel	Mojica	Indian Springs
+boys	144	325	Champ. Round 2	0	T	17-0	Jason	Martinez	Valencia  (Placentia)	Xuan	Zhou	Rancho Cucamonga
+boys	144	326	Champ. Round 2	0	INJ	0-0	Noah	De La Cueva	Calvary Chapel  (Santa Ana)	Jaiden	Chen	Citrus Valley
+boys	144	327	Champ. Round 2	0	F	3-0	Kyle	Christopher	Heritage  (Romoland)	Alexavier	Malone	Eastside
+boys	144	328	Champ. Round 2	0	F	3-0	Levi	Katz	Capistrano Valley	Sean	Castillo	San Gorgonio
+boys	144	329	Champ. Round 2	0	M	18-9	Prince	Pate	Canyon Springs	Johnny	Bugarin	Colony
+boys	144	330	Champ. Round 2	0	F	3-0	Alan	Mendieta	Los Osos	Jason	Saito	Canyon  (Anheim)
+boys	144	331	Champ. Round 2	0	D	9-5	Elijah	Tippens	Citrus Valley	Alexis	Salgado	Santa Ana Valley
+boys	144	332	Champ. Round 2	0	F	9-8	Abraham	Gomez	Cabrillo/Long Beach	Tyler	Stephenson	Los Osos
+boys	144	333	Champ. Round 2	0	T	17-2	Lucas	Mojica	Rosemead	Troy	Buckland	Chaparral
+boys	144	334	Champ. Round 2	0	F	9-0	Ryan	Cardenas	Bonita	Isaiah	Nares	West Valley  (Hemet)
+boys	144	335	Champ. Round 2	0	D	9-3	Rabiullah	Mujadidi	Woodbridge	Daniel	Valdez	Poly Technic  (Long Beach)
+boys	144	336	Champ. Round 2	0	D	10-3	Anthony	Gutierrez	Heritage  (Romoland)	Henry	Tom	Millikan
+boys	144	337	Champ. Round 2	0	F	6-1	Jacob	Luviano	West Covina	Daniel	Quintanna	Elsinore
+boys	144	338	Champ. Round 2	0	F	6-1	Keawe	Porter	Eagle Rock	Caleb	Estrada	Garey
+boys	144	339	Cons. Round 1	1	F	18-4	Esteban	Lopez	Charter Oak	Julian	Hernandez	Heritage  (Romoland)
+boys	144	340	Cons. Round 1	1	F	0-0	Xavier	Cordero	South El Monte C	Marcel	Aguirre	Monrovia
+boys	144	341	Cons. Round 1	1	D	6-3	Abram	Juarez	Upland	Diego	Zaragoza	South El Monte B
+boys	144	342	Cons. Round 1	1	F	14-0	Maximous	Villalta-Castillo	Diamond Ranch	David	Espinosa De Los Monteros	San Marino
+boys	144	343	Cons. Round 1	1	F	2-8	Kaidon	Brown	San Gorgonio	Loecadio	Romero	Monrovia
+boys	138	344	Champ. Round 2	0	T	19-3	Jimmy	Alvarez Jr	Millikan	Tai	Pham	Citrus Valley
+boys	138	345	Champ. Round 2	0	D	11-4	Nery	Lopez	Burroughs	Ace	Navarro	Vista
+boys	138	346	Champ. Round 2	0	F	18-4	Mason	Peralta	Poly Technic  (Long Beach)	Jonathan	Sanabria	Diamond Ranch
+boys	138	347	Champ. Round 2	0	F	13-9	Emmanuel	Torres	Santa Ana Valley	Kevin	Chavez	Valencia  (Placentia)
+boys	138	348	Champ. Round 2	0	M	14-1	William	Travi	Montebello	Alekzander	Chevalier	Mark Keppel
+boys	138	349	Champ. Round 2	0	T	16-0	Gabriel	LeNorgant	Quartz Hill	Andrew	Gomez	Indian Springs
+boys	138	350	Champ. Round 2	0	F	1-1	Athan	Garcia	Lakewood	Ulysses	Benitez	Colton
+boys	138	351	Champ. Round 2	0	F	9-0	Owen	Abenes	Los Osos	Jason	Ho	Colony
+boys	138	352	Champ. Round 2	0	F	5-0	Alejandro	Nava	Canyon Springs	Steven	Almanza	Fontana
+boys	138	353	Champ. Round 2	0	M	12-0	Mark	Baltazar	Santa Fe	Kaleb	Shoumoumejad	West Valley  (Hemet)
+boys	138	354	Champ. Round 2	0	F	5-0	Josmar	Morales	Rio Mesa	Jaren	Artienda	Chino Hills
+boys	138	355	Champ. Round 2	0	T	16-1	Michael	Castilla-Coanda	Elsinore	Anthony	Hernandez Bin	West Covina
+boys	138	356	Champ. Round 2	0	F	8-3	Braden	Mendez-Grondin	Chaparral	Uziel	Murillo	Colton
+boys	138	357	Champ. Round 2	0	F	3-0	Ryan	Chong	Capistrano Valley	Magnum	Bird	Oceanside
+boys	138	358	Champ. Round 2	0	F	10-1	Maximiliano	Diaz	Saddleback	Eduardo	Trujillo	Montebello
+boys	138	359	Champ. Round 2	0	T	15-0	Tyler	Franco	Bonita	Ace	Martinez	Upland
+boys	138	360	Cons. Round 1	1	F	6-0	Joel	Loza	Canyon Springs	Angel	Andrade	Ontario
+boys	138	361	Cons. Round 1	1	D	3-0	Jesus	Gonzalez	Apple Valley	Mason	Lopez	Sierra Vista
+boys	138	362	Cons. Round 1	1	MF	0-0	Jacob	Wu	Canyon  (Anheim)	Kaiden	Dirige	Rancho Cucamonga
+boys	138	363	Cons. Round 1	1	F	3-0	Jad	Sufian	Woodbridge	Mason	Mejorado	Tahquitz
+boys	138	364	Cons. Round 1	1	D	7-2	Evan	Huang	Rosemead	Joshua	Franklin	Cabrillo/Long Beach
+boys	138	365	Cons. Round 1	1	F	3-0	Edmond	Akopyan	Village Christian	Darryl	Roberts	San Marino
+boys	138	366	Cons. Round 1	1	F	1-0	Aidan	Diaz	El Rancho	Aaron	Long	Rosemead
+boys	138	367	Cons. Round 1	1	F	9-4	Martin	Delgado	Colton	David	Cuapio Quintana	South El Monte
+boys	138	368	Cons. Round 1	1	F	7-0	Julian	Escobedo	Valencia  (Placentia)	Anthony	Garcia	Nogales
+boys	138	369	Cons. Round 1	1	T	20-2	Joseph	Kline	Rosemead	Sebastian	Garcia	Eastside
+boys	138	370	Cons. Round 1	1	F	6-1	Jesus	Ubrano Quintina	Tahquitz	Eli	Zepeda	Diamond Ranch
+boys	138	371	Cons. Round 1	1	MF	0-0	Charlie	Garcia	Don Antonio Lugo	Kayden	Rivera	Norwalk
+boys	132	372	Champ. Round 2	0	F	6-1	Jesus	Melendrez	Los Osos	Yaaziyel	Yasharahla	Chino Hills
+boys	132	373	Champ. Round 2	0	D	10-3	Juan	Aparicio	Santa Ana Valley	Gabriel	Caso	Damien
+boys	132	374	Champ. Round 2	0	F	9-0	Jaiden	Au	Canyon  (Anheim)	Adnan	Alnaddaf	Oxnard
+boys	132	375	Champ. Round 2	0	F	3-0	Matthew	Juan	Citrus Valley	Elias	Michel	Santa Fe
+boys	132	376	Champ. Round 2	0	T	17-1	Noah	Vazquez	Bonita	Adam	Casas	Monrovia
+boys	132	377	Champ. Round 2	0	M	22-14	Kai	Backstrom	Millikan	Gibram	Barrera	Elsinore
+boys	132	378	Champ. Round 2	0	FF	0-0	Cesar	Aburto Iii	Don Antonio Lugo	Angel	Sanchez	Colton
+boys	132	379	Champ. Round 2	0	T	19-3	Andrew	Amio	Valencia  (Placentia)	Adrian	Muro	Rancho Cucamonga
+boys	132	380	Champ. Round 2	0	T	20-3	Sam	Aid	Capistrano Valley	Jack	Shields	Tahquitz
+boys	132	381	Champ. Round 2	0	F	11-0	Cole	Ard	Vista	Royal	Campoverde	Diamond Ranch
+boys	132	382	Champ. Round 2	0	F	14-5	Jude	Brewer	Woodbridge	Raein	Quintos	Ontario
+boys	132	383	Champ. Round 2	0	F	12-3	Max	Besneatte	Chaparral	Bradley	Avila Vasquez	San Gorgonio
+boys	132	384	Champ. Round 2	0	F	0-0	Nicholas	Garrett	Apple Valley	Bruce	Gonzalez	Mark Keppel
+boys	132	385	Champ. Round 2	0	D	9-8	Cristopher	Herrera	Carter	Ethan	Reyes	Fontana
+boys	132	386	Champ. Round 2	0	D	11-9	Mason	Aguilar	Saddleback	Kevin	Moctezuma	Colton
+boys	132	387	Champ. Round 2	0	M	11-0	John	Azyx Artienda	Chino Hills	Alejandro	Garcia Rodriguez	Oceanside
+boys	132	388	Cons. Round 1	1	F	12-0	Salvador	Guerrero	Burroughs	Kevin	Hinostroza	Jordan High School
+boys	126	389	Champ. Round 2	0	T	17-2	Nathaniel	Solorio	Damien	Damian	Leon	Millikan
+boys	126	390	Champ. Round 2	0	F	3-1	Alvaro	Casillas	Capistrano Valley	Edwin	Mateo	Canyon Springs
+boys	126	391	Champ. Round 2	0	D	13-9	Ace	Hermogino	Chaparral	Caleb	Jemison	Rancho Cucamonga
+boys	126	392	Champ. Round 2	0	D	10-4	Carlos	Ramirez	El Rancho	Joseph	Graham	Burroughs
+boys	126	393	Champ. Round 2	0	F	3-3	Cain	Albano	Oceanside	Liam	Tucker	Elsinore
+boys	126	394	Champ. Round 2	0	F	3-0	Saleh	Abdulrazek	Woodbridge	Silas	Martin	Rancho Cucamonga
+boys	126	395	Champ. Round 2	0	D	6-0	Xavier	Partida	Citrus Valley	Gabriel	Rodriguez	Santa Fe
+boys	126	396	Champ. Round 2	0	D	10-3	Joshua	Robles	Eagle Rock	Lucas	Dimopoulos	Don Antonio Lugo
+boys	126	397	Champ. Round 2	0	F	21-6	Knox	Espinoza	Poly Technic  (Long Beach)	Anthony	Reynoso	Upland
+boys	126	398	Champ. Round 2	0	F	7-5	Mason	Figueroa	Carter	Nathan	LaTurco	West Covina
+boys	126	399	Champ. Round 2	0	F	6-0	Dallas	Rios	Citrus Valley	Damon	Perkins	Calvary Chapel  (Santa Ana)
+boys	126	400	Champ. Round 2	0	F	10-0	Daniel	Tran	Canyon  (Anheim)	Cade	Esslinger	Capistrano Valley
+boys	126	401	Champ. Round 2	0	F	12-2	Andrew	Yance	Valencia  (Placentia)	Jayden	Silvas	Carter
+boys	126	402	Champ. Round 2	0	M	14-3	Christopher	Vargas	Rancho Cucamonga	Yarek	Flores	Garey
+boys	126	403	Champ. Round 2	0	F	11-0	Eliaz	Melchor	West Valley  (Hemet)	Aidan	Lopez	Monrovia
+boys	126	404	Champ. Round 2	0	F	3-0	Raymond	Carbajal	Santa Fe	Jason	Medina	Los Osos
+boys	120	405	Champ. Round 2	0	F	3-0	Daniel	Cullen	Millikan	Nicolas	Gomez	Capistrano Valley
+boys	120	406	Champ. Round 2	0	F	3-7	Ryan	Johnson	Burroughs	Jacob	Fernandez	Sierra Vista
+boys	120	407	Champ. Round 2	0	D	8-5	Daniel	Prieto	Rosemead	Hector	Lazaro	Eagle Rock
+boys	120	408	Champ. Round 2	0	F	5-0	Elijah	Lopez	Bonita	Sebastian	Velasquez	Santa Fe
+boys	120	409	Champ. Round 2	0	T	19-1	Fabian	Soto	Los Altos Hacienda Heights	Joshua	Medina	Los Osos
+boys	120	410	Champ. Round 2	0	M	12-0	Jacob	Lopez	Don Antonio Lugo	Sebastian	Hidalgo	West Valley  (Hemet)
+boys	120	411	Champ. Round 2	0	F	3-3	Christopher	Casarez	Colton	Shwan	Moore	San Marino
+boys	120	412	Champ. Round 2	0	T	16-0	Deco	Puente	Rancho Cucamonga	Joshua	Heard	Chaparral
+boys	120	413	Champ. Round 2	0	F	3-0	Adrian	Hernandez	Canyon Springs	Edwin	Tam-Sing	San Marino
+boys	120	414	Champ. Round 2	0	D	10-6	Maddyn	Peou	Poly Technic  (Long Beach)	Christian	Clemente	Los Osos
+boys	120	415	Champ. Round 2	0	F	3-0	Isaiah	Orozco	Monrovia	Astiin	Perez	West Valley  (Hemet)
+boys	120	416	Champ. Round 2	0	F	3-0	Elijah	Acuna	Tahquitz	Liam	Hernandez	Los Altos Hacienda Heights
+boys	120	417	Champ. Round 2	0	F	6-0	Rickey	Orsborn	Chaparral	Junior	Calderon Rodriguez	Edgewood
+boys	120	418	Champ. Round 2	0	D	7-4	Matthew	Cisneros	Santa Fe	Ghandy	Balderrama	Upland
+boys	120	419	Champ. Round 2	0	F	8-1	Marko	Oropeza	Chaffey	Jun	Kim	Woodbridge
+boys	120	420	Champ. Round 2	0	F	8-3	Nicholas	Wood	Oceanside	Ethan	Villanueva	Millikan
+boys	113	421	Champ. Round 2	0	F	3-0	Julian	Bigueur	Chaparral	Michael	Juan	Citrus Valley
+boys	113	422	Champ. Round 2	0	T	18-0	Wesley	Henry	Quartz Hill	Evan	Sanchez	Chino Hills
+boys	113	423	Champ. Round 2	0	D	11-8	Rey	Mestaz	Valencia  (Placentia)	Matthew	Malagon	Los Osos
+boys	113	424	Champ. Round 2	0	MF	3-10	Liam	Griego	Eagle Rock	Tristan	Mora	Oxnard
+boys	113	425	Champ. Round 2	0	T	17-0	Jesse	Hernandez	Apple Valley	Fabian	Pulido	Eastside
+boys	113	426	Champ. Round 2	0	D	13-7	Jason	Solt	Edgewood	Jason	Knight	Bonita
+boys	113	427	Champ. Round 2	0	T	19-3	Lorenzo	Castillo	Calvary Chapel  (Santa Ana)	Lorenzo	Gaeta	Garey
+boys	113	428	Champ. Round 2	0	F	3-0	Martin	Ornelas	Poly Technic  (Long Beach)	Quinn	Reyes	Elsinore
+boys	113	429	Champ. Round 2	0	F	9-1	Eleazar	Pineda	Edgewood	Gabriel	Diaz	Indian Springs
+boys	113	430	Champ. Round 2	0	M	13-4	Josiah	Smith	El Rancho	Bryan	Moreno	Chino Hills
+boys	113	431	Champ. Round 2	0	D	7-4	Alejandro	Fernandez	Colton	Brandon	Sierra	Canyon Springs
+boys	113	432	Champ. Round 2	0	F	8-0	Ernesto	Delgadillo	Chaparral	Stephen	Ziemer	Damien
+boys	113	433	Champ. Round 2	0	F	7-6	Nathaniel	Finley	Burroughs	Manuel	Ortiz	Fontana
+boys	113	434	Champ. Round 2	0	T	21-6	Antonio	Calderon	Santa Fe	Howard	Ma	San Marino
+boys	113	435	Champ. Round 2	0	F	7-0	Thomas	King	Los Osos	Liam	Schottler	Millikan
+boys	113	436	Champ. Round 2	0	F	13-1	Joshua	Pascual	Norwalk	Julian	Bermudez	Heritage  (Romoland)
+boys	106	437	Champ. Round 1	0	F	3-0	Shawn	Conant	Sierra Vista	Kenneth	Castaneda	Eagle Rock
+boys	106	438	Champ. Round 1	0	F	3-0	Erick	Hernandez	Indian Springs	Jacob	Ovalle	Santa Ana Valley
+boys	106	439	Champ. Round 1	0	F	5-2	Mattix	Johnson	Los Osos	Asher	Speer	Apple Valley
+boys	106	440	Champ. Round 1	0	INJ	6-0	Benjamin	Martinez	Rancho Cucamonga	Jason	Barrios	Fontana
+boys	106	441	Champ. Round 1	0	F	3-0	Axel	Beltran	Santa Fe	Matthew	Meas	Poly Technic  (Long Beach)
+boys	106	442	Champ. Round 1	0	T	15-0	Jaden	Curameng	Valencia  (Placentia)	Edward	Soto	Garey
+boys	106	443	Champ. Round 1	0	F	3-0	Christian	Carrera	Diamond Ranch	Noah	Pangan	Lakewood
+boys	106	444	Champ. Round 1	0	F	6-1	Daniel	Hackler	Quartz Hill	Maxton	Drake	Burroughs
+boys	106	445	Champ. Round 1	0	T	18-3	Anthony	Avelar	Millikan	Aron	Cabral	Monrovia
+boys	106	446	Champ. Round 1	0	F	11-4	Jayson	Silvas	Carter	Oscar	Garcia	Norwalk
+boys	106	447	Champ. Round 1	0	F	17-4	George	Amado	Elsinore	Julian	Briceno	Sierra Vista
+boys	106	448	Champ. Round 1	0	M	11-2	Jesiah	Castillo	West Covina	Madden	Gonzalez	Chaparral
+boys	106	449	Champ. Round 1	0	F	12-3	Patrick	Krajeski	Santa Fe	Roldan	Martinez	Rio Mesa
+boys	106	450	Champ. Round 1	0	T	16-1	Elijah	Martinez	Canyon Springs	David	Mercado	Montclair
+boys	106	451	Champ. Round 1	0	INJ	0-1	Emil	Nguyen	Rosemead	Daniel	Duarte	West Valley  (Hemet)
+boys	106	452	Champ. Round 1	0	F	7-2	Matt	Peraza	Tahquitz	Kristoffer	Colins	Heritage  (Romoland)
+boys	285	453	Cons. Round 2	1	F	3-0	Amir	Thomas	Burroughs	Keenan	Louis	San Marino
+boys	285	454	Cons. Round 2	1	F	3-0	Quinn	Delfin	Rancho Cucamonga	Rodrigo	Iniguez	John Glenn
+boys	285	455	Cons. Round 2	1	F	0-3	Erick	Galdalmez Rojas	San Gorgonio	Brenden	Palacios	Carter
+boys	285	456	Cons. Round 2	1	F	4-3	Arian	Gobea	Colony	Roberto	Valencia	Saddleback
+boys	285	457	Cons. Round 2	1	F	0-0	Raul	Diaz	Damien	Zaiden	Smith	Don Antonio Lugo
+boys	285	458	Cons. Round 2	1	MF	0-0	Jayden	Lopez	Tahquitz	Ryan	Silva	John Glenn
+boys	285	459	Cons. Round 2	1	F	5-0	Jayden	Holguin	Montebello	Jose	Morales	San Gorgonio
+boys	285	460	Cons. Round 2	1	F	3-0	Carlos	Pinal	Sierra Vista	Justin	Perez	Jordan High School
+boys	285	461	Cons. Round 2	1	F	5-0	Wyatt	Smith	Calvary Chapel  (Santa Ana)	Nick	Sarmienta	Garey
+boys	285	462	Cons. Round 2	1	F	0-3	David	Tapu	Rancho Cucamonga	Jeremiah	Felix	San Gorgonio
+boys	285	463	Cons. Round 2	1	D	3-0	Caleb	Oliver	Los Osos	Andrew	Jimenez Morales	South El Monte
+boys	285	464	Cons. Round 2	1	F	4-10	Eddie	Martinez	Colton	Christian	Partida	Rio Mesa
+boys	285	465	Cons. Round 2	1	F	7-0	Sean	Ponce	Bonita	Angel	Diaz	Nogales
+boys	285	466	Cons. Round 2	1	INJ	1-0	Joshua	Carvajal	Garey	Kevin	Marcos Varela	West Valley  (Hemet)
+boys	285	467	Cons. Round 2	1	MF	0-0	Ty	Camou	Charter Oak	Jericho	Rodriguez	Lakewood
+boys	285	468	Cons. Round 2	1	F	6-1	Jayden	Chavarin	John Glenn	Damian	Gutierrez-Perez	Valencia  (Placentia)
+boys	215	469	Cons. Round 2	1	F	0-0	Julio	Alvarado	Millikan	Maximus	Klaysubun	Indian Springs
+boys	215	470	Cons. Round 2	1	MF	0-0	Kevin	Guevara	Jordan High School	Matthew	Linares	Norwalk
+boys	215	471	Cons. Round 2	1	F	6-0	Dominick	Arredondo	West Valley  (Hemet)	Diego	Herrera	Cabrillo/Long Beach
+boys	215	472	Cons. Round 2	1	F	7-0	Paul	Campos	Apple Valley	Alfredo	Alcantar	Eastside
+boys	215	473	Cons. Round 2	1	D	3-2	Israel	Perez	Colton	Hilario	Arciga	Tahquitz
+boys	215	474	Cons. Round 2	1	F	12-0	Stevem	Moreno	Quartz Hill	Isaac	Esparza	Lakewood
+boys	215	475	Cons. Round 2	1	F	5-1	Ryan	Azpietia	Saddleback	Xavier	Phillips	Don Antonio Lugo
+boys	215	476	Cons. Round 2	1	F	6-0	Jacob	Ortega	Montebello	Matthew	Franco	Eastside
+boys	215	477	Cons. Round 2	1	F	17-1	Jesse	Herrera	Orange	Cristofer	Lopez Tercero	San Gorgonio
+boys	215	478	Cons. Round 2	1	F	3-0	Anthony	Carbajal	Rio Mesa	Alexis	Herrera	Montclair
+boys	215	479	Cons. Round 2	1	MF	0-0	Roberto	Penido	Saddleback	Sheharyar	Adnan	Chino Hills
+boys	215	480	Cons. Round 2	1	F	10-1	Hander	Fabian	Orange	Jacob	Turcios	Nogales
+boys	190	481	Cons. Round 2	1	F	9-3	Lucas	Hernandez	Colony	Richard	Hernandez	South El Monte
+boys	190	482	Cons. Round 2	1	F	3-0	Nathan	Peters	West Valley  (Hemet)	Jacob	Mejia	Eagle Rock
+boys	190	483	Cons. Round 2	1	T	20-5	Brock	Russell	Calvary Chapel  (Santa Ana)	Axel	Veloz-Youshimatz	South El Monte B
+boys	190	484	Cons. Round 2	1	F	0-0	Paul	Borjas	Garey	Nicolas	Ortega	Garey
+boys	190	485	Cons. Round 2	1	M	11-0	Axel	Gutierrez	Montebello	Jeremiah	Green	Tahquitz
+boys	190	486	Cons. Round 2	1	F	3-0	Malachi	Truax	Calvary Chapel  (Santa Ana)	Anthony	Martinez	Sierra Vista
+boys	190	487	Cons. Round 2	1	F	3-0	Issac	Keb	Los Altos Hacienda Heights	Aaron	Salinas	El Rancho
+boys	190	488	Cons. Round 2	1	MF	0-0	Ian	Mazariegos	Indian Springs	Efrain	Gonzalez	Elsinore
+boys	190	489	Cons. Round 2	1	F	3-2	Jameson	Kucera	Heritage  (Romoland)	Michael	Perez	Colton
+boys	190	490	Cons. Round 2	1	F	3-0	Alexander	Silvas	Carter	Santiago	Parra	Montebello
+boys	190	491	Cons. Round 2	1	F	3-0	Isaiah	Lozano	Nogales	Jaiden	Douglas	Tahquitz
+boys	190	492	Cons. Round 2	1	F	3-0	Andrew	Salazar	Quartz Hill	Christopher	Pesantez	Eastside
+boys	190	493	Cons. Round 2	1	F	3-1	Max	Durand	Capistrano Valley	Nicolas	De Jesus	Eastside
+boys	175	494	Cons. Round 2	1	F	4-3	Brody	Horn	Damien	Ayden	Rodriguez	Heritage  (Romoland)
+boys	175	495	Cons. Round 2	1	F	3-1	Luca	Dossi	Capistrano Valley	Aaron	Oropeza	Chaffey
+boys	175	496	Cons. Round 2	1	F	5-0	Aydenn	Proper	Oceanside	Ethan	Beltran	Citrus Valley
+boys	175	497	Cons. Round 2	1	M	14-5	Kevin	Morales	Nogales	Jedediah	Villegas	Baldwin Park High Shcool
+boys	175	498	Cons. Round 2	1	D	14-12	Richard	Martinez	Damien	Giovanni	Robles	Valencia  (Placentia)
+boys	175	499	Cons. Round 2	1	F	6-1	Andrew	Galan	Colony	Dominick	Cordova	Edgewood
+boys	175	500	Cons. Round 2	1	F	3-0	Rhian	Frazier	Burroughs	Ethan	Garcia	Garey
+boys	175	501	Cons. Round 2	1	D	18-11	Andres	Cordoba	Santa Fe	Carlos	Perez	Rio Mesa
+boys	175	502	Cons. Round 2	1	F	3-3	Joseph	Marquez	West Valley  (Hemet)	Fabian	Sevilla	San Gorgonio
+boys	175	503	Cons. Round 2	1	F	3-0	Xzyvian	Ung	Poly Technic  (Long Beach)	Damion	Hernandez	Eastside
+boys	165	504	Cons. Round 2	1	F	11-6	Thiago	Cosio	Oxnard	Jahir	Sanchez	Santa Ana Valley
+boys	165	505	Cons. Round 2	1	T	22-5	Moises	Chavez	Heritage  (Romoland)	Derek	Rhodes	Damien
+boys	165	506	Cons. Round 2	1	D	8-4	Juan	Ixta	Calvary Chapel  (Santa Ana)	King	Jones	Rancho Cucamonga
+boys	165	507	Cons. Round 2	1	MF	0-0	Jose	Villalon	Orange	Alexis	Miranda	Norwalk
+boys	165	508	Cons. Round 2	1	MF	0-0	Luis	Garcia	Cabrillo/Long Beach	Ethan	Reitz	El Rancho
+boys	165	509	Cons. Round 2	1	F	3-0	Daniel	Guillen	Damien	Derek	Garcia	South El Monte
+boys	165	510	Cons. Round 2	1	F	13-0	Nicholas	Ulloa	Charter Oak	Samuel	Pimental	West Valley  (Hemet)
+boys	165	511	Cons. Round 2	1	T	21-4	Elias	Huerta	West Covina	Zadkiel	Ortega	San Gorgonio
+boys	165	512	Cons. Round 2	1	D	8-3	Eric	Catalan	Quartz Hill	Ruben	Lagunes	Valencia  (Placentia)
+boys	165	513	Cons. Round 2	1	T	20-3	Semaj	Triplett	Eastside	Logan	Rodriquez	Los Osos
+boys	165	514	Cons. Round 2	1	F	3-0	Darian	De La Torre	Poly Technic  (Long Beach)	Jeremy	Moreno	Saddleback
+boys	165	515	Cons. Round 2	1	F	3-0	Aiden	Vasquez	Colton	Jadrien	Moreno	Santa Fe
+boys	165	516	Cons. Round 2	1	F	3-0	John	Malilim	Canyon  (Anheim)	Kapio	Cordeiro	Don Antonio Lugo
+boys	165	517	Cons. Round 2	1	T	19-4	Giran	Matteo	Calvary Chapel  (Santa Ana)	Andrew	Funkhouser	Burroughs
+boys	157	518	Cons. Round 2	1	T	22-6	Anthony	Herrera Dominquez	Carter	Benjamin	Hernandez	San Gorgonio
+boys	157	519	Cons. Round 2	1	F	5-0	Max	Ordaz	Nogales	Fabio	Adrianzen	Rosemead
+boys	157	520	Cons. Round 2	1	F	3-0	Christopher	Green	Los Osos	Anthony	Herrera	South El Monte C
+boys	157	521	Cons. Round 2	1	F	3-0	Andrew	Stuart	Upland	Gonzalo	Guevara	Montclair
+boys	157	522	Cons. Round 2	1	M	14-2	David	Oliver	Oceanside	Dylan	Garrido	Diamond Ranch
+boys	157	523	Cons. Round 2	1	F	3-0	Aiden	Duron	Colton	Joseph	Bennett	Los Osos
+boys	157	524	Cons. Round 2	1	F	3-0	Alex	Sims	Heritage  (Romoland)	Jona	Peng	San Marino
+boys	157	525	Cons. Round 2	1	F	12-3	Angel	Blanco	West Valley  (Hemet)	Sebastian	Mora	Garey
+boys	157	526	Cons. Round 2	1	T	25-5	Sebastian	Sanchez	Charter Oak	Kayden	Alford	Diamond Ranch
+boys	157	527	Cons. Round 2	1	F	6-0	William	Myers	Eagle Rock	Zebastian	Garcia	West Covina
+boys	157	528	Cons. Round 2	1	F	13-0	Matthew	Deller	Canyon  (Anheim)	Chris	Osborne	Damien
+boys	157	529	Cons. Round 2	1	F	10-3	Jose	Gomez	Valencia  (Placentia)	Javier	Rodriguez	Orange
+boys	157	530	Cons. Round 2	1	F	12-4	Diego	Islas	Damien	Vincent	Sandoval	Ontario
+boys	157	531	Cons. Round 2	1	F	6-0	Tristan	Hays	Burroughs	Luca	Hecht	Los Osos
+boys	157	532	Cons. Round 2	1	F	4-5	Manuel	Alvarado	Montebello	Axel	Gallardo	Santa Ana Valley
+boys	157	533	Cons. Round 2	1	MF	0-0	D`Angelo	Alvarado-Mata	Fontana	Bryan	Villa	Fontana
+boys	150	534	Cons. Round 2	1	T	17-2	Oscar	Gonzalez	West Covina	Eli	Oudomhack	Rancho Cucamonga
+boys	150	535	Cons. Round 2	1	F	3-0	Aiden	Nguyen	Citrus Valley	Jameson	Silva	Jordan High School
+boys	150	536	Cons. Round 2	1	D	5-3	Frank	Aragon	Damien	Matthew	Valenzuela	Colton
+boys	150	537	Cons. Round 2	1	INJ	12-3	Jeremiah	Fuentes	Calvary Chapel  (Santa Ana)	Vincent	Ruiz	Don Antonio Lugo
+boys	150	538	Cons. Round 2	1	FF	0-0	Vicente	Murillo	Diamond Ranch	Gustavo	Reyes	Diamond Ranch
+boys	150	539	Cons. Round 2	1	M	17-6	Arlo	Vasquez	Santa Fe	Angelo	De La Fuente Olivares	Capistrano Valley
+boys	150	540	Cons. Round 2	1	F	5-7	Matthew	Latham	Upland	Jacob	Flores-Benitez	Lakewood
+boys	150	541	Cons. Round 2	1	F	13-6	Santiago	Resendez	West Covina	Isaac	Ruiz	Nogales
+boys	150	542	Cons. Round 2	1	F	3-0	Magomed-emin	Dzhukalaev	Woodbridge	Michael	Gutierrez	Garey
+boys	150	543	Cons. Round 2	1	F	4-0	Joseph	Alongi	Valencia  (Placentia)	Uriah	McQueen	Tahquitz
+boys	150	544	Cons. Round 2	1	F	9-0	Josiah	Vivas	Bonita	Caleb	Perez	Oxnard
+boys	150	545	Cons. Round 2	1	F	3-0	Paxton	Monreal	Chaffey	Anthony	Gutierrez	Millikan
+boys	150	546	Cons. Round 2	1	MF	0-0	Eligh	Montoya	Charter Oak	Elijah	Shannon	Eastside
+boys	150	547	Cons. Round 2	1	T	19-3	Emmanuel	Contreras	Santa Ana Valley	Gustavo	Alarcon	South El Monte B
+boys	150	548	Cons. Round 2	1	D	10-7	Daniel	Aguilera	San Gorgonio	Francisco	Lopez	West Covina
+boys	150	549	Cons. Round 2	1	F	6-7	Dylam	Zavala	Garey	Andrew	Diaz	El Rancho
+boys	144	550	Cons. Round 2	1	F	6-0	Caleb	Estrada	Garey	Cody	Lee	Los Osos
+boys	144	551	Cons. Round 2	1	F	3-0	Daniel	Quintanna	Elsinore	Esteban	Lopez	Charter Oak
+boys	144	552	Cons. Round 2	1	D	10-6	Henry	Tom	Millikan	Blas	Daloia	Chaffey
+boys	144	553	Cons. Round 2	1	M	20-10	Daniel	Valdez	Poly Technic  (Long Beach)	Matthew	Ruiz	South El Monte
+boys	144	554	Cons. Round 2	1	F	22-10	Isaiah	Nares	West Valley  (Hemet)	Julian	Moreno	Montebello
+boys	144	555	Cons. Round 2	1	F	12-0	Troy	Buckland	Chaparral	Xavier	Cordero	South El Monte C
+boys	144	556	Cons. Round 2	1	T	16-1	Tyler	Stephenson	Los Osos	Abram	Juarez	Upland
+boys	144	557	Cons. Round 2	1	T	16-0	Alexis	Salgado	Santa Ana Valley	Max	Hurtado	Mark Keppel
+boys	144	558	Cons. Round 2	1	T	17-1	Jason	Saito	Canyon  (Anheim)	Ricardo	Anzures	Vista
+boys	144	559	Cons. Round 2	1	M	15-2	Johnny	Bugarin	Colony	Maximous	Villalta-Castillo	Diamond Ranch
+boys	144	560	Cons. Round 2	1	F	11-0	Jonas	Martinez	Fontana	Sean	Castillo	San Gorgonio
+boys	144	561	Cons. Round 2	1	F	3-6	Jacob	Ross	Burroughs	Alexavier	Malone	Eastside
+boys	144	562	Cons. Round 2	1	MF	0-0	Julian	Gutierrez	Montebello	Jaiden	Chen	Citrus Valley
+boys	144	563	Cons. Round 2	1	F	9-1	Xuan	Zhou	Rancho Cucamonga	Eddie	Abrego	Apple Valley
+boys	144	564	Cons. Round 2	1	D	7-6	Kaidon	Brown	San Gorgonio	Axel	Mojica	Indian Springs
+boys	144	565	Cons. Round 2	1	F	8-3	Jaden	Butler	Chino Hills	Nathan	Kossuth	Norwalk
+boys	138	566	Cons. Round 2	1	F	6-0	Ace	Martinez	Upland	Noah	Hvidsten	Heritage  (Romoland)
+boys	138	567	Cons. Round 2	1	F	6-1	Joel	Loza	Canyon Springs	Eduardo	Trujillo	Montebello
+boys	138	568	Cons. Round 2	1	M	10-0	Magnum	Bird	Oceanside	Jesus	Gonzalez	Apple Valley
+boys	138	569	Cons. Round 2	1	M	10-0	Jacob	Wu	Canyon  (Anheim)	Uziel	Murillo	Colton
+boys	138	570	Cons. Round 2	1	F	3-0	Jad	Sufian	Woodbridge	Anthony	Hernandez Bin	West Covina
+boys	138	571	Cons. Round 2	1	F	10-7	Jaren	Artienda	Chino Hills	Evan	Huang	Rosemead
+boys	138	572	Cons. Round 2	1	F	3-0	Edmond	Akopyan	Village Christian	Kaleb	Shoumoumejad	West Valley  (Hemet)
+boys	138	573	Cons. Round 2	1	F	3-0	Steven	Almanza	Fontana	Elijah	Arellanez	San Gorgonio
+boys	138	574	Cons. Round 2	1	M	18-8	Jason	Ho	Colony	Kyle	Arguello	Eagle Rock
+boys	138	575	Cons. Round 2	1	F	11-0	Ulysses	Benitez	Colton	Aidan	Diaz	El Rancho
+boys	138	576	Cons. Round 2	1	F	2-3	Andrew	Gomez	Indian Springs	Martin	Delgado	Colton
+boys	138	577	Cons. Round 2	1	D	12-10	Alekzander	Chevalier	Mark Keppel	Julian	Escobedo	Valencia  (Placentia)
+boys	138	578	Cons. Round 2	1	F	3-0	Kevin	Chavez	Valencia  (Placentia)	Joseph	Kline	Rosemead
+boys	138	579	Cons. Round 2	1	T	18-2	Jonathan	Sanabria	Diamond Ranch	Jesus	Ubrano Quintina	Tahquitz
+boys	138	580	Cons. Round 2	1	F	3-0	Ace	Navarro	Vista	Charlie	Garcia	Don Antonio Lugo
+boys	138	581	Cons. Round 2	1	D	8-4	Tai	Pham	Citrus Valley	Kiefer	Frick	Woodbridge
+boys	132	582	Cons. Round 2	1	T	17-2	Alejandro	Garcia Rodriguez	Oceanside	Romeo	Hernandez	West Covina
+boys	132	583	Cons. Round 2	1	FF	0-0	Salvador	Guerrero	Burroughs	Kevin	Moctezuma	Colton
+boys	132	584	Cons. Round 2	1	F	20-7	Ethan	Reyes	Fontana	Cezar	Mendez	Heritage  (Romoland)
+boys	132	585	Cons. Round 2	1	T	16-0	Bruce	Gonzalez	Mark Keppel	Jayden	Yoquigua	Nogales
+boys	132	586	Cons. Round 2	1	T	18-3	Bradley	Avila Vasquez	San Gorgonio	Giovanni	Martinez	West Valley  (Hemet)
+boys	132	587	Cons. Round 2	1	D	9-6	Elijah	Hernandez	Montebello	Raein	Quintos	Ontario
+boys	132	588	Cons. Round 2	1	F	9-0	Royal	Campoverde	Diamond Ranch	Carlos	Gastelum	Indian Springs
+boys	132	589	Cons. Round 2	1	F	3-0	Jack	Shields	Tahquitz	Tanner	Takaha	Mark Keppel
+boys	132	590	Cons. Round 2	1	D	13-9	Adrian	Muro	Rancho Cucamonga	Josh	Ebel	Bonita
+boys	132	591	Cons. Round 2	1	F	9-1	Angel	Sanchez	Colton	Peter	Galan	Damien
+boys	132	592	Cons. Round 2	1	F	3-0	Gibram	Barrera	Elsinore	Adrian	Garcia	Santa Ana Valley
+boys	132	593	Cons. Round 2	1	T	19-3	Adam	Casas	Monrovia	Andy	Curiel	Heritage  (Romoland)
+boys	132	594	Cons. Round 2	1	D	10-7	Elias	Michel	Santa Fe	Alfred	Guadiana	Quartz Hill
+boys	132	595	Cons. Round 2	1	MF	8-6	Adnan	Alnaddaf	Oxnard	Logan	Rocha	Don Antonio Lugo
+boys	132	596	Cons. Round 2	1	F	8-6	Gabriel	Caso	Damien	Gryphen	Huynh	Eagle Rock
+boys	132	597	Cons. Round 2	1	F	6-0	Yaaziyel	Yasharahla	Chino Hills	Gavin	Garcia	South El Monte
+boys	126	598	Cons. Round 2	1	F	9-2	Jason	Medina	Los Osos	Jose	Olmos	Carter
+boys	126	599	Cons. Round 2	1	F	13-9	Ryder	Gonzalez	Tahquitz	Aidan	Lopez	Monrovia
+boys	126	600	Cons. Round 2	1	F	7-0	Yarek	Flores	Garey	Arsen	Rincon	South El Monte
+boys	126	601	Cons. Round 2	1	F	3-0	Ashtin	Bindner	Apple Valley	Jayden	Silvas	Carter
+boys	126	602	Cons. Round 2	1	MF	0-0	Roman	Pedroza	Bonita	Cade	Esslinger	Capistrano Valley
+boys	126	603	Cons. Round 2	1	T	15-0	Damon	Perkins	Calvary Chapel  (Santa Ana)	Jason	Fregoso	Indian Springs
+boys	126	604	Cons. Round 2	1	F	6-0	Nathan	LaTurco	West Covina	Dominic	Gonzales	Carter
+boys	126	605	Cons. Round 2	1	F	6-0	Anthony	Reynoso	Upland	Fabian	Romero	Garey
+boys	126	606	Cons. Round 2	1	F	6-0	Lucas	Dimopoulos	Don Antonio Lugo	Chaz	Johnson	Don Antonio Lugo
+boys	126	607	Cons. Round 2	1	MF	3-0	Gabriel	Rodriguez	Santa Fe	Jason	Acuna	Tahquitz
+boys	126	608	Cons. Round 2	1	F	3-0	Silas	Martin	Rancho Cucamonga	Diego	Gozalez	Chino Hills
+boys	126	609	Cons. Round 2	1	M	17-8	Liam	Tucker	Elsinore	Ethan	Garcia	Lakewood
+boys	126	610	Cons. Round 2	1	F	6-0	Joseph	Graham	Burroughs	Joscar	Ramirez Zarate	Eastside
+boys	126	611	Cons. Round 2	1	MF	0-0	Omar	Ramirez	Norwalk	Caleb	Jemison	Rancho Cucamonga
+boys	126	612	Cons. Round 2	1	F	6-2	James	Weitzel	Bonita	Edwin	Mateo	Canyon Springs
+boys	126	613	Cons. Round 2	1	D	3-2	Damian	Leon	Millikan	Jasiah	Alvarez	Nogales
+boys	120	614	Cons. Round 2	1	F	3-0	Ethan	Villanueva	Millikan	Nestor	Navarro	Nogales
+boys	120	615	Cons. Round 2	1	F	3-0	Liam	Hernandez	Los Altos Hacienda Heights	Mateo	Chavez	Oxnard
+boys	120	616	Cons. Round 2	1	D	7-3	Edwin	Tam-Sing	San Marino	Jonathan	Contreras	Norwalk
+boys	120	617	Cons. Round 2	1	F	12-1	Joshua	Heard	Chaparral	Christian	Calle	Montclair
+boys	120	618	Cons. Round 2	1	F	7-3	Joshua	Medina	Los Osos	Hayden	Montano	West Covina
+boys	120	619	Cons. Round 2	1	F	10-0	Sebastian	Velasquez	Santa Fe	Noah	Sandoval	San Gorgonio
+boys	120	620	Cons. Round 2	1	F	3-0	Bryan	Bergo	Quartz Hill	Nicolas	Gomez	Capistrano Valley
+boys	113	621	Cons. Round 2	1	F	0-0	Julian	Bermudez	Heritage  (Romoland)	Jonnathan	Mendivil	Carter
+boys	113	622	Cons. Round 2	1	F	3-0	Michael	Juan	Citrus Valley	Davis	Jack	Capistrano Valley
+boys	285	623	Champ. Round 3	0	F	3-0	George	Llamas	Montclair	Matthias	Malotumau	Oceanside
+boys	285	624	Champ. Round 3	0	F	4-0	Daniel	Park	Quartz Hill	Aldo	Dimas	Cabrillo/Long Beach
+boys	285	625	Champ. Round 3	0	D	10-5	Alexandro	Rodriguez	Heritage  (Romoland)	Kalel	Hudson	Indian Springs
+boys	285	626	Champ. Round 3	0	F	3-0	Ernest	Jones	Chaparral	Izaiah	Reyes	Elsinore
+boys	285	627	Champ. Round 3	0	F	7-10	Aidan	Abundis	Upland	Chris	Tellez	Indian Springs
+boys	285	628	Champ. Round 3	0	F	0-0	Ayden	Reuter	Citrus Valley	Derek	Castellanos	Eagle Rock
+boys	285	629	Champ. Round 3	0	F	3-0	Mark	Batrez	Don Antonio Lugo	Jordan	Jara	Vista
+boys	285	630	Champ. Round 3	0	F	3-0	Aaron	Gonzalez	Canyon Springs	Isacc	Hurlock	Rancho Cucamonga
+boys	285	631	Cons. Round 3	1	F	4-3	Amir	Thomas	Burroughs	Quinn	Delfin	Rancho Cucamonga
+boys	285	632	Cons. Round 3	1	F	0-0	Erick	Galdalmez Rojas	San Gorgonio	Arian	Gobea	Colony
+boys	285	633	Cons. Round 3	1	F	6-0	Raul	Diaz	Damien	Jayden	Lopez	Tahquitz
+boys	285	634	Cons. Round 3	1	F	3-1	Carlos	Pinal	Sierra Vista	Jayden	Holguin	Montebello
+boys	285	635	Cons. Round 3	1	F	3-0	David	Tapu	Rancho Cucamonga	Wyatt	Smith	Calvary Chapel  (Santa Ana)
+boys	285	636	Cons. Round 3	1	M	13-1	Caleb	Oliver	Los Osos	Eddie	Martinez	Colton
+boys	285	637	Cons. Round 3	1	D	4-2	Sean	Ponce	Bonita	Joshua	Carvajal	Garey
+boys	285	638	Cons. Round 3	1	F	6-0	Jayden	Chavarin	John Glenn	Ty	Camou	Charter Oak
+boys	215	639	Champ. Round 3	0	F	3-0	Daniel	Caso	Damien	Daniel	Martinez	Elsinore
+boys	215	640	Champ. Round 3	0	D	8-5	Maddox	Henderson El Haf	Canyon  (Anheim)	Justin	Richardson	Damien
+boys	215	641	Champ. Round 3	0	T	19-2	Brandon	Fajardo	Monrovia	Christian	Pham	Valencia  (Placentia)
+boys	215	642	Champ. Round 3	0	F	3-0	Eli	Eggleston	Burroughs	Damon	Paulson	Tahquitz
+boys	215	643	Champ. Round 3	0	F	7-0	Liam	Taylor	Chaparral	Jaxon	Auzenne	Los Osos
+boys	215	644	Champ. Round 3	0	F	14-3	Samyar	Mohseni	Woodbridge	Jeremy	Juarez	Bonita
+boys	215	645	Champ. Round 3	0	F	12-1	Emilio	Tzec	Upland	Kristopher	Peralta	Eagle Rock
+boys	215	646	Champ. Round 3	0	F	0-0	Daniel	Escobedo	Millikan	Juan	Rodriguez	Chino Hills
+boys	215	647	Cons. Round 3	1	D	7-5	Julio	Alvarado	Millikan	Jarren	Arceneaux	Oceanside
+boys	215	648	Cons. Round 3	1	F	3-0	Dominick	Arredondo	West Valley  (Hemet)	Kevin	Guevara	Jordan High School
+boys	215	649	Cons. Round 3	1	F	3-0	Israel	Perez	Colton	Paul	Campos	Apple Valley
+boys	215	650	Cons. Round 3	1	F	3-0	Stevem	Moreno	Quartz Hill	Nicholaus	Godinez	Heritage  (Romoland)
+boys	215	651	Cons. Round 3	1	F	5-0	Ryan	Azpietia	Saddleback	Aleksander	Gonzalez	Garey
+boys	215	652	Cons. Round 3	1	F	3-0	Jesse	Herrera	Orange	Jacob	Ortega	Montebello
+boys	215	653	Cons. Round 3	1	F	3-0	Anthony	Carbajal	Rio Mesa	Roberto	Penido	Saddleback
+boys	215	654	Cons. Round 3	1	F	3-0	Hander	Fabian	Orange	Josue	Rodriguez	Sierra Vista
+boys	190	655	Champ. Round 3	0	F	6-0	Michael	Martinez	Carter	Freddy	Larios	Valencia  (Placentia)
+boys	190	656	Champ. Round 3	0	INJ	3-5	Aden	Robin Evans	Upland	Diego	Mescia	Chaparral
+boys	190	657	Champ. Round 3	0	F	3-0	Dylan	Doniz	Apple Valley	Alfonso	Figueroa	Montclair
+boys	190	658	Champ. Round 3	0	F	6-0	Nolan	Steinkellner	Chaparral	Jose	Luna	Norwalk
+boys	190	659	Champ. Round 3	0	F	6-1	Jullen	Garcia-Apodaca	Los Osos	Daniel	Sullivan	San Marino
+boys	190	660	Champ. Round 3	0	M	21-10	Kevin	Zhao	Valencia  (Placentia)	Tyson	Dabu	Millikan
+boys	190	661	Champ. Round 3	0	D	9-3	Harrison	Santos	Bonita	Lucas	Bisping	Canyon  (Anheim)
+boys	190	662	Champ. Round 3	0	F	7-0	Gideon	Vargas	Canyon Springs	Damian	Alvarez	Rio Mesa
+boys	190	663	Cons. Round 3	1	F	11-9	Lucas	Hernandez	Colony	Daniel	A Sanchez	Santa Fe
+boys	190	664	Cons. Round 3	1	F	3-0	Nathan	Peters	West Valley  (Hemet)	Brock	Russell	Calvary Chapel  (Santa Ana)
+boys	190	665	Cons. Round 3	1	F	4-4	Paul	Borjas	Garey	Axel	Gutierrez	Montebello
+boys	190	666	Cons. Round 3	1	F	10-6	Malachi	Truax	Calvary Chapel  (Santa Ana)	Issac	Keb	Los Altos Hacienda Heights
+boys	190	667	Cons. Round 3	1	F	14-3	Rocco	Cruz	Bonita	Ian	Mazariegos	Indian Springs
+boys	190	668	Cons. Round 3	1	F	2-3	Jameson	Kucera	Heritage  (Romoland)	Alexander	Silvas	Carter
+boys	190	669	Cons. Round 3	1	F	3-0	Andrew	Salazar	Quartz Hill	Isaiah	Lozano	Nogales
+boys	190	670	Cons. Round 3	1	F	3-0	Max	Durand	Capistrano Valley	Jacob	Quezada	San Gorgonio
+boys	175	671	Champ. Round 3	0	F	15-4	Chris	Anguiano	Millikan	Zander	Laduke	Chaparral
+boys	175	672	Champ. Round 3	0	F	7-6	Enrique	Hernandez	Elsinore	Zachary	Bailey	Apple Valley
+boys	175	673	Champ. Round 3	0	F	4-0	Oscar	Linwang	Valencia  (Placentia)	Noah	Amaya	Colton
+boys	175	674	Champ. Round 3	0	F	6-0	Ishaan	Sekhon	Woodbridge	Elijah	Moran	West Covina
+boys	175	675	Champ. Round 3	0	T	18-3	Ehren	Thompson	Chaparral	Ben	Cox	Calvary Chapel  (Santa Ana)
+boys	175	676	Champ. Round 3	0	M	14-4	Noah	Vera	San Marino	Teegan	McHenery	Upland
+boys	175	677	Champ. Round 3	0	F	10-3	Matthew	Meza	Bonita	Alfred	Contreras	Colony
+boys	175	678	Champ. Round 3	0	F	15-3	Peter	Brown	Canyon Springs	Levi	Smitherman	Tahquitz
+boys	175	679	Cons. Round 3	1	F	6-0	Brody	Horn	Damien	Nicholas	Becerra	Chino Hills
+boys	175	680	Cons. Round 3	1	F	0-3	Aydenn	Proper	Oceanside	Luca	Dossi	Capistrano Valley
+boys	175	681	Cons. Round 3	1	F	12-2	Jocsan	Cruz	Colony	Kevin	Morales	Nogales
+boys	175	682	Cons. Round 3	1	F	3-0	Damien	Guerrero	Norwalk	Richard	Martinez	Damien
+boys	175	683	Cons. Round 3	1	F	9-0	Andrew	Galan	Colony	Troy	Huendo	Jordan High School
+boys	175	684	Cons. Round 3	1	F	0-0	Rhian	Frazier	Burroughs	Zach	Cooprider	Bonita
+boys	175	685	Cons. Round 3	1	D	11-10	Andres	Cordoba	Santa Fe	Joseph	Marquez	West Valley  (Hemet)
+boys	175	686	Cons. Round 3	1	F	7-7	Samuel	Lopez	Canyon Springs	Xzyvian	Ung	Poly Technic  (Long Beach)
+boys	165	687	Champ. Round 3	0	T	18-2	Thomas	Jimenez	Bonita	Gabriel	Manriquez	Elsinore
+boys	165	688	Champ. Round 3	0	F	16-15	Joseph	Oblea	Santa Fe	Robert	Garcia	Eagle Rock
+boys	165	689	Champ. Round 3	0	MF	0-0	Aiden	Zuniga	Tahquitz	Max	Moroz	Burroughs
+boys	165	690	Champ. Round 3	0	MF	0-0	Adrienn	Coyners	Rio Mesa	Earnest	Davis	Cabrillo/Long Beach
+boys	165	691	Champ. Round 3	0	F	0-0	Dylan	Simon	Village Christian	Dyson	Bramlet	Woodbridge
+boys	165	692	Champ. Round 3	0	F	3-0	Emiliano	Contreras	Sierra Vista	Colton	Seitz	Chaparral
+boys	165	693	Champ. Round 3	0	F	6-1	Ryu	Juarez	Montebello	Jorge	Trejo	Garey
+boys	165	694	Champ. Round 3	0	T	19-2	Julian	Villalobos	Damien	Michael	Darr	Baldwin Park High Shcool
+boys	165	695	Cons. Round 3	1	F	3-0	Thiago	Cosio	Oxnard	Hilario	Magallanes-lepe	Jordan High School
+boys	165	696	Cons. Round 3	1	F	10-12	Moises	Chavez	Heritage  (Romoland)	Juan	Ixta	Calvary Chapel  (Santa Ana)
+boys	165	697	Cons. Round 3	1	F	15-5	Jose	Villalon	Orange	Luis	Garcia	Cabrillo/Long Beach
+boys	165	698	Cons. Round 3	1	F	14-4	Daniel	Guillen	Damien	Nicholas	Ulloa	Charter Oak
+boys	165	699	Cons. Round 3	1	F	3-0	Elias	Huerta	West Covina	Eric	Catalan	Quartz Hill
+boys	165	700	Cons. Round 3	1	F	2-3	Darian	De La Torre	Poly Technic  (Long Beach)	Semaj	Triplett	Eastside
+boys	165	701	Cons. Round 3	1	F	4-0	John	Malilim	Canyon  (Anheim)	Aiden	Vasquez	Colton
+boys	165	702	Cons. Round 3	1	F	10-6	Marcus	Peters	Chaffey	Giran	Matteo	Calvary Chapel  (Santa Ana)
+boys	157	703	Champ. Round 3	0	F	3-0	Jack	Burmahln	Valencia  (Placentia)	Carlos	R. Medina	Santa Fe
+boys	157	704	Champ. Round 3	0	M	13-3	Nathaniel	Vera	Citrus Valley	Matthias	Guzman	Colony
+boys	157	705	Champ. Round 3	0	F	3-0	Felix	Gutierrez	Heritage  (Romoland)	Julian	Daloia	Chaffey
+boys	157	706	Champ. Round 3	0	T	23-5	Salikh	Sagiev	Woodbridge	Owen	Sarver	Bonita
+boys	157	707	Champ. Round 3	0	T	18-2	Isaac	Finder	Quartz Hill	Isaiah	Alarcon	Citrus Valley
+boys	157	708	Champ. Round 3	0	T	19-4	Adam	Hebbert	Rancho Cucamonga	Noah	Legesse	Chaparral
+boys	157	709	Champ. Round 3	0	F	3-0	Ronin	Peguero	Norwalk	Rion	Barrera	Millikan
+boys	157	710	Champ. Round 3	0	F	16-5	Logan	Mojica	Rosemead	Naivan	Jackson	San Gorgonio
+boys	157	711	Cons. Round 3	1	M	14-1	Anthony	Herrera Dominquez	Carter	Max	Ordaz	Nogales
+boys	157	712	Cons. Round 3	1	F	3-0	Christopher	Green	Los Osos	Andrew	Stuart	Upland
+boys	157	713	Cons. Round 3	1	F	3-0	Aiden	Duron	Colton	David	Oliver	Oceanside
+boys	157	714	Cons. Round 3	1	F	13-2	Alex	Sims	Heritage  (Romoland)	Angel	Blanco	West Valley  (Hemet)
+boys	157	715	Cons. Round 3	1	F	3-0	Sebastian	Sanchez	Charter Oak	William	Myers	Eagle Rock
+boys	157	716	Cons. Round 3	1	F	7-0	Matthew	Deller	Canyon  (Anheim)	Jose	Gomez	Valencia  (Placentia)
+boys	157	717	Cons. Round 3	1	D	8-3	Tristan	Hays	Burroughs	Diego	Islas	Damien
+boys	157	718	Cons. Round 3	1	FF	0-0	Manuel	Alvarado	Montebello	D`Angelo	Alvarado-Mata	Fontana
+boys	150	719	Champ. Round 3	0	F	3-0	Jacob	Fernandez	Bonita	Daniel	Usenko	West Valley  (Hemet)
+boys	150	720	Champ. Round 3	0	T	18-3	Korben	Jackson-Smalley	Elsinore	Jackson	Bouche	Upland
+boys	150	721	Champ. Round 3	0	F	7-2	Jimmy	Rojas	Colony	Brenden	Blane	Quartz Hill
+boys	150	722	Champ. Round 3	0	FF	0-0	Corbin	Abrego	Citrus Valley	Adrian	Jimenez	Fontana
+boys	150	723	Champ. Round 3	0	F	13-0	Jaicob	Trimble	Chaparral	Evann	Ruiz	Chaparral
+boys	150	724	Champ. Round 3	0	T	16-1	Elijah	Cherry	Valencia  (Placentia)	Dylan	Tluczek	Damien
+boys	150	725	Champ. Round 3	0	F	5-1	Charles	Ross	Poly Technic  (Long Beach)	Marco	Albino	Baldwin Park High Shcool
+boys	150	726	Champ. Round 3	0	T	21-5	Edward	Gutierrez	Heritage  (Romoland)	Leonardo	Lopez	Indian Springs
+boys	150	727	Cons. Round 3	1	T	17-2	Oscar	Gonzalez	West Covina	Aiden	Nguyen	Citrus Valley
+boys	150	728	Cons. Round 3	1	D	8-5	Frank	Aragon	Damien	Jeremiah	Fuentes	Calvary Chapel  (Santa Ana)
+boys	150	729	Cons. Round 3	1	T	19-3	Arlo	Vasquez	Santa Fe	Vicente	Murillo	Diamond Ranch
+boys	150	730	Cons. Round 3	1	F	3-0	Matthew	Latham	Upland	Santiago	Resendez	West Covina
+boys	150	731	Cons. Round 3	1	D	7-7	Joseph	Alongi	Valencia  (Placentia)	Magomed-emin	Dzhukalaev	Woodbridge
+boys	150	732	Cons. Round 3	1	D	7-1	Paxton	Monreal	Chaffey	Josiah	Vivas	Bonita
+boys	150	733	Cons. Round 3	1	F	6-2	Eligh	Montoya	Charter Oak	Emmanuel	Contreras	Santa Ana Valley
+boys	150	734	Cons. Round 3	1	F	9-1	Dylam	Zavala	Garey	Daniel	Aguilera	San Gorgonio
+boys	144	735	Champ. Round 3	0	F	10-1	Milad	Sharif	Millikan	Erick	Valenzuela	Tahquitz
+boys	144	736	Champ. Round 3	0	M	11-2	Jason	Martinez	Valencia  (Placentia)	Noah	De La Cueva	Calvary Chapel  (Santa Ana)
+boys	144	737	Champ. Round 3	0	T	24-7	Kyle	Christopher	Heritage  (Romoland)	Levi	Katz	Capistrano Valley
+boys	144	738	Champ. Round 3	0	F	9-1	Alan	Mendieta	Los Osos	Prince	Pate	Canyon Springs
+boys	144	739	Champ. Round 3	0	M	10-1	Elijah	Tippens	Citrus Valley	Abraham	Gomez	Cabrillo/Long Beach
+boys	144	740	Champ. Round 3	0	M	17-5	Lucas	Mojica	Rosemead	Ryan	Cardenas	Bonita
+boys	144	741	Champ. Round 3	0	M	10-0	Rabiullah	Mujadidi	Woodbridge	Anthony	Gutierrez	Heritage  (Romoland)
+boys	144	742	Champ. Round 3	0	F	4-6	Keawe	Porter	Eagle Rock	Jacob	Luviano	West Covina
+boys	144	743	Cons. Round 3	1	F	3-13	Caleb	Estrada	Garey	Daniel	Quintanna	Elsinore
+boys	144	744	Cons. Round 3	1	F	7-3	Henry	Tom	Millikan	Daniel	Valdez	Poly Technic  (Long Beach)
+boys	144	745	Cons. Round 3	1	T	15-0	Troy	Buckland	Chaparral	Isaiah	Nares	West Valley  (Hemet)
+boys	144	746	Cons. Round 3	1	D	8-3	Alexis	Salgado	Santa Ana Valley	Tyler	Stephenson	Los Osos
+boys	144	747	Cons. Round 3	1	F	8-1	Johnny	Bugarin	Colony	Jason	Saito	Canyon  (Anheim)
+boys	144	748	Cons. Round 3	1	FF	0-0	Jacob	Ross	Burroughs	Jonas	Martinez	Fontana
+boys	144	749	Cons. Round 3	1	F	10-1	Xuan	Zhou	Rancho Cucamonga	Julian	Gutierrez	Montebello
+boys	144	750	Cons. Round 3	1	F	3-0	Jaden	Butler	Chino Hills	Kaidon	Brown	San Gorgonio
+boys	138	751	Champ. Round 3	0	T	19-3	Jimmy	Alvarez Jr	Millikan	Nery	Lopez	Burroughs
+boys	138	752	Champ. Round 3	0	FF	0-0	Mason	Peralta	Poly Technic  (Long Beach)	Emmanuel	Torres	Santa Ana Valley
+boys	138	753	Champ. Round 3	0	F	3-3	William	Travi	Montebello	Gabriel	LeNorgant	Quartz Hill
+boys	138	754	Champ. Round 3	0	F	9-1	Owen	Abenes	Los Osos	Athan	Garcia	Lakewood
+boys	138	755	Champ. Round 3	0	F	13-2	Alejandro	Nava	Canyon Springs	Mark	Baltazar	Santa Fe
+boys	138	756	Champ. Round 3	0	F	3-0	Michael	Castilla-Coanda	Elsinore	Josmar	Morales	Rio Mesa
+boys	138	757	Champ. Round 3	0	F	6-1	Ryan	Chong	Capistrano Valley	Braden	Mendez-Grondin	Chaparral
+boys	138	758	Champ. Round 3	0	F	3-0	Tyler	Franco	Bonita	Maximiliano	Diaz	Saddleback
+boys	138	759	Cons. Round 3	1	D	8-5	Ace	Martinez	Upland	Joel	Loza	Canyon Springs
+boys	138	760	Cons. Round 3	1	F	7-10	Magnum	Bird	Oceanside	Jacob	Wu	Canyon  (Anheim)
+boys	138	761	Cons. Round 3	1	F	3-0	Jad	Sufian	Woodbridge	Jaren	Artienda	Chino Hills
+boys	138	762	Cons. Round 3	1	FF	0-0	Edmond	Akopyan	Village Christian	Steven	Almanza	Fontana
+boys	138	763	Cons. Round 3	1	D	6-0	Jason	Ho	Colony	Ulysses	Benitez	Colton
+boys	138	764	Cons. Round 3	1	D	16-15	Andrew	Gomez	Indian Springs	Alekzander	Chevalier	Mark Keppel
+boys	138	765	Cons. Round 3	1	F	11-1	Kevin	Chavez	Valencia  (Placentia)	Jonathan	Sanabria	Diamond Ranch
+boys	138	766	Cons. Round 3	1	M	11-2	Ace	Navarro	Vista	Tai	Pham	Citrus Valley
+boys	132	767	Champ. Round 3	0	MF	3-0	Jesus	Melendrez	Los Osos	Juan	Aparicio	Santa Ana Valley
+boys	132	768	Champ. Round 3	0	F	11-1	Jaiden	Au	Canyon  (Anheim)	Matthew	Juan	Citrus Valley
+boys	132	769	Champ. Round 3	0	F	16-2	Noah	Vazquez	Bonita	Kai	Backstrom	Millikan
+boys	132	770	Champ. Round 3	0	T	18-2	Andrew	Amio	Valencia  (Placentia)	Cesar	Aburto Iii	Don Antonio Lugo
+boys	132	771	Champ. Round 3	0	F	3-0	Sam	Aid	Capistrano Valley	Cole	Ard	Vista
+boys	132	772	Champ. Round 3	0	F	3-0	Max	Besneatte	Chaparral	Jude	Brewer	Woodbridge
+boys	132	773	Champ. Round 3	0	D	12-8	Nicholas	Garrett	Apple Valley	Cristopher	Herrera	Carter
+boys	132	774	Champ. Round 3	0	F	3-0	John	Azyx Artienda	Chino Hills	Mason	Aguilar	Saddleback
+boys	132	775	Cons. Round 3	1	INJ	7-0	Alejandro	Garcia Rodriguez	Oceanside	Salvador	Guerrero	Burroughs
+boys	132	776	Cons. Round 3	1	MF	0-0	Bruce	Gonzalez	Mark Keppel	Ethan	Reyes	Fontana
+boys	132	777	Cons. Round 3	1	D	6-1	Bradley	Avila Vasquez	San Gorgonio	Elijah	Hernandez	Montebello
+boys	132	778	Cons. Round 3	1	F	5-0	Royal	Campoverde	Diamond Ranch	Jack	Shields	Tahquitz
+boys	132	779	Cons. Round 3	1	M	18-10	Angel	Sanchez	Colton	Adrian	Muro	Rancho Cucamonga
+boys	132	780	Cons. Round 3	1	F	10-2	Gibram	Barrera	Elsinore	Adam	Casas	Monrovia
+boys	132	781	Cons. Round 3	1	T	19-3	Elias	Michel	Santa Fe	Adnan	Alnaddaf	Oxnard
+boys	132	782	Cons. Round 3	1	F	6-0	Yaaziyel	Yasharahla	Chino Hills	Gabriel	Caso	Damien
+boys	126	783	Champ. Round 3	0	F	14-2	Nathaniel	Solorio	Damien	Alvaro	Casillas	Capistrano Valley
+boys	126	784	Champ. Round 3	0	F	3-0	Carlos	Ramirez	El Rancho	Ace	Hermogino	Chaparral
+boys	126	785	Champ. Round 3	0	F	4-6	Saleh	Abdulrazek	Woodbridge	Cain	Albano	Oceanside
+boys	126	786	Champ. Round 3	0	F	5-3	Joshua	Robles	Eagle Rock	Xavier	Partida	Citrus Valley
+boys	126	787	Champ. Round 3	0	T	22-5	Knox	Espinoza	Poly Technic  (Long Beach)	Mason	Figueroa	Carter
+boys	126	788	Champ. Round 3	0	D	4-1	Daniel	Tran	Canyon  (Anheim)	Dallas	Rios	Citrus Valley
+boys	126	789	Champ. Round 3	0	F	3-0	Andrew	Yance	Valencia  (Placentia)	Christopher	Vargas	Rancho Cucamonga
+boys	126	790	Champ. Round 3	0	F	6-1	Raymond	Carbajal	Santa Fe	Eliaz	Melchor	West Valley  (Hemet)
+boys	126	791	Cons. Round 3	1	F	12-0	Jason	Medina	Los Osos	Ryder	Gonzalez	Tahquitz
+boys	126	792	Cons. Round 3	1	F	0-3	Yarek	Flores	Garey	Ashtin	Bindner	Apple Valley
+boys	126	793	Cons. Round 3	1	F	9-1	Damon	Perkins	Calvary Chapel  (Santa Ana)	Roman	Pedroza	Bonita
+boys	126	794	Cons. Round 3	1	F	1-0	Anthony	Reynoso	Upland	Nathan	LaTurco	West Covina
+boys	126	795	Cons. Round 3	1	M	13-3	Lucas	Dimopoulos	Don Antonio Lugo	Gabriel	Rodriguez	Santa Fe
+boys	126	796	Cons. Round 3	1	F	6-9	Liam	Tucker	Elsinore	Silas	Martin	Rancho Cucamonga
+boys	126	797	Cons. Round 3	1	F	3-0	Joseph	Graham	Burroughs	Omar	Ramirez	Norwalk
+boys	126	798	Cons. Round 3	1	D	5-3	Damian	Leon	Millikan	James	Weitzel	Bonita
+boys	120	799	Champ. Round 3	0	F	3-0	Daniel	Cullen	Millikan	Ryan	Johnson	Burroughs
+boys	120	800	Champ. Round 3	0	F	3-0	Elijah	Lopez	Bonita	Daniel	Prieto	Rosemead
+boys	120	801	Champ. Round 3	0	F	9-1	Fabian	Soto	Los Altos Hacienda Heights	Jacob	Lopez	Don Antonio Lugo
+boys	120	802	Champ. Round 3	0	T	20-4	Deco	Puente	Rancho Cucamonga	Christopher	Casarez	Colton
+boys	120	803	Champ. Round 3	0	F	7-0	Adrian	Hernandez	Canyon Springs	Maddyn	Peou	Poly Technic  (Long Beach)
+boys	120	804	Champ. Round 3	0	F	6-0	Elijah	Acuna	Tahquitz	Isaiah	Orozco	Monrovia
+boys	120	805	Champ. Round 3	0	F	7-0	Rickey	Orsborn	Chaparral	Matthew	Cisneros	Santa Fe
+boys	120	806	Champ. Round 3	0	F	3-0	Nicholas	Wood	Oceanside	Marko	Oropeza	Chaffey
+boys	120	807	Cons. Round 3	1	F	3-0	Ethan	Villanueva	Millikan	Jun	Kim	Woodbridge
+boys	120	808	Cons. Round 3	1	D	11-9	Ghandy	Balderrama	Upland	Junior	Calderon Rodriguez	Edgewood
+boys	120	809	Cons. Round 3	1	F	11-14	Astiin	Perez	West Valley  (Hemet)	Liam	Hernandez	Los Altos Hacienda Heights
+boys	120	810	Cons. Round 3	1	F	12-6	Edwin	Tam-Sing	San Marino	Christian	Clemente	Los Osos
+boys	120	811	Cons. Round 3	1	F	6-0	Joshua	Heard	Chaparral	Shwan	Moore	San Marino
+boys	120	812	Cons. Round 3	1	F	3-0	Joshua	Medina	Los Osos	Sebastian	Hidalgo	West Valley  (Hemet)
+boys	120	813	Cons. Round 3	1	T	17-0	Sebastian	Velasquez	Santa Fe	Hector	Lazaro	Eagle Rock
+boys	120	814	Cons. Round 3	1	F	3-1	Jacob	Fernandez	Sierra Vista	Bryan	Bergo	Quartz Hill
+boys	113	815	Champ. Round 3	0	F	3-0	Julian	Bigueur	Chaparral	Wesley	Henry	Quartz Hill
+boys	113	816	Champ. Round 3	0	F	3-0	Rey	Mestaz	Valencia  (Placentia)	Liam	Griego	Eagle Rock
+boys	113	817	Champ. Round 3	0	T	15-0	Jesse	Hernandez	Apple Valley	Jason	Solt	Edgewood
+boys	113	818	Champ. Round 3	0	T	17-0	Martin	Ornelas	Poly Technic  (Long Beach)	Lorenzo	Castillo	Calvary Chapel  (Santa Ana)
+boys	113	819	Champ. Round 3	0	F	7-0	Eleazar	Pineda	Edgewood	Josiah	Smith	El Rancho
+boys	113	820	Champ. Round 3	0	T	18-3	Ernesto	Delgadillo	Chaparral	Alejandro	Fernandez	Colton
+boys	113	821	Champ. Round 3	0	D	8-3	Antonio	Calderon	Santa Fe	Nathaniel	Finley	Burroughs
+boys	113	822	Champ. Round 3	0	FF	0-0	Thomas	King	Los Osos	Joshua	Pascual	Norwalk
+boys	113	823	Cons. Round 3	1	F	5-2	Julian	Bermudez	Heritage  (Romoland)	Liam	Schottler	Millikan
+boys	113	824	Cons. Round 3	1	FF	0-0	Howard	Ma	San Marino	Manuel	Ortiz	Fontana
+boys	113	825	Cons. Round 3	1	F	3-0	Brandon	Sierra	Canyon Springs	Stephen	Ziemer	Damien
+boys	113	826	Cons. Round 3	1	F	11-10	Bryan	Moreno	Chino Hills	Gabriel	Diaz	Indian Springs
+boys	113	827	Cons. Round 3	1	T	17-0	Quinn	Reyes	Elsinore	Lorenzo	Gaeta	Garey
+boys	113	828	Cons. Round 3	1	F	7-4	Jason	Knight	Bonita	Fabian	Pulido	Eastside
+boys	113	829	Cons. Round 3	1	MF	0-0	Matthew	Malagon	Los Osos	Tristan	Mora	Oxnard
+boys	113	830	Cons. Round 3	1	F	9-0	Michael	Juan	Citrus Valley	Evan	Sanchez	Chino Hills
+boys	106	831	Champ. Round 2	0	F	3-0	Shawn	Conant	Sierra Vista	Erick	Hernandez	Indian Springs
+boys	106	832	Champ. Round 2	0	F	7-1	Mattix	Johnson	Los Osos	Benjamin	Martinez	Rancho Cucamonga
+boys	106	833	Champ. Round 2	0	T	22-2	Axel	Beltran	Santa Fe	Jaden	Curameng	Valencia  (Placentia)
+boys	106	834	Champ. Round 2	0	T	17-1	Daniel	Hackler	Quartz Hill	Christian	Carrera	Diamond Ranch
+boys	106	835	Champ. Round 2	0	F	9-3	Anthony	Avelar	Millikan	Jayson	Silvas	Carter
+boys	106	836	Champ. Round 2	0	F	12-1	Jesiah	Castillo	West Covina	George	Amado	Elsinore
+boys	106	837	Champ. Round 2	0	M	18-6	Patrick	Krajeski	Santa Fe	Elijah	Martinez	Canyon Springs
+boys	106	838	Champ. Round 2	0	F	3-0	Matt	Peraza	Tahquitz	Emil	Nguyen	Rosemead
+boys	106	839	Cons. Round 1	1	F	3-0	Kenneth	Castaneda	Eagle Rock	Jacob	Ovalle	Santa Ana Valley
+boys	106	840	Cons. Round 1	1	MF	0-0	Asher	Speer	Apple Valley	Jason	Barrios	Fontana
+boys	106	841	Cons. Round 1	1	F	8-5	Edward	Soto	Garey	Matthew	Meas	Poly Technic  (Long Beach)
+boys	106	842	Cons. Round 1	1	F	3-0	Maxton	Drake	Burroughs	Noah	Pangan	Lakewood
+boys	106	843	Cons. Round 1	1	FF	0-0	Aron	Cabral	Monrovia	Oscar	Garcia	Norwalk
+boys	106	844	Cons. Round 1	1	F	9-0	Madden	Gonzalez	Chaparral	Julian	Briceno	Sierra Vista
+boys	106	845	Cons. Round 1	1	F	8-3	Roldan	Martinez	Rio Mesa	David	Mercado	Montclair
+boys	106	846	Cons. Round 1	1	MF	0-0	Kristoffer	Colins	Heritage  (Romoland)	Daniel	Duarte	West Valley  (Hemet)
+boys	285	847	Cons. Round 4	1	F	0-0	Amir	Thomas	Burroughs	Kalel	Hudson	Indian Springs
+boys	285	848	Cons. Round 4	1	F	3-0	Izaiah	Reyes	Elsinore	Erick	Galdalmez Rojas	San Gorgonio
+boys	285	849	Cons. Round 4	1	MF	0-0	Matthias	Malotumau	Oceanside	Raul	Diaz	Damien
+boys	285	850	Cons. Round 4	1	F	2-0	Carlos	Pinal	Sierra Vista	Aldo	Dimas	Cabrillo/Long Beach
+boys	285	851	Cons. Round 4	1	FF	0-0	Jordan	Jara	Vista	David	Tapu	Rancho Cucamonga
+boys	285	852	Cons. Round 4	1	D	6-3	Isacc	Hurlock	Rancho Cucamonga	Caleb	Oliver	Los Osos
+boys	285	853	Cons. Round 4	1	F	3-0	Chris	Tellez	Indian Springs	Sean	Ponce	Bonita
+boys	285	854	Cons. Round 4	1	F	9-0	Jayden	Chavarin	John Glenn	Derek	Castellanos	Eagle Rock
+boys	215	855	Cons. Round 4	1	D	8-5	Julio	Alvarado	Millikan	Christian	Pham	Valencia  (Placentia)
+boys	215	856	Cons. Round 4	1	F	3-0	Dominick	Arredondo	West Valley  (Hemet)	Damon	Paulson	Tahquitz
+boys	215	857	Cons. Round 4	1	F	10-0	Israel	Perez	Colton	Daniel	Martinez	Elsinore
+boys	215	858	Cons. Round 4	1	D	11-4	Justin	Richardson	Damien	Stevem	Moreno	Quartz Hill
+boys	215	859	Cons. Round 4	1	F	4-0	Ryan	Azpietia	Saddleback	Kristopher	Peralta	Eagle Rock
+boys	215	860	Cons. Round 4	1	F	6-0	Juan	Rodriguez	Chino Hills	Jesse	Herrera	Orange
+boys	215	861	Cons. Round 4	1	F	4-0	Anthony	Carbajal	Rio Mesa	Jaxon	Auzenne	Los Osos
+boys	215	862	Cons. Round 4	1	M	10-2	Hander	Fabian	Orange	Jeremy	Juarez	Bonita
+boys	190	863	Cons. Round 4	1	F	13-7	Alfonso	Figueroa	Montclair	Lucas	Hernandez	Colony
+boys	190	864	Cons. Round 4	1	FF	0-0	Nathan	Peters	West Valley  (Hemet)	Jose	Luna	Norwalk
+boys	190	865	Cons. Round 4	1	F	7-1	Freddy	Larios	Valencia  (Placentia)	Paul	Borjas	Garey
+boys	190	866	Cons. Round 4	1	MF	0-0	Malachi	Truax	Calvary Chapel  (Santa Ana)	Diego	Mescia	Chaparral
+boys	190	867	Cons. Round 4	1	F	3-0	Lucas	Bisping	Canyon  (Anheim)	Rocco	Cruz	Bonita
+boys	190	868	Cons. Round 4	1	F	3-0	Damian	Alvarez	Rio Mesa	Jameson	Kucera	Heritage  (Romoland)
+boys	190	869	Cons. Round 4	1	FF	0-0	Daniel	Sullivan	San Marino	Andrew	Salazar	Quartz Hill
+boys	190	870	Cons. Round 4	1	F	3-0	Tyson	Dabu	Millikan	Max	Durand	Capistrano Valley
+boys	175	871	Cons. Round 4	1	F	3-0	Noah	Amaya	Colton	Brody	Horn	Damien
+boys	175	872	Cons. Round 4	1	D	10-5	Aydenn	Proper	Oceanside	Elijah	Moran	West Covina
+boys	175	873	Cons. Round 4	1	F	3-0	Jocsan	Cruz	Colony	Zander	Laduke	Chaparral
+boys	175	874	Cons. Round 4	1	FF	0-0	Zachary	Bailey	Apple Valley	Damien	Guerrero	Norwalk
+boys	175	875	Cons. Round 4	1	FF	0-0	Andrew	Galan	Colony	Alfred	Contreras	Colony
+boys	175	876	Cons. Round 4	1	F	2-3	Rhian	Frazier	Burroughs	Levi	Smitherman	Tahquitz
+boys	175	877	Cons. Round 4	1	F	3-0	Ben	Cox	Calvary Chapel  (Santa Ana)	Andres	Cordoba	Santa Fe
+boys	175	878	Cons. Round 4	1	F	9-0	Teegan	McHenery	Upland	Samuel	Lopez	Canyon Springs
+boys	165	879	Cons. Round 4	1	MF	0-0	Thiago	Cosio	Oxnard	Max	Moroz	Burroughs
+boys	165	880	Cons. Round 4	1	MF	0-0	Moises	Chavez	Heritage  (Romoland)	Earnest	Davis	Cabrillo/Long Beach
+boys	165	881	Cons. Round 4	1	M	9-0	Gabriel	Manriquez	Elsinore	Jose	Villalon	Orange
+boys	165	883	Cons. Round 4	1	F	3-0	Elias	Huerta	West Covina	Jorge	Trejo	Garey
+boys	165	884	Cons. Round 4	1	F	6-0	Darian	De La Torre	Poly Technic  (Long Beach)	Michael	Darr	Baldwin Park High Shcool
+boys	165	885	Cons. Round 4	1	M	15-4	John	Malilim	Canyon  (Anheim)	Dyson	Bramlet	Woodbridge
+boys	165	886	Cons. Round 4	1	T	15-0	Colton	Seitz	Chaparral	Marcus	Peters	Chaffey
+boys	157	887	Cons. Round 4	1	M	10-1	Anthony	Herrera Dominquez	Carter	Julian	Daloia	Chaffey
+boys	157	888	Cons. Round 4	1	F	8-2	Owen	Sarver	Bonita	Christopher	Green	Los Osos
+boys	157	889	Cons. Round 4	1	F	3-3	Aiden	Duron	Colton	Carlos	R. Medina	Santa Fe
+boys	157	890	Cons. Round 4	1	D	11-6	Matthias	Guzman	Colony	Alex	Sims	Heritage  (Romoland)
+boys	157	891	Cons. Round 4	1	F	2-2	Rion	Barrera	Millikan	Sebastian	Sanchez	Charter Oak
+boys	157	892	Cons. Round 4	1	F	4-3	Matthew	Deller	Canyon  (Anheim)	Naivan	Jackson	San Gorgonio
+boys	157	893	Cons. Round 4	1	D	9-7	Tristan	Hays	Burroughs	Isaiah	Alarcon	Citrus Valley
+boys	157	894	Cons. Round 4	1	MF	0-0	Manuel	Alvarado	Montebello	Noah	Legesse	Chaparral
+boys	150	895	Cons. Round 4	1	T	18-0	Oscar	Gonzalez	West Covina	Brenden	Blane	Quartz Hill
+boys	150	896	Cons. Round 4	1	FF	0-0	Frank	Aragon	Damien	Adrian	Jimenez	Fontana
+boys	150	897	Cons. Round 4	1	FF	0-0	Arlo	Vasquez	Santa Fe	Daniel	Usenko	West Valley  (Hemet)
+boys	150	898	Cons. Round 4	1	F	10-0	Jackson	Bouche	Upland	Matthew	Latham	Upland
+boys	150	899	Cons. Round 4	1	F	4-0	Joseph	Alongi	Valencia  (Placentia)	Marco	Albino	Baldwin Park High Shcool
+boys	150	900	Cons. Round 4	1	D	13-8	Leonardo	Lopez	Indian Springs	Paxton	Monreal	Chaffey
+boys	150	901	Cons. Round 4	1	F	13-2	Evann	Ruiz	Chaparral	Eligh	Montoya	Charter Oak
+boys	150	902	Cons. Round 4	1	F	5-3	Dylan	Tluczek	Damien	Dylam	Zavala	Garey
+boys	144	903	Cons. Round 4	1	T	17-1	Levi	Katz	Capistrano Valley	Caleb	Estrada	Garey
+boys	144	904	Cons. Round 4	1	F	6-3	Henry	Tom	Millikan	Prince	Pate	Canyon Springs
+boys	144	905	Cons. Round 4	1	FF	0-0	Troy	Buckland	Chaparral	Erick	Valenzuela	Tahquitz
+boys	144	906	Cons. Round 4	1	FF	0-0	Noah	De La Cueva	Calvary Chapel  (Santa Ana)	Alexis	Salgado	Santa Ana Valley
+boys	144	907	Cons. Round 4	1	F	2-0	Anthony	Gutierrez	Heritage  (Romoland)	Johnny	Bugarin	Colony
+boys	144	908	Cons. Round 4	1	F	3-0	Jacob	Luviano	West Covina	Jacob	Ross	Burroughs
+boys	144	909	Cons. Round 4	1	F	3-0	Xuan	Zhou	Rancho Cucamonga	Abraham	Gomez	Cabrillo/Long Beach
+boys	144	910	Cons. Round 4	1	F	6-1	Ryan	Cardenas	Bonita	Jaden	Butler	Chino Hills
+boys	138	911	Cons. Round 4	1	M	18-9	Ace	Martinez	Upland	Gabriel	LeNorgant	Quartz Hill
+boys	138	912	Cons. Round 4	1	F	3-9	Magnum	Bird	Oceanside	Athan	Garcia	Lakewood
+boys	138	913	Cons. Round 4	1	F	6-7	Nery	Lopez	Burroughs	Jad	Sufian	Woodbridge
+boys	138	914	Cons. Round 4	1	D	10-9	Edmond	Akopyan	Village Christian	Emmanuel	Torres	Santa Ana Valley
+boys	138	915	Cons. Round 4	1	D	3-2	Jason	Ho	Colony	Braden	Mendez-Grondin	Chaparral
+boys	138	916	Cons. Round 4	1	F	9-9	Andrew	Gomez	Indian Springs	Maximiliano	Diaz	Saddleback
+boys	138	917	Cons. Round 4	1	F	8-1	Kevin	Chavez	Valencia  (Placentia)	Mark	Baltazar	Santa Fe
+boys	138	918	Cons. Round 4	1	M	20-6	Josmar	Morales	Rio Mesa	Ace	Navarro	Vista
+boys	132	919	Cons. Round 4	1	D	13-9	Alejandro	Garcia Rodriguez	Oceanside	Kai	Backstrom	Millikan
+boys	132	920	Cons. Round 4	1	F	0-3	Cesar	Aburto Iii	Don Antonio Lugo	Bruce	Gonzalez	Mark Keppel
+boys	132	922	Cons. Round 4	1	F	3-0	Matthew	Juan	Citrus Valley	Royal	Campoverde	Diamond Ranch
+boys	132	923	Cons. Round 4	1	MF	0-0	Cristopher	Herrera	Carter	Angel	Sanchez	Colton
+boys	132	924	Cons. Round 4	1	MF	0-0	Mason	Aguilar	Saddleback	Gibram	Barrera	Elsinore
+boys	132	925	Cons. Round 4	1	F	7-6	Cole	Ard	Vista	Elias	Michel	Santa Fe
+boys	132	926	Cons. Round 4	1	T	19-2	Jude	Brewer	Woodbridge	Yaaziyel	Yasharahla	Chino Hills
+boys	126	927	Cons. Round 4	1	F	4-3	Cain	Albano	Oceanside	Jason	Medina	Los Osos
+boys	126	928	Cons. Round 4	1	M	11-0	Xavier	Partida	Citrus Valley	Yarek	Flores	Garey
+boys	126	929	Cons. Round 4	1	M	15-5	Damon	Perkins	Calvary Chapel  (Santa Ana)	Alvaro	Casillas	Capistrano Valley
+boys	126	930	Cons. Round 4	1	F	7-0	Ace	Hermogino	Chaparral	Anthony	Reynoso	Upland
+boys	126	931	Cons. Round 4	1	F	1-9	Lucas	Dimopoulos	Don Antonio Lugo	Christopher	Vargas	Rancho Cucamonga
+boys	126	932	Cons. Round 4	1	F	2-3	Liam	Tucker	Elsinore	Eliaz	Melchor	West Valley  (Hemet)
+boys	126	933	Cons. Round 4	1	M	18-6	Joseph	Graham	Burroughs	Mason	Figueroa	Carter
+boys	126	934	Cons. Round 4	1	F	10-0	Dallas	Rios	Citrus Valley	Damian	Leon	Millikan
+boys	120	935	Cons. Round 4	1	D	4-1	Jacob	Lopez	Don Antonio Lugo	Ethan	Villanueva	Millikan
+boys	120	936	Cons. Round 4	1	F	0-3	Christopher	Casarez	Colton	Ghandy	Balderrama	Upland
+boys	120	937	Cons. Round 4	1	FF	0-0	Ryan	Johnson	Burroughs	Astiin	Perez	West Valley  (Hemet)
+boys	120	938	Cons. Round 4	1	F	9-0	Daniel	Prieto	Rosemead	Edwin	Tam-Sing	San Marino
+boys	120	939	Cons. Round 4	1	T	19-4	Matthew	Cisneros	Santa Fe	Joshua	Heard	Chaparral
+boys	120	940	Cons. Round 4	1	M	10-2	Joshua	Medina	Los Osos	Marko	Oropeza	Chaffey
+boys	120	941	Cons. Round 4	1	F	6-2	Maddyn	Peou	Poly Technic  (Long Beach)	Sebastian	Velasquez	Santa Fe
+boys	120	942	Cons. Round 4	1	FF	0-0	Jacob	Fernandez	Sierra Vista	Isaiah	Orozco	Monrovia
+boys	113	943	Cons. Round 4	1	T	18-2	Jason	Solt	Edgewood	Julian	Bermudez	Heritage  (Romoland)
+boys	113	944	Cons. Round 4	1	T	20-2	Lorenzo	Castillo	Calvary Chapel  (Santa Ana)	Howard	Ma	San Marino
+boys	113	945	Cons. Round 4	1	D	7-0	Wesley	Henry	Quartz Hill	Brandon	Sierra	Canyon Springs
+boys	113	946	Cons. Round 4	1	D	6-3	Bryan	Moreno	Chino Hills	Liam	Griego	Eagle Rock
+boys	113	947	Cons. Round 4	1	M	13-4	Nathaniel	Finley	Burroughs	Quinn	Reyes	Elsinore
+boys	113	948	Cons. Round 4	1	FF	0-0	Jason	Knight	Bonita	Joshua	Pascual	Norwalk
+boys	113	949	Cons. Round 4	1	F	3-0	Matthew	Malagon	Los Osos	Josiah	Smith	El Rancho
+boys	113	950	Cons. Round 4	1	T	18-3	Michael	Juan	Citrus Valley	Alejandro	Fernandez	Colton
+boys	106	951	Cons. Round 2	1	FF	0-0	Kenneth	Castaneda	Eagle Rock	Emil	Nguyen	Rosemead
+boys	106	952	Cons. Round 2	1	MF	0-0	Asher	Speer	Apple Valley	Elijah	Martinez	Canyon Springs
+boys	106	953	Cons. Round 2	1	F	3-0	George	Amado	Elsinore	Edward	Soto	Garey
+boys	106	954	Cons. Round 2	1	F	10-6	Jayson	Silvas	Carter	Maxton	Drake	Burroughs
+boys	106	955	Cons. Round 2	1	M	14-5	Aron	Cabral	Monrovia	Christian	Carrera	Diamond Ranch
+boys	106	956	Cons. Round 2	1	M	12-1	Madden	Gonzalez	Chaparral	Jaden	Curameng	Valencia  (Placentia)
+boys	106	957	Cons. Round 2	1	D	10-3	Benjamin	Martinez	Rancho Cucamonga	Roldan	Martinez	Rio Mesa
+boys	106	958	Cons. Round 2	1	FF	0-0	Kristoffer	Colins	Heritage  (Romoland)	Erick	Hernandez	Indian Springs
+boys	285	959	Quarterfinal	0	F	3-0	George	Llamas	Montclair	Daniel	Park	Quartz Hill
+boys	285	960	Quarterfinal	0	D	2-0	Ernest	Jones	Chaparral	Alexandro	Rodriguez	Heritage  (Romoland)
+boys	285	961	Quarterfinal	0	F	2-2	Aidan	Abundis	Upland	Ayden	Reuter	Citrus Valley
+boys	285	962	Quarterfinal	0	F	6-1	Aaron	Gonzalez	Canyon Springs	Mark	Batrez	Don Antonio Lugo
+boys	285	963	Cons. Round 5	1	F	2-3	Izaiah	Reyes	Elsinore	Amir	Thomas	Burroughs
+boys	285	964	Cons. Round 5	1	F	3-0	Carlos	Pinal	Sierra Vista	Matthias	Malotumau	Oceanside
+boys	285	965	Cons. Round 5	1	F	5-0	Jordan	Jara	Vista	Isacc	Hurlock	Rancho Cucamonga
+boys	285	966	Cons. Round 5	1	F	6-0	Jayden	Chavarin	John Glenn	Chris	Tellez	Indian Springs
+boys	215	967	Quarterfinal	0	MF	12-1	Daniel	Caso	Damien	Maddox	Henderson El Haf	Canyon  (Anheim)
+boys	215	968	Quarterfinal	0	F	3-1	Eli	Eggleston	Burroughs	Brandon	Fajardo	Monrovia
+boys	215	969	Quarterfinal	0	T	15-0	Liam	Taylor	Chaparral	Samyar	Mohseni	Woodbridge
+boys	215	970	Quarterfinal	0	D	4-0	Daniel	Escobedo	Millikan	Emilio	Tzec	Upland
+boys	215	971	Cons. Round 5	1	F	3-0	Dominick	Arredondo	West Valley  (Hemet)	Julio	Alvarado	Millikan
+boys	215	972	Cons. Round 5	1	F	3-0	Justin	Richardson	Damien	Israel	Perez	Colton
+boys	215	973	Cons. Round 5	1	F	2-8	Juan	Rodriguez	Chino Hills	Ryan	Azpietia	Saddleback
+boys	215	974	Cons. Round 5	1	D	6-3	Hander	Fabian	Orange	Anthony	Carbajal	Rio Mesa
+boys	190	975	Quarterfinal	0	M	14-4	Michael	Martinez	Carter	Aden	Robin Evans	Upland
+boys	190	976	Quarterfinal	0	T	16-1	Nolan	Steinkellner	Chaparral	Dylan	Doniz	Apple Valley
+boys	190	977	Quarterfinal	0	M	12-4	Jullen	Garcia-Apodaca	Los Osos	Kevin	Zhao	Valencia  (Placentia)
+boys	190	978	Quarterfinal	0	T	15-0	Gideon	Vargas	Canyon Springs	Harrison	Santos	Bonita
+boys	190	979	Cons. Round 5	1	F	6-1	Nathan	Peters	West Valley  (Hemet)	Alfonso	Figueroa	Montclair
+boys	190	980	Cons. Round 5	1	F	3-0	Freddy	Larios	Valencia  (Placentia)	Malachi	Truax	Calvary Chapel  (Santa Ana)
+boys	190	981	Cons. Round 5	1	M	10-1	Lucas	Bisping	Canyon  (Anheim)	Damian	Alvarez	Rio Mesa
+boys	190	982	Cons. Round 5	1	F	2-3	Tyson	Dabu	Millikan	Daniel	Sullivan	San Marino
+boys	175	983	Quarterfinal	0	T	26-6	Chris	Anguiano	Millikan	Enrique	Hernandez	Elsinore
+boys	175	984	Quarterfinal	0	T	17-0	Ishaan	Sekhon	Woodbridge	Oscar	Linwang	Valencia  (Placentia)
+boys	175	985	Quarterfinal	0	D	9-4	Ehren	Thompson	Chaparral	Noah	Vera	San Marino
+boys	175	986	Quarterfinal	0	F	11-0	Peter	Brown	Canyon Springs	Matthew	Meza	Bonita
+boys	175	987	Cons. Round 5	1	F	14-3	Noah	Amaya	Colton	Aydenn	Proper	Oceanside
+boys	175	988	Cons. Round 5	1	F	3-0	Zachary	Bailey	Apple Valley	Jocsan	Cruz	Colony
+boys	175	989	Cons. Round 5	1	T	15-0	Andrew	Galan	Colony	Rhian	Frazier	Burroughs
+boys	175	990	Cons. Round 5	1	F	5-3	Teegan	McHenery	Upland	Ben	Cox	Calvary Chapel  (Santa Ana)
+boys	165	991	Quarterfinal	0	F	15-3	Thomas	Jimenez	Bonita	Joseph	Oblea	Santa Fe
+boys	165	992	Quarterfinal	0	M	16-8	Aiden	Zuniga	Tahquitz	Adrienn	Coyners	Rio Mesa
+boys	165	993	Quarterfinal	0	F	9-0	Dylan	Simon	Village Christian	Emiliano	Contreras	Sierra Vista
+boys	165	994	Quarterfinal	0	T	19-4	Julian	Villalobos	Damien	Ryu	Juarez	Montebello
+boys	165	995	Cons. Round 5	1	D	11-8	Thiago	Cosio	Oxnard	Moises	Chavez	Heritage  (Romoland)
+boys	165	996	Cons. Round 5	1	FF	0-0	Gabriel	Manriquez	Elsinore	Forfeit		
+boys	165	997	Cons. Round 5	1	F	13-6	Darian	De La Torre	Poly Technic  (Long Beach)	Elias	Huerta	West Covina
+boys	165	998	Cons. Round 5	1	F	3-0	John	Malilim	Canyon  (Anheim)	Colton	Seitz	Chaparral
+boys	157	999	Quarterfinal	0	F	0-0	Nathaniel	Vera	Citrus Valley	Jack	Burmahln	Valencia  (Placentia)
+boys	157	1000	Quarterfinal	0	F	15-7	Salikh	Sagiev	Woodbridge	Felix	Gutierrez	Heritage  (Romoland)
+boys	157	1001	Quarterfinal	0	D	1-0	Isaac	Finder	Quartz Hill	Adam	Hebbert	Rancho Cucamonga
+boys	157	1002	Quarterfinal	0	FF	0-0	Logan	Mojica	Rosemead	Ronin	Peguero	Norwalk
+boys	157	1003	Cons. Round 5	1	F	7-3	Owen	Sarver	Bonita	Anthony	Herrera Dominquez	Carter
+boys	157	1004	Cons. Round 5	1	F	9-4	Matthias	Guzman	Colony	Aiden	Duron	Colton
+boys	157	1005	Cons. Round 5	1	F	14-5	Matthew	Deller	Canyon  (Anheim)	Rion	Barrera	Millikan
+boys	157	1006	Cons. Round 5	1	F	11-1	Tristan	Hays	Burroughs	Manuel	Alvarado	Montebello
+boys	150	1007	Quarterfinal	0	M	10-0	Jacob	Fernandez	Bonita	Korben	Jackson-Smalley	Elsinore
+boys	150	1008	Quarterfinal	0	F	3-0	Corbin	Abrego	Citrus Valley	Jimmy	Rojas	Colony
+boys	150	1009	Quarterfinal	0	F	12-6	Elijah	Cherry	Valencia  (Placentia)	Jaicob	Trimble	Chaparral
+boys	150	1010	Quarterfinal	0	D	8-1	Edward	Gutierrez	Heritage  (Romoland)	Charles	Ross	Poly Technic  (Long Beach)
+boys	150	1011	Cons. Round 5	1	T	17-1	Oscar	Gonzalez	West Covina	Frank	Aragon	Damien
+boys	150	1012	Cons. Round 5	1	F	3-0	Jackson	Bouche	Upland	Arlo	Vasquez	Santa Fe
+boys	150	1013	Cons. Round 5	1	F	10-1	Leonardo	Lopez	Indian Springs	Joseph	Alongi	Valencia  (Placentia)
+boys	150	1014	Cons. Round 5	1	M	15-5	Evann	Ruiz	Chaparral	Dylan	Tluczek	Damien
+boys	144	1015	Quarterfinal	0	D	4-0	Milad	Sharif	Millikan	Jason	Martinez	Valencia  (Placentia)
+boys	144	1016	Quarterfinal	0	F	3-0	Alan	Mendieta	Los Osos	Kyle	Christopher	Heritage  (Romoland)
+boys	144	1017	Quarterfinal	0	M	16-3	Elijah	Tippens	Citrus Valley	Lucas	Mojica	Rosemead
+boys	144	1018	Quarterfinal	0	F	3-3	Keawe	Porter	Eagle Rock	Rabiullah	Mujadidi	Woodbridge
+boys	144	1019	Cons. Round 5	1	F	9-10	Levi	Katz	Capistrano Valley	Henry	Tom	Millikan
+boys	144	1020	Cons. Round 5	1	F	11-1	Noah	De La Cueva	Calvary Chapel  (Santa Ana)	Troy	Buckland	Chaparral
+boys	144	1021	Cons. Round 5	1	M	17-8	Anthony	Gutierrez	Heritage  (Romoland)	Jacob	Luviano	West Covina
+boys	144	1022	Cons. Round 5	1	F	5-10	Ryan	Cardenas	Bonita	Xuan	Zhou	Rancho Cucamonga
+boys	138	1023	Quarterfinal	0	T	17-2	Jimmy	Alvarez Jr	Millikan	Mason	Peralta	Poly Technic  (Long Beach)
+boys	138	1024	Quarterfinal	0	D	14-7	Owen	Abenes	Los Osos	William	Travi	Montebello
+boys	138	1025	Quarterfinal	0	F	9-0	Michael	Castilla-Coanda	Elsinore	Alejandro	Nava	Canyon Springs
+boys	138	1026	Quarterfinal	0	F	14-5	Tyler	Franco	Bonita	Ryan	Chong	Capistrano Valley
+boys	138	1027	Cons. Round 5	1	T	16-0	Ace	Martinez	Upland	Magnum	Bird	Oceanside
+boys	138	1028	Cons. Round 5	1	T	15-0	Edmond	Akopyan	Village Christian	Nery	Lopez	Burroughs
+boys	138	1029	Cons. Round 5	1	F	5-4	Jason	Ho	Colony	Andrew	Gomez	Indian Springs
+boys	138	1030	Cons. Round 5	1	T	25-10	Kevin	Chavez	Valencia  (Placentia)	Josmar	Morales	Rio Mesa
+boys	132	1031	Quarterfinal	0	D	9-7	Jaiden	Au	Canyon  (Anheim)	Jesus	Melendrez	Los Osos
+boys	132	1032	Quarterfinal	0	D	9-5	Noah	Vazquez	Bonita	Andrew	Amio	Valencia  (Placentia)
+boys	132	1033	Quarterfinal	0	F	9-0	Sam	Aid	Capistrano Valley	Max	Besneatte	Chaparral
+boys	132	1034	Quarterfinal	0	D	4-3	Nicholas	Garrett	Apple Valley	John	Azyx Artienda	Chino Hills
+boys	132	1035	Cons. Round 5	1	F	9-2	Alejandro	Garcia Rodriguez	Oceanside	Cesar	Aburto Iii	Don Antonio Lugo
+boys	132	1036	Cons. Round 5	1	FF	0-0	Matthew	Juan	Citrus Valley	Forfeit		
+boys	132	1037	Cons. Round 5	1	T	16-0	Cristopher	Herrera	Carter	Mason	Aguilar	Saddleback
+boys	132	1038	Cons. Round 5	1	F	0-0	Cole	Ard	Vista	Jude	Brewer	Woodbridge
+boys	126	1039	Quarterfinal	0	T	17-1	Nathaniel	Solorio	Damien	Carlos	Ramirez	El Rancho
+boys	126	1040	Quarterfinal	0	F	2-7	Joshua	Robles	Eagle Rock	Saleh	Abdulrazek	Woodbridge
+boys	126	1041	Quarterfinal	0	D	7-4	Knox	Espinoza	Poly Technic  (Long Beach)	Daniel	Tran	Canyon  (Anheim)
+boys	126	1042	Quarterfinal	0	T	16-1	Raymond	Carbajal	Santa Fe	Andrew	Yance	Valencia  (Placentia)
+boys	126	1043	Cons. Round 5	1	F	13-0	Xavier	Partida	Citrus Valley	Cain	Albano	Oceanside
+boys	126	1044	Cons. Round 5	1	F	11-7	Ace	Hermogino	Chaparral	Damon	Perkins	Calvary Chapel  (Santa Ana)
+boys	126	1045	Cons. Round 5	1	M	14-6	Liam	Tucker	Elsinore	Lucas	Dimopoulos	Don Antonio Lugo
+boys	126	1046	Cons. Round 5	1	FF	0-0	Dallas	Rios	Citrus Valley	Joseph	Graham	Burroughs
+boys	120	1047	Quarterfinal	0	F	5-0	Daniel	Cullen	Millikan	Elijah	Lopez	Bonita
+boys	120	1048	Quarterfinal	0	D	11-5	Fabian	Soto	Los Altos Hacienda Heights	Deco	Puente	Rancho Cucamonga
+boys	120	1049	Quarterfinal	0	M	18-7	Adrian	Hernandez	Canyon Springs	Elijah	Acuna	Tahquitz
+boys	120	1050	Quarterfinal	0	F	3-9	Nicholas	Wood	Oceanside	Rickey	Orsborn	Chaparral
+boys	120	1051	Cons. Round 5	1	F	9-1	Jacob	Lopez	Don Antonio Lugo	Christopher	Casarez	Colton
+boys	120	1052	Cons. Round 5	1	F	3-6	Daniel	Prieto	Rosemead	Ryan	Johnson	Burroughs
+boys	120	1053	Cons. Round 5	1	T	17-2	Matthew	Cisneros	Santa Fe	Joshua	Medina	Los Osos
+boys	120	1054	Cons. Round 5	1	F	11-4	Maddyn	Peou	Poly Technic  (Long Beach)	Jacob	Fernandez	Sierra Vista
+boys	113	1055	Quarterfinal	0	F	6-1	Julian	Bigueur	Chaparral	Rey	Mestaz	Valencia  (Placentia)
+boys	113	1056	Quarterfinal	0	F	8-2	Jesse	Hernandez	Apple Valley	Martin	Ornelas	Poly Technic  (Long Beach)
+boys	113	1057	Quarterfinal	0	M	11-3	Eleazar	Pineda	Edgewood	Ernesto	Delgadillo	Chaparral
+boys	113	1058	Quarterfinal	0	F	11-4	Antonio	Calderon	Santa Fe	Thomas	King	Los Osos
+boys	113	1059	Cons. Round 5	1	T	17-1	Lorenzo	Castillo	Calvary Chapel  (Santa Ana)	Jason	Solt	Edgewood
+boys	113	1060	Cons. Round 5	1	M	10-1	Wesley	Henry	Quartz Hill	Bryan	Moreno	Chino Hills
+boys	113	1061	Cons. Round 5	1	F	10-4	Nathaniel	Finley	Burroughs	Jason	Knight	Bonita
+boys	113	1062	Cons. Round 5	1	M	15-5	Michael	Juan	Citrus Valley	Matthew	Malagon	Los Osos
+boys	106	1063	Quarterfinal	0	F	3-0	Shawn	Conant	Sierra Vista	Mattix	Johnson	Los Osos
+boys	106	1064	Quarterfinal	0	D	7-6	Axel	Beltran	Santa Fe	Daniel	Hackler	Quartz Hill
+boys	106	1065	Quarterfinal	0	D	10-3	Jesiah	Castillo	West Covina	Anthony	Avelar	Millikan
+boys	106	1066	Quarterfinal	0	F	3-0	Matt	Peraza	Tahquitz	Patrick	Krajeski	Santa Fe
+boys	106	1067	Cons. Round 3	1	D	17-12	Asher	Speer	Apple Valley	Kenneth	Castaneda	Eagle Rock
+boys	106	1068	Cons. Round 3	1	F	11-10	Jayson	Silvas	Carter	George	Amado	Elsinore
+boys	106	1069	Cons. Round 3	1	F	9-5	Madden	Gonzalez	Chaparral	Aron	Cabral	Monrovia
+boys	106	1070	Cons. Round 3	1	D	3-0	Kristoffer	Colins	Heritage  (Romoland)	Benjamin	Martinez	Rancho Cucamonga
+boys	285	1071	Cons. Round 6	1	D	8-4	Izaiah	Reyes	Elsinore	Ayden	Reuter	Citrus Valley
+boys	285	1072	Cons. Round 6	1	F	0-0	Carlos	Pinal	Sierra Vista	Mark	Batrez	Don Antonio Lugo
+boys	285	1073	Cons. Round 6	1	F	3-0	Daniel	Park	Quartz Hill	Jordan	Jara	Vista
+boys	285	1074	Cons. Round 6	1	D	1-0	Jayden	Chavarin	John Glenn	Alexandro	Rodriguez	Heritage  (Romoland)
+boys	215	1075	Cons. Round 6	1	D	6-3	Samyar	Mohseni	Woodbridge	Dominick	Arredondo	West Valley  (Hemet)
+boys	215	1076	Cons. Round 6	1	M	11-2	Emilio	Tzec	Upland	Justin	Richardson	Damien
+boys	215	1077	Cons. Round 6	1	MF	0-0	Juan	Rodriguez	Chino Hills	Maddox	Henderson El Haf	Canyon  (Anheim)
+boys	215	1078	Cons. Round 6	1	M	13-2	Brandon	Fajardo	Monrovia	Hander	Fabian	Orange
+boys	190	1079	Cons. Round 6	1	M	11-2	Nathan	Peters	West Valley  (Hemet)	Kevin	Zhao	Valencia  (Placentia)
+boys	190	1080	Cons. Round 6	1	D	13-7	Freddy	Larios	Valencia  (Placentia)	Harrison	Santos	Bonita
+boys	190	1081	Cons. Round 6	1	D	11-5	Lucas	Bisping	Canyon  (Anheim)	Aden	Robin Evans	Upland
+boys	190	1082	Cons. Round 6	1	D	12-8	Dylan	Doniz	Apple Valley	Tyson	Dabu	Millikan
+boys	175	1083	Cons. Round 6	1	F	13-2	Noah	Vera	San Marino	Noah	Amaya	Colton
+boys	175	1084	Cons. Round 6	1	D	10-7	Zachary	Bailey	Apple Valley	Matthew	Meza	Bonita
+boys	175	1085	Cons. Round 6	1	F	6-10	Andrew	Galan	Colony	Enrique	Hernandez	Elsinore
+boys	175	1086	Cons. Round 6	1	F	10-0	Oscar	Linwang	Valencia  (Placentia)	Teegan	McHenery	Upland
+boys	165	1087	Cons. Round 6	1	F	2-3	Emiliano	Contreras	Sierra Vista	Thiago	Cosio	Oxnard
+boys	165	1088	Cons. Round 6	1	D	6-3	Ryu	Juarez	Montebello	Gabriel	Manriquez	Elsinore
+boys	165	1089	Cons. Round 6	1	D	15-10	Darian	De La Torre	Poly Technic  (Long Beach)	Joseph	Oblea	Santa Fe
+boys	165	1090	Cons. Round 6	1	D	5-2	John	Malilim	Canyon  (Anheim)	Adrienn	Coyners	Rio Mesa
+boys	157	1091	Cons. Round 6	1	D	8-7	Adam	Hebbert	Rancho Cucamonga	Owen	Sarver	Bonita
+boys	157	1092	Cons. Round 6	1	FF	0-0	Matthias	Guzman	Colony	Ronin	Peguero	Norwalk
+boys	157	1093	Cons. Round 6	1	F	11-2	Jack	Burmahln	Valencia  (Placentia)	Matthew	Deller	Canyon  (Anheim)
+boys	157	1094	Cons. Round 6	1	F	3-0	Felix	Gutierrez	Heritage  (Romoland)	Tristan	Hays	Burroughs
+boys	150	1095	Cons. Round 6	1	MF	7-10	Jaicob	Trimble	Chaparral	Oscar	Gonzalez	West Covina
+boys	150	1096	Cons. Round 6	1	D	13-12	Charles	Ross	Poly Technic  (Long Beach)	Jackson	Bouche	Upland
+boys	150	1097	Cons. Round 6	1	M	18-6	Korben	Jackson-Smalley	Elsinore	Leonardo	Lopez	Indian Springs
+boys	150	1098	Cons. Round 6	1	F	3-0	Evann	Ruiz	Chaparral	Jimmy	Rojas	Colony
+boys	144	1099	Cons. Round 6	1	D	8-5	Levi	Katz	Capistrano Valley	Lucas	Mojica	Rosemead
+boys	144	1100	Cons. Round 6	1	T	21-5	Noah	De La Cueva	Calvary Chapel  (Santa Ana)	Rabiullah	Mujadidi	Woodbridge
+boys	144	1101	Cons. Round 6	1	M	11-0	Jason	Martinez	Valencia  (Placentia)	Anthony	Gutierrez	Heritage  (Romoland)
+boys	144	1102	Cons. Round 6	1	F	8-5	Ryan	Cardenas	Bonita	Kyle	Christopher	Heritage  (Romoland)
+boys	138	1103	Cons. Round 6	1	F	8-0	Alejandro	Nava	Canyon Springs	Ace	Martinez	Upland
+boys	138	1104	Cons. Round 6	1	F	16-4	Ryan	Chong	Capistrano Valley	Edmond	Akopyan	Village Christian
+boys	138	1105	Cons. Round 6	1	M	13-1	Mason	Peralta	Poly Technic  (Long Beach)	Jason	Ho	Colony
+boys	138	1106	Cons. Round 6	1	D	14-13	William	Travi	Montebello	Kevin	Chavez	Valencia  (Placentia)
+boys	132	1107	Cons. Round 6	1	F	7-0	Max	Besneatte	Chaparral	Alejandro	Garcia Rodriguez	Oceanside
+boys	132	1108	Cons. Round 6	1	F	3-0	John	Azyx Artienda	Chino Hills	Matthew	Juan	Citrus Valley
+boys	132	1109	Cons. Round 6	1	T	17-1	Jesus	Melendrez	Los Osos	Cristopher	Herrera	Carter
+boys	132	1110	Cons. Round 6	1	D	11-5	Cole	Ard	Vista	Andrew	Amio	Valencia  (Placentia)
+boys	126	1111	Cons. Round 6	1	D	8-3	Daniel	Tran	Canyon  (Anheim)	Xavier	Partida	Citrus Valley
+boys	126	1112	Cons. Round 6	1	F	6-0	Andrew	Yance	Valencia  (Placentia)	Ace	Hermogino	Chaparral
+boys	126	1113	Cons. Round 6	1	D	12-8	Carlos	Ramirez	El Rancho	Liam	Tucker	Elsinore
+boys	126	1114	Cons. Round 6	1	F	16-4	Dallas	Rios	Citrus Valley	Saleh	Abdulrazek	Woodbridge
+boys	120	1115	Cons. Round 6	1	F	15-1	Elijah	Acuna	Tahquitz	Jacob	Lopez	Don Antonio Lugo
+boys	120	1116	Cons. Round 6	1	F	14-0	Rickey	Orsborn	Chaparral	Daniel	Prieto	Rosemead
+boys	120	1117	Cons. Round 6	1	D	10-5	Elijah	Lopez	Bonita	Matthew	Cisneros	Santa Fe
+boys	120	1118	Cons. Round 6	1	F	10-4	Deco	Puente	Rancho Cucamonga	Maddyn	Peou	Poly Technic  (Long Beach)
+boys	113	1119	Cons. Round 6	1	T	15-0	Lorenzo	Castillo	Calvary Chapel  (Santa Ana)	Ernesto	Delgadillo	Chaparral
+boys	113	1120	Cons. Round 6	1	T	17-1	Wesley	Henry	Quartz Hill	Thomas	King	Los Osos
+boys	113	1121	Cons. Round 6	1	D	7-3	Rey	Mestaz	Valencia  (Placentia)	Nathaniel	Finley	Burroughs
+boys	113	1122	Cons. Round 6	1	F	11-6	Martin	Ornelas	Poly Technic  (Long Beach)	Michael	Juan	Citrus Valley
+boys	106	1123	Cons. Round 4	1	F	14-3	Daniel	Hackler	Quartz Hill	Asher	Speer	Apple Valley
+boys	106	1124	Cons. Round 4	1	F	10-1	Jayson	Silvas	Carter	Mattix	Johnson	Los Osos
+boys	106	1125	Cons. Round 4	1	T	22-5	Patrick	Krajeski	Santa Fe	Madden	Gonzalez	Chaparral
+boys	106	1126	Cons. Round 4	1	F	3-0	Anthony	Avelar	Millikan	Kristoffer	Colins	Heritage  (Romoland)
+boys	285	1127	Semifinal	0	F	2-0	Ernest	Jones	Chaparral	George	Llamas	Montclair
+boys	285	1128	Semifinal	0	M	10-1	Aaron	Gonzalez	Canyon Springs	Aidan	Abundis	Upland
+boys	285	1129	Cons. Round 7	1	F	2-0	Izaiah	Reyes	Elsinore	Carlos	Pinal	Sierra Vista
+boys	285	1130	Cons. Round 7	1	F	13-0	Jayden	Chavarin	John Glenn	Daniel	Park	Quartz Hill
+boys	215	1131	Semifinal	0	F	11-2	Daniel	Caso	Damien	Eli	Eggleston	Burroughs
+boys	215	1132	Semifinal	0	F	6-5	Daniel	Escobedo	Millikan	Liam	Taylor	Chaparral
+boys	215	1133	Cons. Round 7	1	F	17-1	Emilio	Tzec	Upland	Samyar	Mohseni	Woodbridge
+boys	215	1134	Cons. Round 7	1	F	9-0	Brandon	Fajardo	Monrovia	Juan	Rodriguez	Chino Hills
+boys	190	1135	Semifinal	0	D	5-1	Michael	Martinez	Carter	Nolan	Steinkellner	Chaparral
+boys	190	1136	Semifinal	0	INJ	0-0	Jullen	Garcia-Apodaca	Los Osos	Gideon	Vargas	Canyon Springs
+boys	190	1137	Cons. Round 7	1	D	8-2	Nathan	Peters	West Valley  (Hemet)	Freddy	Larios	Valencia  (Placentia)
+boys	190	1138	Cons. Round 7	1	D	5-4	Lucas	Bisping	Canyon  (Anheim)	Dylan	Doniz	Apple Valley
+boys	175	1139	Semifinal	0	M	14-2	Chris	Anguiano	Millikan	Ishaan	Sekhon	Woodbridge
+boys	175	1140	Semifinal	0	F	13-0	Peter	Brown	Canyon Springs	Ehren	Thompson	Chaparral
+boys	175	1141	Cons. Round 7	1	T	16-0	Noah	Vera	San Marino	Zachary	Bailey	Apple Valley
+boys	175	1142	Cons. Round 7	1	F	7-0	Oscar	Linwang	Valencia  (Placentia)	Andrew	Galan	Colony
+boys	165	1143	Semifinal	0	F	11-1	Thomas	Jimenez	Bonita	Aiden	Zuniga	Tahquitz
+boys	165	1144	Semifinal	0	M	14-6	Julian	Villalobos	Damien	Dylan	Simon	Village Christian
+boys	165	1145	Cons. Round 7	1	D	21-19	Ryu	Juarez	Montebello	Emiliano	Contreras	Sierra Vista
+boys	165	1146	Cons. Round 7	1	F	6-0	John	Malilim	Canyon  (Anheim)	Darian	De La Torre	Poly Technic  (Long Beach)
+boys	157	1147	Semifinal	0	D	5-2	Salikh	Sagiev	Woodbridge	Nathaniel	Vera	Citrus Valley
+boys	157	1148	Semifinal	0	F	5-0	Logan	Mojica	Rosemead	Isaac	Finder	Quartz Hill
+boys	157	1149	Cons. Round 7	1	D	1-0	Matthias	Guzman	Colony	Adam	Hebbert	Rancho Cucamonga
+boys	157	1150	Cons. Round 7	1	D	9-8	Jack	Burmahln	Valencia  (Placentia)	Felix	Gutierrez	Heritage  (Romoland)
+boys	150	1151	Semifinal	0	F	3-0	Jacob	Fernandez	Bonita	Corbin	Abrego	Citrus Valley
+boys	150	1152	Semifinal	0	F	6-7	Elijah	Cherry	Valencia  (Placentia)	Edward	Gutierrez	Heritage  (Romoland)
+boys	150	1153	Cons. Round 7	1	F	3-0	Jaicob	Trimble	Chaparral	Charles	Ross	Poly Technic  (Long Beach)
+boys	150	1154	Cons. Round 7	1	T	18-3	Korben	Jackson-Smalley	Elsinore	Evann	Ruiz	Chaparral
+boys	144	1155	Semifinal	0	M	14-1	Milad	Sharif	Millikan	Alan	Mendieta	Los Osos
+boys	144	1156	Semifinal	0	F	7-3	Elijah	Tippens	Citrus Valley	Keawe	Porter	Eagle Rock
+boys	144	1157	Cons. Round 7	1	M	10-2	Noah	De La Cueva	Calvary Chapel  (Santa Ana)	Levi	Katz	Capistrano Valley
+boys	144	1158	Cons. Round 7	1	T	17-1	Jason	Martinez	Valencia  (Placentia)	Ryan	Cardenas	Bonita
+boys	138	1159	Semifinal	0	F	3-0	Jimmy	Alvarez Jr	Millikan	Owen	Abenes	Los Osos
+boys	138	1160	Semifinal	0	F	9-1	Tyler	Franco	Bonita	Michael	Castilla-Coanda	Elsinore
+boys	138	1161	Cons. Round 7	1	D	11-4	Ryan	Chong	Capistrano Valley	Alejandro	Nava	Canyon Springs
+boys	138	1162	Cons. Round 7	1	F	3-0	William	Travi	Montebello	Mason	Peralta	Poly Technic  (Long Beach)
+boys	132	1163	Semifinal	0	F	13-10	Jaiden	Au	Canyon  (Anheim)	Noah	Vazquez	Bonita
+boys	132	1164	Semifinal	0	T	17-2	Sam	Aid	Capistrano Valley	Nicholas	Garrett	Apple Valley
+boys	132	1165	Cons. Round 7	1	F	6-5	John	Azyx Artienda	Chino Hills	Max	Besneatte	Chaparral
+boys	132	1166	Cons. Round 7	1	D	17-12	Jesus	Melendrez	Los Osos	Cole	Ard	Vista
+boys	126	1167	Semifinal	0	T	15-0	Nathaniel	Solorio	Damien	Joshua	Robles	Eagle Rock
+boys	126	1168	Semifinal	0	D	9-5	Knox	Espinoza	Poly Technic  (Long Beach)	Raymond	Carbajal	Santa Fe
+boys	126	1169	Cons. Round 7	1	F	4-3	Daniel	Tran	Canyon  (Anheim)	Andrew	Yance	Valencia  (Placentia)
+boys	126	1170	Cons. Round 7	1	D	7-4	Dallas	Rios	Citrus Valley	Carlos	Ramirez	El Rancho
+boys	120	1171	Semifinal	0	F	3-0	Daniel	Cullen	Millikan	Fabian	Soto	Los Altos Hacienda Heights
+boys	120	1172	Semifinal	0	M	22-9	Adrian	Hernandez	Canyon Springs	Nicholas	Wood	Oceanside
+boys	120	1173	Cons. Round 7	1	D	12-7	Rickey	Orsborn	Chaparral	Elijah	Acuna	Tahquitz
+boys	120	1174	Cons. Round 7	1	M	9-1	Deco	Puente	Rancho Cucamonga	Elijah	Lopez	Bonita
+boys	113	1175	Semifinal	0	F	9-3	Julian	Bigueur	Chaparral	Jesse	Hernandez	Apple Valley
+boys	113	1176	Semifinal	0	T	15-0	Eleazar	Pineda	Edgewood	Antonio	Calderon	Santa Fe
+boys	113	1177	Cons. Round 7	1	T	19-3	Lorenzo	Castillo	Calvary Chapel  (Santa Ana)	Wesley	Henry	Quartz Hill
+boys	113	1178	Cons. Round 7	1	MF	0-0	Martin	Ornelas	Poly Technic  (Long Beach)	Rey	Mestaz	Valencia  (Placentia)
+boys	106	1179	Semifinal	0	F	3-0	Shawn	Conant	Sierra Vista	Axel	Beltran	Santa Fe
+boys	106	1180	Semifinal	0	T	21-2	Matt	Peraza	Tahquitz	Jesiah	Castillo	West Covina
+boys	106	1181	Cons. Round 5	1	F	19-7	Jayson	Silvas	Carter	Daniel	Hackler	Quartz Hill
+boys	106	1182	Cons. Round 5	1	D	10-3	Anthony	Avelar	Millikan	Patrick	Krajeski	Santa Fe
+boys	285	1183	Cons. Semi	1	T	21-6	George	Llamas	Montclair	Izaiah	Reyes	Elsinore
+boys	285	1184	Cons. Semi	1	D	9-4	Jayden	Chavarin	John Glenn	Aidan	Abundis	Upland
+boys	215	1185	Cons. Semi	1	D	7-5	Emilio	Tzec	Upland	Eli	Eggleston	Burroughs
+boys	215	1186	Cons. Semi	1	F	10-1	Liam	Taylor	Chaparral	Brandon	Fajardo	Monrovia
+boys	190	1187	Cons. Semi	1	D	7-2	Nathan	Peters	West Valley  (Hemet)	Nolan	Steinkellner	Chaparral
+boys	190	1188	Cons. Semi	1	MF	0-0	Lucas	Bisping	Canyon  (Anheim)	Gideon	Vargas	Canyon Springs
+boys	175	1189	Cons. Semi	1	M	14-0	Ishaan	Sekhon	Woodbridge	Noah	Vera	San Marino
+boys	175	1190	Cons. Semi	1	M	13-1	Ehren	Thompson	Chaparral	Oscar	Linwang	Valencia  (Placentia)
+boys	165	1191	Cons. Semi	1	D	4-0	Ryu	Juarez	Montebello	Aiden	Zuniga	Tahquitz
+boys	165	1192	Cons. Semi	1	D	5-4	Dylan	Simon	Village Christian	John	Malilim	Canyon  (Anheim)
+boys	157	1193	Cons. Semi	1	D	8-4	Nathaniel	Vera	Citrus Valley	Matthias	Guzman	Colony
+boys	157	1194	Cons. Semi	1	D	8-7	Jack	Burmahln	Valencia  (Placentia)	Isaac	Finder	Quartz Hill
+boys	150	1195	Cons. Semi	1	F	3-0	Corbin	Abrego	Citrus Valley	Jaicob	Trimble	Chaparral
+boys	150	1196	Cons. Semi	1	MF	0-0	Korben	Jackson-Smalley	Elsinore	Edward	Gutierrez	Heritage  (Romoland)
+boys	144	1197	Cons. Semi	1	F	10-0	Noah	De La Cueva	Calvary Chapel  (Santa Ana)	Alan	Mendieta	Los Osos
+boys	144	1198	Cons. Semi	1	F	2-3	Keawe	Porter	Eagle Rock	Jason	Martinez	Valencia  (Placentia)
+boys	138	1199	Cons. Semi	1	T	19-2	Owen	Abenes	Los Osos	Ryan	Chong	Capistrano Valley
+boys	138	1200	Cons. Semi	1	F	0-3	Michael	Castilla-Coanda	Elsinore	William	Travi	Montebello
+boys	132	1201	Cons. Semi	1	M	12-0	John	Azyx Artienda	Chino Hills	Noah	Vazquez	Bonita
+boys	132	1202	Cons. Semi	1	T	20-4	Jesus	Melendrez	Los Osos	Nicholas	Garrett	Apple Valley
+boys	126	1203	Cons. Semi	1	D	10-4	Daniel	Tran	Canyon  (Anheim)	Joshua	Robles	Eagle Rock
+boys	126	1204	Cons. Semi	1	M	9-0	Raymond	Carbajal	Santa Fe	Dallas	Rios	Citrus Valley
+boys	120	1205	Cons. Semi	1	D	14-8	Rickey	Orsborn	Chaparral	Fabian	Soto	Los Altos Hacienda Heights
+boys	120	1206	Cons. Semi	1	M	9-1	Nicholas	Wood	Oceanside	Deco	Puente	Rancho Cucamonga
+boys	113	1207	Cons. Semi	1	F	8-3	Jesse	Hernandez	Apple Valley	Lorenzo	Castillo	Calvary Chapel  (Santa Ana)
+boys	113	1208	Cons. Semi	1	F	3-0	Martin	Ornelas	Poly Technic  (Long Beach)	Antonio	Calderon	Santa Fe
+boys	106	1209	Cons. Semi	1	F	14-11	Jesiah	Castillo	West Covina	Jayson	Silvas	Carter
+boys	106	1210	Cons. Semi	1	M	10-0	Axel	Beltran	Santa Fe	Anthony	Avelar	Millikan
+boys	285	1211	1st Place Match	0	F	7-0	Aaron	Gonzalez	Canyon Springs	Ernest	Jones	Chaparral
+boys	285	1212	3rd Place Match	1	M	12-3	Jayden	Chavarin	John Glenn	George	Llamas	Montclair
+boys	285	1213	5th Place Match	1	MF	0-0	Izaiah	Reyes	Elsinore	Aidan	Abundis	Upland
+boys	285	1214	7th Place Match	1	F	3-0	Daniel	Park	Quartz Hill	Carlos	Pinal	Sierra Vista
+boys	215	1215	1st Place Match	0	F	2-3	Daniel	Caso	Damien	Daniel	Escobedo	Millikan
+boys	215	1216	3rd Place Match	1	D	7-0	Emilio	Tzec	Upland	Liam	Taylor	Chaparral
+boys	215	1217	5th Place Match	1	F	8-0	Eli	Eggleston	Burroughs	Brandon	Fajardo	Monrovia
+boys	215	1218	7th Place Match	1	FF	0-0	Juan	Rodriguez	Chino Hills	Samyar	Mohseni	Woodbridge
+boys	190	1219	1st Place Match	0	D	7-2	Michael	Martinez	Carter	Jullen	Garcia-Apodaca	Los Osos
+boys	190	1220	3rd Place Match	1	D	10-3	Nathan	Peters	West Valley  (Hemet)	Lucas	Bisping	Canyon  (Anheim)
+boys	190	1221	5th Place Match	1	MF	0-0	Nolan	Steinkellner	Chaparral	Gideon	Vargas	Canyon Springs
+boys	190	1222	7th Place Match	1	F	9-3	Dylan	Doniz	Apple Valley	Freddy	Larios	Valencia  (Placentia)
+boys	175	1223	1st Place Match	0	M	15-6	Peter	Brown	Canyon Springs	Chris	Anguiano	Millikan
+boys	175	1224	3rd Place Match	1	D	2-0	Ehren	Thompson	Chaparral	Ishaan	Sekhon	Woodbridge
+boys	175	1225	5th Place Match	1	INJ	0-0	Oscar	Linwang	Valencia  (Placentia)	Noah	Vera	San Marino
+boys	175	1226	7th Place Match	1	M	10-1	Andrew	Galan	Colony	Zachary	Bailey	Apple Valley
+boys	165	1227	1st Place Match	0	D	9-8	Julian	Villalobos	Damien	Thomas	Jimenez	Bonita
+boys	165	1228	3rd Place Match	1	D	4-2	Dylan	Simon	Village Christian	Ryu	Juarez	Montebello
+boys	165	1229	5th Place Match	1	D	4-2	John	Malilim	Canyon  (Anheim)	Aiden	Zuniga	Tahquitz
+boys	165	1230	7th Place Match	1	F	6-2	Emiliano	Contreras	Sierra Vista	Darian	De La Torre	Poly Technic  (Long Beach)
+boys	157	1231	1st Place Match	0	M	10-2	Logan	Mojica	Rosemead	Salikh	Sagiev	Woodbridge
+boys	157	1232	3rd Place Match	1	MF	0-0	Nathaniel	Vera	Citrus Valley	Jack	Burmahln	Valencia  (Placentia)
+boys	157	1233	5th Place Match	1	D	8-4	Matthias	Guzman	Colony	Isaac	Finder	Quartz Hill
+boys	157	1234	7th Place Match	1	FF	0-0	Felix	Gutierrez	Heritage  (Romoland)	Adam	Hebbert	Rancho Cucamonga
+boys	150	1235	1st Place Match	0	M	13-2	Jacob	Fernandez	Bonita	Elijah	Cherry	Valencia  (Placentia)
+boys	150	1236	3rd Place Match	1	F	0-7	Corbin	Abrego	Citrus Valley	Korben	Jackson-Smalley	Elsinore
+boys	150	1237	5th Place Match	1	MF	0-0	Jaicob	Trimble	Chaparral	Edward	Gutierrez	Heritage  (Romoland)
+boys	150	1238	7th Place Match	1	F	4-0	Charles	Ross	Poly Technic  (Long Beach)	Evann	Ruiz	Chaparral
+boys	144	1239	1st Place Match	0	D	7-0	Milad	Sharif	Millikan	Elijah	Tippens	Citrus Valley
+boys	144	1240	3rd Place Match	1	F	6-5	Noah	De La Cueva	Calvary Chapel  (Santa Ana)	Keawe	Porter	Eagle Rock
+boys	144	1241	5th Place Match	1	MF	0-0	Jason	Martinez	Valencia  (Placentia)	Alan	Mendieta	Los Osos
+boys	144	1242	7th Place Match	1	D	2-1	Ryan	Cardenas	Bonita	Levi	Katz	Capistrano Valley
+boys	138	1243	1st Place Match	0	F	17-1	Jimmy	Alvarez Jr	Millikan	Tyler	Franco	Bonita
+boys	138	1244	3rd Place Match	1	F	6-0	Michael	Castilla-Coanda	Elsinore	Owen	Abenes	Los Osos
+boys	138	1245	5th Place Match	1	F	3-0	William	Travi	Montebello	Ryan	Chong	Capistrano Valley
+boys	138	1246	7th Place Match	1	T	24-9	Alejandro	Nava	Canyon Springs	Mason	Peralta	Poly Technic  (Long Beach)
+boys	132	1247	1st Place Match	0	D	5-4	Sam	Aid	Capistrano Valley	Jaiden	Au	Canyon  (Anheim)
+boys	132	1248	3rd Place Match	1	F	6-0	Jesus	Melendrez	Los Osos	John	Azyx Artienda	Chino Hills
+boys	132	1249	5th Place Match	1	D	5-2	Noah	Vazquez	Bonita	Nicholas	Garrett	Apple Valley
+boys	132	1250	7th Place Match	1	M	14-4	Max	Besneatte	Chaparral	Cole	Ard	Vista
+boys	126	1251	1st Place Match	0	T	18-2	Nathaniel	Solorio	Damien	Knox	Espinoza	Poly Technic  (Long Beach)
+boys	126	1252	3rd Place Match	1	F	10-0	Raymond	Carbajal	Santa Fe	Daniel	Tran	Canyon  (Anheim)
+boys	126	1253	5th Place Match	1	D	4-1	Dallas	Rios	Citrus Valley	Joshua	Robles	Eagle Rock
+boys	126	1254	7th Place Match	1	M	10-2	Carlos	Ramirez	El Rancho	Andrew	Yance	Valencia  (Placentia)
+boys	120	1255	1st Place Match	0	F	10-1	Daniel	Cullen	Millikan	Adrian	Hernandez	Canyon Springs
+boys	120	1256	3rd Place Match	1	T	19-3	Rickey	Orsborn	Chaparral	Nicholas	Wood	Oceanside
+boys	120	1257	5th Place Match	1	F	7-0	Fabian	Soto	Los Altos Hacienda Heights	Deco	Puente	Rancho Cucamonga
+boys	120	1258	7th Place Match	1	F	3-0	Elijah	Lopez	Bonita	Elijah	Acuna	Tahquitz
+boys	113	1259	1st Place Match	0	T	16-1	Julian	Bigueur	Chaparral	Eleazar	Pineda	Edgewood
+boys	113	1260	3rd Place Match	1	D	11-8	Jesse	Hernandez	Apple Valley	Martin	Ornelas	Poly Technic  (Long Beach)
+boys	113	1261	5th Place Match	1	T	18-2	Lorenzo	Castillo	Calvary Chapel  (Santa Ana)	Antonio	Calderon	Santa Fe
+boys	113	1262	7th Place Match	1	FF	0-0	Wesley	Henry	Quartz Hill	Rey	Mestaz	Valencia  (Placentia)
+boys	106	1263	1st Place Match	0	T	19-3	Shawn	Conant	Sierra Vista	Matt	Peraza	Tahquitz
+boys	106	1264	3rd Place Match	1	D	6-1	Axel	Beltran	Santa Fe	Jesiah	Castillo	West Covina
+boys	106	1265	5th Place Match	1	F	15-6	Anthony	Avelar	Millikan	Jayson	Silvas	Carter
+boys	106	1266	7th Place Match	1	D	6-2	Patrick	Krajeski	Santa Fe	Daniel	Hackler	Quartz Hill
+girls	115	5000	Champ. Round 1	0	F	7-0	Danielle	Martinez	Don Antonio Lugo	Isabella	Duarte	Tahquitz
+girls	115	5001	Champ. Round 1	0	F	11-4	Jaquie	Villa	Capistrano Valley	Finley	Fushman	Woodbridge
+girls	115	5002	Champ. Round 1	0	F	2-3	Scarlete	Figueroa	Colton	Alyssa	Hua	Eagle Rock
+girls	235	5003	Champ. Round 1	0	F	3-0	Zoey	Almeyda	Santa Fe	Tabitha	Neri	Upland
+girls	190	5004	Champ. Round 1	0	F	3-0	Caylee	Sanchez	Upland	Abigail	Wilcox	Quartz Hill
+girls	190	5005	Champ. Round 1	0	F	7-0	Daniela	Benitez	Tahquitz	Belinda	Mendoza	Santa Ana Valley
+girls	170	5006	Champ. Round 1	0	F	5-7	Ryder	Webb	Heritage  (Romoland)	Jadyn	Helms	Apple Valley
+girls	170	5007	Champ. Round 1	0	F	3-0	Claire	Duarte	Eagle Rock	Ilisabeti	Pulu-Suliafu	Diamond Ranch
+girls	170	5008	Champ. Round 1	0	F	6-7	Ziyara	King	Quartz Hill	Ruth	Vivas	Bonita
+girls	170	5009	Champ. Round 1	0	F	2-0	Aaliyah	Blythe	Chaparral	Geila	Castillo	Indian Springs
+girls	170	5010	Champ. Round 1	0	F	6-1	Roxanne	Serrato	Santa Fe	Genesis	Ayala	Indian Springs
+girls	170	5011	Champ. Round 1	0	F	3-5	Jillian	Jones	Citrus Valley	Chloe	Castillo	Mission Hills
+girls	170	5012	Champ. Round 1	0	T	25-8	Emelia	Defour	Jordan High School	Nah`Laeyah	Jones	San Gorgonio
+girls	170	5013	Champ. Round 1	0	F	7-1	Icia	Silva	Don Antonio Lugo	Ailaoa	Pati	Poly Technic  (Long Beach)
+girls	155	5014	Champ. Round 1	0	F	9-1	Lexie	MacMillan	Citrus Valley	Jane	Roberts	Upland
+girls	145	5015	Champ. Round 1	0	F	9-4	Cynthia	Martinez	Indian Springs	Angellisa	Valenzuela	Colton
+girls	135	5016	Champ. Round 1	0	F	8-4	Ilyssa	Owens	Quartz Hill	Jade	Calderon	Garey
+girls	130	5017	Champ. Round 1	0	T	17-1	Hayley	Cortes	St. Lucy`s	Abigail	Apadaca	Apple Valley
+girls	130	5018	Champ. Round 1	0	T	17-0	Hayden	Heisinger	Oceanside	Alexa	Cruz	Ontario
+girls	130	5019	Champ. Round 1	0	F	2-14	Nicole	Edwards	Poly Technic  (Long Beach)	Alexandria	Gonzales	Quartz Hill
+girls	130	5020	Champ. Round 1	0	F	3-0	Keila	Sakaue-Ly	San Marino	Tiku	Manzanares De La Cruz	Saddleback
+girls	130	5021	Champ. Round 1	0	F	10-2	Abigail	Sanchez	Santa Fe	Shiah	Legazpi	Apple Valley
+girls	130	5022	Champ. Round 1	0	F	3-0	Mia	Cossio Perez	Oceanside	Hailey	Tluczek	St. Lucy`s
+girls	130	5023	Champ. Round 1	0	F	7-0	Valentina	Ramos	Citrus Valley	Audrina	Smith	Colton
+girls	130	5024	Champ. Round 1	0	F	3-0	Aurora	Uraine	Los Osos	Jasmine	Jimenez	Cabrillo/Long Beach
+girls	130	5025	Champ. Round 1	0	F	3-0	Tigerlilly	Defachelle	Upland	Victoria	Snape	Apple Valley
+girls	125	5026	Champ. Round 1	0	D	10-7	Natalia	Guadarama	Indian Springs	Emmarie	Sanchez	Colton
+girls	125	5027	Champ. Round 1	0	F	3-0	Gianna	Abrego	Quartz Hill	Sophia	Castro	Jordan High School
+girls	125	5028	Champ. Round 1	0	F	3-0	Katia	Kachirisky	St. Lucy`s	Taylor	Joyce	West Valley  (Hemet)
+girls	125	5029	Champ. Round 1	0	F	9-2	Emily	Huerta	Chaffey	Jaylene	Calvillo	Diamond Ranch
+girls	125	5030	Champ. Round 1	0	D	9-6	Jocelyn	Nambo	Garey	Tiffanie	Hernandez	Citrus Valley
+girls	125	5031	Champ. Round 1	0	F	9-14	Delany	Rodriguez	Santa Ana Valley	Amaya	Chea	Fontana
+girls	125	5032	Champ. Round 1	0	F	3-0	Lidia	Bailey	Mission Hills	Reynabella	Magallanes	El Rancho
+girls	125	5033	Champ. Round 1	0	F	6-0	Andrea	Hernandez	Santa Fe	Vanessa	Aguirre	Garey
+girls	125	5034	Champ. Round 1	0	F	3-0	Aruay	Arstan	Capistrano Valley	Brooklyn	Valenzuela	Apple Valley
+girls	125	5035	Champ. Round 1	0	F	10-3	Jadien	Mach	Los Osos	Rebecca	Moreno	Chaparral
+girls	125	5036	Champ. Round 1	0	F	10-0	Norel	Cuellar	Colton	Maelie	Espinal	Eagle Rock
+girls	125	5037	Champ. Round 1	0	F	3-0	Ariana	Gutierrez	Heritage  (Romoland)	Kimberly	Vargas	Orange
+girls	125	5038	Champ. Round 1	0	F	4-3	Zuleimy	Lopez	Poly Technic  (Long Beach)	Sophia	Arroyo	Mission Hills
+girls	120	5039	Champ. Round 1	0	F	3-0	Harmony	Powell	Apple Valley	Jimena	Nava	Indian Springs
+girls	120	5040	Champ. Round 1	0	F	6-0	Payton	Gutierrez	Don Antonio Lugo	Ayari	Castaneda	Fontana
+girls	120	5041	Champ. Round 1	0	F	3-3	Jacquline	Gonzalez	Quartz Hill	Ashley	Ordenana	Chino Hills
+girls	120	5042	Champ. Round 1	0	F	3-0	Leilani	Gonzales	West Valley  (Hemet)	Myranda	Cruz	Eagle Rock
+girls	120	5043	Champ. Round 1	0	F	6-1	Melonie	Magana	Santa Fe	Janellie	Bernal	Colton
+girls	120	5044	Champ. Round 1	0	F	6-1	Amelia	Holt	Indian Springs	Khloe	Solano	Don Antonio Lugo
+girls	120	5045	Champ. Round 1	0	F	6-1	Sofia	Ardila	Chaparral	Chloe	Shi	Mark Keppel
+girls	120	5046	Champ. Round 1	0	F	7-3	Erika	Lucas-Medina	Los Osos	Leala	Mikhailidis	Chaffey
+girls	120	5047	Champ. Round 1	0	F	6-5	Kassandra	Martinez	Ontario	Saleth	Ramos	Norwalk
+girls	120	5048	Champ. Round 1	0	F	3-0	Mia	Mendez	Chino Hills	Rosemary	Lugo	Tahquitz
+girls	115	5049	Champ. Round 2	0	F	13-2	Aya	Yoshitake	San Marino	Danielle	Martinez	Don Antonio Lugo
+girls	115	5050	Champ. Round 2	0	M	11-1	Kinzley	Jones	Chino Hills	Alexah	Saenz	Norwalk
+girls	115	5051	Champ. Round 2	0	F	3-0	Molly	Medlin	Heritage  (Romoland)	Lilianna	Espinosa	West Valley  (Hemet)
+girls	115	5052	Champ. Round 2	0	F	3-0	Audrianna	Aguilar	West Covina	Lesly	Garduno	Garey
+girls	115	5053	Champ. Round 2	0	F	3-0	Ciara	Sand	Citrus Valley	Charly	Gonzales	Santa Fe
+girls	115	5054	Champ. Round 2	0	F	6-0	Allyson	Vasquez Luna	Los Osos	Alanna	Ponce	Upland
+girls	115	5055	Champ. Round 2	0	F	3-0	Alani	Sanchez	Chaparral	Tamara	Gallardo	Colton
+girls	115	5056	Champ. Round 2	0	F	3-0	Lynn	Garcia	Bonita	Romie	Semaan	Diamond Ranch
+girls	115	5057	Champ. Round 2	0	F	17-4	Victoria	Romero	Santa Fe	Jaquie	Villa	Capistrano Valley
+girls	115	5058	Champ. Round 2	0	F	3-0	Lisa	Suruy	Citrus Valley	Victoria	Alvarez	Don Antonio Lugo
+girls	115	5059	Champ. Round 2	0	T	16-1	Sage	Patel	Los Osos	Rosen	ame Dick	Orange
+girls	115	5060	Champ. Round 2	0	F	3-0	Makenna	Clark	Diamond Ranch	Brianna	Butcher	Bonita
+girls	115	5061	Champ. Round 2	0	F	3-0	Aidee	Arroyo	Mission Hills	Bella	Pan	Chino Hills
+girls	115	5062	Champ. Round 2	0	F	3-0	Athena	Alva	Chaparral	Kaitlyn	Baxter	Quartz Hill
+girls	115	5063	Champ. Round 2	0	F	3-0	Isabella	Vazquez	Norwalk	Victoria	Sanchez	Don Antonio Lugo
+girls	115	5064	Champ. Round 2	0	F	18-5	Rebecca	Dezan	Upland	Scarlete	Figueroa	Colton
+girls	110	5065	Champ. Round 1	0	F	3-0	Adalyn	Lam-Lo	Woodbridge	Liberty	Ramirez	Bonita
+girls	110	5066	Champ. Round 1	0	F	0-0	Natalie	Hue	Capistrano Valley	Violet	Gomez	Cabrillo/Long Beach
+girls	110	5067	Champ. Round 1	0	F	3-0	Kierstyn	Evans	St. Lucy`s	Dasha	McGrath	Eagle Rock
+girls	110	5068	Champ. Round 1	0	F	7-0	Victoria	Gonzalez	Apple Valley	Paula	Flores	Colton
+girls	110	5069	Champ. Round 1	0	F	3-0	Brianna	Chan	Santa Fe	Jayla-Jo	Pedroza	Tahquitz
+girls	110	5070	Champ. Round 1	0	F	5-0	Chloe	Montelongo	Don Antonio Lugo	Mia	De Los Santos	Garey
+girls	110	5071	Champ. Round 1	0	D	7-5	Kenzie	Berry	Upland	Coral	Vazquez	Norwalk
+girls	110	5072	Champ. Round 1	0	F	3-0	Juliana	Reyes	Cabrillo/Long Beach	Katherine	Jones	Los Osos
+girls	110	5073	Champ. Round 1	0	F	3-0	Sinai	Meza	Jordan High School	Isabella	Fierros	Indian Springs
+girls	110	5074	Champ. Round 1	0	F	4-5	Samantha	Contreras	Oceanside	Alexa	Castaneda	Bonita
+girls	110	5075	Champ. Round 1	0	F	3-0	Kimberly	Acevedo	Mission Hills	Amira	Chyngyz	Woodbridge
+girls	110	5076	Champ. Round 1	0	F	7-0	Gabriella	Rocha	Colton	Kaiya	Rodriguez	Santa Fe
+girls	110	5077	Champ. Round 1	0	D	5-1	Natalia	Mendez	Saddleback	Abigail	Mehawej	St. Lucy`s
+girls	110	5078	Champ. Round 1	0	T	17-0	Mila	Santianna Rodar	Quartz Hill	Ashley	Santamaria	Diamond Ranch
+girls	110	5079	Champ. Round 1	0	T	15-0	Nicole	Comia	Poly Technic  (Long Beach)	Neveah	Guerrero	Garey
+girls	105	5080	Champ. Round 1	0	F	3-0	Leila	Delmundo	Capistrano Valley	Athena	Benoit	Diamond Ranch
+girls	105	5081	Champ. Round 1	0	F	3-0	Desiree	Salazar	Quartz Hill	Brianna	Ochoa	Indian Springs
+girls	105	5082	Champ. Round 1	0	F	3-0	Aaria	Flores	Colton	Layla	Mehawej	St. Lucy`s
+girls	105	5083	Champ. Round 1	0	F	6-0	Giselle	Miranda	Los Osos	Arayah	Suchil	Citrus Valley
+girls	105	5084	Champ. Round 1	0	F	16-4	Joslyn	Matias	Tahquitz	Brixton	Collins	Chaparral
+girls	105	5085	Champ. Round 1	0	F	7-0	Karla	Baeza	Mission Hills	Ximena	Millan	Heritage  (Romoland)
+girls	105	5086	Champ. Round 1	0	F	13-1	Maia	Salazar	Quartz Hill	Star	Chu	Citrus Valley
+girls	105	5087	Champ. Round 1	0	F	3-0	Amayah	Saenz	Norwalk	Jayleen	Preciado	El Rancho
+girls	105	5088	Champ. Round 1	0	F	7-0	Alexis	Abrego	Apple Valley	Audrey	De La Rosa	Bonita
+girls	105	5089	Champ. Round 1	0	F	9-1	Sofia	Manibog	San Marino	Cheyenne	Kelly	Diamond Ranch
+girls	105	5090	Champ. Round 1	0	F	9-1	Lily	Armendarez	Indian Springs	Kylene	Garst	Chaparral
+girls	105	5091	Champ. Round 1	0	F	6-3	Jordan	Meza	Jordan High School	Penelope	Mendez	Saddleback
+girls	115	5092	Cons. Round 2	1	F	3-0	Scarlete	Figueroa	Colton	Isabella	Duarte	Tahquitz
+girls	115	5093	Cons. Round 2	1	F	10-0	Finley	Fushman	Woodbridge	Romie	Semaan	Diamond Ranch
+girls	115	5094	Cons. Round 2	1	F	6-2	Danielle	Martinez	Don Antonio Lugo	Alyssa	Hua	Eagle Rock
+girls	235	5095	Champ. Round 2	0	F	0-0	Jaelynn	Garcia	Norwalk	Zoey	Almeyda	Santa Fe
+girls	235	5096	Champ. Round 2	0	F	3-0	Aliyah	Cofield	Oceanside	Yaretzy	Galindo	Garey
+girls	235	5097	Champ. Round 2	0	F	5-2	Sofia	Morales	Los Osos	Serenity	Murphy	Apple Valley
+girls	235	5098	Champ. Round 2	0	F	3-0	Alexis	Luna	Santa Fe	Charlotte	Morgan	Quartz Hill
+girls	235	5099	Champ. Round 2	0	F	2-0	Natalie	Fuentes	West Covina	Stephanie	Cervantes	Colton
+girls	235	5100	Champ. Round 2	0	F	3-0	Tayana	Wambulu	Eagle Rock	Ximena	Meza	Capistrano Valley
+girls	235	5101	Champ. Round 2	0	F	3-0	Leyla	Zepata	Santa Fe	Mia	Garcia	Santa Ana Valley
+girls	235	5102	Champ. Round 2	0	F	5-0	Larissa	Dorado	Upland	Kristal	Solis	Poly Technic  (Long Beach)
+girls	190	5103	Champ. Round 2	0	F	6-1	Estafany	Caballero	Orange	Caylee	Sanchez	Upland
+girls	190	5104	Champ. Round 2	0	F	3-3	Aziza	Mooraj	Norwalk	Amberly	Cardona	Chaparral
+girls	190	5105	Champ. Round 2	0	F	3-5	Jasmine	Gonzalez	Garey	Celene	Burresch	West Covina
+girls	190	5106	Champ. Round 2	0	F	7-0	Izabella	Diaz	Santa Fe	Adamari	Aguilar	Mark Keppel
+girls	190	5107	Champ. Round 2	0	F	3-1	Juliet	Montoya	Los Osos	Ashlyn	Briones	Don Antonio Lugo
+girls	190	5108	Champ. Round 2	0	F	10-0	Aniyah	Williams	San Gorgonio	Ahandra	Ramirez	Poly Technic  (Long Beach)
+girls	190	5109	Champ. Round 2	0	F	8-1	Julia	Chavez	Los Altos Hacienda Heights	Lyra	Garay	Chaparral
+girls	190	5110	Champ. Round 2	0	F	7-0	Pauley	Leon	Apple Valley	Daniela	Benitez	Tahquitz
+girls	170	5111	Champ. Round 2	0	F	15-4	Sophia	Lopez	Upland	Ryder	Webb	Heritage  (Romoland)
+girls	170	5112	Champ. Round 2	0	F	9-4	Claire	Duarte	Eagle Rock	Makayla	Bazaldua	Colton
+girls	170	5113	Champ. Round 2	0	F	4-0	Morgan	Neill	Woodbridge	Ziyara	King	Quartz Hill
+girls	170	5114	Champ. Round 2	0	F	3-0	Rosemary	Rezailas	Capistrano Valley	Aaliyah	Blythe	Chaparral
+girls	170	5115	Champ. Round 2	0	T	19-2	Laquoya	Smith-Washington	Chaparral	Roxanne	Serrato	Santa Fe
+girls	170	5116	Champ. Round 2	0	F	7-0	Madilyn	Salazar	Apple Valley	Jillian	Jones	Citrus Valley
+girls	170	5117	Champ. Round 2	0	F	6-1	Emelia	Defour	Jordan High School	Emily	Acosta	Los Osos
+girls	170	5118	Champ. Round 2	0	F	9-2	Helena-Lee	Acuna	West Covina	Icia	Silva	Don Antonio Lugo
+girls	155	5119	Champ. Round 2	0	F	3-0	Lexie	MacMillan	Citrus Valley	Scarlett	Smith	Chaparral
+girls	155	5120	Champ. Round 2	0	M	9-0	Alexis	Norcott	Tahquitz	Peyton	Fanning	Oceanside
+girls	155	5121	Champ. Round 2	0	F	3-0	Zofia	Dowd	Mission Hills	Misha	Ramos	Indian Springs
+girls	155	5122	Champ. Round 2	0	F	3-0	Ruby	De Jesus	Norwalk	Juliette	Valle	Colton
+girls	155	5123	Champ. Round 2	0	D	12-7	Isela	Montes	Chaffey	Alexandria	Pacheco	Santa Fe
+girls	155	5124	Champ. Round 2	0	F	3-0	Yzabella	Ignacio	Norwalk	Jocelyn	Rodriguez	Garey
+girls	155	5125	Champ. Round 2	0	F	5-3	Brianna	Gratianne	Colton	Lauryn	Aguirre	Chino Hills
+girls	155	5126	Champ. Round 2	0	F	3-0	Jakailah	Horne	Cabrillo/Long Beach	Shaila	Macias	Apple Valley
+girls	145	5127	Champ. Round 2	0	F	6-0	Briauna	Conley	Tahquitz	Cynthia	Martinez	Indian Springs
+girls	145	5128	Champ. Round 2	0	F	4-1	Abby	Torres	El Rancho	Amairany	Belmont	Fontana
+girls	145	5129	Champ. Round 2	0	F	3-0	Abby	Varela	Woodbridge	Luciana	Sorel	Upland
+girls	145	5130	Champ. Round 2	0	F	7-0	Bobbi	Yoneda	Capistrano Valley	Giselle	Canares	Garey
+girls	145	5131	Champ. Round 2	0	F	3-0	Eva	Ardron	Poly Technic  (Long Beach)	Angela	Huerta	Upland
+girls	145	5132	Champ. Round 2	0	F	3-0	Grace	Davis	San Marino	Samantha	Lugo	Chaparral
+girls	145	5133	Champ. Round 2	0	F	6-0	Juliana	Chavez	Citrus Valley	Kyanna	Wheaton	Chaparral
+girls	145	5134	Champ. Round 2	0	M	14-3	Nahla	Mckoy	Santa Fe	Chelsea	Almaraz	West Valley  (Hemet)
+girls	135	5143	Champ. Round 2	0	F	13-1	Haven	Van Gordon	Los Osos	Ilyssa	Owens	Quartz Hill
+girls	135	5144	Champ. Round 2	0	F	3-0	Amerie	Samia	Citrus Valley	Elena	Resto	Chaparral
+girls	135	5145	Champ. Round 2	0	F	3-0	Mya	Lopez	Upland	Maral	Erdenesuren	San Marino
+girls	135	5146	Champ. Round 2	0	F	7-0	Bailey	Dugger	Chaparral	Khloee	Martin	Mission Hills
+girls	135	5147	Champ. Round 2	0	T	15-0	Olivia	Cervantes	Bonita	Dalilah	Castaneda	Norwalk
+girls	135	5148	Champ. Round 2	0	F	2-12	Melanie	Ledesma	Cabrillo/Long Beach	Cloe	Phung	Mark Keppel
+girls	135	5149	Champ. Round 2	0	F	3-0	Aurora	Strange	Apple Valley	Marley	Pati	Poly Technic  (Long Beach)
+girls	135	5150	Champ. Round 2	0	F	3-0	Leslie	Quiroz	Colton	Cassandra	Rummel	Los Osos
+girls	130	5151	Champ. Round 2	0	F	3-0	Skyler	Ellingworth	Chaparral	Hayley	Cortes	St. Lucy`s
+girls	130	5152	Champ. Round 2	0	F	17-10	Hayden	Heisinger	Oceanside	Nicole	Edwards	Poly Technic  (Long Beach)
+girls	130	5153	Champ. Round 2	0	F	7-0	Yamile	Vasquez Luna	Los Osos	Keila	Sakaue-Ly	San Marino
+girls	130	5154	Champ. Round 2	0	M	20-12	Dahlia	Garcia	Don Antonio Lugo	Abigail	Sanchez	Santa Fe
+girls	130	5155	Champ. Round 2	0	F	3-0	Madeline	Tamanaha	Mark Keppel	Mia	Cossio Perez	Oceanside
+girls	130	5156	Champ. Round 2	0	F	3-0	Myla	Stiteler	Bonita	Valentina	Ramos	Citrus Valley
+girls	130	5157	Champ. Round 2	0	F	14-0	Zoe	Clements	Chino Hills	Aurora	Uraine	Los Osos
+girls	130	5158	Champ. Round 2	0	F	8-7	Briana	Barrera	Mission Hills	Tigerlilly	Defachelle	Upland
+girls	130	5159	Cons. Round 1	1	F	7-0	Alexa	Cruz	Ontario	Alexandria	Gonzales	Quartz Hill
+girls	125	5160	Champ. Round 2	0	F	3-0	Madison	Ramirez	Chaparral	Natalia	Guadarama	Indian Springs
+girls	125	5161	Champ. Round 2	0	F	4-3	Katia	Kachirisky	St. Lucy`s	Gianna	Abrego	Quartz Hill
+girls	125	5162	Champ. Round 2	0	F	6-1	Emily	Huerta	Chaffey	Jocelyn	Nambo	Garey
+girls	125	5163	Champ. Round 2	0	F	3-0	Lidia	Bailey	Mission Hills	Delany	Rodriguez	Santa Ana Valley
+girls	125	5164	Champ. Round 2	0	F	3-0	Gabrielle	Wright	Tahquitz	Andrea	Hernandez	Santa Fe
+girls	125	5165	Champ. Round 2	0	F	13-1	Jadien	Mach	Los Osos	Aruay	Arstan	Capistrano Valley
+girls	125	5166	Champ. Round 2	0	F	9-2	Ariana	Gutierrez	Heritage  (Romoland)	Norel	Cuellar	Colton
+girls	125	5167	Champ. Round 2	0	F	7-0	Celeste	Meyer	Oceanside	Zuleimy	Lopez	Poly Technic  (Long Beach)
+girls	125	5168	Cons. Round 1	1	F	7-4	Taylor	Joyce	West Valley  (Hemet)	Sophia	Castro	Jordan High School
+girls	125	5169	Cons. Round 1	1	T	17-0	Tiffanie	Hernandez	Citrus Valley	Jaylene	Calvillo	Diamond Ranch
+girls	125	5170	Cons. Round 1	1	T	20-4	Amaya	Chea	Fontana	Reynabella	Magallanes	El Rancho
+girls	125	5171	Cons. Round 1	1	F	6-0	Rebecca	Moreno	Chaparral	Brooklyn	Valenzuela	Apple Valley
+girls	125	5172	Cons. Round 1	1	D	7-1	Kimberly	Vargas	Orange	Maelie	Espinal	Eagle Rock
+girls	120	5173	Champ. Round 2	0	F	3-0	Isabella	Ochoa	Santa Fe	Healane	Phornsovann	Poly Technic  (Long Beach)
+girls	120	5174	Champ. Round 2	0	F	3-0	Harmony	Powell	Apple Valley	Payton	Gutierrez	Don Antonio Lugo
+girls	120	5175	Champ. Round 2	0	F	3-0	Alexis	Brown	Heritage  (Romoland)	Jacquline	Gonzalez	Quartz Hill
+girls	120	5176	Champ. Round 2	0	F	3-0	Kaylahni	Prosser	Tahquitz	Leilani	Gonzales	West Valley  (Hemet)
+girls	120	5177	Champ. Round 2	0	F	2-0	Diamond	Santiago	Mission Hills	Melonie	Magana	Santa Fe
+girls	120	5178	Champ. Round 2	0	F	3-0	Sofia	Ardila	Chaparral	Amelia	Holt	Indian Springs
+girls	120	5179	Champ. Round 2	0	F	3-0	Kassandra	Martinez	Ontario	Erika	Lucas-Medina	Los Osos
+girls	120	5180	Champ. Round 2	0	F	3-0	Savannah	Belmonte	Vista	Mia	Mendez	Chino Hills
+girls	120	5181	Cons. Round 1	1	D	4-3	Jimena	Nava	Indian Springs	Ayari	Castaneda	Fontana
+girls	120	5182	Cons. Round 1	1	D	5-3	Chloe	Shi	Mark Keppel	Khloe	Solano	Don Antonio Lugo
+girls	120	5183	Cons. Round 1	1	F	11-3	Saleth	Ramos	Norwalk	Leala	Mikhailidis	Chaffey
+girls	115	5184	Champ. Round 3	0	F	17-3	Aya	Yoshitake	San Marino	Kinzley	Jones	Chino Hills
+girls	115	5185	Champ. Round 3	0	F	3-0	Audrianna	Aguilar	West Covina	Molly	Medlin	Heritage  (Romoland)
+girls	115	5186	Champ. Round 3	0	F	12-0	Ciara	Sand	Citrus Valley	Allyson	Vasquez Luna	Los Osos
+girls	115	5187	Champ. Round 3	0	F	7-0	Lynn	Garcia	Bonita	Alani	Sanchez	Chaparral
+girls	115	5188	Champ. Round 3	0	F	3-0	Victoria	Romero	Santa Fe	Lisa	Suruy	Citrus Valley
+girls	115	5189	Champ. Round 3	0	F	3-0	Makenna	Clark	Diamond Ranch	Sage	Patel	Los Osos
+girls	115	5190	Champ. Round 3	0	F	3-3	Athena	Alva	Chaparral	Aidee	Arroyo	Mission Hills
+girls	115	5191	Champ. Round 3	0	F	22-5	Rebecca	Dezan	Upland	Isabella	Vazquez	Norwalk
+girls	115	5192	Cons. Round 3	1	F	3-0	Scarlete	Figueroa	Colton	Victoria	Sanchez	Don Antonio Lugo
+girls	115	5193	Cons. Round 3	1	D	7-3	Kaitlyn	Baxter	Quartz Hill	Bella	Pan	Chino Hills
+girls	115	5194	Cons. Round 3	1	F	7-0	Brianna	Butcher	Bonita	Rosen	ame Dick	Orange
+girls	115	5195	Cons. Round 3	1	F	7-0	Jaquie	Villa	Capistrano Valley	Victoria	Alvarez	Don Antonio Lugo
+girls	115	5196	Cons. Round 3	1	F	3-0	Tamara	Gallardo	Colton	Finley	Fushman	Woodbridge
+girls	115	5197	Cons. Round 3	1	F	10-0	Charly	Gonzales	Santa Fe	Alanna	Ponce	Upland
+girls	115	5198	Cons. Round 3	1	F	3-0	Lilianna	Espinosa	West Valley  (Hemet)	Lesly	Garduno	Garey
+girls	115	5199	Cons. Round 3	1	F	11-0	Alexah	Saenz	Norwalk	Danielle	Martinez	Don Antonio Lugo
+girls	110	5200	Champ. Round 2	0	F	8-5	Adalyn	Lam-Lo	Woodbridge	Jaelynn	Pondivida	Chaparral
+girls	110	5201	Champ. Round 2	0	D	7-0	Natalie	Hue	Capistrano Valley	Kierstyn	Evans	St. Lucy`s
+girls	110	5202	Champ. Round 2	0	F	3-0	Brianna	Chan	Santa Fe	Victoria	Gonzalez	Apple Valley
+girls	110	5203	Champ. Round 2	0	F	4-3	Kenzie	Berry	Upland	Chloe	Montelongo	Don Antonio Lugo
+girls	110	5204	Champ. Round 2	0	F	7-0	Juliana	Reyes	Cabrillo/Long Beach	Sinai	Meza	Jordan High School
+girls	110	5205	Champ. Round 2	0	F	7-0	Kimberly	Acevedo	Mission Hills	Samantha	Contreras	Oceanside
+girls	110	5206	Champ. Round 2	0	F	3-0	Gabriella	Rocha	Colton	Natalia	Mendez	Saddleback
+girls	110	5207	Champ. Round 2	0	F	0-3	Nicole	Comia	Poly Technic  (Long Beach)	Mila	Santianna Rodar	Quartz Hill
+girls	110	5208	Cons. Round 1	1	F	2-4	Violet	Gomez	Cabrillo/Long Beach	Dasha	McGrath	Eagle Rock
+girls	110	5209	Cons. Round 1	1	F	2-4	Jayla-Jo	Pedroza	Tahquitz	Paula	Flores	Colton
+girls	110	5210	Cons. Round 1	1	FF	0-0	Coral	Vazquez	Norwalk	Mia	De Los Santos	Garey
+girls	110	5211	Cons. Round 1	1	F	1-3	Katherine	Jones	Los Osos	Isabella	Fierros	Indian Springs
+girls	110	5212	Cons. Round 1	1	F	3-3	Amira	Chyngyz	Woodbridge	Alexa	Castaneda	Bonita
+girls	110	5213	Cons. Round 1	1	F	10-3	Kaiya	Rodriguez	Santa Fe	Abigail	Mehawej	St. Lucy`s
+girls	110	5214	Cons. Round 1	1	F	15-6	Ashley	Santamaria	Diamond Ranch	Neveah	Guerrero	Garey
+girls	105	5215	Champ. Round 2	0	F	6-1	Riley	Pestanas	Poly Technic  (Long Beach)	Leila	Delmundo	Capistrano Valley
+girls	105	5216	Champ. Round 2	0	F	17-2	Desiree	Salazar	Quartz Hill	Aaria	Flores	Colton
+girls	105	5217	Champ. Round 2	0	F	9-0	Giselle	Miranda	Los Osos	Joslyn	Matias	Tahquitz
+girls	105	5218	Champ. Round 2	0	F	3-0	Adana	Estrada	Norwalk	Karla	Baeza	Mission Hills
+girls	105	5219	Champ. Round 2	0	F	14-0	Melanie	Bermudez	Orange	Maia	Salazar	Quartz Hill
+girls	105	5220	Champ. Round 2	0	F	7-0	Alexis	Abrego	Apple Valley	Amayah	Saenz	Norwalk
+girls	105	5221	Champ. Round 2	0	F	11-0	Sofia	Manibog	San Marino	Lily	Armendarez	Indian Springs
+girls	105	5222	Champ. Round 2	0	F	3-0	Kiara	Fernandez	Santa Fe	Jordan	Meza	Jordan High School
+girls	105	5223	Cons. Round 1	1	F	5-5	Brianna	Ochoa	Indian Springs	Layla	Mehawej	St. Lucy`s
+girls	105	5224	Cons. Round 1	1	T	17-1	Arayah	Suchil	Citrus Valley	Brixton	Collins	Chaparral
+girls	105	5225	Cons. Round 1	1	D	15-12	Jayleen	Preciado	El Rancho	Audrey	De La Rosa	Bonita
+girls	105	5226	Cons. Round 1	1	M	12-4	Cheyenne	Kelly	Diamond Ranch	Kylene	Garst	Chaparral
+girls	235	5235	Cons. Round 2	1	F	7-3	Kristal	Solis	Poly Technic  (Long Beach)	Tabitha	Neri	Upland
+girls	190	5236	Cons. Round 2	1	F	4-0	Daniela	Benitez	Tahquitz	Abigail	Wilcox	Quartz Hill
+girls	190	5237	Cons. Round 2	1	M	9-1	Caylee	Sanchez	Upland	Belinda	Mendoza	Santa Ana Valley
+girls	170	5238	Cons. Round 2	1	F	7-0	Icia	Silva	Don Antonio Lugo	Jadyn	Helms	Apple Valley
+girls	170	5239	Cons. Round 2	1	F	6-0	Emily	Acosta	Los Osos	Ilisabeti	Pulu-Suliafu	Diamond Ranch
+girls	170	5240	Cons. Round 2	1	F	3-0	Ruth	Vivas	Bonita	Jillian	Jones	Citrus Valley
+girls	170	5241	Cons. Round 2	1	F	2-0	Roxanne	Serrato	Santa Fe	Geila	Castillo	Indian Springs
+girls	170	5242	Cons. Round 2	1	D	4-0	Aaliyah	Blythe	Chaparral	Genesis	Ayala	Indian Springs
+girls	170	5243	Cons. Round 2	1	F	3-1	Ziyara	King	Quartz Hill	Chloe	Castillo	Mission Hills
+girls	170	5244	Cons. Round 2	1	F	0-0	Nah`Laeyah	Jones	San Gorgonio	Makayla	Bazaldua	Colton
+girls	170	5245	Cons. Round 2	1	F	0-0	Ailaoa	Pati	Poly Technic  (Long Beach)	Ryder	Webb	Heritage  (Romoland)
+girls	155	5246	Cons. Round 2	1	F	9-0	Jane	Roberts	Upland	Shaila	Macias	Apple Valley
+girls	145	5247	Cons. Round 2	1	D	7-2	Chelsea	Almaraz	West Valley  (Hemet)	Angellisa	Valenzuela	Colton
+girls	135	5248	Cons. Round 2	1	F	3-0	Jade	Calderon	Garey	Cassandra	Rummel	Los Osos
+girls	130	5249	Cons. Round 2	1	F	3-5	Abigail	Apadaca	Apple Valley	Tigerlilly	Defachelle	Upland
+girls	130	5250	Cons. Round 2	1	F	3-0	Alexa	Cruz	Ontario	Aurora	Uraine	Los Osos
+girls	130	5251	Cons. Round 2	1	F	3-0	Valentina	Ramos	Citrus Valley	Tiku	Manzanares De La Cruz	Saddleback
+girls	130	5252	Cons. Round 2	1	F	10-1	Mia	Cossio Perez	Oceanside	Shiah	Legazpi	Apple Valley
+girls	130	5253	Cons. Round 2	1	F	12-3	Hailey	Tluczek	St. Lucy`s	Abigail	Sanchez	Santa Fe
+girls	130	5254	Cons. Round 2	1	MF	0-0	Audrina	Smith	Colton	Keila	Sakaue-Ly	San Marino
+girls	130	5255	Cons. Round 2	1	F	3-0	Nicole	Edwards	Poly Technic  (Long Beach)	Jasmine	Jimenez	Cabrillo/Long Beach
+girls	130	5256	Cons. Round 2	1	F	10-0	Hayley	Cortes	St. Lucy`s	Victoria	Snape	Apple Valley
+girls	125	5257	Cons. Round 2	1	F	9-2	Emmarie	Sanchez	Colton	Zuleimy	Lopez	Poly Technic  (Long Beach)
+girls	125	5258	Cons. Round 2	1	F	11-0	Norel	Cuellar	Colton	Taylor	Joyce	West Valley  (Hemet)
+girls	125	5259	Cons. Round 2	1	F	3-0	Tiffanie	Hernandez	Citrus Valley	Aruay	Arstan	Capistrano Valley
+girls	125	5260	Cons. Round 2	1	F	3-0	Andrea	Hernandez	Santa Fe	Amaya	Chea	Fontana
+girls	125	5261	Cons. Round 2	1	F	4-0	Delany	Rodriguez	Santa Ana Valley	Vanessa	Aguirre	Garey
+girls	125	5262	Cons. Round 2	1	D	8-2	Jocelyn	Nambo	Garey	Rebecca	Moreno	Chaparral
+girls	125	5263	Cons. Round 2	1	F	3-0	Gianna	Abrego	Quartz Hill	Kimberly	Vargas	Orange
+girls	125	5264	Cons. Round 2	1	F	2-1	Sophia	Arroyo	Mission Hills	Natalia	Guadarama	Indian Springs
+girls	120	5265	Cons. Round 2	1	F	3-4	Erika	Lucas-Medina	Los Osos	Jimena	Nava	Indian Springs
+girls	120	5266	Cons. Round 2	1	D	8-4	Ashley	Ordenana	Chino Hills	Amelia	Holt	Indian Springs
+girls	120	5267	Cons. Round 2	1	FF	0-0	Melonie	Magana	Santa Fe	Myranda	Cruz	Eagle Rock
+girls	120	5268	Cons. Round 2	1	F	4-0	Leilani	Gonzales	West Valley  (Hemet)	Janellie	Bernal	Colton
+girls	120	5269	Cons. Round 2	1	F	3-0	Chloe	Shi	Mark Keppel	Jacquline	Gonzalez	Quartz Hill
+girls	120	5270	Cons. Round 2	1	D	12-9	Saleth	Ramos	Norwalk	Payton	Gutierrez	Don Antonio Lugo
+girls	120	5271	Cons. Round 2	1	F	0-2	Rosemary	Lugo	Tahquitz	Healane	Phornsovann	Poly Technic  (Long Beach)
+girls	115	5272	Cons. Round 4	1	F	2-7	Allyson	Vasquez Luna	Los Osos	Scarlete	Figueroa	Colton
+girls	115	5273	Cons. Round 4	1	F	6-0	Alani	Sanchez	Chaparral	Kaitlyn	Baxter	Quartz Hill
+girls	115	5274	Cons. Round 4	1	F	9-0	Kinzley	Jones	Chino Hills	Brianna	Butcher	Bonita
+girls	115	5275	Cons. Round 4	1	T	18-1	Jaquie	Villa	Capistrano Valley	Molly	Medlin	Heritage  (Romoland)
+girls	115	5276	Cons. Round 4	1	F	4-0	Aidee	Arroyo	Mission Hills	Tamara	Gallardo	Colton
+girls	115	5277	Cons. Round 4	1	D	5-3	Isabella	Vazquez	Norwalk	Charly	Gonzales	Santa Fe
+girls	115	5278	Cons. Round 4	1	F	3-1	Lilianna	Espinosa	West Valley  (Hemet)	Lisa	Suruy	Citrus Valley
+girls	115	5279	Cons. Round 4	1	F	9-10	Alexah	Saenz	Norwalk	Sage	Patel	Los Osos
+girls	110	5280	Cons. Round 2	1	F	9-3	Mila	Santianna Rodar	Quartz Hill	Liberty	Ramirez	Bonita
+girls	110	5281	Cons. Round 2	1	F	3-0	Natalia	Mendez	Saddleback	Violet	Gomez	Cabrillo/Long Beach
+girls	110	5282	Cons. Round 2	1	D	14-12	Jayla-Jo	Pedroza	Tahquitz	Samantha	Contreras	Oceanside
+girls	110	5283	Cons. Round 2	1	F	3-0	Coral	Vazquez	Norwalk	Sinai	Meza	Jordan High School
+girls	110	5284	Cons. Round 2	1	F	5-8	Katherine	Jones	Los Osos	Chloe	Montelongo	Don Antonio Lugo
+girls	110	5285	Cons. Round 2	1	F	3-0	Victoria	Gonzalez	Apple Valley	Amira	Chyngyz	Woodbridge
+girls	110	5286	Cons. Round 2	1	F	6-0	Kierstyn	Evans	St. Lucy`s	Kaiya	Rodriguez	Santa Fe
+girls	110	5287	Cons. Round 2	1	F	3-0	Jaelynn	Pondivida	Chaparral	Ashley	Santamaria	Diamond Ranch
+girls	105	5288	Cons. Round 2	1	F	12-2	Athena	Benoit	Diamond Ranch	Jordan	Meza	Jordan High School
+girls	105	5289	Cons. Round 2	1	F	5-4	Lily	Armendarez	Indian Springs	Brianna	Ochoa	Indian Springs
+girls	105	5290	Cons. Round 2	1	F	2-10	Amayah	Saenz	Norwalk	Arayah	Suchil	Citrus Valley
+girls	105	5291	Cons. Round 2	1	F	7-0	Maia	Salazar	Quartz Hill	Ximena	Millan	Heritage  (Romoland)
+girls	105	5292	Cons. Round 2	1	T	16-1	Karla	Baeza	Mission Hills	Star	Chu	Citrus Valley
+girls	105	5293	Cons. Round 2	1	F	11-0	Joslyn	Matias	Tahquitz	Jayleen	Preciado	El Rancho
+girls	105	5294	Cons. Round 2	1	D	5-4	Cheyenne	Kelly	Diamond Ranch	Aaria	Flores	Colton
+girls	105	5295	Cons. Round 2	1	F	4-0	Leila	Delmundo	Capistrano Valley	Penelope	Mendez	Saddleback
+girls	235	5296	Quarterfinal	0	INJ	4-0	Aliyah	Cofield	Oceanside	Jaelynn	Garcia	Norwalk
+girls	235	5297	Quarterfinal	0	F	2-1	Alexis	Luna	Santa Fe	Sofia	Morales	Los Osos
+girls	235	5298	Quarterfinal	0	F	6-1	Tayana	Wambulu	Eagle Rock	Natalie	Fuentes	West Covina
+girls	235	5299	Quarterfinal	0	F	3-0	Leyla	Zepata	Santa Fe	Larissa	Dorado	Upland
+girls	235	5300	Cons. Round 3	1	F	7-3	Kristal	Solis	Poly Technic  (Long Beach)	Mia	Garcia	Santa Ana Valley
+girls	235	5301	Cons. Round 3	1	F	5-0	Ximena	Meza	Capistrano Valley	Stephanie	Cervantes	Colton
+girls	235	5302	Cons. Round 3	1	F	3-0	Serenity	Murphy	Apple Valley	Charlotte	Morgan	Quartz Hill
+girls	235	5303	Cons. Round 3	1	F	0-3	Zoey	Almeyda	Santa Fe	Yaretzy	Galindo	Garey
+girls	190	5304	Quarterfinal	0	F	7-0	Estafany	Caballero	Orange	Aziza	Mooraj	Norwalk
+girls	190	5305	Quarterfinal	0	F	7-1	Izabella	Diaz	Santa Fe	Jasmine	Gonzalez	Garey
+girls	190	5306	Quarterfinal	0	F	10-0	Aniyah	Williams	San Gorgonio	Juliet	Montoya	Los Osos
+girls	190	5307	Quarterfinal	0	F	3-0	Pauley	Leon	Apple Valley	Julia	Chavez	Los Altos Hacienda Heights
+girls	190	5308	Cons. Round 3	1	F	7-0	Daniela	Benitez	Tahquitz	Lyra	Garay	Chaparral
+girls	190	5309	Cons. Round 3	1	INJ	0-0	Ahandra	Ramirez	Poly Technic  (Long Beach)	Ashlyn	Briones	Don Antonio Lugo
+girls	190	5310	Cons. Round 3	1	F	3-0	Celene	Burresch	West Covina	Adamari	Aguilar	Mark Keppel
+girls	190	5311	Cons. Round 3	1	F	7-0	Caylee	Sanchez	Upland	Amberly	Cardona	Chaparral
+girls	170	5312	Quarterfinal	0	F	3-0	Sophia	Lopez	Upland	Claire	Duarte	Eagle Rock
+girls	170	5313	Quarterfinal	0	D	3-2	Rosemary	Rezailas	Capistrano Valley	Morgan	Neill	Woodbridge
+girls	170	5314	Quarterfinal	0	F	14-1	Laquoya	Smith-Washington	Chaparral	Madilyn	Salazar	Apple Valley
+girls	170	5315	Quarterfinal	0	F	14-1	Helena-Lee	Acuna	West Covina	Emelia	Defour	Jordan High School
+girls	170	5316	Cons. Round 3	1	F	3-0	Emily	Acosta	Los Osos	Icia	Silva	Don Antonio Lugo
+girls	170	5317	Cons. Round 3	1	F	2-3	Roxanne	Serrato	Santa Fe	Ruth	Vivas	Bonita
+girls	170	5318	Cons. Round 3	1	F	5-0	Aaliyah	Blythe	Chaparral	Ziyara	King	Quartz Hill
+girls	170	5319	Cons. Round 3	1	F	7-0	Nah`Laeyah	Jones	San Gorgonio	Ailaoa	Pati	Poly Technic  (Long Beach)
+girls	155	5320	Quarterfinal	0	F	3-0	Lexie	MacMillan	Citrus Valley	Alexis	Norcott	Tahquitz
+girls	155	5321	Quarterfinal	0	F	2-3	Ruby	De Jesus	Norwalk	Zofia	Dowd	Mission Hills
+girls	155	5322	Quarterfinal	0	F	2-3	Isela	Montes	Chaffey	Yzabella	Ignacio	Norwalk
+girls	155	5323	Quarterfinal	0	F	3-1	Brianna	Gratianne	Colton	Jakailah	Horne	Cabrillo/Long Beach
+girls	155	5324	Cons. Round 3	1	F	11-7	Jane	Roberts	Upland	Lauryn	Aguirre	Chino Hills
+girls	155	5325	Cons. Round 3	1	F	10-0	Alexandria	Pacheco	Santa Fe	Jocelyn	Rodriguez	Garey
+girls	155	5326	Cons. Round 3	1	INJ	4-4	Juliette	Valle	Colton	Misha	Ramos	Indian Springs
+girls	155	5327	Cons. Round 3	1	F	0-3	Scarlett	Smith	Chaparral	Peyton	Fanning	Oceanside
+girls	145	5328	Quarterfinal	0	F	11-0	Briauna	Conley	Tahquitz	Abby	Torres	El Rancho
+girls	145	5329	Quarterfinal	0	F	0-3	Abby	Varela	Woodbridge	Bobbi	Yoneda	Capistrano Valley
+girls	145	5330	Quarterfinal	0	D	12-5	Grace	Davis	San Marino	Eva	Ardron	Poly Technic  (Long Beach)
+girls	145	5331	Quarterfinal	0	D	11-4	Nahla	Mckoy	Santa Fe	Juliana	Chavez	Citrus Valley
+girls	145	5332	Cons. Round 3	1	F	8-0	Chelsea	Almaraz	West Valley  (Hemet)	Kyanna	Wheaton	Chaparral
+girls	145	5333	Cons. Round 3	1	M	10-2	Samantha	Lugo	Chaparral	Angela	Huerta	Upland
+girls	145	5334	Cons. Round 3	1	F	6-0	Giselle	Canares	Garey	Luciana	Sorel	Upland
+girls	145	5335	Cons. Round 3	1	F	6-0	Cynthia	Martinez	Indian Springs	Amairany	Belmont	Fontana
+girls	135	5344	Quarterfinal	0	F	12-4	Haven	Van Gordon	Los Osos	Amerie	Samia	Citrus Valley
+girls	135	5345	Quarterfinal	0	F	15-3	Mya	Lopez	Upland	Bailey	Dugger	Chaparral
+girls	135	5346	Quarterfinal	0	F	3-0	Olivia	Cervantes	Bonita	Melanie	Ledesma	Cabrillo/Long Beach
+girls	135	5347	Quarterfinal	0	F	3-0	Leslie	Quiroz	Colton	Aurora	Strange	Apple Valley
+girls	135	5348	Cons. Round 3	1	F	7-0	Marley	Pati	Poly Technic  (Long Beach)	Jade	Calderon	Garey
+girls	135	5349	Cons. Round 3	1	F	0-3	Dalilah	Castaneda	Norwalk	Cloe	Phung	Mark Keppel
+girls	135	5350	Cons. Round 3	1	F	12-0	Khloee	Martin	Mission Hills	Maral	Erdenesuren	San Marino
+girls	135	5351	Cons. Round 3	1	F	10-2	Elena	Resto	Chaparral	Ilyssa	Owens	Quartz Hill
+girls	130	5352	Quarterfinal	0	F	5-0	Skyler	Ellingworth	Chaparral	Hayden	Heisinger	Oceanside
+girls	130	5353	Quarterfinal	0	F	3-0	Yamile	Vasquez Luna	Los Osos	Dahlia	Garcia	Don Antonio Lugo
+girls	130	5354	Quarterfinal	0	F	6-1	Madeline	Tamanaha	Mark Keppel	Myla	Stiteler	Bonita
+girls	130	5355	Quarterfinal	0	D	11-6	Zoe	Clements	Chino Hills	Briana	Barrera	Mission Hills
+girls	130	5356	Cons. Round 3	1	F	3-0	Alexa	Cruz	Ontario	Abigail	Apadaca	Apple Valley
+girls	130	5357	Cons. Round 3	1	F	4-0	Mia	Cossio Perez	Oceanside	Valentina	Ramos	Citrus Valley
+girls	130	5358	Cons. Round 3	1	F	3-0	Hailey	Tluczek	St. Lucy`s	Audrina	Smith	Colton
+girls	130	5359	Cons. Round 3	1	M	10-2	Hayley	Cortes	St. Lucy`s	Nicole	Edwards	Poly Technic  (Long Beach)
+girls	125	5360	Quarterfinal	0	M	13-0	Madison	Ramirez	Chaparral	Katia	Kachirisky	St. Lucy`s
+girls	125	5361	Quarterfinal	0	F	1-5	Lidia	Bailey	Mission Hills	Emily	Huerta	Chaffey
+girls	125	5362	Quarterfinal	0	F	6-1	Jadien	Mach	Los Osos	Gabrielle	Wright	Tahquitz
+girls	125	5363	Quarterfinal	0	F	3-0	Celeste	Meyer	Oceanside	Ariana	Gutierrez	Heritage  (Romoland)
+girls	125	5364	Cons. Round 3	1	F	3-1	Norel	Cuellar	Colton	Emmarie	Sanchez	Colton
+girls	125	5365	Cons. Round 3	1	D	7-1	Tiffanie	Hernandez	Citrus Valley	Andrea	Hernandez	Santa Fe
+girls	125	5366	Cons. Round 3	1	F	6-3	Jocelyn	Nambo	Garey	Delany	Rodriguez	Santa Ana Valley
+girls	125	5367	Cons. Round 3	1	F	3-3	Sophia	Arroyo	Mission Hills	Gianna	Abrego	Quartz Hill
+girls	120	5368	Quarterfinal	0	F	12-2	Isabella	Ochoa	Santa Fe	Harmony	Powell	Apple Valley
+girls	120	5369	Quarterfinal	0	F	6-0	Kaylahni	Prosser	Tahquitz	Alexis	Brown	Heritage  (Romoland)
+girls	120	5370	Quarterfinal	0	F	8-3	Sofia	Ardila	Chaparral	Diamond	Santiago	Mission Hills
+girls	120	5371	Quarterfinal	0	F	9-1	Savannah	Belmonte	Vista	Kassandra	Martinez	Ontario
+girls	120	5372	Cons. Round 3	1	T	21-6	Mia	Mendez	Chino Hills	Erika	Lucas-Medina	Los Osos
+girls	120	5373	Cons. Round 3	1	FF	0-0	Melonie	Magana	Santa Fe	Ashley	Ordenana	Chino Hills
+girls	120	5374	Cons. Round 3	1	F	6-1	Chloe	Shi	Mark Keppel	Leilani	Gonzales	West Valley  (Hemet)
+girls	120	5375	Cons. Round 3	1	D	3-0	Saleth	Ramos	Norwalk	Rosemary	Lugo	Tahquitz
+girls	115	5376	Quarterfinal	0	T	17-2	Aya	Yoshitake	San Marino	Audrianna	Aguilar	West Covina
+girls	115	5377	Quarterfinal	0	F	9-5	Ciara	Sand	Citrus Valley	Lynn	Garcia	Bonita
+girls	115	5378	Quarterfinal	0	F	7-8	Victoria	Romero	Santa Fe	Makenna	Clark	Diamond Ranch
+girls	115	5379	Quarterfinal	0	F	18-5	Rebecca	Dezan	Upland	Athena	Alva	Chaparral
+girls	115	5380	Cons. Round 5	1	MF	8-0	Alani	Sanchez	Chaparral	Allyson	Vasquez Luna	Los Osos
+girls	115	5381	Cons. Round 5	1	D	11-6	Jaquie	Villa	Capistrano Valley	Kinzley	Jones	Chino Hills
+girls	115	5382	Cons. Round 5	1	M	9-1	Aidee	Arroyo	Mission Hills	Isabella	Vazquez	Norwalk
+girls	115	5383	Cons. Round 5	1	F	3-3	Lilianna	Espinosa	West Valley  (Hemet)	Alexah	Saenz	Norwalk
+girls	110	5384	Quarterfinal	0	T	17-1	Adalyn	Lam-Lo	Woodbridge	Natalie	Hue	Capistrano Valley
+girls	110	5385	Quarterfinal	0	D	5-3	Brianna	Chan	Santa Fe	Kenzie	Berry	Upland
+girls	110	5386	Quarterfinal	0	F	6-1	Juliana	Reyes	Cabrillo/Long Beach	Kimberly	Acevedo	Mission Hills
+girls	110	5387	Quarterfinal	0	F	9-1	Nicole	Comia	Poly Technic  (Long Beach)	Gabriella	Rocha	Colton
+girls	110	5388	Cons. Round 3	1	D	9-6	Mila	Santianna Rodar	Quartz Hill	Natalia	Mendez	Saddleback
+girls	110	5389	Cons. Round 3	1	F	3-0	Coral	Vazquez	Norwalk	Jayla-Jo	Pedroza	Tahquitz
+girls	110	5390	Cons. Round 3	1	F	3-0	Victoria	Gonzalez	Apple Valley	Katherine	Jones	Los Osos
+girls	110	5391	Cons. Round 3	1	F	7-1	Jaelynn	Pondivida	Chaparral	Kierstyn	Evans	St. Lucy`s
+girls	105	5392	Quarterfinal	0	F	7-0	Riley	Pestanas	Poly Technic  (Long Beach)	Desiree	Salazar	Quartz Hill
+girls	105	5393	Quarterfinal	0	F	2-6	Adana	Estrada	Norwalk	Giselle	Miranda	Los Osos
+girls	105	5394	Quarterfinal	0	F	3-0	Melanie	Bermudez	Orange	Alexis	Abrego	Apple Valley
+girls	105	5395	Quarterfinal	0	F	2-5	Kiara	Fernandez	Santa Fe	Sofia	Manibog	San Marino
+girls	105	5396	Cons. Round 3	1	F	3-0	Lily	Armendarez	Indian Springs	Athena	Benoit	Diamond Ranch
+girls	105	5397	Cons. Round 3	1	F	7-7	Amayah	Saenz	Norwalk	Maia	Salazar	Quartz Hill
+girls	105	5398	Cons. Round 3	1	F	4-0	Joslyn	Matias	Tahquitz	Karla	Baeza	Mission Hills
+girls	105	5399	Cons. Round 3	1	F	9-1	Cheyenne	Kelly	Diamond Ranch	Leila	Delmundo	Capistrano Valley
+girls	235	5408	Cons. Round 4	1	F	0-0	Kristal	Solis	Poly Technic  (Long Beach)	Sofia	Morales	Los Osos
+girls	235	5409	Cons. Round 4	1	FF	0-0	Ximena	Meza	Capistrano Valley	Jaelynn	Garcia	Norwalk
+girls	235	5410	Cons. Round 4	1	F	5-1	Larissa	Dorado	Upland	Serenity	Murphy	Apple Valley
+girls	235	5411	Cons. Round 4	1	F	3-1	Natalie	Fuentes	West Covina	Zoey	Almeyda	Santa Fe
+girls	190	5412	Cons. Round 4	1	F	7-0	Daniela	Benitez	Tahquitz	Jasmine	Gonzalez	Garey
+girls	190	5413	Cons. Round 4	1	FF	0-0	Ahandra	Ramirez	Poly Technic  (Long Beach)	Aziza	Mooraj	Norwalk
+girls	190	5414	Cons. Round 4	1	D	6-0	Julia	Chavez	Los Altos Hacienda Heights	Celene	Burresch	West Covina
+girls	190	5415	Cons. Round 4	1	F	9-0	Caylee	Sanchez	Upland	Juliet	Montoya	Los Osos
+girls	170	5416	Cons. Round 4	1	D	4-3	Emily	Acosta	Los Osos	Morgan	Neill	Woodbridge
+girls	170	5417	Cons. Round 4	1	F	0-0	Claire	Duarte	Eagle Rock	Roxanne	Serrato	Santa Fe
+girls	170	5418	Cons. Round 4	1	F	12-0	Emelia	Defour	Jordan High School	Aaliyah	Blythe	Chaparral
+girls	170	5419	Cons. Round 4	1	F	3-0	Nah`Laeyah	Jones	San Gorgonio	Madilyn	Salazar	Apple Valley
+girls	155	5420	Cons. Round 4	1	F	7-0	Zofia	Dowd	Mission Hills	Jane	Roberts	Upland
+girls	155	5421	Cons. Round 4	1	F	4-0	Alexis	Norcott	Tahquitz	Alexandria	Pacheco	Santa Fe
+girls	155	5422	Cons. Round 4	1	FF	0-0	Juliette	Valle	Colton	Jakailah	Horne	Cabrillo/Long Beach
+girls	155	5423	Cons. Round 4	1	FF	0-0	Scarlett	Smith	Chaparral	Yzabella	Ignacio	Norwalk
+girls	145	5424	Cons. Round 4	1	D	5-4	Chelsea	Almaraz	West Valley  (Hemet)	Bobbi	Yoneda	Capistrano Valley
+girls	145	5425	Cons. Round 4	1	F	9-0	Abby	Torres	El Rancho	Samantha	Lugo	Chaparral
+girls	145	5426	Cons. Round 4	1	F	3-2	Juliana	Chavez	Citrus Valley	Giselle	Canares	Garey
+girls	145	5427	Cons. Round 4	1	F	3-0	Eva	Ardron	Poly Technic  (Long Beach)	Cynthia	Martinez	Indian Springs
+girls	135	5432	Cons. Round 4	1	F	5-0	Bailey	Dugger	Chaparral	Marley	Pati	Poly Technic  (Long Beach)
+girls	135	5433	Cons. Round 4	1	FF	0-0	Amerie	Samia	Citrus Valley	Dalilah	Castaneda	Norwalk
+girls	135	5434	Cons. Round 4	1	F	18-16	Khloee	Martin	Mission Hills	Aurora	Strange	Apple Valley
+girls	135	5435	Cons. Round 4	1	F	3-0	Elena	Resto	Chaparral	Melanie	Ledesma	Cabrillo/Long Beach
+girls	130	5436	Cons. Round 4	1	FF	0-0	Alexa	Cruz	Ontario	Dahlia	Garcia	Don Antonio Lugo
+girls	130	5437	Cons. Round 4	1	F	3-0	Hayden	Heisinger	Oceanside	Mia	Cossio Perez	Oceanside
+girls	130	5438	Cons. Round 4	1	F	6-1	Briana	Barrera	Mission Hills	Hailey	Tluczek	St. Lucy`s
+girls	130	5439	Cons. Round 4	1	T	20-4	Hayley	Cortes	St. Lucy`s	Myla	Stiteler	Bonita
+girls	125	5440	Cons. Round 4	1	T	17-2	Emily	Huerta	Chaffey	Norel	Cuellar	Colton
+girls	125	5441	Cons. Round 4	1	F	5-0	Katia	Kachirisky	St. Lucy`s	Tiffanie	Hernandez	Citrus Valley
+girls	125	5442	Cons. Round 4	1	F	3-0	Ariana	Gutierrez	Heritage  (Romoland)	Jocelyn	Nambo	Garey
+girls	125	5443	Cons. Round 4	1	F	3-0	Gabrielle	Wright	Tahquitz	Sophia	Arroyo	Mission Hills
+girls	120	5444	Cons. Round 4	1	F	3-0	Alexis	Brown	Heritage  (Romoland)	Mia	Mendez	Chino Hills
+girls	120	5445	Cons. Round 4	1	F	3-4	Melonie	Magana	Santa Fe	Harmony	Powell	Apple Valley
+girls	120	5446	Cons. Round 4	1	F	3-0	Kassandra	Martinez	Ontario	Chloe	Shi	Mark Keppel
+girls	120	5447	Cons. Round 4	1	FF	0-0	Diamond	Santiago	Mission Hills	Saleth	Ramos	Norwalk
+girls	115	5449	Cons. Round 6	1	F	3-0	Jaquie	Villa	Capistrano Valley	Athena	Alva	Chaparral
+girls	115	5450	Cons. Round 6	1	F	10-1	Audrianna	Aguilar	West Covina	Aidee	Arroyo	Mission Hills
+girls	115	5451	Cons. Round 6	1	F	3-0	Lynn	Garcia	Bonita	Lilianna	Espinosa	West Valley  (Hemet)
+girls	110	5452	Cons. Round 4	1	F	8-0	Kenzie	Berry	Upland	Mila	Santianna Rodar	Quartz Hill
+girls	110	5453	Cons. Round 4	1	FF	0-0	Natalie	Hue	Capistrano Valley	Coral	Vazquez	Norwalk
+girls	110	5454	Cons. Round 4	1	T	19-0	Gabriella	Rocha	Colton	Victoria	Gonzalez	Apple Valley
+girls	110	5455	Cons. Round 4	1	F	3-0	Jaelynn	Pondivida	Chaparral	Kimberly	Acevedo	Mission Hills
+girls	105	5456	Cons. Round 4	1	F	6-0	Giselle	Miranda	Los Osos	Lily	Armendarez	Indian Springs
+girls	105	5457	Cons. Round 4	1	FF	0-0	Desiree	Salazar	Quartz Hill	Amayah	Saenz	Norwalk
+girls	105	5458	Cons. Round 4	1	F	3-6	Joslyn	Matias	Tahquitz	Sofia	Manibog	San Marino
+girls	105	5459	Cons. Round 4	1	F	10-0	Alexis	Abrego	Apple Valley	Cheyenne	Kelly	Diamond Ranch
+girls	235	5464	Semifinal	0	F	0-3	Aliyah	Cofield	Oceanside	Alexis	Luna	Santa Fe
+girls	235	5465	Semifinal	0	F	3-0	Tayana	Wambulu	Eagle Rock	Leyla	Zepata	Santa Fe
+girls	235	5466	Cons. Round 5	1	F	4-0	Kristal	Solis	Poly Technic  (Long Beach)	Ximena	Meza	Capistrano Valley
+girls	235	5467	Cons. Round 5	1	F	3-3	Natalie	Fuentes	West Covina	Larissa	Dorado	Upland
+girls	190	5468	Semifinal	0	F	0-0	Estafany	Caballero	Orange	Izabella	Diaz	Santa Fe
+girls	190	5469	Semifinal	0	T	19-2	Pauley	Leon	Apple Valley	Aniyah	Williams	San Gorgonio
+girls	190	5470	Cons. Round 5	1	D	6-2	Daniela	Benitez	Tahquitz	Ahandra	Ramirez	Poly Technic  (Long Beach)
+girls	190	5471	Cons. Round 5	1	F	2-3	Julia	Chavez	Los Altos Hacienda Heights	Caylee	Sanchez	Upland
+girls	170	5472	Semifinal	0	F	6-0	Sophia	Lopez	Upland	Rosemary	Rezailas	Capistrano Valley
+girls	170	5473	Semifinal	0	F	3-0	Helena-Lee	Acuna	West Covina	Laquoya	Smith-Washington	Chaparral
+girls	170	5474	Cons. Round 5	1	F	2-0	Claire	Duarte	Eagle Rock	Emily	Acosta	Los Osos
+girls	170	5475	Cons. Round 5	1	F	3-0	Emelia	Defour	Jordan High School	Nah`Laeyah	Jones	San Gorgonio
+girls	155	5476	Semifinal	0	FF	0-0	Lexie	MacMillan	Citrus Valley	Ruby	De Jesus	Norwalk
+girls	155	5477	Semifinal	0	T	15-0	Isela	Montes	Chaffey	Brianna	Gratianne	Colton
+girls	155	5478	Cons. Round 5	1	F	0-3	Alexis	Norcott	Tahquitz	Zofia	Dowd	Mission Hills
+girls	155	5479	Cons. Round 5	1	F	5-1	Scarlett	Smith	Chaparral	Juliette	Valle	Colton
+girls	145	5480	Semifinal	0	F	4-0	Briauna	Conley	Tahquitz	Abby	Varela	Woodbridge
+girls	145	5481	Semifinal	0	D	10-7	Grace	Davis	San Marino	Nahla	Mckoy	Santa Fe
+girls	145	5482	Cons. Round 5	1	F	3-0	Chelsea	Almaraz	West Valley  (Hemet)	Abby	Torres	El Rancho
+girls	145	5483	Cons. Round 5	1	D	1-0	Juliana	Chavez	Citrus Valley	Eva	Ardron	Poly Technic  (Long Beach)
+girls	135	5488	Semifinal	0	M	9-0	Mya	Lopez	Upland	Haven	Van Gordon	Los Osos
+girls	135	5489	Semifinal	0	D	4-1	Olivia	Cervantes	Bonita	Leslie	Quiroz	Colton
+girls	135	5490	Cons. Round 5	1	F	7-0	Bailey	Dugger	Chaparral	Amerie	Samia	Citrus Valley
+girls	135	5491	Cons. Round 5	1	F	3-0	Elena	Resto	Chaparral	Khloee	Martin	Mission Hills
+girls	130	5492	Semifinal	0	F	3-0	Skyler	Ellingworth	Chaparral	Yamile	Vasquez Luna	Los Osos
+girls	130	5493	Semifinal	0	F	3-0	Madeline	Tamanaha	Mark Keppel	Zoe	Clements	Chino Hills
+girls	130	5494	Cons. Round 5	1	F	7-3	Hayden	Heisinger	Oceanside	Alexa	Cruz	Ontario
+girls	130	5495	Cons. Round 5	1	D	7-4	Hayley	Cortes	St. Lucy`s	Briana	Barrera	Mission Hills
+girls	125	5496	Semifinal	0	F	9-4	Madison	Ramirez	Chaparral	Lidia	Bailey	Mission Hills
+girls	125	5497	Semifinal	0	F	11-5	Celeste	Meyer	Oceanside	Jadien	Mach	Los Osos
+girls	125	5498	Cons. Round 5	1	F	7-0	Emily	Huerta	Chaffey	Katia	Kachirisky	St. Lucy`s
+girls	125	5499	Cons. Round 5	1	F	7-5	Gabrielle	Wright	Tahquitz	Ariana	Gutierrez	Heritage  (Romoland)
+girls	120	5500	Semifinal	0	D	8-5	Isabella	Ochoa	Santa Fe	Kaylahni	Prosser	Tahquitz
+girls	120	5501	Semifinal	0	F	18-6	Savannah	Belmonte	Vista	Sofia	Ardila	Chaparral
+girls	120	5502	Cons. Round 5	1	D	9-2	Alexis	Brown	Heritage  (Romoland)	Melonie	Magana	Santa Fe
+girls	120	5503	Cons. Round 5	1	D	6-1	Kassandra	Martinez	Ontario	Diamond	Santiago	Mission Hills
+girls	115	5504	Semifinal	0	T	20-2	Aya	Yoshitake	San Marino	Ciara	Sand	Citrus Valley
+girls	115	5505	Semifinal	0	T	19-4	Rebecca	Dezan	Upland	Victoria	Romero	Santa Fe
+girls	115	5506	Cons. Round 7	1	FF	0-0	Jaquie	Villa	Capistrano Valley	Forfeit		
+girls	115	5507	Cons. Round 7	1	F	7-2	Lynn	Garcia	Bonita	Audrianna	Aguilar	West Covina
+girls	110	5508	Semifinal	0	MF	0-0	Adalyn	Lam-Lo	Woodbridge	Brianna	Chan	Santa Fe
+girls	110	5509	Semifinal	0	F	9-3	Nicole	Comia	Poly Technic  (Long Beach)	Juliana	Reyes	Cabrillo/Long Beach
+girls	110	5510	Cons. Round 5	1	F	9-0	Natalie	Hue	Capistrano Valley	Kenzie	Berry	Upland
+girls	110	5511	Cons. Round 5	1	F	10-0	Jaelynn	Pondivida	Chaparral	Gabriella	Rocha	Colton
+girls	105	5512	Semifinal	0	FF	0-0	Riley	Pestanas	Poly Technic  (Long Beach)	Adana	Estrada	Norwalk
+girls	105	5513	Semifinal	0	T	17-0	Kiara	Fernandez	Santa Fe	Melanie	Bermudez	Orange
+girls	105	5514	Cons. Round 5	1	T	18-0	Giselle	Miranda	Los Osos	Desiree	Salazar	Quartz Hill
+girls	105	5515	Cons. Round 5	1	F	2-0	Alexis	Abrego	Apple Valley	Joslyn	Matias	Tahquitz
+girls	235	5520	Cons. Semi	1	F	5-0	Kristal	Solis	Poly Technic  (Long Beach)	Leyla	Zepata	Santa Fe
+girls	235	5521	Cons. Semi	1	F	0-0	Alexis	Luna	Santa Fe	Natalie	Fuentes	West Covina
+girls	190	5522	Cons. Semi	1	M	14-6	Aniyah	Williams	San Gorgonio	Daniela	Benitez	Tahquitz
+girls	190	5523	Cons. Semi	1	M	12-4	Izabella	Diaz	Santa Fe	Julia	Chavez	Los Altos Hacienda Heights
+girls	170	5524	Cons. Semi	1	F	1-7	Claire	Duarte	Eagle Rock	Laquoya	Smith-Washington	Chaparral
+girls	170	5525	Cons. Semi	1	F	3-0	Emelia	Defour	Jordan High School	Rosemary	Rezailas	Capistrano Valley
+girls	155	5526	Cons. Semi	1	F	7-0	Brianna	Gratianne	Colton	Alexis	Norcott	Tahquitz
+girls	155	5527	Cons. Semi	1	FF	0-0	Scarlett	Smith	Chaparral	Ruby	De Jesus	Norwalk
+girls	145	5528	Cons. Semi	1	M	12-2	Nahla	Mckoy	Santa Fe	Chelsea	Almaraz	West Valley  (Hemet)
+girls	145	5529	Cons. Semi	1	F	4-0	Abby	Varela	Woodbridge	Juliana	Chavez	Citrus Valley
+girls	135	5532	Cons. Semi	1	F	2-0	Leslie	Quiroz	Colton	Bailey	Dugger	Chaparral
+girls	135	5533	Cons. Semi	1	F	3-0	Haven	Van Gordon	Los Osos	Elena	Resto	Chaparral
+girls	130	5534	Cons. Semi	1	F	11-2	Zoe	Clements	Chino Hills	Hayden	Heisinger	Oceanside
+girls	130	5535	Cons. Semi	1	D	9-4	Hayley	Cortes	St. Lucy`s	Yamile	Vasquez Luna	Los Osos
+girls	125	5536	Cons. Semi	1	T	21-3	Jadien	Mach	Los Osos	Emily	Huerta	Chaffey
+girls	125	5537	Cons. Semi	1	F	3-1	Gabrielle	Wright	Tahquitz	Lidia	Bailey	Mission Hills
+girls	120	5538	Cons. Semi	1	D	4-0	Sofia	Ardila	Chaparral	Alexis	Brown	Heritage  (Romoland)
+girls	120	5539	Cons. Semi	1	F	3-6	Kassandra	Martinez	Ontario	Kaylahni	Prosser	Tahquitz
+girls	115	5540	Cons. Semi	1	F	7-0	Ciara	Sand	Citrus Valley	Jaquie	Villa	Capistrano Valley
+girls	115	5541	Cons. Semi	1	F	8-1	Victoria	Romero	Santa Fe	Lynn	Garcia	Bonita
+girls	110	5542	Cons. Semi	1	F	8-4	Juliana	Reyes	Cabrillo/Long Beach	Natalie	Hue	Capistrano Valley
+girls	110	5543	Cons. Semi	1	MF	0-0	Jaelynn	Pondivida	Chaparral	Brianna	Chan	Santa Fe
+girls	105	5544	Cons. Semi	1	M	13-0	Giselle	Miranda	Los Osos	Melanie	Bermudez	Orange
+girls	105	5545	Cons. Semi	1	FF	0-0	Alexis	Abrego	Apple Valley	Adana	Estrada	Norwalk
+girls	235	5548	1st Place Match	0	F	2-3	Aliyah	Cofield	Oceanside	Tayana	Wambulu	Eagle Rock
+girls	235	5549	3rd Place Match	1	F	5-1	Alexis	Luna	Santa Fe	Kristal	Solis	Poly Technic  (Long Beach)
+girls	235	5550	5th Place Match	1	MF	0-0	Natalie	Fuentes	West Covina	Leyla	Zepata	Santa Fe
+girls	235	5551	7th Place Match	1	F	3-1	Larissa	Dorado	Upland	Ximena	Meza	Capistrano Valley
+girls	190	5552	1st Place Match	0	F	9-2	Estafany	Caballero	Orange	Pauley	Leon	Apple Valley
+girls	190	5553	3rd Place Match	1	F	3-0	Aniyah	Williams	San Gorgonio	Izabella	Diaz	Santa Fe
+girls	190	5554	5th Place Match	1	F	3-0	Daniela	Benitez	Tahquitz	Julia	Chavez	Los Altos Hacienda Heights
+girls	190	5555	7th Place Match	1	F	0-3	Ahandra	Ramirez	Poly Technic  (Long Beach)	Caylee	Sanchez	Upland
+girls	170	5556	1st Place Match	0	D	3-2	Sophia	Lopez	Upland	Helena-Lee	Acuna	West Covina
+girls	170	5557	3rd Place Match	1	D	9-4	Claire	Duarte	Eagle Rock	Emelia	Defour	Jordan High School
+girls	170	5558	5th Place Match	1	MF	0-0	Rosemary	Rezailas	Capistrano Valley	Laquoya	Smith-Washington	Chaparral
+girls	170	5559	7th Place Match	1	M	15-3	Emily	Acosta	Los Osos	Nah`Laeyah	Jones	San Gorgonio
+girls	155	5560	1st Place Match	0	F	3-4	Isela	Montes	Chaffey	Lexie	MacMillan	Citrus Valley
+girls	155	5561	3rd Place Match	1	F	3-0	Brianna	Gratianne	Colton	Scarlett	Smith	Chaparral
+girls	155	5562	5th Place Match	1	FF	0-0	Alexis	Norcott	Tahquitz	Ruby	De Jesus	Norwalk
+girls	155	5563	7th Place Match	1	F	3-0	Zofia	Dowd	Mission Hills	Juliette	Valle	Colton
+girls	145	5564	1st Place Match	0	F	0-0	Briauna	Conley	Tahquitz	Grace	Davis	San Marino
+girls	145	5565	3rd Place Match	1	M	10-1	Abby	Varela	Woodbridge	Nahla	Mckoy	Santa Fe
+girls	145	5566	5th Place Match	1	F	0-1	Juliana	Chavez	Citrus Valley	Chelsea	Almaraz	West Valley  (Hemet)
+girls	145	5567	7th Place Match	1	F	3-0	Eva	Ardron	Poly Technic  (Long Beach)	Abby	Torres	El Rancho
+girls	135	5572	1st Place Match	0	D	5-1	Olivia	Cervantes	Bonita	Mya	Lopez	Upland
+girls	135	5573	3rd Place Match	1	F	2-6	Haven	Van Gordon	Los Osos	Leslie	Quiroz	Colton
+girls	135	5574	5th Place Match	1	FF	0-0	Bailey	Dugger	Chaparral	Elena	Resto	Chaparral
+girls	135	5575	7th Place Match	1	F	1-3	Amerie	Samia	Citrus Valley	Khloee	Martin	Mission Hills
+girls	130	5576	1st Place Match	0	F	3-0	Skyler	Ellingworth	Chaparral	Madeline	Tamanaha	Mark Keppel
+girls	130	5577	3rd Place Match	1	F	7-5	Zoe	Clements	Chino Hills	Hayley	Cortes	St. Lucy`s
+girls	130	5578	5th Place Match	1	MF	0-0	Yamile	Vasquez Luna	Los Osos	Hayden	Heisinger	Oceanside
+girls	130	5579	7th Place Match	1	F	9-0	Briana	Barrera	Mission Hills	Alexa	Cruz	Ontario
+girls	125	5580	1st Place Match	0	D	7-2	Celeste	Meyer	Oceanside	Madison	Ramirez	Chaparral
+girls	125	5581	3rd Place Match	1	D	8-7	Jadien	Mach	Los Osos	Gabrielle	Wright	Tahquitz
+girls	125	5582	5th Place Match	1	F	3-1	Emily	Huerta	Chaffey	Lidia	Bailey	Mission Hills
+girls	125	5583	7th Place Match	1	M	11-2	Ariana	Gutierrez	Heritage  (Romoland)	Katia	Kachirisky	St. Lucy`s
+girls	120	5584	1st Place Match	0	F	7-1	Savannah	Belmonte	Vista	Isabella	Ochoa	Santa Fe
+girls	120	5585	3rd Place Match	1	F	7-0	Sofia	Ardila	Chaparral	Kassandra	Martinez	Ontario
+girls	120	5586	5th Place Match	1	F	2-5	Alexis	Brown	Heritage  (Romoland)	Kaylahni	Prosser	Tahquitz
+girls	120	5587	7th Place Match	1	D	5-1	Diamond	Santiago	Mission Hills	Melonie	Magana	Santa Fe
+girls	115	5588	1st Place Match	0	D	7-1	Rebecca	Dezan	Upland	Aya	Yoshitake	San Marino
+girls	115	5589	3rd Place Match	1	F	4-0	Ciara	Sand	Citrus Valley	Victoria	Romero	Santa Fe
+girls	115	5590	5th Place Match	1	F	10-0	Lynn	Garcia	Bonita	Jaquie	Villa	Capistrano Valley
+girls	115	5591	7th Place Match	1	FF	0-0	Audrianna	Aguilar	West Covina	Forfeit		
+girls	110	5592	1st Place Match	0	F	5-0	Adalyn	Lam-Lo	Woodbridge	Nicole	Comia	Poly Technic  (Long Beach)
+girls	110	5593	3rd Place Match	1	F	6-0	Juliana	Reyes	Cabrillo/Long Beach	Jaelynn	Pondivida	Chaparral
+girls	110	5594	5th Place Match	1	MF	0-0	Natalie	Hue	Capistrano Valley	Brianna	Chan	Santa Fe
+girls	110	5595	7th Place Match	1	F	3-0	Gabriella	Rocha	Colton	Kenzie	Berry	Upland
+girls	105	5596	1st Place Match	0	D	11-4	Riley	Pestanas	Poly Technic  (Long Beach)	Kiara	Fernandez	Santa Fe
+girls	105	5597	3rd Place Match	1	F	3-0	Giselle	Miranda	Los Osos	Alexis	Abrego	Apple Valley
+girls	105	5598	5th Place Match	1	FF	0-0	Melanie	Bermudez	Orange	Adana	Estrada	Norwalk
+girls	105	5599	7th Place Match	1	F	2-9	Desiree	Salazar	Quartz Hill	Joslyn	Matias	Tahquitz

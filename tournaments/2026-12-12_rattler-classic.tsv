@@ -1,0 +1,819 @@
+# event: Rattler Classic (Rancho Mirage HS)
+# date: 2026-12-12
+# source: flowrestling event-hub 16486762, scraped 2026-12-15
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	F	3-0	Luke	Terrell	Yucca Valley	Isaac	Kang	Arlington
+boys	106	2	Champ. Round 1	0	F	13-2	Logan	Rivera	Palm Springs	Hector	Medina	Cathedral City
+boys	106	3	Champ. Round 1	0	F	3-0	Jude	Meza	Redlands	Diego	Lara	Nuview Bridge
+boys	106	4	Champ. Round 1	0	F	16-3	Branden	Urena	Adelanto	William	Hoover	Riverside Poly
+boys	106	5	Champ. Round 1	0	F	3-0	Aiden	Gillam	Hamilton Anza	Presley	Jiron	Hemet
+boys	113	6	Champ. Round 1	0	F	3-0	Anthony	Garcia	Redlands	Chase	Berkeley	Xavier College Preparatory
+boys	113	7	Champ. Round 1	0	F	3-0	Michael	Tennison	Yucca Valley	Jayden	Soto	Arlington
+boys	113	8	Champ. Round 1	0	T	16-0	Martin	Anthony Del Rio	Rancho Verde	Christopher	Andrade	La Quinta l (La Quinta)
+boys	120	9	Champ. Round 1	0	F	5-3	Ander	Sanchez	La Quinta l (La Quinta)	Alonzo	Miranda	Adelanto
+boys	120	10	Champ. Round 1	0	F	11-8	Sebastian	Lanik-Campos	Hamilton Anza	Zhai	Phifer	Arrowhead Christian Academy
+boys	120	11	Champ. Round 1	0	F	3-0	Lincoln	Montes	Riverside Poly	Tang	Yang	Banning
+boys	120	12	Champ. Round 1	0	M	14-4	Victor	Moran	Indio	Acen	Dulaney	Hamilton Anza
+boys	126	13	Champ. Round 1	0	F	6-0	Mariano	Ramirez	Yucca Valley	Garrett	Leonard	Banning
+boys	126	14	Champ. Round 1	0	F	15-1	Cedrick	Kennedy	Arlington	James	Oliva	La Quinta l (La Quinta)
+boys	126	15	Champ. Round 1	0	M	20-11	Cesor	Medrano	Adelanto	Jonathan	Woods	Desert Hot Springs
+boys	126	16	Champ. Round 1	0	F	3-0	Dean	Gaxiola	Riverside Poly	Isaac	Ruiz	Southwest
+boys	126	17	Champ. Round 1	0	F	6-0	Blake	Ellis	Hemet	Esteban	Bobadilla	Indio
+boys	126	18	Champ. Round 1	0	F	3-0	Andy	Gonzalez	Grand Terrace	Logan	Shepherd	Nuview Bridge
+boys	132	19	Champ. Round 1	0	F	11-0	Bodhi	Freimuth	Redlands	Jameson	Fox	Yucca Valley
+boys	132	20	Champ. Round 1	0	F	2-3	Zachary	Zavala	Grand Terrace	Maximus	Rickert	Indio
+boys	132	21	Champ. Round 1	0	F	5-3	Anthony	Villarreal	Rancho Mirage	Neko	Fitzpatrick	Desert Mirage
+boys	132	22	Champ. Round 1	0	F	7-0	Edward	Thomas	Indio	James	Stewart	Riverside Poly
+boys	138	23	Champ. Round 1	0	F	11-0	Edward	Ramirez	Rancho Mirage	Arrow	Chandrasen	Arrowhead Christian Academy
+boys	138	24	Champ. Round 1	0	D	10-7	Shane	Eskay	Redlands	Josier	Castro Vega	Desert Mirage
+boys	138	25	Champ. Round 1	0	F	3-0	Julian	Bello	Cathedral City	Nicolas	Zavala	Perris
+boys	138	26	Champ. Round 1	0	M	8-0	Derek	Valencia	Rancho Mirage	Diego	Perez Tejada	Southwest
+boys	138	27	Champ. Round 1	0	F	3-0	Jack	Oosten	Arrowhead Christian Academy	Dominic	Roman	La Quinta l (La Quinta)
+boys	138	28	Champ. Round 1	0	F	3-0	Joshua	Vidales	Adelanto	felix	romero	Palm Springs
+boys	144	29	Champ. Round 1	0	F	15-2	Manny	Silva	Palm Springs	Joel	Magana	Desert Mirage
+boys	144	30	Champ. Round 1	0	F	7-0	David	Odenbaugh	Arrowhead Christian Academy	Tanner	Ortiz	Xavier College Preparatory
+boys	144	31	Champ. Round 1	0	F	18-3	Raul	Jauregui Iii	Redlands	Juan	Bello	Cathedral City
+boys	144	32	Champ. Round 1	0	F	1-3	Esteban	Lopez	Hamilton Anza	Dakota	Lynn	Hemet
+boys	150	33	Champ. Round 1	0	F	8-4	Kevin	Fabela	Calexico	Mathew	Elia	Xavier College Preparatory
+boys	150	34	Champ. Round 1	0	T	18-2	Sergio	Romero	Rancho Mirage	oscar	ortiz	Hemet
+boys	150	35	Champ. Round 1	0	F	3-0	Joaquin	Acosta	Cathedral City	Reyden	Her	Nuview Bridge
+boys	150	36	Champ. Round 1	0	F	3-0	Jacob	Taylor	Arrowhead Christian Academy	Damian	Valverde	Rancho Mirage
+boys	150	37	Champ. Round 1	0	F	11-4	Rafael	Cruz	Indio	Noah	Riedell	Riverside Poly
+boys	150	38	Champ. Round 1	0	F	7-0	Brandon	Sandoval	Rancho Mirage	Christopher	Jimenez	Arlington
+boys	150	39	Champ. Round 1	0	F	9-0	Ethan	Barrera	Desert Hot Springs	Elias	Calderon	Grand Terrace
+boys	150	40	Champ. Round 1	0	F	16-12	Pete	Franz-Wilson	Cathedral City	Brian	Rocha	Desert Mirage
+boys	157	41	Champ. Round 1	0	F	10-0	Gavin	Helm	Arlington	Ayden	Pedersen	Hamilton Anza
+boys	157	42	Champ. Round 1	0	T	19-3	Wyatt	Fowler	Yucca Valley	Dilver	Ramirez	Palm Springs
+boys	157	43	Champ. Round 1	0	F	6-0	Ramses	Vasquez	Redlands	Xyler	Sese	Rancho Mirage
+boys	157	44	Champ. Round 1	0	F	3-0	Jayden	Salgado	Banning	Jayson	House	Hamilton Anza
+boys	165	45	Champ. Round 1	0	F	7-3	Oscar	Barrios	Arlington	Andy	Hernandez	Palm Springs
+boys	165	46	Champ. Round 1	0	F	7-0	Diego	Marquez	Hamilton Anza	Javier	Villagran Rios	Rancho Verde
+boys	165	47	Champ. Round 1	0	F	6-1	Noah	Calderon	Grand Terrace	Xavier	Apodaca	Cathedral City
+boys	165	48	Champ. Round 1	0	F	5-0	Ezra	Bergman	Hamilton Anza	Will	Castleberry	Rancho Mirage
+boys	165	49	Champ. Round 1	0	F	9-3	Nestor	Corona	Palm Springs	Ricardo	Chico	Perris
+boys	175	50	Champ. Round 1	0	T	19-4	Johnny	Rangel	Adelanto	Isiah	Flores	Cathedral City
+boys	175	51	Champ. Round 1	0	F	9-0	Seth	Reppond	Hemet	Ethan	Letterly	Arrowhead Christian Academy
+boys	175	52	Champ. Round 1	0	F	6-3	Joshua	Marquez	Arlington	Jacob	Vega	Redlands
+boys	175	53	Champ. Round 1	0	F	7-3	Antonio	Acuna	Hamilton Anza	angel	contreras	Arlington
+boys	175	54	Champ. Round 1	0	F	7-3	Xavier	Roman	La Quinta l (La Quinta)	Nathan	Sebastian	Perris
+boys	175	55	Champ. Round 1	0	F	10-2	Adrian	Nunez	Desert Mirage	Jonah	Gonzalez	Rancho Mirage
+boys	190	56	Champ. Round 1	0	F	13-2	Stephen	Wisniewski	Banning	Kai	Salazar	Hemet
+boys	190	57	Champ. Round 1	0	F	7-0	Damian	Rodriguez	Rancho Mirage	Adam	Chan	La Quinta l (La Quinta)
+boys	215	58	Champ. Round 1	0	F	6-0	Anthony	Aguirre	Rancho Mirage	Jonathan	Gonzalez	Arlington
+boys	215	59	Champ. Round 1	0	F	7-0	Silas	Moxley	Hamilton Anza	Santiago	Lara	Cathedral City
+boys	285	60	Champ. Round 1	0	F	3-0	Wyatt	Kirch	Hemet	Preston	Burton	Nuview Bridge
+boys	285	61	Champ. Round 1	0	F	3-0	Emiliano	Martinez	Redlands	kevin	arechiag	Riverside Poly
+boys	285	62	Champ. Round 1	0	F	15-1	Julian	Nieves	Cathedral City	Daniel	Siqueiros	Xavier College Preparatory
+boys	106	63	Quarterfinal	0	F	3-0	Luke	Terrell	Yucca Valley	Brandon	Medina	Perris
+boys	106	64	Quarterfinal	0	F	7-4	Issac	Barajas	Desert Mirage	Logan	Rivera	Palm Springs
+boys	106	65	Quarterfinal	0	F	6-0	Jude	Meza	Redlands	Branden	Urena	Adelanto
+boys	106	66	Cons. Round 1	1	T	20-5	William	Hoover	Riverside Poly	Diego	Lara	Nuview Bridge
+boys	106	67	Quarterfinal	0	F	3-0	Aiden	Gillam	Hamilton Anza	Adrian	Izaguirre	Southwest
+boys	113	68	Quarterfinal	0	T	17-1	Daniel	Zamora	Grand Terrace	Matthew	Moreno	Rancho Verde
+boys	113	69	Quarterfinal	0	F	7-0	Anthony	Garcia	Redlands	Yahir	Lozano-Mendoza	Desert Mirage
+boys	113	70	Quarterfinal	0	F	6-0	Michael	Tennison	Yucca Valley	Dallas	Pongo	Desert Hot Springs
+boys	113	71	Quarterfinal	0	F	14-0	Martin	Anthony Del Rio	Rancho Verde	Jesus	Botello	Indio
+boys	120	72	Champ. Round 2	0	F	6-0	Daniel	Manley	Arlington	Lennox	Nitzsche	Rancho Mirage
+boys	120	73	Champ. Round 2	0	F	4-3	Ander	Sanchez	La Quinta l (La Quinta)	Bryant	Evans	Cathedral City
+boys	120	74	Champ. Round 2	0	F	8-5	Liam	Beck	Yucca Valley	Sebastian	Lanik-Campos	Hamilton Anza
+boys	120	75	Champ. Round 2	0	T	19-4	Andrew	Medina	Palm Springs	Danilo	Martinez	Arlington
+boys	120	76	Champ. Round 2	0	F	19-8	Daniel	Retamal	Grand Terrace	Erick	Soto	Adelanto
+boys	120	77	Champ. Round 2	0	F	3-0	Lincoln	Montes	Riverside Poly	David	Mora	Perris
+boys	120	78	Champ. Round 2	0	F	9-1	Ryder	Reppond	Hemet	Victor	Moran	Indio
+boys	120	79	Champ. Round 2	0	F	2-3	Carmine	Lopez	Nuview Bridge	Josaiah	Luis	Redlands
+boys	126	80	Champ. Round 2	0	F	10-0	Mariano	Ramirez	Yucca Valley	Kai	Matthews	Arrowhead Christian Academy
+boys	126	81	Champ. Round 2	0	F	15-3	Wyatt	Richardson	Cathedral City	Julian	De La Torre	Desert Mirage
+boys	126	82	Champ. Round 2	0	F	17-5	Cedrick	Kennedy	Arlington	Nicolas	Nunez	Rancho Verde
+boys	126	83	Champ. Round 2	0	F	5-2	Geovanny	Pestanez	Nuview Bridge	Cesor	Medrano	Adelanto
+boys	126	84	Champ. Round 2	0	F	3-0	Andrew	Villalpando	Redlands	Dean	Gaxiola	Riverside Poly
+boys	126	85	Champ. Round 2	0	F	20-6	Zachariah	Teel	Rancho Mirage	Andy	Gonzalez	Grand Terrace
+boys	126	86	Champ. Round 2	0	T	18-2	Adam	Anguiano	Perris	Leo	Barwela	La Quinta l (La Quinta)
+boys	132	87	Champ. Round 2	0	F	3-0	Bodhi	Freimuth	Redlands	Jason	Mateo	Arlington
+boys	132	88	Champ. Round 2	0	F	17-13	Erik	Froya	Perris	Fabian	Rivera	Palm Springs
+boys	132	89	Champ. Round 2	0	F	13-2	Benjamin	Statham	Adelanto	Angel	Cota	Desert Mirage
+boys	132	90	Champ. Round 2	0	F	9-4	Zachary	Zavala	Grand Terrace	Franky	Martinez	Calexico
+boys	132	91	Champ. Round 2	0	F	18-3	Joseph	Hernandez	Redlands	Christian	Cordova	Cathedral City
+boys	132	92	Champ. Round 2	0	F	11-2	Anthony	Villarreal	Rancho Mirage	Frank	Noguera	La Quinta l (La Quinta)
+boys	132	93	Champ. Round 2	0	F	3-0	Derek	Lopez	Desert Hot Springs	Raul	Delgado	Desert Mirage
+boys	132	94	Champ. Round 2	0	F	5-0	Edward	Thomas	Indio	William	Salazar	Arlington
+boys	138	95	Champ. Round 2	0	F	6-0	Edward	Ramirez	Rancho Mirage	Gavin	Meeks	Nuview Bridge
+boys	138	96	Champ. Round 2	0	F	7-0	Shane	Eskay	Redlands	Gabriel	Gutierrez	Arlington
+boys	138	97	Champ. Round 2	0	T	19-4	Dilan	Jimenez	Calexico	Christopher	Guillen	Southwest
+boys	138	98	Champ. Round 2	0	D	20-18	Joshua	Ownby	Hemet	Julian	Bello	Cathedral City
+boys	138	99	Champ. Round 2	0	F	10-1	Kaysan	Wagner	Adelanto	Derek	Valencia	Rancho Mirage
+boys	138	100	Champ. Round 2	0	D	12-5	Tiler	Freeland	Hamilton Anza	Micheal	Decker	Banning
+boys	138	101	Champ. Round 2	0	F	18-12	Jack	Oosten	Arrowhead Christian Academy	Troy	Calderon	Grand Terrace
+boys	138	102	Champ. Round 2	0	F	3-0	Joshua	Vidales	Adelanto	Jacob	Orea	Riverside Poly
+boys	144	103	Champ. Round 2	0	T	16-1	Daniel	Guerra	Southwest	River	Fernandes	Hamilton Anza
+boys	144	104	Champ. Round 2	0	F	6-0	Ryan	Hillquist	Adelanto	Manny	Silva	Palm Springs
+boys	144	105	Champ. Round 2	0	F	12-2	Tyler	Rowe	Arlington	Parker	Johnson	Riverside Poly
+boys	144	106	Champ. Round 2	0	D	19-14	David	Odenbaugh	Arrowhead Christian Academy	Ruben	Villalobos	Indio
+boys	144	107	Champ. Round 2	0	F	11-0	Raul	Jauregui Iii	Redlands	Daniel	Alvarez	Banning
+boys	144	108	Champ. Round 2	0	F	3-0	Aaiden	Gonzalez	Rancho Verde	Kristian	Tuner	Grand Terrace
+boys	144	109	Champ. Round 2	0	F	6-0	Esteban	Lopez	Hamilton Anza	Shayaan	Alam	Nuview Bridge
+boys	144	110	Champ. Round 2	0	F	3-0	Arthur	Paulino	Yucca Valley	Isaac	Montellano	Riverside Poly
+boys	150	111	Champ. Round 2	0	F	6-0	Joseph	Guillen	Southwest	Kevin	Fabela	Calexico
+boys	150	112	Champ. Round 2	0	F	4-10	Eddie	Diaz	Indio	Sergio	Romero	Rancho Mirage
+boys	150	113	Champ. Round 2	0	M	12-1	Joaquin	Acosta	Cathedral City	Marcos	Jimenez	La Quinta l (La Quinta)
+boys	150	114	Champ. Round 2	0	F	5-0	Jacob	Taylor	Arrowhead Christian Academy	Kai	Hepler	Palm Springs
+boys	150	115	Champ. Round 2	0	F	7-0	Chris	Solano	Redlands	Rafael	Cruz	Indio
+boys	150	116	Champ. Round 2	0	F	7-0	Brandon	Sandoval	Rancho Mirage	Jesus	Vidales	Adelanto
+boys	150	117	Champ. Round 2	0	F	3-0	Ethan	Barrera	Desert Hot Springs	Timothy	Davis	Hamilton Anza
+boys	150	118	Champ. Round 2	0	F	7-0	Zaedan	Holmes	Redlands	Pete	Franz-Wilson	Cathedral City
+boys	157	119	Champ. Round 2	0	F	8-0	Gavin	Helm	Arlington	Kaden	DaCruz	Arrowhead Christian Academy
+boys	157	120	Champ. Round 2	0	M	16-6	Wyatt	Fowler	Yucca Valley	Gionni	Serna-Wallen	Desert Hot Springs
+boys	157	121	Champ. Round 2	0	F	3-0	Ian	Quezada	Southwest	Tayr	White	Hemet
+boys	157	122	Champ. Round 2	0	F	3-0	Christian	Cabrea	Southwest	Ethan	Vargas	Grand Terrace
+boys	157	123	Champ. Round 2	0	F	6-7	Iuliano	Fonoti	Yucca Valley	Kaiden	Molina	Hamilton Anza
+boys	157	124	Champ. Round 2	0	F	16-7	Jayden	Salgado	Banning	Gus	Arellano	Arlington
+boys	157	125	Champ. Round 2	0	F	3-0	Alejandro	Lopez Cruz	Perris	Brody	Woody	Rancho Mirage
+boys	165	126	Champ. Round 2	0	F	15-7	Oscar	Barrios	Arlington	Connor	Davis	Desert Hot Springs
+boys	165	127	Champ. Round 2	0	F	24-17	Javan	Gallaway	Riverside Poly	Kendrick	Cortes	Rancho Mirage
+boys	165	128	Champ. Round 2	0	D	11-5	Diego	Marquez	Hamilton Anza	Noel	Sierra	Adelanto
+boys	165	129	Champ. Round 2	0	F	8-0	Noah	Calderon	Grand Terrace	Nathaniel	Rodriguez-Hernandez	La Quinta l (La Quinta)
+boys	165	130	Champ. Round 2	0	D	7-3	Andrew	Quesada	Rancho Verde	Adam	Kueneman	Xavier College Preparatory
+boys	165	131	Champ. Round 2	0	F	3-0	Ezra	Bergman	Hamilton Anza	Cesar	Martinez	Desert Mirage
+boys	165	132	Champ. Round 2	0	D	13-12	Cristiano	Mendez	La Quinta l (La Quinta)	Nestor	Corona	Palm Springs
+boys	165	133	Champ. Round 2	0	F	3-0	Christopher	Minsky	Yucca Valley	Andrew	Stilson	Arrowhead Christian Academy
+boys	175	134	Champ. Round 2	0	F	3-0	Johnny	Rangel	Adelanto	Alexander	Moreno	Indio
+boys	175	135	Champ. Round 2	0	F	7-0	Brandon	Gonzalez	Desert Hot Springs	Ray	Shepard	Banning
+boys	175	136	Champ. Round 2	0	F	3-0	Seth	Reppond	Hemet	Aiden	Ambriz	Nuview Bridge
+boys	175	137	Champ. Round 2	0	F	3-0	Joshua	Marquez	Arlington	Damien	Reyes	La Quinta l (La Quinta)
+boys	175	138	Champ. Round 2	0	F	13-3	Xavier	Roman	La Quinta l (La Quinta)	Emery	Frank	Nuview Bridge
+boys	175	139	Champ. Round 2	0	F	3-0	David	Zamorano	Palm Springs	Adrian	Nunez	Desert Mirage
+boys	175	140	Champ. Round 2	0	F	4-3	Cody	Zavala	Grand Terrace	Keegan	Rasberry	Hemet
+boys	190	141	Champ. Round 2	0	F	6-0	Andrew	Lanik	Hamilton Anza	Cristhian	Castro	Desert Hot Springs
+boys	190	142	Champ. Round 2	0	F	5-3	Eduardo	Pacheco	Arlington	Josiah	Camacho	Indio
+boys	190	143	Champ. Round 2	0	F	7-0	Vincent	Flores	Adelanto	Antonio	Lopez Herrera	Palm Springs
+boys	190	144	Champ. Round 2	0	F	3-0	Stephen	Wisniewski	Banning	Vitaly	Barajas-Rivas	Grand Terrace
+boys	190	145	Champ. Round 2	0	F	3-0	Owen	Laundis	Redlands	Jesus	Vasquez	Cathedral City
+boys	190	146	Champ. Round 2	0	F	7-3	Issac	Romero	Riverside Poly	Damian	Rodriguez	Rancho Mirage
+boys	190	147	Champ. Round 2	0	F	5-2	Francisco	sanches	Desert Mirage	Jaiden	Smith	Perris
+boys	190	148	Champ. Round 2	0	F	3-0	Zachary	Ortiz	Rancho Verde	Jorge	Gonzalez	Southwest
+boys	215	149	Champ. Round 2	0	F	11-1	Levi	Robles	Calexico	Rafael	Solorio	Grand Terrace
+boys	215	150	Champ. Round 2	0	F	10-1	Benjamin	Bergman	Hamilton Anza	Mel	Mejia	Nuview Bridge
+boys	215	151	Champ. Round 2	0	T	25-9	Nathan	Maness	Banning	Anthony	Aguirre	Rancho Mirage
+boys	215	152	Champ. Round 2	0	F	9-2	Diego	Ledesma	Rancho Verde	Jacob	Cantu-Chapa	Desert Hot Springs
+boys	215	153	Champ. Round 2	0	F	6-0	Eros	Castaneda	Yucca Valley	damian	mata	Arlington
+boys	215	154	Champ. Round 2	0	F	3-0	Elizardo	Pereira	Desert Mirage	Alexander	Orona	Banning
+boys	215	155	Champ. Round 2	0	F	6-0	Alexander	Rodriguez-Lucatero	Perris	kahail	ashmeade	Redlands
+boys	215	156	Champ. Round 2	0	T	16-1	Silas	Moxley	Hamilton Anza	Rolando	Desouza	Adelanto
+boys	285	157	Champ. Round 2	0	F	5-0	Owen	Amaya	Desert Mirage	Christopher	Jurado	Rancho Mirage
+boys	285	158	Champ. Round 2	0	F	11-0	Xavier	Soto	La Quinta l (La Quinta)	Guadalupe	De La Cruz	Perris
+boys	285	159	Champ. Round 2	0	F	3-0	Wyatt	Kirch	Hemet	Tomas	Bebawy	Riverside Poly
+boys	285	160	Champ. Round 2	0	F	3-0	Eduardo	Orellana	Arlington	Edwin	Alcala	Indio
+boys	285	161	Champ. Round 2	0	F	3-0	Emiliano	Martinez	Redlands	Chris	Pedraza-Ventura	Arlington
+boys	285	162	Champ. Round 2	0	F	2-3	Ruben	Teran	Yucca Valley	Marcos	Rodriguez	Desert Hot Springs
+boys	285	163	Champ. Round 2	0	F	3-0	Preston	Ellis	Southwest	Kingston	Decker	Banning
+boys	285	164	Champ. Round 2	0	F	5-2	Julian	Nieves	Cathedral City	Hugo	Sanchez	Nuview Bridge
+boys	106	165	Cons. Round 2	1	F	9-0	Isaac	Kang	Arlington	Adrian	Izaguirre	Southwest
+boys	106	166	Cons. Round 2	1	F	3-0	Branden	Urena	Adelanto	Hector	Medina	Cathedral City
+boys	106	167	Cons. Round 2	1	F	10-1	William	Hoover	Riverside Poly	Logan	Rivera	Palm Springs
+boys	106	168	Cons. Round 2	1	F	3-0	Presley	Jiron	Hemet	Brandon	Medina	Perris
+boys	113	169	Cons. Round 2	1	F	16-5	Dallas	Pongo	Desert Hot Springs	Chase	Berkeley	Xavier College Preparatory
+boys	113	170	Cons. Round 2	1	T	18-2	Yahir	Lozano-Mendoza	Desert Mirage	Jayden	Soto	Arlington
+boys	113	171	Cons. Round 2	1	F	9-1	Matthew	Moreno	Rancho Verde	Christopher	Andrade	La Quinta l (La Quinta)
+boys	120	172	Quarterfinal	0	F	7-0	Daniel	Manley	Arlington	Ander	Sanchez	La Quinta l (La Quinta)
+boys	120	173	Cons. Round 2	1	F	6-0	Alonzo	Miranda	Adelanto	Victor	Moran	Indio
+boys	120	174	Quarterfinal	0	F	14-4	Andrew	Medina	Palm Springs	Liam	Beck	Yucca Valley
+boys	120	175	Cons. Round 2	1	F	7-3	Zhai	Phifer	Arrowhead Christian Academy	David	Mora	Perris
+boys	120	176	Quarterfinal	0	F	3-0	Daniel	Retamal	Grand Terrace	Lincoln	Montes	Riverside Poly
+boys	120	177	Cons. Round 2	1	F	11-3	Sebastian	Lanik-Campos	Hamilton Anza	Tang	Yang	Banning
+boys	120	178	Quarterfinal	0	F	11-4	Ryder	Reppond	Hemet	Carmine	Lopez	Nuview Bridge
+boys	120	179	Cons. Round 2	1	F	10-1	Bryant	Evans	Cathedral City	Acen	Dulaney	Hamilton Anza
+boys	126	180	Quarterfinal	0	F	10-0	Mariano	Ramirez	Yucca Valley	Wyatt	Richardson	Cathedral City
+boys	126	181	Cons. Round 2	1	D	7-5	Leo	Barwela	La Quinta l (La Quinta)	Garrett	Leonard	Banning
+boys	126	182	Quarterfinal	0	F	9-2	Cedrick	Kennedy	Arlington	Geovanny	Pestanez	Nuview Bridge
+boys	126	184	Cons. Round 2	1	F	3-0	Jonathan	Woods	Desert Hot Springs	Dean	Gaxiola	Riverside Poly
+boys	126	185	Quarterfinal	0	M	10-0	Blake	Ellis	Hemet	Andrew	Villalpando	Redlands
+boys	126	186	Cons. Round 2	1	F	6-1	Cesor	Medrano	Adelanto	Isaac	Ruiz	Southwest
+boys	126	187	Cons. Round 2	1	F	11-18	Nicolas	Nunez	Rancho Verde	Esteban	Bobadilla	Indio
+boys	126	188	Quarterfinal	0	T	21-3	Adam	Anguiano	Perris	Zachariah	Teel	Rancho Mirage
+boys	126	189	Cons. Round 2	1	D	9-3	Julian	De La Torre	Desert Mirage	Logan	Shepherd	Nuview Bridge
+boys	132	190	Quarterfinal	0	T	15-0	Bodhi	Freimuth	Redlands	Erik	Froya	Perris
+boys	132	191	Cons. Round 2	1	F	7-0	Jameson	Fox	Yucca Valley	William	Salazar	Arlington
+boys	132	192	Quarterfinal	0	F	6-0	Benjamin	Statham	Adelanto	Zachary	Zavala	Grand Terrace
+boys	132	193	Cons. Round 2	1	F	3-6	Christian	Cordova	Cathedral City	Maximus	Rickert	Indio
+boys	132	194	Quarterfinal	0	F	9-0	Joseph	Hernandez	Redlands	Anthony	Villarreal	Rancho Mirage
+boys	132	195	Cons. Round 2	1	F	0-0	Angel	Cota	Desert Mirage	Neko	Fitzpatrick	Desert Mirage
+boys	132	196	Quarterfinal	0	F	3-0	Edward	Thomas	Indio	Derek	Lopez	Desert Hot Springs
+boys	132	197	Cons. Round 2	1	F	15-2	James	Stewart	Riverside Poly	Jason	Mateo	Arlington
+boys	138	198	Quarterfinal	0	F	9-0	Edward	Ramirez	Rancho Mirage	Shane	Eskay	Redlands
+boys	138	199	Cons. Round 2	1	T	21-6	Arrow	Chandrasen	Arrowhead Christian Academy	Jacob	Orea	Riverside Poly
+boys	138	200	Cons. Round 2	1	F	6-0	Josier	Castro Vega	Desert Mirage	Troy	Calderon	Grand Terrace
+boys	138	201	Quarterfinal	0	D	8-7	Joshua	Ownby	Hemet	Dilan	Jimenez	Calexico
+boys	138	202	Cons. Round 2	1	F	6-0	Derek	Valencia	Rancho Mirage	Nicolas	Zavala	Perris
+boys	138	203	Quarterfinal	0	M	22-8	Kaysan	Wagner	Adelanto	Tiler	Freeland	Hamilton Anza
+boys	138	204	Cons. Round 2	1	F	7-7	Diego	Perez Tejada	Southwest	Julian	Bello	Cathedral City
+boys	138	205	Quarterfinal	0	M	17-4	Joshua	Vidales	Adelanto	Jack	Oosten	Arrowhead Christian Academy
+boys	138	206	Cons. Round 2	1	D	6-4	Dominic	Roman	La Quinta l (La Quinta)	Gabriel	Gutierrez	Arlington
+boys	138	207	Cons. Round 2	1	F	3-0	Gavin	Meeks	Nuview Bridge	felix	romero	Palm Springs
+boys	144	208	Quarterfinal	0	T	18-2	Daniel	Guerra	Southwest	Ryan	Hillquist	Adelanto
+boys	144	209	Cons. Round 2	1	F	6-0	Shayaan	Alam	Nuview Bridge	Joel	Magana	Desert Mirage
+boys	144	210	Quarterfinal	0	F	6-2	Tyler	Rowe	Arlington	David	Odenbaugh	Arrowhead Christian Academy
+boys	144	211	Cons. Round 2	1	F	3-0	Daniel	Alvarez	Banning	Tanner	Ortiz	Xavier College Preparatory
+boys	144	212	Quarterfinal	0	T	18-0	Raul	Jauregui Iii	Redlands	Aaiden	Gonzalez	Rancho Verde
+boys	144	213	Cons. Round 2	1	F	5-7	Juan	Bello	Cathedral City	Ruben	Villalobos	Indio
+boys	144	214	Quarterfinal	0	F	12-2	Arthur	Paulino	Yucca Valley	Esteban	Lopez	Hamilton Anza
+boys	144	215	Cons. Round 2	1	T	18-1	Manny	Silva	Palm Springs	Dakota	Lynn	Hemet
+boys	150	216	Quarterfinal	0	F	8-0	Joseph	Guillen	Southwest	Eddie	Diaz	Indio
+boys	150	217	Cons. Round 2	1	F	3-0	Pete	Franz-Wilson	Cathedral City	Mathew	Elia	Xavier College Preparatory
+boys	150	218	Cons. Round 2	1	F	0-3	Timothy	Davis	Hamilton Anza	oscar	ortiz	Hemet
+boys	150	219	Quarterfinal	0	F	10-10	Jacob	Taylor	Arrowhead Christian Academy	Joaquin	Acosta	Cathedral City
+boys	150	220	Cons. Round 2	1	M	18-5	Jesus	Vidales	Adelanto	Reyden	Her	Nuview Bridge
+boys	150	221	Cons. Round 2	1	M	13-2	Rafael	Cruz	Indio	Damian	Valverde	Rancho Mirage
+boys	150	222	Quarterfinal	0	D	8-3	Brandon	Sandoval	Rancho Mirage	Chris	Solano	Redlands
+boys	150	223	Cons. Round 2	1	F	9-3	Noah	Riedell	Riverside Poly	Kai	Hepler	Palm Springs
+boys	150	224	Cons. Round 2	1	T	20-4	Christopher	Jimenez	Arlington	Marcos	Jimenez	La Quinta l (La Quinta)
+boys	150	225	Quarterfinal	0	F	9-0	Zaedan	Holmes	Redlands	Ethan	Barrera	Desert Hot Springs
+boys	150	226	Cons. Round 2	1	D	12-7	Elias	Calderon	Grand Terrace	Sergio	Romero	Rancho Mirage
+boys	150	227	Cons. Round 2	1	F	7-3	Kevin	Fabela	Calexico	Brian	Rocha	Desert Mirage
+boys	157	228	Quarterfinal	0	F	7-0	Gavin	Helm	Arlington	Wyatt	Fowler	Yucca Valley
+boys	157	229	Cons. Round 2	1	M	12-2	Brody	Woody	Rancho Mirage	Ayden	Pedersen	Hamilton Anza
+boys	157	230	Cons. Round 2	1	F	9-1	Gus	Arellano	Arlington	Dilver	Ramirez	Palm Springs
+boys	157	231	Quarterfinal	0	F	18-14	Ramses	Vasquez	Redlands	Ian	Quezada	Southwest
+boys	157	232	Cons. Round 2	1	F	0-0	Kaiden	Molina	Hamilton Anza	Xyler	Sese	Rancho Mirage
+boys	157	233	Quarterfinal	0	F	6-1	Christian	Cabrea	Southwest	Iuliano	Fonoti	Yucca Valley
+boys	157	234	Quarterfinal	0	F	5-4	Jayden	Salgado	Banning	Alejandro	Lopez Cruz	Perris
+boys	157	235	Cons. Round 2	1	F	17-4	Gionni	Serna-Wallen	Desert Hot Springs	Jayson	House	Hamilton Anza
+boys	165	236	Quarterfinal	0	F	7-0	Oscar	Barrios	Arlington	Javan	Gallaway	Riverside Poly
+boys	165	237	Cons. Round 2	1	F	5-8	Andrew	Stilson	Arrowhead Christian Academy	Andy	Hernandez	Palm Springs
+boys	165	238	Quarterfinal	0	F	13-1	Diego	Marquez	Hamilton Anza	Noah	Calderon	Grand Terrace
+boys	165	239	Cons. Round 2	1	F	3-0	Javier	Villagran Rios	Rancho Verde	Cesar	Martinez	Desert Mirage
+boys	165	240	Cons. Round 2	1	MF	0-0	Adam	Kueneman	Xavier College Preparatory	Xavier	Apodaca	Cathedral City
+boys	165	241	Quarterfinal	0	D	8-1	Ezra	Bergman	Hamilton Anza	Andrew	Quesada	Rancho Verde
+boys	165	242	Cons. Round 2	1	F	6-1	Noel	Sierra	Adelanto	Will	Castleberry	Rancho Mirage
+boys	165	243	Quarterfinal	0	F	4-4	Christopher	Minsky	Yucca Valley	Cristiano	Mendez	La Quinta l (La Quinta)
+boys	165	244	Cons. Round 2	1	F	9-2	Kendrick	Cortes	Rancho Mirage	Ricardo	Chico	Perris
+boys	175	245	Quarterfinal	0	F	10-3	Johnny	Rangel	Adelanto	Brandon	Gonzalez	Desert Hot Springs
+boys	175	246	Cons. Round 2	1	F	7-7	Isiah	Flores	Cathedral City	Keegan	Rasberry	Hemet
+boys	175	247	Quarterfinal	0	F	14-4	Seth	Reppond	Hemet	Joshua	Marquez	Arlington
+boys	175	248	Cons. Round 2	1	F	10-7	Emery	Frank	Nuview Bridge	Ethan	Letterly	Arrowhead Christian Academy
+boys	175	250	Quarterfinal	0	F	6-1	Xavier	Roman	La Quinta l (La Quinta)	Antonio	Acuna	Hamilton Anza
+boys	175	251	Cons. Round 2	1	F	2-0	angel	contreras	Arlington	Damien	Reyes	La Quinta l (La Quinta)
+boys	175	252	Cons. Round 2	1	F	7-1	Nathan	Sebastian	Perris	Aiden	Ambriz	Nuview Bridge
+boys	175	253	Quarterfinal	0	F	3-0	Cody	Zavala	Grand Terrace	David	Zamorano	Palm Springs
+boys	175	254	Cons. Round 2	1	F	10-1	Ray	Shepard	Banning	Jonah	Gonzalez	Rancho Mirage
+boys	190	255	Quarterfinal	0	F	3-0	Andrew	Lanik	Hamilton Anza	Eduardo	Pacheco	Arlington
+boys	190	256	Quarterfinal	0	F	9-5	Stephen	Wisniewski	Banning	Vincent	Flores	Adelanto
+boys	190	257	Cons. Round 2	1	M	12-1	Jesus	Vasquez	Cathedral City	Kai	Salazar	Hemet
+boys	190	258	Quarterfinal	0	F	3-0	Owen	Laundis	Redlands	Issac	Romero	Riverside Poly
+boys	190	259	Cons. Round 2	1	F	7-0	Adam	Chan	La Quinta l (La Quinta)	Antonio	Lopez Herrera	Palm Springs
+boys	190	260	Quarterfinal	0	F	6-0	Zachary	Ortiz	Rancho Verde	Francisco	sanches	Desert Mirage
+boys	215	261	Quarterfinal	0	F	7-0	Levi	Robles	Calexico	Benjamin	Bergman	Hamilton Anza
+boys	215	262	Quarterfinal	0	F	6-1	Diego	Ledesma	Rancho Verde	Nathan	Maness	Banning
+boys	215	263	Cons. Round 2	1	F	6-1	Jonathan	Gonzalez	Arlington	Alexander	Orona	Banning
+boys	215	264	Quarterfinal	0	F	4-16	Eros	Castaneda	Yucca Valley	Elizardo	Pereira	Desert Mirage
+boys	215	265	Quarterfinal	0	F	7-0	Silas	Moxley	Hamilton Anza	Alexander	Rodriguez-Lucatero	Perris
+boys	215	266	Cons. Round 2	1	F	3-0	Rafael	Solorio	Grand Terrace	Santiago	Lara	Cathedral City
+boys	285	267	Quarterfinal	0	T	18-3	Owen	Amaya	Desert Mirage	Xavier	Soto	La Quinta l (La Quinta)
+boys	285	268	Quarterfinal	0	F	3-0	Wyatt	Kirch	Hemet	Eduardo	Orellana	Arlington
+boys	285	269	Cons. Round 2	1	F	7-0	Preston	Burton	Nuview Bridge	Marcos	Rodriguez	Desert Hot Springs
+boys	285	270	Quarterfinal	0	F	7-0	Emiliano	Martinez	Redlands	Ruben	Teran	Yucca Valley
+boys	285	271	Cons. Round 2	1	F	3-0	Edwin	Alcala	Indio	kevin	arechiag	Riverside Poly
+boys	285	272	Quarterfinal	0	F	7-0	Julian	Nieves	Cathedral City	Preston	Ellis	Southwest
+boys	285	273	Cons. Round 2	1	F	7-4	Christopher	Jurado	Rancho Mirage	Daniel	Siqueiros	Xavier College Preparatory
+boys	106	274	Semifinal	0	F	3-0	Luke	Terrell	Yucca Valley	Issac	Barajas	Desert Mirage
+boys	106	275	Semifinal	0	F	4-7	Aiden	Gillam	Hamilton Anza	Jude	Meza	Redlands
+boys	106	276	Cons. Round 3	1	F	1-6	Isaac	Kang	Arlington	Branden	Urena	Adelanto
+boys	106	277	Cons. Round 3	1	F	7-0	Presley	Jiron	Hemet	William	Hoover	Riverside Poly
+boys	113	278	Semifinal	0	T	19-4	Daniel	Zamora	Grand Terrace	Anthony	Garcia	Redlands
+boys	113	279	Semifinal	0	F	3-0	Martin	Anthony Del Rio	Rancho Verde	Michael	Tennison	Yucca Valley
+boys	113	280	Cons. Round 3	1	D	14-9	Jesus	Botello	Indio	Dallas	Pongo	Desert Hot Springs
+boys	113	281	Cons. Round 3	1	F	3-0	Matthew	Moreno	Rancho Verde	Yahir	Lozano-Mendoza	Desert Mirage
+boys	120	282	Semifinal	0	F	14-7	Daniel	Manley	Arlington	Andrew	Medina	Palm Springs
+boys	120	283	Semifinal	0	F	17-5	Ryder	Reppond	Hemet	Daniel	Retamal	Grand Terrace
+boys	120	284	Cons. Round 3	1	F	6-0	Ander	Sanchez	La Quinta l (La Quinta)	Liam	Beck	Yucca Valley
+boys	120	285	Cons. Round 3	1	D	10-9	Carmine	Lopez	Nuview Bridge	Lincoln	Montes	Riverside Poly
+boys	120	286	Cons. Round 3	1	D	9-2	Josaiah	Luis	Redlands	Alonzo	Miranda	Adelanto
+boys	120	287	Cons. Round 3	1	T	24-6	Erick	Soto	Adelanto	Zhai	Phifer	Arrowhead Christian Academy
+boys	120	288	Cons. Round 3	1	D	6-3	Danilo	Martinez	Arlington	Sebastian	Lanik-Campos	Hamilton Anza
+boys	120	289	Cons. Round 3	1	F	26-6	Bryant	Evans	Cathedral City	Lennox	Nitzsche	Rancho Mirage
+boys	126	290	Semifinal	0	F	12-1	Mariano	Ramirez	Yucca Valley	Cedrick	Kennedy	Arlington
+boys	126	291	Semifinal	0	F	9-12	Adam	Anguiano	Perris	Blake	Ellis	Hemet
+boys	126	292	Cons. Round 3	1	F	6-0	Wyatt	Richardson	Cathedral City	Geovanny	Pestanez	Nuview Bridge
+boys	126	293	Cons. Round 3	1	MF	0-0	Andrew	Villalpando	Redlands	Zachariah	Teel	Rancho Mirage
+boys	126	294	Cons. Round 3	1	F	24-6	Leo	Barwela	La Quinta l (La Quinta)	Andy	Gonzalez	Grand Terrace
+boys	126	295	Cons. Round 3	1	F	7-5	James	Oliva	La Quinta l (La Quinta)	Jonathan	Woods	Desert Hot Springs
+boys	126	296	Cons. Round 3	1	F	7-0	Nicolas	Nunez	Rancho Verde	Cesor	Medrano	Adelanto
+boys	126	297	Cons. Round 3	1	T	15-0	Julian	De La Torre	Desert Mirage	Kai	Matthews	Arrowhead Christian Academy
+boys	132	298	Semifinal	0	T	19-2	Bodhi	Freimuth	Redlands	Benjamin	Statham	Adelanto
+boys	132	299	Semifinal	0	D	6-3	Edward	Thomas	Indio	Joseph	Hernandez	Redlands
+boys	132	300	Cons. Round 3	1	MF	0-0	Zachary	Zavala	Grand Terrace	Erik	Froya	Perris
+boys	132	301	Cons. Round 3	1	M	15-3	Derek	Lopez	Desert Hot Springs	Anthony	Villarreal	Rancho Mirage
+boys	132	302	Cons. Round 3	1	F	12-0	Jameson	Fox	Yucca Valley	Raul	Delgado	Desert Mirage
+boys	132	303	Cons. Round 3	1	F	8-1	Christian	Cordova	Cathedral City	Frank	Noguera	La Quinta l (La Quinta)
+boys	132	304	Cons. Round 3	1	F	13-8	Franky	Martinez	Calexico	Angel	Cota	Desert Mirage
+boys	132	305	Cons. Round 3	1	D	3-0	James	Stewart	Riverside Poly	Fabian	Rivera	Palm Springs
+boys	138	306	Semifinal	0	T	17-2	Edward	Ramirez	Rancho Mirage	Joshua	Ownby	Hemet
+boys	138	307	Semifinal	0	D	15-9	Kaysan	Wagner	Adelanto	Joshua	Vidales	Adelanto
+boys	138	308	Cons. Round 3	1	D	7-1	Shane	Eskay	Redlands	Dilan	Jimenez	Calexico
+boys	138	309	Cons. Round 3	1	F	9-3	Tiler	Freeland	Hamilton Anza	Jack	Oosten	Arrowhead Christian Academy
+boys	138	310	Cons. Round 3	1	T	21-3	Arrow	Chandrasen	Arrowhead Christian Academy	Josier	Castro Vega	Desert Mirage
+boys	138	311	Cons. Round 3	1	M	11-3	Derek	Valencia	Rancho Mirage	Micheal	Decker	Banning
+boys	138	312	Cons. Round 3	1	F	12-8	Diego	Perez Tejada	Southwest	Christopher	Guillen	Southwest
+boys	138	313	Cons. Round 3	1	F	8-3	Gavin	Meeks	Nuview Bridge	Dominic	Roman	La Quinta l (La Quinta)
+boys	144	314	Semifinal	0	F	15-2	Daniel	Guerra	Southwest	Tyler	Rowe	Arlington
+boys	144	315	Semifinal	0	M	16-8	Raul	Jauregui Iii	Redlands	Arthur	Paulino	Yucca Valley
+boys	144	316	Cons. Round 3	1	F	3-0	Ryan	Hillquist	Adelanto	David	Odenbaugh	Arrowhead Christian Academy
+boys	144	317	Cons. Round 3	1	F	15-2	Aaiden	Gonzalez	Rancho Verde	Esteban	Lopez	Hamilton Anza
+boys	144	318	Cons. Round 3	1	F	10-0	Isaac	Montellano	Riverside Poly	Shayaan	Alam	Nuview Bridge
+boys	144	319	Cons. Round 3	1	F	14-2	Kristian	Tuner	Grand Terrace	Daniel	Alvarez	Banning
+boys	144	320	Cons. Round 3	1	F	7-0	Juan	Bello	Cathedral City	Parker	Johnson	Riverside Poly
+boys	144	321	Cons. Round 3	1	T	17-0	Manny	Silva	Palm Springs	River	Fernandes	Hamilton Anza
+boys	150	322	Semifinal	0	T	15-0	Joseph	Guillen	Southwest	Jacob	Taylor	Arrowhead Christian Academy
+boys	150	323	Semifinal	0	F	6-0	Zaedan	Holmes	Redlands	Brandon	Sandoval	Rancho Mirage
+boys	150	324	Cons. Round 3	1	F	4-3	Eddie	Diaz	Indio	Joaquin	Acosta	Cathedral City
+boys	150	325	Cons. Round 3	1	M	10-0	Chris	Solano	Redlands	Ethan	Barrera	Desert Hot Springs
+boys	150	326	Cons. Round 3	1	F	10-1	Timothy	Davis	Hamilton Anza	Pete	Franz-Wilson	Cathedral City
+boys	150	327	Cons. Round 3	1	D	5-3	Jesus	Vidales	Adelanto	Rafael	Cruz	Indio
+boys	150	328	Cons. Round 3	1	F	6-0	Noah	Riedell	Riverside Poly	Christopher	Jimenez	Arlington
+boys	150	329	Cons. Round 3	1	F	14-0	Kevin	Fabela	Calexico	Elias	Calderon	Grand Terrace
+boys	157	330	Semifinal	0	F	10-1	Gavin	Helm	Arlington	Ramses	Vasquez	Redlands
+boys	157	331	Semifinal	0	F	5-5	Christian	Cabrea	Southwest	Jayden	Salgado	Banning
+boys	157	332	Cons. Round 3	1	F	7-0	Ian	Quezada	Southwest	Wyatt	Fowler	Yucca Valley
+boys	157	333	Cons. Round 3	1	F	13-3	Alejandro	Lopez Cruz	Perris	Iuliano	Fonoti	Yucca Valley
+boys	157	334	Cons. Round 3	1	F	10-6	Brody	Woody	Rancho Mirage	Gus	Arellano	Arlington
+boys	157	335	Cons. Round 3	1	F	15-2	Kaiden	Molina	Hamilton Anza	Ethan	Vargas	Grand Terrace
+boys	157	337	Cons. Round 3	1	D	14-11	Kaden	DaCruz	Arrowhead Christian Academy	Gionni	Serna-Wallen	Desert Hot Springs
+boys	165	338	Semifinal	0	D	9-5	Diego	Marquez	Hamilton Anza	Oscar	Barrios	Arlington
+boys	165	339	Semifinal	0	F	3-0	Christopher	Minsky	Yucca Valley	Ezra	Bergman	Hamilton Anza
+boys	165	340	Cons. Round 3	1	F	8-3	Noah	Calderon	Grand Terrace	Javan	Gallaway	Riverside Poly
+boys	165	341	Cons. Round 3	1	D	4-3	Cristiano	Mendez	La Quinta l (La Quinta)	Andrew	Quesada	Rancho Verde
+boys	165	342	Cons. Round 3	1	F	7-0	Nestor	Corona	Palm Springs	Andrew	Stilson	Arrowhead Christian Academy
+boys	165	343	Cons. Round 3	1	F	13-2	Javier	Villagran Rios	Rancho Verde	Adam	Kueneman	Xavier College Preparatory
+boys	165	344	Cons. Round 3	1	T	18-3	Noel	Sierra	Adelanto	Nathaniel	Rodriguez-Hernandez	La Quinta l (La Quinta)
+boys	165	345	Cons. Round 3	1	INJ	3-1	Connor	Davis	Desert Hot Springs	Kendrick	Cortes	Rancho Mirage
+boys	175	346	Semifinal	0	F	7-4	Seth	Reppond	Hemet	Johnny	Rangel	Adelanto
+boys	175	347	Semifinal	0	F	12-0	Cody	Zavala	Grand Terrace	Xavier	Roman	La Quinta l (La Quinta)
+boys	175	348	Cons. Round 3	1	F	5-2	Brandon	Gonzalez	Desert Hot Springs	Joshua	Marquez	Arlington
+boys	175	349	Cons. Round 3	1	F	3-0	Antonio	Acuna	Hamilton Anza	David	Zamorano	Palm Springs
+boys	175	350	Cons. Round 3	1	MF	0-0	Adrian	Nunez	Desert Mirage	Isiah	Flores	Cathedral City
+boys	175	351	Cons. Round 3	1	T	19-2	Jacob	Vega	Redlands	Emery	Frank	Nuview Bridge
+boys	175	352	Cons. Round 3	1	F	12-18	angel	contreras	Arlington	Nathan	Sebastian	Perris
+boys	175	353	Cons. Round 3	1	F	9-3	Alexander	Moreno	Indio	Ray	Shepard	Banning
+boys	190	354	Semifinal	0	F	3-0	Stephen	Wisniewski	Banning	Andrew	Lanik	Hamilton Anza
+boys	190	355	Semifinal	0	F	10-1	Owen	Laundis	Redlands	Zachary	Ortiz	Rancho Verde
+boys	190	356	Cons. Round 3	1	T	20-5	Vincent	Flores	Adelanto	Eduardo	Pacheco	Arlington
+boys	190	357	Cons. Round 3	1	F	5-3	Issac	Romero	Riverside Poly	Francisco	sanches	Desert Mirage
+boys	190	358	Cons. Round 3	1	F	9-6	Jaiden	Smith	Perris	Jorge	Gonzalez	Southwest
+boys	190	359	Cons. Round 3	1	F	11-0	Jesus	Vasquez	Cathedral City	Damian	Rodriguez	Rancho Mirage
+boys	190	360	Cons. Round 3	1	F	5-0	Vitaly	Barajas-Rivas	Grand Terrace	Adam	Chan	La Quinta l (La Quinta)
+boys	190	361	Cons. Round 3	1	F	1-9	Josiah	Camacho	Indio	Cristhian	Castro	Desert Hot Springs
+boys	215	362	Semifinal	0	F	2-0	Levi	Robles	Calexico	Diego	Ledesma	Rancho Verde
+boys	215	363	Semifinal	0	F	7-0	Silas	Moxley	Hamilton Anza	Eros	Castaneda	Yucca Valley
+boys	215	364	Cons. Round 3	1	F	16-8	Benjamin	Bergman	Hamilton Anza	Nathan	Maness	Banning
+boys	215	365	Cons. Round 3	1	F	6-0	Elizardo	Pereira	Desert Mirage	Alexander	Rodriguez-Lucatero	Perris
+boys	215	366	Cons. Round 3	1	F	3-0	Rolando	Desouza	Adelanto	kahail	ashmeade	Redlands
+boys	215	367	Cons. Round 3	1	F	12-12	Jonathan	Gonzalez	Arlington	damian	mata	Arlington
+boys	215	368	Cons. Round 3	1	F	7-1	Anthony	Aguirre	Rancho Mirage	Jacob	Cantu-Chapa	Desert Hot Springs
+boys	215	369	Cons. Round 3	1	F	7-0	Rafael	Solorio	Grand Terrace	Mel	Mejia	Nuview Bridge
+boys	285	370	Semifinal	0	F	3-0	Wyatt	Kirch	Hemet	Owen	Amaya	Desert Mirage
+boys	285	371	Semifinal	0	F	3-0	Emiliano	Martinez	Redlands	Julian	Nieves	Cathedral City
+boys	285	372	Cons. Round 3	1	D	4-0	Eduardo	Orellana	Arlington	Xavier	Soto	La Quinta l (La Quinta)
+boys	285	373	Cons. Round 3	1	F	5-7	Ruben	Teran	Yucca Valley	Preston	Ellis	Southwest
+boys	285	374	Cons. Round 3	1	F	13-5	Kingston	Decker	Banning	Hugo	Sanchez	Nuview Bridge
+boys	285	375	Cons. Round 3	1	F	3-0	Preston	Burton	Nuview Bridge	Chris	Pedraza-Ventura	Arlington
+boys	285	376	Cons. Round 3	1	F	7-5	Tomas	Bebawy	Riverside Poly	Edwin	Alcala	Indio
+boys	285	377	Cons. Round 3	1	F	5-2	Christopher	Jurado	Rancho Mirage	Guadalupe	De La Cruz	Perris
+boys	106	378	Cons. Semi	1	T	17-0	Issac	Barajas	Desert Mirage	Isaac	Kang	Arlington
+boys	106	379	Cons. Semi	1	T	21-4	Jude	Meza	Redlands	Presley	Jiron	Hemet
+boys	113	380	Cons. Semi	1	D	6-5	Jesus	Botello	Indio	Anthony	Garcia	Redlands
+boys	113	381	Cons. Semi	1	F	0-0	Matthew	Moreno	Rancho Verde	Michael	Tennison	Yucca Valley
+boys	120	382	Cons. Round 4	1	F	0-0	Daniel	Retamal	Grand Terrace	Ander	Sanchez	La Quinta l (La Quinta)
+boys	120	383	Cons. Round 4	1	MF	0-0	Carmine	Lopez	Nuview Bridge	Andrew	Medina	Palm Springs
+boys	120	384	Cons. Round 4	1	F	11-3	Erick	Soto	Adelanto	Josaiah	Luis	Redlands
+boys	120	385	Cons. Round 4	1	F	3-7	Bryant	Evans	Cathedral City	Danilo	Martinez	Arlington
+boys	126	386	Cons. Round 4	1	T	18-3	Blake	Ellis	Hemet	Wyatt	Richardson	Cathedral City
+boys	126	387	Cons. Round 4	1	D	15-14	Cedrick	Kennedy	Arlington	Andrew	Villalpando	Redlands
+boys	126	388	Cons. Round 4	1	F	3-0	Leo	Barwela	La Quinta l (La Quinta)	James	Oliva	La Quinta l (La Quinta)
+boys	126	389	Cons. Round 4	1	F	2-3	Julian	De La Torre	Desert Mirage	Nicolas	Nunez	Rancho Verde
+boys	132	390	Cons. Round 4	1	M	11-1	Joseph	Hernandez	Redlands	Zachary	Zavala	Grand Terrace
+boys	132	391	Cons. Round 4	1	F	6-0	Benjamin	Statham	Adelanto	Derek	Lopez	Desert Hot Springs
+boys	132	392	Cons. Round 4	1	D	8-5	Christian	Cordova	Cathedral City	Jameson	Fox	Yucca Valley
+boys	132	393	Cons. Round 4	1	D	8-6	James	Stewart	Riverside Poly	Franky	Martinez	Calexico
+boys	138	394	Cons. Round 4	1	F	10-0	Joshua	Vidales	Adelanto	Shane	Eskay	Redlands
+boys	138	395	Cons. Round 4	1	D	10-8	Joshua	Ownby	Hemet	Tiler	Freeland	Hamilton Anza
+boys	138	396	Cons. Round 4	1	T	21-6	Arrow	Chandrasen	Arrowhead Christian Academy	Derek	Valencia	Rancho Mirage
+boys	138	397	Cons. Round 4	1	F	15-1	Diego	Perez Tejada	Southwest	Gavin	Meeks	Nuview Bridge
+boys	144	398	Cons. Round 4	1	M	14-0	Arthur	Paulino	Yucca Valley	Ryan	Hillquist	Adelanto
+boys	144	399	Cons. Round 4	1	F	6-0	Tyler	Rowe	Arlington	Aaiden	Gonzalez	Rancho Verde
+boys	144	400	Cons. Round 4	1	F	10-2	Isaac	Montellano	Riverside Poly	Kristian	Tuner	Grand Terrace
+boys	144	401	Cons. Round 4	1	M	14-4	Manny	Silva	Palm Springs	Juan	Bello	Cathedral City
+boys	150	402	Cons. Round 4	1	F	5-2	Brandon	Sandoval	Rancho Mirage	Eddie	Diaz	Indio
+boys	150	403	Cons. Round 4	1	F	5-3	Jacob	Taylor	Arrowhead Christian Academy	Chris	Solano	Redlands
+boys	150	404	Cons. Round 4	1	F	14-0	Timothy	Davis	Hamilton Anza	Jesus	Vidales	Adelanto
+boys	150	405	Cons. Round 4	1	D	10-7	Noah	Riedell	Riverside Poly	Kevin	Fabela	Calexico
+boys	157	406	Cons. Round 4	1	F	6-1	Ian	Quezada	Southwest	Jayden	Salgado	Banning
+boys	157	407	Cons. Round 4	1	F	3-0	Alejandro	Lopez Cruz	Perris	Ramses	Vasquez	Redlands
+boys	157	408	Cons. Round 4	1	F	1-3	Brody	Woody	Rancho Mirage	Kaiden	Molina	Hamilton Anza
+boys	157	409	Cons. Round 4	1	T	21-3	Kaden	DaCruz	Arrowhead Christian Academy	Tayr	White	Hemet
+boys	165	410	Cons. Round 4	1	F	7-0	Noah	Calderon	Grand Terrace	Ezra	Bergman	Hamilton Anza
+boys	165	411	Cons. Round 4	1	M	13-2	Oscar	Barrios	Arlington	Cristiano	Mendez	La Quinta l (La Quinta)
+boys	165	412	Cons. Round 4	1	D	8-7	Nestor	Corona	Palm Springs	Javier	Villagran Rios	Rancho Verde
+boys	165	413	Cons. Round 4	1	M	10-2	Connor	Davis	Desert Hot Springs	Noel	Sierra	Adelanto
+boys	175	414	Cons. Round 4	1	F	3-0	Brandon	Gonzalez	Desert Hot Springs	Xavier	Roman	La Quinta l (La Quinta)
+boys	175	415	Cons. Round 4	1	F	17-4	Johnny	Rangel	Adelanto	Antonio	Acuna	Hamilton Anza
+boys	175	416	Cons. Round 4	1	F	7-0	Jacob	Vega	Redlands	Adrian	Nunez	Desert Mirage
+boys	175	417	Cons. Round 4	1	F	4-2	Alexander	Moreno	Indio	angel	contreras	Arlington
+boys	190	418	Cons. Round 4	1	F	9-3	Zachary	Ortiz	Rancho Verde	Vincent	Flores	Adelanto
+boys	190	419	Cons. Round 4	1	INJ	1-3	Issac	Romero	Riverside Poly	Andrew	Lanik	Hamilton Anza
+boys	190	420	Cons. Round 4	1	M	10-1	Jesus	Vasquez	Cathedral City	Jaiden	Smith	Perris
+boys	190	421	Cons. Round 4	1	T	19-4	Vitaly	Barajas-Rivas	Grand Terrace	Josiah	Camacho	Indio
+boys	215	422	Cons. Round 4	1	F	5-2	Eros	Castaneda	Yucca Valley	Benjamin	Bergman	Hamilton Anza
+boys	215	423	Cons. Round 4	1	F	2-3	Diego	Ledesma	Rancho Verde	Elizardo	Pereira	Desert Mirage
+boys	215	424	Cons. Round 4	1	T	16-0	Rolando	Desouza	Adelanto	Jonathan	Gonzalez	Arlington
+boys	215	425	Cons. Round 4	1	F	5-5	Anthony	Aguirre	Rancho Mirage	Rafael	Solorio	Grand Terrace
+boys	285	426	Cons. Round 4	1	F	9-0	Julian	Nieves	Cathedral City	Eduardo	Orellana	Arlington
+boys	285	427	Cons. Round 4	1	T	23-7	Owen	Amaya	Desert Mirage	Ruben	Teran	Yucca Valley
+boys	285	428	Cons. Round 4	1	F	0-0	Preston	Burton	Nuview Bridge	Kingston	Decker	Banning
+boys	285	429	Cons. Round 4	1	F	3-3	Christopher	Jurado	Rancho Mirage	Tomas	Bebawy	Riverside Poly
+boys	106	430	1st Place Match	0	D	6-5	Luke	Terrell	Yucca Valley	Aiden	Gillam	Hamilton Anza
+boys	106	431	3rd Place Match	1	F	8-2	Issac	Barajas	Desert Mirage	Jude	Meza	Redlands
+boys	106	432	5th Place Match	1	F	6-0	Presley	Jiron	Hemet	Isaac	Kang	Arlington
+boys	113	433	1st Place Match	0	D	12-9	Martin	Anthony Del Rio	Rancho Verde	Daniel	Zamora	Grand Terrace
+boys	113	434	3rd Place Match	1	F	6-0	Matthew	Moreno	Rancho Verde	Jesus	Botello	Indio
+boys	113	435	5th Place Match	1	F	3-11	Anthony	Garcia	Redlands	Michael	Tennison	Yucca Valley
+boys	120	436	1st Place Match	0	M	14-6	Ryder	Reppond	Hemet	Daniel	Manley	Arlington
+boys	120	437	3rd Place Match	1	F	12-0	Carmine	Lopez	Nuview Bridge	Daniel	Retamal	Grand Terrace
+boys	120	438	5th Place Match	1	MF	0-0	Ander	Sanchez	La Quinta l (La Quinta)	Andrew	Medina	Palm Springs
+boys	120	439	Consolation 1st	1	F	8-7	Erick	Soto	Adelanto	Bryant	Evans	Cathedral City
+boys	126	440	1st Place Match	0	F	3-0	Mariano	Ramirez	Yucca Valley	Adam	Anguiano	Perris
+boys	126	441	3rd Place Match	1	M	14-3	Blake	Ellis	Hemet	Cedrick	Kennedy	Arlington
+boys	126	442	5th Place Match	1	MF	0-0	Wyatt	Richardson	Cathedral City	Andrew	Villalpando	Redlands
+boys	126	443	Consolation 1st	1	F	8-0	Leo	Barwela	La Quinta l (La Quinta)	Julian	De La Torre	Desert Mirage
+boys	132	444	1st Place Match	0	MF	0-0	Bodhi	Freimuth	Redlands	Edward	Thomas	Indio
+boys	132	445	3rd Place Match	1	F	6-4	Benjamin	Statham	Adelanto	Joseph	Hernandez	Redlands
+boys	132	446	5th Place Match	1	F	3-3	Zachary	Zavala	Grand Terrace	Derek	Lopez	Desert Hot Springs
+boys	132	447	Consolation 1st	1	M	9-0	James	Stewart	Riverside Poly	Christian	Cordova	Cathedral City
+boys	138	448	1st Place Match	0	F	9-1	Edward	Ramirez	Rancho Mirage	Kaysan	Wagner	Adelanto
+boys	138	449	3rd Place Match	1	F	10-0	Joshua	Vidales	Adelanto	Joshua	Ownby	Hemet
+boys	138	450	5th Place Match	1	D	7-3	Shane	Eskay	Redlands	Tiler	Freeland	Hamilton Anza
+boys	138	451	Consolation 1st	1	T	19-2	Arrow	Chandrasen	Arrowhead Christian Academy	Diego	Perez Tejada	Southwest
+boys	144	452	1st Place Match	0	M	23-14	Daniel	Guerra	Southwest	Raul	Jauregui Iii	Redlands
+boys	144	453	3rd Place Match	1	F	4-0	Arthur	Paulino	Yucca Valley	Tyler	Rowe	Arlington
+boys	144	454	5th Place Match	1	F	13-0	Ryan	Hillquist	Adelanto	Aaiden	Gonzalez	Rancho Verde
+boys	144	455	Consolation 1st	1	F	9-0	Manny	Silva	Palm Springs	Isaac	Montellano	Riverside Poly
+boys	150	456	1st Place Match	0	F	3-0	Zaedan	Holmes	Redlands	Joseph	Guillen	Southwest
+boys	150	457	3rd Place Match	1	D	8-4	Jacob	Taylor	Arrowhead Christian Academy	Brandon	Sandoval	Rancho Mirage
+boys	150	458	5th Place Match	1	M	15-6	Chris	Solano	Redlands	Eddie	Diaz	Indio
+boys	150	459	Consolation 1st	1	F	9-1	Noah	Riedell	Riverside Poly	Timothy	Davis	Hamilton Anza
+boys	157	460	1st Place Match	0	F	3-0	Gavin	Helm	Arlington	Christian	Cabrea	Southwest
+boys	157	461	3rd Place Match	1	F	7-0	Ian	Quezada	Southwest	Alejandro	Lopez Cruz	Perris
+boys	157	462	5th Place Match	1	MF	0-0	Jayden	Salgado	Banning	Ramses	Vasquez	Redlands
+boys	157	463	Consolation 1st	1	D	7-5	Brody	Woody	Rancho Mirage	Kaden	DaCruz	Arrowhead Christian Academy
+boys	165	464	1st Place Match	0	F	3-0	Christopher	Minsky	Yucca Valley	Diego	Marquez	Hamilton Anza
+boys	165	465	3rd Place Match	1	F	3-0	Oscar	Barrios	Arlington	Noah	Calderon	Grand Terrace
+boys	165	466	5th Place Match	1	MF	0-0	Cristiano	Mendez	La Quinta l (La Quinta)	Ezra	Bergman	Hamilton Anza
+boys	165	467	Consolation 1st	1	T	19-4	Connor	Davis	Desert Hot Springs	Nestor	Corona	Palm Springs
+boys	175	468	1st Place Match	0	F	6-1	Seth	Reppond	Hemet	Cody	Zavala	Grand Terrace
+boys	175	469	3rd Place Match	1	F	4-3	Johnny	Rangel	Adelanto	Brandon	Gonzalez	Desert Hot Springs
+boys	175	470	5th Place Match	1	F	3-0	Antonio	Acuna	Hamilton Anza	Xavier	Roman	La Quinta l (La Quinta)
+boys	175	471	Consolation 1st	1	INJ	1-6	Alexander	Moreno	Indio	Jacob	Vega	Redlands
+boys	190	472	1st Place Match	0	F	2-8	Stephen	Wisniewski	Banning	Owen	Laundis	Redlands
+boys	190	473	3rd Place Match	1	F	3-1	Zachary	Ortiz	Rancho Verde	Issac	Romero	Riverside Poly
+boys	190	474	5th Place Match	1	MF	0-0	Vincent	Flores	Adelanto	Andrew	Lanik	Hamilton Anza
+boys	190	475	Consolation 1st	1	D	3-2	Vitaly	Barajas-Rivas	Grand Terrace	Jesus	Vasquez	Cathedral City
+boys	215	476	1st Place Match	0	F	9-1	Levi	Robles	Calexico	Silas	Moxley	Hamilton Anza
+boys	215	477	3rd Place Match	1	D	9-3	Diego	Ledesma	Rancho Verde	Eros	Castaneda	Yucca Valley
+boys	215	478	5th Place Match	1	MF	0-0	Elizardo	Pereira	Desert Mirage	Benjamin	Bergman	Hamilton Anza
+boys	215	479	Consolation 1st	1	F	7-4	Rolando	Desouza	Adelanto	Anthony	Aguirre	Rancho Mirage
+boys	285	480	1st Place Match	0	F	3-2	Wyatt	Kirch	Hemet	Emiliano	Martinez	Redlands
+boys	285	481	3rd Place Match	1	F	6-2	Owen	Amaya	Desert Mirage	Julian	Nieves	Cathedral City
+boys	285	482	5th Place Match	1	F	1-0	Eduardo	Orellana	Arlington	Ruben	Teran	Yucca Valley
+boys	285	483	Consolation 1st	1	F	3-1	Christopher	Jurado	Rancho Mirage	Preston	Burton	Nuview Bridge
+girls	100	1000	Champ. Round 1	0	F	3-0	Ariday	Anaya Beltran	La Quinta l (La Quinta)	Cassandra	Corrales	Indio
+girls	100	1001	Champ. Round 1	0	F	3-3	Kiannah	Quintana	Cathedral City	Roxanna	Gonzalez	Perris
+girls	100	1002	Champ. Round 1	0	F	3-0	Kate	Vidales	Coachella Valley	Melinda	Carter	Southwest
+girls	100	1003	Champ. Round 1	0	F	3-0	Emily	Lanik	Hamilton Anza	Annmarie	Bravo	Shadow Hills
+girls	100	1004	Champ. Round 1	0	F	0-0	Destiny	Denmon	Desert Hot Springs	Kaiyah	Garcia	La Quinta l (La Quinta)
+girls	100	1005	Champ. Round 1	0	F	3-0	Isabella	Millan	Grand Terrace	Nataly	Aguilar	Desert Mirage
+girls	105	1006	Champ. Round 1	0	F	7-0	Camiel	Guizar	La Quinta l (La Quinta)	Itzel	Barajas	Desert Mirage
+girls	105	1007	Champ. Round 1	0	F	8-15	Elisabelle	Gallardo	Desert Hot Springs	Xitlali	Hurd	Riverside Poly
+girls	105	1008	Champ. Round 1	0	F	3-0	Amie	Rosales	Calexico	Lexi	Fincher	Xavier College Preparatory
+girls	105	1009	Champ. Round 1	0	F	3-0	Bella	Ramirez	Palm Springs	Lia	Rodriguez	Southwest
+girls	105	1010	Champ. Round 1	0	F	3-0	Michelle	Rialmo	Yucca Valley	Lielah	Jimenez	Banning
+girls	110	1011	Champ. Round 1	0	F	11-0	Malia	Arambula	Desert Hot Springs	Samantha	Menard	Nuview Bridge
+girls	110	1012	Champ. Round 1	0	F	3-0	Giselle	Segura Diaz	Hemet	Isabella	Corrales	Indio
+girls	110	1013	Champ. Round 1	0	F	5-6	Dulce	Anaya	Southwest	Yuviana	Davenport	Riverside Poly
+girls	110	1014	Champ. Round 1	0	F	3-0	Saidey	Villalva	Indio	Karla	Flores Arias	Desert Mirage
+girls	110	1015	Champ. Round 1	0	F	6-5	Zoey	Caban	Yucca Valley	Emely	Leal	Coachella Valley
+girls	115	1016	Champ. Round 1	0	F	7-4	Amanda	Miranda	Yucca Valley	Andrea	Ruiz Gomez	Hemet
+girls	115	1017	Champ. Round 1	0	F	0-3	Yesenia	Madrigal	Indio	Avery	Tessandore	La Quinta l (La Quinta)
+girls	115	1018	Champ. Round 1	0	F	6-0	Gianna	Gminski	Arrowhead Christian Academy	Genny	Verdugo	Coachella Valley
+girls	115	1019	Champ. Round 1	0	F	3-0	Jocelyn	Arambula	Desert Hot Springs	Mckenzi	Johnson	Rancho Mirage
+girls	115	1020	Champ. Round 1	0	F	9-0	Jenevi	Mora	Shadow Hills	Emily	Zavala	Coachella Valley
+girls	115	1021	Champ. Round 1	0	F	3-0	China	Taylor	Adelanto	Isabelle	Fernandez	Palm Springs
+girls	120	1022	Champ. Round 1	0	F	8-0	Allyson	Macias	Coachella Valley	Jasmine	Kuznkowski	Yucca Valley
+girls	120	1023	Champ. Round 1	0	F	11-2	Trinity	Haro	Cathedral City	Camila	Ramirez-Lopez	Nuview Bridge
+girls	120	1024	Champ. Round 1	0	F	15-3	Julyssa	Ronquillo	Adelanto	Sandra	Freeland	Hamilton Anza
+girls	120	1025	Champ. Round 1	0	F	3-0	Gloria	Arroyo	Calexico	Rehanna	Collings	Southwest
+girls	120	1026	Champ. Round 1	0	F	3-0	Lehisa	Palma	Southwest	Sophia	Mata	Indio
+girls	120	1027	Champ. Round 1	0	F	15-2	Angela	Hyatt	Banning	Raquel	Lemus	Shadow Hills
+girls	125	1028	Champ. Round 1	0	F	12-3	Camila	Perez Tejada	Southwest	Claira	Leverette	Redlands
+girls	125	1029	Champ. Round 1	0	F	7-0	Faith	Lopez	La Quinta l (La Quinta)	Naomi	Pizana	Perris
+girls	125	1030	Champ. Round 1	0	T	21-6	Randi	DeGracia	Riverside Poly	Makayla	Ownby	Hemet
+girls	125	1031	Champ. Round 1	0	F	3-0	Maddison	St. Aubin	Grand Terrace	Vanessa	Alvarez	Desert Mirage
+girls	130	1032	Champ. Round 1	0	F	6-3	Jaquelyn	Solares-Vallejo	Desert Hot Springs	Emily	Alvarez	Desert Mirage
+girls	130	1033	Champ. Round 1	0	F	3-0	Abril	Deras-Juarez	Desert Mirage	Eliza	Ruiz	Hemet
+girls	135	1034	Champ. Round 1	0	F	7-0	Ava	Reiss	Redlands	Alexa	Najera	La Quinta l (La Quinta)
+girls	135	1035	Champ. Round 1	0	F	7-0	Jennavi	Gonzalez	Desert Mirage	Mila	Chavez	Adelanto
+girls	135	1036	Champ. Round 1	0	F	9-4	Valerie	Pena	Nuview Bridge	Paulina	Hernandez Lara	Banning
+girls	140	1037	Champ. Round 1	0	F	3-0	Aliyah	Rocha	Yucca Valley	Julisa	Trejo	Desert Hot Springs
+girls	140	1038	Champ. Round 1	0	D	7-5	Amaris	Reyes	La Quinta l (La Quinta)	Ashlynn	Wallace	Arlington
+girls	140	1039	Champ. Round 1	0	F	3-0	Gianna	Chacon	Rancho Mirage	Maria	Perez-Garcia	Desert Mirage
+girls	155	1040	Champ. Round 1	0	F	3-0	Andie	Munoz	La Quinta l (La Quinta)	Evelin	Perez	Southwest
+girls	155	1041	Champ. Round 1	0	F	7-0	Jasmine	Solis	Shadow Hills	Ashley	Marroquin	Coachella Valley
+girls	155	1042	Champ. Round 1	0	F	6-0	Phonenix	Bayles	Yucca Valley	Yareli	Lopez	Rancho Mirage
+girls	155	1043	Champ. Round 1	0	F	3-0	Amy	Martinez	Adelanto	Jennifer	Maduena	Nuview Bridge
+girls	155	1044	Champ. Round 1	0	T	17-0	Jayde	Jackson	Redlands	Jennessa	Ronquillo	Adelanto
+girls	155	1045	Champ. Round 1	0	F	5-2	Navaeh	Maness	Banning	Eleana	Murillo	La Quinta l (La Quinta)
+girls	155	1046	Champ. Round 1	0	F	3-0	Emily	Montano	La Quinta l (La Quinta)	Leila	Parra	Rancho Verde
+girls	155	1047	Champ. Round 1	0	F	7-0	Ani	Salazar	Hemet	Verena	Bebawy	Riverside Poly
+girls	170	1048	Champ. Round 1	0	F	3-0	Patricia	Rivera Juarez	Southwest	Isabel	Gutierrez	Rancho Verde
+girls	170	1049	Champ. Round 1	0	F	2-4	Gianna	Garza	La Quinta l (La Quinta)	Natalia	Vasquez	Indio
+girls	170	1050	Champ. Round 1	0	FF	0-0	Giselle	Lopez	Calexico	Allyson	Aceves	Coachella Valley
+girls	170	1051	Champ. Round 1	0	F	7-1	Victoria	Perez	Grand Terrace	Leah	Espinosa	Adelanto
+girls	190	1052	Champ. Round 1	0	F	7-0	Danna	Ramirez	Coachella Valley	Maxine	Luna	Nuview Bridge
+girls	190	1053	Champ. Round 1	0	F	3-0	E	Avila	Arlington	Naveah	Womack	Hemet
+girls	235	1054	Champ. Round 1	0	F	7-0	Sophie	Cruz	La Quinta l (La Quinta)	Evelyn	Magueya	Riverside Poly
+girls	100	1055	Quarterfinal	0	T	20-4	Mia	Ibarra	Riverside Poly	Ariday	Anaya Beltran	La Quinta l (La Quinta)
+girls	100	1056	Quarterfinal	0	F	10-0	Kate	Vidales	Coachella Valley	Kiannah	Quintana	Cathedral City
+girls	100	1057	Cons. Round 1	1	F	7-0	Roxanna	Gonzalez	Perris	Melinda	Carter	Southwest
+girls	100	1058	Quarterfinal	0	F	3-0	Emily	Lanik	Hamilton Anza	Ariana	Molina	Riverside Poly
+girls	100	1059	Quarterfinal	0	F	7-0	Isabella	Millan	Grand Terrace	Destiny	Denmon	Desert Hot Springs
+girls	100	1060	Cons. Round 1	1	F	8-10	Kaiyah	Garcia	La Quinta l (La Quinta)	Nataly	Aguilar	Desert Mirage
+girls	105	1061	Quarterfinal	0	F	14-2	Camiel	Guizar	La Quinta l (La Quinta)	Esmeralda	Clavel	Grand Terrace
+girls	105	1062	Quarterfinal	0	F	9-4	Camila	Ramirez	Rancho Mirage	Elisabelle	Gallardo	Desert Hot Springs
+girls	105	1063	Quarterfinal	0	D	3-1	Amie	Rosales	Calexico	Rebecka	Haro	Shadow Hills
+girls	105	1064	Quarterfinal	0	T	20-5	Michelle	Rialmo	Yucca Valley	Bella	Ramirez	Palm Springs
+girls	105	1065	Cons. Round 1	1	F	7-0	Lia	Rodriguez	Southwest	Lielah	Jimenez	Banning
+girls	110	1066	Quarterfinal	0	M	15-7	Emily	Cagle	Shadow Hills	Jessica	Howard	Grand Terrace
+girls	110	1067	Quarterfinal	0	F	11-8	Malia	Arambula	Desert Hot Springs	Giselle	Segura Diaz	Hemet
+girls	110	1068	Cons. Round 1	1	F	6-0	Samantha	Menard	Nuview Bridge	Isabella	Corrales	Indio
+girls	110	1069	Quarterfinal	0	F	6-0	Dulce	Anaya	Southwest	Saidey	Villalva	Indio
+girls	110	1070	Cons. Round 1	1	F	10-0	Yuviana	Davenport	Riverside Poly	Karla	Flores Arias	Desert Mirage
+girls	110	1071	Quarterfinal	0	F	3-0	Fatima	Camarena-Mojica	Nuview Bridge	Zoey	Caban	Yucca Valley
+girls	115	1072	Quarterfinal	0	F	16-2	Amanda	Miranda	Yucca Valley	Argelia	Hernandez	Coachella Valley
+girls	115	1073	Quarterfinal	0	F	11-9	Yesenia	Madrigal	Indio	Marely	Lopez	Coachella Valley
+girls	115	1074	Quarterfinal	0	F	5-2	Gianna	Gminski	Arrowhead Christian Academy	Jocelyn	Arambula	Desert Hot Springs
+girls	115	1075	Cons. Round 1	1	F	6-0	Mckenzi	Johnson	Rancho Mirage	Genny	Verdugo	Coachella Valley
+girls	115	1076	Quarterfinal	0	F	3-0	Jenevi	Mora	Shadow Hills	China	Taylor	Adelanto
+girls	115	1077	Cons. Round 1	1	F	6-1	Isabelle	Fernandez	Palm Springs	Emily	Zavala	Coachella Valley
+girls	120	1078	Quarterfinal	0	F	11-0	Allyson	Macias	Coachella Valley	Angelina	Knowlton	Southwest
+girls	120	1079	Quarterfinal	0	T	21-5	Trinity	Haro	Cathedral City	Julyssa	Ronquillo	Adelanto
+girls	120	1080	Cons. Round 1	1	F	7-0	Sandra	Freeland	Hamilton Anza	Camila	Ramirez-Lopez	Nuview Bridge
+girls	120	1081	Quarterfinal	0	F	3-0	Gloria	Arroyo	Calexico	Lehisa	Palma	Southwest
+girls	120	1082	Cons. Round 1	1	F	6-3	Rehanna	Collings	Southwest	Sophia	Mata	Indio
+girls	120	1083	Quarterfinal	0	INJ	1-10	Gloria	Gallardo	Xavier College Preparatory	Angela	Hyatt	Banning
+girls	125	1084	Champ. Round 2	0	F	9-2	Camila	Perez Tejada	Southwest	Eliza	Oropeza	Adelanto
+girls	125	1085	Champ. Round 2	0	T	18-3	Elise	Mercer	Arrowhead Christian Academy	Alexia	Kunter-Murillo	Banning
+girls	125	1086	Champ. Round 2	0	MF	0-0	MaryJane	Stewart	Riverside Poly	Devan	Remp	Arlington
+girls	125	1087	Champ. Round 2	0	F	10-0	Leann	Rocha	Yucca Valley	Faith	Lopez	La Quinta l (La Quinta)
+girls	125	1088	Champ. Round 2	0	T	21-4	Randi	DeGracia	Riverside Poly	Jaelyn	Teel	Arrowhead Christian Academy
+girls	125	1089	Champ. Round 2	0	F	10-1	Gabriela	Moreno	Coachella Valley	Giselle	Avila	La Quinta l (La Quinta)
+girls	125	1090	Champ. Round 2	0	F	3-0	Maddison	St. Aubin	Grand Terrace	April	Guadarrama	Desert Hot Springs
+girls	130	1091	Champ. Round 2	0	F	3-0	Evelyn	Lopez	Hamilton Anza	Jaquelyn	Solares-Vallejo	Desert Hot Springs
+girls	130	1092	Champ. Round 2	0	F	3-0	Ibeth	Salgado	Banning	Alessia	Sanchez	Cathedral City
+girls	130	1093	Champ. Round 2	0	D	4-1	Andrea	Alvarez	Coachella Valley	Marisol	Mendoza	Shadow Hills
+girls	130	1094	Champ. Round 2	0	F	8-9	Ianna	Suarez	Indio	Olivia	Mercer	Arrowhead Christian Academy
+girls	130	1095	Champ. Round 2	0	F	10-7	Ariana	Aldana-Raymundo	Rancho Verde	Ivana	Vaal	Coachella Valley
+girls	130	1096	Champ. Round 2	0	F	6-1	Isabella	Bredwick	Yucca Valley	Genesis	Gonzalez	Rancho Mirage
+girls	130	1097	Champ. Round 2	0	F	18-12	Anella	Ramirez	Coachella Valley	Abril	Deras-Juarez	Desert Mirage
+girls	130	1098	Champ. Round 2	0	F	7-0	Meghan	Olson	Yucca Valley	Donna	Ruiz Perez	Grand Terrace
+girls	135	1099	Champ. Round 2	0	D	3-2	Ava	Reiss	Redlands	Marlen	Hernandez	Coachella Valley
+girls	135	1100	Champ. Round 2	0	F	3-3	Jacquelyn	Dominguez	Shadow Hills	Heidi	Hayasaka	Southwest
+girls	135	1101	Champ. Round 2	0	F	3-0	Leilani	Lee	Palm Springs	Karalee	Danley	Hemet
+girls	135	1102	Champ. Round 2	0	F	12-0	Brianna	Vega	Desert Hot Springs	Audrey	Avila	Calexico
+girls	135	1103	Champ. Round 2	0	D	13-10	Maya	Nava	Shadow Hills	Maxine	Guzman	Riverside Poly
+girls	135	1104	Champ. Round 2	0	F	7-0	Jennavi	Gonzalez	Desert Mirage	Chanel	Aldaba	Hemet
+girls	135	1105	Champ. Round 2	0	F	5-0	Kaitlyn	Garcia	Grand Terrace	Valerie	Pena	Nuview Bridge
+girls	135	1106	Champ. Round 2	0	D	9-8	Arlette	Martinez	Calexico	Faith	Endres	La Quinta l (La Quinta)
+girls	140	1107	Quarterfinal	0	D	5-3	Giselle	Romero	Shadow Hills	Lauren	Dean	Adelanto
+girls	140	1108	Quarterfinal	0	F	6-0	Aliyah	Rocha	Yucca Valley	Aniya	Wells	Riverside Poly
+girls	140	1109	Quarterfinal	0	F	7-9	Amaris	Reyes	La Quinta l (La Quinta)	Amariah	Estrada	Shadow Hills
+girls	140	1110	Quarterfinal	0	F	7-0	Gianna	Chacon	Rancho Mirage	Anabella	Perez	Coachella Valley
+girls	155	1111	Quarterfinal	0	F	3-0	Andie	Munoz	La Quinta l (La Quinta)	Jasmine	Solis	Shadow Hills
+girls	155	1112	Cons. Round 1	1	F	3-0	Evelin	Perez	Southwest	Ashley	Marroquin	Coachella Valley
+girls	155	1113	Quarterfinal	0	F	3-0	Amy	Martinez	Adelanto	Phonenix	Bayles	Yucca Valley
+girls	155	1114	Cons. Round 1	1	F	13-0	Jennifer	Maduena	Nuview Bridge	Yareli	Lopez	Rancho Mirage
+girls	155	1115	Quarterfinal	0	F	11-2	Jayde	Jackson	Redlands	Navaeh	Maness	Banning
+girls	155	1116	Cons. Round 1	1	D	6-3	Eleana	Murillo	La Quinta l (La Quinta)	Jennessa	Ronquillo	Adelanto
+girls	155	1117	Quarterfinal	0	F	4-7	Emily	Montano	La Quinta l (La Quinta)	Ani	Salazar	Hemet
+girls	155	1118	Cons. Round 1	1	M	14-0	Leila	Parra	Rancho Verde	Verena	Bebawy	Riverside Poly
+girls	170	1119	Quarterfinal	0	F	11-0	Patricia	Rivera Juarez	Southwest	Alissa	Walter	Yucca Valley
+girls	170	1120	Quarterfinal	0	DQ	4-13	Gianna	Garza	La Quinta l (La Quinta)	Aylin	Rivera	Rancho Mirage
+girls	170	1121	Quarterfinal	0	D	10-7	Giselle	Lopez	Calexico	Maribel	Rivera	Shadow Hills
+girls	170	1122	Quarterfinal	0	F	7-0	Victoria	Perez	Grand Terrace	Natalia	Lopez	Xavier College Preparatory
+girls	190	1123	Quarterfinal	0	F	3-0	Leilani	Ioane	Shadow Hills	Hennessey	Vera	Palm Springs
+girls	190	1124	Quarterfinal	0	F	8-3	Danna	Ramirez	Coachella Valley	Salome	Jimenez	Xavier College Preparatory
+girls	190	1125	Quarterfinal	0	F	4-10	Evahlyn	Garcia	Grand Terrace	Cindy	Lopez	Southwest
+girls	190	1126	Quarterfinal	0	F	10-4	E	Avila	Arlington	Dulce	Piaga	Coachella Valley
+girls	235	1127	Quarterfinal	0	F	10-0	Scarlette	Quinonez	Hemet	Andrea	Valdez	Calexico
+girls	235	1128	Quarterfinal	0	F	1-3	Sophie	Cruz	La Quinta l (La Quinta)	Brenda	Gonzalez	Adelanto
+girls	235	1129	Quarterfinal	0	F	3-0	Kayla	Sanchez	La Quinta l (La Quinta)	Isabella	Baltazar	Perris
+girls	235	1130	Quarterfinal	0	F	7-0	Bella	Martinez	Redlands	Cabana	Gonzalez	Southwest
+girls	100	1131	Cons. Round 2	1	F	3-0	Destiny	Denmon	Desert Hot Springs	Cassandra	Corrales	Indio
+girls	100	1132	Cons. Round 2	1	F	10-5	Roxanna	Gonzalez	Perris	Ariana	Molina	Riverside Poly
+girls	100	1133	Cons. Round 2	1	F	0-0	Kiannah	Quintana	Cathedral City	Annmarie	Bravo	Shadow Hills
+girls	100	1134	Cons. Round 2	1	F	3-0	Ariday	Anaya Beltran	La Quinta l (La Quinta)	Kaiyah	Garcia	La Quinta l (La Quinta)
+girls	105	1135	Cons. Round 2	1	F	17-1	Bella	Ramirez	Palm Springs	Itzel	Barajas	Desert Mirage
+girls	105	1136	Cons. Round 2	1	M	21-8	Xitlali	Hurd	Riverside Poly	Rebecka	Haro	Shadow Hills
+girls	105	1137	Cons. Round 2	1	F	14-0	Elisabelle	Gallardo	Desert Hot Springs	Lexi	Fincher	Xavier College Preparatory
+girls	105	1138	Cons. Round 2	1	F	3-0	Esmeralda	Clavel	Grand Terrace	Lia	Rodriguez	Southwest
+girls	110	1139	Cons. Round 2	1	F	8-3	Saidey	Villalva	Indio	Samantha	Menard	Nuview Bridge
+girls	110	1140	Cons. Round 2	1	F	8-3	Giselle	Segura Diaz	Hemet	Yuviana	Davenport	Riverside Poly
+girls	110	1141	Cons. Round 2	1	D	8-5	Jessica	Howard	Grand Terrace	Emely	Leal	Coachella Valley
+girls	115	1142	Cons. Round 2	1	F	11-0	China	Taylor	Adelanto	Andrea	Ruiz Gomez	Hemet
+girls	115	1143	Cons. Round 2	1	D	14-8	Avery	Tessandore	La Quinta l (La Quinta)	Jocelyn	Arambula	Desert Hot Springs
+girls	115	1144	Cons. Round 2	1	F	13-0	Marely	Lopez	Coachella Valley	Mckenzi	Johnson	Rancho Mirage
+girls	115	1145	Cons. Round 2	1	M	13-2	Argelia	Hernandez	Coachella Valley	Isabelle	Fernandez	Palm Springs
+girls	120	1146	Cons. Round 2	1	F	6-0	Angela	Hyatt	Banning	Jasmine	Kuznkowski	Yucca Valley
+girls	120	1147	Cons. Round 2	1	MF	0-0	Sandra	Freeland	Hamilton Anza	Lehisa	Palma	Southwest
+girls	120	1148	Cons. Round 2	1	T	16-0	Julyssa	Ronquillo	Adelanto	Rehanna	Collings	Southwest
+girls	120	1149	Cons. Round 2	1	F	9-2	Raquel	Lemus	Shadow Hills	Angelina	Knowlton	Southwest
+girls	125	1150	Quarterfinal	0	F	12-3	Camila	Perez Tejada	Southwest	Elise	Mercer	Arrowhead Christian Academy
+girls	125	1151	Quarterfinal	0	F	3-0	Leann	Rocha	Yucca Valley	MaryJane	Stewart	Riverside Poly
+girls	125	1152	Cons. Round 2	1	F	5-6	Naomi	Pizana	Perris	Jaelyn	Teel	Arrowhead Christian Academy
+girls	125	1153	Quarterfinal	0	M	14-2	Randi	DeGracia	Riverside Poly	Gabriela	Moreno	Coachella Valley
+girls	125	1154	Cons. Round 2	1	F	7-0	Faith	Lopez	La Quinta l (La Quinta)	Makayla	Ownby	Hemet
+girls	125	1155	Quarterfinal	0	F	3-0	Maddison	St. Aubin	Grand Terrace	Ferrah	Calderon	Perris
+girls	125	1156	Cons. Round 2	1	F	10-0	Vanessa	Alvarez	Desert Mirage	Alexia	Kunter-Murillo	Banning
+girls	130	1157	Quarterfinal	0	F	3-0	Evelyn	Lopez	Hamilton Anza	Ibeth	Salgado	Banning
+girls	130	1158	Cons. Round 2	1	F	3-0	Emily	Alvarez	Desert Mirage	Donna	Ruiz Perez	Grand Terrace
+girls	130	1159	Quarterfinal	0	F	2-3	Andrea	Alvarez	Coachella Valley	Ianna	Suarez	Indio
+girls	130	1160	Quarterfinal	0	M	22-13	Isabella	Bredwick	Yucca Valley	Ariana	Aldana-Raymundo	Rancho Verde
+girls	130	1161	Quarterfinal	0	F	3-0	Meghan	Olson	Yucca Valley	Anella	Ramirez	Coachella Valley
+girls	130	1162	Cons. Round 2	1	F	9-6	Eliza	Ruiz	Hemet	Alessia	Sanchez	Cathedral City
+girls	135	1163	Quarterfinal	0	T	21-5	Ava	Reiss	Redlands	Jacquelyn	Dominguez	Shadow Hills
+girls	135	1164	Cons. Round 2	1	F	0-3	Alexa	Najera	La Quinta l (La Quinta)	Faith	Endres	La Quinta l (La Quinta)
+girls	135	1165	Quarterfinal	0	F	13-7	Leilani	Lee	Palm Springs	Brianna	Vega	Desert Hot Springs
+girls	135	1166	Quarterfinal	0	F	9-5	Jennavi	Gonzalez	Desert Mirage	Maya	Nava	Shadow Hills
+girls	135	1167	Cons. Round 2	1	F	6-0	Karalee	Danley	Hemet	Mila	Chavez	Adelanto
+girls	135	1168	Quarterfinal	0	F	12-0	Kaitlyn	Garcia	Grand Terrace	Arlette	Martinez	Calexico
+girls	135	1169	Cons. Round 2	1	T	20-4	Heidi	Hayasaka	Southwest	Paulina	Hernandez Lara	Banning
+girls	140	1170	Cons. Round 2	1	F	2-7	Amariah	Estrada	Shadow Hills	Julisa	Trejo	Desert Hot Springs
+girls	140	1171	Cons. Round 2	1	D	3-0	Ashlynn	Wallace	Arlington	Aniya	Wells	Riverside Poly
+girls	140	1172	Cons. Round 2	1	F	3-0	Lauren	Dean	Adelanto	Maria	Perez-Garcia	Desert Mirage
+girls	145	1173	Quarterfinal	0	F	6-0	Serena	Navarro	Grand Terrace	dulce	ojeda	Desert Hot Springs
+girls	145	1174	Quarterfinal	0	F	11-14	Isabella	Adakama	Shadow Hills	Noelia	Placito-Melendrez	Nuview Bridge
+girls	145	1175	Quarterfinal	0	F	3-0	Kaylee	Romero	Shadow Hills	Angelita	Lopez	Yucca Valley
+girls	155	1176	Cons. Round 2	1	F	2-0	Ani	Salazar	Hemet	Evelin	Perez	Southwest
+girls	155	1177	Cons. Round 2	1	F	1-6	Jennifer	Maduena	Nuview Bridge	Navaeh	Maness	Banning
+girls	155	1178	Cons. Round 2	1	F	3-0	Phonenix	Bayles	Yucca Valley	Eleana	Murillo	La Quinta l (La Quinta)
+girls	155	1179	Cons. Round 2	1	M	13-4	Jasmine	Solis	Shadow Hills	Leila	Parra	Rancho Verde
+girls	170	1180	Cons. Round 2	1	F	6-0	Isabel	Gutierrez	Rancho Verde	Natalia	Lopez	Xavier College Preparatory
+girls	170	1181	Cons. Round 2	1	F	4-2	Maribel	Rivera	Shadow Hills	Natalia	Vasquez	Indio
+girls	170	1182	Cons. Round 2	1	FF	0-0	Aylin	Rivera	Rancho Mirage	Allyson	Aceves	Coachella Valley
+girls	170	1183	Cons. Round 2	1	D	6-3	Alissa	Walter	Yucca Valley	Leah	Espinosa	Adelanto
+girls	190	1184	Cons. Round 2	1	T	15-0	Cindy	Lopez	Southwest	Maxine	Luna	Nuview Bridge
+girls	190	1185	Cons. Round 2	1	D	3-1	Naveah	Womack	Hemet	Hennessey	Vera	Palm Springs
+girls	235	1186	Cons. Round 2	1	INJ	3-0	Evelyn	Magueya	Riverside Poly	Isabella	Baltazar	Perris
+girls	100	1187	Semifinal	0	F	16-8	Mia	Ibarra	Riverside Poly	Kate	Vidales	Coachella Valley
+girls	100	1188	Semifinal	0	M	10-1	Isabella	Millan	Grand Terrace	Emily	Lanik	Hamilton Anza
+girls	100	1189	Cons. Round 3	1	F	3-0	Destiny	Denmon	Desert Hot Springs	Roxanna	Gonzalez	Perris
+girls	100	1190	Cons. Round 3	1	F	7-1	Ariday	Anaya Beltran	La Quinta l (La Quinta)	Kiannah	Quintana	Cathedral City
+girls	105	1191	Semifinal	0	F	3-0	Camiel	Guizar	La Quinta l (La Quinta)	Camila	Ramirez	Rancho Mirage
+girls	105	1192	Semifinal	0	D	7-2	Amie	Rosales	Calexico	Michelle	Rialmo	Yucca Valley
+girls	105	1193	Cons. Round 3	1	INJ	0-10	Bella	Ramirez	Palm Springs	Xitlali	Hurd	Riverside Poly
+girls	105	1194	Cons. Round 3	1	F	9-0	Esmeralda	Clavel	Grand Terrace	Elisabelle	Gallardo	Desert Hot Springs
+girls	110	1195	Semifinal	0	F	9-2	Emily	Cagle	Shadow Hills	Malia	Arambula	Desert Hot Springs
+girls	110	1196	Semifinal	0	F	3-0	Fatima	Camarena-Mojica	Nuview Bridge	Dulce	Anaya	Southwest
+girls	110	1197	Cons. Round 3	1	F	5-5	Zoey	Caban	Yucca Valley	Saidey	Villalva	Indio
+girls	110	1198	Cons. Round 3	1	F	3-1	Jessica	Howard	Grand Terrace	Giselle	Segura Diaz	Hemet
+girls	115	1199	Semifinal	0	T	19-2	Amanda	Miranda	Yucca Valley	Yesenia	Madrigal	Indio
+girls	115	1200	Semifinal	0	T	19-2	Jenevi	Mora	Shadow Hills	Gianna	Gminski	Arrowhead Christian Academy
+girls	115	1201	Cons. Round 3	1	F	9-2	Avery	Tessandore	La Quinta l (La Quinta)	China	Taylor	Adelanto
+girls	115	1202	Cons. Round 3	1	T	16-0	Argelia	Hernandez	Coachella Valley	Marely	Lopez	Coachella Valley
+girls	120	1203	Semifinal	0	F	6-5	Trinity	Haro	Cathedral City	Allyson	Macias	Coachella Valley
+girls	120	1204	Semifinal	0	F	8-5	Gloria	Arroyo	Calexico	Gloria	Gallardo	Xavier College Preparatory
+girls	120	1205	Cons. Round 3	1	F	5-15	Sandra	Freeland	Hamilton Anza	Angela	Hyatt	Banning
+girls	120	1206	Cons. Round 3	1	T	18-3	Julyssa	Ronquillo	Adelanto	Raquel	Lemus	Shadow Hills
+girls	125	1207	Semifinal	0	F	12-0	Camila	Perez Tejada	Southwest	Leann	Rocha	Yucca Valley
+girls	125	1208	Semifinal	0	F	5-0	Maddison	St. Aubin	Grand Terrace	Randi	DeGracia	Riverside Poly
+girls	125	1209	Cons. Round 3	1	MF	0-0	MaryJane	Stewart	Riverside Poly	Elise	Mercer	Arrowhead Christian Academy
+girls	125	1210	Cons. Round 3	1	F	8-2	Gabriela	Moreno	Coachella Valley	Ferrah	Calderon	Perris
+girls	125	1211	Cons. Round 3	1	F	3-0	Claira	Leverette	Redlands	April	Guadarrama	Desert Hot Springs
+girls	125	1212	Cons. Round 3	1	D	10-3	Naomi	Pizana	Perris	Giselle	Avila	La Quinta l (La Quinta)
+girls	125	1213	Cons. Round 3	1	MF	0-0	Faith	Lopez	La Quinta l (La Quinta)	Devan	Remp	Arlington
+girls	125	1214	Cons. Round 3	1	F	8-0	Vanessa	Alvarez	Desert Mirage	Eliza	Oropeza	Adelanto
+girls	130	1215	Semifinal	0	F	3-0	Evelyn	Lopez	Hamilton Anza	Andrea	Alvarez	Coachella Valley
+girls	130	1216	Semifinal	0	F	6-1	Meghan	Olson	Yucca Valley	Isabella	Bredwick	Yucca Valley
+girls	130	1217	Cons. Round 3	1	F	3-1	Ianna	Suarez	Indio	Ibeth	Salgado	Banning
+girls	130	1218	Cons. Round 3	1	F	3-0	Ariana	Aldana-Raymundo	Rancho Verde	Anella	Ramirez	Coachella Valley
+girls	130	1219	Cons. Round 3	1	F	8-0	Emily	Alvarez	Desert Mirage	Abril	Deras-Juarez	Desert Mirage
+girls	130	1220	Cons. Round 3	1	F	5-3	Genesis	Gonzalez	Rancho Mirage	Ivana	Vaal	Coachella Valley
+girls	130	1221	Cons. Round 3	1	F	3-0	Olivia	Mercer	Arrowhead Christian Academy	Marisol	Mendoza	Shadow Hills
+girls	130	1222	Cons. Round 3	1	F	3-0	Jaquelyn	Solares-Vallejo	Desert Hot Springs	Eliza	Ruiz	Hemet
+girls	135	1223	Semifinal	0	F	2-5	Ava	Reiss	Redlands	Leilani	Lee	Palm Springs
+girls	135	1224	Semifinal	0	F	10-22	Jennavi	Gonzalez	Desert Mirage	Kaitlyn	Garcia	Grand Terrace
+girls	135	1225	Cons. Round 3	1	T	16-0	Brianna	Vega	Desert Hot Springs	Jacquelyn	Dominguez	Shadow Hills
+girls	135	1226	Cons. Round 3	1	F	9-1	Arlette	Martinez	Calexico	Maya	Nava	Shadow Hills
+girls	135	1227	Cons. Round 3	1	F	5-0	Alexa	Najera	La Quinta l (La Quinta)	Valerie	Pena	Nuview Bridge
+girls	135	1228	Cons. Round 3	1	F	6-0	Maxine	Guzman	Riverside Poly	Chanel	Aldaba	Hemet
+girls	135	1229	Cons. Round 3	1	F	7-4	Audrey	Avila	Calexico	Karalee	Danley	Hemet
+girls	135	1230	Cons. Round 3	1	D	15-10	Marlen	Hernandez	Coachella Valley	Heidi	Hayasaka	Southwest
+girls	140	1231	Semifinal	0	F	3-2	Giselle	Romero	Shadow Hills	Aliyah	Rocha	Yucca Valley
+girls	140	1232	Semifinal	0	F	7-0	Gianna	Chacon	Rancho Mirage	Amaris	Reyes	La Quinta l (La Quinta)
+girls	140	1233	Cons. Round 3	1	F	3-0	Anabella	Perez	Coachella Valley	Amariah	Estrada	Shadow Hills
+girls	140	1234	Cons. Round 3	1	T	17-1	Lauren	Dean	Adelanto	Ashlynn	Wallace	Arlington
+girls	145	1235	Semifinal	0	F	6-1	Serena	Navarro	Grand Terrace	Isabella	Adakama	Shadow Hills
+girls	145	1236	Semifinal	0	F	10-2	Kaylee	Romero	Shadow Hills	Lillianne	Fernandez	Arlington
+girls	145	1237	Cons. Round 1	1	F	4-2	Noelia	Placito-Melendrez	Nuview Bridge	dulce	ojeda	Desert Hot Springs
+girls	155	1238	Semifinal	0	F	3-0	Andie	Munoz	La Quinta l (La Quinta)	Amy	Martinez	Adelanto
+girls	155	1239	Semifinal	0	F	6-0	Jayde	Jackson	Redlands	Emily	Montano	La Quinta l (La Quinta)
+girls	155	1240	Cons. Round 3	1	F	2-0	Ani	Salazar	Hemet	Jennifer	Maduena	Nuview Bridge
+girls	155	1241	Cons. Round 3	1	F	10-1	Phonenix	Bayles	Yucca Valley	Jasmine	Solis	Shadow Hills
+girls	170	1242	Semifinal	0	F	3-0	Patricia	Rivera Juarez	Southwest	Gianna	Garza	La Quinta l (La Quinta)
+girls	170	1243	Semifinal	0	F	3-0	Giselle	Lopez	Calexico	Victoria	Perez	Grand Terrace
+girls	170	1244	Cons. Round 3	1	F	9-1	Maribel	Rivera	Shadow Hills	Isabel	Gutierrez	Rancho Verde
+girls	170	1245	Cons. Round 3	1	F	6-1	Alissa	Walter	Yucca Valley	Aylin	Rivera	Rancho Mirage
+girls	190	1246	Semifinal	0	F	0-0	Leilani	Ioane	Shadow Hills	Danna	Ramirez	Coachella Valley
+girls	190	1247	Semifinal	0	D	5-2	Evahlyn	Garcia	Grand Terrace	E	Avila	Arlington
+girls	190	1248	Cons. Round 3	1	F	6-5	Cindy	Lopez	Southwest	Dulce	Piaga	Coachella Valley
+girls	190	1249	Cons. Round 3	1	F	3-0	Naveah	Womack	Hemet	Salome	Jimenez	Xavier College Preparatory
+girls	235	1250	Semifinal	0	F	7-2	Scarlette	Quinonez	Hemet	Sophie	Cruz	La Quinta l (La Quinta)
+girls	235	1251	Semifinal	0	F	3-0	Kayla	Sanchez	La Quinta l (La Quinta)	Bella	Martinez	Redlands
+girls	235	1252	Cons. Round 3	1	D	6-4	Evelyn	Magueya	Riverside Poly	Cabana	Gonzalez	Southwest
+girls	235	1253	Cons. Round 3	1	MF	0-0	Andrea	Valdez	Calexico	Brenda	Gonzalez	Adelanto
+girls	100	1254	Cons. Semi	1	T	18-1	Kate	Vidales	Coachella Valley	Destiny	Denmon	Desert Hot Springs
+girls	100	1255	Cons. Semi	1	F	9-0	Emily	Lanik	Hamilton Anza	Ariday	Anaya Beltran	La Quinta l (La Quinta)
+girls	105	1256	Cons. Semi	1	T	16-1	Bella	Ramirez	Palm Springs	Camila	Ramirez	Rancho Mirage
+girls	105	1257	Cons. Semi	1	D	6-4	Esmeralda	Clavel	Grand Terrace	Michelle	Rialmo	Yucca Valley
+girls	110	1258	Cons. Semi	1	F	13-0	Zoey	Caban	Yucca Valley	Malia	Arambula	Desert Hot Springs
+girls	110	1259	Cons. Semi	1	F	10-1	Jessica	Howard	Grand Terrace	Dulce	Anaya	Southwest
+girls	115	1260	Cons. Semi	1	F	3-1	Avery	Tessandore	La Quinta l (La Quinta)	Yesenia	Madrigal	Indio
+girls	115	1261	Cons. Semi	1	F	3-1	Gianna	Gminski	Arrowhead Christian Academy	Argelia	Hernandez	Coachella Valley
+girls	120	1262	Cons. Semi	1	F	3-1	Allyson	Macias	Coachella Valley	Sandra	Freeland	Hamilton Anza
+girls	120	1263	Cons. Semi	1	F	0-3	Gloria	Gallardo	Xavier College Preparatory	Julyssa	Ronquillo	Adelanto
+girls	125	1264	Cons. Round 4	1	D	6-1	Randi	DeGracia	Riverside Poly	MaryJane	Stewart	Riverside Poly
+girls	125	1265	Cons. Round 4	1	M	21-8	Gabriela	Moreno	Coachella Valley	Leann	Rocha	Yucca Valley
+girls	125	1266	Cons. Round 4	1	F	16-10	Naomi	Pizana	Perris	Claira	Leverette	Redlands
+girls	125	1267	Cons. Round 4	1	D	8-4	Faith	Lopez	La Quinta l (La Quinta)	Vanessa	Alvarez	Desert Mirage
+girls	130	1268	Cons. Round 4	1	F	3-0	Isabella	Bredwick	Yucca Valley	Ianna	Suarez	Indio
+girls	130	1269	Cons. Round 4	1	F	7-1	Ariana	Aldana-Raymundo	Rancho Verde	Andrea	Alvarez	Coachella Valley
+girls	130	1270	Cons. Round 4	1	F	3-0	Emily	Alvarez	Desert Mirage	Genesis	Gonzalez	Rancho Mirage
+girls	130	1271	Cons. Round 4	1	F	3-0	Jaquelyn	Solares-Vallejo	Desert Hot Springs	Olivia	Mercer	Arrowhead Christian Academy
+girls	135	1272	Cons. Round 4	1	T	18-2	Brianna	Vega	Desert Hot Springs	Kaitlyn	Garcia	Grand Terrace
+girls	135	1273	Cons. Round 4	1	F	3-0	Leilani	Lee	Palm Springs	Arlette	Martinez	Calexico
+girls	135	1274	Cons. Round 4	1	F	0-0	Alexa	Najera	La Quinta l (La Quinta)	Maxine	Guzman	Riverside Poly
+girls	135	1275	Cons. Round 4	1	F	9-0	Marlen	Hernandez	Coachella Valley	Audrey	Avila	Calexico
+girls	140	1276	Cons. Semi	1	F	6-0	Aliyah	Rocha	Yucca Valley	Anabella	Perez	Coachella Valley
+girls	140	1277	Cons. Semi	1	M	16-3	Lauren	Dean	Adelanto	Amaris	Reyes	La Quinta l (La Quinta)
+girls	145	1278	Cons. Semi	1	F	3-0	Lillianne	Fernandez	Arlington	Noelia	Placito-Melendrez	Nuview Bridge
+girls	145	1279	Cons. Semi	1	MF	0-0	Isabella	Adakama	Shadow Hills	Angelita	Lopez	Yucca Valley
+girls	155	1280	Cons. Semi	1	INJ	2-7	Ani	Salazar	Hemet	Amy	Martinez	Adelanto
+girls	155	1281	Cons. Semi	1	MF	0-0	Phonenix	Bayles	Yucca Valley	Emily	Montano	La Quinta l (La Quinta)
+girls	170	1282	Cons. Semi	1	F	11-0	Maribel	Rivera	Shadow Hills	Gianna	Garza	La Quinta l (La Quinta)
+girls	170	1283	Cons. Semi	1	D	11-4	Victoria	Perez	Grand Terrace	Alissa	Walter	Yucca Valley
+girls	190	1284	Cons. Semi	1	F	4-1	Danna	Ramirez	Coachella Valley	Cindy	Lopez	Southwest
+girls	190	1285	Cons. Semi	1	F	5-0	E	Avila	Arlington	Naveah	Womack	Hemet
+girls	235	1286	Cons. Semi	1	D	8-6	Sophie	Cruz	La Quinta l (La Quinta)	Evelyn	Magueya	Riverside Poly
+girls	235	1287	Cons. Semi	1	F	3-0	Bella	Martinez	Redlands	Andrea	Valdez	Calexico
+girls	100	1288	1st Place Match	0	D	11-7	Mia	Ibarra	Riverside Poly	Isabella	Millan	Grand Terrace
+girls	100	1289	3rd Place Match	1	F	2-4	Kate	Vidales	Coachella Valley	Emily	Lanik	Hamilton Anza
+girls	100	1290	5th Place Match	1	D	8-3	Destiny	Denmon	Desert Hot Springs	Ariday	Anaya Beltran	La Quinta l (La Quinta)
+girls	105	1291	1st Place Match	0	M	12-0	Camiel	Guizar	La Quinta l (La Quinta)	Amie	Rosales	Calexico
+girls	105	1292	3rd Place Match	1	F	11-5	Bella	Ramirez	Palm Springs	Esmeralda	Clavel	Grand Terrace
+girls	105	1293	5th Place Match	1	F	12-2	Michelle	Rialmo	Yucca Valley	Camila	Ramirez	Rancho Mirage
+girls	110	1294	1st Place Match	0	F	6-2	Emily	Cagle	Shadow Hills	Fatima	Camarena-Mojica	Nuview Bridge
+girls	110	1295	3rd Place Match	1	F	16-3	Jessica	Howard	Grand Terrace	Zoey	Caban	Yucca Valley
+girls	110	1296	5th Place Match	1	F	3-3	Dulce	Anaya	Southwest	Malia	Arambula	Desert Hot Springs
+girls	115	1297	1st Place Match	0	F	11-5	Amanda	Miranda	Yucca Valley	Jenevi	Mora	Shadow Hills
+girls	115	1298	3rd Place Match	1	F	15-10	Avery	Tessandore	La Quinta l (La Quinta)	Gianna	Gminski	Arrowhead Christian Academy
+girls	115	1299	5th Place Match	1	D	3-1	Argelia	Hernandez	Coachella Valley	Yesenia	Madrigal	Indio
+girls	120	1300	1st Place Match	0	F	3-0	Trinity	Haro	Cathedral City	Gloria	Arroyo	Calexico
+girls	120	1301	3rd Place Match	1	F	12-4	Allyson	Macias	Coachella Valley	Gloria	Gallardo	Xavier College Preparatory
+girls	120	1302	5th Place Match	1	F	12-2	Julyssa	Ronquillo	Adelanto	Sandra	Freeland	Hamilton Anza
+girls	125	1303	1st Place Match	0	F	3-0	Camila	Perez Tejada	Southwest	Maddison	St. Aubin	Grand Terrace
+girls	125	1304	3rd Place Match	1	T	17-1	Randi	DeGracia	Riverside Poly	Gabriela	Moreno	Coachella Valley
+girls	125	1305	5th Place Match	1	F	8-0	Leann	Rocha	Yucca Valley	MaryJane	Stewart	Riverside Poly
+girls	125	1306	Consolation 1st	1	F	11-5	Naomi	Pizana	Perris	Faith	Lopez	La Quinta l (La Quinta)
+girls	130	1307	1st Place Match	0	F	6-1	Evelyn	Lopez	Hamilton Anza	Meghan	Olson	Yucca Valley
+girls	130	1308	3rd Place Match	1	F	8-1	Isabella	Bredwick	Yucca Valley	Ariana	Aldana-Raymundo	Rancho Verde
+girls	130	1309	5th Place Match	1	F	0-0	Andrea	Alvarez	Coachella Valley	Ianna	Suarez	Indio
+girls	130	1310	Consolation 1st	1	F	9-3	Jaquelyn	Solares-Vallejo	Desert Hot Springs	Emily	Alvarez	Desert Mirage
+girls	135	1311	1st Place Match	0	F	14-1	Ava	Reiss	Redlands	Jennavi	Gonzalez	Desert Mirage
+girls	135	1312	3rd Place Match	1	D	6-1	Leilani	Lee	Palm Springs	Brianna	Vega	Desert Hot Springs
+girls	135	1313	5th Place Match	1	F	3-0	Arlette	Martinez	Calexico	Kaitlyn	Garcia	Grand Terrace
+girls	135	1314	Consolation 1st	1	M	16-8	Alexa	Najera	La Quinta l (La Quinta)	Marlen	Hernandez	Coachella Valley
+girls	140	1315	1st Place Match	0	F	7-0	Gianna	Chacon	Rancho Mirage	Giselle	Romero	Shadow Hills
+girls	140	1316	3rd Place Match	1	F	15-3	Lauren	Dean	Adelanto	Aliyah	Rocha	Yucca Valley
+girls	140	1317	5th Place Match	1	T	15-0	Amaris	Reyes	La Quinta l (La Quinta)	Anabella	Perez	Coachella Valley
+girls	145	1318	1st Place Match	0	F	6-2	Kaylee	Romero	Shadow Hills	Serena	Navarro	Grand Terrace
+girls	145	1319	3rd Place Match	1	F	3-0	Lillianne	Fernandez	Arlington	Isabella	Adakama	Shadow Hills
+girls	145	1320	5th Place Match	1	MF	0-0	Noelia	Placito-Melendrez	Nuview Bridge	Angelita	Lopez	Yucca Valley
+girls	155	1321	1st Place Match	0	F	3-0	Andie	Munoz	La Quinta l (La Quinta)	Jayde	Jackson	Redlands
+girls	155	1322	3rd Place Match	1	F	2-0	Ani	Salazar	Hemet	Phonenix	Bayles	Yucca Valley
+girls	155	1323	5th Place Match	1	MF	0-0	Amy	Martinez	Adelanto	Emily	Montano	La Quinta l (La Quinta)
+girls	170	1324	1st Place Match	0	T	15-0	Patricia	Rivera Juarez	Southwest	Giselle	Lopez	Calexico
+girls	170	1325	3rd Place Match	1	F	6-5	Victoria	Perez	Grand Terrace	Maribel	Rivera	Shadow Hills
+girls	170	1326	5th Place Match	1	F	8-5	Gianna	Garza	La Quinta l (La Quinta)	Alissa	Walter	Yucca Valley
+girls	190	1327	1st Place Match	0	F	3-0	Leilani	Ioane	Shadow Hills	Evahlyn	Garcia	Grand Terrace
+girls	190	1328	3rd Place Match	1	D	3-0	Danna	Ramirez	Coachella Valley	E	Avila	Arlington
+girls	190	1329	5th Place Match	1	F	7-0	Cindy	Lopez	Southwest	Naveah	Womack	Hemet
+girls	235	1330	1st Place Match	0	F	11-1	Kayla	Sanchez	La Quinta l (La Quinta)	Scarlette	Quinonez	Hemet
+girls	235	1331	3rd Place Match	1	F	6-3	Bella	Martinez	Redlands	Sophie	Cruz	La Quinta l (La Quinta)
+girls	235	1332	5th Place Match	1	D	6-3	Evelyn	Magueya	Riverside Poly	Andrea	Valdez	Calexico
