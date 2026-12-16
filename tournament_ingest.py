@@ -30,6 +30,8 @@ IDENTITY (the fix for the first-initial+surname key)
   names (Bay Area Dragons WC) are not school names, so team is used only to
   break a tie between several same-name board wrestlers, never required.
   Every non-exact match is printed so the Action log is the audit trail.
+  A club that is a school's own club (Bay Area Dragons = Los Gatos) is renamed
+  to the school first, from tournaments/team_aliases.txt (Jeff, 2026-12-15).
 
 RATING (one Glicko-2 rating period per event, two passes)
   Board wrestlers start from their board rating/RD; everyone else starts at
@@ -302,6 +304,22 @@ def _norm_team(t):
     return " ".join(_ascii(t or "").lower().split())
 
 
+def _load_team_aliases(folder):
+    """tournaments/team_aliases.txt: 'Club As Printed = School' per line, for
+    clubs that are a school's own wrestling club. Returns normalized club name
+    -> school name."""
+    path = os.path.join(folder, "team_aliases.txt")
+    out = {}
+    if os.path.exists(path):
+        for l in open(path, encoding="utf-8"):
+            l = l.split("#")[0]
+            if "=" in l:
+                a, b = (x.strip() for x in l.split("=", 1))
+                if a and b:
+                    out[_norm_team(a)] = b
+    return out
+
+
 def _load_out_of_state(folder):
     """tournaments/out_of_state_teams.txt: one team/club name per line ('#'
     comments allowed). Their wrestlers are still rated (they are real
@@ -484,6 +502,18 @@ def apply_tournaments(data, folder="tournaments", verbose=True):
             r["rd"] = round(min(BASE_RD, math.sqrt(float(r["rd"]) ** 2
                                                    + OFFSEASON_RD_C ** 2)))
     log(f"OFFSEASON: board RDs widened by C={OFFSEASON_RD_C:g} (cap {BASE_RD:g})")
+
+    team_aliases = _load_team_aliases(folder)
+    n_alias = 0
+    for _, rows in events:
+        for b in rows:
+            for c in ("w_team", "l_team"):
+                school = team_aliases.get(_norm_team(b[c]))
+                if school:
+                    b[c] = school
+                    n_alias += 1
+    log(f"TEAM ALIASES: {len(team_aliases)} club names mapped to schools; "
+        f"{n_alias} team entries renamed")
 
     known = _load_known(folder)
     log(f"KNOWN HISTORY: {sum(len(v) for v in known.values())} carank prior-season "
