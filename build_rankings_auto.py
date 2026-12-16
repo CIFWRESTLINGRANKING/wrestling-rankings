@@ -43,6 +43,22 @@ REPLACE_BOARDS_FROM_CARANK = False
 # applied twice.
 BASE = os.path.join(os.path.dirname(os.path.abspath(OUT)), "rankings_base.json")
 
+# The site widget labels grades 9-12 as FR/SO/JR/SR and prints anything else as
+# "G" + value, so "Jr" showed as "GJr". Published grades are therefore numbers.
+GRADE_NUM = {"fr": 9, "so": 10, "jr": 11, "sr": 12}
+
+
+def clean_for_site(data):
+    """Published file only (rankings_base.json keeps carank's text): grades as
+    numbers, and line breaks inside carank team names collapsed to one space so
+    a search for "Los Gatos" finds "Los\\r\\n  Gatos"."""
+    for r in [w for b in data["weights"] for w in b["wrestlers"]] + data.get("watch", []):
+        for k in ("name", "team"):
+            r[k] = " ".join((r.get(k) or "").split())
+        g = r.get("grade")
+        if isinstance(g, str):
+            r["grade"] = GRADE_NUM.get(g.strip().lower(), g)
+
 
 def main():
     data = json.load(open(BASE if os.path.exists(BASE) else OUT, encoding="utf-8"))
@@ -118,6 +134,7 @@ def main():
     apply_tournaments(data, folder=os.path.join(os.path.dirname(os.path.abspath(OUT)),
                                                 "tournaments"))
 
+    clean_for_site(data)
     data["generated"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
     data["source"] = ("carank.neocities.org (automated) + tournament results in "
                       "tournaments/ (Boutboard)")
