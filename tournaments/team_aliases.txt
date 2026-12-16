@@ -1,0 +1,5 @@
+# Clubs that are a school's own wrestling club: name as a tournament printed it = school.
+# Case-insensitive, and has to match the whole team name. Applied to every tournament
+# file on every build, so these wrestlers are listed under the school, not the club.
+Bay Area Dragons = Los Gatos       # the Los Gatos wrestling club (Jeff, 2026-12-15)
+Bay Area Dragons WC = Los Gatos    # same club, Boutboard spelling
