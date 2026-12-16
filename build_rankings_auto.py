@@ -22,7 +22,7 @@ import copy, json, os, sys, datetime
 import carank_auto as A
 from fargo_step import apply_fargo_moves  # preseason Fargo projection
 from grad_overrides import is_graduated  # manual Class-of-2026 drops
-from tournament_ingest import apply_tournaments, strip_prefix  # in-season events
+from tournament_ingest import apply_tournaments, strip_prefix, _team_tokens, _tokens  # in-season events
 from weight_overrides import apply_weight_overrides  # manual 2026-27 weights
 from weight_history import apply_cut_event_weights  # weight at latest cut event (Super 32, Doc B...)
 
@@ -44,20 +44,43 @@ REPLACE_BOARDS_FROM_CARANK = False
 BASE = os.path.join(os.path.dirname(os.path.abspath(OUT)), "rankings_base.json")
 
 # The site widget labels grades 9-12 as FR/SO/JR/SR and prints anything else as
-# "G" + value, so "Jr" showed as "GJr". Published grades are therefore numbers.
+# "G" + value, so published grades are numbers.
 GRADE_NUM = {"fr": 9, "so": 10, "jr": 11, "sr": 12}
+# rankings_base.json is frozen at carank's 2025-26 final, so its grades are last
+# season's: move each up one year (Jeff, 2026-12-15). Live 2026-27 carank rosters
+# already carry this season's grade, so nothing is added if the freeze is lifted.
+BASE_GRADE_BUMP = 0 if REPLACE_BOARDS_FROM_CARANK else 1
 
 
-def clean_for_site(data):
-    """Published file only (rankings_base.json keeps carank's text): grades as
-    numbers, and line breaks inside carank team names collapsed to one space so
-    a search for "Los Gatos" finds "Los\\r\\n  Gatos"."""
+def load_season_grades(folder):
+    """tournaments/grades_2026_27.txt: this season's grade for wrestlers who came
+    in from tournament results, which carry no grade. name -> [(grade, team words)]"""
+    path, out = os.path.join(folder, "grades_2026_27.txt"), {}
+    if os.path.exists(path):
+        for l in open(path, encoding="utf-8"):
+            f = [x.strip() for x in l.split("#")[0].split("|")]
+            if len(f) == 3 and f[1].lower() in GRADE_NUM:
+                out.setdefault(" ".join(_tokens(f[0])), []).append(
+                    (GRADE_NUM[f[1].lower()], _team_tokens(f[2])))
+    return out
+
+
+def clean_for_site(data, folder):
+    """Published file only (rankings_base.json keeps carank's text): this season's
+    grades as numbers, and line breaks inside carank team names collapsed."""
+    season = load_season_grades(folder)
+    for b in data["weights"]:
+        for r in b["wrestlers"]:
+            g = GRADE_NUM.get(str(r.get("grade") or "").strip().lower())
+            if g:
+                r["grade"] = min(12, g + BASE_GRADE_BUMP)
+            elif b["gender"] == "boys":
+                tt = _team_tokens(r.get("team", ""))
+                hit = {n for n, t in season.get(" ".join(_tokens(r["name"])), []) if t & tt}
+                r["grade"] = hit.pop() if len(hit) == 1 else ""
     for r in [w for b in data["weights"] for w in b["wrestlers"]] + data.get("watch", []):
         for k in ("name", "team"):
             r[k] = " ".join((r.get(k) or "").split())
-        g = r.get("grade")
-        if isinstance(g, str):
-            r["grade"] = GRADE_NUM.get(g.strip().lower(), g)
 
 
 def main():
@@ -134,7 +157,7 @@ def main():
     apply_tournaments(data, folder=os.path.join(os.path.dirname(os.path.abspath(OUT)),
                                                 "tournaments"))
 
-    clean_for_site(data)
+    clean_for_site(data, os.path.join(os.path.dirname(os.path.abspath(OUT)), "tournaments"))
     data["generated"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
     data["source"] = ("carank.neocities.org (automated) + tournament results in "
                       "tournaments/ (Boutboard)")
