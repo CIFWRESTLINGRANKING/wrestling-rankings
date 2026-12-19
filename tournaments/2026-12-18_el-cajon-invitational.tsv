@@ -1,0 +1,410 @@
+# event: El Cajon Invitational (Otay Ranch HS, Chula Vista)
+# date: 2026-12-18
+# source: flowrestling event-hub 16277642, scraped 2026-12-19
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	14	Champ. Round 1	0	F	7-0	Abolfazi	Gholami	Monte Vista  (Spring Valley)	Tristan	Ludwig	El Capitan
+boys	106	15	Champ. Round 1	0	D	7-3	Layne	Sleight	Steele Canyon	Lutfrahman	Mohammedi	Valhalla
+boys	106	16	Champ. Round 1	0	T	16-0	Christopher	Garcia	Monte Vista  (Spring Valley)	Jayden	Antonio	Mater Dei Catholic
+boys	106	17	Champ. Round 1	0	D	16-10	Tavin	Kading	Christian	Ami	Stein	Canyon Crest Academy
+boys	106	118	Quarterfinal	0	F	6-1	Ryder	Bareng	Mar Vista	Abolfazi	Gholami	Monte Vista  (Spring Valley)
+boys	106	119	Quarterfinal	0	F	3-0	Landon	Hepstall	Oakdale	Layne	Sleight	Steele Canyon
+boys	106	120	Quarterfinal	0	F	16-1	Christopher	Garcia	Monte Vista  (Spring Valley)	Hayden	De Leon	Otay Ranch
+boys	106	121	Quarterfinal	0	F	5-0	Erick	Estrada	Imperial	Tavin	Kading	Christian
+boys	106	210	Cons. Round 2	1	D	15-12	Tristan	Ludwig	El Capitan	Tavin	Kading	Christian
+boys	106	211	Cons. Round 2	1	T	17-2	Hayden	De Leon	Otay Ranch	Lutfrahman	Mohammedi	Valhalla
+boys	106	212	Cons. Round 2	1	F	3-0	Jayden	Antonio	Mater Dei Catholic	Layne	Sleight	Steele Canyon
+boys	106	213	Cons. Round 2	1	F	14-1	Abolfazi	Gholami	Monte Vista  (Spring Valley)	Ami	Stein	Canyon Crest Academy
+boys	106	265	Semifinal	0	M	13-5	Ryder	Bareng	Mar Vista	Landon	Hepstall	Oakdale
+boys	106	266	Semifinal	0	F	7-5	Erick	Estrada	Imperial	Christopher	Garcia	Monte Vista  (Spring Valley)
+boys	106	267	Cons. Round 3	1	F	3-0	Hayden	De Leon	Otay Ranch	Tristan	Ludwig	El Capitan
+boys	106	268	Cons. Round 3	1	T	16-1	Abolfazi	Gholami	Monte Vista  (Spring Valley)	Jayden	Antonio	Mater Dei Catholic
+boys	106	321	Cons. Semi	1	F	16-4	Landon	Hepstall	Oakdale	Hayden	De Leon	Otay Ranch
+boys	106	322	Cons. Semi	1	F	0-0	Christopher	Garcia	Monte Vista  (Spring Valley)	Abolfazi	Gholami	Monte Vista  (Spring Valley)
+boys	106	349	1st Place Match	1	D	10-3	Ryder	Bareng	Mar Vista	Erick	Estrada	Imperial
+boys	106	350	3rd Place Match	1	F	11-2	Christopher	Garcia	Monte Vista  (Spring Valley)	Landon	Hepstall	Oakdale
+boys	106	351	5th Place Match	1	F	6-3	Hayden	De Leon	Otay Ranch	Abolfazi	Gholami	Monte Vista  (Spring Valley)
+boys	106	352	7th Place Match	1	F	9-1	Jayden	Antonio	Mater Dei Catholic	Tristan	Ludwig	El Capitan
+boys	113	18	Champ. Round 1	0	F	9-0	Anthony	Hernandez	Otay Ranch	Emmanuel	Porter	Grossmont
+boys	113	19	Champ. Round 1	0	F	7-0	Alex	Perez	Williams Field High School	Leo	Sperlinga	Cathedral Catholic
+boys	113	20	Champ. Round 1	0	T	23-7	Ayden	Pendergraft	Mar Vista	Davis	Jack	Capistrano Valley  H S
+boys	113	21	Champ. Round 1	0	F	1-6	Jon	Francis Asuncion	Otay Ranch	Fernando	Estrada	Imperial
+boys	113	22	Champ. Round 1	0	T	18-3	Domenic	Ruggiero	Del Norte  (San Diego)	Stephen	Antonio	Mater Dei Catholic
+boys	113	23	Champ. Round 1	0	D	8-5	Jj	Webster	Monte Vista  (Spring Valley)	Jason	Torres	University City
+boys	113	24	Champ. Round 1	0	T	16-1	Nick	Ton	Coastal Academy	Tomas	Toshee	Valhalla
+boys	113	122	Quarterfinal	0	T	18-2	Anthony	Hernandez	Otay Ranch	Alex	Perez	Williams Field High School
+boys	113	123	Quarterfinal	0	T	19-4	Ayden	Pendergraft	Mar Vista	Adrien	Newman	Steele Canyon
+boys	113	124	Quarterfinal	0	F	7-5	Jon	Francis Asuncion	Otay Ranch	Domenic	Ruggiero	Del Norte  (San Diego)
+boys	113	125	Quarterfinal	0	F	5-0	Nick	Ton	Coastal Academy	Jj	Webster	Monte Vista  (Spring Valley)
+boys	113	126	Cons. Round 1	1	F	9-2	Emmanuel	Porter	Grossmont	Leo	Sperlinga	Cathedral Catholic
+boys	113	127	Cons. Round 1	1	T	17-2	Fernando	Estrada	Imperial	Stephen	Antonio	Mater Dei Catholic
+boys	113	128	Cons. Round 1	1	D	13-9	Jason	Torres	University City	Tomas	Toshee	Valhalla
+boys	113	214	Cons. Round 2	1	T	21-4	Emmanuel	Porter	Grossmont	Jj	Webster	Monte Vista  (Spring Valley)
+boys	113	215	Cons. Round 2	1	F	7-10	Davis	Jack	Capistrano Valley  H S	Domenic	Ruggiero	Del Norte  (San Diego)
+boys	113	216	Cons. Round 2	1	DQ	0-0	Fernando	Estrada	Imperial	Adrien	Newman	Steele Canyon
+boys	113	217	Cons. Round 2	1	D	7-3	Jason	Torres	University City	Alex	Perez	Williams Field High School
+boys	113	269	Semifinal	0	F	16-6	Anthony	Hernandez	Otay Ranch	Ayden	Pendergraft	Mar Vista
+boys	113	270	Semifinal	0	T	16-1	Nick	Ton	Coastal Academy	Jon	Francis Asuncion	Otay Ranch
+boys	113	271	Cons. Round 3	1	M	13-4	Davis	Jack	Capistrano Valley  H S	Emmanuel	Porter	Grossmont
+boys	113	272	Cons. Round 3	1	T	19-3	Fernando	Estrada	Imperial	Jason	Torres	University City
+boys	113	323	Cons. Semi	1	T	29-14	Ayden	Pendergraft	Mar Vista	Davis	Jack	Capistrano Valley  H S
+boys	113	324	Cons. Semi	1	D	13-9	Fernando	Estrada	Imperial	Jon	Francis Asuncion	Otay Ranch
+boys	113	353	1st Place Match	1	MF	0-0	Nick	Ton	Coastal Academy	Anthony	Hernandez	Otay Ranch
+boys	113	354	3rd Place Match	1	F	5-4	Ayden	Pendergraft	Mar Vista	Fernando	Estrada	Imperial
+boys	113	355	5th Place Match	1	F	12-2	Jon	Francis Asuncion	Otay Ranch	Davis	Jack	Capistrano Valley  H S
+boys	113	356	7th Place Match	1	D	5-3	Jason	Torres	University City	Emmanuel	Porter	Grossmont
+boys	120	1	Champ. Round 1	0	F	3-0	Grant	Dixon	Oakdale	Christian	Martin	Mater Dei Catholic
+boys	120	2	Champ. Round 1	0	F	14-0	Marley	Jacob Padua	Otay Ranch	Daniel	Kami	Valhalla
+boys	120	3	Champ. Round 1	0	T	18-3	Josiah	Rodriguez	Coastal Academy	Gavin	Barron	Steele Canyon
+boys	120	25	Champ. Round 2	0	F	3-0	Grant	Dixon	Oakdale	Jacob	Bayona	Cathedral Catholic
+boys	120	26	Champ. Round 2	0	F	10-0	Dylan	Shigley	Christian	Sebastian	Mendoza	El Capitan
+boys	120	27	Champ. Round 2	0	F	12-2	Jacob	Lee	Oakdale	Alvaro	Casillas	Capistrano Valley  H S
+boys	120	28	Champ. Round 2	0	M	21-7	Diego	Esquivez	Imperial	Marley	Jacob Padua	Otay Ranch
+boys	120	29	Champ. Round 2	0	F	10-0	Josiah	Rodriguez	Coastal Academy	London	McPherson	Santana
+boys	120	30	Champ. Round 2	0	F	5-0	Dante	Apodaca	Williams Field High School	Soren	Kim	University City
+boys	120	31	Champ. Round 2	0	F	8-1	Adrienjose	Perez	Monte Vista  (Spring Valley)	Axton	Davis	El Camino
+boys	120	32	Champ. Round 2	0	M	11-2	Sam	Larson	Christian	Nicolas	Gomez	Capistrano Valley  H S
+boys	120	105	Cons. Round 2	1	F	3-0	Nicolas	Gomez	Capistrano Valley  H S	Christian	Martin	Mater Dei Catholic
+boys	120	106	Cons. Round 2	1	F	14-7	Daniel	Kami	Valhalla	London	McPherson	Santana
+boys	120	107	Cons. Round 2	1	F	3-3	Marley	Jacob Padua	Otay Ranch	Gavin	Barron	Steele Canyon
+boys	120	129	Quarterfinal	0	F	16-2	Grant	Dixon	Oakdale	Dylan	Shigley	Christian
+boys	120	130	Quarterfinal	0	F	3-0	Jacob	Lee	Oakdale	Diego	Esquivez	Imperial
+boys	120	131	Quarterfinal	0	F	3-7	Josiah	Rodriguez	Coastal Academy	Dante	Apodaca	Williams Field High School
+boys	120	132	Quarterfinal	0	F	10-1	Sam	Larson	Christian	Adrienjose	Perez	Monte Vista  (Spring Valley)
+boys	120	133	Cons. Round 3	1	F	3-0	Axton	Davis	El Camino	Nicolas	Gomez	Capistrano Valley  H S
+boys	120	134	Cons. Round 3	1	F	12-6	Soren	Kim	University City	Daniel	Kami	Valhalla
+boys	120	135	Cons. Round 3	1	F	6-5	Marley	Jacob Padua	Otay Ranch	Alvaro	Casillas	Capistrano Valley  H S
+boys	120	136	Cons. Round 3	1	F	6-1	Sebastian	Mendoza	El Capitan	Jacob	Bayona	Cathedral Catholic
+boys	120	218	Cons. Round 4	1	T	18-1	Diego	Esquivez	Imperial	Axton	Davis	El Camino
+boys	120	219	Cons. Round 4	1	T	17-0	Soren	Kim	University City	Dylan	Shigley	Christian
+boys	120	220	Cons. Round 4	1	D	22-20	Adrienjose	Perez	Monte Vista  (Spring Valley)	Marley	Jacob Padua	Otay Ranch
+boys	120	221	Cons. Round 4	1	F	3-0	Dante	Apodaca	Williams Field High School	Sebastian	Mendoza	El Capitan
+boys	120	273	Semifinal	0	FF	0-0	Grant	Dixon	Oakdale	Jacob	Lee	Oakdale
+boys	120	274	Semifinal	0	T	17-1	Josiah	Rodriguez	Coastal Academy	Sam	Larson	Christian
+boys	120	275	Cons. Round 5	1	T	17-2	Diego	Esquivez	Imperial	Soren	Kim	University City
+boys	120	276	Cons. Round 5	1	F	3-8	Adrienjose	Perez	Monte Vista  (Spring Valley)	Dante	Apodaca	Williams Field High School
+boys	120	325	Cons. Semi	1	MF	12-3	Diego	Esquivez	Imperial	Sam	Larson	Christian
+boys	120	326	Cons. Semi	1	F	13-1	Jacob	Lee	Oakdale	Adrienjose	Perez	Monte Vista  (Spring Valley)
+boys	120	357	1st Place Match	1	F	6-1	Grant	Dixon	Oakdale	Josiah	Rodriguez	Coastal Academy
+boys	120	358	3rd Place Match	1	F	9-0	Jacob	Lee	Oakdale	Diego	Esquivez	Imperial
+boys	120	359	5th Place Match	1	MF	0-0	Adrienjose	Perez	Monte Vista  (Spring Valley)	Sam	Larson	Christian
+boys	120	360	7th Place Match	1	F	3-0	Dante	Apodaca	Williams Field High School	Soren	Kim	University City
+boys	126	4	Champ. Round 1	0	T	17-1	Maxim	Kozlowski	Grossmont	Gave	Bascal	Steele Canyon
+boys	126	5	Champ. Round 1	0	F	3-0	Titus	Liu	Del Norte  (San Diego)	Daria	Zhudina	Canyon Crest Academy
+boys	126	33	Champ. Round 2	0	T	15-0	Shamaree	Hasan	Williams Field High School	Julio	Casas	Otay Ranch
+boys	126	34	Champ. Round 2	0	F	11-0	Maxim	Kozlowski	Grossmont	Ian	Combs	Del Norte  (San Diego)
+boys	126	35	Champ. Round 2	0	M	14-3	Sahel	Monqad	Valhalla	Josiah	Enriquez	Coastal Academy
+boys	126	36	Champ. Round 2	0	F	6-1	Ethan	Perry	Valhalla	Titus	Liu	Del Norte  (San Diego)
+boys	126	37	Champ. Round 2	0	F	7-0	Jack	Steele	Christian	Jake	Hill	El Capitan
+boys	126	38	Champ. Round 2	0	F	4-7	Eli	Morgan	Oakdale	Maddexcain	Vallejo	Otay Ranch
+boys	126	39	Champ. Round 2	0	F	9-2	Aiden	Avila	Imperial	Josiah	Kirch	Valhalla
+boys	126	108	Cons. Round 2	1	F	3-0	Gave	Bascal	Steele Canyon	Jake	Hill	El Capitan
+boys	126	109	Cons. Round 2	1	F	4-0	Josiah	Enriquez	Coastal Academy	Daria	Zhudina	Canyon Crest Academy
+boys	126	137	Quarterfinal	0	F	3-0	Shamaree	Hasan	Williams Field High School	Armando	Cid	University City
+boys	126	138	Quarterfinal	0	D	11-4	Maxim	Kozlowski	Grossmont	Sahel	Monqad	Valhalla
+boys	126	139	Quarterfinal	0	F	12-2	Ethan	Perry	Valhalla	Jack	Steele	Christian
+boys	126	140	Quarterfinal	0	D	5-2	Aiden	Avila	Imperial	Eli	Morgan	Oakdale
+boys	126	141	Cons. Round 3	1	MF	0-0	Maddexcain	Vallejo	Otay Ranch	Josiah	Kirch	Valhalla
+boys	126	142	Cons. Round 3	1	F	10-1	Gave	Bascal	Steele Canyon	Titus	Liu	Del Norte  (San Diego)
+boys	126	143	Cons. Round 3	1	D	9-6	Ian	Combs	Del Norte  (San Diego)	Josiah	Enriquez	Coastal Academy
+boys	126	222	Cons. Round 4	1	DQ	0-0	Sahel	Monqad	Valhalla	Maddexcain	Vallejo	Otay Ranch
+boys	126	223	Cons. Round 4	1	F	3-0	Gave	Bascal	Steele Canyon	Armando	Cid	University City
+boys	126	224	Cons. Round 4	1	D	4-3	Eli	Morgan	Oakdale	Ian	Combs	Del Norte  (San Diego)
+boys	126	225	Cons. Round 4	1	T	15-0	Jack	Steele	Christian	Julio	Casas	Otay Ranch
+boys	126	277	Semifinal	0	F	11-0	Shamaree	Hasan	Williams Field High School	Maxim	Kozlowski	Grossmont
+boys	126	278	Semifinal	0	T	17-2	Ethan	Perry	Valhalla	Aiden	Avila	Imperial
+boys	126	279	Cons. Round 5	1	D	10-5	Sahel	Monqad	Valhalla	Gave	Bascal	Steele Canyon
+boys	126	280	Cons. Round 5	1	D	6-0	Eli	Morgan	Oakdale	Jack	Steele	Christian
+boys	126	327	Cons. Semi	1	D	7-2	Aiden	Avila	Imperial	Sahel	Monqad	Valhalla
+boys	126	328	Cons. Semi	1	D	8-3	Maxim	Kozlowski	Grossmont	Eli	Morgan	Oakdale
+boys	126	361	1st Place Match	1	M	10-1	Ethan	Perry	Valhalla	Shamaree	Hasan	Williams Field High School
+boys	126	362	3rd Place Match	1	T	17-2	Aiden	Avila	Imperial	Maxim	Kozlowski	Grossmont
+boys	126	363	5th Place Match	1	D	4-0	Eli	Morgan	Oakdale	Sahel	Monqad	Valhalla
+boys	126	364	7th Place Match	1	F	3-1	Gave	Bascal	Steele Canyon	Jack	Steele	Christian
+boys	132	40	Champ. Round 1	0	F	3-0	Noah	Hernandez	University City	Julian	Gomez	Army & Navy Academy
+boys	132	41	Champ. Round 1	0	F	9-3	Ethan	King	El Cajon Valley	Isaiah	Wheeler Nieto	Mar Vista
+boys	132	42	Champ. Round 1	0	T	18-3	Zach	Peters	Williams Field High School	Mustafa	Fatimy	Del Norte  (San Diego)
+boys	132	43	Champ. Round 1	0	F	3-0	Sam	Aid	Capistrano Valley  H S	Emerick	Sepulveda	Imperial
+boys	132	44	Champ. Round 1	0	F	3-0	Andre	Alvarez	Otay Ranch	Jake	Jordan	Christian
+boys	132	45	Champ. Round 1	0	F	6-0	Riley	Waterman	El Capitan	Alexander	Carrasco	Imperial
+boys	132	46	Champ. Round 1	0	F	13-1	Victor	Romero	Steele Canyon	Joel	Rivera	Santana
+boys	132	47	Champ. Round 1	0	T	15-0	Noor	Al Saedi	Valhalla	Logan	McMaster	El Camino
+boys	132	144	Quarterfinal	0	F	7-0	Noah	Hernandez	University City	Ethan	King	El Cajon Valley
+boys	132	145	Quarterfinal	0	F	11-0	Sam	Aid	Capistrano Valley  H S	Zach	Peters	Williams Field High School
+boys	132	146	Quarterfinal	0	D	10-5	Andre	Alvarez	Otay Ranch	Riley	Waterman	El Capitan
+boys	132	147	Quarterfinal	0	F	3-0	Noor	Al Saedi	Valhalla	Victor	Romero	Steele Canyon
+boys	132	148	Cons. Round 1	1	F	6-2	Julian	Gomez	Army & Navy Academy	Isaiah	Wheeler Nieto	Mar Vista
+boys	132	149	Cons. Round 1	1	MF	0-0	Emerick	Sepulveda	Imperial	Mustafa	Fatimy	Del Norte  (San Diego)
+boys	132	150	Cons. Round 1	1	F	3-0	Alexander	Carrasco	Imperial	Jake	Jordan	Christian
+boys	132	151	Cons. Round 1	1	INJ	3-1	Logan	McMaster	El Camino	Joel	Rivera	Santana
+boys	132	226	Cons. Round 2	1	F	13-3	Victor	Romero	Steele Canyon	Julian	Gomez	Army & Navy Academy
+boys	132	227	Cons. Round 2	1	F	3-0	Riley	Waterman	El Capitan	Emerick	Sepulveda	Imperial
+boys	132	228	Cons. Round 2	1	F	3-0	Zach	Peters	Williams Field High School	Alexander	Carrasco	Imperial
+boys	132	229	Cons. Round 2	1	F	3-4	Logan	McMaster	El Camino	Ethan	King	El Cajon Valley
+boys	132	281	Semifinal	0	D	9-5	Noah	Hernandez	University City	Sam	Aid	Capistrano Valley  H S
+boys	132	282	Semifinal	0	F	16-2	Noor	Al Saedi	Valhalla	Andre	Alvarez	Otay Ranch
+boys	132	283	Cons. Round 3	1	F	5-8	Riley	Waterman	El Capitan	Victor	Romero	Steele Canyon
+boys	132	284	Cons. Round 3	1	F	9-8	Zach	Peters	Williams Field High School	Logan	McMaster	El Camino
+boys	132	329	Cons. Semi	1	F	9-0	Sam	Aid	Capistrano Valley  H S	Riley	Waterman	El Capitan
+boys	132	330	Cons. Semi	1	T	19-4	Andre	Alvarez	Otay Ranch	Zach	Peters	Williams Field High School
+boys	132	365	1st Place Match	1	D	14-9	Noor	Al Saedi	Valhalla	Noah	Hernandez	University City
+boys	132	366	3rd Place Match	1	F	10-0	Sam	Aid	Capistrano Valley  H S	Andre	Alvarez	Otay Ranch
+boys	132	367	5th Place Match	1	F	3-0	Riley	Waterman	El Capitan	Zach	Peters	Williams Field High School
+boys	132	368	7th Place Match	1	M	12-3	Victor	Romero	Steele Canyon	Logan	McMaster	El Camino
+boys	138	6	Champ. Round 1	0	F	3-0	Nikolaos	Bates	Williams Field High School	Hunter	Hogan	Canyon Crest Academy
+boys	138	7	Champ. Round 1	0	F	3-0	Sebastian	Velazquez	Capistrano Valley  H S	Max	Gingrich	Canyon Crest Academy
+boys	138	8	Champ. Round 1	0	F	5-0	Mario	Burgos	Santana	Miguel	Medina Ii	Mar Vista
+boys	138	48	Champ. Round 2	0	T	17-2	Nicholas	Haggar	Valhalla	Daniel	Richardson	El Camino
+boys	138	49	Champ. Round 2	0	F	3-0	Nikolaos	Bates	Williams Field High School	Nick	Hansel	Christian
+boys	138	50	Champ. Round 2	0	M	13-0	Michael	Valadez	Mar Vista	Alejandro	Godinez	Monte Vista  (Spring Valley)
+boys	138	51	Champ. Round 2	0	F	8-0	Marcus	Troxell	Oakdale	Zido	Garcia	Grossmont
+boys	138	52	Champ. Round 2	0	F	3-3	Sebastian	Velazquez	Capistrano Valley  H S	Isaiah	Prieto	Coastal Academy
+boys	138	53	Champ. Round 2	0	F	20-11	Diego	Pavon	Mater Dei Catholic	Jason	Vargas	Imperial
+boys	138	54	Champ. Round 2	0	F	16-4	Jaryn	Castro	Otay Ranch	Ryan	Denha	El Capitan
+boys	138	55	Champ. Round 2	0	T	16-1	Danial	Erfani	Steele Canyon	Mario	Burgos	Santana
+boys	138	110	Cons. Round 2	1	F	11-9	Ryan	Denha	El Capitan	Hunter	Hogan	Canyon Crest Academy
+boys	138	111	Cons. Round 2	1	F	9-1	Zido	Garcia	Grossmont	Max	Gingrich	Canyon Crest Academy
+boys	138	112	Cons. Round 2	1	F	8-0	Daniel	Richardson	El Camino	Miguel	Medina Ii	Mar Vista
+boys	138	152	Quarterfinal	0	F	11-1	Nicholas	Haggar	Valhalla	Nikolaos	Bates	Williams Field High School
+boys	138	153	Quarterfinal	0	F	3-0	Marcus	Troxell	Oakdale	Michael	Valadez	Mar Vista
+boys	138	154	Quarterfinal	0	T	15-0	Sebastian	Velazquez	Capistrano Valley  H S	Diego	Pavon	Mater Dei Catholic
+boys	138	155	Quarterfinal	0	F	15-3	Danial	Erfani	Steele Canyon	Jaryn	Castro	Otay Ranch
+boys	138	156	Cons. Round 3	1	T	19-3	Mario	Burgos	Santana	Ryan	Denha	El Capitan
+boys	138	157	Cons. Round 3	1	F	9-0	Jason	Vargas	Imperial	Isaiah	Prieto	Coastal Academy
+boys	138	158	Cons. Round 3	1	F	10-1	Zido	Garcia	Grossmont	Alejandro	Godinez	Monte Vista  (Spring Valley)
+boys	138	159	Cons. Round 3	1	F	3-0	Daniel	Richardson	El Camino	Nick	Hansel	Christian
+boys	138	230	Cons. Round 4	1	F	10-0	Mario	Burgos	Santana	Michael	Valadez	Mar Vista
+boys	138	231	Cons. Round 4	1	F	5-0	Nikolaos	Bates	Williams Field High School	Jason	Vargas	Imperial
+boys	138	232	Cons. Round 4	1	D	9-6	Jaryn	Castro	Otay Ranch	Zido	Garcia	Grossmont
+boys	138	233	Cons. Round 4	1	D	11-4	Daniel	Richardson	El Camino	Diego	Pavon	Mater Dei Catholic
+boys	138	285	Semifinal	0	D	6-3	Marcus	Troxell	Oakdale	Nicholas	Haggar	Valhalla
+boys	138	286	Semifinal	0	T	16-0	Danial	Erfani	Steele Canyon	Sebastian	Velazquez	Capistrano Valley  H S
+boys	138	287	Cons. Round 5	1	D	8-5	Nikolaos	Bates	Williams Field High School	Mario	Burgos	Santana
+boys	138	288	Cons. Round 5	1	F	3-0	Jaryn	Castro	Otay Ranch	Daniel	Richardson	El Camino
+boys	138	331	Cons. Semi	1	F	8-2	Sebastian	Velazquez	Capistrano Valley  H S	Nikolaos	Bates	Williams Field High School
+boys	138	332	Cons. Semi	1	F	0-0	Nicholas	Haggar	Valhalla	Jaryn	Castro	Otay Ranch
+boys	138	369	1st Place Match	1	F	14-3	Danial	Erfani	Steele Canyon	Marcus	Troxell	Oakdale
+boys	138	370	3rd Place Match	1	D	10-4	Nicholas	Haggar	Valhalla	Sebastian	Velazquez	Capistrano Valley  H S
+boys	138	371	5th Place Match	1	D	8-7	Nikolaos	Bates	Williams Field High School	Jaryn	Castro	Otay Ranch
+boys	138	372	7th Place Match	1	F	3-0	Mario	Burgos	Santana	Daniel	Richardson	El Camino
+boys	144	56	Champ. Round 1	0	F	11-0	Marcus	Busse	Del Norte  (San Diego)	Alfredo	Ricalde	Otay Ranch
+boys	144	57	Champ. Round 1	0	F	6-0	Mason	Estrada	El Capitan	Arjay	Duffy	Coastal Academy
+boys	144	58	Champ. Round 1	0	F	9-3	Joseph	Uwajeh	El Cajon Valley	Ian	Campbell	Canyon Crest Academy
+boys	144	59	Champ. Round 1	0	T	22-4	Jayden	Saldana	Imperial	Luke	Yang	Army & Navy Academy
+boys	144	60	Champ. Round 1	0	D	12-6	Alan	Vasquez	Mater Dei Catholic	Mujtaba	Chaudhary	El Camino
+boys	144	61	Champ. Round 1	0	D	10-8	Brian	Mansour	Christian	Carter	Hebert	Del Norte  (San Diego)
+boys	144	62	Champ. Round 1	0	D	17-15	Jadyn	Saunders	Santana	Micah	Aguas	Williams Field High School
+boys	144	63	Champ. Round 1	0	F	11-2	Levi	Katz	Capistrano Valley  H S	Nathaniel	Ikizyan	Canyon Crest Academy
+boys	144	160	Quarterfinal	0	F	3-0	Marcus	Busse	Del Norte  (San Diego)	Mason	Estrada	El Capitan
+boys	144	161	Quarterfinal	0	F	10-2	Jayden	Saldana	Imperial	Joseph	Uwajeh	El Cajon Valley
+boys	144	162	Quarterfinal	0	F	3-0	Alan	Vasquez	Mater Dei Catholic	Brian	Mansour	Christian
+boys	144	163	Quarterfinal	0	F	13-0	Levi	Katz	Capistrano Valley  H S	Jadyn	Saunders	Santana
+boys	144	164	Cons. Round 1	1	F	2-6	Alfredo	Ricalde	Otay Ranch	Arjay	Duffy	Coastal Academy
+boys	144	165	Cons. Round 1	1	F	9-1	Ian	Campbell	Canyon Crest Academy	Luke	Yang	Army & Navy Academy
+boys	144	166	Cons. Round 1	1	F	3-0	Mujtaba	Chaudhary	El Camino	Carter	Hebert	Del Norte  (San Diego)
+boys	144	167	Cons. Round 1	1	M	12-2	Micah	Aguas	Williams Field High School	Nathaniel	Ikizyan	Canyon Crest Academy
+boys	144	234	Cons. Round 2	1	DQ	0-0	Alfredo	Ricalde	Otay Ranch	Jadyn	Saunders	Santana
+boys	144	235	Cons. Round 2	1	F	12-0	Ian	Campbell	Canyon Crest Academy	Brian	Mansour	Christian
+boys	144	236	Cons. Round 2	1	D	11-9	Mujtaba	Chaudhary	El Camino	Joseph	Uwajeh	El Cajon Valley
+boys	144	237	Cons. Round 2	1	D	3-1	Mason	Estrada	El Capitan	Micah	Aguas	Williams Field High School
+boys	144	289	Semifinal	0	MF	0-0	Marcus	Busse	Del Norte  (San Diego)	Jayden	Saldana	Imperial
+boys	144	290	Semifinal	0	D	13-7	Alan	Vasquez	Mater Dei Catholic	Levi	Katz	Capistrano Valley  H S
+boys	144	291	Cons. Round 3	1	F	14-3	Alfredo	Ricalde	Otay Ranch	Ian	Campbell	Canyon Crest Academy
+boys	144	292	Cons. Round 3	1	F	11-0	Mujtaba	Chaudhary	El Camino	Mason	Estrada	El Capitan
+boys	144	333	Cons. Semi	1	FF	0-0	Alfredo	Ricalde	Otay Ranch	Jayden	Saldana	Imperial
+boys	144	334	Cons. Semi	1	F	11-0	Levi	Katz	Capistrano Valley  H S	Mujtaba	Chaudhary	El Camino
+boys	144	373	1st Place Match	1	D	11-7	Marcus	Busse	Del Norte  (San Diego)	Alan	Vasquez	Mater Dei Catholic
+boys	144	374	3rd Place Match	1	D	7-0	Levi	Katz	Capistrano Valley  H S	Alfredo	Ricalde	Otay Ranch
+boys	144	375	5th Place Match	1	MF	0-0	Mujtaba	Chaudhary	El Camino	Jayden	Saldana	Imperial
+boys	144	376	7th Place Match	1	F	3-0	Ian	Campbell	Canyon Crest Academy	Mason	Estrada	El Capitan
+boys	150	9	Champ. Round 1	0	F	3-0	Liam	Barcenas	Christian	Matthew	Sanchez	Mar Vista
+boys	150	10	Champ. Round 1	0	F	9-2	Drake	Reyes	El Cajon Valley	David	Harris	Santana
+boys	150	11	Champ. Round 1	0	M	18-4	Joshua	Davila	Williams Field High School	Benjamin	Gershoni	Grossmont
+boys	150	64	Champ. Round 2	0	F	3-0	Dwight	Skinner Howard	Oakdale	Nadia	Keiller	Canyon Crest Academy
+boys	150	65	Champ. Round 2	0	F	14-3	Liam	Barcenas	Christian	Oliver	Case	University City
+boys	150	66	Champ. Round 2	0	F	1-6	Drake	Reyes	El Cajon Valley	Kase	Jansen	Williams Field High School
+boys	150	67	Champ. Round 2	0	M	11-3	Ivan	Amat	Imperial	Brian	Ziomek	Otay Ranch
+boys	150	68	Champ. Round 2	0	F	3-0	Joshua	Davila	Williams Field High School	Nick	Barcenas	Christian
+boys	150	69	Champ. Round 2	0	F	10-1	Andres	Garcia	Imperial	Liam	Padilla	Canyon Crest Academy
+boys	150	70	Champ. Round 2	0	D	14-8	Angelo	De La Fuente Olivares	Capistrano Valley  H S	Liam	Robbins	El Capitan
+boys	150	71	Champ. Round 2	0	F	9-2	Avery	Jones	Oakdale	David	Zokirov	University City
+boys	150	113	Cons. Round 2	1	F	10-0	Liam	Robbins	El Capitan	Matthew	Sanchez	Mar Vista
+boys	150	114	Cons. Round 2	1	F	9-7	Liam	Padilla	Canyon Crest Academy	David	Harris	Santana
+boys	150	115	Cons. Round 2	1	M	14-3	Benjamin	Gershoni	Grossmont	Brian	Ziomek	Otay Ranch
+boys	150	168	Quarterfinal	0	F	3-0	Dwight	Skinner Howard	Oakdale	Liam	Barcenas	Christian
+boys	150	169	Quarterfinal	0	F	14-0	Ivan	Amat	Imperial	Drake	Reyes	El Cajon Valley
+boys	150	170	Quarterfinal	0	F	3-0	Joshua	Davila	Williams Field High School	Andres	Garcia	Imperial
+boys	150	171	Quarterfinal	0	F	6-1	Avery	Jones	Oakdale	Angelo	De La Fuente Olivares	Capistrano Valley  H S
+boys	150	172	Cons. Round 3	1	F	3-0	David	Zokirov	University City	Liam	Robbins	El Capitan
+boys	150	173	Cons. Round 3	1	F	10-1	Liam	Padilla	Canyon Crest Academy	Nick	Barcenas	Christian
+boys	150	174	Cons. Round 3	1	F	0-0	Benjamin	Gershoni	Grossmont	Kase	Jansen	Williams Field High School
+boys	150	175	Cons. Round 3	1	F	12-11	Nadia	Keiller	Canyon Crest Academy	Oliver	Case	University City
+boys	150	238	Cons. Round 4	1	F	21-13	David	Zokirov	University City	Drake	Reyes	El Cajon Valley
+boys	150	239	Cons. Round 4	1	F	8-4	Liam	Barcenas	Christian	Liam	Padilla	Canyon Crest Academy
+boys	150	240	Cons. Round 4	1	F	10-0	Benjamin	Gershoni	Grossmont	Angelo	De La Fuente Olivares	Capistrano Valley  H S
+boys	150	241	Cons. Round 4	1	MF	0-0	Andres	Garcia	Imperial	Nadia	Keiller	Canyon Crest Academy
+boys	150	293	Semifinal	0	T	17-0	Dwight	Skinner Howard	Oakdale	Ivan	Amat	Imperial
+boys	150	294	Semifinal	0	M	15-5	Avery	Jones	Oakdale	Joshua	Davila	Williams Field High School
+boys	150	295	Cons. Round 5	1	T	17-1	David	Zokirov	University City	Liam	Barcenas	Christian
+boys	150	296	Cons. Round 5	1	D	9-3	Benjamin	Gershoni	Grossmont	Andres	Garcia	Imperial
+boys	150	335	Cons. Semi	1	F	5-3	Joshua	Davila	Williams Field High School	David	Zokirov	University City
+boys	150	336	Cons. Semi	1	F	4-4	Ivan	Amat	Imperial	Benjamin	Gershoni	Grossmont
+boys	150	377	1st Place Match	1	MF	0-0	Dwight	Skinner Howard	Oakdale	Avery	Jones	Oakdale
+boys	150	378	3rd Place Match	1	D	11-4	Joshua	Davila	Williams Field High School	Ivan	Amat	Imperial
+boys	150	379	5th Place Match	1	F	8-2	David	Zokirov	University City	Benjamin	Gershoni	Grossmont
+boys	150	380	7th Place Match	1	F	3-0	Andres	Garcia	Imperial	Liam	Barcenas	Christian
+boys	157	72	Champ. Round 1	0	F	7-0	Brandon	Scharer	Christian	Yanai	Gurwitz	University City
+boys	157	73	Champ. Round 1	0	F	6-0	Jaxon	Davis	Williams Field High School	Alexander	Gonzales	Steele Canyon
+boys	157	74	Champ. Round 1	0	M	19-9	Blaine	Ponce	Imperial	Santiago	Camacho	Otay Ranch
+boys	157	75	Champ. Round 1	0	F	3-0	Lui	Uribe	Monte Vista  (Spring Valley)	Zac	Nieman	Cathedral Catholic
+boys	157	176	Quarterfinal	0	F	7-0	Brandon	Scharer	Christian	Josue	Nunez-Carranza	Grossmont
+boys	157	177	Quarterfinal	0	F	6-0	Jaxon	Davis	Williams Field High School	Christian	Schneider	El Capitan
+boys	157	178	Quarterfinal	0	F	3-0	Ivan	Nevarez	Steele Canyon	Blaine	Ponce	Imperial
+boys	157	179	Quarterfinal	0	F	8-1	Vincent	Gosswiller	Valhalla	Lui	Uribe	Monte Vista  (Spring Valley)
+boys	157	242	Cons. Round 2	1	F	12-9	Lui	Uribe	Monte Vista  (Spring Valley)	Yanai	Gurwitz	University City
+boys	157	243	Cons. Round 2	1	D	10-3	Blaine	Ponce	Imperial	Alexander	Gonzales	Steele Canyon
+boys	157	244	Cons. Round 2	1	D	4-0	Christian	Schneider	El Capitan	Santiago	Camacho	Otay Ranch
+boys	157	245	Cons. Round 2	1	M	10-1	Josue	Nunez-Carranza	Grossmont	Zac	Nieman	Cathedral Catholic
+boys	157	297	Semifinal	0	F	7-4	Jaxon	Davis	Williams Field High School	Brandon	Scharer	Christian
+boys	157	298	Semifinal	0	D	6-4	Vincent	Gosswiller	Valhalla	Ivan	Nevarez	Steele Canyon
+boys	157	299	Cons. Round 3	1	D	12-8	Lui	Uribe	Monte Vista  (Spring Valley)	Blaine	Ponce	Imperial
+boys	157	300	Cons. Round 3	1	D	3-2	Christian	Schneider	El Capitan	Josue	Nunez-Carranza	Grossmont
+boys	157	337	Cons. Semi	1	F	11-4	Brandon	Scharer	Christian	Lui	Uribe	Monte Vista  (Spring Valley)
+boys	157	338	Cons. Semi	1	FF	0-0	Christian	Schneider	El Capitan	Ivan	Nevarez	Steele Canyon
+boys	157	381	1st Place Match	1	D	9-8	Vincent	Gosswiller	Valhalla	Jaxon	Davis	Williams Field High School
+boys	157	382	3rd Place Match	1	F	7-3	Brandon	Scharer	Christian	Christian	Schneider	El Capitan
+boys	157	383	5th Place Match	1	FF	0-0	Lui	Uribe	Monte Vista  (Spring Valley)	Ivan	Nevarez	Steele Canyon
+boys	157	384	7th Place Match	1	M	13-0	Blaine	Ponce	Imperial	Josue	Nunez-Carranza	Grossmont
+boys	165	12	Champ. Round 1	0	F	3-0	Griffin	Gerber	Oakdale	Casey	Kroning	Santana
+boys	165	13	Champ. Round 1	0	D	11-5	Isaiah	Edwards-Monestime	Williams Field High School	Luis	Medina	Steele Canyon
+boys	165	76	Champ. Round 2	0	F	3-0	Griffin	Gerber	Oakdale	Jedidiah	Schroeder	Monte Vista  (Spring Valley)
+boys	165	77	Champ. Round 2	0	M	10-1	Lincoln	Kozlowski	Grossmont	Connor	Larkin	Valhalla
+boys	165	78	Champ. Round 2	0	F	9-0	Oscar	Quintana	Imperial	Maximus	Sawyer	Mar Vista
+boys	165	79	Champ. Round 2	0	F	15-3	Ron	Pizarro	Mater Dei Catholic	Lucas	Ramirez	Del Norte  (San Diego)
+boys	165	80	Champ. Round 2	0	F	16-1	William	Hypes	Valhalla	Isaiah	Edwards-Monestime	Williams Field High School
+boys	165	81	Champ. Round 2	0	F	0-2	Yousef	Azizi	El Cajon Valley	Julian	Vega	Otay Ranch
+boys	165	82	Champ. Round 2	0	F	8-2	Elijah	Jones	El Capitan	Lukas	Custenborder	Steele Canyon
+boys	165	83	Champ. Round 2	0	F	3-0	Israel	Mercado	Oakdale	Jack	Cohen	Christian
+boys	165	116	Cons. Round 2	1	F	10-1	Jack	Cohen	Christian	Casey	Kroning	Santana
+boys	165	117	Cons. Round 2	1	F	5-3	Luis	Medina	Steele Canyon	Lucas	Ramirez	Del Norte  (San Diego)
+boys	165	180	Quarterfinal	0	F	9-2	Griffin	Gerber	Oakdale	Lincoln	Kozlowski	Grossmont
+boys	165	181	Quarterfinal	0	F	2-0	Oscar	Quintana	Imperial	Ron	Pizarro	Mater Dei Catholic
+boys	165	182	Quarterfinal	0	F	11-1	William	Hypes	Valhalla	Yousef	Azizi	El Cajon Valley
+boys	165	183	Quarterfinal	0	F	3-0	Israel	Mercado	Oakdale	Elijah	Jones	El Capitan
+boys	165	184	Cons. Round 3	1	D	8-3	Lukas	Custenborder	Steele Canyon	Jack	Cohen	Christian
+boys	165	185	Cons. Round 3	1	D	7-0	Isaiah	Edwards-Monestime	Williams Field High School	Julian	Vega	Otay Ranch
+boys	165	186	Cons. Round 3	1	F	8-1	Luis	Medina	Steele Canyon	Maximus	Sawyer	Mar Vista
+boys	165	187	Cons. Round 3	1	T	16-0	Jedidiah	Schroeder	Monte Vista  (Spring Valley)	Connor	Larkin	Valhalla
+boys	165	246	Cons. Round 4	1	F	10-0	Ron	Pizarro	Mater Dei Catholic	Lukas	Custenborder	Steele Canyon
+boys	165	247	Cons. Round 4	1	F	3-0	Isaiah	Edwards-Monestime	Williams Field High School	Lincoln	Kozlowski	Grossmont
+boys	165	248	Cons. Round 4	1	F	2-10	Elijah	Jones	El Capitan	Luis	Medina	Steele Canyon
+boys	165	249	Cons. Round 4	1	F	8-4	Yousef	Azizi	El Cajon Valley	Jedidiah	Schroeder	Monte Vista  (Spring Valley)
+boys	165	301	Semifinal	0	F	11-2	Griffin	Gerber	Oakdale	Oscar	Quintana	Imperial
+boys	165	302	Semifinal	0	D	7-1	Israel	Mercado	Oakdale	William	Hypes	Valhalla
+boys	165	303	Cons. Round 5	1	D	8-3	Isaiah	Edwards-Monestime	Williams Field High School	Ron	Pizarro	Mater Dei Catholic
+boys	165	304	Cons. Round 5	1	F	7-1	Yousef	Azizi	El Cajon Valley	Elijah	Jones	El Capitan
+boys	165	339	Cons. Semi	1	M	17-3	William	Hypes	Valhalla	Isaiah	Edwards-Monestime	Williams Field High School
+boys	165	340	Cons. Semi	1	M	15-3	Oscar	Quintana	Imperial	Yousef	Azizi	El Cajon Valley
+boys	165	385	1st Place Match	1	MF	0-0	Griffin	Gerber	Oakdale	Israel	Mercado	Oakdale
+boys	165	386	3rd Place Match	1	D	7-2	William	Hypes	Valhalla	Oscar	Quintana	Imperial
+boys	165	387	5th Place Match	1	D	7-4	Yousef	Azizi	El Cajon Valley	Isaiah	Edwards-Monestime	Williams Field High School
+boys	165	388	7th Place Match	1	F	7-3	Ron	Pizarro	Mater Dei Catholic	Elijah	Jones	El Capitan
+boys	175	84	Champ. Round 1	0	F	11-0	Magomed	Abdurakhimov	Williams Field High School	Christian	Pullido	Otay Ranch
+boys	175	85	Champ. Round 1	0	F	9-12	Fernando	Garcia	Imperial	Jacob	Nguyen	Santana
+boys	175	86	Champ. Round 1	0	F	10-4	Alexander	Alvarez	Monte Vista  (Spring Valley)	Mikhail	Cornejo	Mater Dei Catholic
+boys	175	87	Champ. Round 1	0	F	3-0	Niko	Birakos	Oakdale	Crosby	Lane	Del Norte  (San Diego)
+boys	175	88	Champ. Round 1	0	F	3-0	Corbin	Cross	El Capitan	Levi	Castro	Mater Dei Catholic
+boys	175	89	Champ. Round 1	0	FF	0-0	Giovanni	Stranahan	Oakdale	Noah	Hudkins	Mar Vista
+boys	175	90	Champ. Round 1	0	F	3-0	Brian	Brown	University City	Nicolas	DeBlasio	Cathedral Catholic
+boys	175	91	Champ. Round 1	0	F	3-0	Michael	Huerta	Valhalla	Colin	Koh	Del Norte  (San Diego)
+boys	175	188	Quarterfinal	0	F	7-0	Magomed	Abdurakhimov	Williams Field High School	Fernando	Garcia	Imperial
+boys	175	189	Quarterfinal	0	F	3-6	Niko	Birakos	Oakdale	Alexander	Alvarez	Monte Vista  (Spring Valley)
+boys	175	190	Quarterfinal	0	F	5-1	Giovanni	Stranahan	Oakdale	Corbin	Cross	El Capitan
+boys	175	191	Quarterfinal	0	F	3-0	Michael	Huerta	Valhalla	Brian	Brown	University City
+boys	175	192	Cons. Round 1	1	T	17-2	Jacob	Nguyen	Santana	Christian	Pullido	Otay Ranch
+boys	175	193	Cons. Round 1	1	F	9-0	Mikhail	Cornejo	Mater Dei Catholic	Crosby	Lane	Del Norte  (San Diego)
+boys	175	194	Cons. Round 1	1	MF	0-0	Levi	Castro	Mater Dei Catholic	Noah	Hudkins	Mar Vista
+boys	175	195	Cons. Round 1	1	F	4-3	Nicolas	DeBlasio	Cathedral Catholic	Colin	Koh	Del Norte  (San Diego)
+boys	175	250	Cons. Round 2	1	T	16-1	Jacob	Nguyen	Santana	Brian	Brown	University City
+boys	175	251	Cons. Round 2	1	F	13-4	Corbin	Cross	El Capitan	Mikhail	Cornejo	Mater Dei Catholic
+boys	175	252	Cons. Round 2	1	T	15-0	Alexander	Alvarez	Monte Vista  (Spring Valley)	Levi	Castro	Mater Dei Catholic
+boys	175	253	Cons. Round 2	1	F	5-3	Fernando	Garcia	Imperial	Nicolas	DeBlasio	Cathedral Catholic
+boys	175	305	Semifinal	0	F	3-0	Magomed	Abdurakhimov	Williams Field High School	Niko	Birakos	Oakdale
+boys	175	306	Semifinal	0	MF	6-1	Giovanni	Stranahan	Oakdale	Michael	Huerta	Valhalla
+boys	175	307	Cons. Round 3	1	F	7-1	Corbin	Cross	El Capitan	Jacob	Nguyen	Santana
+boys	175	308	Cons. Round 3	1	F	10-3	Alexander	Alvarez	Monte Vista  (Spring Valley)	Fernando	Garcia	Imperial
+boys	175	341	Cons. Semi	1	F	11-0	Niko	Birakos	Oakdale	Corbin	Cross	El Capitan
+boys	175	342	Cons. Semi	1	MF	0-0	Alexander	Alvarez	Monte Vista  (Spring Valley)	Michael	Huerta	Valhalla
+boys	175	389	1st Place Match	1	F	11-0	Magomed	Abdurakhimov	Williams Field High School	Giovanni	Stranahan	Oakdale
+boys	175	390	3rd Place Match	1	D	8-1	Niko	Birakos	Oakdale	Alexander	Alvarez	Monte Vista  (Spring Valley)
+boys	175	391	5th Place Match	1	MF	0-0	Corbin	Cross	El Capitan	Michael	Huerta	Valhalla
+boys	175	392	7th Place Match	1	F	2-6	Jacob	Nguyen	Santana	Fernando	Garcia	Imperial
+boys	190	92	Champ. Round 1	0	F	7-0	Brandon	Jimenez	El Capitan	Luis	Revera-Polanco	Mater Dei Catholic
+boys	190	93	Champ. Round 1	0	F	3-0	Wyatt	Gilstrap	Oakdale	Jaydon	Tyler	Williams Field High School
+boys	190	94	Champ. Round 1	0	F	8-1	Easton	Glanville	Oakdale	Pharrel	Maddox	Mater Dei Catholic
+boys	190	95	Champ. Round 1	0	F	6-0	Hyram	Osuna	Grossmont	Ethan	Rose	Army & Navy Academy
+boys	190	96	Champ. Round 1	0	F	5-0	Tristan	Rickert	Christian	Diego	Sanchez	Santana
+boys	190	196	Quarterfinal	0	F	13-2	Ryen	Adame	Imperial	Brandon	Jimenez	El Capitan
+boys	190	197	Quarterfinal	0	T	16-1	Wyatt	Gilstrap	Oakdale	Jacob	Hixson	Santana
+boys	190	198	Quarterfinal	0	F	9-1	Easton	Glanville	Oakdale	Sebastian	Kidd	Otay Ranch
+boys	190	199	Quarterfinal	0	F	8-1	Tristan	Rickert	Christian	Hyram	Osuna	Grossmont
+boys	190	200	Cons. Round 1	1	M	12-1	Ethan	Rose	Army & Navy Academy	Diego	Sanchez	Santana
+boys	190	254	Cons. Round 2	1	F	10-5	Hyram	Osuna	Grossmont	Luis	Revera-Polanco	Mater Dei Catholic
+boys	190	255	Cons. Round 2	1	F	7-7	Sebastian	Kidd	Otay Ranch	Jaydon	Tyler	Williams Field High School
+boys	190	256	Cons. Round 2	1	F	4-0	Jacob	Hixson	Santana	Pharrel	Maddox	Mater Dei Catholic
+boys	190	257	Cons. Round 2	1	F	3-0	Ethan	Rose	Army & Navy Academy	Brandon	Jimenez	El Capitan
+boys	190	309	Semifinal	0	F	3-1	Ryen	Adame	Imperial	Wyatt	Gilstrap	Oakdale
+boys	190	310	Semifinal	0	F	3-0	Easton	Glanville	Oakdale	Tristan	Rickert	Christian
+boys	190	311	Cons. Round 3	1	F	5-3	Hyram	Osuna	Grossmont	Sebastian	Kidd	Otay Ranch
+boys	190	312	Cons. Round 3	1	F	10-0	Jacob	Hixson	Santana	Ethan	Rose	Army & Navy Academy
+boys	190	343	Cons. Semi	1	F	6-0	Wyatt	Gilstrap	Oakdale	Hyram	Osuna	Grossmont
+boys	190	344	Cons. Semi	1	F	4-5	Jacob	Hixson	Santana	Tristan	Rickert	Christian
+boys	190	393	1st Place Match	1	F	15-2	Ryen	Adame	Imperial	Easton	Glanville	Oakdale
+boys	190	394	3rd Place Match	1	F	5-0	Wyatt	Gilstrap	Oakdale	Jacob	Hixson	Santana
+boys	190	395	5th Place Match	1	F	1-13	Tristan	Rickert	Christian	Hyram	Osuna	Grossmont
+boys	190	396	7th Place Match	1	F	8-0	Sebastian	Kidd	Otay Ranch	Ethan	Rose	Army & Navy Academy
+boys	215	97	Champ. Round 1	0	F	3-0	Jacob	Throckmorton	Williams Field High School	Ezra	Castro	Mater Dei Catholic
+boys	215	98	Champ. Round 1	0	F	3-0	Marko	Radovanovic	Coastal Academy	Isaiah	Espinoza	Imperial
+boys	215	99	Champ. Round 1	0	F	4-3	Dalton	Linder	El Capitan	Ahmad	Moslem Osmani	Capistrano Valley  H S
+boys	215	201	Quarterfinal	0	F	10-1	Xander	Birakos	Oakdale	Jacob	Throckmorton	Williams Field High School
+boys	215	202	Quarterfinal	0	F	7-0	Colton	Van Nooijen	Steele Canyon	Christopher	Angeles	Otay Ranch
+boys	215	203	Quarterfinal	0	F	5-4	Caleb	Dandeneau	Steele Canyon	Marko	Radovanovic	Coastal Academy
+boys	215	204	Quarterfinal	0	INJ	11-2	Enriquez	Vargas	University City	Dalton	Linder	El Capitan
+boys	215	258	Cons. Round 2	1	F	3-0	Dalton	Linder	El Capitan	Ezra	Castro	Mater Dei Catholic
+boys	215	259	Cons. Round 2	1	F	7-0	Isaiah	Espinoza	Imperial	Christopher	Angeles	Otay Ranch
+boys	215	260	Cons. Round 2	1	F	14-2	Jacob	Throckmorton	Williams Field High School	Ahmad	Moslem Osmani	Capistrano Valley  H S
+boys	215	313	Semifinal	0	F	3-0	Xander	Birakos	Oakdale	Colton	Van Nooijen	Steele Canyon
+boys	215	314	Semifinal	0	T	15-0	Caleb	Dandeneau	Steele Canyon	Enriquez	Vargas	University City
+boys	215	315	Cons. Round 3	1	F	3-0	Dalton	Linder	El Capitan	Marko	Radovanovic	Coastal Academy
+boys	215	316	Cons. Round 3	1	F	3-0	Jacob	Throckmorton	Williams Field High School	Isaiah	Espinoza	Imperial
+boys	215	345	Cons. Semi	1	F	3-8	Dalton	Linder	El Capitan	Colton	Van Nooijen	Steele Canyon
+boys	215	346	Cons. Semi	1	F	16-3	Jacob	Throckmorton	Williams Field High School	Enriquez	Vargas	University City
+boys	215	397	1st Place Match	1	F	3-0	Xander	Birakos	Oakdale	Caleb	Dandeneau	Steele Canyon
+boys	215	398	3rd Place Match	1	D	9-7	Jacob	Throckmorton	Williams Field High School	Dalton	Linder	El Capitan
+boys	215	399	5th Place Match	1	F	6-1	Colton	Van Nooijen	Steele Canyon	Enriquez	Vargas	University City
+boys	215	400	7th Place Match	1	F	3-0	Marko	Radovanovic	Coastal Academy	Isaiah	Espinoza	Imperial
+boys	285	100	Champ. Round 1	0	F	10-2	Noah	Larios	Imperial	Matthew	Ramirez	Santana
+boys	285	101	Champ. Round 1	0	M	18-7	Rafael	Amezaga	Army & Navy Academy	Maximillian	Dooley	Mater Dei Catholic
+boys	285	102	Champ. Round 1	0	D	2-1	Saith	Romero	Steele Canyon	Andres	Mejia	El Cajon Valley
+boys	285	103	Champ. Round 1	0	T	15-0	Hazem	Abrahem	El Camino	Jonathan	James	Monte Vista  (Spring Valley)
+boys	285	104	Champ. Round 1	0	F	3-0	Brody	Cosgrove	El Capitan	Ryan	Berry	Christian
+boys	285	205	Quarterfinal	0	M	9-0	Noah	Larios	Imperial	Eli	Miller	Williams Field High School
+boys	285	206	Quarterfinal	0	F	5-0	Saith	Romero	Steele Canyon	Rafael	Amezaga	Army & Navy Academy
+boys	285	207	Quarterfinal	0	F	3-0	Hazem	Abrahem	El Camino	Mathew	Silva	Imperial
+boys	285	208	Quarterfinal	0	F	3-0	Brody	Cosgrove	El Capitan	Brian	Contreras	Grossmont
+boys	285	209	Cons. Round 1	1	D	8-5	Andres	Mejia	El Cajon Valley	Maximillian	Dooley	Mater Dei Catholic
+boys	285	261	Cons. Round 2	1	F	4-0	Brian	Contreras	Grossmont	Matthew	Ramirez	Santana
+boys	285	262	Cons. Round 2	1	F	3-0	Mathew	Silva	Imperial	Andres	Mejia	El Cajon Valley
+boys	285	263	Cons. Round 2	1	F	3-0	Jonathan	James	Monte Vista  (Spring Valley)	Rafael	Amezaga	Army & Navy Academy
+boys	285	264	Cons. Round 2	1	F	3-0	Eli	Miller	Williams Field High School	Ryan	Berry	Christian
+boys	285	317	Semifinal	0	F	7-0	Noah	Larios	Imperial	Saith	Romero	Steele Canyon
+boys	285	318	Semifinal	0	F	3-0	Brody	Cosgrove	El Capitan	Hazem	Abrahem	El Camino
+boys	285	319	Cons. Round 3	1	F	3-1	Brian	Contreras	Grossmont	Mathew	Silva	Imperial
+boys	285	320	Cons. Round 3	1	D	3-2	Jonathan	James	Monte Vista  (Spring Valley)	Eli	Miller	Williams Field High School
+boys	285	347	Cons. Semi	1	F	8-5	Saith	Romero	Steele Canyon	Brian	Contreras	Grossmont
+boys	285	348	Cons. Semi	1	F	3-3	Jonathan	James	Monte Vista  (Spring Valley)	Hazem	Abrahem	El Camino
+boys	285	401	1st Place Match	1	D	8-1	Noah	Larios	Imperial	Brody	Cosgrove	El Capitan
+boys	285	402	3rd Place Match	1	F	3-0	Jonathan	James	Monte Vista  (Spring Valley)	Saith	Romero	Steele Canyon
+boys	285	403	5th Place Match	1	F	3-0	Hazem	Abrahem	El Camino	Brian	Contreras	Grossmont
+boys	285	404	7th Place Match	1	D	1-0	Eli	Miller	Williams Field High School	Mathew	Silva	Imperial

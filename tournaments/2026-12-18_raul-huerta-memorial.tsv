@@ -1,0 +1,936 @@
+# event: Raul Huerta Memorial (Canyon Springs HS, Moreno Valley)
+# date: 2026-12-18
+# source: flowrestling event-hub 16277641, scraped 2026-12-19
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	F	3-0	Braden	Anthony	Redlands East Valley	Isaac	Kang	Arlington
+boys	106	2	Champ. Round 1	0	F	7-3	Bentlee	Stiles	Redlands East Valley	Zachary	Varela	Etiwanda
+boys	106	3	Champ. Round 1	0	F	13-22	Leo	Coon	Alta Loma	Nathan	Dornin	Valley View
+boys	106	36	Champ. Round 2	0	F	10-1	Ausome	Guillermo	Palm Desert	Andrew	Rocha	Yucaipa
+boys	106	37	Champ. Round 2	0	D	16-9	William	Hoover	Riverside Poly	Aaron	Cuevas	Indio
+boys	106	38	Champ. Round 2	0	D	17-11	Jair	Gonzalez	Hillcrest	Andrew	Bernal	Southwest
+boys	106	39	Champ. Round 2	0	T	16-1	Robbie	Cruz	Patriot	Dominic	Flores	Santiago  (Corona)
+boys	106	40	Champ. Round 2	0	F	3-0	Braden	Anthony	Redlands East Valley	Kristoffer	Colins	Heritage  (Romoland)
+boys	106	41	Champ. Round 2	0	F	3-0	Jacob	Long	Etiwanda	Mason	Ancheta	Beaumont
+boys	106	42	Champ. Round 2	0	F	6-1	Damien	Delgado	Rowland	Ariel	Carrera	Moreno Valley
+boys	106	43	Champ. Round 2	0	T	15-0	Jorge	Moreno	Paloma Valley	Chase	Berkeley	Xavier College Preparatory
+boys	106	44	Champ. Round 2	0	F	12-0	Nevin	Lopez	Hillcrest	Julius	Zonio	King, Martin Luther Jr
+boys	106	45	Champ. Round 2	0	F	3-0	Ryder	Cloes	Yucaipa	Anthony	Luna	Oak Hills
+boys	106	46	Champ. Round 2	0	T	17-1	Andrew	Aviles	Serrano	Blake	Jamar	Patriot
+boys	106	47	Champ. Round 2	0	D	11-5	Bentlee	Stiles	Redlands East Valley	Elijah	Martinez	Canyon Springs
+boys	106	48	Champ. Round 2	0	M	16-3	Leo	Coon	Alta Loma	Issac	Barajas	Desert Mirage
+boys	106	49	Champ. Round 2	0	F	4-3	Presley	Jiron	Hemet	Erick	Hernandez	Indian Spring
+boys	106	50	Champ. Round 2	0	F	9-6	Derek	Codner	Mt Carmel	Isaiah	Dixon	Paloma Valley
+boys	106	51	Champ. Round 2	0	F	7-4	Derrick	Strahm	Holtville	Vincent	Arteaga	Eleanor Roosevelt
+boys	106	256	Cons. Round 2	1	F	12-0	Elijah	Martinez	Canyon Springs	Isaac	Kang	Arlington
+boys	106	257	Cons. Round 2	1	D	8-3	Kristoffer	Colins	Heritage  (Romoland)	Zachary	Varela	Etiwanda
+boys	106	258	Cons. Round 2	1	FF	0-0	Dominic	Flores	Santiago  (Corona)	Nathan	Dornin	Valley View
+boys	106	291	Champ. Round 3	0	F	3-0	Ausome	Guillermo	Palm Desert	William	Hoover	Riverside Poly
+boys	106	292	Champ. Round 3	0	INJ	1-0	Jair	Gonzalez	Hillcrest	Robbie	Cruz	Patriot
+boys	106	293	Champ. Round 3	0	F	6-1	Jacob	Long	Etiwanda	Braden	Anthony	Redlands East Valley
+boys	106	294	Champ. Round 3	0	F	9-2	Damien	Delgado	Rowland	Jorge	Moreno	Paloma Valley
+boys	106	295	Champ. Round 3	0	T	17-2	Nevin	Lopez	Hillcrest	Ryder	Cloes	Yucaipa
+boys	106	296	Champ. Round 3	0	M	15-2	Bentlee	Stiles	Redlands East Valley	Andrew	Aviles	Serrano
+boys	106	297	Champ. Round 3	0	M	22-8	Leo	Coon	Alta Loma	Presley	Jiron	Hemet
+boys	106	298	Champ. Round 3	0	D	7-1	Derrick	Strahm	Holtville	Derek	Codner	Mt Carmel
+boys	106	299	Cons. Round 3	1	F	5-0	Isaiah	Dixon	Paloma Valley	Vincent	Arteaga	Eleanor Roosevelt
+boys	106	300	Cons. Round 3	1	F	3-0	Issac	Barajas	Desert Mirage	Erick	Hernandez	Indian Spring
+boys	106	301	Cons. Round 3	1	F	16-3	Elijah	Martinez	Canyon Springs	Blake	Jamar	Patriot
+boys	106	302	Cons. Round 3	1	F	10-0	Julius	Zonio	King, Martin Luther Jr	Anthony	Luna	Oak Hills
+boys	106	303	Cons. Round 3	1	F	3-0	Ariel	Carrera	Moreno Valley	Chase	Berkeley	Xavier College Preparatory
+boys	106	304	Cons. Round 3	1	F	5-0	Kristoffer	Colins	Heritage  (Romoland)	Mason	Ancheta	Beaumont
+boys	106	305	Cons. Round 3	1	F	5-4	Andrew	Bernal	Southwest	Dominic	Flores	Santiago  (Corona)
+boys	106	306	Cons. Round 3	1	M	16-4	Andrew	Rocha	Yucaipa	Aaron	Cuevas	Indio
+boys	106	511	Cons. Round 4	1	F	3-0	Braden	Anthony	Redlands East Valley	Isaiah	Dixon	Paloma Valley
+boys	106	512	Cons. Round 4	1	F	11-5	Jorge	Moreno	Paloma Valley	Issac	Barajas	Desert Mirage
+boys	106	513	Cons. Round 4	1	T	17-1	Elijah	Martinez	Canyon Springs	William	Hoover	Riverside Poly
+boys	106	514	Cons. Round 4	1	MF	0-0	Julius	Zonio	King, Martin Luther Jr	Robbie	Cruz	Patriot
+boys	106	515	Cons. Round 4	1	F	6-3	Presley	Jiron	Hemet	Ariel	Carrera	Moreno Valley
+boys	106	516	Cons. Round 4	1	M	16-2	Derek	Codner	Mt Carmel	Kristoffer	Colins	Heritage  (Romoland)
+boys	106	517	Cons. Round 4	1	F	4-4	Andrew	Bernal	Southwest	Ryder	Cloes	Yucaipa
+boys	106	518	Cons. Round 4	1	T	16-0	Andrew	Rocha	Yucaipa	Andrew	Aviles	Serrano
+boys	106	623	Quarterfinal	0	F	3-0	Ausome	Guillermo	Palm Desert	Jair	Gonzalez	Hillcrest
+boys	106	624	Quarterfinal	0	F	9-1	Jacob	Long	Etiwanda	Damien	Delgado	Rowland
+boys	106	625	Quarterfinal	0	T	16-0	Nevin	Lopez	Hillcrest	Bentlee	Stiles	Redlands East Valley
+boys	106	626	Quarterfinal	0	M	8-0	Derrick	Strahm	Holtville	Leo	Coon	Alta Loma
+boys	106	627	Cons. Round 5	1	F	3-0	Braden	Anthony	Redlands East Valley	Jorge	Moreno	Paloma Valley
+boys	106	628	Cons. Round 5	1	MF	7-9	Elijah	Martinez	Canyon Springs	Julius	Zonio	King, Martin Luther Jr
+boys	106	629	Cons. Round 5	1	DQ	0-14	Presley	Jiron	Hemet	Derek	Codner	Mt Carmel
+boys	106	630	Cons. Round 5	1	T	17-2	Andrew	Rocha	Yucaipa	Andrew	Bernal	Southwest
+boys	106	735	Cons. Round 6	1	D	3-0	Braden	Anthony	Redlands East Valley	Bentlee	Stiles	Redlands East Valley
+boys	106	736	Cons. Round 6	1	D	9-5	Elijah	Martinez	Canyon Springs	Leo	Coon	Alta Loma
+boys	106	737	Cons. Round 6	1	FF	0-0	Presley	Jiron	Hemet	Jair	Gonzalez	Hillcrest
+boys	106	738	Cons. Round 6	1	FF	0-0	Damien	Delgado	Rowland	Andrew	Rocha	Yucaipa
+boys	106	791	Semifinal	0	F	3-0	Ausome	Guillermo	Palm Desert	Jacob	Long	Etiwanda
+boys	106	792	Semifinal	0	D	5-3	Derrick	Strahm	Holtville	Nevin	Lopez	Hillcrest
+boys	106	793	Cons. Round 7	1	F	9-0	Braden	Anthony	Redlands East Valley	Elijah	Martinez	Canyon Springs
+boys	106	794	Cons. Round 7	1	FF	0-0	Damien	Delgado	Rowland	Presley	Jiron	Hemet
+boys	106	847	Cons. Semi	1	F	0-0	Braden	Anthony	Redlands East Valley	Jacob	Long	Etiwanda
+boys	106	848	Cons. Semi	1	D	8-4	Nevin	Lopez	Hillcrest	Damien	Delgado	Rowland
+boys	106	875	1st Place Match	1	F	3-0	Ausome	Guillermo	Palm Desert	Derrick	Strahm	Holtville
+boys	106	876	3rd Place Match	1	F	0-0	Braden	Anthony	Redlands East Valley	Nevin	Lopez	Hillcrest
+boys	106	877	5th Place Match	1	F	7-3	Damien	Delgado	Rowland	Jacob	Long	Etiwanda
+boys	106	878	7th Place Match	1	FF	0-0	Elijah	Martinez	Canyon Springs	Presley	Jiron	Hemet
+boys	113	4	Champ. Round 1	0	F	7-0	Rustam	Yapubi	Corona Senior	Ronie	Theander	Etiwanda
+boys	113	52	Champ. Round 2	0	F	6-1	Mark	Ramirez	Palm Desert	Diego	Vera	Holtville
+boys	113	53	Champ. Round 2	0	F	2-3	Jacob	Talentino	Hillcrest	Jesus	Pastrana	Paloma Valley
+boys	113	54	Champ. Round 2	0	F	19-2	Damian	Montes	Yucaipa	Gianni	Flores	John Wesley North
+boys	113	55	Champ. Round 2	0	M	13-4	Yashvin	Raaj	Redlands East Valley	Brandon	Sierra	Canyon Springs
+boys	113	56	Champ. Round 2	0	D	7-0	Jonathan	Quezada	Corona Senior	Izaiah	Pena	Etiwanda
+boys	113	57	Champ. Round 2	0	F	13-5	Julian	Bermudez	Heritage  (Romoland)	Isaac	Vera	King, Martin Luther Jr
+boys	113	58	Champ. Round 2	0	F	3-0	Ryan	Moore	Beaumont	Jesus	Botello	Indio
+boys	113	59	Champ. Round 2	0	F	3-0	Grant	Everett	Santiago  (Corona)	Emerson	Ferguson	Moreno Valley
+boys	113	60	Champ. Round 2	0	F	7-0	Ezekiel	Corona	Alta Loma	Julian	Estrada	Serrano
+boys	113	61	Champ. Round 2	0	T	16-1	Moises	Barrios	Canyon Springs	Justin	Wong	Mt Carmel
+boys	113	62	Champ. Round 2	0	T	17-2	Jaydon	Martinez	Hillcrest	Max	Huizar	Hilltop
+boys	113	63	Champ. Round 2	0	F	14-3	Ryder	Reppond	Hemet	Danilo	Martinez	Arlington
+boys	113	64	Champ. Round 2	0	F	10-1	Martin	Anthony Del Rio	Rancho Verde	Oscar	Sandoval	West Valley  (Hemet)
+boys	113	65	Champ. Round 2	0	F	7-7	Rustam	Yapubi	Corona Senior	Nicholas	Jimenez	Santiago  (Corona)
+boys	113	66	Champ. Round 2	0	D	18-12	Cael	Lim	Eleanor Roosevelt	Alonzo	Miranda	Adelanto
+boys	113	67	Champ. Round 2	0	T	17-1	Jayden	Rodriguez	Valley View	Josiah	Matthews	Oak Hills
+boys	113	259	Cons. Round 2	1	D	3-2	Ronie	Theander	Etiwanda	Gianni	Flores	John Wesley North
+boys	113	307	Champ. Round 3	0	F	7-0	Mark	Ramirez	Palm Desert	Jacob	Talentino	Hillcrest
+boys	113	308	Champ. Round 3	0	T	16-1	Damian	Montes	Yucaipa	Yashvin	Raaj	Redlands East Valley
+boys	113	309	Champ. Round 3	0	F	3-1	Jonathan	Quezada	Corona Senior	Julian	Bermudez	Heritage  (Romoland)
+boys	113	310	Champ. Round 3	0	T	16-1	Grant	Everett	Santiago  (Corona)	Ryan	Moore	Beaumont
+boys	113	311	Champ. Round 3	0	F	0-3	Moises	Barrios	Canyon Springs	Ezekiel	Corona	Alta Loma
+boys	113	312	Champ. Round 3	0	D	17-15	Ryder	Reppond	Hemet	Jaydon	Martinez	Hillcrest
+boys	113	313	Champ. Round 3	0	F	8-6	Rustam	Yapubi	Corona Senior	Martin	Anthony Del Rio	Rancho Verde
+boys	113	314	Champ. Round 3	0	MF	0-0	Jayden	Rodriguez	Valley View	Cael	Lim	Eleanor Roosevelt
+boys	113	315	Cons. Round 3	1	F	10-1	Josiah	Matthews	Oak Hills	Alonzo	Miranda	Adelanto
+boys	113	316	Cons. Round 3	1	F	3-0	Nicholas	Jimenez	Santiago  (Corona)	Oscar	Sandoval	West Valley  (Hemet)
+boys	113	317	Cons. Round 3	1	T	17-2	Max	Huizar	Hilltop	Danilo	Martinez	Arlington
+boys	113	318	Cons. Round 3	1	F	13-0	Justin	Wong	Mt Carmel	Julian	Estrada	Serrano
+boys	113	319	Cons. Round 3	1	F	3-0	Jesus	Botello	Indio	Emerson	Ferguson	Moreno Valley
+boys	113	320	Cons. Round 3	1	T	16-0	Izaiah	Pena	Etiwanda	Isaac	Vera	King, Martin Luther Jr
+boys	113	321	Cons. Round 3	1	MF	0-0	Ronie	Theander	Etiwanda	Brandon	Sierra	Canyon Springs
+boys	113	322	Cons. Round 3	1	F	9-12	Jesus	Pastrana	Paloma Valley	Diego	Vera	Holtville
+boys	113	519	Cons. Round 4	1	F	6-1	Josiah	Matthews	Oak Hills	Julian	Bermudez	Heritage  (Romoland)
+boys	113	520	Cons. Round 4	1	F	9-3	Nicholas	Jimenez	Santiago  (Corona)	Ryan	Moore	Beaumont
+boys	113	521	Cons. Round 4	1	F	5-3	Jacob	Talentino	Hillcrest	Max	Huizar	Hilltop
+boys	113	522	Cons. Round 4	1	D	12-7	Justin	Wong	Mt Carmel	Yashvin	Raaj	Redlands East Valley
+boys	113	523	Cons. Round 4	1	T	20-2	Martin	Anthony Del Rio	Rancho Verde	Jesus	Botello	Indio
+boys	113	524	Cons. Round 4	1	MF	0-0	Izaiah	Pena	Etiwanda	Cael	Lim	Eleanor Roosevelt
+boys	113	525	Cons. Round 4	1	M	13-0	Ezekiel	Corona	Alta Loma	Ronie	Theander	Etiwanda
+boys	113	526	Cons. Round 4	1	F	13-2	Jaydon	Martinez	Hillcrest	Jesus	Pastrana	Paloma Valley
+boys	113	631	Quarterfinal	0	M	21-7	Mark	Ramirez	Palm Desert	Damian	Montes	Yucaipa
+boys	113	632	Quarterfinal	0	INJ	0-0	Grant	Everett	Santiago  (Corona)	Jonathan	Quezada	Corona Senior
+boys	113	633	Quarterfinal	0	F	15-6	Ryder	Reppond	Hemet	Moises	Barrios	Canyon Springs
+boys	113	634	Quarterfinal	0	T	17-1	Jayden	Rodriguez	Valley View	Rustam	Yapubi	Corona Senior
+boys	113	635	Cons. Round 5	1	F	7-3	Nicholas	Jimenez	Santiago  (Corona)	Josiah	Matthews	Oak Hills
+boys	113	636	Cons. Round 5	1	M	15-7	Justin	Wong	Mt Carmel	Jacob	Talentino	Hillcrest
+boys	113	637	Cons. Round 5	1	D	8-1	Martin	Anthony Del Rio	Rancho Verde	Izaiah	Pena	Etiwanda
+boys	113	638	Cons. Round 5	1	F	3-0	Ezekiel	Corona	Alta Loma	Jaydon	Martinez	Hillcrest
+boys	113	739	Cons. Round 6	1	T	18-1	Moises	Barrios	Canyon Springs	Nicholas	Jimenez	Santiago  (Corona)
+boys	113	740	Cons. Round 6	1	FF	0-0	Justin	Wong	Mt Carmel	Rustam	Yapubi	Corona Senior
+boys	113	741	Cons. Round 6	1	F	6-0	Martin	Anthony Del Rio	Rancho Verde	Damian	Montes	Yucaipa
+boys	113	742	Cons. Round 6	1	FF	0-0	Ezekiel	Corona	Alta Loma	Jonathan	Quezada	Corona Senior
+boys	113	795	Semifinal	0	MF	0-0	Mark	Ramirez	Palm Desert	Grant	Everett	Santiago  (Corona)
+boys	113	796	Semifinal	0	M	16-3	Jayden	Rodriguez	Valley View	Ryder	Reppond	Hemet
+boys	113	797	Cons. Round 7	1	T	17-1	Moises	Barrios	Canyon Springs	Justin	Wong	Mt Carmel
+boys	113	798	Cons. Round 7	1	INJ	9-3	Ezekiel	Corona	Alta Loma	Martin	Anthony Del Rio	Rancho Verde
+boys	113	849	Cons. Semi	1	MF	0-0	Moises	Barrios	Canyon Springs	Grant	Everett	Santiago  (Corona)
+boys	113	850	Cons. Semi	1	MF	0-0	Ryder	Reppond	Hemet	Ezekiel	Corona	Alta Loma
+boys	113	879	1st Place Match	1	T	15-0	Mark	Ramirez	Palm Desert	Jayden	Rodriguez	Valley View
+boys	113	880	3rd Place Match	1	M	12-3	Ryder	Reppond	Hemet	Moises	Barrios	Canyon Springs
+boys	113	881	5th Place Match	1	MF	0-0	Grant	Everett	Santiago  (Corona)	Ezekiel	Corona	Alta Loma
+boys	113	882	7th Place Match	1	MF	0-0	Justin	Wong	Mt Carmel	Martin	Anthony Del Rio	Rancho Verde
+boys	120	5	Champ. Round 1	0	F	9-3	Alexander	Duarte	Serrano	Jacob	Greene	Beaumont
+boys	120	6	Champ. Round 1	0	F	6-1	Esteban	Saravia	San Jacinto	Noah	Vasquez	Hemet
+boys	120	7	Champ. Round 1	0	F	3-0	Israel	Jacobo	Valley View	Logan	Prince	Paloma Valley
+boys	120	8	Champ. Round 1	0	T	19-3	Deagan	Kinkade	Palm Desert	Daniel	Manley	Arlington
+boys	120	9	Champ. Round 1	0	D	9-3	Kaden	Padilla	Alta Loma	Manuel	Villela	Corona Senior
+boys	120	68	Champ. Round 2	0	T	17-1	Alekzander	Espinoza	Palm Desert	Alexander	Duarte	Serrano
+boys	120	69	Champ. Round 2	0	T	15-0	Abraham	Ayala	Hillcrest	Noah	Sandoval	San Gorgonio
+boys	120	70	Champ. Round 2	0	F	3-0	Lucas	Pereira	Citrus Valley	Kolt	Sorrells	Patriot
+boys	120	71	Champ. Round 2	0	T	21-5	Preston	Schreck	Eleanor Roosevelt	Brandon	Arcos	Santiago  (Corona)
+boys	120	72	Champ. Round 2	0	F	3-0	Esteban	Saravia	San Jacinto	Kaden	Patel	Mt Carmel
+boys	120	73	Champ. Round 2	0	F	7-0	Eliaz	Melchor	West Valley  (Hemet)	Michael	De Rosas	Savanna
+boys	120	74	Champ. Round 2	0	F	9-1	Edwin	Mateo	Canyon Springs	Erick	Soto	Adelanto
+boys	120	75	Champ. Round 2	0	F	10-0	Brayden	Barr	Paloma Valley	Nixsen	Dak	King, Martin Luther Jr
+boys	120	76	Champ. Round 2	0	F	16-0	Adrian	Hernandez	Canyon Springs	Israel	Jacobo	Valley View
+boys	120	77	Champ. Round 2	0	F	3-0	Dylan	Mai	Heritage  (Romoland)	Victor	Moran	Indio
+boys	120	78	Champ. Round 2	0	F	13-1	Luis	Sandoval	Hillcrest	Logan	Streeter	Serrano
+boys	120	79	Champ. Round 2	0	F	18-10	Lincoln	Montes	Riverside Poly	Eliseo	Mejia	San Gorgonio
+boys	120	80	Champ. Round 2	0	T	18-2	Deagan	Kinkade	Palm Desert	Adrian	Arzate	Rowland
+boys	120	81	Champ. Round 2	0	F	8-0	Paxton	Schulte	King, Martin Luther Jr	Lodi	Adams	Yucaipa
+boys	120	82	Champ. Round 2	0	F	11-0	Jayden	Hanna	Oak Hills	Kevin	Carlos	Holtville
+boys	120	83	Champ. Round 2	0	F	3-0	Samuel	Olivier	Notre Dame  (Riverside)	Kaden	Padilla	Alta Loma
+boys	120	260	Cons. Round 2	1	T	16-0	Kaden	Padilla	Alta Loma	Jacob	Greene	Beaumont
+boys	120	261	Cons. Round 2	1	F	5-3	Eliseo	Mejia	San Gorgonio	Noah	Vasquez	Hemet
+boys	120	262	Cons. Round 2	1	T	17-0	Nixsen	Dak	King, Martin Luther Jr	Logan	Prince	Paloma Valley
+boys	120	263	Cons. Round 2	1	F	13-3	Daniel	Manley	Arlington	Brandon	Arcos	Santiago  (Corona)
+boys	120	264	Cons. Round 2	1	F	2-6	Manuel	Villela	Corona Senior	Alexander	Duarte	Serrano
+boys	120	323	Champ. Round 3	0	F	15-2	Alekzander	Espinoza	Palm Desert	Abraham	Ayala	Hillcrest
+boys	120	324	Champ. Round 3	0	F	9-2	Preston	Schreck	Eleanor Roosevelt	Lucas	Pereira	Citrus Valley
+boys	120	325	Champ. Round 3	0	F	7-2	Eliaz	Melchor	West Valley  (Hemet)	Esteban	Saravia	San Jacinto
+boys	120	326	Champ. Round 3	0	F	3-0	Brayden	Barr	Paloma Valley	Edwin	Mateo	Canyon Springs
+boys	120	327	Champ. Round 3	0	F	7-0	Adrian	Hernandez	Canyon Springs	Dylan	Mai	Heritage  (Romoland)
+boys	120	328	Champ. Round 3	0	F	10-0	Lincoln	Montes	Riverside Poly	Luis	Sandoval	Hillcrest
+boys	120	329	Champ. Round 3	0	M	12-1	Deagan	Kinkade	Palm Desert	Paxton	Schulte	King, Martin Luther Jr
+boys	120	330	Champ. Round 3	0	T	17-1	Samuel	Olivier	Notre Dame  (Riverside)	Jayden	Hanna	Oak Hills
+boys	120	331	Cons. Round 3	1	T	16-0	Kaden	Padilla	Alta Loma	Kevin	Carlos	Holtville
+boys	120	332	Cons. Round 3	1	F	12-1	Adrian	Arzate	Rowland	Lodi	Adams	Yucaipa
+boys	120	333	Cons. Round 3	1	D	15-12	Logan	Streeter	Serrano	Eliseo	Mejia	San Gorgonio
+boys	120	334	Cons. Round 3	1	F	13-0	Israel	Jacobo	Valley View	Victor	Moran	Indio
+boys	120	335	Cons. Round 3	1	F	10-0	Nixsen	Dak	King, Martin Luther Jr	Erick	Soto	Adelanto
+boys	120	336	Cons. Round 3	1	D	16-9	Michael	De Rosas	Savanna	Kaden	Patel	Mt Carmel
+boys	120	337	Cons. Round 3	1	F	15-7	Daniel	Manley	Arlington	Kolt	Sorrells	Patriot
+boys	120	338	Cons. Round 3	1	F	6-0	Manuel	Villela	Corona Senior	Noah	Sandoval	San Gorgonio
+boys	120	527	Cons. Round 4	1	F	3-0	Kaden	Padilla	Alta Loma	Esteban	Saravia	San Jacinto
+boys	120	528	Cons. Round 4	1	F	6-4	Adrian	Arzate	Rowland	Edwin	Mateo	Canyon Springs
+boys	120	529	Cons. Round 4	1	F	3-0	Abraham	Ayala	Hillcrest	Logan	Streeter	Serrano
+boys	120	530	Cons. Round 4	1	D	12-6	Israel	Jacobo	Valley View	Lucas	Pereira	Citrus Valley
+boys	120	531	Cons. Round 4	1	F	0-0	Paxton	Schulte	King, Martin Luther Jr	Nixsen	Dak	King, Martin Luther Jr
+boys	120	532	Cons. Round 4	1	F	13-5	Michael	De Rosas	Savanna	Jayden	Hanna	Oak Hills
+boys	120	533	Cons. Round 4	1	F	8-0	Daniel	Manley	Arlington	Dylan	Mai	Heritage  (Romoland)
+boys	120	534	Cons. Round 4	1	F	4-3	Luis	Sandoval	Hillcrest	Manuel	Villela	Corona Senior
+boys	120	639	Quarterfinal	0	T	20-4	Alekzander	Espinoza	Palm Desert	Preston	Schreck	Eleanor Roosevelt
+boys	120	640	Quarterfinal	0	F	9-2	Brayden	Barr	Paloma Valley	Eliaz	Melchor	West Valley  (Hemet)
+boys	120	641	Quarterfinal	0	M	22-9	Adrian	Hernandez	Canyon Springs	Lincoln	Montes	Riverside Poly
+boys	120	642	Quarterfinal	0	D	7-3	Deagan	Kinkade	Palm Desert	Samuel	Olivier	Notre Dame  (Riverside)
+boys	120	643	Cons. Round 5	1	F	19-11	Kaden	Padilla	Alta Loma	Adrian	Arzate	Rowland
+boys	120	644	Cons. Round 5	1	F	0-0	Abraham	Ayala	Hillcrest	Israel	Jacobo	Valley View
+boys	120	645	Cons. Round 5	1	D	9-6	Michael	De Rosas	Savanna	Paxton	Schulte	King, Martin Luther Jr
+boys	120	646	Cons. Round 5	1	F	10-0	Daniel	Manley	Arlington	Luis	Sandoval	Hillcrest
+boys	120	743	Cons. Round 6	1	F	10-0	Kaden	Padilla	Alta Loma	Lincoln	Montes	Riverside Poly
+boys	120	744	Cons. Round 6	1	M	8-0	Samuel	Olivier	Notre Dame  (Riverside)	Abraham	Ayala	Hillcrest
+boys	120	745	Cons. Round 6	1	FF	0-0	Preston	Schreck	Eleanor Roosevelt	Michael	De Rosas	Savanna
+boys	120	746	Cons. Round 6	1	F	3-12	Daniel	Manley	Arlington	Eliaz	Melchor	West Valley  (Hemet)
+boys	120	799	Semifinal	0	T	18-3	Alekzander	Espinoza	Palm Desert	Brayden	Barr	Paloma Valley
+boys	120	800	Semifinal	0	FF	0-0	Adrian	Hernandez	Canyon Springs	Deagan	Kinkade	Palm Desert
+boys	120	801	Cons. Round 7	1	M	8-0	Samuel	Olivier	Notre Dame  (Riverside)	Kaden	Padilla	Alta Loma
+boys	120	802	Cons. Round 7	1	D	10-5	Daniel	Manley	Arlington	Preston	Schreck	Eleanor Roosevelt
+boys	120	851	Cons. Semi	1	M	12-2	Samuel	Olivier	Notre Dame  (Riverside)	Brayden	Barr	Paloma Valley
+boys	120	852	Cons. Semi	1	FF	0-0	Daniel	Manley	Arlington	Deagan	Kinkade	Palm Desert
+boys	120	883	1st Place Match	1	T	21-5	Alekzander	Espinoza	Palm Desert	Adrian	Hernandez	Canyon Springs
+boys	120	884	3rd Place Match	1	D	10-4	Samuel	Olivier	Notre Dame  (Riverside)	Daniel	Manley	Arlington
+boys	120	885	5th Place Match	1	FF	0-0	Brayden	Barr	Paloma Valley	Deagan	Kinkade	Palm Desert
+boys	120	886	7th Place Match	1	D	4-1	Kaden	Padilla	Alta Loma	Preston	Schreck	Eleanor Roosevelt
+boys	126	84	Champ. Round 1	0	T	18-2	Anthony	Strahm	Holtville	Joss	Hua	Santiago  (Corona)
+boys	126	85	Champ. Round 1	0	F	10-0	Blake	Ellis	Hemet	Luigi	Rosales	King, Martin Luther Jr
+boys	126	86	Champ. Round 1	0	T	18-2	Vincent	Garcia	Serrano	David	Lerma	Valley View
+boys	126	87	Champ. Round 1	0	F	3-0	Paul	Varela	Etiwanda	Anthony	Pagdilao	Beaumont
+boys	126	88	Champ. Round 1	0	F	3-0	Alfredo	Rodriguez	Hillcrest	Dean	Gaxiola	Riverside Poly
+boys	126	89	Champ. Round 1	0	F	3-0	Aaron	Gonzalez	Mater Dei	Sadat	Wilson	Canyon Springs
+boys	126	90	Champ. Round 1	0	F	3-0	Nicolas	Nunez	Rancho Verde	Abdiel	Velazquez	Moreno Valley
+boys	126	91	Champ. Round 1	0	T	17-1	Daniel	Alonso	Palm Desert	Maximiliano	Herrera	Corona Senior
+boys	126	92	Champ. Round 1	0	F	3-0	Anthony	Martinez	Paloma Valley	Odin	Stephens	Liberty (Winchester)
+boys	126	93	Champ. Round 1	0	T	17-2	Jordan	Lozano	Eleanor Roosevelt	Esau	Guerrero	Hillcrest
+boys	126	94	Champ. Round 1	0	F	20-7	Marcel	Luther	Rowland	Cedrick	Kennedy	Arlington
+boys	126	95	Champ. Round 1	0	T	17-1	Andrew	Mason Graff	Mt Carmel	Daniel	Viveros	Redlands East Valley
+boys	126	96	Champ. Round 1	0	T	18-0	Dallas	Rios	Citrus Valley	Jacob	Ayala	Heritage  (Romoland)
+boys	126	97	Champ. Round 1	0	T	17-1	James	Stewart	Riverside Poly	Yadiel	Rodriguez-Martinez	Indio
+boys	126	98	Champ. Round 1	0	F	16-6	Taylor	Pinney	Alta Loma	Cesor	Medrano	Adelanto
+boys	126	99	Champ. Round 1	0	F	18-4	Kaiden	Lim	Redlands East Valley	Elijah	Reyes	Holtville
+boys	126	339	Champ. Round 2	0	T	18-3	Anthony	Strahm	Holtville	Blake	Ellis	Hemet
+boys	126	340	Champ. Round 2	0	F	3-0	Paul	Varela	Etiwanda	Vincent	Garcia	Serrano
+boys	126	341	Champ. Round 2	0	T	16-1	Aaron	Gonzalez	Mater Dei	Alfredo	Rodriguez	Hillcrest
+boys	126	342	Champ. Round 2	0	F	3-0	Daniel	Alonso	Palm Desert	Nicolas	Nunez	Rancho Verde
+boys	126	343	Champ. Round 2	0	F	7-0	Anthony	Martinez	Paloma Valley	Jordan	Lozano	Eleanor Roosevelt
+boys	126	344	Champ. Round 2	0	D	10-9	Andrew	Mason Graff	Mt Carmel	Marcel	Luther	Rowland
+boys	126	345	Champ. Round 2	0	D	6-3	Dallas	Rios	Citrus Valley	James	Stewart	Riverside Poly
+boys	126	346	Champ. Round 2	0	F	10-1	Kaiden	Lim	Redlands East Valley	Taylor	Pinney	Alta Loma
+boys	126	347	Cons. Round 1	1	M	16-5	Joss	Hua	Santiago  (Corona)	Luigi	Rosales	King, Martin Luther Jr
+boys	126	348	Cons. Round 1	1	M	10-1	Anthony	Pagdilao	Beaumont	David	Lerma	Valley View
+boys	126	349	Cons. Round 1	1	F	14-1	Sadat	Wilson	Canyon Springs	Dean	Gaxiola	Riverside Poly
+boys	126	350	Cons. Round 1	1	F	7-1	Maximiliano	Herrera	Corona Senior	Abdiel	Velazquez	Moreno Valley
+boys	126	351	Cons. Round 1	1	T	15-0	Esau	Guerrero	Hillcrest	Odin	Stephens	Liberty (Winchester)
+boys	126	352	Cons. Round 1	1	MF	0-0	Daniel	Viveros	Redlands East Valley	Cedrick	Kennedy	Arlington
+boys	126	353	Cons. Round 1	1	F	11-1	Jacob	Ayala	Heritage  (Romoland)	Yadiel	Rodriguez-Martinez	Indio
+boys	126	354	Cons. Round 1	1	F	3-0	Elijah	Reyes	Holtville	Cesor	Medrano	Adelanto
+boys	126	535	Cons. Round 2	1	F	6-0	Joss	Hua	Santiago  (Corona)	Taylor	Pinney	Alta Loma
+boys	126	536	Cons. Round 2	1	D	8-1	Anthony	Pagdilao	Beaumont	James	Stewart	Riverside Poly
+boys	126	537	Cons. Round 2	1	F	10-0	Marcel	Luther	Rowland	Sadat	Wilson	Canyon Springs
+boys	126	538	Cons. Round 2	1	M	12-1	Maximiliano	Herrera	Corona Senior	Jordan	Lozano	Eleanor Roosevelt
+boys	126	539	Cons. Round 2	1	D	5-2	Nicolas	Nunez	Rancho Verde	Esau	Guerrero	Hillcrest
+boys	126	540	Cons. Round 2	1	F	11-0	Alfredo	Rodriguez	Hillcrest	Daniel	Viveros	Redlands East Valley
+boys	126	541	Cons. Round 2	1	F	9-0	Vincent	Garcia	Serrano	Jacob	Ayala	Heritage  (Romoland)
+boys	126	542	Cons. Round 2	1	F	3-0	Blake	Ellis	Hemet	Elijah	Reyes	Holtville
+boys	126	647	Quarterfinal	0	F	4-0	Anthony	Strahm	Holtville	Paul	Varela	Etiwanda
+boys	126	648	Quarterfinal	0	F	11-3	Aaron	Gonzalez	Mater Dei	Daniel	Alonso	Palm Desert
+boys	126	649	Quarterfinal	0	T	16-0	Anthony	Martinez	Paloma Valley	Andrew	Mason Graff	Mt Carmel
+boys	126	650	Quarterfinal	0	T	17-1	Kaiden	Lim	Redlands East Valley	Dallas	Rios	Citrus Valley
+boys	126	651	Cons. Round 3	1	D	14-10	Anthony	Pagdilao	Beaumont	Joss	Hua	Santiago  (Corona)
+boys	126	652	Cons. Round 3	1	D	11-9	Marcel	Luther	Rowland	Maximiliano	Herrera	Corona Senior
+boys	126	653	Cons. Round 3	1	F	3-0	Alfredo	Rodriguez	Hillcrest	Nicolas	Nunez	Rancho Verde
+boys	126	654	Cons. Round 3	1	F	10-0	Blake	Ellis	Hemet	Vincent	Garcia	Serrano
+boys	126	747	Cons. Round 4	1	T	17-2	Daniel	Alonso	Palm Desert	Anthony	Pagdilao	Beaumont
+boys	126	748	Cons. Round 4	1	F	5-3	Marcel	Luther	Rowland	Paul	Varela	Etiwanda
+boys	126	749	Cons. Round 4	1	D	4-1	Alfredo	Rodriguez	Hillcrest	Dallas	Rios	Citrus Valley
+boys	126	750	Cons. Round 4	1	M	8-0	Andrew	Mason Graff	Mt Carmel	Blake	Ellis	Hemet
+boys	126	803	Semifinal	0	D	9-3	Anthony	Strahm	Holtville	Aaron	Gonzalez	Mater Dei
+boys	126	804	Semifinal	0	D	5-2	Kaiden	Lim	Redlands East Valley	Anthony	Martinez	Paloma Valley
+boys	126	805	Cons. Round 5	1	F	5-0	Daniel	Alonso	Palm Desert	Marcel	Luther	Rowland
+boys	126	806	Cons. Round 5	1	M	8-0	Alfredo	Rodriguez	Hillcrest	Andrew	Mason Graff	Mt Carmel
+boys	126	853	Cons. Semi	1	D	7-5	Anthony	Martinez	Paloma Valley	Daniel	Alonso	Palm Desert
+boys	126	854	Cons. Semi	1	M	10-1	Aaron	Gonzalez	Mater Dei	Alfredo	Rodriguez	Hillcrest
+boys	126	887	1st Place Match	1	D	4-2	Anthony	Strahm	Holtville	Kaiden	Lim	Redlands East Valley
+boys	126	888	3rd Place Match	1	D	9-3	Anthony	Martinez	Paloma Valley	Aaron	Gonzalez	Mater Dei
+boys	126	889	5th Place Match	1	D	5-0	Daniel	Alonso	Palm Desert	Alfredo	Rodriguez	Hillcrest
+boys	126	890	7th Place Match	1	M	13-3	Andrew	Mason Graff	Mt Carmel	Marcel	Luther	Rowland
+boys	132	100	Champ. Round 1	0	F	13-2	Samuel	Rodriguez	Palm Desert	Kevin	Morales	Hillcrest
+boys	132	101	Champ. Round 1	0	M	11-1	Moses	Rodriguez	San Jacinto	Giovanni	Martinez	West Valley  (Hemet)
+boys	132	102	Champ. Round 1	0	F	3-0	Jude	Delgado	Redlands East Valley	Anthony	Rodriguez	Patriot
+boys	132	103	Champ. Round 1	0	F	3-0	Matthew	Juan	Citrus Valley	Adam	Garcia	Oak Hills
+boys	132	104	Champ. Round 1	0	T	20-5	Alejandro	Nava	Canyon Springs	Andrew	Carlos	Alta Loma
+boys	132	105	Champ. Round 1	0	F	6-1	Kai	Thordsen	Eleanor Roosevelt	Marko	Guevara	Corona Senior
+boys	132	106	Champ. Round 1	0	D	11-5	Daniel	Naranjo	Yucaipa	Ashton	Richards	Paloma Valley
+boys	132	107	Champ. Round 1	0	F	3-0	Tyler	Hiraoka	John Wesley North	Liam	Roman	King, Martin Luther Jr
+boys	132	108	Champ. Round 1	0	F	17-4	Peter	French	Mt Carmel	Benjamin	Statham	Adelanto
+boys	132	109	Champ. Round 1	0	F	6-1	Joel	Loza	Canyon Springs	Jameson	Rupright	Ayala
+boys	132	110	Champ. Round 1	0	F	3-0	Dexter	Wooldridge	Beaumont	Noah	Hvidsten	Heritage  (Romoland)
+boys	132	111	Champ. Round 1	0	F	7-0	Robert	Alcaraz	Paloma Valley	Robert	Mendoza	Hillcrest
+boys	132	112	Champ. Round 1	0	F	9-0	Zack	Wilson	Yucaipa	Bradley	Avila Vasquez	San Gorgonio
+boys	132	113	Champ. Round 1	0	T	20-4	Brodie	Maclean	Palm Desert	Nijay	Hendrix	Cajon
+boys	132	114	Champ. Round 1	0	F	6-0	Brandon	Phung	Rowland	Barack	Bracamontes	Savanna
+boys	132	115	Champ. Round 1	0	F	15-0	Nathaniel	Garcia	Etiwanda	Ethan	Lugo	Hemet
+boys	132	355	Champ. Round 2	0	F	16-3	Samuel	Rodriguez	Palm Desert	Moses	Rodriguez	San Jacinto
+boys	132	356	Champ. Round 2	0	F	9-4	Matthew	Juan	Citrus Valley	Jude	Delgado	Redlands East Valley
+boys	132	357	Champ. Round 2	0	F	12-12	Alejandro	Nava	Canyon Springs	Kai	Thordsen	Eleanor Roosevelt
+boys	132	358	Champ. Round 2	0	F	3-0	Tyler	Hiraoka	John Wesley North	Daniel	Naranjo	Yucaipa
+boys	132	359	Champ. Round 2	0	T	16-1	Peter	French	Mt Carmel	Joel	Loza	Canyon Springs
+boys	132	360	Champ. Round 2	0	F	15-4	Robert	Alcaraz	Paloma Valley	Dexter	Wooldridge	Beaumont
+boys	132	361	Champ. Round 2	0	F	3-0	Zack	Wilson	Yucaipa	Brodie	Maclean	Palm Desert
+boys	132	362	Champ. Round 2	0	F	5-0	Nathaniel	Garcia	Etiwanda	Brandon	Phung	Rowland
+boys	132	363	Cons. Round 1	1	D	8-2	Kevin	Morales	Hillcrest	Giovanni	Martinez	West Valley  (Hemet)
+boys	132	364	Cons. Round 1	1	F	13-1	Adam	Garcia	Oak Hills	Anthony	Rodriguez	Patriot
+boys	132	365	Cons. Round 1	1	D	9-6	Marko	Guevara	Corona Senior	Andrew	Carlos	Alta Loma
+boys	132	366	Cons. Round 1	1	F	6-0	Ashton	Richards	Paloma Valley	Liam	Roman	King, Martin Luther Jr
+boys	132	367	Cons. Round 1	1	F	11-4	Benjamin	Statham	Adelanto	Jameson	Rupright	Ayala
+boys	132	368	Cons. Round 1	1	T	16-1	Robert	Mendoza	Hillcrest	Noah	Hvidsten	Heritage  (Romoland)
+boys	132	369	Cons. Round 1	1	M	15-5	Nijay	Hendrix	Cajon	Bradley	Avila Vasquez	San Gorgonio
+boys	132	370	Cons. Round 1	1	F	4-3	Barack	Bracamontes	Savanna	Ethan	Lugo	Hemet
+boys	132	543	Cons. Round 2	1	M	11-3	Brandon	Phung	Rowland	Kevin	Morales	Hillcrest
+boys	132	544	Cons. Round 2	1	T	18-3	Brodie	Maclean	Palm Desert	Adam	Garcia	Oak Hills
+boys	132	545	Cons. Round 2	1	F	9-9	Marko	Guevara	Corona Senior	Dexter	Wooldridge	Beaumont
+boys	132	546	Cons. Round 2	1	F	10-7	Joel	Loza	Canyon Springs	Ashton	Richards	Paloma Valley
+boys	132	547	Cons. Round 2	1	M	14-2	Daniel	Naranjo	Yucaipa	Benjamin	Statham	Adelanto
+boys	132	548	Cons. Round 2	1	F	2-11	Kai	Thordsen	Eleanor Roosevelt	Robert	Mendoza	Hillcrest
+boys	132	549	Cons. Round 2	1	F	11-5	Nijay	Hendrix	Cajon	Jude	Delgado	Redlands East Valley
+boys	132	550	Cons. Round 2	1	F	11-4	Barack	Bracamontes	Savanna	Moses	Rodriguez	San Jacinto
+boys	132	655	Quarterfinal	0	T	18-1	Samuel	Rodriguez	Palm Desert	Matthew	Juan	Citrus Valley
+boys	132	656	Quarterfinal	0	F	8-14	Alejandro	Nava	Canyon Springs	Tyler	Hiraoka	John Wesley North
+boys	132	657	Quarterfinal	0	F	13-0	Robert	Alcaraz	Paloma Valley	Peter	French	Mt Carmel
+boys	132	658	Quarterfinal	0	F	7-0	Zack	Wilson	Yucaipa	Nathaniel	Garcia	Etiwanda
+boys	132	659	Cons. Round 3	1	F	6-0	Brodie	Maclean	Palm Desert	Brandon	Phung	Rowland
+boys	132	660	Cons. Round 3	1	D	8-3	Marko	Guevara	Corona Senior	Joel	Loza	Canyon Springs
+boys	132	661	Cons. Round 3	1	D	5-0	Kai	Thordsen	Eleanor Roosevelt	Daniel	Naranjo	Yucaipa
+boys	132	662	Cons. Round 3	1	F	10-9	Nijay	Hendrix	Cajon	Barack	Bracamontes	Savanna
+boys	132	751	Cons. Round 4	1	FF	0-0	Brodie	Maclean	Palm Desert	Tyler	Hiraoka	John Wesley North
+boys	132	752	Cons. Round 4	1	D	9-3	Marko	Guevara	Corona Senior	Matthew	Juan	Citrus Valley
+boys	132	753	Cons. Round 4	1	T	15-0	Nathaniel	Garcia	Etiwanda	Kai	Thordsen	Eleanor Roosevelt
+boys	132	754	Cons. Round 4	1	D	9-6	Nijay	Hendrix	Cajon	Peter	French	Mt Carmel
+boys	132	807	Semifinal	0	T	19-4	Samuel	Rodriguez	Palm Desert	Alejandro	Nava	Canyon Springs
+boys	132	808	Semifinal	0	F	11-0	Zack	Wilson	Yucaipa	Robert	Alcaraz	Paloma Valley
+boys	132	809	Cons. Round 5	1	D	4-1	Brodie	Maclean	Palm Desert	Marko	Guevara	Corona Senior
+boys	132	810	Cons. Round 5	1	T	18-1	Nathaniel	Garcia	Etiwanda	Nijay	Hendrix	Cajon
+boys	132	855	Cons. Semi	1	D	8-6	Brodie	Maclean	Palm Desert	Robert	Alcaraz	Paloma Valley
+boys	132	856	Cons. Semi	1	D	12-11	Nathaniel	Garcia	Etiwanda	Alejandro	Nava	Canyon Springs
+boys	132	891	1st Place Match	1	T	26-9	Samuel	Rodriguez	Palm Desert	Zack	Wilson	Yucaipa
+boys	132	892	3rd Place Match	1	F	5-4	Brodie	Maclean	Palm Desert	Nathaniel	Garcia	Etiwanda
+boys	132	893	5th Place Match	1	D	7-1	Robert	Alcaraz	Paloma Valley	Alejandro	Nava	Canyon Springs
+boys	132	894	7th Place Match	1	F	4-4	Nijay	Hendrix	Cajon	Marko	Guevara	Corona Senior
+boys	138	10	Champ. Round 1	0	INJ	0-0	Mathius	Garza	Etiwanda	Christopher	Guillen	Southwest
+boys	138	11	Champ. Round 1	0	T	16-0	Edrick	Hinckley	Yucaipa	Isaac	Montellano	Riverside Poly
+boys	138	116	Champ. Round 2	0	T	19-3	Mathius	Garza	Etiwanda	Tai	Pham	Citrus Valley
+boys	138	117	Champ. Round 2	0	F	6-1	Trajan	Cass	Paloma Valley	Julian	Hernandez	Heritage  (Romoland)
+boys	138	118	Champ. Round 2	0	F	15-10	Sam	De Fazio	Oak Hills	Kaleb	Shoumoumejad	West Valley  (Hemet)
+boys	138	119	Champ. Round 2	0	F	3-0	Joshua	Vidales	Adelanto	Jacob	Orea	Riverside Poly
+boys	138	120	Champ. Round 2	0	T	19-2	Alfonso	Hernandez	Cajon	Justin	Tanaka	Rowland
+boys	138	121	Champ. Round 2	0	T	18-0	Jr.	Riquelme	Hilltop	Armani	Guzman	Hillcrest
+boys	138	122	Champ. Round 2	0	D	5-2	Nathan	Le	Hillcrest	Tarun	Harrington	Alta Loma
+boys	138	123	Champ. Round 2	0	F	3-0	Finn	Janetzke	Mt Carmel	Sebastian	Rodriguez	Valley View
+boys	138	124	Champ. Round 2	0	T	19-3	Mason	Wilson	John Wesley North	Felix	Campos	Corona Senior
+boys	138	125	Champ. Round 2	0	F	4-0	Elias	Delis	Paloma Valley	Grant	Mattson	Beaumont
+boys	138	126	Champ. Round 2	0	F	0-0	Edrick	Hinckley	Yucaipa	Christian	Garcia	Canyon Springs
+boys	138	127	Champ. Round 2	0	F	8-4	Jesse	Campau	Arlington	Andrew	Gomez	Indian Spring
+boys	138	128	Champ. Round 2	0	F	11-4	Kaysan	Wagner	Adelanto	Alec	Garcia	Eleanor Roosevelt
+boys	138	129	Champ. Round 2	0	F	3-0	Joshua	Ownby	Hemet	Sean	Castillo	San Gorgonio
+boys	138	130	Champ. Round 2	0	F	9-3	Aaiden	Gonzalez	Rancho Verde	Elijah	Vasquez	Patriot
+boys	138	131	Champ. Round 2	0	F	8-1	Salvador	Bautista	Palm Desert	Diego	Perez Tejada	Southwest
+boys	138	265	Cons. Round 2	1	MF	0-0	Diego	Perez Tejada	Southwest	Christopher	Guillen	Southwest
+boys	138	266	Cons. Round 2	1	T	20-2	Armani	Guzman	Hillcrest	Isaac	Montellano	Riverside Poly
+boys	138	371	Champ. Round 3	0	T	17-2	Mathius	Garza	Etiwanda	Trajan	Cass	Paloma Valley
+boys	138	372	Champ. Round 3	0	F	11-3	Joshua	Vidales	Adelanto	Sam	De Fazio	Oak Hills
+boys	138	373	Champ. Round 3	0	T	18-2	Alfonso	Hernandez	Cajon	Jr.	Riquelme	Hilltop
+boys	138	374	Champ. Round 3	0	F	8-3	Finn	Janetzke	Mt Carmel	Nathan	Le	Hillcrest
+boys	138	375	Champ. Round 3	0	M	9-1	Mason	Wilson	John Wesley North	Elias	Delis	Paloma Valley
+boys	138	376	Champ. Round 3	0	F	1-7	Edrick	Hinckley	Yucaipa	Jesse	Campau	Arlington
+boys	138	377	Champ. Round 3	0	T	20-3	Kaysan	Wagner	Adelanto	Joshua	Ownby	Hemet
+boys	138	378	Champ. Round 3	0	F	6-1	Salvador	Bautista	Palm Desert	Aaiden	Gonzalez	Rancho Verde
+boys	138	379	Cons. Round 3	1	M	13-0	Elijah	Vasquez	Patriot	Diego	Perez Tejada	Southwest
+boys	138	380	Cons. Round 3	1	F	3-0	Alec	Garcia	Eleanor Roosevelt	Sean	Castillo	San Gorgonio
+boys	138	381	Cons. Round 3	1	F	2-7	Andrew	Gomez	Indian Spring	Christian	Garcia	Canyon Springs
+boys	138	382	Cons. Round 3	1	D	10-7	Felix	Campos	Corona Senior	Grant	Mattson	Beaumont
+boys	138	383	Cons. Round 3	1	D	5-1	Tarun	Harrington	Alta Loma	Sebastian	Rodriguez	Valley View
+boys	138	384	Cons. Round 3	1	F	3-0	Justin	Tanaka	Rowland	Armani	Guzman	Hillcrest
+boys	138	385	Cons. Round 3	1	MF	0-0	Jacob	Orea	Riverside Poly	Kaleb	Shoumoumejad	West Valley  (Hemet)
+boys	138	386	Cons. Round 3	1	F	8-0	Tai	Pham	Citrus Valley	Julian	Hernandez	Heritage  (Romoland)
+boys	138	551	Cons. Round 4	1	F	5-4	Elijah	Vasquez	Patriot	Jr.	Riquelme	Hilltop
+boys	138	552	Cons. Round 4	1	D	5-0	Nathan	Le	Hillcrest	Alec	Garcia	Eleanor Roosevelt
+boys	138	553	Cons. Round 4	1	F	10-0	Trajan	Cass	Paloma Valley	Andrew	Gomez	Indian Spring
+boys	138	554	Cons. Round 4	1	D	12-5	Felix	Campos	Corona Senior	Sam	De Fazio	Oak Hills
+boys	138	555	Cons. Round 4	1	M	14-4	Tarun	Harrington	Alta Loma	Joshua	Ownby	Hemet
+boys	138	556	Cons. Round 4	1	F	3-0	Justin	Tanaka	Rowland	Aaiden	Gonzalez	Rancho Verde
+boys	138	557	Cons. Round 4	1	T	22-4	Elias	Delis	Paloma Valley	Jacob	Orea	Riverside Poly
+boys	138	558	Cons. Round 4	1	F	2-3	Tai	Pham	Citrus Valley	Jesse	Campau	Arlington
+boys	138	663	Quarterfinal	0	F	16-3	Mathius	Garza	Etiwanda	Joshua	Vidales	Adelanto
+boys	138	664	Quarterfinal	0	M	9-1	Alfonso	Hernandez	Cajon	Finn	Janetzke	Mt Carmel
+boys	138	665	Quarterfinal	0	M	12-4	Mason	Wilson	John Wesley North	Edrick	Hinckley	Yucaipa
+boys	138	666	Quarterfinal	0	T	18-2	Salvador	Bautista	Palm Desert	Kaysan	Wagner	Adelanto
+boys	138	667	Cons. Round 5	1	F	6-0	Nathan	Le	Hillcrest	Elijah	Vasquez	Patriot
+boys	138	668	Cons. Round 5	1	F	3-0	Trajan	Cass	Paloma Valley	Felix	Campos	Corona Senior
+boys	138	669	Cons. Round 5	1	D	3-1	Tarun	Harrington	Alta Loma	Justin	Tanaka	Rowland
+boys	138	670	Cons. Round 5	1	T	18-3	Elias	Delis	Paloma Valley	Tai	Pham	Citrus Valley
+boys	138	755	Cons. Round 6	1	D	8-2	Nathan	Le	Hillcrest	Edrick	Hinckley	Yucaipa
+boys	138	756	Cons. Round 6	1	F	6-0	Trajan	Cass	Paloma Valley	Kaysan	Wagner	Adelanto
+boys	138	757	Cons. Round 6	1	F	4-3	Joshua	Vidales	Adelanto	Tarun	Harrington	Alta Loma
+boys	138	758	Cons. Round 6	1	M	10-0	Finn	Janetzke	Mt Carmel	Elias	Delis	Paloma Valley
+boys	138	811	Semifinal	0	T	19-3	Mathius	Garza	Etiwanda	Alfonso	Hernandez	Cajon
+boys	138	812	Semifinal	0	D	4-1	Salvador	Bautista	Palm Desert	Mason	Wilson	John Wesley North
+boys	138	813	Cons. Round 7	1	D	9-8	Nathan	Le	Hillcrest	Trajan	Cass	Paloma Valley
+boys	138	814	Cons. Round 7	1	T	18-2	Finn	Janetzke	Mt Carmel	Joshua	Vidales	Adelanto
+boys	138	857	Cons. Semi	1	M	11-0	Alfonso	Hernandez	Cajon	Nathan	Le	Hillcrest
+boys	138	858	Cons. Semi	1	D	6-2	Mason	Wilson	John Wesley North	Finn	Janetzke	Mt Carmel
+boys	138	895	1st Place Match	1	T	18-3	Mathius	Garza	Etiwanda	Salvador	Bautista	Palm Desert
+boys	138	896	3rd Place Match	1	INJ	4-1	Alfonso	Hernandez	Cajon	Mason	Wilson	John Wesley North
+boys	138	897	5th Place Match	1	F	4-0	Finn	Janetzke	Mt Carmel	Nathan	Le	Hillcrest
+boys	138	898	7th Place Match	1	F	4-3	Joshua	Vidales	Adelanto	Trajan	Cass	Paloma Valley
+boys	144	12	Champ. Round 1	0	T	18-3	Marco	Costa	Redlands East Valley	Prince	Pate	Canyon Springs
+boys	144	13	Champ. Round 1	0	F	6-0	Elijah	Tippens	Citrus Valley	Ramses	Valenzuela	Patriot
+boys	144	14	Champ. Round 1	0	F	3-0	Josiah	Santana	Cajon	Sean	Hernandez	Palm Desert
+boys	144	15	Champ. Round 1	0	F	6-0	Josue	Mejia	Valley View	Gavin	Hernandez	Hillcrest
+boys	144	16	Champ. Round 1	0	F	9-2	Daniel	Guerra	Southwest	David	Henderson	John Wesley North
+boys	144	17	Champ. Round 1	0	D	10-3	Jackson	Carrington	Hillcrest	Nathan	Salmeron	Paloma Valley
+boys	144	18	Champ. Round 1	0	T	19-3	Brandon	Kito	Rowland	Oscar	Ortiz	Hemet
+boys	144	19	Champ. Round 1	0	M	15-6	Ryder	Hitt	Palm Desert	Jaycob	Medina	Corona Senior
+boys	144	132	Champ. Round 2	0	F	15-4	Marco	Costa	Redlands East Valley	Khale	Alston	Oak Hills
+boys	144	133	Champ. Round 2	0	F	7-0	Michael	Miranda	Eleanor Roosevelt	Giovany	Ramirez	San Gorgonio
+boys	144	134	Champ. Round 2	0	T	18-1	Elijah	Tippens	Citrus Valley	Christopher	Sevilla	Santiago  (Corona)
+boys	144	135	Champ. Round 2	0	T	19-3	Mickey	Holland	Alta Loma	Raul	Pasillas	Holtville
+boys	144	136	Champ. Round 2	0	F	11-0	Tyoh	Tran	Mt Carmel	Levi	Tasch	Notre Dame  (Riverside)
+boys	144	137	Champ. Round 2	0	F	16-10	Josiah	Santana	Cajon	Yusuf	Naqvi	Liberty (Winchester)
+boys	144	138	Champ. Round 2	0	D	5-3	Ryder	Stockbarger	San Jacinto	Andre	Vu	Etiwanda
+boys	144	139	Champ. Round 2	0	M	15-1	Josue	Mejia	Valley View	Xavian	San Nicolas	Paloma Valley
+boys	144	140	Champ. Round 2	0	F	14-5	Daniel	Guerra	Southwest	Jonathan	Cantoni	Santiago  (Corona)
+boys	144	141	Champ. Round 2	0	F	9-17	Noah	Riedell	Riverside Poly	Ryan	Hillquist	Adelanto
+boys	144	142	Champ. Round 2	0	F	3-0	Jackson	Carrington	Hillcrest	Kaidon	Brown	San Gorgonio
+boys	144	143	Champ. Round 2	0	T	15-0	Joshua	Kiriakos	Yucaipa	Adam	Stock	King, Martin Luther Jr
+boys	144	144	Champ. Round 2	0	F	3-0	Aidan	Ruelas	Canyon Springs	Jacob	Arteaga	Rancho Verde
+boys	144	145	Champ. Round 2	0	M	15-3	Brandon	Kito	Rowland	Kyle	Christopher	Heritage  (Romoland)
+boys	144	146	Champ. Round 2	0	F	3-0	Ryder	Hitt	Palm Desert	Isaiah	Nares	West Valley  (Hemet)
+boys	144	147	Champ. Round 2	0	F	3-0	Sebastian	Rodriguez	Palm Desert	Clyde	Streeter	Serrano
+boys	144	267	Cons. Round 2	1	D	11-9	Prince	Pate	Canyon Springs	Clyde	Streeter	Serrano
+boys	144	268	Cons. Round 2	1	M	10-1	Kyle	Christopher	Heritage  (Romoland)	Ramses	Valenzuela	Patriot
+boys	144	269	Cons. Round 2	1	F	5-0	Sean	Hernandez	Palm Desert	Kaidon	Brown	San Gorgonio
+boys	144	270	Cons. Round 2	1	M	13-1	Jonathan	Cantoni	Santiago  (Corona)	Gavin	Hernandez	Hillcrest
+boys	144	271	Cons. Round 2	1	F	6-4	Xavian	San Nicolas	Paloma Valley	David	Henderson	John Wesley North
+boys	144	272	Cons. Round 2	1	M	10-1	Nathan	Salmeron	Paloma Valley	Yusuf	Naqvi	Liberty (Winchester)
+boys	144	273	Cons. Round 2	1	M	19-5	Christopher	Sevilla	Santiago  (Corona)	Oscar	Ortiz	Hemet
+boys	144	274	Cons. Round 2	1	F	6-0	Jaycob	Medina	Corona Senior	Giovany	Ramirez	San Gorgonio
+boys	144	387	Champ. Round 3	0	T	17-2	Marco	Costa	Redlands East Valley	Michael	Miranda	Eleanor Roosevelt
+boys	144	388	Champ. Round 3	0	T	16-1	Mickey	Holland	Alta Loma	Elijah	Tippens	Citrus Valley
+boys	144	389	Champ. Round 3	0	T	17-0	Tyoh	Tran	Mt Carmel	Josiah	Santana	Cajon
+boys	144	390	Champ. Round 3	0	T	15-0	Josue	Mejia	Valley View	Ryder	Stockbarger	San Jacinto
+boys	144	391	Champ. Round 3	0	T	19-4	Daniel	Guerra	Southwest	Noah	Riedell	Riverside Poly
+boys	144	392	Champ. Round 3	0	D	10-7	Joshua	Kiriakos	Yucaipa	Jackson	Carrington	Hillcrest
+boys	144	393	Champ. Round 3	0	D	15-13	Aidan	Ruelas	Canyon Springs	Brandon	Kito	Rowland
+boys	144	394	Champ. Round 3	0	T	15-0	Sebastian	Rodriguez	Palm Desert	Ryder	Hitt	Palm Desert
+boys	144	395	Cons. Round 3	1	D	11-5	Prince	Pate	Canyon Springs	Isaiah	Nares	West Valley  (Hemet)
+boys	144	396	Cons. Round 3	1	F	3-3	Kyle	Christopher	Heritage  (Romoland)	Jacob	Arteaga	Rancho Verde
+boys	144	397	Cons. Round 3	1	M	12-1	Sean	Hernandez	Palm Desert	Adam	Stock	King, Martin Luther Jr
+boys	144	398	Cons. Round 3	1	D	9-6	Jonathan	Cantoni	Santiago  (Corona)	Ryan	Hillquist	Adelanto
+boys	144	399	Cons. Round 3	1	M	14-6	Andre	Vu	Etiwanda	Xavian	San Nicolas	Paloma Valley
+boys	144	400	Cons. Round 3	1	F	9-0	Nathan	Salmeron	Paloma Valley	Levi	Tasch	Notre Dame  (Riverside)
+boys	144	401	Cons. Round 3	1	F	13-1	Raul	Pasillas	Holtville	Christopher	Sevilla	Santiago  (Corona)
+boys	144	402	Cons. Round 3	1	MF	0-0	Jaycob	Medina	Corona Senior	Khale	Alston	Oak Hills
+boys	144	559	Cons. Round 4	1	F	8-0	Josiah	Santana	Cajon	Prince	Pate	Canyon Springs
+boys	144	560	Cons. Round 4	1	T	21-5	Ryder	Stockbarger	San Jacinto	Kyle	Christopher	Heritage  (Romoland)
+boys	144	561	Cons. Round 4	1	D	9-8	Sean	Hernandez	Palm Desert	Michael	Miranda	Eleanor Roosevelt
+boys	144	562	Cons. Round 4	1	F	9-0	Elijah	Tippens	Citrus Valley	Jonathan	Cantoni	Santiago  (Corona)
+boys	144	563	Cons. Round 4	1	F	3-3	Brandon	Kito	Rowland	Andre	Vu	Etiwanda
+boys	144	564	Cons. Round 4	1	M	11-1	Nathan	Salmeron	Paloma Valley	Ryder	Hitt	Palm Desert
+boys	144	565	Cons. Round 4	1	F	6-0	Noah	Riedell	Riverside Poly	Raul	Pasillas	Holtville
+boys	144	566	Cons. Round 4	1	M	10-1	Jackson	Carrington	Hillcrest	Jaycob	Medina	Corona Senior
+boys	144	671	Quarterfinal	0	T	19-2	Marco	Costa	Redlands East Valley	Mickey	Holland	Alta Loma
+boys	144	672	Quarterfinal	0	D	7-1	Tyoh	Tran	Mt Carmel	Josue	Mejia	Valley View
+boys	144	673	Quarterfinal	0	MF	0-0	Daniel	Guerra	Southwest	Joshua	Kiriakos	Yucaipa
+boys	144	674	Quarterfinal	0	F	3-0	Sebastian	Rodriguez	Palm Desert	Aidan	Ruelas	Canyon Springs
+boys	144	675	Cons. Round 5	1	F	12-4	Ryder	Stockbarger	San Jacinto	Josiah	Santana	Cajon
+boys	144	676	Cons. Round 5	1	F	3-0	Elijah	Tippens	Citrus Valley	Sean	Hernandez	Palm Desert
+boys	144	677	Cons. Round 5	1	D	8-5	Brandon	Kito	Rowland	Nathan	Salmeron	Paloma Valley
+boys	144	678	Cons. Round 5	1	M	15-3	Jackson	Carrington	Hillcrest	Noah	Riedell	Riverside Poly
+boys	144	759	Cons. Round 6	1	MF	0-0	Ryder	Stockbarger	San Jacinto	Joshua	Kiriakos	Yucaipa
+boys	144	760	Cons. Round 6	1	D	14-10	Aidan	Ruelas	Canyon Springs	Elijah	Tippens	Citrus Valley
+boys	144	761	Cons. Round 6	1	D	14-10	Mickey	Holland	Alta Loma	Brandon	Kito	Rowland
+boys	144	762	Cons. Round 6	1	F	11-1	Josue	Mejia	Valley View	Jackson	Carrington	Hillcrest
+boys	144	815	Semifinal	0	T	15-0	Marco	Costa	Redlands East Valley	Tyoh	Tran	Mt Carmel
+boys	144	816	Semifinal	0	F	10-1	Sebastian	Rodriguez	Palm Desert	Daniel	Guerra	Southwest
+boys	144	817	Cons. Round 7	1	M	16-5	Ryder	Stockbarger	San Jacinto	Aidan	Ruelas	Canyon Springs
+boys	144	818	Cons. Round 7	1	D	11-5	Mickey	Holland	Alta Loma	Josue	Mejia	Valley View
+boys	144	859	Cons. Semi	1	F	7-0	Tyoh	Tran	Mt Carmel	Ryder	Stockbarger	San Jacinto
+boys	144	860	Cons. Semi	1	D	7-6	Mickey	Holland	Alta Loma	Daniel	Guerra	Southwest
+boys	144	899	1st Place Match	1	D	13-8	Sebastian	Rodriguez	Palm Desert	Marco	Costa	Redlands East Valley
+boys	144	900	3rd Place Match	1	MF	0-0	Tyoh	Tran	Mt Carmel	Mickey	Holland	Alta Loma
+boys	144	901	5th Place Match	1	M	12-3	Daniel	Guerra	Southwest	Ryder	Stockbarger	San Jacinto
+boys	144	902	7th Place Match	1	D	9-6	Aidan	Ruelas	Canyon Springs	Josue	Mejia	Valley View
+boys	150	20	Champ. Round 1	0	F	4-0	Estaban	Oregel	Hillcrest	Christian	Rivera	Alta Loma
+boys	150	21	Champ. Round 1	0	T	16-1	Austin	Bemis	Yucaipa	William	Vanna	Eleanor Roosevelt
+boys	150	22	Champ. Round 1	0	F	3-0	David	Boswell	King, Martin Luther Jr	Benjamin	Hernandez	San Gorgonio
+boys	150	23	Champ. Round 1	0	T	19-4	Edward	Gutierrez	Heritage  (Romoland)	Parker	Johnson	Riverside Poly
+boys	150	24	Champ. Round 1	0	F	9-5	Mattias	Handley	Patriot	Rafael	Cruz	Indio
+boys	150	148	Champ. Round 2	0	F	10-1	Logan	Roedel	John Wesley North	Anthony	Aguilar	Redlands East Valley
+boys	150	149	Champ. Round 2	0	F	3-0	Leonardo	Lopez	Indian Spring	Daniel	Usenko	West Valley  (Hemet)
+boys	150	150	Champ. Round 2	0	INJ	0-0	Estaban	Oregel	Hillcrest	Adrian	Martinez	Oak Hills
+boys	150	151	Champ. Round 2	0	MF	0-0	Dylan	Gojich	Paloma Valley	Christopher	Jimenez	Arlington
+boys	150	152	Champ. Round 2	0	F	3-0	Corbin	Abrego	Citrus Valley	Daniel	Aguilera	San Gorgonio
+boys	150	153	Champ. Round 2	0	F	12-1	Kaine	Ingold	Redlands East Valley	Hunter	Hernandez	Beaumont
+boys	150	154	Champ. Round 2	0	M	14-6	Austin	Bemis	Yucaipa	Youssef	Efram	Ayala
+boys	150	155	Champ. Round 2	0	F	4-3	Dustin	Newman	Corona Senior	Jayden	Bastidas	Holtville
+boys	150	156	Champ. Round 2	0	F	3-0	Joseph	Guillen	Southwest	David	Boswell	King, Martin Luther Jr
+boys	150	157	Champ. Round 2	0	D	12-7	James	Ruelas	Valley View	Jesus	Vidales	Adelanto
+boys	150	158	Champ. Round 2	0	F	4-3	Gavin	Green	Yucaipa	Gabriel	Jatico	Paloma Valley
+boys	150	159	Champ. Round 2	0	T	19-3	Tommy	Hay	Mt Carmel	Tyler	Giordano	Redlands East Valley
+boys	150	160	Champ. Round 2	0	F	20-5	Edward	Gutierrez	Heritage  (Romoland)	Eli	Ledesma	Hillcrest
+boys	150	161	Champ. Round 2	0	F	11-2	Eddie	Diaz	Indio	Troy	Juszczak	Hemet
+boys	150	162	Champ. Round 2	0	D	5-0	Mattias	Handley	Patriot	Israel	Martinez	Redlands East Valley
+boys	150	163	Champ. Round 2	0	F	4-3	Cash	Andrade	Palm Desert	Daniel	Garcia	Cajon
+boys	150	275	Cons. Round 2	1	F	14-2	Christian	Rivera	Alta Loma	Troy	Juszczak	Hemet
+boys	150	276	Cons. Round 2	1	D	11-8	William	Vanna	Eleanor Roosevelt	Jesus	Vidales	Adelanto
+boys	150	277	Cons. Round 2	1	F	16-3	Jayden	Bastidas	Holtville	Benjamin	Hernandez	San Gorgonio
+boys	150	278	Cons. Round 2	1	MF	0-0	Parker	Johnson	Riverside Poly	Christopher	Jimenez	Arlington
+boys	150	279	Cons. Round 2	1	F	6-3	Rafael	Cruz	Indio	Daniel	Usenko	West Valley  (Hemet)
+boys	150	403	Champ. Round 3	0	T	15-0	Logan	Roedel	John Wesley North	Leonardo	Lopez	Indian Spring
+boys	150	404	Champ. Round 3	0	D	9-3	Dylan	Gojich	Paloma Valley	Estaban	Oregel	Hillcrest
+boys	150	405	Champ. Round 3	0	F	8-9	Corbin	Abrego	Citrus Valley	Kaine	Ingold	Redlands East Valley
+boys	150	406	Champ. Round 3	0	D	7-6	Dustin	Newman	Corona Senior	Austin	Bemis	Yucaipa
+boys	150	407	Champ. Round 3	0	F	3-0	Joseph	Guillen	Southwest	James	Ruelas	Valley View
+boys	150	408	Champ. Round 3	0	T	16-0	Tommy	Hay	Mt Carmel	Gavin	Green	Yucaipa
+boys	150	409	Champ. Round 3	0	F	15-3	Edward	Gutierrez	Heritage  (Romoland)	Eddie	Diaz	Indio
+boys	150	410	Champ. Round 3	0	F	7-0	Cash	Andrade	Palm Desert	Mattias	Handley	Patriot
+boys	150	411	Cons. Round 3	1	F	18-7	Daniel	Garcia	Cajon	Israel	Martinez	Redlands East Valley
+boys	150	412	Cons. Round 3	1	F	8-4	Eli	Ledesma	Hillcrest	Christian	Rivera	Alta Loma
+boys	150	413	Cons. Round 3	1	D	6-4	Gabriel	Jatico	Paloma Valley	Tyler	Giordano	Redlands East Valley
+boys	150	414	Cons. Round 3	1	F	3-1	William	Vanna	Eleanor Roosevelt	David	Boswell	King, Martin Luther Jr
+boys	150	415	Cons. Round 3	1	M	14-1	Youssef	Efram	Ayala	Jayden	Bastidas	Holtville
+boys	150	416	Cons. Round 3	1	F	3-0	Hunter	Hernandez	Beaumont	Daniel	Aguilera	San Gorgonio
+boys	150	417	Cons. Round 3	1	MF	0-0	Parker	Johnson	Riverside Poly	Adrian	Martinez	Oak Hills
+boys	150	418	Cons. Round 3	1	F	12-1	Anthony	Aguilar	Redlands East Valley	Rafael	Cruz	Indio
+boys	150	567	Cons. Round 4	1	FF	0-0	Kaine	Ingold	Redlands East Valley	Daniel	Garcia	Cajon
+boys	150	568	Cons. Round 4	1	F	7-3	Eli	Ledesma	Hillcrest	Austin	Bemis	Yucaipa
+boys	150	569	Cons. Round 4	1	D	7-1	Leonardo	Lopez	Indian Spring	Gabriel	Jatico	Paloma Valley
+boys	150	570	Cons. Round 4	1	T	19-3	Estaban	Oregel	Hillcrest	William	Vanna	Eleanor Roosevelt
+boys	150	571	Cons. Round 4	1	F	3-0	Youssef	Efram	Ayala	Eddie	Diaz	Indio
+boys	150	572	Cons. Round 4	1	F	3-0	Hunter	Hernandez	Beaumont	Mattias	Handley	Patriot
+boys	150	573	Cons. Round 4	1	F	9-1	James	Ruelas	Valley View	Parker	Johnson	Riverside Poly
+boys	150	574	Cons. Round 4	1	M	11-3	Gavin	Green	Yucaipa	Anthony	Aguilar	Redlands East Valley
+boys	150	679	Quarterfinal	0	F	8-0	Logan	Roedel	John Wesley North	Dylan	Gojich	Paloma Valley
+boys	150	680	Quarterfinal	0	D	14-10	Corbin	Abrego	Citrus Valley	Dustin	Newman	Corona Senior
+boys	150	681	Quarterfinal	0	MF	0-0	Tommy	Hay	Mt Carmel	Joseph	Guillen	Southwest
+boys	150	682	Quarterfinal	0	M	12-3	Cash	Andrade	Palm Desert	Edward	Gutierrez	Heritage  (Romoland)
+boys	150	683	Cons. Round 5	1	M	19-11	Kaine	Ingold	Redlands East Valley	Eli	Ledesma	Hillcrest
+boys	150	684	Cons. Round 5	1	D	6-3	Estaban	Oregel	Hillcrest	Leonardo	Lopez	Indian Spring
+boys	150	685	Cons. Round 5	1	F	6-12	Hunter	Hernandez	Beaumont	Youssef	Efram	Ayala
+boys	150	686	Cons. Round 5	1	D	7-6	James	Ruelas	Valley View	Gavin	Green	Yucaipa
+boys	150	763	Cons. Round 6	1	MF	0-0	Kaine	Ingold	Redlands East Valley	Joseph	Guillen	Southwest
+boys	150	764	Cons. Round 6	1	F	3-0	Edward	Gutierrez	Heritage  (Romoland)	Estaban	Oregel	Hillcrest
+boys	150	765	Cons. Round 6	1	F	0-3	Hunter	Hernandez	Beaumont	Dylan	Gojich	Paloma Valley
+boys	150	766	Cons. Round 6	1	FF	0-0	Dustin	Newman	Corona Senior	James	Ruelas	Valley View
+boys	150	819	Semifinal	0	F	2-3	Corbin	Abrego	Citrus Valley	Logan	Roedel	John Wesley North
+boys	150	820	Semifinal	0	M	14-6	Cash	Andrade	Palm Desert	Tommy	Hay	Mt Carmel
+boys	150	821	Cons. Round 7	1	D	7-1	Kaine	Ingold	Redlands East Valley	Edward	Gutierrez	Heritage  (Romoland)
+boys	150	822	Cons. Round 7	1	M	15-1	Dustin	Newman	Corona Senior	Hunter	Hernandez	Beaumont
+boys	150	861	Cons. Semi	1	F	7-0	Logan	Roedel	John Wesley North	Kaine	Ingold	Redlands East Valley
+boys	150	862	Cons. Semi	1	T	18-3	Tommy	Hay	Mt Carmel	Dustin	Newman	Corona Senior
+boys	150	903	1st Place Match	1	T	17-0	Cash	Andrade	Palm Desert	Corbin	Abrego	Citrus Valley
+boys	150	904	3rd Place Match	1	D	5-4	Tommy	Hay	Mt Carmel	Logan	Roedel	John Wesley North
+boys	150	905	5th Place Match	1	F	9-6	Dustin	Newman	Corona Senior	Kaine	Ingold	Redlands East Valley
+boys	150	906	7th Place Match	1	M	13-2	Edward	Gutierrez	Heritage  (Romoland)	Hunter	Hernandez	Beaumont
+boys	157	25	Champ. Round 1	0	F	13-1	Jonathan	Morales	King, Martin Luther Jr	Julian	Flores	Rowland
+boys	157	26	Champ. Round 1	0	D	15-10	Angel	Blanco	West Valley  (Hemet)	Noah	Millan	San Jacinto
+boys	157	27	Champ. Round 1	0	F	6-1	Felix	Gutierrez	Heritage  (Romoland)	Karlton	Bridgewaters	Paloma Valley
+boys	157	28	Champ. Round 1	0	F	3-0	Drew	Kellum	Holtville	Moises	Echeverria	Moreno Valley
+boys	157	164	Champ. Round 2	0	F	8-1	Travis	Ledesma	Paloma Valley	Devin	Ramirez	Liberty (Winchester)
+boys	157	165	Champ. Round 2	0	D	12-7	Logan	Byrne	Santiago  (Corona)	Nicholas	Linton	Oak Hills
+boys	157	166	Champ. Round 2	0	F	6-3	Logan	Law	Redlands East Valley	Alex	Gaytan	Hillcrest
+boys	157	167	Champ. Round 2	0	F	3-0	Nathaniel	Vera	Citrus Valley	Gregory	Hill	San Gorgonio
+boys	157	168	Champ. Round 2	0	F	6-0	Jonah	Pham	Mt Carmel	Jonathan	Morales	King, Martin Luther Jr
+boys	157	169	Champ. Round 2	0	F	3-0	Alek	Colon	Valley View	Adrian	Cardenas	Riverside Poly
+boys	157	170	Champ. Round 2	0	F	6-1	Kasimea	Lolohea	Corona Senior	Owen	Usher	Eleanor Roosevelt
+boys	157	171	Champ. Round 2	0	F	3-0	Elijah	Brown	Patriot	Tayr	White	Hemet
+boys	157	172	Champ. Round 2	0	M	20-12	Bryce	Williams	Palm Desert	Nate	Rebolloso	Etiwanda
+boys	157	173	Champ. Round 2	0	MF	0-0	Sam	Coxe	Hillcrest	Angel	Blanco	West Valley  (Hemet)
+boys	157	174	Champ. Round 2	0	F	13-2	Gavin	Helm	Arlington	Naivan	Jackson	San Gorgonio
+boys	157	175	Champ. Round 2	0	M	8-0	Jacob	Vizcarra-Cruz	John Wesley North	Logan	Laing	Santiago  (Corona)
+boys	157	176	Champ. Round 2	0	D	8-1	Jarrett	Bradford	Yucaipa	Raymond	Lizama	Alta Loma
+boys	157	177	Champ. Round 2	0	T	30-15	Felix	Gutierrez	Heritage  (Romoland)	Jeriah	Payne	Canyon Springs
+boys	157	178	Champ. Round 2	0	T	19-2	Gonzalo	Gonzales Jedrsek	Redlands East Valley	Kaden	Banner	Rancho Verde
+boys	157	179	Champ. Round 2	0	F	3-0	Drew	Kellum	Holtville	Jasiah	Graham	Adelanto
+boys	157	280	Cons. Round 2	1	D	5-3	Logan	Laing	Santiago  (Corona)	Julian	Flores	Rowland
+boys	157	281	Cons. Round 2	1	F	11-0	Owen	Usher	Eleanor Roosevelt	Noah	Millan	San Jacinto
+boys	157	282	Cons. Round 2	1	F	6-4	Alex	Gaytan	Hillcrest	Karlton	Bridgewaters	Paloma Valley
+boys	157	283	Cons. Round 2	1	F	3-0	Devin	Ramirez	Liberty (Winchester)	Moises	Echeverria	Moreno Valley
+boys	157	419	Champ. Round 3	0	T	15-0	Travis	Ledesma	Paloma Valley	Logan	Byrne	Santiago  (Corona)
+boys	157	420	Champ. Round 3	0	D	12-9	Nathaniel	Vera	Citrus Valley	Logan	Law	Redlands East Valley
+boys	157	421	Champ. Round 3	0	D	7-6	Jonah	Pham	Mt Carmel	Alek	Colon	Valley View
+boys	157	422	Champ. Round 3	0	F	2-0	Kasimea	Lolohea	Corona Senior	Elijah	Brown	Patriot
+boys	157	423	Champ. Round 3	0	D	9-2	Bryce	Williams	Palm Desert	Sam	Coxe	Hillcrest
+boys	157	424	Champ. Round 3	0	F	7-1	Gavin	Helm	Arlington	Jacob	Vizcarra-Cruz	John Wesley North
+boys	157	425	Champ. Round 3	0	F	5-2	Felix	Gutierrez	Heritage  (Romoland)	Jarrett	Bradford	Yucaipa
+boys	157	426	Champ. Round 3	0	F	6-3	Drew	Kellum	Holtville	Gonzalo	Gonzales Jedrsek	Redlands East Valley
+boys	157	427	Cons. Round 3	1	F	9-3	Jasiah	Graham	Adelanto	Kaden	Banner	Rancho Verde
+boys	157	428	Cons. Round 3	1	F	8-4	Raymond	Lizama	Alta Loma	Jeriah	Payne	Canyon Springs
+boys	157	429	Cons. Round 3	1	F	12-2	Logan	Laing	Santiago  (Corona)	Naivan	Jackson	San Gorgonio
+boys	157	430	Cons. Round 3	1	FF	0-0	Nate	Rebolloso	Etiwanda	Angel	Blanco	West Valley  (Hemet)
+boys	157	431	Cons. Round 3	1	F	3-0	Owen	Usher	Eleanor Roosevelt	Tayr	White	Hemet
+boys	157	432	Cons. Round 3	1	F	3-0	Jonathan	Morales	King, Martin Luther Jr	Adrian	Cardenas	Riverside Poly
+boys	157	433	Cons. Round 3	1	F	3-0	Alex	Gaytan	Hillcrest	Gregory	Hill	San Gorgonio
+boys	157	434	Cons. Round 3	1	D	7-0	Nicholas	Linton	Oak Hills	Devin	Ramirez	Liberty (Winchester)
+boys	157	575	Cons. Round 4	1	F	7-4	Alek	Colon	Valley View	Jasiah	Graham	Adelanto
+boys	157	576	Cons. Round 4	1	F	4-9	Elijah	Brown	Patriot	Raymond	Lizama	Alta Loma
+boys	157	577	Cons. Round 4	1	D	1-0	Logan	Byrne	Santiago  (Corona)	Logan	Laing	Santiago  (Corona)
+boys	157	578	Cons. Round 4	1	T	21-3	Nate	Rebolloso	Etiwanda	Logan	Law	Redlands East Valley
+boys	157	579	Cons. Round 4	1	F	11-0	Jarrett	Bradford	Yucaipa	Owen	Usher	Eleanor Roosevelt
+boys	157	580	Cons. Round 4	1	D	9-4	Gonzalo	Gonzales Jedrsek	Redlands East Valley	Jonathan	Morales	King, Martin Luther Jr
+boys	157	581	Cons. Round 4	1	F	0-4	Sam	Coxe	Hillcrest	Alex	Gaytan	Hillcrest
+boys	157	582	Cons. Round 4	1	D	8-6	Nicholas	Linton	Oak Hills	Jacob	Vizcarra-Cruz	John Wesley North
+boys	157	687	Quarterfinal	0	T	15-0	Travis	Ledesma	Paloma Valley	Nathaniel	Vera	Citrus Valley
+boys	157	688	Quarterfinal	0	D	4-1	Kasimea	Lolohea	Corona Senior	Jonah	Pham	Mt Carmel
+boys	157	689	Quarterfinal	0	F	6-12	Gavin	Helm	Arlington	Bryce	Williams	Palm Desert
+boys	157	690	Quarterfinal	0	MF	3-0	Felix	Gutierrez	Heritage  (Romoland)	Drew	Kellum	Holtville
+boys	157	691	Cons. Round 5	1	D	9-8	Alek	Colon	Valley View	Elijah	Brown	Patriot
+boys	157	692	Cons. Round 5	1	D	4-3	Nate	Rebolloso	Etiwanda	Logan	Byrne	Santiago  (Corona)
+boys	157	693	Cons. Round 5	1	T	17-0	Jarrett	Bradford	Yucaipa	Gonzalo	Gonzales Jedrsek	Redlands East Valley
+boys	157	694	Cons. Round 5	1	D	7-5	Nicholas	Linton	Oak Hills	Sam	Coxe	Hillcrest
+boys	157	767	Cons. Round 6	1	D	9-6	Bryce	Williams	Palm Desert	Alek	Colon	Valley View
+boys	157	768	Cons. Round 6	1	FF	0-0	Nate	Rebolloso	Etiwanda	Drew	Kellum	Holtville
+boys	157	769	Cons. Round 6	1	MF	0-0	Jarrett	Bradford	Yucaipa	Nathaniel	Vera	Citrus Valley
+boys	157	770	Cons. Round 6	1	FF	0-0	Nicholas	Linton	Oak Hills	Jonah	Pham	Mt Carmel
+boys	157	823	Semifinal	0	FF	0-0	Travis	Ledesma	Paloma Valley	Kasimea	Lolohea	Corona Senior
+boys	157	824	Semifinal	0	D	13-9	Gavin	Helm	Arlington	Felix	Gutierrez	Heritage  (Romoland)
+boys	157	825	Cons. Round 7	1	D	8-4	Bryce	Williams	Palm Desert	Nate	Rebolloso	Etiwanda
+boys	157	826	Cons. Round 7	1	F	12-2	Jarrett	Bradford	Yucaipa	Nicholas	Linton	Oak Hills
+boys	157	863	Cons. Semi	1	FF	0-0	Bryce	Williams	Palm Desert	Kasimea	Lolohea	Corona Senior
+boys	157	864	Cons. Semi	1	D	7-2	Jarrett	Bradford	Yucaipa	Felix	Gutierrez	Heritage  (Romoland)
+boys	157	907	1st Place Match	1	F	11-0	Travis	Ledesma	Paloma Valley	Gavin	Helm	Arlington
+boys	157	908	3rd Place Match	1	F	3-1	Bryce	Williams	Palm Desert	Jarrett	Bradford	Yucaipa
+boys	157	909	5th Place Match	1	FF	0-0	Felix	Gutierrez	Heritage  (Romoland)	Kasimea	Lolohea	Corona Senior
+boys	157	910	7th Place Match	1	T	19-4	Nate	Rebolloso	Etiwanda	Nicholas	Linton	Oak Hills
+boys	165	29	Champ. Round 1	0	F	3-0	Christopher	Garcia	Cajon	Zadkiel	Ortega	San Gorgonio
+boys	165	30	Champ. Round 1	0	D	9-4	Johnathan	Rodriguez	Beaumont	Andrew	Quesada	Rancho Verde
+boys	165	31	Champ. Round 1	0	T	15-0	Gavin	Medina	Alta Loma	Adam	Kueneman	Xavier College Preparatory
+boys	165	32	Champ. Round 1	0	T	16-1	Jaxson	Arellano	Eleanor Roosevelt	Kaden	Mariona	Yucaipa
+boys	165	180	Champ. Round 2	0	F	3-0	Adrian	Barbosa	Palm Desert	Isaac	Martinez	Oak Hills
+boys	165	181	Champ. Round 2	0	F	7-3	Davian	Pena	Hillcrest	Joshua	Ruiz	King, Martin Luther Jr
+boys	165	182	Champ. Round 2	0	F	9-0	Syris	Arellano	John Wesley North	Kevin	Amador	Rowland
+boys	165	183	Champ. Round 2	0	F	3-1	Oscar	Barrios	Arlington	Christopher	Garcia	Cajon
+boys	165	184	Champ. Round 2	0	M	10-1	Angel	Lopez	Hilltop	Bryan	Vargas	Moreno Valley
+boys	165	185	Champ. Round 2	0	F	5-7	Johnathan	Rodriguez	Beaumont	Noel	Sierra	Adelanto
+boys	165	186	Champ. Round 2	0	F	2-3	Isaac	Benavidez	Paloma Valley	Keegan	Rasberry	Hemet
+boys	165	187	Champ. Round 2	0	F	2-0	Joshua	Wong	Mt Carmel	Isaiah	Alarcon	Citrus Valley
+boys	165	188	Champ. Round 2	0	M	16-7	Johnny	Rangel	Adelanto	Centnasa	Hove	Hillcrest
+boys	165	189	Champ. Round 2	0	F	10-1	Daniel	O`Donnell	Serrano	Caleb	Obordo	Ayala
+boys	165	190	Champ. Round 2	0	F	5-0	Moises	Chavez	Heritage  (Romoland)	Michael	Gutierrez	Valley View
+boys	165	191	Champ. Round 2	0	F	3-1	Alfonso	Hernandez	Redlands East Valley	Gavin	Medina	Alta Loma
+boys	165	192	Champ. Round 2	0	F	5-0	Dominic	Hidalgo	Etiwanda	Joel	Ortiz	Santiago  (Corona)
+boys	165	193	Champ. Round 2	0	M	19-9	Brandon	Vargas	Patriot	Jaxson	Arellano	Eleanor Roosevelt
+boys	165	194	Champ. Round 2	0	M	14-0	Jahel	Santiago	Cajon	Simon	Velazco	San Gorgonio
+boys	165	195	Champ. Round 2	0	F	6-1	Ali	Ibrahim	Canyon Springs	Andrew	Dalida	Rowland
+boys	165	284	Cons. Round 2	1	F	9-0	Joel	Ortiz	Santiago  (Corona)	Zadkiel	Ortega	San Gorgonio
+boys	165	285	Cons. Round 2	1	M	9-1	Andrew	Quesada	Rancho Verde	Michael	Gutierrez	Valley View
+boys	165	286	Cons. Round 2	1	D	8-5	Adam	Kueneman	Xavier College Preparatory	Bryan	Vargas	Moreno Valley
+boys	165	287	Cons. Round 2	1	F	3-0	Kaden	Mariona	Yucaipa	Kevin	Amador	Rowland
+boys	165	435	Champ. Round 3	0	F	3-0	Adrian	Barbosa	Palm Desert	Davian	Pena	Hillcrest
+boys	165	436	Champ. Round 3	0	D	7-4	Syris	Arellano	John Wesley North	Oscar	Barrios	Arlington
+boys	165	437	Champ. Round 3	0	F	6-0	Angel	Lopez	Hilltop	Johnathan	Rodriguez	Beaumont
+boys	165	438	Champ. Round 3	0	F	9-0	Isaac	Benavidez	Paloma Valley	Joshua	Wong	Mt Carmel
+boys	165	439	Champ. Round 3	0	M	13-5	Johnny	Rangel	Adelanto	Daniel	O`Donnell	Serrano
+boys	165	440	Champ. Round 3	0	T	21-3	Alfonso	Hernandez	Redlands East Valley	Moises	Chavez	Heritage  (Romoland)
+boys	165	441	Champ. Round 3	0	F	10-0	Dominic	Hidalgo	Etiwanda	Brandon	Vargas	Patriot
+boys	165	442	Champ. Round 3	0	T	17-1	Ali	Ibrahim	Canyon Springs	Jahel	Santiago	Cajon
+boys	165	443	Cons. Round 3	1	F	3-0	Andrew	Dalida	Rowland	Simon	Velazco	San Gorgonio
+boys	165	444	Cons. Round 3	1	F	3-0	Jaxson	Arellano	Eleanor Roosevelt	Joel	Ortiz	Santiago  (Corona)
+boys	165	445	Cons. Round 3	1	D	6-0	Gavin	Medina	Alta Loma	Andrew	Quesada	Rancho Verde
+boys	165	446	Cons. Round 3	1	F	6-0	Centnasa	Hove	Hillcrest	Caleb	Obordo	Ayala
+boys	165	447	Cons. Round 3	1	F	6-13	Isaiah	Alarcon	Citrus Valley	Keegan	Rasberry	Hemet
+boys	165	448	Cons. Round 3	1	D	6-3	Noel	Sierra	Adelanto	Adam	Kueneman	Xavier College Preparatory
+boys	165	449	Cons. Round 3	1	M	10-0	Christopher	Garcia	Cajon	Kaden	Mariona	Yucaipa
+boys	165	450	Cons. Round 3	1	F	6-1	Isaac	Martinez	Oak Hills	Joshua	Ruiz	King, Martin Luther Jr
+boys	165	583	Cons. Round 4	1	F	6-1	Andrew	Dalida	Rowland	Johnathan	Rodriguez	Beaumont
+boys	165	584	Cons. Round 4	1	F	10-0	Joshua	Wong	Mt Carmel	Jaxson	Arellano	Eleanor Roosevelt
+boys	165	585	Cons. Round 4	1	F	0-5	Gavin	Medina	Alta Loma	Davian	Pena	Hillcrest
+boys	165	586	Cons. Round 4	1	F	4-0	Oscar	Barrios	Arlington	Centnasa	Hove	Hillcrest
+boys	165	587	Cons. Round 4	1	D	4-2	Brandon	Vargas	Patriot	Isaiah	Alarcon	Citrus Valley
+boys	165	588	Cons. Round 4	1	D	3-1	Jahel	Santiago	Cajon	Noel	Sierra	Adelanto
+boys	165	589	Cons. Round 4	1	F	3-0	Daniel	O`Donnell	Serrano	Christopher	Garcia	Cajon
+boys	165	590	Cons. Round 4	1	F	2-3	Moises	Chavez	Heritage  (Romoland)	Isaac	Martinez	Oak Hills
+boys	165	695	Quarterfinal	0	F	6-1	Adrian	Barbosa	Palm Desert	Syris	Arellano	John Wesley North
+boys	165	696	Quarterfinal	0	F	2-12	Angel	Lopez	Hilltop	Isaac	Benavidez	Paloma Valley
+boys	165	697	Quarterfinal	0	F	5-6	Johnny	Rangel	Adelanto	Alfonso	Hernandez	Redlands East Valley
+boys	165	698	Quarterfinal	0	F	6-0	Ali	Ibrahim	Canyon Springs	Dominic	Hidalgo	Etiwanda
+boys	165	699	Cons. Round 5	1	F	0-0	Joshua	Wong	Mt Carmel	Andrew	Dalida	Rowland
+boys	165	700	Cons. Round 5	1	T	19-4	Oscar	Barrios	Arlington	Gavin	Medina	Alta Loma
+boys	165	701	Cons. Round 5	1	M	11-3	Brandon	Vargas	Patriot	Jahel	Santiago	Cajon
+boys	165	702	Cons. Round 5	1	F	3-10	Moises	Chavez	Heritage  (Romoland)	Daniel	O`Donnell	Serrano
+boys	165	771	Cons. Round 6	1	M	12-4	Alfonso	Hernandez	Redlands East Valley	Joshua	Wong	Mt Carmel
+boys	165	772	Cons. Round 6	1	T	20-5	Dominic	Hidalgo	Etiwanda	Oscar	Barrios	Arlington
+boys	165	773	Cons. Round 6	1	M	12-2	Syris	Arellano	John Wesley North	Brandon	Vargas	Patriot
+boys	165	774	Cons. Round 6	1	F	3-0	Isaac	Benavidez	Paloma Valley	Moises	Chavez	Heritage  (Romoland)
+boys	165	827	Semifinal	0	T	19-3	Adrian	Barbosa	Palm Desert	Angel	Lopez	Hilltop
+boys	165	828	Semifinal	0	F	3-0	Ali	Ibrahim	Canyon Springs	Johnny	Rangel	Adelanto
+boys	165	829	Cons. Round 7	1	MF	0-0	Alfonso	Hernandez	Redlands East Valley	Dominic	Hidalgo	Etiwanda
+boys	165	830	Cons. Round 7	1	F	0-0	Isaac	Benavidez	Paloma Valley	Syris	Arellano	John Wesley North
+boys	165	865	Cons. Semi	1	D	9-4	Alfonso	Hernandez	Redlands East Valley	Angel	Lopez	Hilltop
+boys	165	866	Cons. Semi	1	F	9-0	Isaac	Benavidez	Paloma Valley	Johnny	Rangel	Adelanto
+boys	165	911	1st Place Match	1	T	19-4	Adrian	Barbosa	Palm Desert	Ali	Ibrahim	Canyon Springs
+boys	165	912	3rd Place Match	1	F	4-3	Isaac	Benavidez	Paloma Valley	Alfonso	Hernandez	Redlands East Valley
+boys	165	913	5th Place Match	1	F	6-1	Johnny	Rangel	Adelanto	Angel	Lopez	Hilltop
+boys	165	914	7th Place Match	1	MF	0-0	Syris	Arellano	John Wesley North	Dominic	Hidalgo	Etiwanda
+boys	175	196	Champ. Round 1	0	F	6-0	Peter	Brown	Canyon Springs	Manuel	Carrillo	Moreno Valley
+boys	175	197	Champ. Round 1	0	F	2-3	Wyatt	Wood	Santiago  (Corona)	Wade	Russo	Oak Hills
+boys	175	198	Champ. Round 1	0	F	6-1	John	Xia	Rowland	Jacob	Gallegos	Redlands East Valley
+boys	175	199	Champ. Round 1	0	F	2-3	Albert	Esparza	Cajon	David	Robledo	Hillcrest
+boys	175	200	Champ. Round 1	0	F	3-0	Sebastian	Jensen	Mt Carmel	Aiden	Kennedy	Eleanor Roosevelt
+boys	175	201	Champ. Round 1	0	F	3-0	Kodie	Gray	Alta Loma	Ayden	Rodriguez	Heritage  (Romoland)
+boys	175	202	Champ. Round 1	0	F	13-3	Alexander	Moreno	Indio	Ruebon	Hawley	Indian Spring
+boys	175	203	Champ. Round 1	0	MF	3-0	Isaac	Granillo	Palm Desert	Lennon	Tinahui	Paloma Valley
+boys	175	204	Champ. Round 1	0	F	0-3	Noah	Alonso	Palm Desert	Geovani	Robles	Savanna
+boys	175	205	Champ. Round 1	0	F	3-0	Cesar	Hernandez	Hillcrest	Fabian	Sevilla	San Gorgonio
+boys	175	206	Champ. Round 1	0	F	10-8	Issac	Romero	Riverside Poly	Robert	Gomez	Corona Senior
+boys	175	207	Champ. Round 1	0	F	3-0	Seth	Reppond	Hemet	Joshua	Quiroz	Valley View
+boys	175	208	Champ. Round 1	0	F	4-3	Jackson	Currier	Santiago  (Corona)	Tom	Simmons	John Wesley North
+boys	175	209	Champ. Round 1	0	D	13-10	Vincent	Flores	Adelanto	Mario	Hartford	Serrano
+boys	175	210	Champ. Round 1	0	F	3-0	Ezra	Chaidez	Beaumont	Brice	Byington	Paloma Valley
+boys	175	451	Champ. Round 2	0	F	3-0	Peter	Brown	Canyon Springs	Wyatt	Wood	Santiago  (Corona)
+boys	175	452	Champ. Round 2	0	D	8-7	John	Xia	Rowland	Albert	Esparza	Cajon
+boys	175	453	Champ. Round 2	0	F	7-0	Sebastian	Jensen	Mt Carmel	Kodie	Gray	Alta Loma
+boys	175	454	Champ. Round 2	0	T	16-1	Isaac	Granillo	Palm Desert	Alexander	Moreno	Indio
+boys	175	455	Champ. Round 2	0	F	10-2	Noah	Alonso	Palm Desert	Cesar	Hernandez	Hillcrest
+boys	175	456	Champ. Round 2	0	F	12-3	Seth	Reppond	Hemet	Issac	Romero	Riverside Poly
+boys	175	457	Champ. Round 2	0	F	9-10	Jackson	Currier	Santiago  (Corona)	Vincent	Flores	Adelanto
+boys	175	458	Champ. Round 2	0	F	3-0	Gavin	Vargas	Canyon Springs	Ezra	Chaidez	Beaumont
+boys	175	459	Cons. Round 1	1	F	3-0	Wade	Russo	Oak Hills	Manuel	Carrillo	Moreno Valley
+boys	175	460	Cons. Round 1	1	D	16-13	Jacob	Gallegos	Redlands East Valley	David	Robledo	Hillcrest
+boys	175	461	Cons. Round 1	1	MF	0-0	Aiden	Kennedy	Eleanor Roosevelt	Ayden	Rodriguez	Heritage  (Romoland)
+boys	175	462	Cons. Round 1	1	FF	0-0	Ruebon	Hawley	Indian Spring	Lennon	Tinahui	Paloma Valley
+boys	175	463	Cons. Round 1	1	F	6-0	Geovani	Robles	Savanna	Fabian	Sevilla	San Gorgonio
+boys	175	464	Cons. Round 1	1	F	3-0	Joshua	Quiroz	Valley View	Robert	Gomez	Corona Senior
+boys	175	465	Cons. Round 1	1	F	3-0	Tom	Simmons	John Wesley North	Mario	Hartford	Serrano
+boys	175	591	Cons. Round 2	1	F	2-7	Ezra	Chaidez	Beaumont	Wade	Russo	Oak Hills
+boys	175	592	Cons. Round 2	1	F	6-0	Jacob	Gallegos	Redlands East Valley	Vincent	Flores	Adelanto
+boys	175	593	Cons. Round 2	1	F	5-10	Issac	Romero	Riverside Poly	Aiden	Kennedy	Eleanor Roosevelt
+boys	175	594	Cons. Round 2	1	F	3-0	Cesar	Hernandez	Hillcrest	Ruebon	Hawley	Indian Spring
+boys	175	595	Cons. Round 2	1	F	4-8	Alexander	Moreno	Indio	Geovani	Robles	Savanna
+boys	175	596	Cons. Round 2	1	F	3-7	Kodie	Gray	Alta Loma	Joshua	Quiroz	Valley View
+boys	175	597	Cons. Round 2	1	F	9-0	Albert	Esparza	Cajon	Tom	Simmons	John Wesley North
+boys	175	598	Cons. Round 2	1	F	3-0	Wyatt	Wood	Santiago  (Corona)	Brice	Byington	Paloma Valley
+boys	175	703	Quarterfinal	0	T	19-3	Peter	Brown	Canyon Springs	John	Xia	Rowland
+boys	175	704	Quarterfinal	0	D	11-8	Isaac	Granillo	Palm Desert	Sebastian	Jensen	Mt Carmel
+boys	175	705	Quarterfinal	0	D	5-3	Noah	Alonso	Palm Desert	Seth	Reppond	Hemet
+boys	175	706	Quarterfinal	0	F	7-0	Gavin	Vargas	Canyon Springs	Jackson	Currier	Santiago  (Corona)
+boys	175	707	Cons. Round 3	1	D	6-3	Ezra	Chaidez	Beaumont	Jacob	Gallegos	Redlands East Valley
+boys	175	708	Cons. Round 3	1	F	7-17	Cesar	Hernandez	Hillcrest	Issac	Romero	Riverside Poly
+boys	175	709	Cons. Round 3	1	D	10-7	Kodie	Gray	Alta Loma	Alexander	Moreno	Indio
+boys	175	710	Cons. Round 3	1	F	8-0	Albert	Esparza	Cajon	Wyatt	Wood	Santiago  (Corona)
+boys	175	775	Cons. Round 4	1	F	0-3	Ezra	Chaidez	Beaumont	Sebastian	Jensen	Mt Carmel
+boys	175	776	Cons. Round 4	1	FF	0-0	John	Xia	Rowland	Cesar	Hernandez	Hillcrest
+boys	175	777	Cons. Round 4	1	F	15-4	Jackson	Currier	Santiago  (Corona)	Kodie	Gray	Alta Loma
+boys	175	778	Cons. Round 4	1	T	19-1	Seth	Reppond	Hemet	Albert	Esparza	Cajon
+boys	175	831	Semifinal	0	T	19-3	Peter	Brown	Canyon Springs	Isaac	Granillo	Palm Desert
+boys	175	832	Semifinal	0	F	4-6	Noah	Alonso	Palm Desert	Gavin	Vargas	Canyon Springs
+boys	175	833	Cons. Round 5	1	F	8-0	John	Xia	Rowland	Ezra	Chaidez	Beaumont
+boys	175	834	Cons. Round 5	1	F	3-0	Seth	Reppond	Hemet	Jackson	Currier	Santiago  (Corona)
+boys	175	867	Cons. Semi	1	M	10-0	Gavin	Vargas	Canyon Springs	John	Xia	Rowland
+boys	175	868	Cons. Semi	1	F	13-3	Seth	Reppond	Hemet	Isaac	Granillo	Palm Desert
+boys	175	915	1st Place Match	1	F	3-0	Peter	Brown	Canyon Springs	Noah	Alonso	Palm Desert
+boys	175	916	3rd Place Match	1	D	9-6	Seth	Reppond	Hemet	Gavin	Vargas	Canyon Springs
+boys	175	917	5th Place Match	1	F	6-0	John	Xia	Rowland	Isaac	Granillo	Palm Desert
+boys	175	918	7th Place Match	1	F	4-3	Jackson	Currier	Santiago  (Corona)	Ezra	Chaidez	Beaumont
+boys	190	33	Champ. Round 1	0	F	0-0	Matthew	Cauble	Eleanor Roosevelt	Xander	Gonzales	Xavier College Preparatory
+boys	190	211	Champ. Round 2	0	T	16-0	Mason	Eligio	Ayala	London	Castillo	Santiago  (Corona)
+boys	190	212	Champ. Round 2	0	F	3-0	Rolando	Desouza	Adelanto	Matthew	Cauble	Eleanor Roosevelt
+boys	190	213	Champ. Round 2	0	F	3-0	Nolan	Harry	Hillcrest	Jorge	Gonzalez	Southwest
+boys	190	214	Champ. Round 2	0	F	3-0	Anthony	Desantis-Maldonado	Yucaipa	Heriberto	Sauceda	Holtville
+boys	190	215	Champ. Round 2	0	T	17-1	Nathan	Peters	West Valley  (Hemet)	Jose	Estrada	San Jacinto
+boys	190	216	Champ. Round 2	0	F	3-0	Wyatt	Van Fossen	Etiwanda	Kai	Salazar	Hemet
+boys	190	217	Champ. Round 2	0	F	3-0	Isacc	Mungia	Beaumont	Eon	Rhodius	Patriot
+boys	190	218	Champ. Round 2	0	F	3-0	Zachary	Ortiz	Rancho Verde	Andrew	Moreno	Paloma Valley
+boys	190	219	Champ. Round 2	0	F	3-0	Naithen	Chavez	John Wesley North	Corban	Jones	Hilltop
+boys	190	220	Champ. Round 2	0	D	6-3	Donnie	Molina	Eleanor Roosevelt	Benjamin	Perez	Santiago  (Corona)
+boys	190	221	Champ. Round 2	0	F	14-2	Gahel	Monge	Ayala	Jonah	Carrillo	King, Martin Luther Jr
+boys	190	222	Champ. Round 2	0	F	3-0	Jahaziel	Sanchez	Oak Hills	Ryan	Guerrero	Hillcrest
+boys	190	223	Champ. Round 2	0	T	18-1	Henry	Jedrysek	Redlands East Valley	Fabian	Garcia	Liberty (Winchester)
+boys	190	224	Champ. Round 2	0	F	3-0	Jayden	Valencia	Alta Loma	Luis	Estrada	Valley View
+boys	190	225	Champ. Round 2	0	F	10-8	Enoc	Gutierrez	Paloma Valley	Ace	Rose	Serrano
+boys	190	226	Champ. Round 2	0	F	3-0	Shawki	Hubbard	Canyon Springs	Jameson	Kucera	Heritage  (Romoland)
+boys	190	288	Cons. Round 2	1	D	7-4	Xander	Gonzales	Xavier College Preparatory	Ace	Rose	Serrano
+boys	190	466	Champ. Round 3	0	F	7-0	Mason	Eligio	Ayala	Rolando	Desouza	Adelanto
+boys	190	467	Champ. Round 3	0	F	3-0	Anthony	Desantis-Maldonado	Yucaipa	Nolan	Harry	Hillcrest
+boys	190	468	Champ. Round 3	0	MF	0-0	Wyatt	Van Fossen	Etiwanda	Nathan	Peters	West Valley  (Hemet)
+boys	190	469	Champ. Round 3	0	F	8-1	Zachary	Ortiz	Rancho Verde	Isacc	Mungia	Beaumont
+boys	190	470	Champ. Round 3	0	F	3-0	Naithen	Chavez	John Wesley North	Donnie	Molina	Eleanor Roosevelt
+boys	190	471	Champ. Round 3	0	D	5-2	Gahel	Monge	Ayala	Jahaziel	Sanchez	Oak Hills
+boys	190	472	Champ. Round 3	0	F	3-0	Jayden	Valencia	Alta Loma	Henry	Jedrysek	Redlands East Valley
+boys	190	473	Champ. Round 3	0	F	3-1	Shawki	Hubbard	Canyon Springs	Enoc	Gutierrez	Paloma Valley
+boys	190	474	Cons. Round 3	1	F	3-0	Jameson	Kucera	Heritage  (Romoland)	Xander	Gonzales	Xavier College Preparatory
+boys	190	475	Cons. Round 3	1	F	12-1	Luis	Estrada	Valley View	Fabian	Garcia	Liberty (Winchester)
+boys	190	476	Cons. Round 3	1	D	12-7	Ryan	Guerrero	Hillcrest	Jonah	Carrillo	King, Martin Luther Jr
+boys	190	477	Cons. Round 3	1	M	16-6	Corban	Jones	Hilltop	Benjamin	Perez	Santiago  (Corona)
+boys	190	478	Cons. Round 3	1	F	3-0	Andrew	Moreno	Paloma Valley	Eon	Rhodius	Patriot
+boys	190	479	Cons. Round 3	1	F	11-1	Jose	Estrada	San Jacinto	Kai	Salazar	Hemet
+boys	190	480	Cons. Round 3	1	F	5-0	Heriberto	Sauceda	Holtville	Jorge	Gonzalez	Southwest
+boys	190	481	Cons. Round 3	1	F	12-1	Matthew	Cauble	Eleanor Roosevelt	London	Castillo	Santiago  (Corona)
+boys	190	599	Cons. Round 4	1	MF	0-0	Jameson	Kucera	Heritage  (Romoland)	Nathan	Peters	West Valley  (Hemet)
+boys	190	600	Cons. Round 4	1	F	5-1	Luis	Estrada	Valley View	Isacc	Mungia	Beaumont
+boys	190	601	Cons. Round 4	1	F	12-2	Rolando	Desouza	Adelanto	Ryan	Guerrero	Hillcrest
+boys	190	602	Cons. Round 4	1	F	2-5	Corban	Jones	Hilltop	Nolan	Harry	Hillcrest
+boys	190	603	Cons. Round 4	1	F	3-0	Henry	Jedrysek	Redlands East Valley	Andrew	Moreno	Paloma Valley
+boys	190	604	Cons. Round 4	1	D	10-7	Enoc	Gutierrez	Paloma Valley	Jose	Estrada	San Jacinto
+boys	190	605	Cons. Round 4	1	F	7-1	Donnie	Molina	Eleanor Roosevelt	Heriberto	Sauceda	Holtville
+boys	190	606	Cons. Round 4	1	F	4-0	Jahaziel	Sanchez	Oak Hills	Matthew	Cauble	Eleanor Roosevelt
+boys	190	711	Quarterfinal	0	F	3-0	Mason	Eligio	Ayala	Anthony	Desantis-Maldonado	Yucaipa
+boys	190	712	Quarterfinal	0	D	9-5	Zachary	Ortiz	Rancho Verde	Wyatt	Van Fossen	Etiwanda
+boys	190	713	Quarterfinal	0	D	5-0	Naithen	Chavez	John Wesley North	Gahel	Monge	Ayala
+boys	190	714	Quarterfinal	0	F	4-3	Shawki	Hubbard	Canyon Springs	Jayden	Valencia	Alta Loma
+boys	190	715	Cons. Round 5	1	F	7-0	Luis	Estrada	Valley View	Jameson	Kucera	Heritage  (Romoland)
+boys	190	716	Cons. Round 5	1	F	1-3	Corban	Jones	Hilltop	Rolando	Desouza	Adelanto
+boys	190	717	Cons. Round 5	1	D	11-5	Henry	Jedrysek	Redlands East Valley	Enoc	Gutierrez	Paloma Valley
+boys	190	718	Cons. Round 5	1	M	10-0	Jahaziel	Sanchez	Oak Hills	Donnie	Molina	Eleanor Roosevelt
+boys	190	779	Cons. Round 6	1	FF	0-0	Gahel	Monge	Ayala	Luis	Estrada	Valley View
+boys	190	780	Cons. Round 6	1	FF	0-0	Jayden	Valencia	Alta Loma	Corban	Jones	Hilltop
+boys	190	781	Cons. Round 6	1	F	2-3	Henry	Jedrysek	Redlands East Valley	Anthony	Desantis-Maldonado	Yucaipa
+boys	190	782	Cons. Round 6	1	D	6-0	Jahaziel	Sanchez	Oak Hills	Wyatt	Van Fossen	Etiwanda
+boys	190	835	Semifinal	0	INJ	13-0	Mason	Eligio	Ayala	Zachary	Ortiz	Rancho Verde
+boys	190	836	Semifinal	0	F	10-5	Naithen	Chavez	John Wesley North	Shawki	Hubbard	Canyon Springs
+boys	190	837	Cons. Round 7	1	F	11-3	Gahel	Monge	Ayala	Jayden	Valencia	Alta Loma
+boys	190	838	Cons. Round 7	1	D	5-2	Jahaziel	Sanchez	Oak Hills	Henry	Jedrysek	Redlands East Valley
+boys	190	869	Cons. Semi	1	MF	0-0	Gahel	Monge	Ayala	Zachary	Ortiz	Rancho Verde
+boys	190	870	Cons. Semi	1	F	6-0	Shawki	Hubbard	Canyon Springs	Jahaziel	Sanchez	Oak Hills
+boys	190	919	1st Place Match	1	F	3-0	Mason	Eligio	Ayala	Naithen	Chavez	John Wesley North
+boys	190	920	3rd Place Match	1	D	12-8	Shawki	Hubbard	Canyon Springs	Gahel	Monge	Ayala
+boys	190	921	5th Place Match	1	MF	0-0	Jahaziel	Sanchez	Oak Hills	Zachary	Ortiz	Rancho Verde
+boys	190	922	7th Place Match	1	F	3-6	Henry	Jedrysek	Redlands East Valley	Jayden	Valencia	Alta Loma
+boys	215	34	Champ. Round 1	0	F	3-0	Albert	Quintero	Valley View	Jonathan	Fisher	San Gorgonio
+boys	215	35	Champ. Round 1	0	F	8-1	Ryder	Cole	Redlands East Valley	Kaden	Kuhrt	Mt Carmel
+boys	215	227	Champ. Round 2	0	F	3-0	Nathaniel	Flores	Paloma Valley	Elias	Miramontes	Eleanor Roosevelt
+boys	215	228	Champ. Round 2	0	F	2-3	Jayden	Rubio	Citrus Valley	Brayan	Valerio	Rowland
+boys	215	229	Champ. Round 2	0	F	3-0	Isaiah	Couto	King, Martin Luther Jr	Jayden	Valencia	Hillcrest
+boys	215	230	Champ. Round 2	0	M	16-3	Diego	Ledesma	Rancho Verde	Jacob	Ortega	Yucaipa
+boys	215	231	Champ. Round 2	0	F	5-0	Dominic	Galvan	Ayala	Isaac	Villa	Santiago  (Corona)
+boys	215	232	Champ. Round 2	0	F	3-0	Jack	Mendez	Heritage  (Romoland)	Jonathan	Hernandez	Xavier College Preparatory
+boys	215	233	Champ. Round 2	0	F	3-0	Angel	Inostros	Rowland	Mohammed	Farha	Liberty (Winchester)
+boys	215	234	Champ. Round 2	0	F	8-5	Albert	Quintero	Valley View	Conrad	Droge	Beaumont
+boys	215	235	Champ. Round 2	0	F	9-1	Owen	Amaya	Desert Mirage	Andrew	Lovett	Patriot
+boys	215	236	Champ. Round 2	0	F	2-3	Darius	Esparza	Hemet	Omar	Calvillo	Indian Spring
+boys	215	237	Champ. Round 2	0	F	3-0	Kyle	Maddy	Hilltop	Marcos	Rodarte	Indio
+boys	215	238	Champ. Round 2	0	F	3-0	Matheu	Spivey	Cajon	Daniel	Mosqueda	Rowland
+boys	215	239	Champ. Round 2	0	F	3-0	Jacob	Brieske	Etiwanda	Roman	Noriega	Corona Senior
+boys	215	240	Champ. Round 2	0	F	3-0	Ryder	Cole	Redlands East Valley	Aleq	Hussein	Paloma Valley
+boys	215	241	Champ. Round 2	0	F	9-0	Albert	Guerrero	Canyon Springs	Victor	Williams	John Wesley North
+boys	215	242	Champ. Round 2	0	F	2-2	Dominick	Arredondo	West Valley  (Hemet)	Zavien	Aguirre	Holtville
+boys	215	289	Cons. Round 2	1	F	7-19	Jonathan	Fisher	San Gorgonio	Andrew	Lovett	Patriot
+boys	215	290	Cons. Round 2	1	F	1-0	Jayden	Valencia	Hillcrest	Kaden	Kuhrt	Mt Carmel
+boys	215	482	Champ. Round 3	0	F	6-1	Nathaniel	Flores	Paloma Valley	Jayden	Rubio	Citrus Valley
+boys	215	483	Champ. Round 3	0	MF	3-1	Diego	Ledesma	Rancho Verde	Isaiah	Couto	King, Martin Luther Jr
+boys	215	484	Champ. Round 3	0	F	8-0	Dominic	Galvan	Ayala	Jack	Mendez	Heritage  (Romoland)
+boys	215	485	Champ. Round 3	0	D	10-9	Albert	Quintero	Valley View	Angel	Inostros	Rowland
+boys	215	486	Champ. Round 3	0	F	3-0	Owen	Amaya	Desert Mirage	Darius	Esparza	Hemet
+boys	215	487	Champ. Round 3	0	F	8-1	Matheu	Spivey	Cajon	Kyle	Maddy	Hilltop
+boys	215	488	Champ. Round 3	0	F	6-3	Jacob	Brieske	Etiwanda	Ryder	Cole	Redlands East Valley
+boys	215	489	Champ. Round 3	0	INJ	2-0	Dominick	Arredondo	West Valley  (Hemet)	Albert	Guerrero	Canyon Springs
+boys	215	490	Cons. Round 3	1	D	4-1	Zavien	Aguirre	Holtville	Victor	Williams	John Wesley North
+boys	215	491	Cons. Round 3	1	M	12-2	Roman	Noriega	Corona Senior	Aleq	Hussein	Paloma Valley
+boys	215	492	Cons. Round 3	1	F	3-2	Daniel	Mosqueda	Rowland	Marcos	Rodarte	Indio
+boys	215	493	Cons. Round 3	1	F	8-9	Jonathan	Fisher	San Gorgonio	Omar	Calvillo	Indian Spring
+boys	215	494	Cons. Round 3	1	F	9-2	Conrad	Droge	Beaumont	Mohammed	Farha	Liberty (Winchester)
+boys	215	495	Cons. Round 3	1	F	3-0	Isaac	Villa	Santiago  (Corona)	Jonathan	Hernandez	Xavier College Preparatory
+boys	215	496	Cons. Round 3	1	D	7-2	Jayden	Valencia	Hillcrest	Jacob	Ortega	Yucaipa
+boys	215	497	Cons. Round 3	1	F	6-1	Elias	Miramontes	Eleanor Roosevelt	Brayan	Valerio	Rowland
+boys	215	607	Cons. Round 4	1	F	4-0	Zavien	Aguirre	Holtville	Jack	Mendez	Heritage  (Romoland)
+boys	215	608	Cons. Round 4	1	D	3-1	Angel	Inostros	Rowland	Roman	Noriega	Corona Senior
+boys	215	609	Cons. Round 4	1	F	3-0	Jayden	Rubio	Citrus Valley	Daniel	Mosqueda	Rowland
+boys	215	610	Cons. Round 4	1	MF	0-0	Jonathan	Fisher	San Gorgonio	Isaiah	Couto	King, Martin Luther Jr
+boys	215	611	Cons. Round 4	1	F	13-8	Ryder	Cole	Redlands East Valley	Conrad	Droge	Beaumont
+boys	215	612	Cons. Round 4	1	MF	0-0	Isaac	Villa	Santiago  (Corona)	Albert	Guerrero	Canyon Springs
+boys	215	613	Cons. Round 4	1	F	7-1	Jayden	Valencia	Hillcrest	Darius	Esparza	Hemet
+boys	215	614	Cons. Round 4	1	M	13-3	Elias	Miramontes	Eleanor Roosevelt	Kyle	Maddy	Hilltop
+boys	215	719	Quarterfinal	0	DQ	10-0	Nathaniel	Flores	Paloma Valley	Diego	Ledesma	Rancho Verde
+boys	215	720	Quarterfinal	0	D	4-1	Dominic	Galvan	Ayala	Albert	Quintero	Valley View
+boys	215	721	Quarterfinal	0	M	12-4	Owen	Amaya	Desert Mirage	Matheu	Spivey	Cajon
+boys	215	722	Quarterfinal	0	D	10-8	Jacob	Brieske	Etiwanda	Dominick	Arredondo	West Valley  (Hemet)
+boys	215	723	Cons. Round 5	1	D	7-2	Zavien	Aguirre	Holtville	Angel	Inostros	Rowland
+boys	215	724	Cons. Round 5	1	FF	0-0	Jayden	Rubio	Citrus Valley	Jonathan	Fisher	San Gorgonio
+boys	215	725	Cons. Round 5	1	F	3-0	Ryder	Cole	Redlands East Valley	Isaac	Villa	Santiago  (Corona)
+boys	215	726	Cons. Round 5	1	F	10-0	Jayden	Valencia	Hillcrest	Elias	Miramontes	Eleanor Roosevelt
+boys	215	783	Cons. Round 6	1	D	3-2	Zavien	Aguirre	Holtville	Matheu	Spivey	Cajon
+boys	215	784	Cons. Round 6	1	F	3-0	Dominick	Arredondo	West Valley  (Hemet)	Jayden	Rubio	Citrus Valley
+boys	215	785	Cons. Round 6	1	D	1-0	Diego	Ledesma	Rancho Verde	Ryder	Cole	Redlands East Valley
+boys	215	786	Cons. Round 6	1	M	10-1	Albert	Quintero	Valley View	Jayden	Valencia	Hillcrest
+boys	215	839	Semifinal	0	D	9-3	Nathaniel	Flores	Paloma Valley	Dominic	Galvan	Ayala
+boys	215	840	Semifinal	0	F	4-14	Owen	Amaya	Desert Mirage	Jacob	Brieske	Etiwanda
+boys	215	841	Cons. Round 7	1	INJ	0-0	Dominick	Arredondo	West Valley  (Hemet)	Zavien	Aguirre	Holtville
+boys	215	842	Cons. Round 7	1	D	3-1	Albert	Quintero	Valley View	Diego	Ledesma	Rancho Verde
+boys	215	871	Cons. Semi	1	D	7-2	Dominick	Arredondo	West Valley  (Hemet)	Dominic	Galvan	Ayala
+boys	215	872	Cons. Semi	1	F	3-0	Jacob	Brieske	Etiwanda	Albert	Quintero	Valley View
+boys	215	923	1st Place Match	1	D	9-3	Nathaniel	Flores	Paloma Valley	Owen	Amaya	Desert Mirage
+boys	215	924	3rd Place Match	1	F	11-1	Jacob	Brieske	Etiwanda	Dominick	Arredondo	West Valley  (Hemet)
+boys	215	925	5th Place Match	1	MF	0-0	Dominic	Galvan	Ayala	Albert	Quintero	Valley View
+boys	215	926	7th Place Match	1	MF	0-0	Diego	Ledesma	Rancho Verde	Zavien	Aguirre	Holtville
+boys	285	243	Champ. Round 1	0	F	3-0	Aaron	Gonzalez	Canyon Springs	Preston	Ellis	Southwest
+boys	285	244	Champ. Round 1	0	F	4-0	Ayden	Reuter	Citrus Valley	Jeremiah	Felix	San Gorgonio
+boys	285	245	Champ. Round 1	0	F	5-0	Ben	Paz	Hillcrest	Victor	Angulo	Indio
+boys	285	246	Champ. Round 1	0	D	2-1	Alexandro	Rodriguez	Heritage  (Romoland)	Kalel	Hudson	Indian Spring
+boys	285	247	Champ. Round 1	0	F	6-1	Jeramiah	Fuentes	Paloma Valley	Daniel	Siqueiros	Xavier College Preparatory
+boys	285	248	Champ. Round 1	0	F	3-0	Nicholas	Garcia	John Wesley North	Derick	Chavez	San Gorgonio
+boys	285	249	Champ. Round 1	0	F	3-0	Wyatt	Kirch	Hemet	Derrick	Burt	Riverside Poly
+boys	285	250	Champ. Round 1	0	F	3-0	Daniel	Farias	King, Martin Luther Jr	Erick	Galdalmez Rojas	San Gorgonio
+boys	285	251	Champ. Round 1	0	F	3-0	Devin	Velasquez	Cajon	Chris	Tellez	Indian Spring
+boys	285	252	Champ. Round 1	0	F	3-0	Paul	Granillo	Oak Hills	Devin	Ruvalcaba	Paloma Valley
+boys	285	253	Champ. Round 1	0	D	3-1	Daniel	Visnaw	Corona Senior	Eduardo	Orellana	Arlington
+boys	285	254	Champ. Round 1	0	F	6-1	Maximilano	Bustamante	Paloma Valley	Jon	Scott	Eleanor Roosevelt
+boys	285	255	Champ. Round 1	0	F	3-0	Adam	Sanchez	Moreno Valley	Aiden	Wilcox	West Valley  (Hemet)
+boys	285	498	Champ. Round 2	0	F	3-0	Aaron	Gonzalez	Canyon Springs	Tomas	Bebawy	Riverside Poly
+boys	285	499	Champ. Round 2	0	F	3-0	Ayden	Reuter	Citrus Valley	Ben	Paz	Hillcrest
+boys	285	500	Champ. Round 2	0	F	2-1	Alexandro	Rodriguez	Heritage  (Romoland)	Jeramiah	Fuentes	Paloma Valley
+boys	285	501	Champ. Round 2	0	F	3-0	Nicholas	Garcia	John Wesley North	Luisangel	Aguilar	Valley View
+boys	285	502	Champ. Round 2	0	F	3-0	Wyatt	Kirch	Hemet	Daniel	Farias	King, Martin Luther Jr
+boys	285	503	Champ. Round 2	0	D	5-3	Paul	Granillo	Oak Hills	Devin	Velasquez	Cajon
+boys	285	504	Champ. Round 2	0	D	2-1	Daniel	Visnaw	Corona Senior	Maximilano	Bustamante	Paloma Valley
+boys	285	505	Champ. Round 2	0	F	13-2	Nathan	Solano	Alta Loma	Adam	Sanchez	Moreno Valley
+boys	285	506	Cons. Round 1	1	D	3-2	Victor	Angulo	Indio	Jeremiah	Felix	San Gorgonio
+boys	285	507	Cons. Round 1	1	F	6-0	Kalel	Hudson	Indian Spring	Daniel	Siqueiros	Xavier College Preparatory
+boys	285	508	Cons. Round 1	1	F	3-0	Erick	Galdalmez Rojas	San Gorgonio	Derrick	Burt	Riverside Poly
+boys	285	509	Cons. Round 1	1	F	3-0	Chris	Tellez	Indian Spring	Devin	Ruvalcaba	Paloma Valley
+boys	285	510	Cons. Round 1	1	D	4-1	Eduardo	Orellana	Arlington	Jon	Scott	Eleanor Roosevelt
+boys	285	615	Cons. Round 2	1	F	0-4	Preston	Ellis	Southwest	Adam	Sanchez	Moreno Valley
+boys	285	616	Cons. Round 2	1	F	3-0	Maximilano	Bustamante	Paloma Valley	Victor	Angulo	Indio
+boys	285	617	Cons. Round 2	1	D	6-3	Devin	Velasquez	Cajon	Kalel	Hudson	Indian Spring
+boys	285	618	Cons. Round 2	1	F	3-0	Daniel	Farias	King, Martin Luther Jr	Derick	Chavez	San Gorgonio
+boys	285	619	Cons. Round 2	1	F	3-0	Erick	Galdalmez Rojas	San Gorgonio	Luisangel	Aguilar	Valley View
+boys	285	620	Cons. Round 2	1	F	3-0	Chris	Tellez	Indian Spring	Jeramiah	Fuentes	Paloma Valley
+boys	285	621	Cons. Round 2	1	F	4-0	Eduardo	Orellana	Arlington	Ben	Paz	Hillcrest
+boys	285	622	Cons. Round 2	1	F	3-0	Tomas	Bebawy	Riverside Poly	Aiden	Wilcox	West Valley  (Hemet)
+boys	285	727	Quarterfinal	0	F	3-0	Aaron	Gonzalez	Canyon Springs	Ayden	Reuter	Citrus Valley
+boys	285	728	Quarterfinal	0	F	0-2	Alexandro	Rodriguez	Heritage  (Romoland)	Nicholas	Garcia	John Wesley North
+boys	285	729	Quarterfinal	0	F	3-0	Wyatt	Kirch	Hemet	Paul	Granillo	Oak Hills
+boys	285	730	Quarterfinal	0	D	10-4	Nathan	Solano	Alta Loma	Daniel	Visnaw	Corona Senior
+boys	285	731	Cons. Round 3	1	F	3-0	Maximilano	Bustamante	Paloma Valley	Preston	Ellis	Southwest
+boys	285	732	Cons. Round 3	1	F	2-0	Devin	Velasquez	Cajon	Daniel	Farias	King, Martin Luther Jr
+boys	285	733	Cons. Round 3	1	FF	0-0	Chris	Tellez	Indian Spring	Erick	Galdalmez Rojas	San Gorgonio
+boys	285	734	Cons. Round 3	1	F	0-0	Eduardo	Orellana	Arlington	Tomas	Bebawy	Riverside Poly
+boys	285	787	Cons. Round 4	1	F	6-1	Maximilano	Bustamante	Paloma Valley	Nicholas	Garcia	John Wesley North
+boys	285	788	Cons. Round 4	1	F	11-4	Devin	Velasquez	Cajon	Ayden	Reuter	Citrus Valley
+boys	285	789	Cons. Round 4	1	FF	0-0	Daniel	Visnaw	Corona Senior	Chris	Tellez	Indian Spring
+boys	285	790	Cons. Round 4	1	D	8-3	Paul	Granillo	Oak Hills	Eduardo	Orellana	Arlington
+boys	285	843	Semifinal	0	F	14-2	Aaron	Gonzalez	Canyon Springs	Alexandro	Rodriguez	Heritage  (Romoland)
+boys	285	844	Semifinal	0	F	9-2	Nathan	Solano	Alta Loma	Wyatt	Kirch	Hemet
+boys	285	845	Cons. Round 5	1	F	9-0	Devin	Velasquez	Cajon	Maximilano	Bustamante	Paloma Valley
+boys	285	846	Cons. Round 5	1	D	4-1	Paul	Granillo	Oak Hills	Daniel	Visnaw	Corona Senior
+boys	285	873	Cons. Semi	1	M	16-8	Devin	Velasquez	Cajon	Wyatt	Kirch	Hemet
+boys	285	874	Cons. Semi	1	D	4-1	Paul	Granillo	Oak Hills	Alexandro	Rodriguez	Heritage  (Romoland)
+boys	285	927	1st Place Match	1	D	5-4	Aaron	Gonzalez	Canyon Springs	Nathan	Solano	Alta Loma
+boys	285	928	3rd Place Match	1	D	3-1	Devin	Velasquez	Cajon	Paul	Granillo	Oak Hills
+boys	285	929	5th Place Match	1	F	4-0	Wyatt	Kirch	Hemet	Alexandro	Rodriguez	Heritage  (Romoland)
+boys	285	930	7th Place Match	1	D	3-2	Daniel	Visnaw	Corona Senior	Maximilano	Bustamante	Paloma Valley
