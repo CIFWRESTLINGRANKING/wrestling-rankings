@@ -20,6 +20,9 @@ OVERRIDES = {
     ("boys", "Artasam Feizi"): 126,  # Jeff, 2026-11-02: Bay Area Dragons, hold at 126 (wrestled 120 at World Challenge, not a cut event)
     ("boys", "Bryce Dacoco"): 120,  # 2026-11-02: Vasky Bros, held at entry weight (wrestled 126 at SCWAY Fall Classic, not a cut event)
     ("boys", "Frank Lopez"): 138,   # 2026-11-02: The Empire, held at entry weight (wrestled 144 at SCWAY Fall Classic, not a cut event)
+    ("boys", "Tyler Sweet"): 132,   # Jeff, 2026-12-19: Clovis North, 132 this season (carank 106; won Arballo 132, CalGrappler #4 / SI #25 at 132)
+    ("boys", "Jorge Rios"): 126,    # Jeff, 2026-12-19: St John Bosco, 126 (SI ranks him at 126; wrestled 132 at Cossarek and Reno)
+    ("boys", "Elias Castaneda"): 138,  # Jeff, 2026-12-19: Bella Vista, 138 (wrestled 138 at Zinkin, Gilroy, Fall Classic, World Challenge; 132 at Super 32)
 }
 
 
