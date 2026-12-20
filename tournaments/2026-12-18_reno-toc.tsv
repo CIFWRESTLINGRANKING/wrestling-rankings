@@ -1,6 +1,6 @@
 # event: Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls
 # date: 2026-12-18
-# source: flowrestling event-hub 16135970, scraped 2026-12-19
+# source: flowrestling event-hub 16135970, re-scraped 2026-12-19 17:00 PT (all 14 boys and 14 girls finals)
 # style: folkstyle
 # level: varsity
 # teams: non-California teams carry the suffix " (out of state)" so they never collide with a CA school of the same name; each is listed in out_of_state_teams.txt
@@ -1700,6 +1700,7 @@ boys	190	1848	Consi-Semis	1	D	4-2	Ryland	Walters	Crater (out of state)	Rocky	Hof
 boys	190	1897	3rd Place	1	D	5-4	Zandon	Hopson	Liberty (out of state)	Ryland	Walters	Crater (out of state)
 boys	190	1898	5th Place	1	D	8-7	Rocky	Hoffschneider	Valley (out of state)	Vicente	Garcia	West Las Vegas (out of state)
 boys	190	1899	7th Place	1	D	4-1	Nathaniel	Gallardo	Sahuarita (out of state)	Oscar	CASAREZ	Reed
+boys	190	1900	Finals	0	M	8-0	Mason	Savidan	St John Bosco	Ryder	Schulte	Liberty (out of state)
 boys	215	476	Round of 64	0	T	19-3	Daniel	Moylan	Poway	Ervin	Hoffschneider	Valley (out of state)
 boys	215	477	Round of 64	0	F	8-1	Lyman	Nau Rarick	Westlake (out of state)	Ben	Seely	Crook County (out of state)
 boys	215	478	Round of 64	0	F	7-0	Hunter	Bell	Homedale (out of state)	Txendoa	Cabatbat	Lowry (out of state)
@@ -1790,8 +1791,10 @@ boys	215	1819	Consi of 4	1	F	3-0	Karter	Casperson	Pleasant Grove (out of state)	
 boys	215	1820	Consi of 4	1	F	14-2	Brian	Haran	Gilroy	Emiliano	De La Torre	Reed
 boys	215	1849	Consi-Semis	1	F	5-3	Liam	Rodebush	Caldwell (out of state)	Karter	Casperson	Pleasant Grove (out of state)
 boys	215	1850	Consi-Semis	1	MF	0-0	Brian	Haran	Gilroy	Gage	Ponton	Mountain View ID (out of state)
+boys	215	1901	3rd Place	1	M	14-5	Brian	Haran	Gilroy	Liam	Rodebush	Caldwell (out of state)
 boys	215	1902	5th Place	1	MF	0-0	Karter	Casperson	Pleasant Grove (out of state)	Gage	Ponton	Mountain View ID (out of state)
 boys	215	1903	7th Place	1	F	3-0	Jullian	Amadeo	Motion Christian (out of state)	Emiliano	De La Torre	Reed
+boys	215	1904	Finals	0	D	4-1	Ladd	Holman	Juab (out of state)	Daniel	Moylan	Poway
 boys	285	492	Round of 64	0	F	3-0	Lincoln	Morgan	Bingham (out of state)	Calland	Jackson	St John Bosco
 boys	285	493	Round of 64	0	F	0-3	Vinny	DeBenedetti	Crater (out of state)	Koy	Phister	Riverton (out of state)
 boys	285	494	Round of 64	0	D	6-1	Benjamin	Escobedo	Los Altos	Sam	Weaver	Reno
@@ -1908,8 +1911,10 @@ boys	285	1823	Consi of 4	1	D	2-1	Eli	Swartz	Central Catholic	Sidi	Kante	Madison 
 boys	285	1824	Consi of 4	1	F	9-0	Kyler	Olson	Spanish Fork (out of state)	Caleb	Cefalo	Box Elder (out of state)
 boys	285	1851	Consi-Semis	1	D	2-1	Gabriel	Fimbres	Sunnyside (out of state)	Eli	Swartz	Central Catholic
 boys	285	1852	Consi-Semis	1	F	4-0	Kyler	Olson	Spanish Fork (out of state)	Michael	Gilinsky	Crater (out of state)
+boys	285	1905	3rd Place	1	D	10-4	Gabriel	Fimbres	Sunnyside (out of state)	Kyler	Olson	Spanish Fork (out of state)
 boys	285	1906	5th Place	1	F	0-0	Michael	Gilinsky	Crater (out of state)	Eli	Swartz	Central Catholic
 boys	285	1907	7th Place	1	D	2-1	Caleb	Cefalo	Box Elder (out of state)	Sidi	Kante	Madison (out of state)
+boys	285	1908	Finals	0	D	5-0	Satoshi	Davis	Slam Academy (out of state)	Leland	Day	Grandview (out of state)
 girls	100	2048	Round of 32	0	F	3-0	Esperanza	Gallegos	Volcano Vista (out of state)	Gabriella	Fodera	Poway
 girls	100	2049	Round of 32	0	F	8-0	Kylah	Gallegos	Pomona (out of state)	Alexandra	Cumberledge	Stansbury (out of state)
 girls	100	2050	Round of 32	0	F	2-3	Tailynn	Hirchert	Homedale (out of state)	Channing	Travis	Allen (out of state)

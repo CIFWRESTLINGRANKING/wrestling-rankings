@@ -1,0 +1,1243 @@
+# event: Zinkin Classic (Buchanan HS, Clovis)
+# date: 2026-12-18
+# source: boutboard tournamentId=f8urii3msbqhhhi, scraped 2026-12-19 after all 14 finals
+# style: folkstyle
+# level: varsity
+# teams: "Harrison" renamed "Harrison (out of state)": none of its 17 wrestlers has any California history (no CA school of that name); listed in out_of_state_teams.txt
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Round of 64	0	F	6-0	Noah	Medina	Vacaville	Nolan	Olive	Harrison (out of state)
+boys	106	2	Round of 64	0	F	5-5	Dylan	Toy	Chaminade	Ajay	Limon	Northview
+boys	106	3	Round of 64	0	F	13-3	Seth	Sobaje	Buchanan	Nathan	Gastelum	Madera South
+boys	106	4	Round of 64	0	F	3-0	Austin	Miller	Del Oro	Andre	Paulina	Kingsburg
+boys	106	5	Round of 64	0	F	3-0	Daniel	Acuna	Servite	Teegan	Glasmeier	Atascadero
+boys	106	6	Round of 64	0	F	3-0	Liam	Ringle	Harrison (out of state)	Landon	Wakabayashi	Vacaville
+boys	106	7	Round of 64	0	M	30-20	Tristen	Scott	Lemoore	Alex	Stafford	Ponderosa
+boys	106	8	Round of 64	0	F	10-1	Caleb	Delfin	Bakersfield Christian	Ian	Lopez	Central
+boys	106	9	Round of 64	0	T	19-2	Nathan	Castro	Bullard	Nathan	Gonzales	Sanger
+boys	106	10	Round of 64	0	F	12-3	Mohammad	Asefi	Davis	Christopher	Adame-Contreras	Merced
+boys	106	11	Round of 64	0	T	21-5	Aiden	Rosewarne	Buchanan	Luke	Amaya	Monache
+boys	113	12	Round of 64	0	T	17-2	Brayden	Hankins	Redwood	Jaedin	Chin	El Camino
+boys	113	13	Round of 64	0	F	3-0	David	Nguyen	Bella Vista	Josh	Morataya	Hesperia
+boys	113	14	Round of 64	0	D	13-12	Misael	Gonzalez	Justin Garza	Levi	Lewis	Turlock
+boys	113	15	Round of 64	0	F	6-1	Eli	Mayer	Vacaville	Josiah	Lopez	Kingsburg
+boys	113	16	Round of 64	0	F	7-6	Urijah	Buentello	Sierra Pacific	Kyle	Iwohara	Aliso Niguel
+boys	113	17	Round of 64	0	F	6-1	Joseph	Cortez	Victor Valley	Ryan	Pejsa	Las Plumas
+boys	113	18	Round of 64	0	F	6-1	Elham	Hashimi	Livermore	Johnny	Almagure	Righetti
+boys	113	19	Round of 64	0	F	12-12	Marcus	Munoz	Redwood	Isaac	Olivares	Hesperia
+boys	113	20	Round of 64	0	F	10-0	Jason	Liau	Bellarmine Prep	Maxwell	Matito	Northview
+boys	113	21	Round of 64	0	D	5-4	Niko	Selianitis	El Camino	Yaser	Quintero	Madera
+boys	113	22	Round of 64	0	M	11-2	London	Gutierrez	Ponderosa	Jonas	Suarez	Selma
+boys	113	23	Round of 64	0	F	3-0	Ryu	Davis	Merced	James	Mendoza	Sanger
+boys	113	24	Round of 64	0	T	15-0	Rj	Lim	Elk Grove	Sharha	Omarzai	Davis
+boys	120	25	Round of 64	0	F	7-0	Thales	Silva	Buchanan	Yari	Diaz	North Monterey County
+boys	120	26	Round of 64	0	F	3-0	Christopher/Mason	Sizemore	Justin Garza	Tyce	Day	St. Joseph
+boys	120	27	Round of 64	0	F	10-5	Luke	Brand	Simi Valley	Julius	Jean	Merced
+boys	120	28	Round of 64	0	M	14-0	Jacob	Pham	Bellarmine Prep	Frank	Ramirez	Brawley
+boys	120	29	Round of 64	0	T	18-1	Cristian	Bustos	Reedley	Daniel	Robles	Porterville
+boys	120	30	Round of 64	0	T	15-0	Vander	Gibson	Paso Robles	Daniel	Salinas	Arroyo Grande
+boys	120	31	Round of 64	0	D	10-9	Waylon	Shroyer	Monache	Vardaan	Atwal	Granada
+boys	120	32	Round of 64	0	M	16-3	Tristan	Reyes	Hesperia	John	Paredes	South Hills
+boys	120	33	Round of 64	0	F	3-0	Liam	Jackson	Aliso Niguel	Ethan	Gonzales	Exeter
+boys	120	34	Round of 64	0	F	3-0	Julian	Martinez	Justin Garza	Jorge	Ramirez	North Monterey County
+boys	120	35	Round of 64	0	F	3-0	Rikki	Keohavong	Buchanan	Tyran	Jean	Merced
+boys	120	36	Round of 64	0	T	16-0	Lucas	Duran	Madera	Zac	Sklov	Simi Valley
+boys	120	37	Round of 64	0	F	3-0	Clark	Fox	Ponderosa	Zaiden	Gemperle	Turlock
+boys	120	38	Round of 64	0	F	3-0	Caz	Baca	Servite	Liem	Howard	Mt. Whitney
+boys	120	39	Round of 64	0	F	3-0	Ace	That	Downey	Matthew	Benavides	Mission Oak
+boys	120	40	Round of 64	0	M	9-0	William	McConnell	Elk Grove	Demetrius	Mendoza	Kerman
+boys	120	41	Round of 64	0	F	15-0	Julien	Gomez	Victor Valley	Sylas	McClary	Davis
+boys	120	42	Round of 64	0	T	17-0	Aiden	Garcia	Palma	Isiaha	Ybarra	Righetti
+boys	126	43	Round of 64	0	F	9-2	Zack	Samano	Fountain Valley	Tony	Dominguez	Madera
+boys	126	44	Round of 64	0	T	20-2	Logan	Hayashi	Clovis	Cyrus	Cruz	Pioneer Valley
+boys	126	45	Round of 64	0	M	10-0	Max	Mendoza	Redwood	Dylan	Felipe	Bellarmine Prep
+boys	126	46	Round of 64	0	D	10-8	Brock	Bogetti	Tracy	Sebastian	Cisneros	Buchanan
+boys	126	47	Round of 64	0	T	19-3	Chris	Jimenez	Downey	Nathaniel	Lopez	Granada
+boys	126	48	Round of 64	0	F	8-0	Declan	Leonard	Del Oro	Isaac	Tessier	South Hills
+boys	126	49	Round of 64	0	F	10-4	Naoki	Angeles	Sierra Pacific	Adam	Mora	Servite
+boys	126	50	Round of 64	0	F	5-0	Jaiden	Palomino	Merrill West	Mason	Thor	Merced
+boys	126	51	Round of 64	0	F	9-1	Zephyr	Aubuchon	Carlsbad	Ernest	Varela	Palma
+boys	126	52	Round of 64	0	D	7-2	Caiden	Avila	Madera	Wyatt	Valice	Del Oro
+boys	126	53	Round of 64	0	F	10-1	Atlas	Perez	Clovis	Levi	Pedila	Arroyo Grande
+boys	126	54	Round of 64	0	F	5-4	Jeovanni	Guerrero	Clovis East	Trent	Lopez	Vacaville
+boys	126	55	Round of 64	0	F	6-1	Luke	Farias	St. Joseph	Mason	Vital	Clovis West
+boys	126	56	Round of 64	0	F	3-0	Carter	Sosa	Chaminade	Anthony	Maldonado	Paso Robles
+boys	126	57	Round of 64	0	M	8-0	Luke	Auciello	Harrison (out of state)	Jason	Olivas	Reedley
+boys	126	58	Round of 64	0	D	8-5	Zackery	Dickison	Pacifica	Mario	Calderon	Central
+boys	126	59	Round of 64	0	M	18-5	Darien	Respicio	Lincoln	Matthew	Adamo	Camarillo
+boys	126	60	Round of 64	0	F	3-0	Nate	Myers	Kerman	Mason	Flores	Edison
+boys	126	61	Round of 64	0	F	16-3	Dominic	Cabot	Aptos	Aaron	Mendoza	Victor Valley
+boys	132	62	Round of 64	0	M	14-2	Joey	Guanella	Windsor	Diego	Gamez	Clovis
+boys	132	63	Round of 64	0	T	16-0	Eli	Berry	Del Oro	Arius	Karp	Paso Robles
+boys	132	64	Round of 64	0	F	3-0	Colton	Castle	Buchanan	Aden	Sierra	Sanger
+boys	132	65	Round of 64	0	T	15-0	Steven	Velasco	Victor Valley	Elijio	Gutierrez	Merced
+boys	132	66	Round of 64	0	F	14-3	Jovani	Sandoval	Elk Grove	Riley	Schulz	El Modena
+boys	132	67	Round of 64	0	T	17-1	Mason	Pecoff	Vacaville	Gavin	Nelms	Porterville
+boys	132	68	Round of 64	0	D	7-0	Brenden	Siu	Capuchino	Xavier	Perez	Kingsburg
+boys	132	69	Round of 64	0	F	17-3	Kobe	Negrete	Redwood	Landon	Lake	Clovis
+boys	132	70	Round of 64	0	F	5-0	Gavin	Olivas	Mt. Whitney	Jaxston	Geis	Harrison (out of state)
+boys	132	71	Round of 64	0	F	14-1	Grant	Langstaff	Granada	Michael	Castro	Monache
+boys	132	72	Round of 64	0	T	26-11	Brakstyn	Herrera	Sierra Pacific	Briton	Brown	Aliso Niguel
+boys	132	73	Round of 64	0	F	5-0	Myles	Keener	Camarillo	Michael	Cantu	Kerman
+boys	132	74	Round of 64	0	F	15-1	Rivaan	Balyan	Simi Valley	Darren	Helberg	Anderson
+boys	132	75	Round of 64	0	M	14-2	Nate	Mitchell	Del Oro	Jayden	Espinoza	Paso Robles
+boys	132	76	Round of 64	0	D	12-5	Luis	Garcia	Victor Valley	Paul	Portugal	Elk Grove
+boys	132	77	Round of 64	0	F	6-0	Santiago	Valdez-Pinon	San Clemente	Aven	Gamboa	Justin Garza
+boys	132	78	Round of 64	0	F	12-2	Benjamin	Rodriguez	Hesperia	Logan	Pina	Roosevelt
+boys	132	79	Round of 64	0	F	7-0	Manuel	Gutierrez	Selma	Riley	Araki	Mission Oak
+boys	132	80	Round of 64	0	M	16-4	Cole	Cronan	Turlock	Michael	Sheen	Clovis
+boys	132	81	Round of 64	0	F	2-3	Matthew	Cass	South Hills	Chase	Nyznyk	San Luis Obispo
+boys	132	82	Round of 64	0	T	15-0	Robert	Estrada	Buchanan	Tin Tin	Huy	Atascadero
+boys	132	83	Round of 64	0	M	19-6	William	Allen	Lincoln	Jessie	Garcia	Merrill West
+boys	132	84	Round of 64	0	F	3-0	Mokhtar	Sultani	Davis	Ryan	Gardener	Las Plumas
+boys	132	85	Round of 64	0	F	3-0	Malachi	Pettis	Palma	Sean	Ernst	Carlsbad
+boys	132	86	Round of 64	0	F	7-0	Massimo	Ortiz	Servite	Steven	Martinez	Righetti
+boys	138	87	Round of 64	0	D	4-2	Cooper	Carling	Ponderosa	David	Clark	Vacaville
+boys	138	88	Round of 64	0	T	20-3	Frank	Lopez	Buchanan	Frankie	Sandoval	Clovis
+boys	138	89	Round of 64	0	F	4-3	Caleb	Thompson	San Clemente	Frankie	Hernandez	Pioneer Valley
+boys	138	90	Round of 64	0	F	6-1	Bodie	Clarke	Clovis West	Vincent	Mannion	Clovis East
+boys	138	91	Round of 64	0	F	9-1	John	Benitez	Redwood	Juan	Cerpas	St. Joseph
+boys	138	92	Round of 64	0	T	16-1	Raiden	Martinez	Aliso Niguel	Christian	Leyva	Turlock
+boys	138	93	Round of 64	0	F	3-0	Joseph	Mateo Alavez	Arroyo Grande	Aaron	Medina	Hesperia
+boys	138	94	Round of 64	0	D	16-10	Matt	Villalobos	Downey	Raiden	Hackett	Atascadero
+boys	138	95	Round of 64	0	F	3-0	Sean	Meeker	Simi Valley	Robert	Toro	Kerman
+boys	138	96	Round of 64	0	F	11-9	Farren	Nielsen	Righetti	Rikuto	Takahashi	Carlsbad
+boys	138	97	Round of 64	0	FF	0-0	Connor	Niehaus	Harrison (out of state)	Brett	Crowley	Vacaville
+boys	138	98	Round of 64	0	F	5-0	Michael	Hall	Ponderosa	Johnny	Tabarez	Paso Robles
+boys	138	99	Round of 64	0	T	17-0	Syrus	Saunders	Buchanan	Hudson	Snavely	Clovis
+boys	138	100	Round of 64	0	T	16-1	Jose	Suazo Jr.	El Modena	Anthony	Querubin	Freedom
+boys	138	101	Round of 64	0	F	3-0	Robert	Garcia	Servite	Ronin	Blackner	Capuchino
+boys	138	102	Round of 64	0	F	12-0	Aeden	Ortega	El Diamante	Michael	Tabarez	Madera South
+boys	138	103	Round of 64	0	F	12-5	Kaiser	Zechariahs	Monache	Angel	Zefarino	Reedley
+boys	138	104	Round of 64	0	T	16-1	Shadrach	Jara	Bakersfield Christian	Raymond	Bragg	Lincoln
+boys	138	105	Round of 64	0	T	16-0	Davin	Iiams	Victor Valley	Jesus	Garcia	Sanger
+boys	138	106	Round of 64	0	T	17-2	Elias	Castaneda	Bella Vista	Carmelo	Lagana	Palma
+boys	144	107	Round of 64	0	F	6-1	Kavi	Garvey	Fountain Valley	Armaanpreet	Singh	Justin Garza
+boys	144	108	Round of 64	0	M	13-3	Coleman	Smith	Redwood	Blake	Jones	Vacaville
+boys	144	109	Round of 64	0	F	11-2	Richard	Mujagic	Bella Vista	Nasser	Alazab	Freedom
+boys	144	110	Round of 64	0	T	15-0	Sam	Lawhon	Harrison (out of state)	Andrew	Gomez	Granada
+boys	144	111	Round of 64	0	F	3-0	Cole	Schmidt	Windsor	Cristobal	Mares	North Monterey County
+boys	144	112	Round of 64	0	F	3-0	Michael	Trejo	Atascadero	Brennen	Cardenas	Sanger
+boys	144	113	Round of 64	0	F	7-0	Micah	Peru	Camarillo	Rylan	Bryant	Lincoln
+boys	144	114	Round of 64	0	F	7-0	Urijah	Reymond	Victor Valley	Rylyn	Nugent	Anderson
+boys	144	115	Round of 64	0	D	15-11	Isaiah	Mendez	Righetti	Liam	Henson	Mission Oak
+boys	144	116	Round of 64	0	T	23-7	Cruz	Contreras	Aptos	Logan	Orozco	North Monterey County
+boys	144	117	Round of 64	0	F	6-0	Jake	Hocker	Elk Grove	Noah	Reese	San Clemente
+boys	144	118	Round of 64	0	T	15-0	Sam	Cordero	El Modena	Nehemiah	Melendez	Clovis East
+boys	144	119	Round of 64	0	F	6-2	Brooks	Howard	Clovis West	Cristian	Torres	Madera South
+boys	144	120	Round of 64	0	T	17-0	Saul	Coronado	Paso Robles	Stone	Simpson	North Monterey County
+boys	144	121	Round of 64	0	T	15-0	Ayden	Yip	Ponderosa	Marcus	Hawkins	Lemoore
+boys	144	122	Round of 64	0	F	5-9	Enrique	Estrada	Hesperia	Adrian	Gasca	Downey
+boys	144	123	Round of 64	0	F	16-4	Jack	Gonzalez	Merced	Kameron	Torres	Sanger
+boys	150	124	Round of 64	0	F	5-0	Noel	Mendez	Buchanan	Leland	Faro	North Monterey County
+boys	150	125	Round of 64	0	F	12-9	Vincente	Espinoza-Ruiz	Righetti	Micah	Ochoa	Clovis
+boys	150	126	Round of 64	0	F	7-2	Cole	O`Brien	Ponderosa	Nathan	Partida	Northview
+boys	150	127	Round of 64	0	F	3-0	Cole	Johnston	Arroyo Grande	Mateo	Medina	Del Oro
+boys	150	128	Round of 64	0	M	15-6	Joshua	Rodriguez	Merrill West	Nathaniel	Lopez	Mt. Whitney
+boys	150	129	Round of 64	0	F	3-0	Nolan	Smither	Reedley	Levi	Arzola	Mission Oak
+boys	150	130	Round of 64	0	F	9-0	Uriah	Cruz	Central	Abraham	Garcia	Lincoln
+boys	150	131	Round of 64	0	F	7-0	Jeremiah	Flores	Victor Valley	Anjelo	Mendoza-Ramos	Merced
+boys	150	132	Round of 64	0	F	3-0	Gabriel	Champagne	Davis	Rocco	Fanucchi	Palma
+boys	150	133	Round of 64	0	F	11-0	Michael	Disa Scott	Freedom	Caedmon	Moore	North Monterey County
+boys	150	134	Round of 64	0	T	17-0	Grayson	Clopton	Clovis	Ismael	Jimenez	Righetti
+boys	150	135	Round of 64	0	D	17-11	Joshua	Flynt	Clovis East	Gabriel	Quintana	Redwood
+boys	150	136	Round of 64	0	F	5-0	Aaden	Del Toro	Clovis West	Ayden	Osegueda	Capuchino
+boys	150	137	Round of 64	0	D	8-5	Mattius	Gonzalez	Turlock	Issac	Chavez	Madera South
+boys	150	138	Round of 64	0	D	8-6	Maxwell	Brauch	Harrison (out of state)	William	Hawkins	Lemoore
+boys	150	139	Round of 64	0	F	10-2	Adam	Alvarez	Selma	Julius	Meza	South Hills
+boys	150	140	Round of 64	0	F	16-3	Rasik	Garvey	Fountain Valley	Anthony	Sanchez	Kerman
+boys	157	141	Round of 64	0	F	3-0	Demian	Garcia	Vacaville	Daniel	Williams	Camarillo
+boys	157	142	Round of 64	0	D	7-1	Nathan	Ortiz	Northview	Levi	Landeros	Monache
+boys	157	143	Round of 64	0	F	3-0	Xavier	Kimbrough	Ponderosa	Cylas	Tijerino	Freedom
+boys	157	144	Round of 64	0	F	3-0	Corbin	Smith	Harrison (out of state)	Ryan	Hodson	St. Joseph
+boys	157	145	Round of 64	0	F	3-0	Vladimir	Cuellar	Reedley	Matt	Hayes	Aliso Niguel
+boys	157	146	Round of 64	0	T	17-2	Cooper	Sheesley	Del Oro	Zakk	Daniel	El Modena
+boys	157	147	Round of 64	0	D	11-4	Eric	Elola	Livermore	Vicente	Guardado	Mt. Whitney
+boys	157	148	Round of 64	0	F	11-0	Hunter	Artim	Servite	Jacob	Masingale	San Luis Obispo
+boys	157	149	Round of 64	0	M	14-6	Abel	Blajas	Central	Christopher	Jordan	Exeter
+boys	157	150	Round of 64	0	F	3-0	Isaiah	Arredondo	Sanger	Dylon	Lund	Victor Valley
+boys	165	151	Round of 64	0	F	3-0	Sebastian	Arias	Brawley	Devin	Darter	Clovis East
+boys	165	152	Round of 64	0	M	14-2	Lucas	Valdez	El Camino	Christian	Timms	Vacaville
+boys	165	153	Round of 64	0	F	2-6	Mason	Watkins	Ponderosa	Daniel	Cassemiro	Capuchino
+boys	165	154	Round of 64	0	D	14-8	Maceson	Vasquez	Redwood	Addicus	Dansby	Buchanan
+boys	165	155	Round of 64	0	F	3-0	Carter	Hochman	Atascadero	Miguel	Salazar	Sanger
+boys	165	156	Round of 64	0	F	8-7	Cole	Moules	Aptos	Alex	Andre	Simi Valley
+boys	165	157	Round of 64	0	T	15-0	Lincoln	Casas	El Modena	Carter	Felix	Northview
+boys	165	158	Round of 64	0	F	3-0	Jonathan	Yanez	Madera South	Colton	King	Paso Robles
+boys	165	159	Round of 64	0	M	15-2	Dario	Ruiz	South Hills	Marcus	Gonzalez	Hesperia
+boys	165	160	Round of 64	0	F	9-2	Caden	Keith	Heritage	Leonidus	Chhav	Buchanan
+boys	165	161	Round of 64	0	D	16-10	Alexander	Sanchez	Camarillo	Seth	Henson	Mission Oak
+boys	165	162	Round of 64	0	D	10-9	Seth	Myers	Kerman	Anakin	Alderete	Bullard
+boys	165	163	Round of 64	0	F	7-0	Chase	Young	Del Oro	Joseph	Iredell	Carlsbad
+boys	175	164	Round of 64	0	F	5-2	Sam	Clement	Del Oro	William	Borgsmiller	San Luis Obispo
+boys	175	165	Round of 64	0	F	5-12	Logan	Castro	Kerman	Connor	Duel	Simi Valley
+boys	190	166	Round of 64	0	F	3-0	Nick	Werbrich	Harrison (out of state)	Alexander	Dominguez	Lemoore
+boys	190	167	Round of 64	0	F	7-0	Falcon	Briggs	Mt. Whitney	Nathaniel	Garcia	Monache
+boys	190	168	Round of 64	0	F	17-2	James	Emery	James Logan	Kaileb	Smith	Victor Valley
+boys	190	169	Round of 64	0	F	3-0	Raiden	Bishop	Buchanan	Caleb	Mihalcoe	Lemoore
+boys	190	170	Round of 64	0	M	16-2	Michael	Mendez	Righetti	Daniel	Garcia	Clovis
+boys	190	171	Round of 64	0	M	13-2	Nathan	Salazar	Cesar Chavez	Drake	Fields	Sanger
+boys	190	172	Round of 64	0	F	7-0	Brody	Macdonald	Elk Grove	Colton	Barnes	Anderson
+boys	215	173	Round of 64	0	F	7-0	Andre	Sandoval	Buchanan	Sebastian	Cerrillo	Madera
+boys	215	174	Round of 64	0	F	3-1	Edwin	Davis	Central	Zavier	Batista	Clovis East
+boys	215	175	Round of 64	0	M	15-1	Aidan	Tovar	Downey	Oscar	Olvera	Mission Oak
+boys	215	176	Round of 64	0	F	3-0	Elijah	Camacho	Merrill West	David	Miranda	Davis
+boys	215	177	Round of 64	0	M	15-4	Isaac	Garcia	James Logan	Noah	Yasko	Simi Valley
+boys	215	178	Round of 64	0	D	4-1	Saul	Paz	Buchanan	Isaac	Perez	Madera
+boys	215	179	Round of 64	0	F	6-1	Adrian	Valenzuela	Pioneer Valley	Justin	Gomez	Harrison (out of state)
+boys	215	180	Round of 64	0	D	9-3	Hector	Imperial	Turlock	Kenneth	Palacios	Freedom
+boys	215	181	Round of 64	0	D	5-4	Mikhail	Kmin	Aliso Niguel	Aiden	Yanez	Vacaville
+boys	215	182	Round of 64	0	F	3-8	Daniel	Schermer	Anderson	Evan	Carlos	Servite
+boys	285	183	Round of 64	0	F	6-1	Sammy	Seja	Buchanan	Abner	Castellanos	Clovis West
+boys	285	184	Round of 64	0	F	3-0	Ivan	Tapia	Merrill West	Robert	Beltran	Clovis West
+boys	106	185	Round of 32	0	T	19-3	Casey	Bittner	Palma	Noah	Medina	Vacaville
+boys	106	186	Round of 32	0	F	3-0	Rudy	Esparza	Hesperia	Samuel	Villarreal	Mt. Whitney
+boys	106	187	Round of 32	0	F	5-0	Dylan	Toy	Chaminade	Cole	Conley	Clovis East
+boys	106	188	Round of 32	0	F	9-2	Seth	Sobaje	Buchanan	Joshua	Xiong	Justin Garza
+boys	106	189	Round of 32	0	T	17-0	Aaron	Lopez	Clovis West	Bobby	Paiz	Turlock
+boys	106	190	Round of 32	0	F	3-0	Austin	Miller	Del Oro	Aiden	Alejo	Monache
+boys	106	191	Round of 32	0	F	7-4	Gabriel	Barraza	Coalinga	Jacob	De Guzman	San Luis Obispo
+boys	106	192	Round of 32	0	F	9-0	Arto	Khachatryan	Buchanan	Daniel	Acuna	Servite
+boys	106	193	Round of 32	0	T	19-2	Liam	Ringle	Harrison (out of state)	Xalvador	Garcia	Clovis West
+boys	106	194	Round of 32	0	F	3-0	David	Chetslov	Fountain Valley	Matthew	Vinet	Mt. Whitney
+boys	106	195	Round of 32	0	F	14-5	Sammy	Barajas	Downey	Tristen	Scott	Lemoore
+boys	106	196	Round of 32	0	T	15-0	Matthew	Boutchee	Hesperia	Phillip	Bonshire	South Hills
+boys	106	197	Round of 32	0	T	16-1	Caleb	Delfin	Bakersfield Christian	Manuel	Quintero	Edison
+boys	106	198	Round of 32	0	F	10-5	Adrian	De La Cruz Valenzuela	Pioneer Valley	Nathan	Castro	Bullard
+boys	106	199	Round of 32	0	F	2-0	Mohammad	Asefi	Davis	Fernando	Hernandez	Victor Valley
+boys	106	200	Round of 32	0	F	3-0	Aiden	Rosewarne	Buchanan	Cameron	Jingco	Simi Valley
+boys	113	201	Round of 32	0	F	19-4	Sebastian	Gutierrez	Buchanan	Brayden	Hankins	Redwood
+boys	113	202	Round of 32	0	F	3-0	Qusay	Altowiti	North Monterey County	David	Nguyen	Bella Vista
+boys	113	203	Round of 32	0	T	19-4	Jesse	Velasco	Fountain Valley	Misael	Gonzalez	Justin Garza
+boys	113	204	Round of 32	0	F	7-0	Eli	Mayer	Vacaville	Clayton	Miller	Del Oro
+boys	113	205	Round of 32	0	F	13-2	Aydann	Correa	Brawley	Lucas	Loew	San Luis Obispo
+boys	113	206	Round of 32	0	T	16-1	Urijah	Buentello	Sierra Pacific	Matix	Aguinaga	Exeter
+boys	113	207	Round of 32	0	T	16-0	Joseph	Cortez	Victor Valley	Cruz	Banuelos	Lincoln
+boys	113	208	Round of 32	0	F	9-4	Elham	Hashimi	Livermore	Micah	Pettis	Palma
+boys	113	209	Round of 32	0	T	24-8	Cameron	Bartlow	Placer	Marcus	Munoz	Redwood
+boys	113	210	Round of 32	0	T	19-1	Justin	Nguyen	Bella Vista	Israel	Morales	Pioneer Valley
+boys	113	211	Round of 32	0	F	9-11	Jason	Liau	Bellarmine Prep	Masao	Parsons	San Clemente
+boys	113	212	Round of 32	0	F	3-0	Niko	Selianitis	El Camino	Giovanni	Hernandez	El Modena
+boys	113	213	Round of 32	0	F	5-0	London	Gutierrez	Ponderosa	Logan	Tran	Granada
+boys	113	214	Round of 32	0	F	3-0	Bo	Barker	Buchanan	Josiah	Vasquez	Downey
+boys	113	215	Round of 32	0	F	5-0	Ryu	Davis	Merced	Pablo	Rivera	Edison
+boys	113	216	Round of 32	0	F	3-0	Greyson	Boner	Harrison (out of state)	Rj	Lim	Elk Grove
+boys	120	217	Round of 32	0	F	3-0	Thales	Silva	Buchanan	Christopher/Mason	Sizemore	Justin Garza
+boys	120	218	Consi-of-32-1	1	F	7-0	Tyce	Day	St. Joseph	Yari	Diaz	North Monterey County
+boys	120	219	Round of 32	0	F	3-0	Luke	Brand	Simi Valley	Adrian	Paz	Pioneer Valley
+boys	120	220	Round of 32	0	F	12-1	Jacob	Pham	Bellarmine Prep	Alex	Armijo	El Modena
+boys	120	221	Round of 32	0	F	3-0	Cristian	Bustos	Reedley	Titus	Pendelton	Vacaville
+boys	120	222	Round of 32	0	F	3-0	Joseph	Lund	Tracy	Vander	Gibson	Paso Robles
+boys	120	223	Round of 32	0	D	6-5	Jacob	Perkins	Harrison (out of state)	Waylon	Shroyer	Monache
+boys	120	224	Round of 32	0	M	15-5	Tristan	Reyes	Hesperia	Mason	Moua	Clovis South
+boys	120	225	Round of 32	0	F	14-1	Xavier	Garcia	Clovis West	Liam	Jackson	Aliso Niguel
+boys	120	226	Round of 32	0	M	11-1	Andrew	Reyes Jr.	Pacifica	Julian	Martinez	Justin Garza
+boys	120	227	Round of 32	0	T	15-0	Rikki	Keohavong	Buchanan	Dylan	Limon	St. Joseph
+boys	120	228	Round of 32	0	F	2-3	Lucas	Duran	Madera	Tirso	Cabitac	Capuchino
+boys	120	229	Round of 32	0	F	10-0	Caz	Baca	Servite	Clark	Fox	Ponderosa
+boys	120	230	Consi-of-32-1	1	F	3-0	Liem	Howard	Mt. Whitney	Zaiden	Gemperle	Turlock
+boys	120	231	Round of 32	0	T	19-3	Angel	Bombela	Redwood	Ace	That	Downey
+boys	120	232	Round of 32	0	D	4-0	William	McConnell	Elk Grove	Johnathan	Castillo	Central
+boys	120	233	Round of 32	0	F	7-3	Julien	Gomez	Victor Valley	Micah	Banderas	Merrill West
+boys	120	234	Round of 32	0	T	15-0	Aiden	Garcia	Palma	Maverick	Shamblin	Las Plumas
+boys	126	235	Round of 32	0	F	13-2	Zack	Samano	Fountain Valley	Billy	Green	Arroyo Grande
+boys	126	236	Round of 32	0	D	5-4	Logan	Hayashi	Clovis	Max	Mendoza	Redwood
+boys	126	237	Consi-of-32-1	1	D	8-5	Cyrus	Cruz	Pioneer Valley	Dylan	Felipe	Bellarmine Prep
+boys	126	238	Round of 32	0	F	3-0	Brock	Bogetti	Tracy	Jacob	Garcia	Madera South
+boys	126	239	Round of 32	0	F	3-0	Jesse	Chavez Jr.	Capuchino	Chris	Jimenez	Downey
+boys	126	240	Round of 32	0	F	6-1	Declan	Leonard	Del Oro	Aris	Gordon	Bella Vista
+boys	126	241	Round of 32	0	M	11-3	Jordan	Medrano	Cesar Chavez	Naoki	Angeles	Sierra Pacific
+boys	126	242	Round of 32	0	F	3-0	Jaiden	Palomino	Merrill West	Colsen	Camilli	Las Plumas
+boys	126	243	Round of 32	0	D	9-7	Caleb	Cisneros	Selma	Zephyr	Aubuchon	Carlsbad
+boys	126	244	Round of 32	0	T	20-3	Isaiah	Gonzaga	Elk Grove	Caiden	Avila	Madera
+boys	126	245	Round of 32	0	F	7-0	Atlas	Perez	Clovis	Jack	Duncan	San Clemente
+boys	126	246	Round of 32	0	F	10-4	Jeovanni	Guerrero	Clovis East	Luke	Farias	St. Joseph
+boys	126	247	Consi-of-32-1	1	F	11-4	Trent	Lopez	Vacaville	Mason	Vital	Clovis West
+boys	126	248	Round of 32	0	M	10-0	Carter	Sosa	Chaminade	Adam	Reziek	Livermore
+boys	126	249	Round of 32	0	T	16-0	Reshad	Ahmadi	James Logan	Luke	Auciello	Harrison (out of state)
+boys	126	250	Round of 32	0	F	2-0	Zackery	Dickison	Pacifica	Riley	Lor	Clovis South
+boys	126	251	Round of 32	0	D	9-6	Darien	Respicio	Lincoln	Nate	Myers	Kerman
+boys	126	252	Consi-of-32-1	1	T	15-0	Matthew	Adamo	Camarillo	Mason	Flores	Edison
+boys	126	253	Round of 32	0	D	11-9	Dominic	Cabot	Aptos	Elijah	Butler	Northview
+boys	132	254	Round of 32	0	MF	0-0	Eli	Berry	Del Oro	Joey	Guanella	Windsor
+boys	132	255	Consi-of-32-1	1	F	3-0	Diego	Gamez	Clovis	Arius	Karp	Paso Robles
+boys	132	256	Round of 32	0	M	11-1	Steven	Velasco	Victor Valley	Colton	Castle	Buchanan
+boys	132	257	Consi-of-32-1	1	M	9-1	Aden	Sierra	Sanger	Elijio	Gutierrez	Merced
+boys	132	258	Round of 32	0	F	8-4	Jovani	Sandoval	Elk Grove	Mason	Pecoff	Vacaville
+boys	132	259	Consi-of-32-1	1	F	3-5	Gavin	Nelms	Porterville	Riley	Schulz	El Modena
+boys	132	260	Round of 32	0	F	16-2	Elias	Flores	Northview	Brenden	Siu	Capuchino
+boys	132	261	Round of 32	0	F	6-1	Kobe	Negrete	Redwood	Gavin	Olivas	Mt. Whitney
+boys	132	262	Consi-of-32-1	1	F	3-0	Landon	Lake	Clovis	Jaxston	Geis	Harrison (out of state)
+boys	132	263	Round of 32	0	F	10-0	Grant	Langstaff	Granada	Matthew	Ramos	Exeter
+boys	132	264	Round of 32	0	D	5-4	Brakstyn	Herrera	Sierra Pacific	Myles	Keener	Camarillo
+boys	132	265	Consi-of-32-1	1	F	6-0	Briton	Brown	Aliso Niguel	Michael	Cantu	Kerman
+boys	132	266	Round of 32	0	F	7-0	Jonah	Rusca	Reedley	Rivaan	Balyan	Simi Valley
+boys	132	267	Round of 32	0	F	3-0	Nate	Mitchell	Del Oro	Xavier	Trinidad	Merced
+boys	132	268	Round of 32	0	F	10-0	Luis	Garcia	Victor Valley	Xavier	Ibarra	North Monterey County
+boys	132	269	Round of 32	0	F	6-0	Santiago	Valdez-Pinon	San Clemente	Reuben	Hernandez	St. Joseph
+boys	132	270	Round of 32	0	F	3-0	Manuel	Gutierrez	Selma	Benjamin	Rodriguez	Hesperia
+boys	132	271	Consi-of-32-1	1	F	4-6	Logan	Pina	Roosevelt	Riley	Araki	Mission Oak
+boys	132	272	Round of 32	0	F	3-0	Cole	Cronan	Turlock	Matthew	Cass	South Hills
+boys	132	273	Consi-of-32-1	1	F	7-0	Michael	Sheen	Clovis	Chase	Nyznyk	San Luis Obispo
+boys	132	274	Round of 32	0	T	15-0	Robert	Estrada	Buchanan	Jayce	Gravitt	Bella Vista
+boys	132	275	Round of 32	0	T	16-0	William	Allen	Lincoln	Mokhtar	Sultani	Davis
+boys	132	276	Consi-of-32-1	1	T	17-1	Jessie	Garcia	Merrill West	Ryan	Gardener	Las Plumas
+boys	132	277	Round of 32	0	D	8-5	Massimo	Ortiz	Servite	Malachi	Pettis	Palma
+boys	132	278	Consi-of-32-1	1	F	7-0	Steven	Martinez	Righetti	Sean	Ernst	Carlsbad
+boys	138	279	Round of 32	0	T	22-5	Vinnie	Gutierrez	Fountain Valley	Cooper	Carling	Ponderosa
+boys	138	280	Round of 32	0	T	19-1	Frank	Lopez	Buchanan	Benny	Lopez	Paso Robles
+boys	138	281	Round of 32	0	T	21-2	Cj	Lopez	Elk Grove	Caleb	Thompson	San Clemente
+boys	138	282	Round of 32	0	T	19-2	John	Benitez	Redwood	Bodie	Clarke	Clovis West
+boys	138	283	Consi-of-32-1	1	F	8-0	Vincent	Mannion	Clovis East	Juan	Cerpas	St. Joseph
+boys	138	284	Round of 32	0	F	6-0	Raiden	Martinez	Aliso Niguel	Minor	Lemos	Roosevelt
+boys	138	285	Round of 32	0	T	15-0	Matt	Villalobos	Downey	Joseph	Mateo Alavez	Arroyo Grande
+boys	138	286	Consi-of-32-1	1	F	3-0	Raiden	Hackett	Atascadero	Aaron	Medina	Hesperia
+boys	138	287	Round of 32	0	F	6-1	Sean	Meeker	Simi Valley	Julian	Aguinaga	Las Plumas
+boys	138	288	Round of 32	0	F	9-2	Caine	Martin	Camarillo	Farren	Nielsen	Righetti
+boys	138	289	Round of 32	0	M	8-0	Connor	Niehaus	Harrison (out of state)	Michael	Hall	Ponderosa
+boys	138	290	Consi-of-32-1	1	MF	0-0	Johnny	Tabarez	Paso Robles	Brett	Crowley	Vacaville
+boys	138	291	Round of 32	0	F	7-0	Syrus	Saunders	Buchanan	Steve	Oliver	Northview
+boys	138	292	Round of 32	0	F	3-0	Jonathan	Gomez	Madera	Jose	Suazo Jr.	El Modena
+boys	138	293	Round of 32	0	F	3-0	Robert	Garcia	Servite	Gaberiel	Cecilio	Tracy
+boys	138	294	Round of 32	0	F	13-0	Aeden	Ortega	El Diamante	Isaiah	Peterson-Moore	Granada
+boys	138	295	Round of 32	0	D	12-7	Benson	Tanner	Del Oro	Kaiser	Zechariahs	Monache
+boys	138	296	Round of 32	0	D	8-5	Silas	Preciado	Edison	Shadrach	Jara	Bakersfield Christian
+boys	138	297	Round of 32	0	D	2-0	Elias	Castaneda	Bella Vista	Davin	Iiams	Victor Valley
+boys	138	298	Consi-of-32-1	1	M	14-2	Jesus	Garcia	Sanger	Carmelo	Lagana	Palma
+boys	144	299	Round of 32	0	F	3-0	Kavi	Garvey	Fountain Valley	Julien	Brillantes	Elk Grove
+boys	144	300	Round of 32	0	M	10-2	Coleman	Smith	Redwood	Adian	Lopez	Northview
+boys	144	301	Round of 32	0	T	16-1	Richard	Mujagic	Bella Vista	Dylan	Lange	Livermore
+boys	144	302	Round of 32	0	D	13-6	Sam	Lawhon	Harrison (out of state)	Luke	Broadhurst	Del Oro
+boys	144	303	Round of 32	0	F	7-0	Cole	Schmidt	Windsor	Daniel	Espitia	South Hills
+boys	144	304	Round of 32	0	T	16-0	Micah	Peru	Camarillo	Michael	Trejo	Atascadero
+boys	144	305	Consi-of-32-1	1	F	4-0	Rylan	Bryant	Lincoln	Brennen	Cardenas	Sanger
+boys	144	306	Round of 32	0	F	3-0	Urijah	Reymond	Victor Valley	Elijah	Lopez	Davis
+boys	144	307	Round of 32	0	F	14-10	Isaiah	Mendez	Righetti	Charles	Collins	Carlsbad
+boys	144	308	Round of 32	0	T	16-1	Cruz	Contreras	Aptos	Daylen	Patterson	Justin Garza
+boys	144	309	Round of 32	0	D	4-3	Matt	Powers	Bella Vista	Jake	Hocker	Elk Grove
+boys	144	310	Round of 32	0	T	17-0	Sam	Cordero	El Modena	Sean	Hennessey	Capuchino
+boys	144	311	Round of 32	0	F	13-2	Ruben	Gonzales	Servite	Brooks	Howard	Clovis West
+boys	144	312	Round of 32	0	F	7-0	Carlos	Telly	Las Plumas	Saul	Coronado	Paso Robles
+boys	144	313	Round of 32	0	F	5-13	Marco	Toralez	Kingsburg	Ayden	Yip	Ponderosa
+boys	144	314	Round of 32	0	T	17-1	Trent	Meraw	Aliso Niguel	Enrique	Estrada	Hesperia
+boys	144	315	Round of 32	0	T	18-3	Joseph	Albert	Everett Alvarez	Jack	Gonzalez	Merced
+boys	150	316	Round of 32	0	T	17-2	Roman	Zelenka	Carlsbad	Noel	Mendez	Buchanan
+boys	150	317	Round of 32	0	T	19-3	Vincente	Espinoza-Ruiz	Righetti	Anthony	Reyes	Pioneer Valley
+boys	150	318	Round of 32	0	F	7-1	Cole	O`Brien	Ponderosa	Ryan	De Luz	Paso Robles
+boys	150	319	Round of 32	0	D	7-4	Joshua	Rodriguez	Merrill West	Cole	Johnston	Arroyo Grande
+boys	150	320	Consi-of-32-1	1	F	6-0	Nathaniel	Lopez	Mt. Whitney	Mateo	Medina	Del Oro
+boys	150	321	Round of 32	0	F	6-1	Ace	Gibson	Simi Valley	Nolan	Smither	Reedley
+boys	150	322	Round of 32	0	F	1-5	Caleb	Cooper	Atascadero	Uriah	Cruz	Central
+boys	150	323	Round of 32	0	T	16-1	Jeremiah	Flores	Victor Valley	Alex	Decastro	James Logan
+boys	150	324	Round of 32	0	F	14-0	Gabriel	Champagne	Davis	Ryker	Pagenkopp	Las Plumas
+boys	150	325	Round of 32	0	T	16-0	Michael	Disa Scott	Freedom	Timmy	Besmer	Buchanan
+boys	150	326	Round of 32	0	F	2-3	Bryson	Floyd	San Clemente	Grayson	Clopton	Clovis
+boys	150	327	Round of 32	0	T	17-2	Joshua	Flynt	Clovis East	Bruce	Tepox	El Modena
+boys	150	328	Round of 32	0	F	9-5	Anjelo	Reyes	Madera	Aaden	Del Toro	Clovis West
+boys	150	329	Round of 32	0	F	3-1	Riley	Nilsen	Placer	Mattius	Gonzalez	Turlock
+boys	150	330	Round of 32	0	F	13-0	Osiris	Dossey	Heritage	Maxwell	Brauch	Harrison (out of state)
+boys	150	331	Round of 32	0	F	3-0	Nathaniel	Moreno	Camarillo	Adam	Alvarez	Selma
+boys	150	332	Round of 32	0	T	19-4	Rasik	Garvey	Fountain Valley	Delsin	Eubanks	Edison
+boys	157	333	Round of 32	0	F	11-1	Christian	Stoeber	Fountain Valley	Adam	Mariche	El Modena
+boys	157	334	Round of 32	0	M	10-0	Demian	Garcia	Vacaville	Ian	Thompson	San Clemente
+boys	157	335	Round of 32	0	F	2-3	Jordan	Maldonado	Redwood	Nathan	Ortiz	Northview
+boys	157	336	Round of 32	0	F	17-4	Ayden	Schlotthauer	Clovis	James	Newton-Busalacchi	El Camino
+boys	157	337	Round of 32	0	M	8-0	Landon	Nelms	Carlsbad	Xavier	Kimbrough	Ponderosa
+boys	157	338	Round of 32	0	D	10-7	Corbin	Smith	Harrison (out of state)	Uriel	Hernandez	Madera South
+boys	157	339	Round of 32	0	F	3-0	Vladimir	Cuellar	Reedley	Isaiah	Ramirez	Lemoore
+boys	157	340	Round of 32	0	F	10-1	Diego	Montalvo	Buchanan	Owen	Garrett	Atascadero
+boys	157	341	Round of 32	0	T	20-3	Cooper	Sheesley	Del Oro	Madden	Martinez	Clovis
+boys	157	342	Round of 32	0	F	10-1	David	Medina	Camarillo	Matthew	Diaz	Pioneer Valley
+boys	157	343	Round of 32	0	T	16-1	Jesus	Lucas-Beltran	Madera	Ceaser	Soto	Clovis West
+boys	157	344	Round of 32	0	F	3-0	Jack	Giangrasso	Vacaville	Eric	Elola	Livermore
+boys	157	345	Round of 32	0	F	7-0	Hunter	Artim	Servite	Marcos	Nunez	Coalinga
+boys	157	346	Round of 32	0	F	3-0	Maximus	Kiriakos	Hesperia	Abel	Blajas	Central
+boys	157	347	Round of 32	0	T	16-0	Bridger	Stephens	Bret Harte	Isaiah	Arredondo	Sanger
+boys	157	348	Round of 32	0	F	3-0	Charlie	Herrington	Granada	Sebastian	Silva	Palma
+boys	165	349	Round of 32	0	F	3-0	Owen	Dennis	Harrison (out of state)	Sam	Murchison	Buchanan
+boys	165	350	Round of 32	0	D	5-0	Alejandro	Bonilla	El Modena	Sebastian	Arias	Brawley
+boys	165	351	Round of 32	0	M	14-0	Shane	Petty	Turlock	Lucas	Valdez	El Camino
+boys	165	352	Round of 32	0	F	11-0	Daniel	Navarro	Servite	Mason	Watkins	Ponderosa
+boys	165	353	Round of 32	0	T	19-2	Maceson	Vasquez	Redwood	Sebastian	Espinoza	Kingsburg
+boys	165	354	Round of 32	0	F	9-4	Randy	Lopez	Clovis	Blake	Schafer	San Luis Obispo
+boys	165	355	Round of 32	0	F	11-8	Carter	Hochman	Atascadero	Roy	Bronola	Aliso Niguel
+boys	165	356	Round of 32	0	F	3-0	Cole	Moules	Aptos	Jacob	Higuera	Victor Valley
+boys	165	357	Round of 32	0	F	10-0	Lincoln	Casas	El Modena	Xavier	Guiterrez	Justin Garza
+boys	165	358	Round of 32	0	MF	3-0	Anthony	Decanio	Clovis West	Eric	Ruelas	Madera
+boys	165	359	Round of 32	0	T	16-0	Jaxson	Tanner	Granada	Jonathan	Yanez	Madera South
+boys	165	360	Round of 32	0	D	7-5	Dario	Ruiz	South Hills	Owen	Campos	Lemoore
+boys	165	361	Round of 32	0	F	5-0	Caden	Keith	Heritage	Jorge	Soria	Downey
+boys	165	362	Round of 32	0	M	11-3	Jamie	Rodriguez	Righetti	Alexander	Sanchez	Camarillo
+boys	165	363	Round of 32	0	M	15-3	Brice	Randlegranderson	Edison	Seth	Myers	Kerman
+boys	165	364	Round of 32	0	F	6-1	Chase	Young	Del Oro	Nathan	Colombo	Las Plumas
+boys	175	365	Round of 32	0	F	20-2	Brayden	Carson	Fountain Valley	Marcel	Lopez	Mt. Whitney
+boys	175	366	Round of 32	0	F	7-3	Ethan	Viramontes	Northview	Tyler	Cruz	Capuchino
+boys	175	367	Round of 32	0	D	9-8	Henry	Murillo	Madera South	Chris	Melgar	Paso Robles
+boys	175	368	Round of 32	0	D	7-2	Carlos	Zaragoza	Brawley	Conner	Ashbaugh	Turlock
+boys	175	369	Round of 32	0	M	8-0	Robert	Oganyan	Buchanan	Sam	Clement	Del Oro
+boys	175	370	Round of 32	0	T	18-1	Travis	Sepulveda	Selma	Julio	Garza	Coalinga
+boys	175	371	Round of 32	0	D	9-4	Horacio	Jacuinde	Bullard	Cristian	Arreola	Sanger
+boys	175	372	Round of 32	0	F	13-0	Jack	Latta	Minarets	Kyler	Buehner	Merced
+boys	175	373	Round of 32	0	F	7-0	Jeremy	Valdez	Servite	Logan	Buell	Mt. Whitney
+boys	175	374	Round of 32	0	F	8-0	Isaac	Olivera	Pioneer Valley	Nate	Rodriguez	Porterville
+boys	175	375	Round of 32	0	M	15-4	Izzy	Taylor	Harrison (out of state)	Charles	Wilson	Freedom
+boys	175	376	Round of 32	0	T	17-1	John	Venegas	Victor Valley	David	Castro	Hesperia
+boys	175	377	Round of 32	0	F	10-0	Dan	Monier	Ponderosa	Lucas	Michel	Aliso Niguel
+boys	175	378	Round of 32	0	INJ	0-0	Izaak	Reyes	Redwood	Maverick	Ingels	Atascadero
+boys	175	379	Round of 32	0	F	5-2	Gabriel	Alire	Lincoln	Rylan	Chittaphong	Edison
+boys	175	380	Round of 32	0	F	5-0	Rex	Topete	South Hills	Logan	Castro	Kerman
+boys	190	381	Round of 32	0	F	3-0	Nick	Werbrich	Harrison (out of state)	Louis	Prieto	Servite
+boys	190	382	Round of 32	0	F	7-0	Ethan	Amabisca	Clovis East	Joe	Samperi	San Clemente
+boys	190	383	Round of 32	0	D	12-9	Kyle	Munoz	Lincoln	Elijah	Cuison	Tracy
+boys	190	384	Round of 32	0	F	11-0	Issac	Wilder	Redwood	Ivan	Hernandez	Capuchino
+boys	190	385	Round of 32	0	T	18-1	Jacob	Martinez	Palma	Yandell	Reyes	Turlock
+boys	190	386	Round of 32	0	F	14-1	Falcon	Briggs	Mt. Whitney	Micah	Ekizian	Kingsburg
+boys	190	387	Round of 32	0	T	15-0	Xavier	Nunez	Exeter	Charlie	Foreman	Hesperia
+boys	190	388	Round of 32	0	F	0-0	James	Emery	James Logan	Adonis	Mendoza	Central
+boys	190	389	Round of 32	0	F	3-0	Raiden	Bishop	Buchanan	Leo	Mendez	Servite
+boys	190	390	Round of 32	0	F	4-6	Adrian	Hernandez	Madera	Max	Campbell	Ponderosa
+boys	190	391	Round of 32	0	M	13-1	Osvaldo	Flores	Madera South	Tyson	Ahumada	Paso Robles
+boys	190	392	Round of 32	0	M	12-2	Michael	Mendez	Righetti	Luca	Anniccherro	Granada
+boys	190	393	Round of 32	0	F	9-2	Logan	Hewitt	Buchanan	Arturo	Centeno	Coalinga
+boys	190	394	Round of 32	0	F	7-1	Nathan	Salazar	Cesar Chavez	Robert	Whittle	Minarets
+boys	190	395	Round of 32	0	F	5-2	Dylan	Sprinkles	Simi Valley	Brody	Macdonald	Elk Grove
+boys	190	396	Round of 32	0	F	3-0	Mason	McDonnell	Fountain Valley	Silas	Mix	Las Plumas
+boys	215	397	Round of 32	0	F	3-0	Andre	Sandoval	Buchanan	Cam	Williams	Harrison (out of state)
+boys	215	398	Round of 32	0	F	4-0	Emmanuel	Galicia	Redwood	Marcos	Medina	North Monterey County
+boys	215	399	Round of 32	0	M	11-2	Edwin	Davis	Central	Ashton	Wirkus	Paso Robles
+boys	215	400	Round of 32	0	F	3-0	Jeremiah	Alcantara	Northview	Romel	Calabitin	Monache
+boys	215	401	Round of 32	0	D	7-3	Odell	Jones	Clovis West	Alejandro	Gonzalez	Buchanan
+boys	215	402	Round of 32	0	M	13-3	Aidan	Tovar	Downey	Vince	Rodarte	South Hills
+boys	215	403	Round of 32	0	F	3-0	Jaxon	Burgess	Sanger	Elijah	Camacho	Merrill West
+boys	215	404	Round of 32	0	D	9-6	Isaac	Garcia	James Logan	Tobias	Siegler	Bret Harte
+boys	215	405	Round of 32	0	D	4-2	Bernie	Phillips	Palma	Saul	Paz	Buchanan
+boys	215	406	Round of 32	0	F	3-0	Adrian	Valenzuela	Pioneer Valley	Rodolfo	Pena	Brawley
+boys	215	407	Round of 32	0	D	8-4	Mitchell	Landvogt	San Luis Obispo	Hector	Imperial	Turlock
+boys	215	408	Round of 32	0	F	7-0	Gabe	Huerta	El Modena	Logan	Nicholson	Clovis
+boys	215	409	Round of 32	0	F	1-0	Danny	Rodriguez Venegas	Victor Valley	Brandon Jacob	Heredia	Coalinga
+boys	215	410	Round of 32	0	F	3-0	Mikhail	Kmin	Aliso Niguel	Will	Hedrick	Bella Vista
+boys	215	411	Round of 32	0	F	6-3	Daniel	Schermer	Anderson	Cameron	Fryer	Las Plumas
+boys	215	412	Round of 32	0	F	3-0	Christian	Tapia	Porterville	Aaron	Flores	Righetti
+boys	285	413	Round of 32	0	F	3-0	Sammy	Seja	Buchanan	Levi	Auciello	Harrison (out of state)
+boys	285	414	Round of 32	0	F	3-0	William	Sherwood	Clovis	Jonah	Angulo	Pioneer Valley
+boys	285	415	Round of 32	0	F	6-0	James	Hayden	Bellarmine Prep	Conner	Fryer	Las Plumas
+boys	285	416	Round of 32	0	F	5-0	Michael	Rivas	Northview	Ty	Sandoval	Brawley
+boys	285	417	Round of 32	0	F	6-0	Gabriel	Attia	San Lorenzo Valley	Chad	Sanchez	Clovis East
+boys	285	418	Round of 32	0	F	3-0	Andrew	Henderson	Granada	Jose	Tapia	Monache
+boys	285	419	Round of 32	0	M	15-1	Ronin	Lorona	Bullard	Arian	Hamedany	Aliso Niguel
+boys	285	420	Round of 32	0	F	3-0	Zander	West	Victor Valley	Bryce	Whittaker	Simi Valley
+boys	285	421	Round of 32	0	D	1-0	Ivan	Tapia	Merrill West	Darius	Silz	Harrison (out of state)
+boys	285	422	Round of 32	0	F	9-3	Kenny	Jacobus	Paso Robles	Edgar	Rios	Ponderosa
+boys	285	423	Round of 32	0	F	3-0	Elijah	Hernandez	Arroyo Grande	Peter	Garza	Lemoore
+boys	285	424	Round of 32	0	F	3-0	Ezekiel	Lucero	Northview	Noah	Lopez	South Hills
+boys	285	425	Round of 32	0	F	0-0	Maximus	Madrigal	Servite	Michael	Roque	Selma
+boys	285	426	Round of 32	0	F	7-1	Booker	Gamboa Jr.	El Modena	David	Sandoval	Atascadero
+boys	285	427	Round of 32	0	F	5-6	Chase	Peets	Anderson	Adrian	Deleon	Central
+boys	285	428	Round of 32	0	F	16-2	Andrew	Arroyo	Clovis	Max	Lomboy	Palma
+boys	106	429	Consi-of-32-2	1	F	0-8	Cameron	Jingco	Simi Valley	Nolan	Olive	Harrison (out of state)
+boys	106	430	Consi-of-32-2	1	F	3-0	Ajay	Limon	Northview	Nathan	Castro	Bullard
+boys	106	431	Consi-of-32-2	1	T	23-6	Nathan	Gastelum	Madera South	Manuel	Quintero	Edison
+boys	106	432	Consi-of-32-2	1	T	18-1	Tristen	Scott	Lemoore	Andre	Paulina	Kingsburg
+boys	106	433	Consi-of-32-2	1	F	11-3	Xalvador	Garcia	Clovis West	Teegan	Glasmeier	Atascadero
+boys	106	434	Consi-of-32-2	1	F	5-0	Daniel	Acuna	Servite	Landon	Wakabayashi	Vacaville
+boys	106	435	Consi-of-32-2	1	T	17-0	Alex	Stafford	Ponderosa	Aiden	Alejo	Monache
+boys	106	436	Consi-of-32-2	1	F	3-0	Ian	Lopez	Central	Joshua	Xiong	Justin Garza
+boys	106	437	Consi-of-32-2	1	F	5-5	Nathan	Gonzales	Sanger	Cole	Conley	Clovis East
+boys	106	438	Consi-of-32-2	1	D	9-5	Christopher	Adame-Contreras	Merced	Samuel	Villarreal	Mt. Whitney
+boys	106	439	Consi-of-32-2	1	D	9-3	Luke	Amaya	Monache	Noah	Medina	Vacaville
+boys	113	440	Consi-of-32-2	1	T	17-0	Rj	Lim	Elk Grove	Jaedin	Chin	El Camino
+boys	113	441	Consi-of-32-2	1	F	13-2	Josh	Morataya	Hesperia	Pablo	Rivera	Edison
+boys	113	442	Consi-of-32-2	1	M	11-0	Josiah	Vasquez	Downey	Levi	Lewis	Turlock
+boys	113	443	Consi-of-32-2	1	D	8-6	Logan	Tran	Granada	Josiah	Lopez	Kingsburg
+boys	113	444	Consi-of-32-2	1	D	6-3	Masao	Parsons	San Clemente	Kyle	Iwohara	Aliso Niguel
+boys	113	445	Consi-of-32-2	1	D	12-8	Israel	Morales	Pioneer Valley	Ryan	Pejsa	Las Plumas
+boys	113	446	Consi-of-32-2	1	F	4-3	Marcus	Munoz	Redwood	Johnny	Almagure	Righetti
+boys	113	447	Consi-of-32-2	1	D	11-4	Micah	Pettis	Palma	Isaac	Olivares	Hesperia
+boys	113	448	Consi-of-32-2	1	MF	0-0	Maxwell	Matito	Northview	Matix	Aguinaga	Exeter
+boys	113	449	Consi-of-32-2	1	D	7-6	Yaser	Quintero	Madera	Lucas	Loew	San Luis Obispo
+boys	113	450	Consi-of-32-2	1	F	14-2	Jonas	Suarez	Selma	Clayton	Miller	Del Oro
+boys	113	451	Consi-of-32-2	1	F	9-0	David	Nguyen	Bella Vista	James	Mendoza	Sanger
+boys	113	452	Consi-of-32-2	1	F	14-3	Brayden	Hankins	Redwood	Sharha	Omarzai	Davis
+boys	120	453	Consi-of-32-2	1	F	6-1	Tyce	Day	St. Joseph	Maverick	Shamblin	Las Plumas
+boys	120	454	Consi-of-32-2	1	MF	0-0	Julius	Jean	Merced	Micah	Banderas	Merrill West
+boys	120	455	Consi-of-32-2	1	D	5-2	Johnathan	Castillo	Central	Frank	Ramirez	Brawley
+boys	120	456	Consi-of-32-2	1	F	10-0	Ace	That	Downey	Daniel	Robles	Porterville
+boys	120	457	Consi-of-32-2	1	F	17-14	Clark	Fox	Ponderosa	Daniel	Salinas	Arroyo Grande
+boys	120	458	Consi-of-32-2	1	M	19-8	Tirso	Cabitac	Capuchino	Vardaan	Atwal	Granada
+boys	120	459	Consi-of-32-2	1	M	13-1	John	Paredes	South Hills	Dylan	Limon	St. Joseph
+boys	120	460	Consi-of-32-2	1	F	6-0	Julian	Martinez	Justin Garza	Ethan	Gonzales	Exeter
+boys	120	461	Consi-of-32-2	1	F	7-0	Liam	Jackson	Aliso Niguel	Jorge	Ramirez	North Monterey County
+boys	120	462	Consi-of-32-2	1	F	10-1	Mason	Moua	Clovis South	Tyran	Jean	Merced
+boys	120	463	Consi-of-32-2	1	F	3-0	Zac	Sklov	Simi Valley	Waylon	Shroyer	Monache
+boys	120	464	Consi-of-32-2	1	D	17-11	Vander	Gibson	Paso Robles	Liem	Howard	Mt. Whitney
+boys	120	465	Consi-of-32-2	1	F	9-0	Titus	Pendelton	Vacaville	Matthew	Benavides	Mission Oak
+boys	120	466	Consi-of-32-2	1	M	11-0	Demetrius	Mendoza	Kerman	Alex	Armijo	El Modena
+boys	120	467	Consi-of-32-2	1	F	3-5	Sylas	McClary	Davis	Adrian	Paz	Pioneer Valley
+boys	120	468	Consi-of-32-2	1	D	14-9	Isiaha	Ybarra	Righetti	Christopher/Mason	Sizemore	Justin Garza
+boys	126	469	Consi-of-32-2	1	F	0-0	Elijah	Butler	Northview	Tony	Dominguez	Madera
+boys	126	470	Consi-of-32-2	1	F	3-0	Nate	Myers	Kerman	Cyrus	Cruz	Pioneer Valley
+boys	126	471	Consi-of-32-2	1	F	9-0	Sebastian	Cisneros	Buchanan	Riley	Lor	Clovis South
+boys	126	472	Consi-of-32-2	1	F	0-0	Luke	Auciello	Harrison (out of state)	Nathaniel	Lopez	Granada
+boys	126	473	Consi-of-32-2	1	D	9-6	Isaac	Tessier	South Hills	Adam	Reziek	Livermore
+boys	126	474	Consi-of-32-2	1	M	10-2	Adam	Mora	Servite	Luke	Farias	St. Joseph
+boys	126	475	Consi-of-32-2	1	MF	0-0	Mason	Thor	Merced	Jack	Duncan	San Clemente
+boys	126	476	Consi-of-32-2	1	F	12-0	Caiden	Avila	Madera	Ernest	Varela	Palma
+boys	126	477	Consi-of-32-2	1	D	2-0	Zephyr	Aubuchon	Carlsbad	Wyatt	Valice	Del Oro
+boys	126	478	Consi-of-32-2	1	D	8-6	Levi	Pedila	Arroyo Grande	Colsen	Camilli	Las Plumas
+boys	126	479	Consi-of-32-2	1	M	13-5	Naoki	Angeles	Sierra Pacific	Trent	Lopez	Vacaville
+boys	126	480	Consi-of-32-2	1	T	17-1	Aris	Gordon	Bella Vista	Anthony	Maldonado	Paso Robles
+boys	126	481	Consi-of-32-2	1	M	11-0	Chris	Jimenez	Downey	Jason	Olivas	Reedley
+boys	126	482	Consi-of-32-2	1	T	17-2	Mario	Calderon	Central	Jacob	Garcia	Madera South
+boys	126	483	Consi-of-32-2	1	F	11-1	Max	Mendoza	Redwood	Matthew	Adamo	Camarillo
+boys	126	484	Consi-of-32-2	1	F	5-0	Billy	Green	Arroyo Grande	Aaron	Mendoza	Victor Valley
+boys	132	485	Consi-of-32-2	1	F	0-3	Diego	Gamez	Clovis	Malachi	Pettis	Palma
+boys	132	486	Consi-of-32-2	1	F	16-7	Mokhtar	Sultani	Davis	Aden	Sierra	Sanger
+boys	132	487	Consi-of-32-2	1	D	8-2	Jayce	Gravitt	Bella Vista	Gavin	Nelms	Porterville
+boys	132	488	Consi-of-32-2	1	D	5-2	Xavier	Perez	Kingsburg	Matthew	Cass	South Hills
+boys	132	489	Consi-of-32-2	1	F	6-5	Benjamin	Rodriguez	Hesperia	Landon	Lake	Clovis
+boys	132	490	Consi-of-32-2	1	F	6-0	Michael	Castro	Monache	Reuben	Hernandez	St. Joseph
+boys	132	491	Consi-of-32-2	1	F	3-0	Briton	Brown	Aliso Niguel	Xavier	Ibarra	North Monterey County
+boys	132	492	Consi-of-32-2	1	T	17-1	Xavier	Trinidad	Merced	Darren	Helberg	Anderson
+boys	132	493	Consi-of-32-2	1	F	15-2	Jayden	Espinoza	Paso Robles	Rivaan	Balyan	Simi Valley
+boys	132	494	Consi-of-32-2	1	D	5-1	Myles	Keener	Camarillo	Paul	Portugal	Elk Grove
+boys	132	495	Consi-of-32-2	1	F	3-0	Matthew	Ramos	Exeter	Aven	Gamboa	Justin Garza
+boys	132	496	Consi-of-32-2	1	F	20-14	Logan	Pina	Roosevelt	Gavin	Olivas	Mt. Whitney
+boys	132	497	Consi-of-32-2	1	F	6-2	Michael	Sheen	Clovis	Brenden	Siu	Capuchino
+boys	132	498	Consi-of-32-2	1	F	3-0	Mason	Pecoff	Vacaville	Tin Tin	Huy	Atascadero
+boys	132	499	Consi-of-32-2	1	F	7-0	Colton	Castle	Buchanan	Jessie	Garcia	Merrill West
+boys	132	500	Consi-of-32-2	1	MF	0-0	Steven	Martinez	Righetti	Joey	Guanella	Windsor
+boys	138	501	Consi-of-32-2	1	D	10-4	Davin	Iiams	Victor Valley	David	Clark	Vacaville
+boys	138	502	Consi-of-32-2	1	D	12-6	Shadrach	Jara	Bakersfield Christian	Frankie	Sandoval	Clovis
+boys	138	503	Consi-of-32-2	1	F	14-9	Kaiser	Zechariahs	Monache	Frankie	Hernandez	Pioneer Valley
+boys	138	504	Consi-of-32-2	1	T	16-1	Isaiah	Peterson-Moore	Granada	Vincent	Mannion	Clovis East
+boys	138	505	Consi-of-32-2	1	F	5-4	Gaberiel	Cecilio	Tracy	Christian	Leyva	Turlock
+boys	138	506	Consi-of-32-2	1	F	3-0	Raiden	Hackett	Atascadero	Jose	Suazo Jr.	El Modena
+boys	138	507	Consi-of-32-2	1	F	9-1	Steve	Oliver	Northview	Robert	Toro	Kerman
+boys	138	508	Consi-of-32-2	1	F	12-2	Michael	Hall	Ponderosa	Rikuto	Takahashi	Carlsbad
+boys	138	509	Consi-of-32-2	1	D	6-2	Farren	Nielsen	Righetti	Johnny	Tabarez	Paso Robles
+boys	138	510	Consi-of-32-2	1	F	6-0	Hudson	Snavely	Clovis	Julian	Aguinaga	Las Plumas
+boys	138	511	Consi-of-32-2	1	F	12-0	Joseph	Mateo Alavez	Arroyo Grande	Anthony	Querubin	Freedom
+boys	138	512	Consi-of-32-2	1	T	15-0	Minor	Lemos	Roosevelt	Ronin	Blackner	Capuchino
+boys	138	513	Consi-of-32-2	1	F	5-0	Bodie	Clarke	Clovis West	Michael	Tabarez	Madera South
+boys	138	514	Consi-of-32-2	1	T	18-2	Angel	Zefarino	Reedley	Caleb	Thompson	San Clemente
+boys	138	515	Consi-of-32-2	1	F	16-18	Benny	Lopez	Paso Robles	Raymond	Bragg	Lincoln
+boys	138	516	Consi-of-32-2	1	F	3-0	Cooper	Carling	Ponderosa	Jesus	Garcia	Sanger
+boys	144	517	Consi-of-32-2	1	T	15-0	Jack	Gonzalez	Merced	Armaanpreet	Singh	Justin Garza
+boys	144	518	Consi-of-32-2	1	M	14-0	Blake	Jones	Vacaville	Enrique	Estrada	Hesperia
+boys	144	519	Consi-of-32-2	1	F	8-0	Ayden	Yip	Ponderosa	Nasser	Alazab	Freedom
+boys	144	520	Consi-of-32-2	1	T	16-1	Andrew	Gomez	Granada	Saul	Coronado	Paso Robles
+boys	144	521	Consi-of-32-2	1	MF	0-0	Cristobal	Mares	North Monterey County	Brooks	Howard	Clovis West
+boys	144	522	Consi-of-32-2	1	F	15-7	Rylan	Bryant	Lincoln	Sean	Hennessey	Capuchino
+boys	144	523	Consi-of-32-2	1	T	17-1	Jake	Hocker	Elk Grove	Rylyn	Nugent	Anderson
+boys	144	524	Consi-of-32-2	1	F	10-1	Liam	Henson	Mission Oak	Daylen	Patterson	Justin Garza
+boys	144	525	Consi-of-32-2	1	F	11-4	Logan	Orozco	North Monterey County	Charles	Collins	Carlsbad
+boys	144	526	Consi-of-32-2	1	F	12-2	Noah	Reese	San Clemente	Elijah	Lopez	Davis
+boys	144	527	Consi-of-32-2	1	M	15-3	Nehemiah	Melendez	Clovis East	Michael	Trejo	Atascadero
+boys	144	528	Consi-of-32-2	1	F	7-0	Cristian	Torres	Madera South	Daniel	Espitia	South Hills
+boys	144	529	Consi-of-32-2	1	F	11-0	Luke	Broadhurst	Del Oro	Stone	Simpson	North Monterey County
+boys	144	530	Consi-of-32-2	1	F	2-0	Marcus	Hawkins	Lemoore	Dylan	Lange	Livermore
+boys	144	531	Consi-of-32-2	1	F	6-0	Adrian	Gasca	Downey	Adian	Lopez	Northview
+boys	144	532	Consi-of-32-2	1	T	18-2	Julien	Brillantes	Elk Grove	Kameron	Torres	Sanger
+boys	150	533	Consi-of-32-2	1	T	19-3	Delsin	Eubanks	Edison	Leland	Faro	North Monterey County
+boys	150	534	Consi-of-32-2	1	T	20-2	Micah	Ochoa	Clovis	Adam	Alvarez	Selma
+boys	150	535	Consi-of-32-2	1	M	12-4	Maxwell	Brauch	Harrison (out of state)	Nathan	Partida	Northview
+boys	150	536	Consi-of-32-2	1	D	8-5	Mattius	Gonzalez	Turlock	Nathaniel	Lopez	Mt. Whitney
+boys	150	537	Consi-of-32-2	1	F	9-0	Aaden	Del Toro	Clovis West	Levi	Arzola	Mission Oak
+boys	150	538	Consi-of-32-2	1	D	9-5	Abraham	Garcia	Lincoln	Bruce	Tepox	El Modena
+boys	150	539	Consi-of-32-2	1	F	3-0	Grayson	Clopton	Clovis	Anjelo	Mendoza-Ramos	Merced
+boys	150	540	Consi-of-32-2	1	D	7-1	Rocco	Fanucchi	Palma	Timmy	Besmer	Buchanan
+boys	150	541	Consi-of-32-2	1	F	9-2	Ryker	Pagenkopp	Las Plumas	Caedmon	Moore	North Monterey County
+boys	150	542	Consi-of-32-2	1	D	8-5	Alex	Decastro	James Logan	Ismael	Jimenez	Righetti
+boys	150	543	Consi-of-32-2	1	F	9-1	Gabriel	Quintana	Redwood	Uriah	Cruz	Central
+boys	150	544	Consi-of-32-2	1	D	10-3	Nolan	Smither	Reedley	Ayden	Osegueda	Capuchino
+boys	150	545	Consi-of-32-2	1	M	11-3	Cole	Johnston	Arroyo Grande	Issac	Chavez	Madera South
+boys	150	546	Consi-of-32-2	1	F	13-10	William	Hawkins	Lemoore	Ryan	De Luz	Paso Robles
+boys	150	547	Consi-of-32-2	1	F	3-0	Julius	Meza	South Hills	Anthony	Reyes	Pioneer Valley
+boys	150	548	Consi-of-32-2	1	T	17-0	Noel	Mendez	Buchanan	Anthony	Sanchez	Kerman
+boys	157	549	Consi-of-32-2	1	D	8-4	Isaiah	Arredondo	Sanger	Daniel	Williams	Camarillo
+boys	157	550	Consi-of-32-2	1	F	3-0	Levi	Landeros	Monache	Abel	Blajas	Central
+boys	157	551	Consi-of-32-2	1	D	12-6	Cylas	Tijerino	Freedom	Eric	Elola	Livermore
+boys	157	552	Consi-of-32-2	1	D	7-1	Ceaser	Soto	Clovis West	Ryan	Hodson	St. Joseph
+boys	157	553	Consi-of-32-2	1	D	6-4	Matt	Hayes	Aliso Niguel	Matthew	Diaz	Pioneer Valley
+boys	157	554	Consi-of-32-2	1	T	15-0	Zakk	Daniel	El Modena	Owen	Garrett	Atascadero
+boys	157	555	Consi-of-32-2	1	T	23-7	Xavier	Kimbrough	Ponderosa	Vicente	Guardado	Mt. Whitney
+boys	157	556	Consi-of-32-2	1	D	7-1	James	Newton-Busalacchi	El Camino	Jacob	Masingale	San Luis Obispo
+boys	157	557	Consi-of-32-2	1	F	12-1	Nathan	Ortiz	Northview	Christopher	Jordan	Exeter
+boys	157	558	Consi-of-32-2	1	T	15-0	Ian	Thompson	San Clemente	Dylon	Lund	Victor Valley
+boys	165	559	Consi-of-32-2	1	D	10-7	Seth	Myers	Kerman	Devin	Darter	Clovis East
+boys	165	560	Consi-of-32-2	1	D	11-5	Christian	Timms	Vacaville	Alexander	Sanchez	Camarillo
+boys	165	561	Consi-of-32-2	1	F	6-0	Jorge	Soria	Downey	Daniel	Cassemiro	Capuchino
+boys	165	562	Consi-of-32-2	1	D	11-9	Owen	Campos	Lemoore	Addicus	Dansby	Buchanan
+boys	165	563	Consi-of-32-2	1	MF	0-0	Miguel	Salazar	Sanger	Eric	Ruelas	Madera
+boys	165	564	Consi-of-32-2	1	F	7-0	Alex	Andre	Simi Valley	Xavier	Guiterrez	Justin Garza
+boys	165	565	Consi-of-32-2	1	F	1-3	Jacob	Higuera	Victor Valley	Carter	Felix	Northview
+boys	165	566	Consi-of-32-2	1	F	6-2	Blake	Schafer	San Luis Obispo	Colton	King	Paso Robles
+boys	165	567	Consi-of-32-2	1	F	3-1	Marcus	Gonzalez	Hesperia	Sebastian	Espinoza	Kingsburg
+boys	165	568	Consi-of-32-2	1	F	3-0	Leonidus	Chhav	Buchanan	Mason	Watkins	Ponderosa
+boys	165	569	Consi-of-32-2	1	M	18-6	Seth	Henson	Mission Oak	Lucas	Valdez	El Camino
+boys	165	570	Consi-of-32-2	1	F	10-1	Sebastian	Arias	Brawley	Anakin	Alderete	Bullard
+boys	165	571	Consi-of-32-2	1	M	12-4	Sam	Murchison	Buchanan	Joseph	Iredell	Carlsbad
+boys	175	572	Consi-of-32-2	1	F	7-0	William	Borgsmiller	San Luis Obispo	David	Castro	Hesperia
+boys	175	573	Consi-of-32-2	1	F	10-1	Connor	Duel	Simi Valley	Marcel	Lopez	Mt. Whitney
+boys	190	574	Consi-of-32-2	1	F	10-0	Alexander	Dominguez	Lemoore	Silas	Mix	Las Plumas
+boys	190	575	Consi-of-32-2	1	T	17-1	Nathaniel	Garcia	Monache	Tyson	Ahumada	Paso Robles
+boys	190	576	Consi-of-32-2	1	F	3-0	Leo	Mendez	Servite	Kaileb	Smith	Victor Valley
+boys	190	577	Consi-of-32-2	1	D	9-4	Caleb	Mihalcoe	Lemoore	Adonis	Mendoza	Central
+boys	190	578	Consi-of-32-2	1	F	3-0	Daniel	Garcia	Clovis	Yandell	Reyes	Turlock
+boys	190	579	Consi-of-32-2	1	F	10-10	Drake	Fields	Sanger	Elijah	Cuison	Tracy
+boys	190	580	Consi-of-32-2	1	F	12-0	Joe	Samperi	San Clemente	Colton	Barnes	Anderson
+boys	215	581	Consi-of-32-2	1	D	4-0	Sebastian	Cerrillo	Madera	Aaron	Flores	Righetti
+boys	215	582	Consi-of-32-2	1	F	14-0	Will	Hedrick	Bella Vista	Zavier	Batista	Clovis East
+boys	215	583	Consi-of-32-2	1	F	5-3	Oscar	Olvera	Mission Oak	Hector	Imperial	Turlock
+boys	215	584	Consi-of-32-2	1	F	3-0	Rodolfo	Pena	Brawley	David	Miranda	Davis
+boys	215	585	Consi-of-32-2	1	D	4-2	Noah	Yasko	Simi Valley	Saul	Paz	Buchanan
+boys	215	586	Consi-of-32-2	1	F	3-0	Isaac	Perez	Madera	Tobias	Siegler	Bret Harte
+boys	215	587	Consi-of-32-2	1	F	0-0	Justin	Gomez	Harrison (out of state)	Elijah	Camacho	Merrill West
+boys	215	588	Consi-of-32-2	1	F	7-0	Kenneth	Palacios	Freedom	Vince	Rodarte	South Hills
+boys	215	589	Consi-of-32-2	1	D	5-2	Ashton	Wirkus	Paso Robles	Aiden	Yanez	Vacaville
+boys	215	590	Consi-of-32-2	1	F	7-0	Evan	Carlos	Servite	Marcos	Medina	North Monterey County
+boys	285	591	Consi-of-32-2	1	D	7-4	Max	Lomboy	Palma	Abner	Castellanos	Clovis West
+boys	285	592	Consi-of-32-2	1	D	3-2	Robert	Beltran	Clovis West	Bryce	Whittaker	Simi Valley
+boys	106	593	Consi-of-16-1	1	F	7-0	Fernando	Hernandez	Victor Valley	Cameron	Jingco	Simi Valley
+boys	106	594	Round of 16	0	T	18-2	Casey	Bittner	Palma	Rudy	Esparza	Hesperia
+boys	106	595	Consi-of-16-1	1	T	19-2	Ajay	Limon	Northview	Nathan	Gastelum	Madera South
+boys	106	596	Round of 16	0	F	7-0	Seth	Sobaje	Buchanan	Dylan	Toy	Chaminade
+boys	106	597	Consi-of-16-1	1	D	9-6	Tristen	Scott	Lemoore	Phillip	Bonshire	South Hills
+boys	106	598	Round of 16	0	M	11-2	Austin	Miller	Del Oro	Aaron	Lopez	Clovis West
+boys	106	599	Round of 16	0	F	3-0	Arto	Khachatryan	Buchanan	Gabriel	Barraza	Coalinga
+boys	106	600	Consi-of-16-1	1	F	3-1	Xalvador	Garcia	Clovis West	Matthew	Vinet	Mt. Whitney
+boys	106	601	Round of 16	0	F	6-0	David	Chetslov	Fountain Valley	Liam	Ringle	Harrison (out of state)
+boys	106	602	Consi-of-16-1	1	T	15-0	Daniel	Acuna	Servite	Jacob	De Guzman	San Luis Obispo
+boys	106	603	Round of 16	0	D	8-3	Matthew	Boutchee	Hesperia	Sammy	Barajas	Downey
+boys	106	604	Consi-of-16-1	1	T	17-1	Alex	Stafford	Ponderosa	Bobby	Paiz	Turlock
+boys	106	605	Round of 16	0	T	19-4	Caleb	Delfin	Bakersfield Christian	Adrian	De La Cruz Valenzuela	Pioneer Valley
+boys	106	606	Consi-of-16-1	1	F	9-15	Nathan	Gonzales	Sanger	Ian	Lopez	Central
+boys	106	607	Round of 16	0	F	3-0	Aiden	Rosewarne	Buchanan	Mohammad	Asefi	Davis
+boys	106	608	Consi-of-16-1	1	F	3-0	Luke	Amaya	Monache	Christopher	Adame-Contreras	Merced
+boys	113	609	Consi-of-16-1	1	F	10-0	Rj	Lim	Elk Grove	Josh	Morataya	Hesperia
+boys	113	610	Round of 16	0	F	18-2	Sebastian	Gutierrez	Buchanan	Qusay	Altowiti	North Monterey County
+boys	113	611	Consi-of-16-1	1	D	6-4	Josiah	Vasquez	Downey	Logan	Tran	Granada
+boys	113	612	Round of 16	0	T	19-3	Jesse	Velasco	Fountain Valley	Eli	Mayer	Vacaville
+boys	113	613	Consi-of-16-1	1	T	19-3	Masao	Parsons	San Clemente	Giovanni	Hernandez	El Modena
+boys	113	614	Round of 16	0	F	9-1	Aydann	Correa	Brawley	Urijah	Buentello	Sierra Pacific
+boys	113	615	Round of 16	0	M	17-3	Elham	Hashimi	Livermore	Joseph	Cortez	Victor Valley
+boys	113	616	Consi-of-16-1	1	F	7-0	Marcus	Munoz	Redwood	Israel	Morales	Pioneer Valley
+boys	113	617	Round of 16	0	F	7-0	Cameron	Bartlow	Placer	Justin	Nguyen	Bella Vista
+boys	113	618	Consi-of-16-1	1	M	9-0	Micah	Pettis	Palma	Cruz	Banuelos	Lincoln
+boys	113	619	Round of 16	0	D	7-5	Niko	Selianitis	El Camino	Jason	Liau	Bellarmine Prep
+boys	113	620	Consi-of-16-1	1	M	19-7	Maxwell	Matito	Northview	Yaser	Quintero	Madera
+boys	113	621	Round of 16	0	T	18-3	Bo	Barker	Buchanan	London	Gutierrez	Ponderosa
+boys	113	622	Consi-of-16-1	1	F	7-0	Jonas	Suarez	Selma	Misael	Gonzalez	Justin Garza
+boys	113	623	Round of 16	0	D	3-0	Greyson	Boner	Harrison (out of state)	Ryu	Davis	Merced
+boys	113	624	Consi-of-16-1	1	D	3-1	Brayden	Hankins	Redwood	David	Nguyen	Bella Vista
+boys	120	625	Consi-of-16-1	1	D	9-2	Tyce	Day	St. Joseph	Julius	Jean	Merced
+boys	120	626	Round of 16	0	F	7-0	Thales	Silva	Buchanan	Luke	Brand	Simi Valley
+boys	120	627	Consi-of-16-1	1	F	0-0	Johnathan	Castillo	Central	Ace	That	Downey
+boys	120	628	Round of 16	0	D	8-6	Cristian	Bustos	Reedley	Jacob	Pham	Bellarmine Prep
+boys	120	629	Consi-of-16-1	1	D	18-14	Clark	Fox	Ponderosa	Tirso	Cabitac	Capuchino
+boys	120	630	Round of 16	0	F	3-0	Joseph	Lund	Tracy	Jacob	Perkins	Harrison (out of state)
+boys	120	631	Round of 16	0	F	11-0	Xavier	Garcia	Clovis West	Tristan	Reyes	Hesperia
+boys	120	632	Consi-of-16-1	1	D	6-2	Julian	Martinez	Justin Garza	John	Paredes	South Hills
+boys	120	633	Round of 16	0	F	15-4	Rikki	Keohavong	Buchanan	Andrew	Reyes Jr.	Pacifica
+boys	120	634	Consi-of-16-1	1	F	3-0	Mason	Moua	Clovis South	Liam	Jackson	Aliso Niguel
+boys	120	635	Round of 16	0	T	18-2	Caz	Baca	Servite	Lucas	Duran	Madera
+boys	120	636	Consi-of-16-1	1	F	3-0	Vander	Gibson	Paso Robles	Zac	Sklov	Simi Valley
+boys	120	637	Round of 16	0	T	18-3	Angel	Bombela	Redwood	William	McConnell	Elk Grove
+boys	120	638	Consi-of-16-1	1	D	15-11	Demetrius	Mendoza	Kerman	Titus	Pendelton	Vacaville
+boys	120	639	Round of 16	0	T	18-3	Aiden	Garcia	Palma	Julien	Gomez	Victor Valley
+boys	120	640	Consi-of-16-1	1	F	3-0	Isiaha	Ybarra	Righetti	Sylas	McClary	Davis
+boys	126	641	Consi-of-16-1	1	F	6-0	Elijah	Butler	Northview	Nate	Myers	Kerman
+boys	126	642	Round of 16	0	F	12-2	Zack	Samano	Fountain Valley	Logan	Hayashi	Clovis
+boys	126	643	Consi-of-16-1	1	T	16-0	Sebastian	Cisneros	Buchanan	Luke	Auciello	Harrison (out of state)
+boys	126	644	Round of 16	0	F	14-6	Brock	Bogetti	Tracy	Jesse	Chavez Jr.	Capuchino
+boys	126	645	Consi-of-16-1	1	T	16-0	Isaac	Tessier	South Hills	Adam	Mora	Servite
+boys	126	646	Round of 16	0	M	9-0	Declan	Leonard	Del Oro	Jordan	Medrano	Cesar Chavez
+boys	126	647	Round of 16	0	D	4-2	Jaiden	Palomino	Merrill West	Caleb	Cisneros	Selma
+boys	126	648	Consi-of-16-1	1	F	15-1	Caiden	Avila	Madera	Mason	Thor	Merced
+boys	126	649	Round of 16	0	T	18-3	Isaiah	Gonzaga	Elk Grove	Atlas	Perez	Clovis
+boys	126	650	Consi-of-16-1	1	T	18-2	Zephyr	Aubuchon	Carlsbad	Levi	Pedila	Arroyo Grande
+boys	126	651	Round of 16	0	T	23-5	Carter	Sosa	Chaminade	Jeovanni	Guerrero	Clovis East
+boys	126	652	Consi-of-16-1	1	F	6-0	Aris	Gordon	Bella Vista	Naoki	Angeles	Sierra Pacific
+boys	126	653	Round of 16	0	T	18-3	Reshad	Ahmadi	James Logan	Zackery	Dickison	Pacifica
+boys	126	654	Consi-of-16-1	1	T	21-4	Mario	Calderon	Central	Chris	Jimenez	Downey
+boys	126	655	Round of 16	0	D	8-6	Dominic	Cabot	Aptos	Darien	Respicio	Lincoln
+boys	126	656	Consi-of-16-1	1	F	11-0	Max	Mendoza	Redwood	Billy	Green	Arroyo Grande
+boys	132	657	Consi-of-16-1	1	F	8-0	Diego	Gamez	Clovis	Mokhtar	Sultani	Davis
+boys	132	658	Round of 16	0	M	11-3	Eli	Berry	Del Oro	Steven	Velasco	Victor Valley
+boys	132	659	Consi-of-16-1	1	F	1-0	Jayce	Gravitt	Bella Vista	Xavier	Perez	Kingsburg
+boys	132	660	Round of 16	0	D	7-3	Jovani	Sandoval	Elk Grove	Elias	Flores	Northview
+boys	132	661	Consi-of-16-1	1	F	7-0	Benjamin	Rodriguez	Hesperia	Michael	Castro	Monache
+boys	132	662	Round of 16	0	M	11-1	Kobe	Negrete	Redwood	Grant	Langstaff	Granada
+boys	132	663	Round of 16	0	D	6-5	Jonah	Rusca	Reedley	Brakstyn	Herrera	Sierra Pacific
+boys	132	664	Consi-of-16-1	1	D	8-3	Xavier	Trinidad	Merced	Briton	Brown	Aliso Niguel
+boys	132	665	Round of 16	0	F	7-0	Nate	Mitchell	Del Oro	Luis	Garcia	Victor Valley
+boys	132	666	Consi-of-16-1	1	M	10-2	Jayden	Espinoza	Paso Robles	Myles	Keener	Camarillo
+boys	132	667	Round of 16	0	T	19-4	Manuel	Gutierrez	Selma	Santiago	Valdez-Pinon	San Clemente
+boys	132	668	Consi-of-16-1	1	M	13-0	Matthew	Ramos	Exeter	Logan	Pina	Roosevelt
+boys	132	669	Round of 16	0	T	16-1	Robert	Estrada	Buchanan	Cole	Cronan	Turlock
+boys	132	670	Consi-of-16-1	1	F	5-0	Mason	Pecoff	Vacaville	Michael	Sheen	Clovis
+boys	132	671	Round of 16	0	T	17-2	Massimo	Ortiz	Servite	William	Allen	Lincoln
+boys	132	672	Consi-of-16-1	1	F	3-0	Steven	Martinez	Righetti	Colton	Castle	Buchanan
+boys	138	673	Consi-of-16-1	1	D	11-8	Shadrach	Jara	Bakersfield Christian	Davin	Iiams	Victor Valley
+boys	138	674	Round of 16	0	F	12-3	Vinnie	Gutierrez	Fountain Valley	Frank	Lopez	Buchanan
+boys	138	675	Consi-of-16-1	1	F	3-0	Isaiah	Peterson-Moore	Granada	Kaiser	Zechariahs	Monache
+boys	138	676	Round of 16	0	D	6-4	Cj	Lopez	Elk Grove	John	Benitez	Redwood
+boys	138	677	Consi-of-16-1	1	F	6-0	Raiden	Hackett	Atascadero	Gaberiel	Cecilio	Tracy
+boys	138	678	Round of 16	0	F	3-2	Raiden	Martinez	Aliso Niguel	Matt	Villalobos	Downey
+boys	138	679	Round of 16	0	F	16-3	Caine	Martin	Camarillo	Sean	Meeker	Simi Valley
+boys	138	680	Consi-of-16-1	1	F	7-0	Michael	Hall	Ponderosa	Steve	Oliver	Northview
+boys	138	681	Round of 16	0	T	17-2	Connor	Niehaus	Harrison (out of state)	Syrus	Saunders	Buchanan
+boys	138	682	Consi-of-16-1	1	F	7-0	Hudson	Snavely	Clovis	Farren	Nielsen	Righetti
+boys	138	683	Round of 16	0	F	3-0	Robert	Garcia	Servite	Jonathan	Gomez	Madera
+boys	138	684	Consi-of-16-1	1	F	3-0	Joseph	Mateo Alavez	Arroyo Grande	Minor	Lemos	Roosevelt
+boys	138	685	Round of 16	0	M	13-1	Aeden	Ortega	El Diamante	Benson	Tanner	Del Oro
+boys	138	686	Consi-of-16-1	1	F	10-0	Bodie	Clarke	Clovis West	Angel	Zefarino	Reedley
+boys	138	687	Round of 16	0	D	10-3	Elias	Castaneda	Bella Vista	Silas	Preciado	Edison
+boys	138	688	Consi-of-16-1	1	F	6-2	Cooper	Carling	Ponderosa	Benny	Lopez	Paso Robles
+boys	144	689	Consi-of-16-1	1	D	5-3	Jack	Gonzalez	Merced	Blake	Jones	Vacaville
+boys	144	690	Round of 16	0	F	19-4	Kavi	Garvey	Fountain Valley	Coleman	Smith	Redwood
+boys	144	691	Consi-of-16-1	1	T	17-2	Ayden	Yip	Ponderosa	Andrew	Gomez	Granada
+boys	144	692	Round of 16	0	D	6-5	Richard	Mujagic	Bella Vista	Sam	Lawhon	Harrison (out of state)
+boys	144	693	Consi-of-16-1	1	F	6-0	Cristobal	Mares	North Monterey County	Rylan	Bryant	Lincoln
+boys	144	694	Round of 16	0	D	4-0	Micah	Peru	Camarillo	Cole	Schmidt	Windsor
+boys	144	695	Round of 16	0	D	10-6	Isaiah	Mendez	Righetti	Urijah	Reymond	Victor Valley
+boys	144	696	Consi-of-16-1	1	F	12-1	Jake	Hocker	Elk Grove	Liam	Henson	Mission Oak
+boys	144	697	Round of 16	0	T	19-3	Cruz	Contreras	Aptos	Matt	Powers	Bella Vista
+boys	144	698	Consi-of-16-1	1	F	3-0	Logan	Orozco	North Monterey County	Noah	Reese	San Clemente
+boys	144	699	Round of 16	0	F	5-0	Ruben	Gonzales	Servite	Sam	Cordero	El Modena
+boys	144	700	Consi-of-16-1	1	M	15-3	Cristian	Torres	Madera South	Nehemiah	Melendez	Clovis East
+boys	144	701	Round of 16	0	F	3-0	Carlos	Telly	Las Plumas	Marco	Toralez	Kingsburg
+boys	144	702	Consi-of-16-1	1	F	6-1	Luke	Broadhurst	Del Oro	Marcus	Hawkins	Lemoore
+boys	144	703	Round of 16	0	T	21-5	Joseph	Albert	Everett Alvarez	Trent	Meraw	Aliso Niguel
+boys	144	704	Consi-of-16-1	1	T	17-0	Julien	Brillantes	Elk Grove	Adrian	Gasca	Downey
+boys	150	705	Consi-of-16-1	1	T	18-2	Delsin	Eubanks	Edison	Micah	Ochoa	Clovis
+boys	150	706	Round of 16	0	T	17-0	Roman	Zelenka	Carlsbad	Vincente	Espinoza-Ruiz	Righetti
+boys	150	707	Consi-of-16-1	1	M	13-3	Mattius	Gonzalez	Turlock	Maxwell	Brauch	Harrison (out of state)
+boys	150	708	Round of 16	0	F	3-0	Cole	O`Brien	Ponderosa	Joshua	Rodriguez	Merrill West
+boys	150	709	Consi-of-16-1	1	F	3-0	Aaden	Del Toro	Clovis West	Abraham	Garcia	Lincoln
+boys	150	710	Round of 16	0	F	3-0	Ace	Gibson	Simi Valley	Caleb	Cooper	Atascadero
+boys	150	711	Round of 16	0	F	3-0	Gabriel	Champagne	Davis	Jeremiah	Flores	Victor Valley
+boys	150	712	Consi-of-16-1	1	M	13-3	Rocco	Fanucchi	Palma	Grayson	Clopton	Clovis
+boys	150	713	Round of 16	0	D	8-4	Michael	Disa Scott	Freedom	Bryson	Floyd	San Clemente
+boys	150	714	Consi-of-16-1	1	F	4-6	Ryker	Pagenkopp	Las Plumas	Alex	Decastro	James Logan
+boys	150	715	Round of 16	0	D	12-6	Joshua	Flynt	Clovis East	Anjelo	Reyes	Madera
+boys	150	716	Consi-of-16-1	1	M	10-2	Gabriel	Quintana	Redwood	Nolan	Smither	Reedley
+boys	150	717	Round of 16	0	F	7-2	Riley	Nilsen	Placer	Osiris	Dossey	Heritage
+boys	150	718	Consi-of-16-1	1	F	9-0	Cole	Johnston	Arroyo Grande	William	Hawkins	Lemoore
+boys	150	719	Round of 16	0	T	19-3	Rasik	Garvey	Fountain Valley	Nathaniel	Moreno	Camarillo
+boys	150	720	Consi-of-16-1	1	INJ	5-3	Noel	Mendez	Buchanan	Julius	Meza	South Hills
+boys	157	721	Consi-of-16-1	1	T	19-3	Isaiah	Arredondo	Sanger	Sebastian	Silva	Palma
+boys	157	722	Round of 16	0	F	13-2	Christian	Stoeber	Fountain Valley	Demian	Garcia	Vacaville
+boys	157	723	Consi-of-16-1	1	F	6-1	Levi	Landeros	Monache	Marcos	Nunez	Coalinga
+boys	157	724	Round of 16	0	D	8-5	Ayden	Schlotthauer	Clovis	Jordan	Maldonado	Redwood
+boys	157	725	Consi-of-16-1	1	M	10-2	Cylas	Tijerino	Freedom	Ceaser	Soto	Clovis West
+boys	157	726	Round of 16	0	D	7-4	Landon	Nelms	Carlsbad	Corbin	Smith	Harrison (out of state)
+boys	157	727	Round of 16	0	T	15-0	Diego	Montalvo	Buchanan	Vladimir	Cuellar	Reedley
+boys	157	728	Consi-of-16-1	1	T	18-2	Madden	Martinez	Clovis	Matt	Hayes	Aliso Niguel
+boys	157	729	Round of 16	0	M	10-0	Cooper	Sheesley	Del Oro	David	Medina	Camarillo
+boys	157	730	Consi-of-16-1	1	F	3-0	Zakk	Daniel	El Modena	Isaiah	Ramirez	Lemoore
+boys	157	731	Round of 16	0	F	18-3	Jack	Giangrasso	Vacaville	Jesus	Lucas-Beltran	Madera
+boys	157	732	Consi-of-16-1	1	D	7-1	Uriel	Hernandez	Madera South	Xavier	Kimbrough	Ponderosa
+boys	157	733	Round of 16	0	M	12-0	Hunter	Artim	Servite	Maximus	Kiriakos	Hesperia
+boys	157	734	Consi-of-16-1	1	F	9-0	Nathan	Ortiz	Northview	James	Newton-Busalacchi	El Camino
+boys	157	735	Round of 16	0	T	18-3	Charlie	Herrington	Granada	Bridger	Stephens	Bret Harte
+boys	157	736	Consi-of-16-1	1	T	15-0	Ian	Thompson	San Clemente	Adam	Mariche	El Modena
+boys	165	737	Consi-of-16-1	1	F	4-0	Nathan	Colombo	Las Plumas	Seth	Myers	Kerman
+boys	165	738	Round of 16	0	T	15-0	Owen	Dennis	Harrison (out of state)	Alejandro	Bonilla	El Modena
+boys	165	739	Consi-of-16-1	1	D	5-3	Christian	Timms	Vacaville	Jorge	Soria	Downey
+boys	165	740	Round of 16	0	D	8-3	Daniel	Navarro	Servite	Shane	Petty	Turlock
+boys	165	741	Consi-of-16-1	1	D	9-4	Owen	Campos	Lemoore	Jonathan	Yanez	Madera South
+boys	165	742	Round of 16	0	M	16-4	Maceson	Vasquez	Redwood	Randy	Lopez	Clovis
+boys	165	743	Round of 16	0	F	3-0	Cole	Moules	Aptos	Carter	Hochman	Atascadero
+boys	165	744	Consi-of-16-1	1	F	6-0	Alex	Andre	Simi Valley	Miguel	Salazar	Sanger
+boys	165	745	Round of 16	0	F	3-0	Lincoln	Casas	El Modena	Anthony	Decanio	Clovis West
+boys	165	746	Consi-of-16-1	1	D	6-4	Jacob	Higuera	Victor Valley	Roy	Bronola	Aliso Niguel
+boys	165	747	Round of 16	0	M	14-1	Dario	Ruiz	South Hills	Jaxson	Tanner	Granada
+boys	165	748	Consi-of-16-1	1	M	12-0	Blake	Schafer	San Luis Obispo	Marcus	Gonzalez	Hesperia
+boys	165	749	Round of 16	0	F	4-3	Caden	Keith	Heritage	Jamie	Rodriguez	Righetti
+boys	165	750	Consi-of-16-1	1	F	2-3	Seth	Henson	Mission Oak	Leonidus	Chhav	Buchanan
+boys	165	751	Round of 16	0	F	3-0	Chase	Young	Del Oro	Brice	Randlegranderson	Edison
+boys	165	752	Consi-of-16-1	1	F	3-0	Sam	Murchison	Buchanan	Sebastian	Arias	Brawley
+boys	175	753	Consi-of-16-1	1	F	5-6	Rylan	Chittaphong	Edison	Logan	Castro	Kerman
+boys	175	754	Round of 16	0	T	17-1	Brayden	Carson	Fountain Valley	Ethan	Viramontes	Northview
+boys	175	755	Consi-of-16-1	1	MF	0-0	Lucas	Michel	Aliso Niguel	Maverick	Ingels	Atascadero
+boys	175	756	Round of 16	0	T	17-1	Carlos	Zaragoza	Brawley	Henry	Murillo	Madera South
+boys	175	757	Consi-of-16-1	1	F	10-0	William	Borgsmiller	San Luis Obispo	Charles	Wilson	Freedom
+boys	175	758	Round of 16	0	F	5-0	Robert	Oganyan	Buchanan	Travis	Sepulveda	Selma
+boys	175	759	Round of 16	0	D	14-8	Jack	Latta	Minarets	Horacio	Jacuinde	Bullard
+boys	175	760	Consi-of-16-1	1	F	15-6	Logan	Buell	Mt. Whitney	Nate	Rodriguez	Porterville
+boys	175	761	Round of 16	0	F	7-0	Jeremy	Valdez	Servite	Isaac	Olivera	Pioneer Valley
+boys	175	762	Consi-of-16-1	1	D	7-5	Cristian	Arreola	Sanger	Kyler	Buehner	Merced
+boys	175	763	Round of 16	0	T	16-0	John	Venegas	Victor Valley	Izzy	Taylor	Harrison (out of state)
+boys	175	764	Consi-of-16-1	1	F	3-0	Sam	Clement	Del Oro	Julio	Garza	Coalinga
+boys	175	765	Round of 16	0	D	7-4	Dan	Monier	Ponderosa	Izaak	Reyes	Redwood
+boys	175	766	Consi-of-16-1	1	D	8-5	Chris	Melgar	Paso Robles	Conner	Ashbaugh	Turlock
+boys	175	767	Round of 16	0	F	12-2	Rex	Topete	South Hills	Gabriel	Alire	Lincoln
+boys	175	768	Consi-of-16-1	1	D	8-5	Connor	Duel	Simi Valley	Tyler	Cruz	Capuchino
+boys	190	769	Consi-of-16-1	1	F	8-1	Brody	Macdonald	Elk Grove	Alexander	Dominguez	Lemoore
+boys	190	770	Round of 16	0	F	9-2	Nick	Werbrich	Harrison (out of state)	Ethan	Amabisca	Clovis East
+boys	190	771	Consi-of-16-1	1	F	3-0	Robert	Whittle	Minarets	Arturo	Centeno	Coalinga
+boys	190	772	Round of 16	0	D	7-3	Issac	Wilder	Redwood	Kyle	Munoz	Lincoln
+boys	190	773	Consi-of-16-1	1	F	4-6	Luca	Anniccherro	Granada	Nathaniel	Garcia	Monache
+boys	190	774	Round of 16	0	F	4-4	Falcon	Briggs	Mt. Whitney	Jacob	Martinez	Palma
+boys	190	775	Round of 16	0	F	4-7	Xavier	Nunez	Exeter	James	Emery	James Logan
+boys	190	776	Consi-of-16-1	1	D	7-1	Max	Campbell	Ponderosa	Leo	Mendez	Servite
+boys	190	777	Round of 16	0	F	14-0	Raiden	Bishop	Buchanan	Adrian	Hernandez	Madera
+boys	190	778	Consi-of-16-1	1	M	12-4	Charlie	Foreman	Hesperia	Caleb	Mihalcoe	Lemoore
+boys	190	779	Round of 16	0	M	18-6	Michael	Mendez	Righetti	Osvaldo	Flores	Madera South
+boys	190	780	Consi-of-16-1	1	F	11-0	Daniel	Garcia	Clovis	Micah	Ekizian	Kingsburg
+boys	190	781	Round of 16	0	F	10-1	Logan	Hewitt	Buchanan	Nathan	Salazar	Cesar Chavez
+boys	190	782	Consi-of-16-1	1	F	10-1	Drake	Fields	Sanger	Ivan	Hernandez	Capuchino
+boys	190	783	Round of 16	0	F	13-2	Mason	McDonnell	Fountain Valley	Dylan	Sprinkles	Simi Valley
+boys	190	784	Consi-of-16-1	1	D	12-7	Joe	Samperi	San Clemente	Louis	Prieto	Servite
+boys	215	785	Consi-of-16-1	1	T	20-2	Sebastian	Cerrillo	Madera	Cameron	Fryer	Las Plumas
+boys	215	786	Round of 16	0	F	7-0	Andre	Sandoval	Buchanan	Emmanuel	Galicia	Redwood
+boys	215	787	Consi-of-16-1	1	F	11-1	Will	Hedrick	Bella Vista	Brandon Jacob	Heredia	Coalinga
+boys	215	788	Round of 16	0	F	3-0	Edwin	Davis	Central	Jeremiah	Alcantara	Northview
+boys	215	789	Consi-of-16-1	1	F	13-2	Oscar	Olvera	Mission Oak	Logan	Nicholson	Clovis
+boys	215	790	Round of 16	0	D	4-2	Odell	Jones	Clovis West	Aidan	Tovar	Downey
+boys	215	791	Round of 16	0	D	5-1	Isaac	Garcia	James Logan	Jaxon	Burgess	Sanger
+boys	215	792	Consi-of-16-1	1	F	8-6	Noah	Yasko	Simi Valley	Rodolfo	Pena	Brawley
+boys	215	793	Round of 16	0	MF	4-1	Bernie	Phillips	Palma	Adrian	Valenzuela	Pioneer Valley
+boys	215	794	Consi-of-16-1	1	M	15-4	Isaac	Perez	Madera	Justin	Gomez	Harrison (out of state)
+boys	215	795	Round of 16	0	M	9-1	Gabe	Huerta	El Modena	Mitchell	Landvogt	San Luis Obispo
+boys	215	796	Consi-of-16-1	1	F	10-0	Alejandro	Gonzalez	Buchanan	Kenneth	Palacios	Freedom
+boys	215	797	Round of 16	0	D	5-1	Danny	Rodriguez Venegas	Victor Valley	Mikhail	Kmin	Aliso Niguel
+boys	215	798	Consi-of-16-1	1	F	5-0	Ashton	Wirkus	Paso Robles	Romel	Calabitin	Monache
+boys	215	799	Round of 16	0	T	15-0	Christian	Tapia	Porterville	Daniel	Schermer	Anderson
+boys	215	800	Consi-of-16-1	1	F	6-3	Evan	Carlos	Servite	Cam	Williams	Harrison (out of state)
+boys	285	801	Consi-of-16-1	1	F	10-0	Max	Lomboy	Palma	Adrian	Deleon	Central
+boys	285	802	Round of 16	0	F	11-0	Sammy	Seja	Buchanan	William	Sherwood	Clovis
+boys	285	803	Consi-of-16-1	1	F	0-1	Michael	Roque	Selma	David	Sandoval	Atascadero
+boys	285	804	Round of 16	0	F	5-1	James	Hayden	Bellarmine Prep	Michael	Rivas	Northview
+boys	285	805	Consi-of-16-1	1	T	19-4	Noah	Lopez	South Hills	Peter	Garza	Lemoore
+boys	285	806	Round of 16	0	F	3-0	Gabriel	Attia	San Lorenzo Valley	Andrew	Henderson	Granada
+boys	285	807	Round of 16	0	F	3-0	Zander	West	Victor Valley	Ronin	Lorona	Bullard
+boys	285	808	Consi-of-16-1	1	F	14-3	Darius	Silz	Harrison (out of state)	Edgar	Rios	Ponderosa
+boys	285	809	Round of 16	0	T	19-0	Ivan	Tapia	Merrill West	Kenny	Jacobus	Paso Robles
+boys	285	810	Consi-of-16-1	1	D	4-2	Robert	Beltran	Clovis West	Arian	Hamedany	Aliso Niguel
+boys	285	811	Round of 16	0	F	3-0	Ezekiel	Lucero	Northview	Elijah	Hernandez	Arroyo Grande
+boys	285	812	Consi-of-16-1	1	MF	0-0	Chad	Sanchez	Clovis East	Jose	Tapia	Monache
+boys	285	813	Round of 16	0	M	10-2	Booker	Gamboa Jr.	El Modena	Maximus	Madrigal	Servite
+boys	285	814	Consi-of-16-1	1	F	7-0	Conner	Fryer	Las Plumas	Ty	Sandoval	Brawley
+boys	285	815	Round of 16	0	F	3-0	Andrew	Arroyo	Clovis	Chase	Peets	Anderson
+boys	285	816	Consi-of-16-1	1	F	10-0	Levi	Auciello	Harrison (out of state)	Jonah	Angulo	Pioneer Valley
+boys	106	817	Consi-of-16-2	1	M	10-1	Aaron	Lopez	Clovis West	Fernando	Hernandez	Victor Valley
+boys	106	818	Consi-of-16-2	1	F	10-0	Ajay	Limon	Northview	Gabriel	Barraza	Coalinga
+boys	106	819	Consi-of-16-2	1	F	3-0	Rudy	Esparza	Hesperia	Tristen	Scott	Lemoore
+boys	106	820	Consi-of-16-2	1	D	8-5	Dylan	Toy	Chaminade	Xalvador	Garcia	Clovis West
+boys	106	821	Consi-of-16-2	1	INJ	0-0	Daniel	Acuna	Servite	Adrian	De La Cruz Valenzuela	Pioneer Valley
+boys	106	822	Consi-of-16-2	1	T	16-0	Alex	Stafford	Ponderosa	Mohammad	Asefi	Davis
+boys	106	823	Consi-of-16-2	1	F	0-5	Liam	Ringle	Harrison (out of state)	Nathan	Gonzales	Sanger
+boys	106	824	Consi-of-16-2	1	F	2-0	Sammy	Barajas	Downey	Luke	Amaya	Monache
+boys	113	825	Consi-of-16-2	1	D	9-3	Rj	Lim	Elk Grove	Urijah	Buentello	Sierra Pacific
+boys	113	826	Consi-of-16-2	1	T	18-2	Joseph	Cortez	Victor Valley	Josiah	Vasquez	Downey
+boys	113	827	Consi-of-16-2	1	F	6-0	Qusay	Altowiti	North Monterey County	Masao	Parsons	San Clemente
+boys	113	828	Consi-of-16-2	1	T	17-0	Eli	Mayer	Vacaville	Marcus	Munoz	Redwood
+boys	113	829	Consi-of-16-2	1	D	4-0	London	Gutierrez	Ponderosa	Micah	Pettis	Palma
+boys	113	830	Consi-of-16-2	1	M	14-1	Ryu	Davis	Merced	Maxwell	Matito	Northview
+boys	113	831	Consi-of-16-2	1	D	7-2	Jonas	Suarez	Selma	Justin	Nguyen	Bella Vista
+boys	113	832	Consi-of-16-2	1	T	17-1	Jason	Liau	Bellarmine Prep	Brayden	Hankins	Redwood
+boys	120	833	Consi-of-16-2	1	F	0-11	Jacob	Perkins	Harrison (out of state)	Tyce	Day	St. Joseph
+boys	120	834	Consi-of-16-2	1	T	15-0	Johnathan	Castillo	Central	Tristan	Reyes	Hesperia
+boys	120	835	Consi-of-16-2	1	F	6-1	Luke	Brand	Simi Valley	Clark	Fox	Ponderosa
+boys	120	836	Consi-of-16-2	1	M	16-3	Jacob	Pham	Bellarmine Prep	Julian	Martinez	Justin Garza
+boys	120	837	Consi-of-16-2	1	D	7-0	William	McConnell	Elk Grove	Mason	Moua	Clovis South
+boys	120	838	Consi-of-16-2	1	M	19-8	Vander	Gibson	Paso Robles	Julien	Gomez	Victor Valley
+boys	120	839	Consi-of-16-2	1	T	17-2	Andrew	Reyes Jr.	Pacifica	Demetrius	Mendoza	Kerman
+boys	120	840	Consi-of-16-2	1	M	13-2	Isiaha	Ybarra	Righetti	Lucas	Duran	Madera
+boys	126	841	Consi-of-16-2	1	F	8-0	Elijah	Butler	Northview	Jordan	Medrano	Cesar Chavez
+boys	126	842	Consi-of-16-2	1	MF	0-0	Sebastian	Cisneros	Buchanan	Caleb	Cisneros	Selma
+boys	126	843	Consi-of-16-2	1	M	13-3	Logan	Hayashi	Clovis	Isaac	Tessier	South Hills
+boys	126	844	Consi-of-16-2	1	F	7-5	Jesse	Chavez Jr.	Capuchino	Caiden	Avila	Madera
+boys	126	845	Consi-of-16-2	1	F	9-6	Zephyr	Aubuchon	Carlsbad	Zackery	Dickison	Pacifica
+boys	126	846	Consi-of-16-2	1	M	9-1	Aris	Gordon	Bella Vista	Darien	Respicio	Lincoln
+boys	126	847	Consi-of-16-2	1	F	0-3	Mario	Calderon	Central	Atlas	Perez	Clovis
+boys	126	848	Consi-of-16-2	1	D	9-7	Max	Mendoza	Redwood	Jeovanni	Guerrero	Clovis East
+boys	132	849	Consi-of-16-2	1	D	9-4	Diego	Gamez	Clovis	Grant	Langstaff	Granada
+boys	132	850	Consi-of-16-2	1	M	8-0	Brakstyn	Herrera	Sierra Pacific	Jayce	Gravitt	Bella Vista
+boys	132	851	Consi-of-16-2	1	D	6-4	Benjamin	Rodriguez	Hesperia	Steven	Velasco	Victor Valley
+boys	132	852	Consi-of-16-2	1	F	9-1	Elias	Flores	Northview	Xavier	Trinidad	Merced
+boys	132	853	Consi-of-16-2	1	F	12-4	Jayden	Espinoza	Paso Robles	Cole	Cronan	Turlock
+boys	132	854	Consi-of-16-2	1	F	11-5	Matthew	Ramos	Exeter	William	Allen	Lincoln
+boys	132	855	Consi-of-16-2	1	F	3-0	Mason	Pecoff	Vacaville	Luis	Garcia	Victor Valley
+boys	132	856	Consi-of-16-2	1	D	5-0	Santiago	Valdez-Pinon	San Clemente	Steven	Martinez	Righetti
+boys	138	857	Consi-of-16-2	1	T	19-4	Matt	Villalobos	Downey	Shadrach	Jara	Bakersfield Christian
+boys	138	858	Consi-of-16-2	1	D	8-2	Isaiah	Peterson-Moore	Granada	Sean	Meeker	Simi Valley
+boys	138	859	Consi-of-16-2	1	T	15-0	Frank	Lopez	Buchanan	Raiden	Hackett	Atascadero
+boys	138	860	Consi-of-16-2	1	M	9-0	John	Benitez	Redwood	Michael	Hall	Ponderosa
+boys	138	861	Consi-of-16-2	1	M	12-4	Hudson	Snavely	Clovis	Benson	Tanner	Del Oro
+boys	138	862	Consi-of-16-2	1	F	6-4	Silas	Preciado	Edison	Joseph	Mateo Alavez	Arroyo Grande
+boys	138	863	Consi-of-16-2	1	M	10-0	Syrus	Saunders	Buchanan	Bodie	Clarke	Clovis West
+boys	138	864	Consi-of-16-2	1	F	4-0	Cooper	Carling	Ponderosa	Jonathan	Gomez	Madera
+boys	144	865	Consi-of-16-2	1	T	16-1	Cole	Schmidt	Windsor	Jack	Gonzalez	Merced
+boys	144	866	Consi-of-16-2	1	D	8-3	Ayden	Yip	Ponderosa	Urijah	Reymond	Victor Valley
+boys	144	867	Consi-of-16-2	1	F	8-0	Coleman	Smith	Redwood	Cristobal	Mares	North Monterey County
+boys	144	868	Consi-of-16-2	1	D	8-1	Jake	Hocker	Elk Grove	Sam	Lawhon	Harrison (out of state)
+boys	144	869	Consi-of-16-2	1	F	2-3	Logan	Orozco	North Monterey County	Marco	Toralez	Kingsburg
+boys	144	870	Consi-of-16-2	1	F	9-1	Trent	Meraw	Aliso Niguel	Cristian	Torres	Madera South
+boys	144	871	Consi-of-16-2	1	D	13-6	Matt	Powers	Bella Vista	Luke	Broadhurst	Del Oro
+boys	144	872	Consi-of-16-2	1	F	3-3	Sam	Cordero	El Modena	Julien	Brillantes	Elk Grove
+boys	150	873	Consi-of-16-2	1	T	21-4	Delsin	Eubanks	Edison	Caleb	Cooper	Atascadero
+boys	150	874	Consi-of-16-2	1	F	5-5	Mattius	Gonzalez	Turlock	Jeremiah	Flores	Victor Valley
+boys	150	875	Consi-of-16-2	1	F	5-1	Aaden	Del Toro	Clovis West	Vincente	Espinoza-Ruiz	Righetti
+boys	150	876	Consi-of-16-2	1	M	10-0	Joshua	Rodriguez	Merrill West	Rocco	Fanucchi	Palma
+boys	150	877	Consi-of-16-2	1	F	18-4	Osiris	Dossey	Heritage	Ryker	Pagenkopp	Las Plumas
+boys	150	878	Consi-of-16-2	1	D	7-1	Nathaniel	Moreno	Camarillo	Gabriel	Quintana	Redwood
+boys	150	879	Consi-of-16-2	1	F	2-0	Bryson	Floyd	San Clemente	Cole	Johnston	Arroyo Grande
+boys	150	880	Consi-of-16-2	1	M	11-3	Anjelo	Reyes	Madera	Noel	Mendez	Buchanan
+boys	157	881	Consi-of-16-2	1	D	13-6	Corbin	Smith	Harrison (out of state)	Isaiah	Arredondo	Sanger
+boys	157	882	Consi-of-16-2	1	F	3-12	Vladimir	Cuellar	Reedley	Levi	Landeros	Monache
+boys	157	883	Consi-of-16-2	1	F	6-0	Demian	Garcia	Vacaville	Cylas	Tijerino	Freedom
+boys	157	884	Consi-of-16-2	1	D	3-2	Madden	Martinez	Clovis	Jordan	Maldonado	Redwood
+boys	157	885	Consi-of-16-2	1	D	10-4	Maximus	Kiriakos	Hesperia	Zakk	Daniel	El Modena
+boys	157	886	Consi-of-16-2	1	D	8-3	Uriel	Hernandez	Madera South	Bridger	Stephens	Bret Harte
+boys	157	887	Consi-of-16-2	1	D	8-6	Nathan	Ortiz	Northview	David	Medina	Camarillo
+boys	157	888	Consi-of-16-2	1	M	11-0	Ian	Thompson	San Clemente	Jesus	Lucas-Beltran	Madera
+boys	165	889	Consi-of-16-2	1	T	15-0	Randy	Lopez	Clovis	Nathan	Colombo	Las Plumas
+boys	165	890	Consi-of-16-2	1	F	3-0	Christian	Timms	Vacaville	Carter	Hochman	Atascadero
+boys	165	891	Consi-of-16-2	1	D	4-1	Owen	Campos	Lemoore	Alejandro	Bonilla	El Modena
+boys	165	892	Consi-of-16-2	1	M	11-2	Alex	Andre	Simi Valley	Shane	Petty	Turlock
+boys	165	893	Consi-of-16-2	1	F	1-0	Jamie	Rodriguez	Righetti	Jacob	Higuera	Victor Valley
+boys	165	894	Consi-of-16-2	1	F	3-0	Brice	Randlegranderson	Edison	Blake	Schafer	San Luis Obispo
+boys	165	895	Consi-of-16-2	1	F	2-0	Seth	Henson	Mission Oak	Anthony	Decanio	Clovis West
+boys	165	896	Consi-of-16-2	1	F	7-0	Sam	Murchison	Buchanan	Jaxson	Tanner	Granada
+boys	175	897	Consi-of-16-2	1	F	7-0	Rylan	Chittaphong	Edison	Travis	Sepulveda	Selma
+boys	175	898	Consi-of-16-2	1	D	9-4	Lucas	Michel	Aliso Niguel	Horacio	Jacuinde	Bullard
+boys	175	899	Consi-of-16-2	1	M	13-3	William	Borgsmiller	San Luis Obispo	Ethan	Viramontes	Northview
+boys	175	900	Consi-of-16-2	1	F	7-0	Henry	Murillo	Madera South	Logan	Buell	Mt. Whitney
+boys	175	901	Consi-of-16-2	1	D	7-0	Izaak	Reyes	Redwood	Cristian	Arreola	Sanger
+boys	175	902	Consi-of-16-2	1	F	4-1	Sam	Clement	Del Oro	Gabriel	Alire	Lincoln
+boys	175	903	Consi-of-16-2	1	F	5-0	Chris	Melgar	Paso Robles	Isaac	Olivera	Pioneer Valley
+boys	175	904	Consi-of-16-2	1	F	11-1	Izzy	Taylor	Harrison (out of state)	Connor	Duel	Simi Valley
+boys	190	905	Consi-of-16-2	1	M	13-2	Jacob	Martinez	Palma	Brody	Macdonald	Elk Grove
+boys	190	906	Consi-of-16-2	1	T	16-0	James	Emery	James Logan	Robert	Whittle	Minarets
+boys	190	907	Consi-of-16-2	1	M	15-6	Ethan	Amabisca	Clovis East	Luca	Anniccherro	Granada
+boys	190	908	Consi-of-16-2	1	D	10-6	Kyle	Munoz	Lincoln	Max	Campbell	Ponderosa
+boys	190	909	Consi-of-16-2	1	M	9-0	Nathan	Salazar	Cesar Chavez	Charlie	Foreman	Hesperia
+boys	190	910	Consi-of-16-2	1	F	6-1	Dylan	Sprinkles	Simi Valley	Daniel	Garcia	Clovis
+boys	190	911	Consi-of-16-2	1	F	4-3	Adrian	Hernandez	Madera	Drake	Fields	Sanger
+boys	190	912	Consi-of-16-2	1	F	3-0	Osvaldo	Flores	Madera South	Joe	Samperi	San Clemente
+boys	215	913	Consi-of-16-2	1	D	5-3	Sebastian	Cerrillo	Madera	Aidan	Tovar	Downey
+boys	215	914	Consi-of-16-2	1	F	4-3	Jaxon	Burgess	Sanger	Will	Hedrick	Bella Vista
+boys	215	915	Consi-of-16-2	1	F	3-0	Emmanuel	Galicia	Redwood	Oscar	Olvera	Mission Oak
+boys	215	916	Consi-of-16-2	1	D	8-4	Jeremiah	Alcantara	Northview	Noah	Yasko	Simi Valley
+boys	215	917	Consi-of-16-2	1	F	2-3	Isaac	Perez	Madera	Mikhail	Kmin	Aliso Niguel
+boys	215	918	Consi-of-16-2	1	F	4-0	Alejandro	Gonzalez	Buchanan	Daniel	Schermer	Anderson
+boys	215	919	Consi-of-16-2	1	MF	0-0	Ashton	Wirkus	Paso Robles	Adrian	Valenzuela	Pioneer Valley
+boys	215	920	Consi-of-16-2	1	D	5-1	Evan	Carlos	Servite	Mitchell	Landvogt	San Luis Obispo
+boys	285	921	Consi-of-16-2	1	F	6-0	Max	Lomboy	Palma	Andrew	Henderson	Granada
+boys	285	922	Consi-of-16-2	1	F	6-0	Michael	Roque	Selma	Ronin	Lorona	Bullard
+boys	285	923	Consi-of-16-2	1	F	3-0	Noah	Lopez	South Hills	William	Sherwood	Clovis
+boys	285	924	Consi-of-16-2	1	F	0-0	Darius	Silz	Harrison (out of state)	Michael	Rivas	Northview
+boys	285	925	Consi-of-16-2	1	F	3-0	Maximus	Madrigal	Servite	Robert	Beltran	Clovis West
+boys	285	926	Consi-of-16-2	1	F	3-0	Chad	Sanchez	Clovis East	Chase	Peets	Anderson
+boys	285	927	Consi-of-16-2	1	F	10-0	Conner	Fryer	Las Plumas	Kenny	Jacobus	Paso Robles
+boys	285	928	Consi-of-16-2	1	F	3-0	Levi	Auciello	Harrison (out of state)	Elijah	Hernandez	Arroyo Grande
+boys	106	929	Consi-of-8-1	1	F	5-0	Ajay	Limon	Northview	Aaron	Lopez	Clovis West
+boys	106	930	Quarter-Finals	0	M	11-2	Casey	Bittner	Palma	Seth	Sobaje	Buchanan
+boys	106	931	Consi-of-8-1	1	D	12-8	Rudy	Esparza	Hesperia	Dylan	Toy	Chaminade
+boys	106	932	Quarter-Finals	0	F	3-0	Arto	Khachatryan	Buchanan	Austin	Miller	Del Oro
+boys	106	933	Consi-of-8-1	1	D	12-5	Daniel	Acuna	Servite	Alex	Stafford	Ponderosa
+boys	106	934	Quarter-Finals	0	D	4-1	David	Chetslov	Fountain Valley	Matthew	Boutchee	Hesperia
+boys	106	935	Quarter-Finals	0	F	10-0	Aiden	Rosewarne	Buchanan	Caleb	Delfin	Bakersfield Christian
+boys	106	936	Consi-of-8-1	1	T	17-2	Liam	Ringle	Harrison (out of state)	Sammy	Barajas	Downey
+boys	113	937	Consi-of-8-1	1	T	16-0	Joseph	Cortez	Victor Valley	Rj	Lim	Elk Grove
+boys	113	938	Quarter-Finals	0	F	9-2	Sebastian	Gutierrez	Buchanan	Jesse	Velasco	Fountain Valley
+boys	113	939	Consi-of-8-1	1	M	10-0	Qusay	Altowiti	North Monterey County	Eli	Mayer	Vacaville
+boys	113	940	Quarter-Finals	0	T	18-1	Elham	Hashimi	Livermore	Aydann	Correa	Brawley
+boys	113	941	Consi-of-8-1	1	D	5-0	London	Gutierrez	Ponderosa	Ryu	Davis	Merced
+boys	113	942	Quarter-Finals	0	T	17-2	Cameron	Bartlow	Placer	Niko	Selianitis	El Camino
+boys	113	943	Quarter-Finals	0	D	5-2	Bo	Barker	Buchanan	Greyson	Boner	Harrison (out of state)
+boys	113	944	Consi-of-8-1	1	MF	0-0	Jason	Liau	Bellarmine Prep	Jonas	Suarez	Selma
+boys	120	945	Consi-of-8-1	1	D	13-8	Johnathan	Castillo	Central	Jacob	Perkins	Harrison (out of state)
+boys	120	946	Quarter-Finals	0	F	6-0	Thales	Silva	Buchanan	Cristian	Bustos	Reedley
+boys	120	947	Consi-of-8-1	1	F	3-1	Luke	Brand	Simi Valley	Jacob	Pham	Bellarmine Prep
+boys	120	948	Quarter-Finals	0	F	7-2	Xavier	Garcia	Clovis West	Joseph	Lund	Tracy
+boys	120	949	Consi-of-8-1	1	D	8-6	William	McConnell	Elk Grove	Vander	Gibson	Paso Robles
+boys	120	950	Quarter-Finals	0	F	15-2	Rikki	Keohavong	Buchanan	Caz	Baca	Servite
+boys	120	951	Quarter-Finals	0	T	18-1	Aiden	Garcia	Palma	Angel	Bombela	Redwood
+boys	120	952	Consi-of-8-1	1	D	7-0	Andrew	Reyes Jr.	Pacifica	Isiaha	Ybarra	Righetti
+boys	126	953	Consi-of-8-1	1	D	2-1	Elijah	Butler	Northview	Sebastian	Cisneros	Buchanan
+boys	126	954	Quarter-Finals	0	T	19-4	Zack	Samano	Fountain Valley	Brock	Bogetti	Tracy
+boys	126	955	Consi-of-8-1	1	D	9-5	Jesse	Chavez Jr.	Capuchino	Logan	Hayashi	Clovis
+boys	126	956	Quarter-Finals	0	F	11-0	Declan	Leonard	Del Oro	Jaiden	Palomino	Merrill West
+boys	126	957	Consi-of-8-1	1	D	9-4	Aris	Gordon	Bella Vista	Zephyr	Aubuchon	Carlsbad
+boys	126	958	Quarter-Finals	0	D	7-1	Isaiah	Gonzaga	Elk Grove	Carter	Sosa	Chaminade
+boys	126	959	Quarter-Finals	0	D	12-11	Dominic	Cabot	Aptos	Reshad	Ahmadi	James Logan
+boys	126	960	Consi-of-8-1	1	D	9-6	Mario	Calderon	Central	Max	Mendoza	Redwood
+boys	132	961	Consi-of-8-1	1	D	7-6	Brakstyn	Herrera	Sierra Pacific	Diego	Gamez	Clovis
+boys	132	962	Quarter-Finals	0	D	10-3	Jovani	Sandoval	Elk Grove	Eli	Berry	Del Oro
+boys	132	963	Consi-of-8-1	1	F	6-0	Elias	Flores	Northview	Benjamin	Rodriguez	Hesperia
+boys	132	964	Quarter-Finals	0	M	13-4	Kobe	Negrete	Redwood	Jonah	Rusca	Reedley
+boys	132	965	Consi-of-8-1	1	T	18-3	Jayden	Espinoza	Paso Robles	Matthew	Ramos	Exeter
+boys	132	966	Quarter-Finals	0	MF	0-0	Nate	Mitchell	Del Oro	Manuel	Gutierrez	Selma
+boys	132	967	Quarter-Finals	0	D	5-4	Massimo	Ortiz	Servite	Robert	Estrada	Buchanan
+boys	132	968	Consi-of-8-1	1	F	11-4	Santiago	Valdez-Pinon	San Clemente	Mason	Pecoff	Vacaville
+boys	138	969	Consi-of-8-1	1	F	9-0	Matt	Villalobos	Downey	Isaiah	Peterson-Moore	Granada
+boys	138	970	Quarter-Finals	0	T	17-1	Vinnie	Gutierrez	Fountain Valley	Cj	Lopez	Elk Grove
+boys	138	971	Consi-of-8-1	1	M	10-0	John	Benitez	Redwood	Frank	Lopez	Buchanan
+boys	138	972	Quarter-Finals	0	D	4-1	Caine	Martin	Camarillo	Raiden	Martinez	Aliso Niguel
+boys	138	973	Consi-of-8-1	1	F	3-0	Hudson	Snavely	Clovis	Silas	Preciado	Edison
+boys	138	974	Quarter-Finals	0	F	3-0	Connor	Niehaus	Harrison (out of state)	Robert	Garcia	Servite
+boys	138	975	Quarter-Finals	0	F	2-9	Elias	Castaneda	Bella Vista	Aeden	Ortega	El Diamante
+boys	138	976	Consi-of-8-1	1	F	7-0	Cooper	Carling	Ponderosa	Syrus	Saunders	Buchanan
+boys	144	977	Consi-of-8-1	1	M	14-0	Ayden	Yip	Ponderosa	Cole	Schmidt	Windsor
+boys	144	978	Quarter-Finals	0	F	3-0	Kavi	Garvey	Fountain Valley	Richard	Mujagic	Bella Vista
+boys	144	979	Consi-of-8-1	1	D	4-0	Coleman	Smith	Redwood	Jake	Hocker	Elk Grove
+boys	144	980	Quarter-Finals	0	T	18-2	Isaiah	Mendez	Righetti	Micah	Peru	Camarillo
+boys	144	981	Consi-of-8-1	1	D	12-5	Trent	Meraw	Aliso Niguel	Logan	Orozco	North Monterey County
+boys	144	982	Quarter-Finals	0	D	5-4	Cruz	Contreras	Aptos	Ruben	Gonzales	Servite
+boys	144	983	Quarter-Finals	0	M	15-4	Joseph	Albert	Everett Alvarez	Carlos	Telly	Las Plumas
+boys	144	984	Consi-of-8-1	1	F	3-0	Matt	Powers	Bella Vista	Sam	Cordero	El Modena
+boys	150	985	Consi-of-8-1	1	D	4-1	Mattius	Gonzalez	Turlock	Delsin	Eubanks	Edison
+boys	150	986	Quarter-Finals	0	T	18-0	Roman	Zelenka	Carlsbad	Cole	O`Brien	Ponderosa
+boys	150	987	Consi-of-8-1	1	D	10-4	Joshua	Rodriguez	Merrill West	Aaden	Del Toro	Clovis West
+boys	150	988	Quarter-Finals	0	M	17-3	Gabriel	Champagne	Davis	Ace	Gibson	Simi Valley
+boys	150	989	Consi-of-8-1	1	T	16-1	Osiris	Dossey	Heritage	Nathaniel	Moreno	Camarillo
+boys	150	990	Quarter-Finals	0	F	3-0	Michael	Disa Scott	Freedom	Joshua	Flynt	Clovis East
+boys	150	991	Quarter-Finals	0	F	16-2	Rasik	Garvey	Fountain Valley	Riley	Nilsen	Placer
+boys	150	992	Consi-of-8-1	1	D	8-4	Bryson	Floyd	San Clemente	Anjelo	Reyes	Madera
+boys	157	993	Consi-of-8-1	1	F	9-0	Corbin	Smith	Harrison (out of state)	Vladimir	Cuellar	Reedley
+boys	157	994	Quarter-Finals	0	M	20-7	Christian	Stoeber	Fountain Valley	Ayden	Schlotthauer	Clovis
+boys	157	995	Consi-of-8-1	1	D	8-7	Madden	Martinez	Clovis	Demian	Garcia	Vacaville
+boys	157	996	Quarter-Finals	0	F	6-2	Diego	Montalvo	Buchanan	Landon	Nelms	Carlsbad
+boys	157	997	Consi-of-8-1	1	F	7-0	Uriel	Hernandez	Madera South	Maximus	Kiriakos	Hesperia
+boys	157	998	Quarter-Finals	0	D	7-2	Cooper	Sheesley	Del Oro	Jack	Giangrasso	Vacaville
+boys	157	999	Quarter-Finals	0	D	5-2	Hunter	Artim	Servite	Charlie	Herrington	Granada
+boys	157	1000	Consi-of-8-1	1	M	11-1	Nathan	Ortiz	Northview	Ian	Thompson	San Clemente
+boys	165	1001	Consi-of-8-1	1	D	5-1	Randy	Lopez	Clovis	Christian	Timms	Vacaville
+boys	165	1002	Quarter-Finals	0	T	17-0	Owen	Dennis	Harrison (out of state)	Daniel	Navarro	Servite
+boys	165	1003	Consi-of-8-1	1	M	13-5	Owen	Campos	Lemoore	Alex	Andre	Simi Valley
+boys	165	1004	Quarter-Finals	0	D	15-12	Maceson	Vasquez	Redwood	Cole	Moules	Aptos
+boys	165	1005	Consi-of-8-1	1	F	10-0	Jamie	Rodriguez	Righetti	Brice	Randlegranderson	Edison
+boys	165	1006	Quarter-Finals	0	F	3-0	Lincoln	Casas	El Modena	Dario	Ruiz	South Hills
+boys	165	1007	Quarter-Finals	0	F	14-2	Chase	Young	Del Oro	Caden	Keith	Heritage
+boys	165	1008	Consi-of-8-1	1	D	9-8	Sam	Murchison	Buchanan	Seth	Henson	Mission Oak
+boys	175	1009	Consi-of-8-1	1	F	10-0	Lucas	Michel	Aliso Niguel	Rylan	Chittaphong	Edison
+boys	175	1010	Quarter-Finals	0	MF	0-0	Brayden	Carson	Fountain Valley	Carlos	Zaragoza	Brawley
+boys	175	1011	Consi-of-8-1	1	F	13-0	William	Borgsmiller	San Luis Obispo	Henry	Murillo	Madera South
+boys	175	1012	Quarter-Finals	0	T	18-1	Robert	Oganyan	Buchanan	Jack	Latta	Minarets
+boys	175	1013	Consi-of-8-1	1	F	2-6	Sam	Clement	Del Oro	Izaak	Reyes	Redwood
+boys	175	1014	Quarter-Finals	0	T	17-0	Jeremy	Valdez	Servite	John	Venegas	Victor Valley
+boys	175	1015	Quarter-Finals	0	D	4-1	Rex	Topete	South Hills	Dan	Monier	Ponderosa
+boys	175	1016	Consi-of-8-1	1	D	8-6	Chris	Melgar	Paso Robles	Izzy	Taylor	Harrison (out of state)
+boys	190	1017	Consi-of-8-1	1	D	7-2	James	Emery	James Logan	Jacob	Martinez	Palma
+boys	190	1018	Quarter-Finals	0	F	3-0	Nick	Werbrich	Harrison (out of state)	Issac	Wilder	Redwood
+boys	190	1019	Consi-of-8-1	1	D	8-5	Ethan	Amabisca	Clovis East	Kyle	Munoz	Lincoln
+boys	190	1020	Quarter-Finals	0	F	2-5	Xavier	Nunez	Exeter	Falcon	Briggs	Mt. Whitney
+boys	190	1021	Consi-of-8-1	1	D	10-3	Dylan	Sprinkles	Simi Valley	Nathan	Salazar	Cesar Chavez
+boys	190	1022	Quarter-Finals	0	D	9-6	Raiden	Bishop	Buchanan	Michael	Mendez	Righetti
+boys	190	1023	Quarter-Finals	0	T	21-6	Mason	McDonnell	Fountain Valley	Logan	Hewitt	Buchanan
+boys	190	1024	Consi-of-8-1	1	F	6-3	Adrian	Hernandez	Madera	Osvaldo	Flores	Madera South
+boys	215	1025	Consi-of-8-1	1	D	7-2	Jaxon	Burgess	Sanger	Sebastian	Cerrillo	Madera
+boys	215	1026	Quarter-Finals	0	F	3-0	Andre	Sandoval	Buchanan	Edwin	Davis	Central
+boys	215	1027	Consi-of-8-1	1	M	11-1	Jeremiah	Alcantara	Northview	Emmanuel	Galicia	Redwood
+boys	215	1028	Quarter-Finals	0	D	5-4	Isaac	Garcia	James Logan	Odell	Jones	Clovis West
+boys	215	1029	Consi-of-8-1	1	D	5-4	Alejandro	Gonzalez	Buchanan	Isaac	Perez	Madera
+boys	215	1030	Quarter-Finals	0	D	4-3	Gabe	Huerta	El Modena	Bernie	Phillips	Palma
+boys	215	1031	Quarter-Finals	0	M	14-0	Christian	Tapia	Porterville	Danny	Rodriguez Venegas	Victor Valley
+boys	215	1032	Consi-of-8-1	1	F	3-1	Ashton	Wirkus	Paso Robles	Evan	Carlos	Servite
+boys	285	1033	Consi-of-8-1	1	D	3-2	Michael	Roque	Selma	Max	Lomboy	Palma
+boys	285	1034	Quarter-Finals	0	F	10-0	Sammy	Seja	Buchanan	James	Hayden	Bellarmine Prep
+boys	285	1035	Consi-of-8-1	1	F	13-1	Noah	Lopez	South Hills	Darius	Silz	Harrison (out of state)
+boys	285	1036	Quarter-Finals	0	F	3-3	Zander	West	Victor Valley	Gabriel	Attia	San Lorenzo Valley
+boys	285	1037	Consi-of-8-1	1	F	4-1	Maximus	Madrigal	Servite	Chad	Sanchez	Clovis East
+boys	285	1038	Quarter-Finals	0	D	3-2	Ezekiel	Lucero	Northview	Ivan	Tapia	Merrill West
+boys	285	1039	Quarter-Finals	0	F	6-1	Andrew	Arroyo	Clovis	Booker	Gamboa Jr.	El Modena
+boys	285	1040	Consi-of-8-1	1	F	10-4	Levi	Auciello	Harrison (out of state)	Conner	Fryer	Las Plumas
+boys	106	1041	Consi-of-8-2	1	FF	0-0	Ajay	Limon	Northview	Matthew	Boutchee	Hesperia
+boys	106	1042	Consi-of-8-2	1	F	3-0	Caleb	Delfin	Bakersfield Christian	Rudy	Esparza	Hesperia
+boys	106	1043	Consi-of-8-2	1	F	3-0	Seth	Sobaje	Buchanan	Daniel	Acuna	Servite
+boys	106	1044	Consi-of-8-2	1	D	12-9	Austin	Miller	Del Oro	Liam	Ringle	Harrison (out of state)
+boys	113	1045	Consi-of-8-2	1	FF	0-0	Niko	Selianitis	El Camino	Joseph	Cortez	Victor Valley
+boys	113	1046	Consi-of-8-2	1	D	6-0	Greyson	Boner	Harrison (out of state)	Qusay	Altowiti	North Monterey County
+boys	113	1047	Consi-of-8-2	1	D	6-0	Jesse	Velasco	Fountain Valley	London	Gutierrez	Ponderosa
+boys	113	1048	Consi-of-8-2	1	D	5-2	Jason	Liau	Bellarmine Prep	Aydann	Correa	Brawley
+boys	120	1049	Consi-of-8-2	1	F	3-0	Caz	Baca	Servite	Johnathan	Castillo	Central
+boys	120	1050	Consi-of-8-2	1	T	20-4	Angel	Bombela	Redwood	Luke	Brand	Simi Valley
+boys	120	1051	Consi-of-8-2	1	D	6-2	William	McConnell	Elk Grove	Cristian	Bustos	Reedley
+boys	120	1052	Consi-of-8-2	1	D	4-1	Andrew	Reyes Jr.	Pacifica	Joseph	Lund	Tracy
+boys	126	1053	Consi-of-8-2	1	M	13-2	Elijah	Butler	Northview	Carter	Sosa	Chaminade
+boys	126	1054	Consi-of-8-2	1	FF	0-0	Reshad	Ahmadi	James Logan	Jesse	Chavez Jr.	Capuchino
+boys	126	1055	Consi-of-8-2	1	F	15-4	Brock	Bogetti	Tracy	Aris	Gordon	Bella Vista
+boys	126	1056	Consi-of-8-2	1	F	10-0	Jaiden	Palomino	Merrill West	Mario	Calderon	Central
+boys	132	1057	Consi-of-8-2	1	MF	0-0	Brakstyn	Herrera	Sierra Pacific	Manuel	Gutierrez	Selma
+boys	132	1058	Consi-of-8-2	1	D	4-2	Elias	Flores	Northview	Robert	Estrada	Buchanan
+boys	132	1059	Consi-of-8-2	1	F	0-3	Jayden	Espinoza	Paso Robles	Eli	Berry	Del Oro
+boys	132	1060	Consi-of-8-2	1	T	15-0	Jonah	Rusca	Reedley	Santiago	Valdez-Pinon	San Clemente
+boys	138	1061	Consi-of-8-2	1	M	15-1	Robert	Garcia	Servite	Matt	Villalobos	Downey
+boys	138	1062	Consi-of-8-2	1	D	9-5	John	Benitez	Redwood	Aeden	Ortega	El Diamante
+boys	138	1063	Consi-of-8-2	1	D	5-0	Cj	Lopez	Elk Grove	Hudson	Snavely	Clovis
+boys	138	1064	Consi-of-8-2	1	M	11-0	Raiden	Martinez	Aliso Niguel	Cooper	Carling	Ponderosa
+boys	144	1065	Consi-of-8-2	1	F	14-13	Ruben	Gonzales	Servite	Ayden	Yip	Ponderosa
+boys	144	1066	Consi-of-8-2	1	D	7-6	Coleman	Smith	Redwood	Carlos	Telly	Las Plumas
+boys	144	1067	Consi-of-8-2	1	M	16-4	Trent	Meraw	Aliso Niguel	Richard	Mujagic	Bella Vista
+boys	144	1068	Consi-of-8-2	1	F	4-0	Matt	Powers	Bella Vista	Micah	Peru	Camarillo
+boys	150	1069	Consi-of-8-2	1	D	5-2	Joshua	Flynt	Clovis East	Mattius	Gonzalez	Turlock
+boys	150	1070	Consi-of-8-2	1	D	10-6	Joshua	Rodriguez	Merrill West	Riley	Nilsen	Placer
+boys	150	1071	Consi-of-8-2	1	M	10-0	Cole	O`Brien	Ponderosa	Osiris	Dossey	Heritage
+boys	150	1072	Consi-of-8-2	1	M	11-0	Ace	Gibson	Simi Valley	Bryson	Floyd	San Clemente
+boys	157	1073	Consi-of-8-2	1	F	7-5	Jack	Giangrasso	Vacaville	Corbin	Smith	Harrison (out of state)
+boys	157	1074	Consi-of-8-2	1	M	17-4	Charlie	Herrington	Granada	Madden	Martinez	Clovis
+boys	157	1075	Consi-of-8-2	1	T	16-0	Ayden	Schlotthauer	Clovis	Uriel	Hernandez	Madera South
+boys	157	1076	Consi-of-8-2	1	D	4-0	Landon	Nelms	Carlsbad	Nathan	Ortiz	Northview
+boys	165	1077	Consi-of-8-2	1	M	11-1	Dario	Ruiz	South Hills	Randy	Lopez	Clovis
+boys	165	1078	Consi-of-8-2	1	T	15-0	Caden	Keith	Heritage	Owen	Campos	Lemoore
+boys	165	1079	Consi-of-8-2	1	F	9-6	Jamie	Rodriguez	Righetti	Daniel	Navarro	Servite
+boys	165	1080	Consi-of-8-2	1	M	11-2	Sam	Murchison	Buchanan	Cole	Moules	Aptos
+boys	175	1081	Consi-of-8-2	1	M	20-11	John	Venegas	Victor Valley	Lucas	Michel	Aliso Niguel
+boys	175	1082	Consi-of-8-2	1	F	13-4	Dan	Monier	Ponderosa	William	Borgsmiller	San Luis Obispo
+boys	175	1083	Consi-of-8-2	1	D	9-3	Carlos	Zaragoza	Brawley	Sam	Clement	Del Oro
+boys	175	1084	Consi-of-8-2	1	F	9-10	Jack	Latta	Minarets	Chris	Melgar	Paso Robles
+boys	190	1085	Consi-of-8-2	1	D	2-1	James	Emery	James Logan	Michael	Mendez	Righetti
+boys	190	1086	Consi-of-8-2	1	F	3-0	Logan	Hewitt	Buchanan	Ethan	Amabisca	Clovis East
+boys	190	1087	Consi-of-8-2	1	D	7-1	Issac	Wilder	Redwood	Dylan	Sprinkles	Simi Valley
+boys	190	1088	Consi-of-8-2	1	M	13-1	Adrian	Hernandez	Madera	Falcon	Briggs	Mt. Whitney
+boys	215	1089	Consi-of-8-2	1	F	3-1	Bernie	Phillips	Palma	Jaxon	Burgess	Sanger
+boys	215	1090	Consi-of-8-2	1	F	9-0	Jeremiah	Alcantara	Northview	Danny	Rodriguez Venegas	Victor Valley
+boys	215	1091	Consi-of-8-2	1	D	7-2	Edwin	Davis	Central	Alejandro	Gonzalez	Buchanan
+boys	215	1092	Consi-of-8-2	1	D	7-3	Odell	Jones	Clovis West	Ashton	Wirkus	Paso Robles
+boys	285	1093	Consi-of-8-2	1	D	7-0	Ivan	Tapia	Merrill West	Michael	Roque	Selma
+boys	285	1094	Consi-of-8-2	1	F	3-0	Noah	Lopez	South Hills	Booker	Gamboa Jr.	El Modena
+boys	285	1095	Consi-of-8-2	1	F	3-1	James	Hayden	Bellarmine Prep	Maximus	Madrigal	Servite
+boys	285	1096	Consi-of-8-2	1	F	3-0	Gabriel	Attia	San Lorenzo Valley	Levi	Auciello	Harrison (out of state)
+boys	106	1097	Semi-Finals	0	F	3-3	Arto	Khachatryan	Buchanan	Casey	Bittner	Palma
+boys	106	1098	Consi-Semis-1	1	F	3-0	Caleb	Delfin	Bakersfield Christian	Ajay	Limon	Northview
+boys	106	1099	Semi-Finals	0	D	4-0	Aiden	Rosewarne	Buchanan	David	Chetslov	Fountain Valley
+boys	106	1100	Consi-Semis-1	1	F	6-0	Seth	Sobaje	Buchanan	Austin	Miller	Del Oro
+boys	113	1101	Semi-Finals	0	T	19-1	Sebastian	Gutierrez	Buchanan	Elham	Hashimi	Livermore
+boys	113	1102	Consi-Semis-1	1	FF	0-0	Greyson	Boner	Harrison (out of state)	Niko	Selianitis	El Camino
+boys	113	1103	Semi-Finals	0	D	6-3	Cameron	Bartlow	Placer	Bo	Barker	Buchanan
+boys	113	1104	Consi-Semis-1	1	D	9-4	Jesse	Velasco	Fountain Valley	Jason	Liau	Bellarmine Prep
+boys	120	1105	Semi-Finals	0	F	13-2	Thales	Silva	Buchanan	Xavier	Garcia	Clovis West
+boys	120	1106	Consi-Semis-1	1	D	10-4	Angel	Bombela	Redwood	Caz	Baca	Servite
+boys	120	1107	Semi-Finals	0	T	16-0	Aiden	Garcia	Palma	Rikki	Keohavong	Buchanan
+boys	120	1108	Consi-Semis-1	1	D	7-4	Andrew	Reyes Jr.	Pacifica	William	McConnell	Elk Grove
+boys	126	1109	Semi-Finals	0	D	7-1	Zack	Samano	Fountain Valley	Declan	Leonard	Del Oro
+boys	126	1110	Consi-Semis-1	1	T	19-2	Elijah	Butler	Northview	Reshad	Ahmadi	James Logan
+boys	126	1111	Semi-Finals	0	M	13-2	Isaiah	Gonzaga	Elk Grove	Dominic	Cabot	Aptos
+boys	126	1112	Consi-Semis-1	1	F	11-4	Brock	Bogetti	Tracy	Jaiden	Palomino	Merrill West
+boys	132	1113	Semi-Finals	0	F	8-4	Jovani	Sandoval	Elk Grove	Kobe	Negrete	Redwood
+boys	132	1114	Consi-Semis-1	1	D	4-2	Elias	Flores	Northview	Brakstyn	Herrera	Sierra Pacific
+boys	132	1115	Semi-Finals	0	D	2-1	Massimo	Ortiz	Servite	Nate	Mitchell	Del Oro
+boys	132	1116	Consi-Semis-1	1	M	12-0	Jonah	Rusca	Reedley	Jayden	Espinoza	Paso Robles
+boys	138	1117	Semi-Finals	0	D	4-0	Caine	Martin	Camarillo	Vinnie	Gutierrez	Fountain Valley
+boys	138	1118	Consi-Semis-1	1	M	10-2	John	Benitez	Redwood	Robert	Garcia	Servite
+boys	138	1119	Semi-Finals	0	D	6-2	Elias	Castaneda	Bella Vista	Connor	Niehaus	Harrison (out of state)
+boys	138	1120	Consi-Semis-1	1	D	9-7	Raiden	Martinez	Aliso Niguel	Cj	Lopez	Elk Grove
+boys	144	1121	Semi-Finals	0	F	13-2	Kavi	Garvey	Fountain Valley	Isaiah	Mendez	Righetti
+boys	144	1122	Consi-Semis-1	1	D	15-12	Ruben	Gonzales	Servite	Coleman	Smith	Redwood
+boys	144	1123	Semi-Finals	0	D	7-1	Joseph	Albert	Everett Alvarez	Cruz	Contreras	Aptos
+boys	144	1124	Consi-Semis-1	1	INJ	15-7	Matt	Powers	Bella Vista	Trent	Meraw	Aliso Niguel
+boys	150	1125	Semi-Finals	0	D	9-3	Roman	Zelenka	Carlsbad	Gabriel	Champagne	Davis
+boys	150	1126	Consi-Semis-1	1	D	8-3	Joshua	Flynt	Clovis East	Joshua	Rodriguez	Merrill West
+boys	150	1127	Semi-Finals	0	T	16-1	Rasik	Garvey	Fountain Valley	Michael	Disa Scott	Freedom
+boys	150	1128	Consi-Semis-1	1	F	11-1	Ace	Gibson	Simi Valley	Cole	O`Brien	Ponderosa
+boys	157	1129	Semi-Finals	0	M	10-0	Christian	Stoeber	Fountain Valley	Diego	Montalvo	Buchanan
+boys	157	1130	Consi-Semis-1	1	D	8-2	Jack	Giangrasso	Vacaville	Charlie	Herrington	Granada
+boys	157	1131	Semi-Finals	0	M	14-3	Cooper	Sheesley	Del Oro	Hunter	Artim	Servite
+boys	157	1132	Consi-Semis-1	1	D	5-1	Landon	Nelms	Carlsbad	Ayden	Schlotthauer	Clovis
+boys	165	1133	Semi-Finals	0	T	15-0	Owen	Dennis	Harrison (out of state)	Maceson	Vasquez	Redwood
+boys	165	1134	Consi-Semis-1	1	D	3-0	Caden	Keith	Heritage	Dario	Ruiz	South Hills
+boys	165	1135	Semi-Finals	0	F	6-14	Lincoln	Casas	El Modena	Chase	Young	Del Oro
+boys	165	1136	Consi-Semis-1	1	D	8-6	Sam	Murchison	Buchanan	Jamie	Rodriguez	Righetti
+boys	175	1137	Semi-Finals	0	D	6-4	Robert	Oganyan	Buchanan	Brayden	Carson	Fountain Valley
+boys	175	1138	Consi-Semis-1	1	F	12-0	Dan	Monier	Ponderosa	John	Venegas	Victor Valley
+boys	175	1139	Semi-Finals	0	D	11-8	Rex	Topete	South Hills	Jeremy	Valdez	Servite
+boys	175	1140	Consi-Semis-1	1	FF	0-0	Jack	Latta	Minarets	Carlos	Zaragoza	Brawley
+boys	190	1141	Semi-Finals	0	T	22-5	Nick	Werbrich	Harrison (out of state)	Xavier	Nunez	Exeter
+boys	190	1142	Consi-Semis-1	1	D	13-10	James	Emery	James Logan	Logan	Hewitt	Buchanan
+boys	190	1143	Semi-Finals	0	D	7-3	Mason	McDonnell	Fountain Valley	Raiden	Bishop	Buchanan
+boys	190	1144	Consi-Semis-1	1	D	4-1	Adrian	Hernandez	Madera	Issac	Wilder	Redwood
+boys	215	1145	Semi-Finals	0	M	11-0	Andre	Sandoval	Buchanan	Isaac	Garcia	James Logan
+boys	215	1146	Consi-Semis-1	1	F	8-6	Jeremiah	Alcantara	Northview	Bernie	Phillips	Palma
+boys	215	1147	Semi-Finals	0	F	2-3	Christian	Tapia	Porterville	Gabe	Huerta	El Modena
+boys	215	1148	Consi-Semis-1	1	D	4-1	Odell	Jones	Clovis West	Edwin	Davis	Central
+boys	285	1149	Semi-Finals	0	M	9-0	Sammy	Seja	Buchanan	Zander	West	Victor Valley
+boys	285	1150	Consi-Semis-1	1	F	6-0	Ivan	Tapia	Merrill West	Noah	Lopez	South Hills
+boys	285	1151	Semi-Finals	0	D	10-6	Andrew	Arroyo	Clovis	Ezekiel	Lucero	Northview
+boys	285	1152	Consi-Semis-1	1	D	11-6	Gabriel	Attia	San Lorenzo Valley	James	Hayden	Bellarmine Prep
+boys	106	1153	Consi-Semis-2	1	T	16-1	Casey	Bittner	Palma	Caleb	Delfin	Bakersfield Christian
+boys	106	1154	Consi-Semis-2	1	F	4-0	David	Chetslov	Fountain Valley	Seth	Sobaje	Buchanan
+boys	113	1155	Consi-Semis-2	1	F	1-1	Greyson	Boner	Harrison (out of state)	Elham	Hashimi	Livermore
+boys	113	1156	Consi-Semis-2	1	D	3-2	Bo	Barker	Buchanan	Jesse	Velasco	Fountain Valley
+boys	120	1157	Consi-Semis-2	1	T	15-0	Xavier	Garcia	Clovis West	Angel	Bombela	Redwood
+boys	120	1158	Consi-Semis-2	1	F	3-0	Rikki	Keohavong	Buchanan	Andrew	Reyes Jr.	Pacifica
+boys	126	1159	Consi-Semis-2	1	D	6-5	Declan	Leonard	Del Oro	Elijah	Butler	Northview
+boys	126	1160	Consi-Semis-2	1	F	0-3	Brock	Bogetti	Tracy	Dominic	Cabot	Aptos
+boys	132	1161	Consi-Semis-2	1	T	17-1	Kobe	Negrete	Redwood	Elias	Flores	Northview
+boys	132	1162	Consi-Semis-2	1	INJ	5-0	Nate	Mitchell	Del Oro	Jonah	Rusca	Reedley
+boys	138	1163	Consi-Semis-2	1	M	12-2	Vinnie	Gutierrez	Fountain Valley	John	Benitez	Redwood
+boys	138	1164	Consi-Semis-2	1	D	2-0	Connor	Niehaus	Harrison (out of state)	Raiden	Martinez	Aliso Niguel
+boys	144	1165	Consi-Semis-2	1	D	7-6	Ruben	Gonzales	Servite	Isaiah	Mendez	Righetti
+boys	144	1166	Consi-Semis-2	1	D	7-2	Cruz	Contreras	Aptos	Matt	Powers	Bella Vista
+boys	150	1167	Consi-Semis-2	1	M	15-4	Gabriel	Champagne	Davis	Joshua	Flynt	Clovis East
+boys	150	1168	Consi-Semis-2	1	INJ	0-0	Ace	Gibson	Simi Valley	Michael	Disa Scott	Freedom
+boys	157	1169	Consi-Semis-2	1	INJ	8-3	Diego	Montalvo	Buchanan	Jack	Giangrasso	Vacaville
+boys	157	1170	Consi-Semis-2	1	M	9-1	Hunter	Artim	Servite	Landon	Nelms	Carlsbad
+boys	165	1171	Consi-Semis-2	1	F	10-1	Caden	Keith	Heritage	Maceson	Vasquez	Redwood
+boys	165	1172	Consi-Semis-2	1	F	4-0	Chase	Young	Del Oro	Sam	Murchison	Buchanan
+boys	175	1173	Consi-Semis-2	1	T	17-1	Brayden	Carson	Fountain Valley	Dan	Monier	Ponderosa
+boys	175	1174	Consi-Semis-2	1	F	3-0	Jack	Latta	Minarets	Jeremy	Valdez	Servite
+boys	190	1175	Consi-Semis-2	1	D	7-4	James	Emery	James Logan	Xavier	Nunez	Exeter
+boys	190	1176	Consi-Semis-2	1	F	10-0	Raiden	Bishop	Buchanan	Adrian	Hernandez	Madera
+boys	215	1177	Consi-Semis-2	1	D	6-3	Jeremiah	Alcantara	Northview	Isaac	Garcia	James Logan
+boys	215	1178	Consi-Semis-2	1	D	4-2	Odell	Jones	Clovis West	Gabe	Huerta	El Modena
+boys	285	1179	Consi-Semis-2	1	FF	0-0	Ivan	Tapia	Merrill West	Zander	West	Victor Valley
+boys	285	1180	Consi-Semis-2	1	M	13-3	Ezekiel	Lucero	Northview	Gabriel	Attia	San Lorenzo Valley
+boys	106	1181	7th Place	1	F	2-2	Austin	Miller	Del Oro	Ajay	Limon	Northview
+boys	106	1182	5th Place	1	F	3-1	Caleb	Delfin	Bakersfield Christian	Seth	Sobaje	Buchanan
+boys	106	1183	3rd Place	1	D	12-8	Casey	Bittner	Palma	David	Chetslov	Fountain Valley
+boys	113	1184	7th Place	1	MF	0-0	Jason	Liau	Bellarmine Prep	Niko	Selianitis	El Camino
+boys	113	1185	5th Place	1	D	2-1	Elham	Hashimi	Livermore	Jesse	Velasco	Fountain Valley
+boys	113	1186	3rd Place	1	M	9-0	Bo	Barker	Buchanan	Greyson	Boner	Harrison (out of state)
+boys	120	1187	7th Place	1	F	7-2	Caz	Baca	Servite	William	McConnell	Elk Grove
+boys	120	1188	5th Place	1	M	11-1	Andrew	Reyes Jr.	Pacifica	Angel	Bombela	Redwood
+boys	120	1189	3rd Place	1	F	0-0	Rikki	Keohavong	Buchanan	Xavier	Garcia	Clovis West
+boys	126	1190	7th Place	1	M	8-0	Jaiden	Palomino	Merrill West	Reshad	Ahmadi	James Logan
+boys	126	1191	5th Place	1	FF	0-0	Dominic	Cabot	Aptos	Elijah	Butler	Northview
+boys	126	1192	3rd Place	1	M	10-0	Declan	Leonard	Del Oro	Brock	Bogetti	Tracy
+boys	132	1193	7th Place	1	D	10-3	Jayden	Espinoza	Paso Robles	Brakstyn	Herrera	Sierra Pacific
+boys	132	1194	5th Place	1	MF	0-0	Elias	Flores	Northview	Jonah	Rusca	Reedley
+boys	132	1195	3rd Place	1	M	11-2	Nate	Mitchell	Del Oro	Kobe	Negrete	Redwood
+boys	138	1196	7th Place	1	D	6-3	Robert	Garcia	Servite	Cj	Lopez	Elk Grove
+boys	138	1197	5th Place	1	D	4-3	Raiden	Martinez	Aliso Niguel	John	Benitez	Redwood
+boys	138	1198	3rd Place	1	D	4-2	Vinnie	Gutierrez	Fountain Valley	Connor	Niehaus	Harrison (out of state)
+boys	144	1199	7th Place	1	MF	0-0	Coleman	Smith	Redwood	Trent	Meraw	Aliso Niguel
+boys	144	1200	5th Place	1	D	10-8	Matt	Powers	Bella Vista	Isaiah	Mendez	Righetti
+boys	144	1201	3rd Place	1	T	20-4	Cruz	Contreras	Aptos	Ruben	Gonzales	Servite
+boys	150	1202	7th Place	1	D	1-0	Cole	O`Brien	Ponderosa	Joshua	Rodriguez	Merrill West
+boys	150	1203	5th Place	1	MF	0-0	Joshua	Flynt	Clovis East	Michael	Disa Scott	Freedom
+boys	150	1204	3rd Place	1	F	0-0	Gabriel	Champagne	Davis	Ace	Gibson	Simi Valley
+boys	157	1205	7th Place	1	MF	0-0	Ayden	Schlotthauer	Clovis	Charlie	Herrington	Granada
+boys	157	1206	5th Place	1	MF	0-0	Landon	Nelms	Carlsbad	Jack	Giangrasso	Vacaville
+boys	157	1207	3rd Place	1	F	6-1	Hunter	Artim	Servite	Diego	Montalvo	Buchanan
+boys	165	1208	7th Place	1	D	8-3	Jamie	Rodriguez	Righetti	Dario	Ruiz	South Hills
+boys	165	1209	5th Place	1	D	6-5	Maceson	Vasquez	Redwood	Sam	Murchison	Buchanan
+boys	165	1210	3rd Place	1	F	7-0	Chase	Young	Del Oro	Caden	Keith	Heritage
+boys	175	1211	7th Place	1	FF	0-0	John	Venegas	Victor Valley	Carlos	Zaragoza	Brawley
+boys	175	1212	5th Place	1	D	7-1	Dan	Monier	Ponderosa	Jeremy	Valdez	Servite
+boys	175	1213	3rd Place	1	M	16-6	Jack	Latta	Minarets	Brayden	Carson	Fountain Valley
+boys	190	1214	7th Place	1	F	3-0	Logan	Hewitt	Buchanan	Issac	Wilder	Redwood
+boys	190	1215	5th Place	1	D	10-8	Xavier	Nunez	Exeter	Adrian	Hernandez	Madera
+boys	190	1216	3rd Place	1	MF	0-0	Raiden	Bishop	Buchanan	James	Emery	James Logan
+boys	215	1217	7th Place	1	F	3-0	Edwin	Davis	Central	Bernie	Phillips	Palma
+boys	215	1218	5th Place	1	D	8-6	Isaac	Garcia	James Logan	Gabe	Huerta	El Modena
+boys	215	1219	3rd Place	1	MF	0-0	Jeremiah	Alcantara	Northview	Odell	Jones	Clovis West
+boys	285	1220	7th Place	1	F	2-0	Noah	Lopez	South Hills	James	Hayden	Bellarmine Prep
+boys	285	1221	5th Place	1	FF	0-0	Gabriel	Attia	San Lorenzo Valley	Zander	West	Victor Valley
+boys	285	1222	3rd Place	1	F	4-0	Ivan	Tapia	Merrill West	Ezekiel	Lucero	Northview
+boys	106	1223	Finals	0	M	14-3	Arto	Khachatryan	Buchanan	Aiden	Rosewarne	Buchanan
+boys	113	1224	Finals	0	D	4-2	Cameron	Bartlow	Placer	Sebastian	Gutierrez	Buchanan
+boys	120	1225	Finals	0	D	8-3	Aiden	Garcia	Palma	Thales	Silva	Buchanan
+boys	126	1226	Finals	0	M	16-3	Zack	Samano	Fountain Valley	Isaiah	Gonzaga	Elk Grove
+boys	132	1227	Finals	0	D	7-0	Massimo	Ortiz	Servite	Jovani	Sandoval	Elk Grove
+boys	138	1228	Finals	0	D	5-2	Caine	Martin	Camarillo	Elias	Castaneda	Bella Vista
+boys	144	1229	Finals	0	F	14-1	Kavi	Garvey	Fountain Valley	Joseph	Albert	Everett Alvarez
+boys	150	1230	Finals	0	D	6-5	Rasik	Garvey	Fountain Valley	Roman	Zelenka	Carlsbad
+boys	157	1231	Finals	0	D	7-2	Christian	Stoeber	Fountain Valley	Cooper	Sheesley	Del Oro
+boys	165	1232	Finals	0	F	12-1	Owen	Dennis	Harrison (out of state)	Lincoln	Casas	El Modena
+boys	175	1233	Finals	0	D	4-3	Robert	Oganyan	Buchanan	Rex	Topete	South Hills
+boys	190	1234	Finals	0	M	19-10	Mason	McDonnell	Fountain Valley	Nick	Werbrich	Harrison (out of state)
+boys	215	1235	Finals	0	D	7-4	Christian	Tapia	Porterville	Andre	Sandoval	Buchanan
+boys	285	1236	Finals	0	D	6-5	Sammy	Seja	Buchanan	Andrew	Arroyo	Clovis
