@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T23:38:27.904856+00:00",
+  "generated": "2026-12-20T00:40:51.402085+00:00",
   "title": "California HS Wrestling Rankings",
   "weights": [
     {
@@ -30,17 +30,6 @@
         },
         {
           "rank": 3,
-          "name": "Tyler Sweet",
-          "team": "Clovis North",
-          "section": "CS",
-          "grade": 11,
-          "record": "25-6",
-          "rating": 2009,
-          "rd": 117,
-          "season_bouts": 9
-        },
-        {
-          "rank": 4,
           "name": "Riley Ramirez",
           "team": "Walnut",
           "section": "",
@@ -54,7 +43,7 @@
           "season_bouts": 16
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "Daniel Serrano",
           "team": "Clovis East",
           "section": "CS",
@@ -65,7 +54,7 @@
           "season_bouts": 15
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Julian Bigueur",
           "team": "Chaparral",
           "section": "SS",
@@ -76,7 +65,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "Mark Ramirez",
           "team": "Palm Desert",
           "section": "SS",
@@ -87,7 +76,7 @@
           "season_bouts": 19
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "Wyatt Carnrite",
           "team": "Poway",
           "section": "SD",
@@ -98,7 +87,7 @@
           "season_bouts": 15
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "Casey Bittner",
           "team": "Palma",
           "section": "",
@@ -112,7 +101,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "Elham Hashimi",
           "team": "Livermore",
           "section": "NC",
@@ -123,7 +112,7 @@
           "season_bouts": 15
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "Arto Khachatryan",
           "team": "Buchanan",
           "section": "",
@@ -137,7 +126,7 @@
           "season_bouts": 14
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Frank Fuentes",
           "team": "Chavez Stockton",
           "section": "SJ",
@@ -148,7 +137,7 @@
           "season_bouts": 2
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Giovani Suarez",
           "team": "Esperanza",
           "section": "SS",
@@ -159,7 +148,7 @@
           "season_bouts": 11
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Joseph Cervantes",
           "team": "The Empire",
           "section": "",
@@ -173,7 +162,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Kevin Martinez",
           "team": "Western",
           "section": "SS",
@@ -184,7 +173,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Ryder Bareng",
           "team": "Mar Vista",
           "section": "SD",
@@ -195,7 +184,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Aiden Talavera",
           "team": "Reedley",
           "section": "CS",
@@ -206,7 +195,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Junior Lopez",
           "team": "Banning",
           "section": "LA",
@@ -217,7 +206,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Elijah Ramirez",
           "team": "Mission Viejo",
           "section": "SS",
@@ -228,7 +217,7 @@
           "season_bouts": 12
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "Aydann Correa",
           "team": "Brawley Union",
           "section": "SD",
@@ -239,7 +228,7 @@
           "season_bouts": 6
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Roman Fonseca",
           "team": "Gilroy",
           "section": "CC",
@@ -250,7 +239,7 @@
           "season_bouts": 23
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Aiden Rosewarne",
           "team": "Buchanan",
           "section": "",
@@ -264,7 +253,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Nathiel Nava",
           "team": "Stockdale",
           "section": "CS",
@@ -275,7 +264,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Jayden Yacuta",
           "team": "Porterville",
           "section": "CS",
@@ -286,7 +275,7 @@
           "season_bouts": 14
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Rama Valencerina",
           "team": "John F. Kennedy",
           "section": "NC",
@@ -297,7 +286,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 26,
+          "rank": 25,
           "name": "Aiden Salindong",
           "team": "Pleasant Valley",
           "section": "NS",
@@ -308,7 +297,7 @@
           "season_bouts": 16
         },
         {
-          "rank": 27,
+          "rank": 26,
           "name": "Jason Liau",
           "team": "Bellarmine Prep",
           "section": "CC",
@@ -319,7 +308,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 28,
+          "rank": 27,
           "name": "Adrian Vera",
           "team": "No. Bakersfield",
           "section": "CS",
@@ -330,7 +319,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 29,
+          "rank": 28,
           "name": "Trevor Lambert",
           "team": "Temecula Valley",
           "section": "SS",
@@ -341,7 +330,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 30,
+          "rank": 29,
           "name": "Qusay Altowiti",
           "team": "North Monterey County",
           "section": "CC",
@@ -352,7 +341,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 31,
+          "rank": 30,
           "name": "Daniel Taylor",
           "team": "Foothill Palo Cedro",
           "section": "NC",
@@ -1409,6 +1398,20 @@
         },
         {
           "rank": 4,
+          "name": "Jorge Rios",
+          "team": "St John Bosco",
+          "section": "",
+          "grade": 10,
+          "record": "12-0",
+          "rating": 2063,
+          "rd": 106,
+          "provisional": true,
+          "weight_source": "competed_unconfirmed",
+          "entry_reason": "beat Massimo Ortiz (M 12-4, Cossarek Classic (Westminster HS)); Luke Schoch (M 12-3, Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls); Rene Cordero (M 12-3, Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls)",
+          "season_bouts": 12
+        },
+        {
+          "rank": 5,
           "name": "Caden Garriott",
           "team": "South Torrance",
           "section": "SS",
@@ -1419,7 +1422,7 @@
           "season_bouts": 8
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Carter Sosa",
           "team": "Chaminade College Prep Sch",
           "section": "",
@@ -1433,7 +1436,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Vincent Peyron",
           "team": "Mission Oak",
           "section": "CS",
@@ -1444,7 +1447,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Rene Cordero",
           "team": "Poway SAN DIEGO",
           "section": "SD",
@@ -1457,7 +1460,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Jackson Humphrey",
           "team": "Sultana",
           "section": "SS",
@@ -1468,7 +1471,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Maximus Torrez",
           "team": "Gilroy",
           "section": "CC",
@@ -1479,7 +1482,7 @@
           "season_bouts": 11
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Jacob Rodriguez",
           "team": "Clovis North",
           "section": "",
@@ -1493,7 +1496,7 @@
           "season_bouts": 22
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Julian Holguin",
           "team": "Bellarmine Prep",
           "section": "CC",
@@ -1504,7 +1507,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Anthony Martinez",
           "team": "Paloma Valley",
           "section": "",
@@ -1518,7 +1521,7 @@
           "season_bouts": 18
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Artasam Feizi",
           "team": "Los Gatos",
           "section": "",
@@ -1532,7 +1535,7 @@
           "season_bouts": 15
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Abel Angulo",
           "team": "Coachella Valley",
           "section": "",
@@ -1546,7 +1549,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Elias Flores",
           "team": "Northview",
           "section": "SS",
@@ -1557,7 +1560,7 @@
           "season_bouts": 8
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Jaiden Palomino",
           "team": "Merrill West",
           "section": "",
@@ -1571,7 +1574,7 @@
           "season_bouts": 16
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Dylan Matthews",
           "team": "Shasta",
           "section": "NS",
@@ -1582,7 +1585,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Nakoa Cortes",
           "team": "Rancho Bernardo",
           "section": "",
@@ -1596,7 +1599,7 @@
           "season_bouts": 7
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Dino Taxon",
           "team": "Mission Viejo",
           "section": "",
@@ -1610,7 +1613,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Jesse Quiroz",
           "team": "Eleanor Roosevelt",
           "section": "SS",
@@ -1621,7 +1624,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Christopher Jimenez",
           "team": "Downey",
           "section": "",
@@ -1635,7 +1638,7 @@
           "season_bouts": 12
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Manuel Gutierrez",
           "team": "Selma",
           "section": "CS",
@@ -1646,7 +1649,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Joseph Sarafin",
           "team": "St Marys",
           "section": "",
@@ -1660,7 +1663,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Gavin Stalsworth",
           "team": "Sultana",
           "section": "",
@@ -1674,7 +1677,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Matthew Gonzales",
           "team": "San Fernando LOS ANGELES",
           "section": "LA",
@@ -1685,7 +1688,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Brandon Bruns",
           "team": "Christopher",
           "section": "CC",
@@ -1696,7 +1699,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Matthew Ramos",
           "team": "Exeter Union",
           "section": "CS",
@@ -1707,7 +1710,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Ezekiel Bayardo",
           "team": "Immanuel",
           "section": "CS",
@@ -1718,7 +1721,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Isaac Navarro",
           "team": "Vista SAN DIEGO",
           "section": "SD",
@@ -1773,17 +1776,15 @@
         },
         {
           "rank": 4,
-          "name": "Jorge Rios",
-          "team": "St John Bosco",
-          "section": "",
-          "grade": 10,
-          "record": "12-0",
-          "rating": 2063,
-          "rd": 106,
-          "provisional": true,
-          "weight_source": "competed_unconfirmed",
-          "entry_reason": "beat Massimo Ortiz (M 12-4, Cossarek Classic (Westminster HS)); Luke Schoch (M 12-3, Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls); Rene Cordero (M 12-3, Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls)",
-          "season_bouts": 12
+          "name": "Tyler Sweet",
+          "team": "Clovis North",
+          "section": "CS",
+          "grade": 11,
+          "record": "25-6",
+          "rating": 2009,
+          "rd": 117,
+          "weight_source": "manual",
+          "season_bouts": 9
         },
         {
           "rank": 5,
@@ -1838,20 +1839,6 @@
         },
         {
           "rank": 9,
-          "name": "Elias Castaneda",
-          "team": "Bella Vista SAC JOAQUIN",
-          "section": "SJ",
-          "grade": 12,
-          "record": "31-9",
-          "rating": 1905,
-          "rd": 96,
-          "origin_weight": 126,
-          "weight_source": "cut_event",
-          "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 132",
-          "season_bouts": 17
-        },
-        {
-          "rank": 10,
           "name": "Jaden Garcia",
           "team": "Clovis",
           "section": "CS",
@@ -1862,7 +1849,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "Robert Estrada",
           "team": "Buchanan",
           "section": "",
@@ -1876,7 +1863,7 @@
           "season_bouts": 16
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Marco Costa",
           "team": "Redlands East Valley",
           "section": "SS",
@@ -1887,7 +1874,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Daniel Guerra",
           "team": "Southwest El Cajon SAN DIEGO",
           "section": "SD",
@@ -1898,7 +1885,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Phillip Green",
           "team": "Clovis High",
           "section": "",
@@ -1912,7 +1899,7 @@
           "season_bouts": 21
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "John Benitez",
           "team": "Redwood Visalia",
           "section": "CS",
@@ -1923,7 +1910,7 @@
           "season_bouts": 11
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Jovani Sandoval",
           "team": "Elk Grove",
           "section": "SJ",
@@ -1937,7 +1924,7 @@
           "season_bouts": 24
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Jonah Rusca",
           "team": "Reedley",
           "section": "CS",
@@ -1948,7 +1935,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Ty Morgan",
           "team": "Oakdale",
           "section": "",
@@ -1962,7 +1949,7 @@
           "season_bouts": 6
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Cole Cronan",
           "team": "Turlock SAC JOAQUIN",
           "section": "SJ",
@@ -1973,7 +1960,7 @@
           "season_bouts": 18
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "Brandon Garcia",
           "team": "Hesperia",
           "section": "",
@@ -1987,7 +1974,7 @@
           "season_bouts": 12
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Tommy Magallanes",
           "team": "Justin Garza",
           "section": "CS",
@@ -1998,7 +1985,7 @@
           "season_bouts": 7
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Joseph Moreno",
           "team": "Madera",
           "section": "",
@@ -2012,7 +1999,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Andre Crawford",
           "team": "Wasco",
           "section": "",
@@ -2142,6 +2129,19 @@
         },
         {
           "rank": 10,
+          "name": "Elias Castaneda",
+          "team": "Bella Vista SAC JOAQUIN",
+          "section": "SJ",
+          "grade": 12,
+          "record": "31-9",
+          "rating": 1905,
+          "rd": 96,
+          "weight_source": "manual",
+          "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 132",
+          "season_bouts": 17
+        },
+        {
+          "rank": 11,
           "name": "Caleb Chacon",
           "team": "Clovis",
           "section": "",
@@ -2155,7 +2155,7 @@
           "season_bouts": 17
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Gabriel Pacheco",
           "team": "Central Union",
           "section": "SD",
@@ -2169,7 +2169,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Aeden Ortega",
           "team": "El Diamante",
           "section": "CS",
@@ -2180,7 +2180,7 @@
           "season_bouts": 11
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Jonah Guerra",
           "team": "Montclair",
           "section": "SS",
@@ -2191,7 +2191,7 @@
           "season_bouts": 23
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Jack Giangrasso",
           "team": "Vacaville SAC JOAQUIN",
           "section": "SJ",
@@ -2202,7 +2202,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Cruz Contreras",
           "team": "Aptos",
           "section": "CC",
@@ -2215,7 +2215,7 @@
           "season_bouts": 19
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Robert Ramirez",
           "team": "Bakersfield",
           "section": "",
@@ -2229,7 +2229,7 @@
           "season_bouts": 8
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Joseph Jojo Guardado",
           "team": "Esperanza",
           "section": "SS",
@@ -2243,7 +2243,7 @@
           "season_bouts": 6
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Cameron James",
           "team": "Centennial Corona",
           "section": "SS",
@@ -2254,7 +2254,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Gabriel Champagne",
           "team": "Grace Davis",
           "section": "SJ",
@@ -2265,7 +2265,7 @@
           "season_bouts": 12
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Barrett Silva",
           "team": "Central Catholic",
           "section": "",
@@ -2279,7 +2279,7 @@
           "season_bouts": 16
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Gabriel Estrada",
           "team": "Frontier",
           "section": "CS",
@@ -2290,7 +2290,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Brian Miller",
           "team": "Palo Alto",
           "section": "CC",
@@ -2303,7 +2303,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Mason Blair",
           "team": "Clovis North",
           "section": "CS",
@@ -2314,7 +2314,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Dalton Benicki",
           "team": "Sonora",
           "section": "",
@@ -2328,7 +2328,7 @@
           "season_bouts": 19
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Christian Ripa",
           "team": "Mission Vista",
           "section": "SD",
@@ -2339,7 +2339,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Frank Lopez",
           "team": "Buchanan",
           "section": "",
@@ -2353,7 +2353,7 @@
           "season_bouts": 21
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Liam Henson",
           "team": "Mission Oak",
           "section": "CS",
@@ -2364,7 +2364,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Cole Schmidt",
           "team": "Windsor",
           "section": "NC",
@@ -2375,7 +2375,7 @@
           "season_bouts": 6
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Anjelo Reyes",
           "team": "Madera",
           "section": "CS",
@@ -2386,7 +2386,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 30,
+          "rank": 31,
           "name": "Luke Menzimer",
           "team": "La Costa Canyon",
           "section": "SD",
@@ -2397,7 +2397,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 31,
+          "rank": 32,
           "name": "Theodore Young",
           "team": "Whitney",
           "section": "SJ",

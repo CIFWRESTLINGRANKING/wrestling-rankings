@@ -38,16 +38,6 @@
         },
         {
           "rank": 4,
-          "name": "Tyler Sweet",
-          "team": "Clovis North",
-          "section": "CS",
-          "grade": "So",
-          "record": "16-6",
-          "rating": 1781,
-          "rd": 96
-        },
-        {
-          "rank": 5,
           "name": "Elham Hashimi",
           "team": "Livermore",
           "section": "NC",
@@ -57,7 +47,7 @@
           "rd": 107
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Aiden Talavera",
           "team": "Reedley",
           "section": "CS",
@@ -67,7 +57,7 @@
           "rd": 89
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "Daniel Serrano",
           "team": "Clovis East",
           "section": "CS",
@@ -77,7 +67,7 @@
           "rd": 92
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "Frank Fuentes",
           "team": "Chavez         \r\n     Stockton",
           "section": "SJ",
@@ -87,7 +77,7 @@
           "rd": 103
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "Giovani Suarez",
           "team": "Esperanza",
           "section": "SS",
@@ -97,7 +87,7 @@
           "rd": 129
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "Nathiel Nava",
           "team": "Stockdale",
           "section": "CS",
@@ -107,7 +97,7 @@
           "rd": 121
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "Roman Fonseca",
           "team": "Gilroy",
           "section": "CC",
@@ -117,7 +107,7 @@
           "rd": 110
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Elijah Ramirez",
           "team": "Mission Viejo",
           "section": "SS",
@@ -127,7 +117,7 @@
           "rd": 94
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Wyatt Carnrite",
           "team": "Poway",
           "section": "SD",
@@ -137,7 +127,7 @@
           "rd": 111
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Julian Bigueur",
           "team": "Chaparral",
           "section": "SS",
@@ -147,7 +137,7 @@
           "rd": 105
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Aydann Correa",
           "team": "Brawley Union",
           "section": "SD",
@@ -157,7 +147,7 @@
           "rd": 93
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Rama Valencerina",
           "team": "John F. \n\r\n  Kennedy",
           "section": "NC",
@@ -167,7 +157,7 @@
           "rd": 98
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Kevin Martinez",
           "team": "Western",
           "section": "SS",
@@ -177,7 +167,7 @@
           "rd": 105
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Ryder Bareng",
           "team": "Mar Vista",
           "section": "SD",
@@ -187,7 +177,7 @@
           "rd": 104
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Jayden Yacuta",
           "team": "Porterville",
           "section": "CS",
@@ -197,7 +187,7 @@
           "rd": 102
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "Trevor Lambert",
           "team": "Temecula Valley",
           "section": "SS",
@@ -207,7 +197,7 @@
           "rd": 102
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Jason Liau",
           "team": "Bellarmine Prep",
           "section": "CC",
@@ -217,7 +207,7 @@
           "rd": 141
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Aiden Salindong",
           "team": "Pleasant Valley",
           "section": "NS",
@@ -227,7 +217,7 @@
           "rd": 131
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Adrian Vera",
           "team": "No. Bakersfield",
           "section": "CS",
@@ -237,7 +227,7 @@
           "rd": 137
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Qusay Altowiti",
           "team": "North         \r\n     Monterey         \r\n     County",
           "section": "CC",
@@ -247,7 +237,7 @@
           "rd": 136
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Junior Lopez",
           "team": "Banning",
           "section": "LA",
@@ -257,7 +247,7 @@
           "rd": 199
         },
         {
-          "rank": 26,
+          "rank": 25,
           "name": "Daniel Taylor",
           "team": "Foothill         \r\n     Palo Cedro",
           "section": "NC",
@@ -1084,16 +1074,14 @@
         },
         {
           "rank": 4,
-          "name": "Elias Castaneda",
-          "team": "Bella\r\n  Vista      \r\n    SAC\r\n  JOAQUIN",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "18-5",
-          "rating": 1771,
-          "rd": 104,
-          "origin_weight": 126,
-          "weight_source": "cut_event",
-          "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 132"
+          "name": "Tyler Sweet",
+          "team": "Clovis North",
+          "section": "CS",
+          "grade": "So",
+          "record": "16-6",
+          "rating": 1781,
+          "rd": 96,
+          "weight_source": "manual"
         },
         {
           "rank": 5,
@@ -1255,6 +1243,18 @@
         },
         {
           "rank": 4,
+          "name": "Elias Castaneda",
+          "team": "Bella\r\n  Vista      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
+          "grade": "Jr",
+          "record": "18-5",
+          "rating": 1771,
+          "rd": 104,
+          "weight_source": "manual",
+          "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 132"
+        },
+        {
+          "rank": 5,
           "name": "Landon Salindong",
           "team": "Durham",
           "section": "NS",
@@ -1266,7 +1266,7 @@
           "origin_weight": 132
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Vinnie Gutierrez",
           "team": "Fountain\r\n  Valley",
           "section": "SS",
@@ -1276,7 +1276,7 @@
           "rd": 89
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Gabriel Estrada",
           "team": "Frontier",
           "section": "CS",
@@ -1286,7 +1286,7 @@
           "rd": 98
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Jonah Guerra",
           "team": "Montclair",
           "section": "SS",
@@ -1296,7 +1296,7 @@
           "rd": 119
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Joseph Jojo Guardado",
           "team": "Esperanza",
           "section": "SS",
@@ -1309,7 +1309,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 138"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Declan Shea",
           "team": "Sutter\r\n  Union",
           "section": "SJ",
@@ -1319,7 +1319,7 @@
           "rd": 98
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Micah Wegman",
           "team": "Calabasas",
           "section": "SS",
@@ -1329,7 +1329,7 @@
           "rd": 117
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Brian Miller",
           "team": "Palo\r\n  Alto",
           "section": "CC",
@@ -1341,7 +1341,7 @@
           "origin_weight": 132
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Liam Henson",
           "team": "Mission\r\n  Oak",
           "section": "CS",
@@ -1351,7 +1351,7 @@
           "rd": 88
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Anjelo Reyes",
           "team": "Madera",
           "section": "CS",
@@ -1361,7 +1361,7 @@
           "rd": 91
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Joseph Ramirez",
           "team": "El Modena",
           "section": "SS",
@@ -1371,7 +1371,7 @@
           "rd": 90
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Gabriel Champagne",
           "team": "Grace Davis",
           "section": "SJ",
@@ -1381,7 +1381,7 @@
           "rd": 113
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Jack Giangrasso",
           "team": "Vacaville      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -1391,7 +1391,7 @@
           "rd": 88
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Aeden Ortega",
           "team": "El Diamante",
           "section": "CS",
@@ -1401,7 +1401,7 @@
           "rd": 96
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Luke Menzimer",
           "team": "La Costa      \r\n    Canyon",
           "section": "SD",
@@ -1411,7 +1411,7 @@
           "rd": 122
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Cole Schmidt",
           "team": "Windsor",
           "section": "NC",
@@ -1421,7 +1421,7 @@
           "rd": 113
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Cruz Contreras",
           "team": "Aptos",
           "section": "CC",
@@ -1433,7 +1433,7 @@
           "origin_weight": 132
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Mason Blair",
           "team": "Clovis\r\n  North",
           "section": "CS",
@@ -1443,7 +1443,7 @@
           "rd": 95
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Theodore Young",
           "team": "Whitney",
           "section": "SJ",
@@ -1453,7 +1453,7 @@
           "rd": 126
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Cameron James",
           "team": "Centennial      \r\n    Corona",
           "section": "SS",
@@ -1463,7 +1463,7 @@
           "rd": 102
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Christian Ripa",
           "team": "Mission Vista",
           "section": "SD",
