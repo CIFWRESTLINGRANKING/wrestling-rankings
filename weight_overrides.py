@@ -32,6 +32,8 @@ OVERRIDES = {
     ("boys", "Mason McDonnell"): 190,  # Jeff, 2026-12-21: Fountain Valley, 190 (wrestled 190 at Zinkin; 3 classes from 157)
     ("boys", "Jack Giangrasso"): 157,  # Jeff, 2026-12-21: Vacaville, 157 (wrestled 157 at Zinkin; 3 classes from 138)
     ("boys", "Jackson Humphrey"): 150,  # Jeff, 2026-12-21: Sultana, 150 (wrestled 150 at Super 32 Greensboro; 4 classes from 126)
+    ("boys", "Francois Ngambia"): 215,  # Jeff, 2026-12-21: Clovis North (also printed Landry Ngambia), 215 (every bout this season at 215: Gilroy, World Challenge, Clovis West, Arballo, James Riddle; carank 165)
+    ("boys", "Maximus Torrez"): 132,  # Jeff, 2026-12-21: Gilroy, 132, the lightest he has wrestled this season (132 Gilroy, 138 Arballo, 150 Webber Lawson; carank 126); no cut event yet
     ("boys", "Vincent Peyron"): 138,  # Jeff, 2026-12-21: Mission Oak, 138 for now (all 9 bouts this season at 138: Arballo, Cal Classic; carank 126). a newer cut event (Doc B) will replace this
 }
 
@@ -52,6 +54,8 @@ SET_ON = {
     ("boys", "Mason McDonnell"): "2026-12-21",
     ("boys", "Jack Giangrasso"): "2026-12-21",
     ("boys", "Jackson Humphrey"): "2026-12-21",
+    ("boys", "Francois Ngambia"): "2026-12-21",
+    ("boys", "Maximus Torrez"): "2026-12-21",
     ("boys", "Vincent Peyron"): "2026-12-21",
 }
 
