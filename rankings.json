@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:52:39.827209+00:00",
+  "generated": "2026-12-21T19:06:29.337858+00:00",
   "title": "California HS Wrestling Rankings",
   "weights": [
     {
@@ -68,6 +68,7 @@
           "record": "34-10",
           "rating": 1979,
           "rd": 101,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 15
         },
         {
@@ -217,6 +218,7 @@
           "record": "15-9",
           "rating": 1714,
           "rd": 107,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 9
         },
         {
@@ -250,6 +252,7 @@
           "record": "20-16",
           "rating": 1633,
           "rd": 78,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 24
         },
         {
@@ -295,6 +298,7 @@
           "origin_weight": 106,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 113",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 14
         },
         {
@@ -351,6 +355,7 @@
           "origin_weight": 106,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 113",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 30
         },
         {
@@ -376,6 +381,7 @@
           "origin_weight": 106,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 113",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 15
         },
         {
@@ -390,6 +396,7 @@
           "origin_weight": 106,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 113",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 11
         },
         {
@@ -428,6 +435,7 @@
           "rd": 130,
           "proj": true,
           "origin_weight": 106,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 6
         },
         {
@@ -492,6 +500,7 @@
           "origin_weight": 106,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 113",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 28
         },
         {
@@ -545,6 +554,7 @@
           "origin_weight": 106,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 113",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 10
         },
         {
@@ -570,6 +580,7 @@
           "record": "23-15",
           "rating": 1744,
           "rd": 85,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 17
         },
         {
@@ -612,6 +623,7 @@
           "origin_weight": 106,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 113",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 11
         },
         {
@@ -637,6 +649,7 @@
           "record": "20-10",
           "rating": 1725,
           "rd": 83,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 22
         },
         {
@@ -651,6 +664,7 @@
           "origin_weight": 106,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 113",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 17
         },
         {
@@ -731,6 +745,7 @@
           "rd": 98,
           "proj": true,
           "origin_weight": 106,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 12
         },
         {
@@ -808,6 +823,7 @@
           "rd": 132,
           "proj": true,
           "origin_weight": 113,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 9
         },
         {
@@ -836,6 +852,7 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 120",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 22
         },
         {
@@ -850,6 +867,7 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 120",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 10
         },
         {
@@ -883,6 +901,7 @@
           "record": "30-9",
           "rating": 1997,
           "rd": 91,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 11
         },
         {
@@ -897,6 +916,7 @@
           "origin_weight": 106,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 120",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 4
         },
         {
@@ -911,6 +931,7 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 120",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 15
         },
         {
@@ -925,6 +946,7 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 120",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 11
         },
         {
@@ -966,6 +988,7 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 120",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 15
         },
         {
@@ -1005,6 +1028,7 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 120",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 18
         },
         {
@@ -1019,6 +1043,7 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 120",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 5
         },
         {
@@ -1072,6 +1097,7 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 120",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 5
         },
         {
@@ -1111,6 +1137,7 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 120",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 9
         },
         {
@@ -1160,6 +1187,7 @@
           "rd": 161,
           "proj": true,
           "origin_weight": 113,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 4
         },
         {
@@ -1409,6 +1437,7 @@
           "rd": 110,
           "proj": true,
           "origin_weight": 120,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 12
         },
         {
@@ -1423,6 +1452,7 @@
           "origin_weight": 120,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 126",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 19
         },
         {
@@ -1476,21 +1506,11 @@
           "origin_weight": 120,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 126",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 22
         },
         {
           "rank": 8,
-          "name": "Vincent Peyron",
-          "team": "Mission Oak",
-          "section": "CS",
-          "grade": 11,
-          "record": "21-5",
-          "rating": 1983,
-          "rd": 117,
-          "season_bouts": 9
-        },
-        {
-          "rank": 9,
           "name": "Declan Leonard",
           "team": "Del Oro",
           "section": "SJ",
@@ -1501,10 +1521,11 @@
           "origin_weight": 120,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 126",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 20
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "Elijah Butler",
           "team": "Northview",
           "section": "SS",
@@ -1515,10 +1536,11 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 126",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 22
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "Maximus Torrez",
           "team": "Gilroy",
           "section": "CC",
@@ -1529,7 +1551,7 @@
           "season_bouts": 16
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Wyatt Carnrite",
           "team": "Poway",
           "section": "SD",
@@ -1541,7 +1563,7 @@
           "season_bouts": 15
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Carter Sosa",
           "team": "Chaminade",
           "section": "",
@@ -1555,7 +1577,7 @@
           "season_bouts": 14
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Isaiah Gonzaga",
           "team": "Elk Grove SAC JOAQUIN",
           "section": "SJ",
@@ -1566,10 +1588,11 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 126",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 19
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Jacob Rodriguez",
           "team": "Clovis North",
           "section": "",
@@ -1583,7 +1606,7 @@
           "season_bouts": 22
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Julian Holguin",
           "team": "Bellarmine Prep",
           "section": "CC",
@@ -1594,7 +1617,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Artasam Feizi",
           "team": "Los Gatos",
           "section": "",
@@ -1608,7 +1631,7 @@
           "season_bouts": 20
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Anthony Martinez",
           "team": "Paloma Valley",
           "section": "",
@@ -1622,7 +1645,7 @@
           "season_bouts": 18
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Jaiden Palomino",
           "team": "Merrill West",
           "section": "",
@@ -1636,7 +1659,7 @@
           "season_bouts": 28
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "Abel Angulo",
           "team": "Coachella Valley",
           "section": "",
@@ -1650,7 +1673,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Sergio Valencia",
           "team": "Farmersville",
           "section": "CS",
@@ -1661,10 +1684,11 @@
           "origin_weight": 120,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 126",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 10
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Dylan Matthews",
           "team": "Shasta",
           "section": "NS",
@@ -1675,7 +1699,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Nakoa Cortes",
           "team": "Rancho Bernardo",
           "section": "",
@@ -1689,7 +1713,7 @@
           "season_bouts": 7
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Danny Longhurst",
           "team": "Amador",
           "section": "",
@@ -1703,7 +1727,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Knox Espinoza",
           "team": "Long Beach Poly",
           "section": "SS",
@@ -1714,10 +1738,11 @@
           "origin_weight": 120,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 126",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 25
         },
         {
-          "rank": 26,
+          "rank": 25,
           "name": "Caleb Cisneros",
           "team": "Selma",
           "section": "CS",
@@ -1728,10 +1753,11 @@
           "origin_weight": 120,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 126",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 12
         },
         {
-          "rank": 27,
+          "rank": 26,
           "name": "Christopher/Mason Sizemore",
           "team": "Justin Garza",
           "section": "",
@@ -1745,7 +1771,7 @@
           "season_bouts": 7
         },
         {
-          "rank": 28,
+          "rank": 27,
           "name": "Jesse Quiroz",
           "team": "Eleanor Roosevelt",
           "section": "SS",
@@ -1753,10 +1779,11 @@
           "record": "19-13",
           "rating": 1716,
           "rd": 123,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 9
         },
         {
-          "rank": 29,
+          "rank": 28,
           "name": "Dino Taxon",
           "team": "Mission Viejo",
           "section": "",
@@ -1770,7 +1797,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 30,
+          "rank": 29,
           "name": "Christopher Jimenez",
           "team": "Downey",
           "section": "",
@@ -1784,7 +1811,7 @@
           "season_bouts": 12
         },
         {
-          "rank": 31,
+          "rank": 30,
           "name": "Dominic Cabot",
           "team": "Aptos",
           "section": "",
@@ -1798,7 +1825,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 32,
+          "rank": 31,
           "name": "Reshad Ahmadi",
           "team": "James Logan NORTH COAST",
           "section": "NC",
@@ -1809,10 +1836,11 @@
           "origin_weight": 113,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 126",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 5
         },
         {
-          "rank": 33,
+          "rank": 32,
           "name": "Matthew Gonzales",
           "team": "San Fernando LOS ANGELES",
           "section": "LA",
@@ -1823,7 +1851,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 34,
+          "rank": 33,
           "name": "Joseph Sarafin",
           "team": "St Marys",
           "section": "",
@@ -1837,7 +1865,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 35,
+          "rank": 34,
           "name": "Brandon Bruns",
           "team": "Christopher",
           "section": "CC",
@@ -1848,7 +1876,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 36,
+          "rank": 35,
           "name": "Ezekiel Bayardo",
           "team": "Immanuel",
           "section": "CS",
@@ -1859,7 +1887,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 37,
+          "rank": 36,
           "name": "Gavin Stalsworth",
           "team": "Sultana",
           "section": "",
@@ -1873,7 +1901,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 38,
+          "rank": 37,
           "name": "Isaac Navarro",
           "team": "Vista SAN DIEGO",
           "section": "SD",
@@ -1913,6 +1941,7 @@
           "origin_weight": 126,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 132",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 15
         },
         {
@@ -1927,6 +1956,7 @@
           "origin_weight": 126,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 132",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 16
         },
         {
@@ -1938,6 +1968,7 @@
           "record": "25-2",
           "rating": 2098,
           "rd": 140,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 7
         },
         {
@@ -1963,6 +1994,7 @@
           "rd": 93,
           "proj": true,
           "origin_weight": 126,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 14
         },
         {
@@ -1977,6 +2009,7 @@
           "origin_weight": 126,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 132",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 13
         },
         {
@@ -1990,6 +2023,7 @@
           "rd": 86,
           "proj": true,
           "origin_weight": 126,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 21
         },
         {
@@ -2018,6 +2052,7 @@
           "origin_weight": 120,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 132",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 11
         },
         {
@@ -2057,6 +2092,7 @@
           "origin_weight": 126,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 132",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 12
         },
         {
@@ -2068,6 +2104,7 @@
           "record": "27-14",
           "rating": 1874,
           "rd": 84,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 19
         },
         {
@@ -2118,6 +2155,7 @@
           "origin_weight": 126,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 132",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 15
         },
         {
@@ -2160,6 +2198,7 @@
           "origin_weight": 126,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 132",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 34
         },
         {
@@ -2185,6 +2224,7 @@
           "record": "28-19",
           "rating": 1679,
           "rd": 82,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 22
         },
         {
@@ -2266,6 +2306,7 @@
           "origin_weight": 120,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 132",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 6
         },
         {
@@ -2280,6 +2321,7 @@
           "origin_weight": 126,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 132",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 14
         }
       ]
@@ -2297,6 +2339,7 @@
           "record": "23-5",
           "rating": 2102,
           "rd": 114,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 15
         },
         {
@@ -2308,6 +2351,7 @@
           "record": "27-10",
           "rating": 2074,
           "rd": 105,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 12
         },
         {
@@ -2321,6 +2365,7 @@
           "rd": 117,
           "proj": true,
           "origin_weight": 132,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 9
         },
         {
@@ -2350,6 +2395,18 @@
         },
         {
           "rank": 6,
+          "name": "Vincent Peyron",
+          "team": "Mission Oak",
+          "section": "CS",
+          "grade": 11,
+          "record": "21-5",
+          "rating": 1983,
+          "rd": 117,
+          "weight_source": "manual",
+          "season_bouts": 9
+        },
+        {
+          "rank": 7,
           "name": "Declan Shea",
           "team": "Sutter Union",
           "section": "SJ",
@@ -2360,7 +2417,7 @@
           "season_bouts": 15
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Raiden Martinez",
           "team": "Aliso Niguel",
           "section": "",
@@ -2374,7 +2431,7 @@
           "season_bouts": 15
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Caine Martin",
           "team": "Camarillo",
           "section": "",
@@ -2388,7 +2445,7 @@
           "season_bouts": 12
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Hunter Quirarte",
           "team": "Clovis North",
           "section": "",
@@ -2402,7 +2459,7 @@
           "season_bouts": 14
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Elias Castaneda",
           "team": "Bella Vista SAC JOAQUIN",
           "section": "SJ",
@@ -2415,7 +2472,7 @@
           "season_bouts": 28
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Brian Miller",
           "team": "Palo Alto",
           "section": "CC",
@@ -2428,7 +2485,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Micah Wegman",
           "team": "Calabasas",
           "section": "SS",
@@ -2439,7 +2496,7 @@
           "season_bouts": 8
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Caleb Chacon",
           "team": "Clovis",
           "section": "",
@@ -2453,7 +2510,7 @@
           "season_bouts": 17
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Gabriel Pacheco",
           "team": "Central Union",
           "section": "SD",
@@ -2464,10 +2521,11 @@
           "origin_weight": 132,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 138",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 5
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Aeden Ortega",
           "team": "El Diamante",
           "section": "CS",
@@ -2475,10 +2533,11 @@
           "record": "29-11",
           "rating": 1871,
           "rd": 86,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 20
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Puol Rendon",
           "team": "Alisal",
           "section": "",
@@ -2492,7 +2551,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Robert Ramirez",
           "team": "Bakersfield",
           "section": "",
@@ -2506,7 +2565,7 @@
           "season_bouts": 8
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Christian Ripa",
           "team": "Mission Vista",
           "section": "SD",
@@ -2517,7 +2576,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Ryder Montes",
           "team": "Schurr",
           "section": "",
@@ -2531,7 +2590,7 @@
           "season_bouts": 8
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "John Benitez",
           "team": "Redwood Visalia",
           "section": "CS",
@@ -2542,10 +2601,11 @@
           "origin_weight": 132,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 138",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 20
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Joseph Jojo Guardado",
           "team": "Esperanza",
           "section": "SS",
@@ -2556,10 +2616,11 @@
           "origin_weight": 132,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 138",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 6
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Cameron James",
           "team": "Centennial Corona",
           "section": "SS",
@@ -2570,7 +2631,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Barrett Silva",
           "team": "Central Catholic",
           "section": "",
@@ -2584,7 +2645,7 @@
           "season_bouts": 16
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Gabriel Estrada",
           "team": "Frontier",
           "section": "CS",
@@ -2595,7 +2656,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Mason Blair",
           "team": "Clovis North",
           "section": "CS",
@@ -2603,10 +2664,11 @@
           "record": "18-17",
           "rating": 1715,
           "rd": 115,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 10
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Frank Lopez",
           "team": "Buchanan",
           "section": "",
@@ -2620,7 +2682,7 @@
           "season_bouts": 26
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Theodore Young",
           "team": "Whitney",
           "section": "SJ",
@@ -2631,7 +2693,7 @@
           "season_bouts": 8
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Grant Langstaff",
           "team": "Granada",
           "section": "",
@@ -2645,7 +2707,7 @@
           "season_bouts": 25
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Luke Menzimer",
           "team": "La Costa Canyon",
           "section": "SD",
@@ -2670,6 +2732,7 @@
           "record": "40-4",
           "rating": 2210,
           "rd": 111,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 12
         },
         {
@@ -2681,6 +2744,7 @@
           "record": "32-3",
           "rating": 2170,
           "rd": 106,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 16
         },
         {
@@ -2706,6 +2770,7 @@
           "origin_weight": 132,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 144",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 10
         },
         {
@@ -2731,6 +2796,7 @@
           "origin_weight": 138,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 144",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 33
         },
         {
@@ -2772,6 +2838,7 @@
           "rd": 90,
           "proj": true,
           "origin_weight": 157,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 17
         },
         {
@@ -2786,6 +2853,7 @@
           "origin_weight": 138,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 144",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 26
         },
         {
@@ -2797,6 +2865,7 @@
           "record": "36-14",
           "rating": 1892,
           "rd": 69,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 35
         },
         {
@@ -2825,6 +2894,7 @@
           "origin_weight": 138,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 144",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 23
         },
         {
@@ -2981,6 +3051,7 @@
           "origin_weight": 138,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 144",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 7
         },
         {
@@ -2995,6 +3066,7 @@
           "origin_weight": 138,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 144",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 11
         }
       ]
@@ -3012,7 +3084,10 @@
           "record": "17-1",
           "rating": 2127,
           "rd": 125,
-          "weight_source": "manual",
+          "weight_source": "cut_event",
+          "origin_weight": 144,
+          "cut_event_date": "2026-12-18",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 150",
           "season_bouts": 7
         },
         {
@@ -3041,6 +3116,7 @@
           "origin_weight": 138,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 150",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 9
         },
         {
@@ -3080,6 +3156,7 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 150",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 4
         },
         {
@@ -3108,6 +3185,7 @@
           "origin_weight": 144,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 150",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 14
         },
         {
@@ -3133,6 +3211,7 @@
           "rd": 97,
           "proj": true,
           "origin_weight": 138,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 12
         },
         {
@@ -3146,6 +3225,7 @@
           "rd": 107,
           "proj": true,
           "origin_weight": 132,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 10
         },
         {
@@ -3160,6 +3240,7 @@
           "origin_weight": 144,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 150",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 19
         },
         {
@@ -3185,6 +3266,7 @@
           "origin_weight": 144,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 150",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 16
         },
         {
@@ -3210,6 +3292,7 @@
           "origin_weight": 138,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 150",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 19
         },
         {
@@ -3312,6 +3395,7 @@
           "record": "27-18",
           "rating": 1740,
           "rd": 85,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 23
         },
         {
@@ -3326,6 +3410,7 @@
           "origin_weight": 138,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 150",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 18
         },
         {
@@ -3394,6 +3479,7 @@
           "origin_weight": 144,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 17
         },
         {
@@ -3419,6 +3505,7 @@
           "origin_weight": 165,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 20
         },
         {
@@ -3447,6 +3534,7 @@
           "origin_weight": 150,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 9
         },
         {
@@ -3486,6 +3574,7 @@
           "origin_weight": 150,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 15
         },
         {
@@ -3537,6 +3626,7 @@
           "origin_weight": 150,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 15
         },
         {
@@ -3565,6 +3655,7 @@
           "origin_weight": 150,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 19
         },
         {
@@ -3593,6 +3684,7 @@
           "origin_weight": 150,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 9
         },
         {
@@ -3621,6 +3713,7 @@
           "origin_weight": 150,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 157",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 23
         },
         {
@@ -3660,6 +3753,7 @@
           "origin_weight": 144,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 15
         },
         {
@@ -3702,6 +3796,7 @@
           "origin_weight": 150,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 24
         },
         {
@@ -3716,6 +3811,7 @@
           "origin_weight": 144,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 13
         },
         {
@@ -3744,6 +3840,7 @@
           "origin_weight": 150,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 4
         },
         {
@@ -3819,6 +3916,7 @@
           "record": "24-1",
           "rating": 2237,
           "rd": 146,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 9
         },
         {
@@ -3833,6 +3931,7 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 165",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 12
         },
         {
@@ -3860,6 +3959,7 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 165",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 14
         },
         {
@@ -3874,6 +3974,7 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 165",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 13
         },
         {
@@ -3960,6 +4061,7 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 165",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 23
         },
         {
@@ -3988,6 +4090,7 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 165",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 15
         },
         {
@@ -4038,6 +4141,7 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 165",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 13
         },
         {
@@ -4085,6 +4189,7 @@
           "record": "16-14",
           "rating": 1780,
           "rd": 109,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 8
         },
         {
@@ -4124,6 +4229,7 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 165",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 23
         },
         {
@@ -4165,6 +4271,7 @@
           "rd": 128,
           "proj": true,
           "origin_weight": 165,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 11
         },
         {
@@ -4201,6 +4308,7 @@
           "record": "22-7",
           "rating": 2073,
           "rd": 114,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 9
         },
         {
@@ -4215,6 +4323,7 @@
           "origin_weight": 190,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 175",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 12
         },
         {
@@ -4226,6 +4335,7 @@
           "record": "26-10",
           "rating": 1944,
           "rd": 101,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 14
         },
         {
@@ -4240,6 +4350,7 @@
           "origin_weight": 190,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 175",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 6
         },
         {
@@ -4265,6 +4376,7 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 175",
+          "cut_event_date": "2026-10-24",
           "season_bouts": 9
         },
         {
@@ -4276,6 +4388,7 @@
           "record": "31-12",
           "rating": 1849,
           "rd": 95,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 15
         },
         {
@@ -4451,6 +4564,7 @@
           "record": "30-1",
           "rating": 2300,
           "rd": 139,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 13
         },
         {
@@ -4499,6 +4613,7 @@
           "origin_weight": 175,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 190",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 16
         },
         {
@@ -4513,6 +4628,7 @@
           "origin_weight": 165,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 190",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 19
         },
         {
@@ -4524,6 +4640,7 @@
           "record": "29-17",
           "rating": 1883,
           "rd": 88,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 17
         },
         {
@@ -4538,6 +4655,7 @@
           "origin_weight": 175,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 190",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 14
         },
         {
@@ -4599,6 +4717,7 @@
           "origin_weight": 165,
           "weight_source": "cut_event",
           "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 190",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 8
         },
         {
@@ -4635,6 +4754,7 @@
           "record": "13-17",
           "rating": 1666,
           "rd": 126,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 8
         },
         {
@@ -4713,6 +4833,7 @@
           "record": "32-6",
           "rating": 2091,
           "rd": 97,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 18
         },
         {
@@ -4724,6 +4845,7 @@
           "record": "14-2",
           "rating": 2084,
           "rd": 138,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 6
         },
         {
@@ -4749,6 +4871,7 @@
           "origin_weight": 175,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 215",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 12
         },
         {
@@ -4774,6 +4897,7 @@
           "record": "23-15",
           "rating": 1840,
           "rd": 103,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 10
         },
         {
@@ -4830,6 +4954,7 @@
           "origin_weight": 190,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 215",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 14
         },
         {
@@ -4952,6 +5077,7 @@
           "record": "12-13",
           "rating": 1585,
           "rd": 109,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 10
         }
       ]
@@ -4969,6 +5095,7 @@
           "record": "34-7",
           "rating": 2118,
           "rd": 98,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 19
         },
         {
@@ -4980,6 +5107,7 @@
           "record": "24-5",
           "rating": 2095,
           "rd": 136,
+          "cut_event_date": "2026-10-24",
           "season_bouts": 5
         },
         {
@@ -4991,6 +5119,7 @@
           "record": "37-7",
           "rating": 2027,
           "rd": 88,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 22
         },
         {
@@ -5002,6 +5131,7 @@
           "record": "23-5",
           "rating": 2019,
           "rd": 100,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 15
         },
         {
@@ -5013,6 +5143,7 @@
           "record": "20-8",
           "rating": 1951,
           "rd": 99,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 13
         },
         {
@@ -5046,6 +5177,7 @@
           "record": "37-19",
           "rating": 1883,
           "rd": 75,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 31
         },
         {
@@ -5113,6 +5245,7 @@
           "record": "21-12",
           "rating": 1749,
           "rd": 87,
+          "cut_event_date": "2026-12-18",
           "season_bouts": 16
         },
         {
@@ -5127,6 +5260,7 @@
           "origin_weight": 215,
           "weight_source": "cut_event",
           "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 285",
+          "cut_event_date": "2026-12-18",
           "season_bouts": 8
         },
         {
