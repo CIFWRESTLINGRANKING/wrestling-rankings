@@ -1,0 +1,172 @@
+# event: Lady`s Desert Rumble (Desert Mirage High School, Thermal)
+# date: 2026-12-19
+# source: flowrestling event-hub 16538184, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	19	Quarterfinal	0	F	3-0	Kate	Vidales	Coachella Valley	Itzel	Barajas	Desert Mirage
+girls	100	20	Quarterfinal	0	F	3-0	Kiannah	Quintana	Cathedral City	Cassandra	Corrales	Indio
+girls	100	21	Quarterfinal	0	F	3-1	Annmarie	Bravo	Shadow Hills	Emberlyn	Seiler	Granite Hillls  (Apple Valley)
+girls	100	79	Semifinal	0	F	13-0	Kate	Vidales	Coachella Valley	Kiannah	Quintana	Cathedral City
+girls	100	80	Semifinal	0	T	15-0	Annmarie	Bravo	Shadow Hills	Nataly	Aguilar	Desert Mirage
+girls	100	81	Cons. Round 1	1	F	5-5	Itzel	Barajas	Desert Mirage	Cassandra	Corrales	Indio
+girls	100	119	Cons. Semi	1	F	0-0	Itzel	Barajas	Desert Mirage	Nataly	Aguilar	Desert Mirage
+girls	100	120	Cons. Semi	1	F	0-0	Kiannah	Quintana	Cathedral City	Emberlyn	Seiler	Granite Hillls  (Apple Valley)
+girls	100	145	1st Place Match	0	F	3-0	Kate	Vidales	Coachella Valley	Annmarie	Bravo	Shadow Hills
+girls	100	146	3rd Place Match	1	F	3-0	Kiannah	Quintana	Cathedral City	Itzel	Barajas	Desert Mirage
+girls	105	1	Round 1	0	F	5-2	Elisabelle	Gallardo	Desert Hot Springs	Lexi	Fincher	Xavier College Preparatory
+girls	105	2	Round 1	0	F	9-0	Camila	Ramirez	Rancho Mirage	Saidey	Villalva	Indio
+girls	105	22	Round 2	0	F	3-0	Bella	Ramirez	Palm Springs	Saidey	Villalva	Indio
+girls	105	23	Round 2	0	F	3-0	Camila	Ramirez	Rancho Mirage	Lexi	Fincher	Xavier College Preparatory
+girls	105	64	Round 3	0	F	7-0	Bella	Ramirez	Palm Springs	Camila	Ramirez	Rancho Mirage
+girls	105	65	Round 3	0	F	3-0	Elisabelle	Gallardo	Desert Hot Springs	Saidey	Villalva	Indio
+girls	105	82	Round 4	0	F	10-1	Bella	Ramirez	Palm Springs	Elisabelle	Gallardo	Desert Hot Springs
+girls	105	83	Round 4	0	F	5-5	Saidey	Villalva	Indio	Lexi	Fincher	Xavier College Preparatory
+girls	105	121	Round 5	0	F	3-0	Bella	Ramirez	Palm Springs	Lexi	Fincher	Xavier College Preparatory
+girls	105	122	Round 5	0	F	3-0	Camila	Ramirez	Rancho Mirage	Elisabelle	Gallardo	Desert Hot Springs
+girls	110	3	Round 1	0	F	3-0	Isabella	Corrales	Indio	Karla	Flores Arias	Desert Mirage
+girls	110	4	Round 1	0	F	6-3	Zoey	Caban	Yucca Valley	Malia	Arambula	Desert Hot Springs
+girls	110	24	Round 2	0	F	6-5	Emily	Cagle	Shadow Hills	Zoey	Caban	Yucca Valley
+girls	110	25	Round 2	0	F	3-0	Malia	Arambula	Desert Hot Springs	Karla	Flores Arias	Desert Mirage
+girls	110	66	Round 3	0	F	3-0	Emily	Cagle	Shadow Hills	Malia	Arambula	Desert Hot Springs
+girls	110	67	Round 3	0	F	3-0	Zoey	Caban	Yucca Valley	Isabella	Corrales	Indio
+girls	110	84	Round 4	0	F	3-0	Emily	Cagle	Shadow Hills	Isabella	Corrales	Indio
+girls	110	85	Round 4	0	F	3-0	Zoey	Caban	Yucca Valley	Karla	Flores Arias	Desert Mirage
+girls	110	123	Round 5	0	F	3-0	Emily	Cagle	Shadow Hills	Karla	Flores Arias	Desert Mirage
+girls	110	124	Round 5	0	F	3-0	Malia	Arambula	Desert Hot Springs	Isabella	Corrales	Indio
+girls	115	26	Quarterfinal	0	F	4-3	Amanda	Miranda	Yucca Valley	Marely	Lopez	Coachella Valley
+girls	115	27	Quarterfinal	0	F	3-0	Jocelyn	Arambula	Desert Hot Springs	Emily	Zabala	Coachella Valley
+girls	115	28	Quarterfinal	0	F	3-0	Anaya	Petits	Granite Hillls  (Apple Valley)	Jezebel	Reyes	Desert Mirage
+girls	115	29	Quarterfinal	0	F	9-0	Jenevi	Mora	Shadow Hills	Génesis	Verdugo	Coachella Valley
+girls	115	86	Semifinal	0	T	16-0	Amanda	Miranda	Yucca Valley	Jocelyn	Arambula	Desert Hot Springs
+girls	115	87	Semifinal	0	F	7-0	Jenevi	Mora	Shadow Hills	Anaya	Petits	Granite Hillls  (Apple Valley)
+girls	115	88	Cons. Round 1	1	F	3-0	Marely	Lopez	Coachella Valley	Emily	Zabala	Coachella Valley
+girls	115	89	Cons. Round 1	1	F	10-14	Jezebel	Reyes	Desert Mirage	Génesis	Verdugo	Coachella Valley
+girls	115	125	Cons. Semi	1	F	7-0	Marely	Lopez	Coachella Valley	Anaya	Petits	Granite Hillls  (Apple Valley)
+girls	115	126	Cons. Semi	1	F	3-0	Jocelyn	Arambula	Desert Hot Springs	Jezebel	Reyes	Desert Mirage
+girls	115	147	1st Place Match	0	F	9-5	Amanda	Miranda	Yucca Valley	Jenevi	Mora	Shadow Hills
+girls	115	148	3rd Place Match	1	F	2-6	Jocelyn	Arambula	Desert Hot Springs	Marely	Lopez	Coachella Valley
+girls	120	5	Champ. Round 1	0	F	9-2	Allyson	Macias	Coachella Valley	Aria	Davis	San Jacinto
+girls	120	6	Champ. Round 1	0	D	12-7	Amaya	Garcia	Granite Hillls  (Apple Valley)	Raquel	Lemus	Shadow Hills
+girls	120	30	Quarterfinal	0	F	11-1	Allyson	Macias	Coachella Valley	Ella	Avitia	Indio
+girls	120	31	Quarterfinal	0	F	3-0	Jazmine	Kuznkowski	Yucca Valley	Nattaly	Mijangos	Palm Springs
+girls	120	32	Quarterfinal	0	F	9-1	Leann	Rocha	Yucca Valley	Amaya	Garcia	Granite Hillls  (Apple Valley)
+girls	120	33	Quarterfinal	0	FF	0-0	Gloria	Gallardo	Xavier College Preparatory	Lavella	Hilario	Coachella Valley
+girls	120	68	Cons. Round 2	1	FF	0-0	Aria	Davis	San Jacinto	Lavella	Hilario	Coachella Valley
+girls	120	69	Cons. Round 2	1	F	7-0	Raquel	Lemus	Shadow Hills	Nattaly	Mijangos	Palm Springs
+girls	120	90	Semifinal	0	F	3-0	Allyson	Macias	Coachella Valley	Jazmine	Kuznkowski	Yucca Valley
+girls	120	91	Semifinal	0	F	3-0	Leann	Rocha	Yucca Valley	Gloria	Gallardo	Xavier College Preparatory
+girls	120	92	Cons. Round 3	1	F	7-0	Aria	Davis	San Jacinto	Amaya	Garcia	Granite Hillls  (Apple Valley)
+girls	120	93	Cons. Round 3	1	F	3-0	Ella	Avitia	Indio	Raquel	Lemus	Shadow Hills
+girls	120	127	Cons. Semi	1	F	3-0	Jazmine	Kuznkowski	Yucca Valley	Aria	Davis	San Jacinto
+girls	120	128	Cons. Semi	1	F	9-0	Gloria	Gallardo	Xavier College Preparatory	Ella	Avitia	Indio
+girls	120	149	1st Place Match	0	F	9-6	Allyson	Macias	Coachella Valley	Leann	Rocha	Yucca Valley
+girls	120	150	3rd Place Match	1	F	8-10	Gloria	Gallardo	Xavier College Preparatory	Jazmine	Kuznkowski	Yucca Valley
+girls	125	7	Champ. Round 1	0	F	14-0	Trinity	Haro	Cathedral City	Abigail	Enos	Palm Springs
+girls	125	34	Quarterfinal	0	F	9-0	Gabriela	Moreno	Coachella Valley	Adheilyn	Perez	Granite Hillls  (Apple Valley)
+girls	125	35	Quarterfinal	0	F	3-0	Faith	Lopez	La Quinta l (La Quinta)	April	Guadarrama	Desert Hot Springs
+girls	125	36	Quarterfinal	0	M	10-1	Vanessa	Alvarez	Desert Mirage	Yulisza	Gonzalez	Coachella Valley
+girls	125	37	Quarterfinal	0	F	16-2	Trinity	Haro	Cathedral City	Giselle	Avila-Gracia	La Quinta l (La Quinta)
+girls	125	70	Cons. Round 2	1	D	6-4	Adheilyn	Perez	Granite Hillls  (Apple Valley)	Abigail	Enos	Palm Springs
+girls	125	94	Semifinal	0	F	14-3	Gabriela	Moreno	Coachella Valley	Faith	Lopez	La Quinta l (La Quinta)
+girls	125	95	Semifinal	0	F	11-2	Trinity	Haro	Cathedral City	Vanessa	Alvarez	Desert Mirage
+girls	125	96	Cons. Round 3	1	F	5-2	Giselle	Avila-Gracia	La Quinta l (La Quinta)	Yulisza	Gonzalez	Coachella Valley
+girls	125	97	Cons. Round 3	1	F	14-2	Adheilyn	Perez	Granite Hillls  (Apple Valley)	April	Guadarrama	Desert Hot Springs
+girls	125	129	Cons. Semi	1	T	16-1	Faith	Lopez	La Quinta l (La Quinta)	Giselle	Avila-Gracia	La Quinta l (La Quinta)
+girls	125	130	Cons. Semi	1	F	9-6	Adheilyn	Perez	Granite Hillls  (Apple Valley)	Vanessa	Alvarez	Desert Mirage
+girls	125	151	1st Place Match	0	M	26-12	Gabriela	Moreno	Coachella Valley	Trinity	Haro	Cathedral City
+girls	125	152	3rd Place Match	1	F	6-3	Faith	Lopez	La Quinta l (La Quinta)	Adheilyn	Perez	Granite Hillls  (Apple Valley)
+girls	130	8	Champ. Round 1	0	M	20-8	Meghan	Olson	Yucca Valley	Emily	Alvarez	Desert Mirage
+girls	130	9	Champ. Round 1	0	F	3-0	Faith	Endres	La Quinta l (La Quinta)	Janelle	Suek	Granite Hillls  (Apple Valley)
+girls	130	10	Champ. Round 1	0	F	6-1	Janae	Tessandore	Shadow Hills	Genesis	Gonzalez	Rancho Mirage
+girls	130	11	Champ. Round 1	0	F	3-0	Roselie	Alvarez	La Quinta l (La Quinta)	Anella	Lopez Ramirez	Coachella Valley
+girls	130	12	Champ. Round 1	0	T	18-0	Melanie	Escanuela	San Jacinto	Maleah	Avilez	Palm Springs
+girls	130	13	Champ. Round 1	0	F	3-0	Ianna	Suarez	Indio	Alessia	Sanchez	Cathedral City
+girls	130	14	Champ. Round 1	0	F	11-0	Andrea	Alvarez Williams	Coachella Valley	Jaymee	Torres	Granite Hillls  (Apple Valley)
+girls	130	38	Quarterfinal	0	F	8-4	Jaquelyn	Solares-Vallejo	Desert Hot Springs	Meghan	Olson	Yucca Valley
+girls	130	39	Quarterfinal	0	F	7-2	Janae	Tessandore	Shadow Hills	Faith	Endres	La Quinta l (La Quinta)
+girls	130	40	Quarterfinal	0	INJ	8-2	Melanie	Escanuela	San Jacinto	Roselie	Alvarez	La Quinta l (La Quinta)
+girls	130	41	Quarterfinal	0	D	16-13	Andrea	Alvarez Williams	Coachella Valley	Ianna	Suarez	Indio
+girls	130	42	Cons. Round 1	1	F	3-0	Janelle	Suek	Granite Hillls  (Apple Valley)	Genesis	Gonzalez	Rancho Mirage
+girls	130	43	Cons. Round 1	1	M	14-6	Maleah	Avilez	Palm Springs	Anella	Lopez Ramirez	Coachella Valley
+girls	130	44	Cons. Round 1	1	D	8-6	Alessia	Sanchez	Cathedral City	Jaymee	Torres	Granite Hillls  (Apple Valley)
+girls	130	71	Cons. Round 2	1	F	2-10	Ianna	Suarez	Indio	Emily	Alvarez	Desert Mirage
+girls	130	72	Cons. Round 2	1	F	6-0	Janelle	Suek	Granite Hillls  (Apple Valley)	Roselie	Alvarez	La Quinta l (La Quinta)
+girls	130	73	Cons. Round 2	1	F	3-0	Faith	Endres	La Quinta l (La Quinta)	Maleah	Avilez	Palm Springs
+girls	130	74	Cons. Round 2	1	F	3-0	Meghan	Olson	Yucca Valley	Alessia	Sanchez	Cathedral City
+girls	130	98	Semifinal	0	M	12-3	Janae	Tessandore	Shadow Hills	Jaquelyn	Solares-Vallejo	Desert Hot Springs
+girls	130	99	Semifinal	0	D	6-2	Melanie	Escanuela	San Jacinto	Andrea	Alvarez Williams	Coachella Valley
+girls	130	100	Cons. Round 3	1	F	8-5	Ianna	Suarez	Indio	Janelle	Suek	Granite Hillls  (Apple Valley)
+girls	130	101	Cons. Round 3	1	F	8-3	Faith	Endres	La Quinta l (La Quinta)	Meghan	Olson	Yucca Valley
+girls	130	131	Cons. Semi	1	F	3-0	Jaquelyn	Solares-Vallejo	Desert Hot Springs	Ianna	Suarez	Indio
+girls	130	132	Cons. Semi	1	F	0-0	Faith	Endres	La Quinta l (La Quinta)	Andrea	Alvarez Williams	Coachella Valley
+girls	130	153	1st Place Match	0	F	3-0	Janae	Tessandore	Shadow Hills	Melanie	Escanuela	San Jacinto
+girls	130	154	3rd Place Match	1	F	2-5	Faith	Endres	La Quinta l (La Quinta)	Jaquelyn	Solares-Vallejo	Desert Hot Springs
+girls	135	15	Champ. Round 1	0	F	3-0	Alexa	Najera	La Quinta l (La Quinta)	Sofia	Molina	Coachella Valley
+girls	135	16	Champ. Round 1	0	F	3-0	Martha	Jaimes	Rancho Mirage	Maria	Perez-Garcia	Desert Mirage
+girls	135	45	Quarterfinal	0	F	3-0	Jennavi	Gonzalez	Desert Mirage	Marisol	Mendoza	Shadow Hills
+girls	135	46	Quarterfinal	0	F	3-0	Isabella	Bredwick	Yucca Valley	Alexa	Najera	La Quinta l (La Quinta)
+girls	135	47	Quarterfinal	0	F	2-7	Martha	Jaimes	Rancho Mirage	Anabelle	Perez	Coachella Valley
+girls	135	48	Quarterfinal	0	T	16-0	Brianna	Vega	Desert Hot Springs	Jacquelyn	Dominguez	Shadow Hills
+girls	135	75	Cons. Round 2	1	F	3-0	Anabelle	Perez	Coachella Valley	Sofia	Molina	Coachella Valley
+girls	135	76	Cons. Round 2	1	F	3-0	Alexa	Najera	La Quinta l (La Quinta)	Maria	Perez-Garcia	Desert Mirage
+girls	135	102	Semifinal	0	M	14-0	Isabella	Bredwick	Yucca Valley	Jennavi	Gonzalez	Desert Mirage
+girls	135	103	Semifinal	0	F	9-0	Brianna	Vega	Desert Hot Springs	Martha	Jaimes	Rancho Mirage
+girls	135	104	Cons. Round 3	1	F	9-0	Anabelle	Perez	Coachella Valley	Jacquelyn	Dominguez	Shadow Hills
+girls	135	105	Cons. Round 3	1	F	7-0	Alexa	Najera	La Quinta l (La Quinta)	Marisol	Mendoza	Shadow Hills
+girls	135	133	Cons. Semi	1	F	3-0	Anabelle	Perez	Coachella Valley	Jennavi	Gonzalez	Desert Mirage
+girls	135	134	Cons. Semi	1	F	2-3	Martha	Jaimes	Rancho Mirage	Alexa	Najera	La Quinta l (La Quinta)
+girls	135	155	1st Place Match	0	F	3-0	Brianna	Vega	Desert Hot Springs	Isabella	Bredwick	Yucca Valley
+girls	135	156	3rd Place Match	1	F	5-0	Martha	Jaimes	Rancho Mirage	Anabelle	Perez	Coachella Valley
+girls	140	49	Quarterfinal	0	F	6-6	Aliya	Rocha	Yucca Valley	Amariah	Estrada	Shadow Hills
+girls	140	50	Quarterfinal	0	F	0-3	Amaris	Reyes	La Quinta l (La Quinta)	Kiani	Soto	Granite Hillls  (Apple Valley)
+girls	140	51	Quarterfinal	0	F	7-0	Gianna	Chacon	Rancho Mirage	Mia	Silva	San Jacinto
+girls	140	106	Semifinal	0	F	2-7	Giselle	Romero	Shadow Hills	Aliya	Rocha	Yucca Valley
+girls	140	107	Semifinal	0	F	0-3	Gianna	Chacon	Rancho Mirage	Amaris	Reyes	La Quinta l (La Quinta)
+girls	140	108	Cons. Round 1	1	F	4-0	Kiani	Soto	Granite Hillls  (Apple Valley)	Mia	Silva	San Jacinto
+girls	140	135	Cons. Semi	1	F	11-5	Amaris	Reyes	La Quinta l (La Quinta)	Amariah	Estrada	Shadow Hills
+girls	140	136	Cons. Semi	1	F	2-7	Aliya	Rocha	Yucca Valley	Kiani	Soto	Granite Hillls  (Apple Valley)
+girls	140	157	1st Place Match	0	D	9-3	Giselle	Romero	Shadow Hills	Gianna	Chacon	Rancho Mirage
+girls	140	158	3rd Place Match	1	F	2-5	Amaris	Reyes	La Quinta l (La Quinta)	Aliya	Rocha	Yucca Valley
+girls	145	52	Quarterfinal	0	T	20-3	Kaylee	Romero	Shadow Hills	Angeny	Martinez	Rancho Mirage
+girls	145	53	Quarterfinal	0	F	5-2	Phoenix	Bayles	Yucca Valley	Vitoria	Quero	Rancho Mirage
+girls	145	109	Semifinal	0	F	3-0	Kaylee	Romero	Shadow Hills	Ashley	Marroquin	Coachella Valley
+girls	145	110	Semifinal	0	F	10-1	Phoenix	Bayles	Yucca Valley	Isabella	Adakama	Shadow Hills
+girls	145	137	Cons. Semi	1	M	14-6	Isabella	Adakama	Shadow Hills	Angeny	Martinez	Rancho Mirage
+girls	145	138	Cons. Semi	1	T	16-1	Vitoria	Quero	Rancho Mirage	Ashley	Marroquin	Coachella Valley
+girls	145	159	1st Place Match	0	F	3-0	Kaylee	Romero	Shadow Hills	Phoenix	Bayles	Yucca Valley
+girls	145	160	3rd Place Match	1	F	6-0	Isabella	Adakama	Shadow Hills	Vitoria	Quero	Rancho Mirage
+girls	155	54	Quarterfinal	0	F	7-0	Andie	Munoz	La Quinta l (La Quinta)	Alexa	Rivera	Cathedral City
+girls	155	55	Quarterfinal	0	D	7-4	Jasmine	Solis	Shadow Hills	Yareli	Lopez	Rancho Mirage
+girls	155	111	Semifinal	0	F	3-0	Andie	Munoz	La Quinta l (La Quinta)	Hope	Esquidez	Shadow Hills
+girls	155	112	Semifinal	0	D	6-1	Angelique	Orozco	Granite Hillls  (Apple Valley)	Jasmine	Solis	Shadow Hills
+girls	155	139	Cons. Semi	1	F	8-3	Jasmine	Solis	Shadow Hills	Alexa	Rivera	Cathedral City
+girls	155	140	Cons. Semi	1	F	3-1	Hope	Esquidez	Shadow Hills	Yareli	Lopez	Rancho Mirage
+girls	155	161	1st Place Match	0	T	16-1	Andie	Munoz	La Quinta l (La Quinta)	Angelique	Orozco	Granite Hillls  (Apple Valley)
+girls	155	162	3rd Place Match	1	F	7-1	Hope	Esquidez	Shadow Hills	Jasmine	Solis	Shadow Hills
+girls	170	56	Quarterfinal	0	F	3-0	Claire	Garcia	Granite Hillls  (Apple Valley)	Alicia	Salinas-Barrera	Shadow Hills
+girls	170	57	Quarterfinal	0	F	4-3	Amanda	Razo	Indio	Aylin	Rivera	Rancho Mirage
+girls	170	58	Quarterfinal	0	F	3-0	Alissa	Walter	Yucca Valley	Miley	Landa	Cathedral City
+girls	170	113	Semifinal	0	F	3-0	Claire	Garcia	Granite Hillls  (Apple Valley)	Natalia	Lopez	Xavier College Preparatory
+girls	170	114	Semifinal	0	F	0-5	Amanda	Razo	Indio	Alissa	Walter	Yucca Valley
+girls	170	115	Cons. Round 1	1	F	6-1	Aylin	Rivera	Rancho Mirage	Miley	Landa	Cathedral City
+girls	170	141	Cons. Semi	1	F	3-0	Alissa	Walter	Yucca Valley	Alicia	Salinas-Barrera	Shadow Hills
+girls	170	142	Cons. Semi	1	F	3-0	Aylin	Rivera	Rancho Mirage	Natalia	Lopez	Xavier College Preparatory
+girls	170	163	1st Place Match	0	F	3-0	Amanda	Razo	Indio	Claire	Garcia	Granite Hillls  (Apple Valley)
+girls	170	164	3rd Place Match	1	F	3-0	Alissa	Walter	Yucca Valley	Aylin	Rivera	Rancho Mirage
+girls	190	59	Quarterfinal	0	F	13-6	Dulce	Piaga Lopez	Coachella Valley	Amber	Rose Jimenez	Granite Hillls  (Apple Valley)
+girls	190	60	Quarterfinal	0	F	3-0	Salome	Jimenez	Xavier College Preparatory	Allyson	Santiago	La Quinta l (La Quinta)
+girls	190	61	Quarterfinal	0	F	7-0	Danna	Ramirez	Coachella Valley	Hennessey	Vera	Palm Springs
+girls	190	116	Semifinal	0	F	3-0	Leilani	Ioane	Shadow Hills	Dulce	Piaga Lopez	Coachella Valley
+girls	190	117	Semifinal	0	F	2-8	Salome	Jimenez	Xavier College Preparatory	Danna	Ramirez	Coachella Valley
+girls	190	118	Cons. Round 1	1	F	3-0	Hennessey	Vera	Palm Springs	Allyson	Santiago	La Quinta l (La Quinta)
+girls	190	143	Cons. Semi	1	F	2-0	Danna	Ramirez	Coachella Valley	Amber	Rose Jimenez	Granite Hillls  (Apple Valley)
+girls	190	144	Cons. Semi	1	F	10-1	Dulce	Piaga Lopez	Coachella Valley	Hennessey	Vera	Palm Springs
+girls	190	165	1st Place Match	0	F	3-0	Leilani	Ioane	Shadow Hills	Salome	Jimenez	Xavier College Preparatory
+girls	190	166	3rd Place Match	1	F	3-0	Danna	Ramirez	Coachella Valley	Dulce	Piaga Lopez	Coachella Valley
+girls	235	17	Round 1	0	F	7-0	Kayla	Sanchez	La Quinta l (La Quinta)	Jonesa	Shepherd	San Jacinto
+girls	235	18	Round 1	0	F	3-0	Jazlynn	Llamosa-Garcia	La Quinta l (La Quinta)	Damayla	Hernandez	Desert Mirage
+girls	235	62	Round 2	0	F	10-1	Kayla	Sanchez	La Quinta l (La Quinta)	Damayla	Hernandez	Desert Mirage
+girls	235	63	Round 2	0	F	6-0	Jazlynn	Llamosa-Garcia	La Quinta l (La Quinta)	Jonesa	Shepherd	San Jacinto
+girls	235	77	Round 3	0	F	3-0	Kayla	Sanchez	La Quinta l (La Quinta)	Jazlynn	Llamosa-Garcia	La Quinta l (La Quinta)
+girls	235	78	Round 3	0	F	3-0	Jonesa	Shepherd	San Jacinto	Delilah	Avila	Desert Mirage

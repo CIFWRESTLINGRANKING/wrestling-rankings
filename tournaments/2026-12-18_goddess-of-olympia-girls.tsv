@@ -1,9 +1,8 @@
-# event: Goddess of Olympia (Olympian HS, Chula Vista) - Girls Varsity
+# event: Goddess of Olympia (Olympian High School, Chula Vista)
 # date: 2026-12-18
-# source: flowrestling event-hub 16621964, re-scraped 2026-12-19 17:00 PT
+# source: flowrestling event-hub 16621964, scraped 2026-12-21
 # style: folkstyle
 # level: varsity
-# note: Flo had not posted the finals or half of the 3rd-place bouts when scraped; every other round is complete
 gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
 girls	100	1	Champ. Round 1	0	F	4-5	Leilani	Slye	Sweetwater	Amaya	Pena	Bonita Vista
 girls	100	2	Champ. Round 1	0	F	3-0	Jacelyn	Casas	Norco	Tiana	Galima	Vista Murrieta
@@ -51,6 +50,7 @@ girls	100	537	Cons. Round 5	1	D	7-1	Savannah	Choi	Rancho Bernardo	Emily	Lanik	Ha
 girls	100	538	Cons. Round 5	1	D	10-5	Carrington	Cruz	Mira Mesa	Madison	Tolentino	Northview
 girls	100	591	Cons. Semi	1	D	4-1	Savannah	Choi	Rancho Bernardo	Krisabella	Villalobos	Sweetwater
 girls	100	592	Cons. Semi	1	M	15-5	Jennessa	Ubence	Brawley Union	Carrington	Cruz	Mira Mesa
+girls	100	619	1st Place Match	0	T	19-2	Olivia	Davalos	Chino	Jacelyn	Casas	Norco
 girls	100	620	3rd Place Match	1	F	0-0	Jennessa	Ubence	Brawley Union	Savannah	Choi	Rancho Bernardo
 girls	100	621	5th Place Match	1	D	10-4	Carrington	Cruz	Mira Mesa	Krisabella	Villalobos	Sweetwater
 girls	105	11	Champ. Round 1	0	F	0-0	Sophia	Lazaro	Northview	Viviana	Betancourt	La Serna
@@ -105,6 +105,7 @@ girls	105	541	Cons. Round 5	1	F	10-0	Isabella	Suetos	Granite Hills  (El Cajon)	V
 girls	105	542	Cons. Round 5	1	D	3-1	Ariel	Romero	Clairemont	Mia	Najera	Norco
 girls	105	593	Cons. Semi	1	F	3-0	Isabella	Suetos	Granite Hills  (El Cajon)	Alyssa	Marin Esparza	University (Irvine)
 girls	105	594	Cons. Semi	1	D	9-8	Sarah	E Stark	Carlsbad	Ariel	Romero	Clairemont
+girls	105	622	1st Place Match	0	F	5-0	Sophia	Lazaro	Northview	Reynalyn	Geronimo	Paloma Valley
 girls	105	623	3rd Place Match	1	F	3-0	Isabella	Suetos	Granite Hills  (El Cajon)	Sarah	E Stark	Carlsbad
 girls	105	624	5th Place Match	1	D	3-0	Alyssa	Marin Esparza	University (Irvine)	Ariel	Romero	Clairemont
 girls	110	24	Champ. Round 1	0	F	6-4	Emma	Payan	Bonita Vista	Kimberly	Acevedo	Mission Hills
@@ -161,6 +162,7 @@ girls	110	545	Cons. Round 5	1	M	13-5	Julyssa	Arce	Brawley Union	Fatima	Soto	Ramo
 girls	110	546	Cons. Round 5	1	M	13-5	Ashley	Gomez	Imperial	Zoe	Vallejo	Northview
 girls	110	595	Cons. Semi	1	D	3-0	Mia	Alejo	Clairemont	Julyssa	Arce	Brawley Union
 girls	110	596	Cons. Semi	1	D	10-5	Ashley	Gomez	Imperial	Audrey	Matthews	Vista Murrieta
+girls	110	625	1st Place Match	0	F	2-0	Angelica	Serrratos	Santa Ana	Jayden	Z Murillo	Hillcrest
 girls	110	626	3rd Place Match	1	M	10-0	Ashley	Gomez	Imperial	Mia	Alejo	Clairemont
 girls	110	627	5th Place Match	1	D	8-2	Audrey	Matthews	Vista Murrieta	Julyssa	Arce	Brawley Union
 girls	115	38	Champ. Round 1	0	F	3-0	Audriana	Rodriguez	Orange Vista	Audrey	Acevedo	West Covina
@@ -207,6 +209,7 @@ girls	115	549	Cons. Round 5	1	D	6-0	Samantha	Martinez	Sultana	London	Simes	Ranch
 girls	115	550	Cons. Round 5	1	D	6-3	Nalani	Mora	Vista Murrieta	Izzy	Frost	Northview
 girls	115	597	Cons. Semi	1	F	0-0	Sienna	Salaheddine	Orange Lutheran	Samantha	Martinez	Sultana
 girls	115	598	Cons. Semi	1	F	3-0	Audriana	Rodriguez	Orange Vista	Nalani	Mora	Vista Murrieta
+girls	115	628	1st Place Match	0	F	0-0	Alethia	Tolentino	Coastal Academy	Audrina	Beltran	Central Union
 girls	115	629	3rd Place Match	1	F	1-6	Sienna	Salaheddine	Orange Lutheran	Audriana	Rodriguez	Orange Vista
 girls	115	630	5th Place Match	1	F	3-0	Samantha	Martinez	Sultana	Nalani	Mora	Vista Murrieta
 girls	120	47	Champ. Round 1	0	F	3-0	Arabella	Rascon	Central Union	Mia	Paris	Chula Vista
@@ -265,6 +268,7 @@ girls	120	553	Cons. Round 5	1	F	3-0	Savannah	Belmonte	Vista	Diamond	Santiago	Mis
 girls	120	554	Cons. Round 5	1	D	2-1	Amelia	Mourer	Capistrano Valley  H S	Olivia	Grace Delosreyes	Eastlake
 girls	120	599	Cons. Semi	1	D	7-0	Anabelle	Serratos	Santa Ana	Savannah	Belmonte	Vista
 girls	120	600	Cons. Semi	1	F	3-1	Clarissa	Cisneros	Northview	Amelia	Mourer	Capistrano Valley  H S
+girls	120	631	1st Place Match	0	M	10-0	Eliana	Salazar	La Serna	Arabella	Rascon	Central Union
 girls	120	632	3rd Place Match	1	F	6-0	Anabelle	Serratos	Santa Ana	Clarissa	Cisneros	Northview
 girls	120	633	5th Place Match	1	F	3-3	Savannah	Belmonte	Vista	Amelia	Mourer	Capistrano Valley  H S
 girls	125	62	Champ. Round 1	0	F	6-1	Eli	Garcia	Northview	Alexa	Diaz	Olympian
@@ -309,6 +313,7 @@ girls	125	557	Cons. Round 5	1	M	11-0	Arianny	Torres	Brawley Union	Gianna	Mottola
 girls	125	558	Cons. Round 5	1	F	6-1	Divana	Sandoval	Orange Lutheran	Lidia	Bailey	Mission Hills
 girls	125	601	Cons. Semi	1	D	10-3	Celeste	Meyer	Oceanside	Arianny	Torres	Brawley Union
 girls	125	602	Cons. Semi	1	F	11-0	Dylan	Yamada	Santa Ana	Divana	Sandoval	Orange Lutheran
+girls	125	634	1st Place Match	0	D	6-3	Eli	Garcia	Northview	Camila	Perez Tejada	Southwest
 girls	125	635	3rd Place Match	1	M	9-0	Dylan	Yamada	Santa Ana	Celeste	Meyer	Oceanside
 girls	125	636	5th Place Match	1	MF	0-0	Arianny	Torres	Brawley Union	Divana	Sandoval	Orange Lutheran
 girls	130	70	Champ. Round 1	0	F	13-1	Maria	Dragu	San Marcos	Ava	Marcher	La Serna
@@ -359,7 +364,9 @@ girls	130	561	Cons. Round 5	1	M	16-3	Sophia	Garcia	Orange Lutheran	Emme	De Mesa	
 girls	130	562	Cons. Round 5	1	MF	0-0	Nicole	Blanco	Chino	Tatiana	Alvarado	West Covina
 girls	130	603	Cons. Semi	1	F	0-0	Sophia	Garcia	Orange Lutheran	Amelia	Brown	Torrey Pines
 girls	130	604	Cons. Semi	1	M	11-3	Sierra	Fahn	Santana	Nicole	Blanco	Chino
+girls	130	637	1st Place Match	0	M	13-4	Evelyn	Lopez	Hamilton Anza	Juliet	Salazar	Northview
 girls	130	638	3rd Place Match	1	D	1-0	Sophia	Garcia	Orange Lutheran	Sierra	Fahn	Santana
+girls	130	639	5th Place Match	1	F	10-2	Nicole	Blanco	Chino	Amelia	Brown	Torrey Pines
 girls	135		Cons. Round 2	1	F	0-0	Madison	Gonzales	Northview	Jeliah	Walker	Eastlake
 girls	135	81	Champ. Round 1	0	F	0-0	Chloe	Pearce	Rancho Bernardo	Heidi	Espindola	Perris
 girls	135	82	Champ. Round 1	0	F	0-0	Madison	Gonzales	Northview	Emma	Reyes	Mira Mesa
@@ -406,6 +413,9 @@ girls	135	565	Cons. Round 5	1	T	20-4	Isabella	Garcia Sanchez	Santa Ana	Heidi	Esp
 girls	135	566	Cons. Round 5	1	D	9-7	Madison	Gonzales	Northview	Amaleah	Demattia	San Marcos
 girls	135	605	Cons. Semi	1	F	7-0	Bryleigh	Delis	Paloma Valley	Isabella	Garcia Sanchez	Santa Ana
 girls	135	606	Cons. Semi	1	D	4-1	Madison	Gonzales	Northview	Makyra	Redmond	Grossmont
+girls	135	640	1st Place Match	0	F	3-0	Chloe	Pearce	Rancho Bernardo	Marley	Nelson	Santa Ana
+girls	135	641	3rd Place Match	1	D	3-2	Bryleigh	Delis	Paloma Valley	Madison	Gonzales	Northview
+girls	135	642	5th Place Match	1	T	20-2	Isabella	Garcia Sanchez	Santa Ana	Makyra	Redmond	Grossmont
 girls	140	91	Champ. Round 1	0	F	3-1	Maleah	Hale	Vista Murrieta	Julissa	Ruiz	Brawley Union
 girls	140	92	Champ. Round 1	0	F	3-0	Aubrey	Laviolette	Paloma Valley	Victoria	Villegas	Sweetwater
 girls	140	93	Champ. Round 1	0	F	5-3	Kylee	Perez	West Covina	Kylie	Rodriguez	Otay Ranch
@@ -442,6 +452,9 @@ girls	140	569	Cons. Round 5	1	F	7-5	Valentina	Soto	Central Union	Yahira	Marmolej
 girls	140	570	Cons. Round 5	1	F	0-3	Stephanie	Gereb	Torrey Pines	Valentina	Franco	Steele Canyon
 girls	140	607	Cons. Semi	1	F	8-2	Emily	Castro	Holtville	Valentina	Soto	Central Union
 girls	140	608	Cons. Semi	1	D	9-7	Maleah	Hale	Vista Murrieta	Stephanie	Gereb	Torrey Pines
+girls	140	643	1st Place Match	0	F	3-0	Keimora	Strand	Mira Mesa	Jules	Suarez	Northview
+girls	140	644	3rd Place Match	1	F	3-0	Maleah	Hale	Vista Murrieta	Emily	Castro	Holtville
+girls	140	645	5th Place Match	1	MF	0-0	Stephanie	Gereb	Torrey Pines	Valentina	Soto	Central Union
 girls	145	96	Champ. Round 1	0	M	15-4	Bobbi	Yoneda	Capistrano Valley  H S	Olivia	Garcia	Vista Murrieta
 girls	145	97	Champ. Round 1	0	M	13-2	Layla	Schoen	Bonita Vista	Arlene	Miramontes	Hilltop
 girls	145	98	Champ. Round 1	0	F	3-0	Isabel	Manalansan	Mira Mesa	Zofia	Dowd	Mission Hills
@@ -476,6 +489,9 @@ girls	145	573	Cons. Round 5	1	F	6-1	Athena	Romensas	West Hills	Olivia	Stevens	Gr
 girls	145	574	Cons. Round 5	1	F	7-0	Bobbi	Yoneda	Capistrano Valley  H S	Juliana	`jj` Thiel	Steele Canyon
 girls	145	609	Cons. Semi	1	D	7-3	Lucia	Ledezma	Granite Hills  (El Cajon)	Athena	Romensas	West Hills
 girls	145	610	Cons. Semi	1	F	7-1	Zisa	Willink	Point Loma	Bobbi	Yoneda	Capistrano Valley  H S
+girls	145	646	1st Place Match	0	D	7-0	Jules	Sitani	Northview	Isabel	Manalansan	Mira Mesa
+girls	145	647	3rd Place Match	1	M	13-4	Lucia	Ledezma	Granite Hills  (El Cajon)	Zisa	Willink	Point Loma
+girls	145	648	5th Place Match	1	D	6-3	Bobbi	Yoneda	Capistrano Valley  H S	Athena	Romensas	West Hills
 girls	155	100	Champ. Round 1	0	F	5-0	Sophia	Galindez	Orange Vista	Carley	Etheridge	Sultana
 girls	155	101	Champ. Round 1	0	F	3-0	Anjelika-Marie	Shiflett	Northview	Chloe	Fort	West Hills
 girls	155	102	Champ. Round 1	0	F	0-3	Evelin	Perez	Southwest	Leila	Keeran	Bonita Vista
@@ -520,6 +536,9 @@ girls	155	577	Cons. Round 5	1	D	8-2	Anjelika-Marie	Shiflett	Northview	Savanna	Go
 girls	155	578	Cons. Round 5	1	T	17-1	Emily	Ortiz	Northview	Maiya	Bradley	Vista Murrieta
 girls	155	611	Cons. Semi	1	D	7-6	Giuliaha	Pekelder	Ramona	Anjelika-Marie	Shiflett	Northview
 girls	155	612	Cons. Semi	1	F	11-6	Vivienne	Wright	Mira Mesa	Emily	Ortiz	Northview
+girls	155	649	1st Place Match	0	D	7-2	Julianne	Cimarusti	West Covina	Sophia	Galindez	Orange Vista
+girls	155	650	3rd Place Match	1	D	4-3	Giuliaha	Pekelder	Ramona	Vivienne	Wright	Mira Mesa
+girls	155	651	5th Place Match	1	F	5-4	Anjelika-Marie	Shiflett	Northview	Emily	Ortiz	Northview
 girls	170	109	Champ. Round 1	0	F	11-2	Natalie	Blanco	Chino	Lia	Pena	Chula Vista
 girls	170	110	Champ. Round 1	0	F	3-0	Patricia	Jablonski	Sultana	Taryn	McClain	Liberty Charter
 girls	170	111	Champ. Round 1	0	F	3-0	Grace	Lam Yuen	Paloma Valley	Yesenia	Gomez	Santana
@@ -572,6 +591,8 @@ girls	170	581	Cons. Round 5	1	D	3-2	Grace	Lam Yuen	Paloma Valley	Rosemary	Rezais
 girls	170	582	Cons. Round 5	1	M	13-1	Helena-Lee	Acuna	West Covina	Leyla	Juarez	Northview
 girls	170	613	Cons. Semi	1	MF	0-0	Grace	Lam Yuen	Paloma Valley	Keyona	Mae Simmons	San Diego
 girls	170	614	Cons. Semi	1	F	9-7	Helena-Lee	Acuna	West Covina	Patricia	Rivera	Southwest
+girls	170	652	1st Place Match	0	F	3-0	Natalie	Blanco	Chino	Tiffany	Bell	Orange Vista
+girls	170	653	3rd Place Match	1	D	8-3	Helena-Lee	Acuna	West Covina	Grace	Lam Yuen	Paloma Valley
 girls	170	654	5th Place Match	1	MF	0-0	Patricia	Rivera	Southwest	Keyona	Mae Simmons	San Diego
 girls	190	122	Champ. Round 1	0	F	3-0	Robin	Moore	Ramona	Faith	Myers	West Hills
 girls	190	123	Champ. Round 1	0	F	4-3	Ava	Biles	Rancho Bernardo	Maria	Bazavilvazo	Northview
@@ -611,6 +632,9 @@ girls	190	585	Cons. Round 5	1	F	6-2	Sherlyn	Luna	South Hills	Gabreilla	Cervantes
 girls	190	586	Cons. Round 5	1	F	3-3	Aviya	Eskenazi	La Mirada	Cindy	Lopez	Southwest
 girls	190	615	Cons. Semi	1	F	9-8	Isis	Rivas	Otay Ranch	Sherlyn	Luna	South Hills
 girls	190	616	Cons. Semi	1	M	8-0	Robin	Moore	Ramona	Aviya	Eskenazi	La Mirada
+girls	190	655	1st Place Match	0	F	3-0	Alexis	Streeter	Paloma Valley	Yarely	Vasquez	Imperial
+girls	190	656	3rd Place Match	1	D	7-2	Robin	Moore	Ramona	Isis	Rivas	Otay Ranch
+girls	190	657	5th Place Match	1	F	3-1	Aviya	Eskenazi	La Mirada	Sherlyn	Luna	South Hills
 girls	235	463	Champ. Round 1	0	F	3-0	Gia	Coons	Orange Vista	Emma	Lopez Martinez	Vista Murrieta
 girls	235	464	Champ. Round 1	0	F	7-0	Aaliyah	Cofield	Oceanside	Alyssa	Riggs	Bonita Vista
 girls	235	465	Champ. Round 1	0	F	2-0	Natalie	Fuentes	West Covina	Sadali	Romero-Rodriguez	Steele Canyon
@@ -637,3 +661,6 @@ girls	235	589	Cons. Round 3	1	F	0-0	Emma	Lopez Martinez	Vista Murrieta	Sadali	Ro
 girls	235	590	Cons. Round 3	1	F	4-5	Aaliyah	Cofield	Oceanside	Kassia-Re	Thomas	Eastlake
 girls	235	617	Cons. Semi	1	F	7-0	Natalie	Fuentes	West Covina	Emma	Lopez Martinez	Vista Murrieta
 girls	235	618	Cons. Semi	1	F	10-9	Aaliyah	Cofield	Oceanside	Arianna	Chaney	Norco
+girls	235	658	1st Place Match	0	F	6-0	Gia	Coons	Orange Vista	Xristina	Beard	South Hills
+girls	235	659	3rd Place Match	1	F	3-3	Aaliyah	Cofield	Oceanside	Natalie	Fuentes	West Covina
+girls	235	660	5th Place Match	1	F	4-0	Arianna	Chaney	Norco	Emma	Lopez Martinez	Vista Murrieta

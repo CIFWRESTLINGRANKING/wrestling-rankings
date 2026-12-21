@@ -1,0 +1,151 @@
+# event: AAC Girls Wrestling Tournament (Colton High School, Colton)
+# date: 2026-12-15
+# source: flowrestling event-hub 16538180, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Round 1	0	F	6-0	Jayleen	Lopez	Indian Spring	Genesis	Martinez	Colton
+girls	100	2	Round 1	0	T	21-4	Isabella	Millan	Grand Terrace	Jenna	Quinonez	Rialto
+girls	100	28	Round 2	0	F	21-5	Isabella	Millan	Grand Terrace	Arianna	Orozco	Bloomington
+girls	100	29	Round 2	0	FF	0-0	Genesis	Martinez	Colton	Jenna	Quinonez	Rialto
+girls	100	69	Round 3	0	FF	0-0	Arianna	Orozco	Bloomington	Jenna	Quinonez	Rialto
+girls	100	70	Round 3	0	F	18-5	Isabella	Millan	Grand Terrace	Jayleen	Lopez	Indian Spring
+girls	100	96	Round 4	0	F	7-8	Arianna	Orozco	Bloomington	Jayleen	Lopez	Indian Spring
+girls	100	97	Round 4	0	F	18-5	Isabella	Millan	Grand Terrace	Genesis	Martinez	Colton
+girls	100	131	Round 5	0	F	7-0	Arianna	Orozco	Bloomington	Genesis	Martinez	Colton
+girls	100	132	Round 5	0	FF	0-0	Jayleen	Lopez	Indian Spring	Jenna	Quinonez	Rialto
+girls	105	5	Round 1	0	F	11-5	Lily	Armendarez	Indian Spring	Melanie	Olvera	Fontana
+girls	105	6	Round 1	0	F	3-0	Esmeralda	Clavel	Grand Terrace	Briana	Ochoa	Indian Spring
+girls	105	7	Round 1	0	F	7-6	Denisse	Archundia	Carter	Nevaeh	Steen Hardy	Grand Terrace
+girls	105	32	Round 2	0	F	6-6	Nevaeh	Steen Hardy	Grand Terrace	Melanie	Olvera	Fontana
+girls	105	33	Round 2	0	F	7-0	Denisse	Archundia	Carter	Briana	Ochoa	Indian Spring
+girls	105	34	Round 2	0	T	17-2	Esmeralda	Clavel	Grand Terrace	Lily	Armendarez	Indian Spring
+girls	105	73	Round 3	0	F	3-0	Denisse	Archundia	Carter	Melanie	Olvera	Fontana
+girls	105	74	Round 3	0	F	3-0	Lily	Armendarez	Indian Spring	Briana	Ochoa	Indian Spring
+girls	105	75	Round 3	0	F	6-0	Esmeralda	Clavel	Grand Terrace	Nevaeh	Steen Hardy	Grand Terrace
+girls	105	98	Round 4	0	F	3-0	Esmeralda	Clavel	Grand Terrace	Melanie	Olvera	Fontana
+girls	105	99	Round 4	0	F	2-3	Nevaeh	Steen Hardy	Grand Terrace	Briana	Ochoa	Indian Spring
+girls	105	100	Round 4	0	F	9-1	Denisse	Archundia	Carter	Lily	Armendarez	Indian Spring
+girls	105	133	Round 5	0	F	6-3	Briana	Ochoa	Indian Spring	Melanie	Olvera	Fontana
+girls	105	134	Round 5	0	F	3-0	Esmeralda	Clavel	Grand Terrace	Denisse	Archundia	Carter
+girls	105	135	Round 5	0	F	15-2	Lily	Armendarez	Indian Spring	Nevaeh	Steen Hardy	Grand Terrace
+girls	110	8	Round 1	0	F	7-0	Jessica	Howard	Grand Terrace	Audree	Avendano	Fontana
+girls	110	9	Round 1	0	F	6-0	Jocelyn	Torres	Eisenhower	Annette	Visorio	Rialto
+girls	110	35	Round 2	0	F	7-0	Paula	Flores	Colton	Annette	Visorio	Rialto
+girls	110	36	Round 2	0	F	15-3	Jocelyn	Torres	Eisenhower	Audree	Avendano	Fontana
+girls	110	76	Round 3	0	F	9-2	Jocelyn	Torres	Eisenhower	Paula	Flores	Colton
+girls	110	77	Round 3	0	F	7-0	Jessica	Howard	Grand Terrace	Annette	Visorio	Rialto
+girls	110	101	Round 4	0	F	7-0	Jessica	Howard	Grand Terrace	Paula	Flores	Colton
+girls	110	102	Round 4	0	F	4-0	Audree	Avendano	Fontana	Annette	Visorio	Rialto
+girls	110	136	Round 5	0	F	5-0	Paula	Flores	Colton	Audree	Avendano	Fontana
+girls	110	137	Round 5	0	T	18-3	Jocelyn	Torres	Eisenhower	Jessica	Howard	Grand Terrace
+girls	115	39	Quarterfinal	0	F	3-0	Emily	Ruhland	Aquinas	Victoria	Boyzo	Notre Dame  (Riverside)
+girls	115	40	Quarterfinal	0	F	8-1	Gianna	Gminski	Arrowhead Christian Academy	Jayda	Ramos	Aquinas
+girls	115	41	Quarterfinal	0	F	7-1	Scarlete	Figueroa	Colton	Zoey	Demott	Grand Terrace
+girls	115	103	Semifinal	0	F	6-3	Emily	Ruhland	Aquinas	Tamara	Gallardo	Colton
+girls	115	104	Semifinal	0	F	6-7	Gianna	Gminski	Arrowhead Christian Academy	Scarlete	Figueroa	Colton
+girls	115	105	Cons. Round 1	1	F	6-0	Zoey	Demott	Grand Terrace	Jayda	Ramos	Aquinas
+girls	115	138	Cons. Semi	1	F	7-0	Scarlete	Figueroa	Colton	Victoria	Boyzo	Notre Dame  (Riverside)
+girls	115	139	Cons. Semi	1	F	4-0	Tamara	Gallardo	Colton	Zoey	Demott	Grand Terrace
+girls	115	160	1st Place Match	0	F	3-11	Gianna	Gminski	Arrowhead Christian Academy	Emily	Ruhland	Aquinas
+girls	115	161	3rd Place Match	1	F	3-0	Tamara	Gallardo	Colton	Scarlete	Figueroa	Colton
+girls	120	42	Quarterfinal	0	D	4-3	Janellie	Bernal	Colton	Bella	Thompson	Grand Terrace
+girls	120	43	Quarterfinal	0	F	3-2	Jimena	Nava	Indian Spring	Sienna	Kizer	Rim Of The World
+girls	120	44	Quarterfinal	0	F	3-0	Catherine	Sanchez	Eisenhower	Lily	Frutos-Aragon	San Gorgonio
+girls	120	45	Quarterfinal	0	F	10-0	Savannah	Gonzales	Fontana	Maleia	Rajah	Arrowhead Christian Academy
+girls	120	106	Semifinal	0	D	9-7	Janellie	Bernal	Colton	Jimena	Nava	Indian Spring
+girls	120	107	Semifinal	0	F	3-0	Catherine	Sanchez	Eisenhower	Savannah	Gonzales	Fontana
+girls	120	108	Cons. Round 1	1	F	7-0	Bella	Thompson	Grand Terrace	Sienna	Kizer	Rim Of The World
+girls	120	109	Cons. Round 1	1	D	5-0	Maleia	Rajah	Arrowhead Christian Academy	Lily	Frutos-Aragon	San Gorgonio
+girls	120	140	Cons. Semi	1	D	8-4	Bella	Thompson	Grand Terrace	Savannah	Gonzales	Fontana
+girls	120	141	Cons. Semi	1	D	8-5	Maleia	Rajah	Arrowhead Christian Academy	Jimena	Nava	Indian Spring
+girls	120	162	1st Place Match	0	F	2-4	Catherine	Sanchez	Eisenhower	Janellie	Bernal	Colton
+girls	120	163	3rd Place Match	1	F	3-2	Bella	Thompson	Grand Terrace	Maleia	Rajah	Arrowhead Christian Academy
+girls	125	12	Round 1	0	F	10-0	Amaya	Chea	Fontana	Donna	Ruiz-Perez	Grand Terrace
+girls	125	13	Round 1	0	M	11-1	Emmarie	Sanchez	Colton	Khloe	Garza	Bloomington
+girls	125	46	Round 2	0	D	9-2	Emmarie	Sanchez	Colton	Diana	Melchor Pacheco	Fontana
+girls	125	47	Round 2	0	F	3-0	Amaya	Chea	Fontana	Khloe	Garza	Bloomington
+girls	125	80	Round 3	0	F	11-0	Khloe	Garza	Bloomington	Diana	Melchor Pacheco	Fontana
+girls	125	81	Round 3	0	F	4-4	Emmarie	Sanchez	Colton	Donna	Ruiz-Perez	Grand Terrace
+girls	125	110	Round 4	0	D	12-8	Donna	Ruiz-Perez	Grand Terrace	Diana	Melchor Pacheco	Fontana
+girls	125	111	Round 4	0	F	6-0	Amaya	Chea	Fontana	Emmarie	Sanchez	Colton
+girls	125	142	Round 5	0	F	3-0	Amaya	Chea	Fontana	Diana	Melchor Pacheco	Fontana
+girls	125	143	Round 5	0	F	6-0	Khloe	Garza	Bloomington	Donna	Ruiz-Perez	Grand Terrace
+girls	130	16	Round 1	0	F	14-17	Lola	Espinoza	Rialto	Audrina	Smith	Colton
+girls	130	17	Round 1	0	F	3-0	Desteny	Ramirez	Grand Terrace	Rosio	Gonzalez	Carter
+girls	130	18	Round 1	0	F	3-0	Addison	Pender	Grand Terrace	Ruby	Calero	Rialto
+girls	130	50	Round 2	0	F	8-3	Audrina	Smith	Colton	Ruby	Calero	Rialto
+girls	130	51	Round 2	0	T	25-10	Desteny	Ramirez	Grand Terrace	Addison	Pender	Grand Terrace
+girls	130	52	Round 2	0	F	7-0	Rosio	Gonzalez	Carter	Lola	Espinoza	Rialto
+girls	130	84	Round 3	0	F	3-0	Addison	Pender	Grand Terrace	Audrina	Smith	Colton
+girls	130	85	Round 3	0	F	7-0	Desteny	Ramirez	Grand Terrace	Lola	Espinoza	Rialto
+girls	130	86	Round 3	0	F	3-0	Rosio	Gonzalez	Carter	Ruby	Calero	Rialto
+girls	130	114	Round 4	0	F	6-0	Rosio	Gonzalez	Carter	Audrina	Smith	Colton
+girls	130	115	Round 4	0	MF	6-1	Desteny	Ramirez	Grand Terrace	Ruby	Calero	Rialto
+girls	130	116	Round 4	0	F	7-0	Addison	Pender	Grand Terrace	Lola	Espinoza	Rialto
+girls	130	146	Round 5	0	F	3-0	Desteny	Ramirez	Grand Terrace	Audrina	Smith	Colton
+girls	130	147	Round 5	0	F	11-3	Rosio	Gonzalez	Carter	Addison	Pender	Grand Terrace
+girls	130	148	Round 5	0	MF	0-0	Lola	Espinoza	Rialto	Ruby	Calero	Rialto
+girls	135	19	Round 1	0	F	7-0	Leslie	Quiroz	Colton	Kaitlyn	Garcia	Grand Terrace
+girls	135	20	Round 1	0	F	3-0	Olivia	Mercer	Arrowhead Christian Academy	Shena	Yang	San Gorgonio
+girls	135	53	Round 2	0	F	2-3	Olivia	Mercer	Arrowhead Christian Academy	Patricia	Orozco	San Gorgonio
+girls	135	54	Round 2	0	F	7-0	Leslie	Quiroz	Colton	Shena	Yang	San Gorgonio
+girls	135	87	Round 3	0	F	3-8	Patricia	Orozco	San Gorgonio	Shena	Yang	San Gorgonio
+girls	135	88	Round 3	0	F	13-4	Kaitlyn	Garcia	Grand Terrace	Olivia	Mercer	Arrowhead Christian Academy
+girls	135	117	Round 4	0	F	4-3	Kaitlyn	Garcia	Grand Terrace	Patricia	Orozco	San Gorgonio
+girls	135	118	Round 4	0	F	7-0	Leslie	Quiroz	Colton	Olivia	Mercer	Arrowhead Christian Academy
+girls	135	149	Round 5	0	F	3-0	Leslie	Quiroz	Colton	Patricia	Orozco	San Gorgonio
+girls	135	150	Round 5	0	F	3-0	Kaitlyn	Garcia	Grand Terrace	Shena	Yang	San Gorgonio
+girls	140	55	Quarterfinal	0	F	6-1	Monica	Barrientos	San Gorgonio	Jaleila	Robles-Price	Rim Of The World
+girls	140	56	Quarterfinal	0	F	4-3	Paulina	Alavasarez	Indian Spring	Marilyn	Tapia	Rialto
+girls	140	57	Quarterfinal	0	F	3-0	Cynthia	Martinez	Indian Spring	Lyric	Butler-Tate	Rialto
+girls	140	119	Semifinal	0	F	16-3	Monica	Barrientos	San Gorgonio	Paulina	Alavasarez	Indian Spring
+girls	140	120	Semifinal	0	F	3-0	Cynthia	Martinez	Indian Spring	Sophia	Garcia	Rim Of The World
+girls	140	121	Cons. Round 1	1	F	7-0	Jaleila	Robles-Price	Rim Of The World	Marilyn	Tapia	Rialto
+girls	140	151	Cons. Semi	1	F	12-3	Jaleila	Robles-Price	Rim Of The World	Sophia	Garcia	Rim Of The World
+girls	140	152	Cons. Semi	1	F	5-6	Paulina	Alavasarez	Indian Spring	Lyric	Butler-Tate	Rialto
+girls	140	164	1st Place Match	0	F	9-4	Monica	Barrientos	San Gorgonio	Cynthia	Martinez	Indian Spring
+girls	140	165	3rd Place Match	1	FF	0-0	Paulina	Alavasarez	Indian Spring	Jaleila	Robles-Price	Rim Of The World
+girls	145	21	Round 1	0	F	7-0	Serena	Navarro	Grand Terrace	Angellisa	Valenzuela	Colton
+girls	145	58	Round 2	0	T	18-3	Serena	Navarro	Grand Terrace	Ariel	Arias	Bloomington
+girls	145	89	Round 3	0	F	3-0	Angellisa	Valenzuela	Colton	Ariel	Arias	Bloomington
+girls	155	22	Round 1	0	F	3-0	Brianna	Gratianne	Colton	Juliette	Valle	Colton
+girls	155	59	Round 2	0	F	3-0	Brianna	Gratianne	Colton	Misha	Ramos	Indian Spring
+girls	155	90	Round 3	0	F	4-0	Misha	Ramos	Indian Spring	Juliette	Valle	Colton
+girls	170	60	Quarterfinal	0	F	3-0	Victoria	Perez	Grand Terrace	Ninivei	Estrada	Bloomington
+girls	170	61	Quarterfinal	0	F	0-3	Makayla	Bazaldua	Colton	Genesis	Ayala	Indian Spring
+girls	170	62	Quarterfinal	0	F	3-0	Nah`Laeyah	Jones	San Gorgonio	Kimberly	Cuzares	Rim Of The World
+girls	170	63	Quarterfinal	0	F	3-0	Sophia	Hutter	Notre Dame  (Riverside)	Geila	Castillo Tellez	Indian Spring
+girls	170	122	Semifinal	0	F	2-0	Makayla	Bazaldua	Colton	Victoria	Perez	Grand Terrace
+girls	170	123	Semifinal	0	F	7-0	Nah`Laeyah	Jones	San Gorgonio	Sophia	Hutter	Notre Dame  (Riverside)
+girls	170	124	Cons. Round 1	1	F	4-3	Ninivei	Estrada	Bloomington	Genesis	Ayala	Indian Spring
+girls	170	125	Cons. Round 1	1	D	1-0	Kimberly	Cuzares	Rim Of The World	Geila	Castillo Tellez	Indian Spring
+girls	170	153	Cons. Semi	1	F	3-0	Ninivei	Estrada	Bloomington	Sophia	Hutter	Notre Dame  (Riverside)
+girls	170	154	Cons. Semi	1	F	3-0	Victoria	Perez	Grand Terrace	Kimberly	Cuzares	Rim Of The World
+girls	170	166	1st Place Match	0	F	9-7	Makayla	Bazaldua	Colton	Nah`Laeyah	Jones	San Gorgonio
+girls	170	167	3rd Place Match	1	F	3-3	Ninivei	Estrada	Bloomington	Victoria	Perez	Grand Terrace
+girls	190	23	Round 1	0	F	6-1	Evalynh	Garcia	Grand Terrace	Aubree	Thompson	Bloomington
+girls	190	24	Round 1	0	F	5-0	Aniyah	Williams	San Gorgonio	Kaylee	Cameron	Indian Spring
+girls	190	64	Round 2	0	F	3-0	Kaylee	Cameron	Indian Spring	Jayla	Rangel	Carter
+girls	190	65	Round 2	0	F	3-0	Aniyah	Williams	San Gorgonio	Evalynh	Garcia	Grand Terrace
+girls	190	91	Round 3	0	F	0-0	Aniyah	Williams	San Gorgonio	Jayla	Rangel	Carter
+girls	190	92	Round 3	0	F	7-0	Kaylee	Cameron	Indian Spring	Aubree	Thompson	Bloomington
+girls	190	126	Round 4	0	INJ	3-0	Jayla	Rangel	Carter	Aubree	Thompson	Bloomington
+girls	190	127	Round 4	0	F	8-4	Evalynh	Garcia	Grand Terrace	Kaylee	Cameron	Indian Spring
+girls	190	155	Round 5	0	F	3-0	Evalynh	Garcia	Grand Terrace	Jayla	Rangel	Carter
+girls	190	156	Round 5	0	FF	0-0	Aniyah	Williams	San Gorgonio	Aubree	Thompson	Bloomington
+girls	235	25	Round 1	0	F	4-0	Ilene	Aguirre	San Gorgonio	Stephanie	Cervantes	Colton
+girls	235	26	Round 1	0	F	12-0	Miley	Ammons	San Gorgonio	Delilah	Espinoza	San Gorgonio
+girls	235	27	Round 1	0	F	3-0	Hailey	Torres	Rim Of The World	Ester	Ordonez	Indian Spring
+girls	235	66	Round 2	0	F	3-0	Hailey	Torres	Rim Of The World	Ilene	Aguirre	San Gorgonio
+girls	235	67	Round 2	0	F	9-0	Delilah	Espinoza	San Gorgonio	Ester	Ordonez	Indian Spring
+girls	235	68	Round 2	0	F	3-0	Stephanie	Cervantes	Colton	Miley	Ammons	San Gorgonio
+girls	235	93	Round 3	0	F	9-4	Ilene	Aguirre	San Gorgonio	Ester	Ordonez	Indian Spring
+girls	235	94	Round 3	0	MF	4-0	Delilah	Espinoza	San Gorgonio	Stephanie	Cervantes	Colton
+girls	235	95	Round 3	0	F	3-0	Hailey	Torres	Rim Of The World	Miley	Ammons	San Gorgonio
+girls	235	128	Round 4	0	F	3-0	Miley	Ammons	San Gorgonio	Ilene	Aguirre	San Gorgonio
+girls	235	129	Round 4	0	F	0-0	Hailey	Torres	Rim Of The World	Delilah	Espinoza	San Gorgonio
+girls	235	130	Round 4	0	MF	0-0	Ester	Ordonez	Indian Spring	Stephanie	Cervantes	Colton
+girls	235	157	Round 5	0	F	6-1	Delilah	Espinoza	San Gorgonio	Ilene	Aguirre	San Gorgonio
+girls	235	158	Round 5	0	F	3-2	Miley	Ammons	San Gorgonio	Ester	Ordonez	Indian Spring
+girls	235	159	Round 5	0	FF	0-0	Stephanie	Cervantes	Colton	Hailey	Torres	Rim Of The World
