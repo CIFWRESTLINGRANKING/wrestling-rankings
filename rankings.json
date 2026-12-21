@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T19:06:29.337858+00:00",
+  "generated": "2026-12-21T19:13:03.008014+00:00",
   "title": "California HS Wrestling Rankings",
   "weights": [
     {
@@ -1541,17 +1541,6 @@
         },
         {
           "rank": 10,
-          "name": "Maximus Torrez",
-          "team": "Gilroy",
-          "section": "CC",
-          "grade": 10,
-          "record": "27-9",
-          "rating": 1967,
-          "rd": 94,
-          "season_bouts": 16
-        },
-        {
-          "rank": 11,
           "name": "Wyatt Carnrite",
           "team": "Poway",
           "section": "SD",
@@ -1563,7 +1552,7 @@
           "season_bouts": 15
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Carter Sosa",
           "team": "Chaminade",
           "section": "",
@@ -1577,7 +1566,7 @@
           "season_bouts": 14
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Isaiah Gonzaga",
           "team": "Elk Grove SAC JOAQUIN",
           "section": "SJ",
@@ -1592,7 +1581,7 @@
           "season_bouts": 19
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Jacob Rodriguez",
           "team": "Clovis North",
           "section": "",
@@ -1606,7 +1595,7 @@
           "season_bouts": 22
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Julian Holguin",
           "team": "Bellarmine Prep",
           "section": "CC",
@@ -1617,7 +1606,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Artasam Feizi",
           "team": "Los Gatos",
           "section": "",
@@ -1631,7 +1620,7 @@
           "season_bouts": 20
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Anthony Martinez",
           "team": "Paloma Valley",
           "section": "",
@@ -1645,7 +1634,7 @@
           "season_bouts": 18
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Jaiden Palomino",
           "team": "Merrill West",
           "section": "",
@@ -1659,7 +1648,7 @@
           "season_bouts": 28
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Abel Angulo",
           "team": "Coachella Valley",
           "section": "",
@@ -1673,7 +1662,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "Sergio Valencia",
           "team": "Farmersville",
           "section": "CS",
@@ -1688,7 +1677,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Dylan Matthews",
           "team": "Shasta",
           "section": "NS",
@@ -1699,7 +1688,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Nakoa Cortes",
           "team": "Rancho Bernardo",
           "section": "",
@@ -1713,7 +1702,7 @@
           "season_bouts": 7
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Danny Longhurst",
           "team": "Amador",
           "section": "",
@@ -1727,7 +1716,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Knox Espinoza",
           "team": "Long Beach Poly",
           "section": "SS",
@@ -1742,7 +1731,7 @@
           "season_bouts": 25
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Caleb Cisneros",
           "team": "Selma",
           "section": "CS",
@@ -1757,7 +1746,7 @@
           "season_bouts": 12
         },
         {
-          "rank": 26,
+          "rank": 25,
           "name": "Christopher/Mason Sizemore",
           "team": "Justin Garza",
           "section": "",
@@ -1771,7 +1760,7 @@
           "season_bouts": 7
         },
         {
-          "rank": 27,
+          "rank": 26,
           "name": "Jesse Quiroz",
           "team": "Eleanor Roosevelt",
           "section": "SS",
@@ -1783,7 +1772,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 28,
+          "rank": 27,
           "name": "Dino Taxon",
           "team": "Mission Viejo",
           "section": "",
@@ -1797,7 +1786,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 29,
+          "rank": 28,
           "name": "Christopher Jimenez",
           "team": "Downey",
           "section": "",
@@ -1811,7 +1800,7 @@
           "season_bouts": 12
         },
         {
-          "rank": 30,
+          "rank": 29,
           "name": "Dominic Cabot",
           "team": "Aptos",
           "section": "",
@@ -1825,7 +1814,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 31,
+          "rank": 30,
           "name": "Reshad Ahmadi",
           "team": "James Logan NORTH COAST",
           "section": "NC",
@@ -1840,7 +1829,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 32,
+          "rank": 31,
           "name": "Matthew Gonzales",
           "team": "San Fernando LOS ANGELES",
           "section": "LA",
@@ -1851,7 +1840,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 33,
+          "rank": 32,
           "name": "Joseph Sarafin",
           "team": "St Marys",
           "section": "",
@@ -1865,7 +1854,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 34,
+          "rank": 33,
           "name": "Brandon Bruns",
           "team": "Christopher",
           "section": "CC",
@@ -1876,7 +1865,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 35,
+          "rank": 34,
           "name": "Ezekiel Bayardo",
           "team": "Immanuel",
           "section": "CS",
@@ -1887,7 +1876,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 36,
+          "rank": 35,
           "name": "Gavin Stalsworth",
           "team": "Sultana",
           "section": "",
@@ -1901,7 +1890,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 37,
+          "rank": 36,
           "name": "Isaac Navarro",
           "team": "Vista SAN DIEGO",
           "section": "SD",
@@ -2028,6 +2017,18 @@
         },
         {
           "rank": 9,
+          "name": "Maximus Torrez",
+          "team": "Gilroy",
+          "section": "CC",
+          "grade": 10,
+          "record": "27-9",
+          "rating": 1967,
+          "rd": 94,
+          "weight_source": "manual",
+          "season_bouts": 16
+        },
+        {
+          "rank": 10,
           "name": "Jayden Espinoza",
           "team": "Paso Robles",
           "section": "",
@@ -2041,7 +2042,7 @@
           "season_bouts": 8
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Joey Guanella",
           "team": "Windsor NORTH COAST",
           "section": "NC",
@@ -2056,7 +2057,7 @@
           "season_bouts": 11
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Jj Greene",
           "team": "Buchanan",
           "section": "",
@@ -2070,7 +2071,7 @@
           "season_bouts": 20
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Jaden Garcia",
           "team": "Clovis",
           "section": "CS",
@@ -2081,7 +2082,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Manuel Gutierrez",
           "team": "Selma",
           "section": "CS",
@@ -2096,7 +2097,7 @@
           "season_bouts": 12
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Jonah Rusca",
           "team": "Reedley",
           "section": "CS",
@@ -2108,7 +2109,7 @@
           "season_bouts": 19
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Robert Estrada",
           "team": "Buchanan",
           "section": "",
@@ -2122,7 +2123,7 @@
           "season_bouts": 21
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Marco Costa",
           "team": "Redlands East Valley",
           "section": "SS",
@@ -2133,7 +2134,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Daniel Guerra",
           "team": "Southwest El Cajon SAN DIEGO",
           "section": "SD",
@@ -2144,7 +2145,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Elias Flores",
           "team": "Northview",
           "section": "SS",
@@ -2159,7 +2160,7 @@
           "season_bouts": 15
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Phillip Green",
           "team": "Clovis High",
           "section": "",
@@ -2173,7 +2174,7 @@
           "season_bouts": 21
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Kobe Negrete",
           "team": "Redwood",
           "section": "",
@@ -2187,7 +2188,7 @@
           "season_bouts": 17
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Jovani Sandoval",
           "team": "Elk Grove",
           "section": "SJ",
@@ -2202,7 +2203,7 @@
           "season_bouts": 34
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Dalton Benicki",
           "team": "Sonora",
           "section": "",
@@ -2216,7 +2217,7 @@
           "season_bouts": 22
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Cole Cronan",
           "team": "Turlock SAC JOAQUIN",
           "section": "SJ",
@@ -2228,7 +2229,7 @@
           "season_bouts": 22
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Tommy Magallanes",
           "team": "Justin Garza",
           "section": "CS",
@@ -2239,7 +2240,7 @@
           "season_bouts": 11
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Ty Morgan",
           "team": "Oakdale",
           "section": "",
@@ -2253,7 +2254,7 @@
           "season_bouts": 6
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Brandon Garcia",
           "team": "Hesperia",
           "section": "",
@@ -2267,7 +2268,7 @@
           "season_bouts": 12
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Joseph Moreno",
           "team": "Madera",
           "section": "",
@@ -2281,7 +2282,7 @@
           "season_bouts": 15
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Andre Crawford",
           "team": "Wasco HS",
           "section": "",
@@ -2295,7 +2296,7 @@
           "season_bouts": 14
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Jason Lin",
           "team": "La Costa Canyon SAN DIEGO",
           "section": "SD",
@@ -2310,7 +2311,7 @@
           "season_bouts": 6
         },
         {
-          "rank": 30,
+          "rank": 31,
           "name": "Matthew Ramos",
           "team": "Exeter Union",
           "section": "CS",
@@ -4120,17 +4121,6 @@
         },
         {
           "rank": 17,
-          "name": "Francois Ngambia",
-          "team": "Clovis North",
-          "section": "CS",
-          "grade": 12,
-          "record": "28-22",
-          "rating": 1814,
-          "rd": 85,
-          "season_bouts": 17
-        },
-        {
-          "rank": 18,
           "name": "Sebastian Garcia",
           "team": "Junipero Serra",
           "section": "CC",
@@ -4145,7 +4135,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Jonathan Zamora",
           "team": "Clovis",
           "section": "",
@@ -4159,7 +4149,7 @@
           "season_bouts": 6
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "Stephen Seymour",
           "team": "Hollister",
           "section": "CC",
@@ -4170,7 +4160,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Noah Soto",
           "team": "Tulare Union",
           "section": "CS",
@@ -4181,7 +4171,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Cole Moules",
           "team": "Aptos",
           "section": "CC",
@@ -4193,7 +4183,7 @@
           "season_bouts": 8
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Jayden Butikofer",
           "team": "Livermore",
           "section": "",
@@ -4207,7 +4197,7 @@
           "season_bouts": 9
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Keanu Garcia",
           "team": "Garces Memorial",
           "section": "CS",
@@ -4218,7 +4208,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Maceson Vasquez",
           "team": "Redwood Visalia",
           "section": "CS",
@@ -4233,7 +4223,7 @@
           "season_bouts": 23
         },
         {
-          "rank": 26,
+          "rank": 25,
           "name": "Cole Matayoshi",
           "team": "w",
           "section": "?",
@@ -4244,7 +4234,7 @@
           "season_bouts": 3
         },
         {
-          "rank": 27,
+          "rank": 26,
           "name": "Issac Lopez",
           "team": "North Bakersfield",
           "section": "CS",
@@ -4916,6 +4906,18 @@
         },
         {
           "rank": 9,
+          "name": "Francois Ngambia",
+          "team": "Clovis North",
+          "section": "CS",
+          "grade": 12,
+          "record": "28-22",
+          "rating": 1814,
+          "rd": 85,
+          "weight_source": "manual",
+          "season_bouts": 17
+        },
+        {
+          "rank": 10,
           "name": "Gabe Huerta",
           "team": "El Modena",
           "section": "",
@@ -4929,7 +4931,7 @@
           "season_bouts": 24
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Isaac Garcia",
           "team": "James Logan",
           "section": "",
@@ -4943,7 +4945,7 @@
           "season_bouts": 18
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Odell Jones",
           "team": "Clovis West",
           "section": "CS",
@@ -4958,7 +4960,7 @@
           "season_bouts": 14
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Edwin Davis",
           "team": "Central",
           "section": "",
@@ -4972,7 +4974,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Tobias Siegler",
           "team": "Bret Harte",
           "section": "",
@@ -4986,7 +4988,7 @@
           "season_bouts": 11
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Stryker Conley",
           "team": "Frontier",
           "section": "CS",
@@ -4997,7 +4999,7 @@
           "season_bouts": 13
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Xavier Brooks",
           "team": "Laguna Beach",
           "section": "SS",
@@ -5008,7 +5010,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Troy Roser",
           "team": "Hillsdale",
           "section": "",
@@ -5022,7 +5024,7 @@
           "season_bouts": 5
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Mason Boeger",
           "team": "Whitney",
           "section": "",
@@ -5036,7 +5038,7 @@
           "season_bouts": 10
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Steven Gomez III",
           "team": "Granite Hills",
           "section": "SD",
@@ -5047,7 +5049,7 @@
           "season_bouts": 0
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Caleb Ocampo",
           "team": "Exeter Union",
           "section": "CS",
@@ -5058,7 +5060,7 @@
           "season_bouts": 4
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Luke Borelli",
           "team": "Los Banos",
           "section": "SJ",
@@ -5069,7 +5071,7 @@
           "season_bouts": 6
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Bernie Phillips",
           "team": "Palma",
           "section": "CC",

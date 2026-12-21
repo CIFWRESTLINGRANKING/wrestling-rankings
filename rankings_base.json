@@ -921,16 +921,6 @@
         },
         {
           "rank": 11,
-          "name": "Maximus Torrez",
-          "team": "Gilroy",
-          "section": "CC",
-          "grade": "Fr",
-          "record": "13-7",
-          "rating": 1651,
-          "rd": 98
-        },
-        {
-          "rank": 12,
           "name": "Knox Espinoza",
           "team": "Long Beach      \r\n    Poly",
           "section": "SS",
@@ -944,7 +934,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Declan Leonard",
           "team": "Del Oro",
           "section": "SJ",
@@ -958,7 +948,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Caleb Cisneros",
           "team": "Selma",
           "section": "CS",
@@ -972,7 +962,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Sergio Valencia",
           "team": "Farmersville",
           "section": "CS",
@@ -986,7 +976,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Reshad Ahmadi",
           "team": "James\r\n  Logan      \r\n    NORTH\r\n  COAST",
           "section": "NC",
@@ -1000,7 +990,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Brandon Bruns",
           "team": "Christopher",
           "section": "CC",
@@ -1010,7 +1000,7 @@
           "rd": 124
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Ezekiel Bayardo",
           "team": "Immanuel",
           "section": "CS",
@@ -1020,7 +1010,7 @@
           "rd": 112
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Matthew Gonzales",
           "team": "San\r\n  Fernando      \r\n    LOS\r\n  ANGELES",
           "section": "LA",
@@ -1030,7 +1020,7 @@
           "rd": 234
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "Isaac Navarro",
           "team": "Vista      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -1172,6 +1162,17 @@
         },
         {
           "rank": 11,
+          "name": "Maximus Torrez",
+          "team": "Gilroy",
+          "section": "CC",
+          "grade": "Fr",
+          "record": "13-7",
+          "rating": 1651,
+          "rd": 98,
+          "weight_source": "manual"
+        },
+        {
+          "rank": 12,
           "name": "Manuel Gutierrez",
           "team": "Selma",
           "section": "CS",
@@ -1185,7 +1186,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Elias Flores",
           "team": "Northview",
           "section": "SS",
@@ -1199,7 +1200,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Jason Lin",
           "team": "La\r\n  Costa       \r\n    Canyon      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -1213,7 +1214,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Jonah Rusca",
           "team": "Reedley",
           "section": "CS",
@@ -1224,7 +1225,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Cole Cronan",
           "team": "Turlock      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -1235,7 +1236,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Tommy Magallanes",
           "team": "Justin\r\n  Garza",
           "section": "CS",
@@ -1245,7 +1246,7 @@
           "rd": 139
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Jovani Sandoval",
           "team": "Elk Grove",
           "section": "SJ",
@@ -1259,7 +1260,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Jaden Garcia",
           "team": "Clovis",
           "section": "CS",
@@ -1269,7 +1270,7 @@
           "rd": 84
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Daniel Guerra",
           "team": "Southwest      \r\n    El\r\n  Cajon      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -1279,7 +1280,7 @@
           "rd": 117
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Matthew Ramos",
           "team": "Exeter\r\n  Union",
           "section": "CS",
@@ -2428,16 +2429,6 @@
         },
         {
           "rank": 17,
-          "name": "Francois Ngambia",
-          "team": "Clovis North",
-          "section": "CS",
-          "grade": "Jr",
-          "record": "14-16",
-          "rating": 1453,
-          "rd": 85
-        },
-        {
-          "rank": 18,
           "name": "Noah Soto",
           "team": "Tulare Union",
           "section": "CS",
@@ -2447,7 +2438,7 @@
           "rd": 141
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Cole Matayoshi",
           "team": "w",
           "section": "?",
@@ -2457,7 +2448,7 @@
           "rd": 144
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "Maceson Vasquez",
           "team": "Redwood\r\n        \r\n    Visalia",
           "section": "CS",
@@ -2471,7 +2462,7 @@
           "cut_event_date": "2026-12-18"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Issac Lopez",
           "team": "North\n\r\n  Bakersfield",
           "section": "CS",
@@ -2986,6 +2977,17 @@
         },
         {
           "rank": 12,
+          "name": "Francois Ngambia",
+          "team": "Clovis North",
+          "section": "CS",
+          "grade": "Jr",
+          "record": "14-16",
+          "rating": 1453,
+          "rd": 85,
+          "weight_source": "manual"
+        },
+        {
+          "rank": 13,
           "name": "Luke Borelli",
           "team": "Los Banos",
           "section": "SJ",
@@ -2995,7 +2997,7 @@
           "rd": 119
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Odell Jones",
           "team": "Clovis West",
           "section": "CS",
