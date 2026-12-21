@@ -3,6 +3,7 @@
 # source: boutboard tournamentId=f8urii3msbqhhhi, scraped 2026-12-19 after all 14 finals
 # style: folkstyle
 # level: varsity
+# weight_signal: cut
 # teams: "Harrison" renamed "Harrison (out of state)": none of its 17 wrestlers has any California history (no CA school of that name); listed in out_of_state_teams.txt
 gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
 boys	106	1	Round of 64	0	F	6-0	Noah	Medina	Vacaville	Nolan	Olive	Harrison (out of state)

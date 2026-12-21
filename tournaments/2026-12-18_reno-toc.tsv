@@ -3,6 +3,7 @@
 # source: flowrestling event-hub 16135970, re-scraped 2026-12-19 17:00 PT (all 14 boys and 14 girls finals)
 # style: folkstyle
 # level: varsity
+# weight_signal: cut
 # teams: non-California teams carry the suffix " (out of state)" so they never collide with a CA school of the same name; each is listed in out_of_state_teams.txt
 gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
 boys	106	105	Round of 64	0	F	11-0	Bowdee	McPherson	Juab (out of state)	Sean	Cuvala	Centennial (out of state)
