@@ -7,6 +7,11 @@ he is NOT a 'proj' arrival: he becomes a native of the new board and is
 placed by rating, because this is a confirmed placement, not a projection.
 Idempotent: a wrestler already on the target board is left alone.
 Matching ignores case, accents, spacing and carank's HM/- prefixes.
+
+NEWEST WINS (Jeff, 2026-12-21): a placement here holds only until a newer cut
+event. If the wrestler's latest cut event (weight_history.py) is dated AFTER the
+day the placement was set (SET_ON below), the cut event decides his weight and
+this line is skipped. A placement set on or after the cut event still wins.
 """
 import re
 import unicodedata
@@ -27,7 +32,36 @@ OVERRIDES = {
     ("boys", "Mason McDonnell"): 190,  # Jeff, 2026-12-21: Fountain Valley, 190 (wrestled 190 at Zinkin; 3 classes from 157)
     ("boys", "Jack Giangrasso"): 157,  # Jeff, 2026-12-21: Vacaville, 157 (wrestled 157 at Zinkin; 3 classes from 138)
     ("boys", "Jackson Humphrey"): 150,  # Jeff, 2026-12-21: Sultana, 150 (wrestled 150 at Super 32 Greensboro; 4 classes from 126)
+    ("boys", "Vincent Peyron"): 138,  # Jeff, 2026-12-21: Mission Oak, 138 for now (all 9 bouts this season at 138: Arballo, Cal Classic; carank 126). a newer cut event (Doc B) will replace this
 }
+
+
+# Day each placement above was set. Compared with cut-event dates (newest wins).
+SET_ON = {
+    ("boys", "Paul Ruiz"): "2026-10-31",
+    ("boys", "Jesse Grajeda"): "2026-10-31",
+    ("boys", "Christopher Arreola"): "2026-10-31",
+    ("boys", "Adan Castillo"): "2026-10-31",
+    ("boys", "Artasam Feizi"): "2026-11-02",
+    ("boys", "Bryce Dacoco"): "2026-11-02",
+    ("boys", "Frank Lopez"): "2026-11-02",
+    ("boys", "Tyler Sweet"): "2026-12-19",
+    ("boys", "Jorge Rios"): "2026-12-19",
+    ("boys", "Elias Castaneda"): "2026-12-19",
+    ("boys", "Wyatt Carnrite"): "2026-12-21",
+    ("boys", "Mason McDonnell"): "2026-12-21",
+    ("boys", "Jack Giangrasso"): "2026-12-21",
+    ("boys", "Jackson Humphrey"): "2026-12-21",
+    ("boys", "Vincent Peyron"): "2026-12-21",
+}
+
+
+def set_on(gender, name):
+    """Day the placement for this wrestler was set ('' if none or undated)."""
+    for (g, n), d in SET_ON.items():
+        if g == gender and _norm(n) == _norm(name):
+            return d
+    return ""
 
 
 def _norm(n):
@@ -57,6 +91,12 @@ def apply_weight_overrides(data, verbose=True):
                     boards[(gender, w)].remove(r)
             found = [keep]
         cur, row = found[0]
+        cut_date = row.get("cut_event_date", "")
+        if cut_date and cut_date > SET_ON.get((gender, name), ""):
+            if verbose:
+                print(f"WEIGHT OVERRIDE: {name}: skipped, cut event {cut_date} is newer than "
+                      f"this placement ({SET_ON.get((gender, name), 'undated')}); stays {cur}")
+            continue
         if cur == target:
             continue
         boards[(gender, cur)].remove(row)

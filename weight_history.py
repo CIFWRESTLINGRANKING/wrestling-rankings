@@ -27,8 +27,11 @@ RULE:
     carank's February weight and a summer Fargo projection.
   * Identity guard: a jump of more than 2 weight classes is NOT applied, only
     logged ("check identity") - set it in weight_overrides.py once confirmed.
-  * Manual placements (weight_overrides.py) are skipped here and applied
-    after, so Jeff's calls always win.
+  * Manual placements (weight_overrides.py) win only if set on or after the
+    cut event's date; a NEWER cut event beats an older manual placement
+    (Jeff, 2026-12-21: the most recent cut event supersedes anything before
+    it). A wrestler whose cut event is honored gets row["cut_event_date"], so
+    apply_weight_overrides knows to leave him alone.
   * Placed by rating on the new board; row carries weight_source "cut_event",
     origin_weight and weight_reason.
 """
@@ -91,10 +94,10 @@ def cut_event_entries(folder="tournaments"):
 def apply_cut_event_weights(data, folder="tournaments", verbose=True):
     from tournament_ingest import Resolver, _load_aliases
     try:
-        from weight_overrides import OVERRIDES
-        manual = {_norm(n) for (g, n) in OVERRIDES if g == "boys"}
+        from weight_overrides import OVERRIDES, SET_ON
+        manual = {_norm(n): SET_ON.get((g, n), "") for (g, n) in OVERRIDES if g == "boys"}
     except ImportError:
-        manual = set()
+        manual = {}
     log = print if verbose else (lambda *a, **k: None)
     boards = {(b["gender"], b["weight"]): b["wrestlers"] for b in data["weights"]}
     res = Resolver(boards, lambda *a, **k: None)
@@ -115,16 +118,25 @@ def apply_cut_event_weights(data, folder="tournaments", verbose=True):
     moved = []
     for date, event, wt, cur, row in latest.values():
         target = next((b for b in BOYS_WEIGHTS if b >= wt), None)
-        if target is None or target == cur or ("boys", target) not in boards:
+        if target is None or ("boys", target) not in boards:
             continue
-        if _norm(row["name"]) in manual:
-            log(f"CUT EVENT: {row['name']} wrestled {wt} at {event}; manual override applies")
+        key = _norm(row["name"])
+        if key in manual and manual[key] >= date:
+            log(f"CUT EVENT: {row['name']} wrestled {wt} at {event}; manual placement "
+                f"({manual[key]}) is as new or newer, so it applies")
+            continue
+        if target == cur:
+            row["cut_event_date"] = date
             continue
         jump = abs(BOYS_WEIGHTS.index(target) - BOYS_WEIGHTS.index(cur))
         if jump > MAX_CLASS_JUMP:
             log(f"CUT EVENT: {row['name']} ({row.get('team','')}) board {cur}, wrestled "
                 f"{wt} at {event} - {jump} classes, NOT moved (check identity)")
             continue
+        if key in manual:
+            log(f"CUT EVENT: {row['name']}: {event} ({date}) is newer than the manual "
+                f"placement ({manual[key] or 'undated'}); cut event wins")
+        row["cut_event_date"] = date
         boards[("boys", cur)].remove(row)
         for k in ("proj", "seed_reason"):
             row.pop(k, None)
