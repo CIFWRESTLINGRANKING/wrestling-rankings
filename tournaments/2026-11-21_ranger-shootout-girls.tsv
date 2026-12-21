@@ -1,0 +1,307 @@
+# event: 2026 Ranger Shootout (Redwood High School, Visalia)
+# date: 2026-11-21
+# source: flowrestling event-hub 16395735, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	F	17-3	Ariel	Moua	Clovis East	Sadie	Contreras	Bullard
+girls	100	2	Champ. Round 1	0	F	3-0	Liseth	Beltran	Bullard	Brianna	Bugarin	Highland  (Bakersfield)
+girls	100	3	Champ. Round 1	0	F	6-5	Leilani	Ulyanna Valencia	Reedley	Kalani	Maciel	Tulare Western
+girls	100	61	Quarterfinal	0	F	3-0	Jenna	Hernandez	Clovis North	Ariel	Moua	Clovis East
+girls	100	62	Quarterfinal	0	M	24-10	Marissa	Lozano	El Diamante	Maria	Sahagun	Redwood -Visalia
+girls	100	63	Quarterfinal	0	F	3-0	Liseth	Beltran	Bullard	Mari	Maghakyan	Clovis North
+girls	100	64	Quarterfinal	0	F	12-0	Angelique	Villa	Madera	Leilani	Ulyanna Valencia	Reedley
+girls	100	132	Cons. Round 2	1	D	11-4	Leilani	Ulyanna Valencia	Reedley	Sadie	Contreras	Bullard
+girls	100	133	Cons. Round 2	1	F	11-5	Brianna	Bugarin	Highland  (Bakersfield)	Maria	Sahagun	Redwood -Visalia
+girls	100	134	Cons. Round 2	1	F	3-0	Ariel	Moua	Clovis East	Kalani	Maciel	Tulare Western
+girls	100	177	Semifinal	0	T	16-0	Jenna	Hernandez	Clovis North	Marissa	Lozano	El Diamante
+girls	100	178	Semifinal	0	D	16-10	Liseth	Beltran	Bullard	Angelique	Villa	Madera
+girls	100	179	Cons. Round 3	1	F	5-3	Leilani	Ulyanna Valencia	Reedley	Mari	Maghakyan	Clovis North
+girls	100	180	Cons. Round 3	1	T	16-1	Ariel	Moua	Clovis East	Brianna	Bugarin	Highland  (Bakersfield)
+girls	100	233	Cons. Semi	1	D	8-3	Marissa	Lozano	El Diamante	Leilani	Ulyanna Valencia	Reedley
+girls	100	234	Cons. Semi	1	F	3-0	Ariel	Moua	Clovis East	Angelique	Villa	Madera
+girls	100	261	1st Place Match	0	F	3-0	Jenna	Hernandez	Clovis North	Liseth	Beltran	Bullard
+girls	100	262	3rd Place Match	1	F	9-0	Ariel	Moua	Clovis East	Marissa	Lozano	El Diamante
+girls	100	263	5th Place Match	1	F	3-0	Angelique	Villa	Madera	Leilani	Ulyanna Valencia	Reedley
+girls	105	4	Champ. Round 1	0	F	0-3	Annalee	Guzman	Hanford	Aileen	Silva	Reedley
+girls	105	5	Champ. Round 1	0	F	3-0	Gabriella	Lemus	Clovis	Soila	Torres	Santa Maria
+girls	105	6	Champ. Round 1	0	F	3-0	Zoey	Sharp	Buchanan	Aaliyah	Mota	El Diamante
+girls	105	7	Champ. Round 1	0	T	18-2	Elana	Soltero	Ernest Righetti	Delilah	Schmitt	Hanford
+girls	105	8	Champ. Round 1	0	F	14-1	Ellie	Hernandez	Redwood -Visalia	Katherine	Alejandres	Independence  (Bakersfield)
+girls	105	9	Champ. Round 1	0	F	7-0	Natana	Albright	Clovis North	Evelyn	Rangel	Central
+girls	105	10	Champ. Round 1	0	F	3-0	Esmarie	Puentes	Santa Maria	Angel	Ho	Clovis West
+girls	105	65	Quarterfinal	0	F	3-0	Jocelyn	Arambula	Golden Valley  (Bakersfield)	Annalee	Guzman	Hanford
+girls	105	66	Quarterfinal	0	F	3-0	Gabriella	Lemus	Clovis	Zoey	Sharp	Buchanan
+girls	105	67	Quarterfinal	0	D	2-0	Elana	Soltero	Ernest Righetti	Ellie	Hernandez	Redwood -Visalia
+girls	105	68	Quarterfinal	0	T	15-0	Natana	Albright	Clovis North	Esmarie	Puentes	Santa Maria
+girls	105	69	Cons. Round 1	1	F	3-0	Soila	Torres	Santa Maria	Aaliyah	Mota	El Diamante
+girls	105	70	Cons. Round 1	1	F	3-0	Katherine	Alejandres	Independence  (Bakersfield)	Delilah	Schmitt	Hanford
+girls	105	71	Cons. Round 1	1	D	7-1	Evelyn	Rangel	Central	Angel	Ho	Clovis West
+girls	105	135	Cons. Round 2	1	F	7-0	Esmarie	Puentes	Santa Maria	Aileen	Silva	Reedley
+girls	105	136	Cons. Round 2	1	M	11-2	Ellie	Hernandez	Redwood -Visalia	Soila	Torres	Santa Maria
+girls	105	137	Cons. Round 2	1	F	3-0	Zoey	Sharp	Buchanan	Katherine	Alejandres	Independence  (Bakersfield)
+girls	105	138	Cons. Round 2	1	F	3-0	Evelyn	Rangel	Central	Annalee	Guzman	Hanford
+girls	105	181	Semifinal	0	F	6-0	Gabriella	Lemus	Clovis	Jocelyn	Arambula	Golden Valley  (Bakersfield)
+girls	105	182	Semifinal	0	T	15-0	Natana	Albright	Clovis North	Elana	Soltero	Ernest Righetti
+girls	105	183	Cons. Round 3	1	F	0-3	Esmarie	Puentes	Santa Maria	Ellie	Hernandez	Redwood -Visalia
+girls	105	184	Cons. Round 3	1	D	1-0	Zoey	Sharp	Buchanan	Evelyn	Rangel	Central
+girls	105	235	Cons. Semi	1	F	0-0	Esmarie	Puentes	Santa Maria	Jocelyn	Arambula	Golden Valley  (Bakersfield)
+girls	105	236	Cons. Semi	1	D	7-0	Elana	Soltero	Ernest Righetti	Zoey	Sharp	Buchanan
+girls	105	264	1st Place Match	0	D	7-1	Gabriella	Lemus	Clovis	Natana	Albright	Clovis North
+girls	105	265	3rd Place Match	1	M	13-0	Esmarie	Puentes	Santa Maria	Elana	Soltero	Ernest Righetti
+girls	105	266	5th Place Match	1	F	3-0	Jocelyn	Arambula	Golden Valley  (Bakersfield)	Zoey	Sharp	Buchanan
+girls	110	11	Champ. Round 1	0	F	3-0	Cielo	Razon	Clovis West	Mikayla	Tello	El Diamante
+girls	110	12	Champ. Round 1	0	F	9-2	Alexis	Ramos	Golden Valley  (Bakersfield)	Kaiya	Gonzalez	Morro Bay
+girls	110	13	Champ. Round 1	0	F	1-3	Noelle	Cervantes	Sanger West	Destanie	Aguilar	Independence  (Bakersfield)
+girls	110	14	Champ. Round 1	0	F	4-3	Stella	Marquez	Tulare Western	Leslie	Montano	Reedley
+girls	110	15	Champ. Round 1	0	F	9-0	Elsie	Garcia	Hanford	Vanessa	Haydostian	Sanger West
+girls	110	72	Quarterfinal	0	F	0-0	Sophia	Toscano	Buchanan	Cielo	Razon	Clovis West
+girls	110	73	Quarterfinal	0	F	5-2	Noelle	Cervantes	Sanger West	Alexis	Ramos	Golden Valley  (Bakersfield)
+girls	110	74	Quarterfinal	0	T	17-2	Mia	Caro	Redwood -Visalia	Stella	Marquez	Tulare Western
+girls	110	75	Quarterfinal	0	F	3-0	Miranda	Gutierrez	Highland  (Bakersfield)	Elsie	Garcia	Hanford
+girls	110	76	Cons. Round 1	1	F	6-2	Destanie	Aguilar	Independence  (Bakersfield)	Kaiya	Gonzalez	Morro Bay
+girls	110	139	Cons. Round 2	1	F	2-12	Elsie	Garcia	Hanford	Mikayla	Tello	El Diamante
+girls	110	140	Cons. Round 2	1	F	8-6	Destanie	Aguilar	Independence  (Bakersfield)	Stella	Marquez	Tulare Western
+girls	110	141	Cons. Round 2	1	F	6-0	Alexis	Ramos	Golden Valley  (Bakersfield)	Leslie	Montano	Reedley
+girls	110	142	Cons. Round 2	1	F	6-0	Cielo	Razon	Clovis West	Vanessa	Haydostian	Sanger West
+girls	110	185	Semifinal	0	F	3-0	Sophia	Toscano	Buchanan	Noelle	Cervantes	Sanger West
+girls	110	186	Semifinal	0	D	4-2	Miranda	Gutierrez	Highland  (Bakersfield)	Mia	Caro	Redwood -Visalia
+girls	110	187	Cons. Round 3	1	F	3-0	Destanie	Aguilar	Independence  (Bakersfield)	Elsie	Garcia	Hanford
+girls	110	188	Cons. Round 3	1	F	16-10	Cielo	Razon	Clovis West	Alexis	Ramos	Golden Valley  (Bakersfield)
+girls	110	237	Cons. Semi	1	F	3-0	Noelle	Cervantes	Sanger West	Destanie	Aguilar	Independence  (Bakersfield)
+girls	110	238	Cons. Semi	1	F	7-0	Mia	Caro	Redwood -Visalia	Cielo	Razon	Clovis West
+girls	110	267	1st Place Match	0	T	19-2	Sophia	Toscano	Buchanan	Miranda	Gutierrez	Highland  (Bakersfield)
+girls	110	268	3rd Place Match	1	M	9-0	Mia	Caro	Redwood -Visalia	Noelle	Cervantes	Sanger West
+girls	110	269	5th Place Match	1	M	20-10	Destanie	Aguilar	Independence  (Bakersfield)	Cielo	Razon	Clovis West
+girls	115	16	Champ. Round 1	0	F	7-0	Neci	Quirez	Golden Valley  (Bakersfield)	Yocelin	Martinez	Porterville
+girls	115	17	Champ. Round 1	0	D	8-6	Brooklyne	Sheen	Clovis	Chloe	Moua	Clovis East
+girls	115	18	Champ. Round 1	0	F	3-0	Bella	Reyes	Highland  (Bakersfield)	Genesis	Covarrubias	Hanford
+girls	115	19	Champ. Round 1	0	F	3-0	Jayleen	Quenga	Clovis West	Judith	Martinez	Madera
+girls	115	20	Champ. Round 1	0	F	15-2	Jazmine	Reyna-Lopez	Buchanan	Isabella	Villarreal	Bullard
+girls	115	21	Champ. Round 1	0	F	9-2	Gabrielle	Caro	Redwood -Visalia	Danna	Delgado	Tulare Western
+girls	115	77	Quarterfinal	0	F	3-0	Kimberlynn	Rosario	Bakersfield	Neci	Quirez	Golden Valley  (Bakersfield)
+girls	115	78	Quarterfinal	0	F	7-0	Bella	Reyes	Highland  (Bakersfield)	Brooklyne	Sheen	Clovis
+girls	115	79	Quarterfinal	0	D	9-3	Jazmine	Reyna-Lopez	Buchanan	Jayleen	Quenga	Clovis West
+girls	115	80	Quarterfinal	0	F	4-5	Gabrielle	Caro	Redwood -Visalia	Reya	Bohlander	Morro Bay
+girls	115	81	Cons. Round 1	1	F	7-0	Chloe	Moua	Clovis East	Genesis	Covarrubias	Hanford
+girls	115	82	Cons. Round 1	1	F	3-0	Judith	Martinez	Madera	Isabella	Villarreal	Bullard
+girls	115	143	Cons. Round 2	1	F	3-0	Reya	Bohlander	Morro Bay	Yocelin	Martinez	Porterville
+girls	115	144	Cons. Round 2	1	F	3-0	Jayleen	Quenga	Clovis West	Chloe	Moua	Clovis East
+girls	115	145	Cons. Round 2	1	F	3-0	Judith	Martinez	Madera	Brooklyne	Sheen	Clovis
+girls	115	146	Cons. Round 2	1	F	6-1	Neci	Quirez	Golden Valley  (Bakersfield)	Danna	Delgado	Tulare Western
+girls	115	189	Semifinal	0	F	2-2	Kimberlynn	Rosario	Bakersfield	Bella	Reyes	Highland  (Bakersfield)
+girls	115	190	Semifinal	0	M	16-3	Jazmine	Reyna-Lopez	Buchanan	Gabrielle	Caro	Redwood -Visalia
+girls	115	191	Cons. Round 3	1	F	3-0	Jayleen	Quenga	Clovis West	Reya	Bohlander	Morro Bay
+girls	115	192	Cons. Round 3	1	F	3-0	Judith	Martinez	Madera	Neci	Quirez	Golden Valley  (Bakersfield)
+girls	115	239	Cons. Semi	1	F	6-3	Bella	Reyes	Highland  (Bakersfield)	Jayleen	Quenga	Clovis West
+girls	115	240	Cons. Semi	1	F	0-3	Judith	Martinez	Madera	Gabrielle	Caro	Redwood -Visalia
+girls	115	270	1st Place Match	0	M	11-2	Jazmine	Reyna-Lopez	Buchanan	Kimberlynn	Rosario	Bakersfield
+girls	115	271	3rd Place Match	1	M	14-2	Bella	Reyes	Highland  (Bakersfield)	Judith	Martinez	Madera
+girls	115	272	5th Place Match	1	T	18-0	Jayleen	Quenga	Clovis West	Gabrielle	Caro	Redwood -Visalia
+girls	120	22	Champ. Round 1	0	F	3-0	Haylee	Cadena	Highland  (Bakersfield)	Neveah	Perez	Central
+girls	120	23	Champ. Round 1	0	F	3-0	Jaelynn	Hernandez	Buchanan	Emily	Avila	Clovis East
+girls	120	24	Champ. Round 1	0	F	5-0	Alexis	Ornelas	Independence  (Bakersfield)	Arianny	Chavez	Madera
+girls	120	25	Champ. Round 1	0	F	6-1	Mia	Hennecke	Sanger West	Chanel	Sisyan	Reedley
+girls	120	26	Champ. Round 1	0	F	3-0	Abigail	Sapien	Clovis West	Brooklynn	Miller	Central
+girls	120	27	Champ. Round 1	0	F	6-1	Sophia	Amezquita	Buchanan	Paloma	Garcia	Porterville
+girls	120	28	Champ. Round 1	0	D	10-9	Josilyn	Losoya	Bullard	Kylee	Swenson	Highland  (Bakersfield)
+girls	120	83	Quarterfinal	0	F	14-3	Rio	Rening	Redwood -Visalia	Haylee	Cadena	Highland  (Bakersfield)
+girls	120	84	Quarterfinal	0	F	2-3	Alexis	Ornelas	Independence  (Bakersfield)	Jaelynn	Hernandez	Buchanan
+girls	120	85	Quarterfinal	0	F	3-0	Mia	Hennecke	Sanger West	Abigail	Sapien	Clovis West
+girls	120	86	Quarterfinal	0	F	3-0	Sophia	Amezquita	Buchanan	Josilyn	Losoya	Bullard
+girls	120	87	Cons. Round 1	1	F	4-3	Arianny	Chavez	Madera	Emily	Avila	Clovis East
+girls	120	88	Cons. Round 1	1	F	6-0	Brooklynn	Miller	Central	Chanel	Sisyan	Reedley
+girls	120	89	Cons. Round 1	1	F	5-7	Kylee	Swenson	Highland  (Bakersfield)	Paloma	Garcia	Porterville
+girls	120	147	Cons. Round 2	1	F	6-6	Josilyn	Losoya	Bullard	Neveah	Perez	Central
+girls	120	148	Cons. Round 2	1	F	9-0	Abigail	Sapien	Clovis West	Arianny	Chavez	Madera
+girls	120	149	Cons. Round 2	1	F	5-0	Jaelynn	Hernandez	Buchanan	Brooklynn	Miller	Central
+girls	120	150	Cons. Round 2	1	F	3-5	Kylee	Swenson	Highland  (Bakersfield)	Haylee	Cadena	Highland  (Bakersfield)
+girls	120	193	Semifinal	0	T	22-5	Rio	Rening	Redwood -Visalia	Alexis	Ornelas	Independence  (Bakersfield)
+girls	120	194	Semifinal	0	M	11-3	Mia	Hennecke	Sanger West	Sophia	Amezquita	Buchanan
+girls	120	196	Cons. Round 3	1	F	7-1	Kylee	Swenson	Highland  (Bakersfield)	Jaelynn	Hernandez	Buchanan
+girls	120	241	Cons. Semi	1	F	13-0	Josilyn	Losoya	Bullard	Alexis	Ornelas	Independence  (Bakersfield)
+girls	120	242	Cons. Semi	1	F	3-0	Sophia	Amezquita	Buchanan	Kylee	Swenson	Highland  (Bakersfield)
+girls	120	273	1st Place Match	0	F	17-4	Rio	Rening	Redwood -Visalia	Mia	Hennecke	Sanger West
+girls	120	274	3rd Place Match	1	F	7-0	Sophia	Amezquita	Buchanan	Josilyn	Losoya	Bullard
+girls	120	275	5th Place Match	1	F	0-0	Kylee	Swenson	Highland  (Bakersfield)	Alexis	Ornelas	Independence  (Bakersfield)
+girls	125	29	Champ. Round 1	0	F	9-6	Klaryssa	Rodriguez	El Diamante	Emily	Maya	Bullard
+girls	125	30	Champ. Round 1	0	F	5-3	Mikayla	Pena	Clovis	Stephanie	Rosado	Tulare Western
+girls	125	31	Champ. Round 1	0	T	19-0	Jazlyn	Pacheco	El Diamante	Abigail	Lopez	Highland  (Bakersfield)
+girls	125	90	Quarterfinal	0	F	10-1	Trinity	Garza	Buchanan	Klaryssa	Rodriguez	El Diamante
+girls	125	91	Quarterfinal	0	F	7-0	Diana	Reyes	Santa Maria	Zikora	Malone	Golden Valley  (Bakersfield)
+girls	125	92	Quarterfinal	0	F	3-0	Olivia	Warren	Granada	Mikayla	Pena	Clovis
+girls	125	93	Quarterfinal	0	F	3-0	Jocelyn	Ochoa	Reedley	Jazlyn	Pacheco	El Diamante
+girls	125	151	Cons. Round 2	1	F	3-0	Emily	Maya	Bullard	Jazlyn	Pacheco	El Diamante
+girls	125	152	Cons. Round 2	1	F	2-3	Zikora	Malone	Golden Valley  (Bakersfield)	Stephanie	Rosado	Tulare Western
+girls	125	153	Cons. Round 2	1	F	6-0	Klaryssa	Rodriguez	El Diamante	Abigail	Lopez	Highland  (Bakersfield)
+girls	125	197	Semifinal	0	F	14-2	Trinity	Garza	Buchanan	Diana	Reyes	Santa Maria
+girls	125	198	Semifinal	0	F	15-2	Olivia	Warren	Granada	Jocelyn	Ochoa	Reedley
+girls	125	199	Cons. Round 3	1	D	10-5	Mikayla	Pena	Clovis	Emily	Maya	Bullard
+girls	125	200	Cons. Round 3	1	F	15-7	Klaryssa	Rodriguez	El Diamante	Zikora	Malone	Golden Valley  (Bakersfield)
+girls	125	243	Cons. Semi	1	F	7-4	Mikayla	Pena	Clovis	Diana	Reyes	Santa Maria
+girls	125	244	Cons. Semi	1	M	10-2	Klaryssa	Rodriguez	El Diamante	Jocelyn	Ochoa	Reedley
+girls	125	276	1st Place Match	0	F	15-1	Trinity	Garza	Buchanan	Olivia	Warren	Granada
+girls	125	277	3rd Place Match	1	D	11-6	Klaryssa	Rodriguez	El Diamante	Mikayla	Pena	Clovis
+girls	125	278	5th Place Match	1	F	3-0	Jocelyn	Ochoa	Reedley	Diana	Reyes	Santa Maria
+girls	130	32	Champ. Round 1	0	F	5-0	Ares	Preciado	Clovis West	Jaylene	Rocha	Highland  (Bakersfield)
+girls	130	33	Champ. Round 1	0	F	12-3	Bailey	Hill	Bullard	Anaceli	Vega	Granada
+girls	130	34	Champ. Round 1	0	F	3-0	Marissa	Agerton	Frontier	Ariana	Mercado	Golden Valley  (Bakersfield)
+girls	130	35	Champ. Round 1	0	F	13-0	Adrynah	Moroles	Hanford	Mirella	Villa	Tulare Western
+girls	130	36	Champ. Round 1	0	F	3-0	Zoe	Zamora	Clovis West	Madilyn	Sotelo Sanchez	Bakersfield
+girls	130	37	Champ. Round 1	0	T	16-1	Brooklyn	Weimer	Frontier	Clara	Zayas	Santa Maria
+girls	130	38	Champ. Round 1	0	F	3-0	Olivia	Anderson	Buchanan	Valery	Andrade	Porterville
+girls	130	94	Quarterfinal	0	D	3-0	Kenzie	Herrera	Reedley	Ares	Preciado	Clovis West
+girls	130	95	Quarterfinal	0	FF	0-0	Marissa	Agerton	Frontier	Bailey	Hill	Bullard
+girls	130	96	Quarterfinal	0	F	3-0	Zoe	Zamora	Clovis West	Adrynah	Moroles	Hanford
+girls	130	97	Quarterfinal	0	M	13-4	Brooklyn	Weimer	Frontier	Olivia	Anderson	Buchanan
+girls	130	98	Cons. Round 1	1	T	18-3	Ariana	Mercado	Golden Valley  (Bakersfield)	Anaceli	Vega	Granada
+girls	130	99	Cons. Round 1	1	F	6-0	Madilyn	Sotelo Sanchez	Bakersfield	Mirella	Villa	Tulare Western
+girls	130	100	Cons. Round 1	1	F	5-0	Clara	Zayas	Santa Maria	Valery	Andrade	Porterville
+girls	130	154	Cons. Round 2	1	F	12-0	Olivia	Anderson	Buchanan	Jaylene	Rocha	Highland  (Bakersfield)
+girls	130	155	Cons. Round 2	1	F	6-0	Ariana	Mercado	Golden Valley  (Bakersfield)	Adrynah	Moroles	Hanford
+girls	130	156	Cons. Round 2	1	FF	0-0	Madilyn	Sotelo Sanchez	Bakersfield	Bailey	Hill	Bullard
+girls	130	157	Cons. Round 2	1	F	3-0	Ares	Preciado	Clovis West	Clara	Zayas	Santa Maria
+girls	130	201	Semifinal	0	D	9-4	Kenzie	Herrera	Reedley	Marissa	Agerton	Frontier
+girls	130	202	Semifinal	0	F	9-3	Brooklyn	Weimer	Frontier	Zoe	Zamora	Clovis West
+girls	130	203	Cons. Round 3	1	M	8-0	Olivia	Anderson	Buchanan	Ariana	Mercado	Golden Valley  (Bakersfield)
+girls	130	204	Cons. Round 3	1	INJ	0-0	Madilyn	Sotelo Sanchez	Bakersfield	Ares	Preciado	Clovis West
+girls	130	245	Cons. Semi	1	FF	0-0	Olivia	Anderson	Buchanan	Marissa	Agerton	Frontier
+girls	130	246	Cons. Semi	1	D	14-11	Madilyn	Sotelo Sanchez	Bakersfield	Zoe	Zamora	Clovis West
+girls	130	279	1st Place Match	0	D	6-3	Kenzie	Herrera	Reedley	Brooklyn	Weimer	Frontier
+girls	130	280	3rd Place Match	1	F	6-0	Olivia	Anderson	Buchanan	Madilyn	Sotelo Sanchez	Bakersfield
+girls	130	281	5th Place Match	1	MF	0-0	Zoe	Zamora	Clovis West	Marissa	Agerton	Frontier
+girls	135	39	Champ. Round 1	0	F	3-0	Sterling	Vasquez	Bakersfield	Sarah	Lopez Aquino	Hanford
+girls	135	40	Champ. Round 1	0	D	6-1	Zoe	Acosta	Santa Maria	Violet	VArgas	Frontier
+girls	135	41	Champ. Round 1	0	F	9-1	Ava	Perez	Clovis West	Evelyn	Huess	Independence  (Bakersfield)
+girls	135	42	Champ. Round 1	0	F	3-0	Emily	Cortez	Porterville	Heidi	Castillo	Tulare Western
+girls	135	101	Quarterfinal	0	F	3-0	Janali	Gonzalez	Highland  (Bakersfield)	Sterling	Vasquez	Bakersfield
+girls	135	102	Quarterfinal	0	F	15-1	Gracyn	Valdez	El Diamante	Zoe	Acosta	Santa Maria
+girls	135	103	Quarterfinal	0	F	8-0	Ava	Perez	Clovis West	Kenzie	Norris	Morro Bay
+girls	135	104	Quarterfinal	0	F	3-0	Emma	Anderson	Buchanan	Emily	Cortez	Porterville
+girls	135	158	Cons. Round 2	1	F	7-0	Emily	Cortez	Porterville	Sarah	Lopez Aquino	Hanford
+girls	135	159	Cons. Round 2	1	D	1-0	Violet	VArgas	Frontier	Kenzie	Norris	Morro Bay
+girls	135	160	Cons. Round 2	1	FF	0-0	Evelyn	Huess	Independence  (Bakersfield)	Zoe	Acosta	Santa Maria
+girls	135	161	Cons. Round 2	1	F	3-0	Sterling	Vasquez	Bakersfield	Heidi	Castillo	Tulare Western
+girls	135	205	Semifinal	0	T	15-0	Janali	Gonzalez	Highland  (Bakersfield)	Gracyn	Valdez	El Diamante
+girls	135	206	Semifinal	0	F	3-0	Emma	Anderson	Buchanan	Ava	Perez	Clovis West
+girls	135	207	Cons. Round 3	1	F	5-0	Violet	VArgas	Frontier	Emily	Cortez	Porterville
+girls	135	208	Cons. Round 3	1	F	0-0	Sterling	Vasquez	Bakersfield	Evelyn	Huess	Independence  (Bakersfield)
+girls	135	247	Cons. Semi	1	F	11-0	Gracyn	Valdez	El Diamante	Violet	VArgas	Frontier
+girls	135	248	Cons. Semi	1	F	14-4	Ava	Perez	Clovis West	Sterling	Vasquez	Bakersfield
+girls	135	282	1st Place Match	0	M	13-1	Janali	Gonzalez	Highland  (Bakersfield)	Emma	Anderson	Buchanan
+girls	135	283	3rd Place Match	1	F	11-0	Gracyn	Valdez	El Diamante	Ava	Perez	Clovis West
+girls	135	284	5th Place Match	1	M	10-1	Sterling	Vasquez	Bakersfield	Violet	VArgas	Frontier
+girls	140	43	Champ. Round 1	0	F	7-0	Julianna	Dean	Reedley	Suzana	Zuniga	Hanford
+girls	140	105	Quarterfinal	0	F	3-0	Mia	Franciotti	Frontier	Julianna	Dean	Reedley
+girls	140	106	Quarterfinal	0	D	11-5	Syraha	Gonzales	Buchanan	Ingrid	Camacho	Tulare Western
+girls	140	107	Quarterfinal	0	D	6-1	Ayda	Caudillo	Independence  (Bakersfield)	Italy	Cabrera	Frontier
+girls	140	108	Quarterfinal	0	F	3-0	Madeline	Bridgeford	Reedley	Charlotte	Irwin	Clovis East
+girls	140	162	Cons. Round 2	1	F	6-1	Suzana	Zuniga	Hanford	Charlotte	Irwin	Clovis East
+girls	140	209	Semifinal	0	F	5-1	Mia	Franciotti	Frontier	Syraha	Gonzales	Buchanan
+girls	140	210	Semifinal	0	F	7-1	Madeline	Bridgeford	Reedley	Ayda	Caudillo	Independence  (Bakersfield)
+girls	140	211	Cons. Round 3	1	F	3-0	Italy	Cabrera	Frontier	Suzana	Zuniga	Hanford
+girls	140	212	Cons. Round 3	1	F	3-0	Ingrid	Camacho	Tulare Western	Julianna	Dean	Reedley
+girls	140	249	Cons. Semi	1	F	3-3	Italy	Cabrera	Frontier	Syraha	Gonzales	Buchanan
+girls	140	250	Cons. Semi	1	INJ	0-3	Ingrid	Camacho	Tulare Western	Ayda	Caudillo	Independence  (Bakersfield)
+girls	140	285	1st Place Match	0	F	3-0	Mia	Franciotti	Frontier	Madeline	Bridgeford	Reedley
+girls	140	286	3rd Place Match	1	F	8-4	Ingrid	Camacho	Tulare Western	Italy	Cabrera	Frontier
+girls	140	287	5th Place Match	1	MF	0-0	Syraha	Gonzales	Buchanan	Ayda	Caudillo	Independence  (Bakersfield)
+girls	145	44	Champ. Round 1	0	F	3-0	Areli	Mendoza	Independence  (Bakersfield)	Emma	Knight	Buchanan
+girls	145	45	Champ. Round 1	0	F	3-0	Patricia	Arroyo	Reedley	Isabella	Rodriguez	Independence  (Bakersfield)
+girls	145	46	Champ. Round 1	0	F	7-0	Khloe	Simental	Bakersfield	Kimberly	Ramirez	Hanford
+girls	145	109	Quarterfinal	0	F	3-0	Adena	Urrea	Clovis	Areli	Mendoza	Independence  (Bakersfield)
+girls	145	110	Quarterfinal	0	F	4-3	Bella	Maciel	Reedley	Mayra	Andrade	Porterville
+girls	145	111	Quarterfinal	0	F	3-0	Patricia	Arroyo	Reedley	Gricelda	Carreon	Redwood -Visalia
+girls	145	112	Quarterfinal	0	F	2-7	Aaliyah	Barahona	Buchanan	Khloe	Simental	Bakersfield
+girls	145	163	Cons. Round 2	1	F	3-0	Khloe	Simental	Bakersfield	Emma	Knight	Buchanan
+girls	145	164	Cons. Round 2	1	F	3-0	Isabella	Rodriguez	Independence  (Bakersfield)	Mayra	Andrade	Porterville
+girls	145	165	Cons. Round 2	1	F	6-1	Kimberly	Ramirez	Hanford	Areli	Mendoza	Independence  (Bakersfield)
+girls	145	213	Semifinal	0	F	14-1	Adena	Urrea	Clovis	Bella	Maciel	Reedley
+girls	145	214	Semifinal	0	F	5-3	Patricia	Arroyo	Reedley	Aaliyah	Barahona	Buchanan
+girls	145	215	Cons. Round 3	1	F	4-0	Gricelda	Carreon	Redwood -Visalia	Khloe	Simental	Bakersfield
+girls	145	216	Cons. Round 3	1	F	3-0	Isabella	Rodriguez	Independence  (Bakersfield)	Kimberly	Ramirez	Hanford
+girls	145	251	Cons. Semi	1	F	9-0	Gricelda	Carreon	Redwood -Visalia	Bella	Maciel	Reedley
+girls	145	252	Cons. Semi	1	F	7-0	Aaliyah	Barahona	Buchanan	Isabella	Rodriguez	Independence  (Bakersfield)
+girls	145	288	1st Place Match	0	F	4-7	Adena	Urrea	Clovis	Patricia	Arroyo	Reedley
+girls	145	289	3rd Place Match	1	D	10-6	Aaliyah	Barahona	Buchanan	Gricelda	Carreon	Redwood -Visalia
+girls	145	290	5th Place Match	1	F	14-1	Isabella	Rodriguez	Independence  (Bakersfield)	Bella	Maciel	Reedley
+girls	155	47	Champ. Round 1	0	F	3-0	Sophia	Adame	Ernest Righetti	Leia	Adams	Clovis South
+girls	155	48	Champ. Round 1	0	F	7-0	Elena	Nguyen Schertzer	Granada	Valeria	Pacheco	Santa Maria
+girls	155	49	Champ. Round 1	0	F	5-0	Lillian	Esparza	El Diamante	Ailyn	Becerra	Bakersfield
+girls	155	50	Champ. Round 1	0	F	8-1	Lailana	Moultrie	Clovis West	Genesis	Tapia	Porterville
+girls	155	51	Champ. Round 1	0	F	6-1	Sonia	Trujillo	Tulare Western	Ariana	Lemus	Reedley
+girls	155	52	Champ. Round 1	0	F	3-0	Cerissa	Castillo	Hanford	Hazel	Stuck	Highland  (Bakersfield)
+girls	155	113	Quarterfinal	0	F	6-1	Olivia	Faust	Buchanan	Sophia	Adame	Ernest Righetti
+girls	155	114	Quarterfinal	0	F	3-0	Elena	Nguyen Schertzer	Granada	Lillian	Esparza	El Diamante
+girls	155	115	Quarterfinal	0	F	5-0	Lailana	Moultrie	Clovis West	Sonia	Trujillo	Tulare Western
+girls	155	116	Quarterfinal	0	F	3-0	Avery	Naven	Frontier	Cerissa	Castillo	Hanford
+girls	155	117	Cons. Round 1	1	F	11-1	Ailyn	Becerra	Bakersfield	Valeria	Pacheco	Santa Maria
+girls	155	118	Cons. Round 1	1	F	3-0	Genesis	Tapia	Porterville	Ariana	Lemus	Reedley
+girls	155	166	Cons. Round 2	1	F	3-0	Leia	Adams	Clovis South	Cerissa	Castillo	Hanford
+girls	155	167	Cons. Round 2	1	D	7-0	Ailyn	Becerra	Bakersfield	Sonia	Trujillo	Tulare Western
+girls	155	168	Cons. Round 2	1	F	3-7	Genesis	Tapia	Porterville	Lillian	Esparza	El Diamante
+girls	155	169	Cons. Round 2	1	F	2-3	Sophia	Adame	Ernest Righetti	Hazel	Stuck	Highland  (Bakersfield)
+girls	155	217	Semifinal	0	F	3-0	Olivia	Faust	Buchanan	Elena	Nguyen Schertzer	Granada
+girls	155	218	Semifinal	0	F	3-0	Avery	Naven	Frontier	Lailana	Moultrie	Clovis West
+girls	155	219	Cons. Round 3	1	F	3-0	Leia	Adams	Clovis South	Ailyn	Becerra	Bakersfield
+girls	155	220	Cons. Round 3	1	F	3-0	Sophia	Adame	Ernest Righetti	Genesis	Tapia	Porterville
+girls	155	253	Cons. Semi	1	F	4-3	Elena	Nguyen Schertzer	Granada	Leia	Adams	Clovis South
+girls	155	254	Cons. Semi	1	M	9-1	Lailana	Moultrie	Clovis West	Sophia	Adame	Ernest Righetti
+girls	155	291	1st Place Match	0	F	6-0	Olivia	Faust	Buchanan	Avery	Naven	Frontier
+girls	155	292	3rd Place Match	1	F	6-0	Lailana	Moultrie	Clovis West	Elena	Nguyen Schertzer	Granada
+girls	155	293	5th Place Match	1	F	6-0	Sophia	Adame	Ernest Righetti	Leia	Adams	Clovis South
+girls	170	53	Champ. Round 1	0	F	6-0	Kaydence	Odeh	Highland  (Bakersfield)	Maria	Merino	Madera
+girls	170	54	Champ. Round 1	0	F	3-0	Ella	Miller	Buchanan	Evelyn	Reyes	Porterville
+girls	170	55	Champ. Round 1	0	F	9-2	Jayden	Lombera	Clovis South	Keira	O`Brien	El Diamante
+girls	170	56	Champ. Round 1	0	F	3-0	Isabella	Urbano	Reedley	Heiry	Tinoco	Sanger West
+girls	170	57	Champ. Round 1	0	F	0-0	Angelina	Rodriguez	Bakersfield	Keerat	Brar	Central
+girls	170	119	Quarterfinal	0	F	3-0	Victoria	Ohanian	Buchanan	Kaydence	Odeh	Highland  (Bakersfield)
+girls	170	120	Quarterfinal	0	D	12-5	Jayden	Lombera	Clovis South	Ella	Miller	Buchanan
+girls	170	121	Quarterfinal	0	F	3-0	Italiby	Ramirez	Tulare Western	Isabella	Urbano	Reedley
+girls	170	122	Quarterfinal	0	F	3-0	Harmony	Sefo	Independence  (Bakersfield)	Angelina	Rodriguez	Bakersfield
+girls	170	123	Cons. Round 1	1	F	3-0	Keira	O`Brien	El Diamante	Evelyn	Reyes	Porterville
+girls	170	170	Cons. Round 2	1	D	4-1	Angelina	Rodriguez	Bakersfield	Maria	Merino	Madera
+girls	170	171	Cons. Round 2	1	F	3-0	Keira	O`Brien	El Diamante	Isabella	Urbano	Reedley
+girls	170	172	Cons. Round 2	1	F	3-0	Heiry	Tinoco	Sanger West	Ella	Miller	Buchanan
+girls	170	173	Cons. Round 2	1	F	6-3	Kaydence	Odeh	Highland  (Bakersfield)	Keerat	Brar	Central
+girls	170	221	Semifinal	0	F	7-0	Victoria	Ohanian	Buchanan	Jayden	Lombera	Clovis South
+girls	170	222	Semifinal	0	M	13-2	Harmony	Sefo	Independence  (Bakersfield)	Italiby	Ramirez	Tulare Western
+girls	170	223	Cons. Round 3	1	F	3-0	Keira	O`Brien	El Diamante	Angelina	Rodriguez	Bakersfield
+girls	170	224	Cons. Round 3	1	F	4-5	Kaydence	Odeh	Highland  (Bakersfield)	Heiry	Tinoco	Sanger West
+girls	170	255	Cons. Semi	1	F	15-9	Jayden	Lombera	Clovis South	Keira	O`Brien	El Diamante
+girls	170	256	Cons. Semi	1	F	7-0	Italiby	Ramirez	Tulare Western	Kaydence	Odeh	Highland  (Bakersfield)
+girls	170	294	1st Place Match	0	F	2-0	Harmony	Sefo	Independence  (Bakersfield)	Victoria	Ohanian	Buchanan
+girls	170	295	3rd Place Match	1	D	8-2	Jayden	Lombera	Clovis South	Italiby	Ramirez	Tulare Western
+girls	170	296	5th Place Match	1	F	3-0	Keira	O`Brien	El Diamante	Kaydence	Odeh	Highland  (Bakersfield)
+girls	190	58	Champ. Round 1	0	T	17-1	Eliza	Chavez	Bakersfield	Yvonne	Medina	Tulare Western
+girls	190	59	Champ. Round 1	0	F	3-0	Kyla	Bezada	Sanger West	Tiffani	Rice	Buchanan
+girls	190	124	Quarterfinal	0	F	11-2	Emily	Carvalho	Redwood -Visalia	Eliza	Chavez	Bakersfield
+girls	190	125	Quarterfinal	0	T	15-0	Natalie	Lopez	Golden Valley  (Bakersfield)	Aliz	Navarro	Santa Maria
+girls	190	126	Quarterfinal	0	F	3-0	Liz	Flores Oliva	Reedley	Sophia	Shafer	El Diamante
+girls	190	127	Quarterfinal	0	F	3-0	Roselie	Olea	Bullard	Kyla	Bezada	Sanger West
+girls	190	174	Cons. Round 2	1	F	3-0	Kyla	Bezada	Sanger West	Yvonne	Medina	Tulare Western
+girls	190	175	Cons. Round 2	1	D	3-0	Eliza	Chavez	Bakersfield	Tiffani	Rice	Buchanan
+girls	190	225	Semifinal	0	F	16-3	Emily	Carvalho	Redwood -Visalia	Natalie	Lopez	Golden Valley  (Bakersfield)
+girls	190	226	Semifinal	0	F	7-0	Roselie	Olea	Bullard	Liz	Flores Oliva	Reedley
+girls	190	227	Cons. Round 3	1	F	7-7	Kyla	Bezada	Sanger West	Sophia	Shafer	El Diamante
+girls	190	228	Cons. Round 3	1	F	7-0	Aliz	Navarro	Santa Maria	Eliza	Chavez	Bakersfield
+girls	190	257	Cons. Semi	1	F	9-3	Natalie	Lopez	Golden Valley  (Bakersfield)	Kyla	Bezada	Sanger West
+girls	190	258	Cons. Semi	1	F	3-0	Liz	Flores Oliva	Reedley	Aliz	Navarro	Santa Maria
+girls	190	297	1st Place Match	0	F	3-0	Emily	Carvalho	Redwood -Visalia	Roselie	Olea	Bullard
+girls	190	298	3rd Place Match	1	F	8-0	Liz	Flores Oliva	Reedley	Natalie	Lopez	Golden Valley  (Bakersfield)
+girls	190	299	5th Place Match	1	F	3-0	Aliz	Navarro	Santa Maria	Kyla	Bezada	Sanger West
+girls	235	60	Champ. Round 1	0	F	3-0	Viveanna	Vega	Highland  (Bakersfield)	Khloe	Jimenez	El Diamante
+girls	235	128	Quarterfinal	0	F	3-0	Emily	Banuelos	Golden Valley  (Bakersfield)	Viveanna	Vega	Highland  (Bakersfield)
+girls	235	129	Quarterfinal	0	F	5-0	Nevaeh	Baca	Porterville	Lesly	Beltran	Tulare Western
+girls	235	130	Quarterfinal	0	F	3-0	Isabele	Biggs	El Diamante	Valentina	Vega	Highland  (Bakersfield)
+girls	235	131	Quarterfinal	0	F	5-2	Dayanara	Manzano	Hanford	Evelyn	Murgia	Reedley
+girls	235	176	Cons. Round 2	1	F	2-1	Evelyn	Murgia	Reedley	Khloe	Jimenez	El Diamante
+girls	235	229	Semifinal	0	F	3-0	Emily	Banuelos	Golden Valley  (Bakersfield)	Nevaeh	Baca	Porterville
+girls	235	230	Semifinal	0	INJ	5-0	Isabele	Biggs	El Diamante	Dayanara	Manzano	Hanford
+girls	235	231	Cons. Round 3	1	F	0-0	Evelyn	Murgia	Reedley	Valentina	Vega	Highland  (Bakersfield)
+girls	235	232	Cons. Round 3	1	F	3-0	Viveanna	Vega	Highland  (Bakersfield)	Lesly	Beltran	Tulare Western
+girls	235	259	Cons. Semi	1	D	5-0	Nevaeh	Baca	Porterville	Evelyn	Murgia	Reedley
+girls	235	260	Cons. Semi	1	MF	0-0	Viveanna	Vega	Highland  (Bakersfield)	Dayanara	Manzano	Hanford
+girls	235	300	1st Place Match	0	F	3-0	Isabele	Biggs	El Diamante	Emily	Banuelos	Golden Valley  (Bakersfield)
+girls	235	301	3rd Place Match	1	F	4-0	Nevaeh	Baca	Porterville	Viveanna	Vega	Highland  (Bakersfield)
+girls	235	302	5th Place Match	1	MF	0-0	Evelyn	Murgia	Reedley	Dayanara	Manzano	Hanford

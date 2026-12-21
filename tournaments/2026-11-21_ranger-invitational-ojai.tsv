@@ -1,0 +1,129 @@
+# event: Ranger Invitational (Nordhoff Junior High & High School, Ojai)
+# date: 2026-11-21
+# source: flowrestling event-hub 16383851, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Quarterfinal	0	F	19-4	Jack	Mucha	Ventura	Eduardo	Elenes	Oxnard
+boys	106	2	Quarterfinal	0	F	14-2	Evan	Stem	Camarillo	Carter	Martinez	Nordhoff
+boys	106	3	Quarterfinal	0	F	7-7	Salvadore	Metzler	Ventura	Greyson	Shahbazian	Newbury Park
+boys	106	4	Quarterfinal	0	F	3-0	Brody	Roberts	Nordhoff	Archer	Hensley	Ventura
+boys	106	32	Semifinal	0	D	5-1	Evan	Stem	Camarillo	Jack	Mucha	Ventura
+boys	106	33	Semifinal	0	F	5-0	Brody	Roberts	Nordhoff	Salvadore	Metzler	Ventura
+boys	106	34	Cons. Round 1	1	D	15-9	Carter	Martinez	Nordhoff	Eduardo	Elenes	Oxnard
+boys	106	35	Cons. Round 1	1	F	7-6	Greyson	Shahbazian	Newbury Park	Archer	Hensley	Ventura
+boys	106	67	Cons. Semi	1	D	9-6	Salvadore	Metzler	Ventura	Carter	Martinez	Nordhoff
+boys	106	68	Cons. Semi	1	F	14-2	Jack	Mucha	Ventura	Greyson	Shahbazian	Newbury Park
+boys	106	89	1st Place Match	0	T	16-1	Brody	Roberts	Nordhoff	Evan	Stem	Camarillo
+boys	106	90	3rd Place Match	1	D	15-13	Jack	Mucha	Ventura	Salvadore	Metzler	Ventura
+boys	106	91	5th Place Match	1	F	10-0	Greyson	Shahbazian	Newbury Park	Carter	Martinez	Nordhoff
+boys	106	92	7th Place Match	1	F	13-0	Archer	Hensley	Ventura	Eduardo	Elenes	Oxnard
+boys	113	30	Round 1	0	F	8-19	Caise	Mohror	Ventura	Tristan	Mora	Oxnard
+boys	113	65	Round 2	0	T	19-3	Noah	Reyes	San Pedro	Caise	Mohror	Ventura
+boys	113	87	Round 3	0	F	9-1	Noah	Reyes	San Pedro	Tristan	Mora	Oxnard
+boys	120	5	Quarterfinal	0	F	6-1	Wyatt	Moran	Ventura	Johnny	Maddox	Newbury Park
+boys	120	6	Quarterfinal	0	D	12-10	Reef	Walters	Ventura	Alvarez	Zach	Nordhoff
+boys	120	36	Semifinal	0	F	12-0	Landon	Quirk	Nordhoff	Wyatt	Moran	Ventura
+boys	120	37	Semifinal	0	F	7-8	Joshua	Ardon	Camarillo	Reef	Walters	Ventura
+boys	120	69	Cons. Semi	1	T	16-0	Reef	Walters	Ventura	Johnny	Maddox	Newbury Park
+boys	120	70	Cons. Semi	1	D	3-0	Wyatt	Moran	Ventura	Alvarez	Zach	Nordhoff
+boys	120	93	1st Place Match	0	F	9-2	Landon	Quirk	Nordhoff	Joshua	Ardon	Camarillo
+boys	120	94	3rd Place Match	1	D	7-6	Reef	Walters	Ventura	Wyatt	Moran	Ventura
+boys	120	95	5th Place Match	1	T	19-0	Alvarez	Zach	Nordhoff	Johnny	Maddox	Newbury Park
+boys	126	7	Quarterfinal	0	T	17-0	Matthew	Adamo	Camarillo	Cayden	Callaway	Ventura
+boys	126	8	Quarterfinal	0	F	3-0	Zack	Chen	Newbury Park	Andres	Ortiz	Nordhoff
+boys	126	9	Quarterfinal	0	M	15-7	Ethan	Soria Perez	Oxnard	Cade	Godtel	Nordhoff
+boys	126	10	Quarterfinal	0	F	3-0	Jacob	Hernandez	Ventura	Vance	Wiatt	Camarillo
+boys	126	38	Semifinal	0	F	6-0	Matthew	Adamo	Camarillo	Zack	Chen	Newbury Park
+boys	126	39	Semifinal	0	F	7-0	Jacob	Hernandez	Ventura	Ethan	Soria Perez	Oxnard
+boys	126	40	Cons. Round 1	1	F	0-0	Cayden	Callaway	Ventura	Andres	Ortiz	Nordhoff
+boys	126	41	Cons. Round 1	1	F	3-0	Vance	Wiatt	Camarillo	Cade	Godtel	Nordhoff
+boys	126	71	Cons. Semi	1	D	12-11	Cayden	Callaway	Ventura	Ethan	Soria Perez	Oxnard
+boys	126	72	Cons. Semi	1	D	6-5	Zack	Chen	Newbury Park	Vance	Wiatt	Camarillo
+boys	126	97	1st Place Match	0	F	3-0	Jacob	Hernandez	Ventura	Matthew	Adamo	Camarillo
+boys	126	98	3rd Place Match	1	F	6-5	Zack	Chen	Newbury Park	Cayden	Callaway	Ventura
+boys	126	99	5th Place Match	1	F	3-0	Vance	Wiatt	Camarillo	Ethan	Soria Perez	Oxnard
+boys	126	100	7th Place Match	1	D	11-8	Andres	Ortiz	Nordhoff	Cade	Godtel	Nordhoff
+boys	132	11	Quarterfinal	0	D	6-0	Andre	Bruns	Ventura	Shane	Henkel	Newbury Park
+boys	132	12	Quarterfinal	0	F	3-0	Baird	Conroy	Camarillo	Asher	Antelman	Nordhoff
+boys	132	13	Quarterfinal	0	T	18-2	Phoenix	Churchill	Ventura	Benjamin	Jimenez	Nordhoff
+boys	132	42	Semifinal	0	MF	13-6	Baird	Conroy	Camarillo	Andre	Bruns	Ventura
+boys	132	43	Semifinal	0	F	3-12	Christian	Vazquez	Newbury Park	Phoenix	Churchill	Ventura
+boys	132	44	Cons. Round 1	1	F	3-0	Shane	Henkel	Newbury Park	Asher	Antelman	Nordhoff
+boys	132	73	Cons. Semi	1	F	11-5	Shane	Henkel	Newbury Park	Phoenix	Churchill	Ventura
+boys	132	74	Cons. Semi	1	FF	0-0	Benjamin	Jimenez	Nordhoff	Andre	Bruns	Ventura
+boys	132	101	1st Place Match	0	F	10-13	Baird	Conroy	Camarillo	Christian	Vazquez	Newbury Park
+boys	132	102	3rd Place Match	1	M	18-4	Shane	Henkel	Newbury Park	Benjamin	Jimenez	Nordhoff
+boys	132	103	5th Place Match	1	FF	0-0	Phoenix	Churchill	Ventura	Andre	Bruns	Ventura
+boys	138	14	Quarterfinal	0	F	6-1	Caine	Martin	Camarillo	Beren	Bortolin	Ventura
+boys	138	15	Quarterfinal	0	F	7-0	Brett	Winters	Nordhoff	Kirolos	Kiroles	Oxnard
+boys	138	16	Quarterfinal	0	T	17-1	Myles	Keener	Camarillo	Miles	Christenson	Ventura
+boys	138	17	Quarterfinal	0	F	13-7	Alika	Kekauoha	San Pedro	Tommy	Thompson	Oxnard
+boys	138	45	Semifinal	0	F	19-3	Caine	Martin	Camarillo	Brett	Winters	Nordhoff
+boys	138	46	Semifinal	0	F	9-1	Myles	Keener	Camarillo	Alika	Kekauoha	San Pedro
+boys	138	47	Cons. Round 1	1	F	6-0	Beren	Bortolin	Ventura	Kirolos	Kiroles	Oxnard
+boys	138	48	Cons. Round 1	1	F	3-0	Miles	Christenson	Ventura	Tommy	Thompson	Oxnard
+boys	138	75	Cons. Semi	1	D	3-1	Alika	Kekauoha	San Pedro	Beren	Bortolin	Ventura
+boys	138	76	Cons. Semi	1	D	7-4	Miles	Christenson	Ventura	Brett	Winters	Nordhoff
+boys	138	105	1st Place Match	0	INJ	0-0	Caine	Martin	Camarillo	Myles	Keener	Camarillo
+boys	138	106	3rd Place Match	1	F	0-0	Alika	Kekauoha	San Pedro	Miles	Christenson	Ventura
+boys	138	107	5th Place Match	1	D	9-3	Beren	Bortolin	Ventura	Brett	Winters	Nordhoff
+boys	138	108	7th Place Match	1	T	15-0	Tommy	Thompson	Oxnard	Kirolos	Kiroles	Oxnard
+boys	144	18	Quarterfinal	0	F	6-0	Micah	Peru	Camarillo	Tommy	Moberly	Ventura
+boys	144	19	Quarterfinal	0	F	3-0	Cooper	Caputo	Newbury Park	Cayden	Charlesworth	Nordhoff
+boys	144	20	Quarterfinal	0	M	10-0	Maximo	Cornejo	Nordhoff	Gauge	Morris	Ventura
+boys	144	49	Semifinal	0	F	11-1	Micah	Peru	Camarillo	Cooper	Caputo	Newbury Park
+boys	144	50	Semifinal	0	D	4-2	Maximo	Cornejo	Nordhoff	Asher	Martinez	Ventura
+boys	144	51	Cons. Round 1	1	F	11-1	Tommy	Moberly	Ventura	Cayden	Charlesworth	Nordhoff
+boys	144	77	Cons. Semi	1	F	11-1	Asher	Martinez	Ventura	Tommy	Moberly	Ventura
+boys	144	78	Cons. Semi	1	F	3-0	Gauge	Morris	Ventura	Cooper	Caputo	Newbury Park
+boys	144	109	1st Place Match	0	M	13-1	Micah	Peru	Camarillo	Maximo	Cornejo	Nordhoff
+boys	144	110	3rd Place Match	1	D	11-7	Asher	Martinez	Ventura	Gauge	Morris	Ventura
+boys	144	111	5th Place Match	1	F	5-3	Cooper	Caputo	Newbury Park	Tommy	Moberly	Ventura
+boys	150	21	Quarterfinal	0	F	3-0	Michael	Shahbazian	Newbury Park	Ethan	Beirne	Nordhoff
+boys	150	22	Quarterfinal	0	D	11-8	Kain	Kallay	Nordhoff	Omar	Delgado	San Pedro
+boys	150	23	Quarterfinal	0	D	8-4	Cyrus	Czubek	Newbury Park	Ian	Ballard	Ventura
+boys	150	52	Semifinal	0	F	8-3	Arlo	Ainsworth	Ventura	Michael	Shahbazian	Newbury Park
+boys	150	53	Semifinal	0	F	16-1	Cyrus	Czubek	Newbury Park	Kain	Kallay	Nordhoff
+boys	150	54	Cons. Round 1	1	F	4-0	Ian	Ballard	Ventura	Omar	Delgado	San Pedro
+boys	150	79	Cons. Semi	1	D	7-5	Ethan	Beirne	Nordhoff	Kain	Kallay	Nordhoff
+boys	150	80	Cons. Semi	1	F	13-0	Michael	Shahbazian	Newbury Park	Ian	Ballard	Ventura
+boys	150	113	1st Place Match	0	D	6-2	Arlo	Ainsworth	Ventura	Cyrus	Czubek	Newbury Park
+boys	150	114	3rd Place Match	1	F	10-0	Michael	Shahbazian	Newbury Park	Ethan	Beirne	Nordhoff
+boys	150	115	5th Place Match	1	F	4-0	Ian	Ballard	Ventura	Kain	Kallay	Nordhoff
+boys	157	24	Quarterfinal	0	D	9-4	Caleb	Perez	Oxnard	Michael	Edwards	Ventura
+boys	157	25	Quarterfinal	0	M	8-0	Andres	Burneo	Camarillo	Daniel	Williams	Camarillo
+boys	157	55	Semifinal	0	T	20-4	Xander	Fronhofer	Nordhoff	Caleb	Perez	Oxnard
+boys	157	56	Semifinal	0	F	11-0	Andres	Burneo	Camarillo	Logan	Hurtado	Ventura
+boys	157	81	Cons. Semi	1	F	3-0	Logan	Hurtado	Ventura	Michael	Edwards	Ventura
+boys	157	82	Cons. Semi	1	F	10-2	Daniel	Williams	Camarillo	Caleb	Perez	Oxnard
+boys	157	117	1st Place Match	0	T	21-4	Xander	Fronhofer	Nordhoff	Andres	Burneo	Camarillo
+boys	157	118	3rd Place Match	1	F	12-0	Daniel	Williams	Camarillo	Logan	Hurtado	Ventura
+boys	157	119	5th Place Match	1	MF	0-0	Michael	Edwards	Ventura	Caleb	Perez	Oxnard
+boys	165	26	Quarterfinal	0	D	4-3	Riley	Batten	Ventura	Julian	Lopez	San Pedro
+boys	165	57	Semifinal	0	F	9-0	David	Medina	Camarillo	Riley	Batten	Ventura
+boys	165	58	Semifinal	0	D	13-12	Isaiah	Vasquez	Camarillo	Alexander	Lachance-Burns	Ventura
+boys	165	83	Cons. Semi	1	F	8-0	Alexander	Lachance-Burns	Ventura	Julian	Lopez	San Pedro
+boys	165	121	1st Place Match	0	T	17-1	David	Medina	Camarillo	Isaiah	Vasquez	Camarillo
+boys	165	122	3rd Place Match	1	F	11-0	Alexander	Lachance-Burns	Ventura	Riley	Batten	Ventura
+boys	175	27	Quarterfinal	0	F	3-0	Peter	Mourad	Camarillo	Oscar	Ramirez	Ventura
+boys	175	59	Semifinal	0	F	5-4	Davion	Atlas	San Pedro	Peter	Mourad	Camarillo
+boys	175	60	Semifinal	0	F	6-0	Cameron	Lovett	Ventura	Erick	Valencia	Newbury Park
+boys	175	84	Cons. Semi	1	F	4-0	Erick	Valencia	Newbury Park	Oscar	Ramirez	Ventura
+boys	175	124	1st Place Match	0	F	7-0	Cameron	Lovett	Ventura	Davion	Atlas	San Pedro
+boys	175	125	3rd Place Match	1	D	4-2	Erick	Valencia	Newbury Park	Peter	Mourad	Camarillo
+boys	190	28	Quarterfinal	0	F	6-11	Angel	Zapata	Ventura	Benjamin	Mcnerney	Nordhoff
+boys	190	61	Semifinal	0	T	16-1	Tyler	Andrews	Nordhoff	Jorge	Hernandez	Ventura
+boys	190	62	Semifinal	0	F	11-0	Carsen	Feller	Camarillo	Angel	Zapata	Ventura
+boys	190	85	Cons. Semi	1	MF	0-0	Jorge	Hernandez	Ventura	Benjamin	Mcnerney	Nordhoff
+boys	190	127	1st Place Match	0	F	5-0	Tyler	Andrews	Nordhoff	Carsen	Feller	Camarillo
+boys	190	128	3rd Place Match	1	D	10-4	Jorge	Hernandez	Ventura	Angel	Zapata	Ventura
+boys	215	29	Quarterfinal	0	F	7-7	Ethan	Fogata	Camarillo	Arath	Gaspar Lira	Oxnard
+boys	215	63	Semifinal	0	F	3-0	Salvador	Santos	Ventura	Ethan	Fogata	Camarillo
+boys	215	64	Semifinal	0	F	3-0	Xavier	Goitia	Ventura	Jagger	Perigo	Nordhoff
+boys	215	86	Cons. Semi	1	F	0-0	Arath	Gaspar Lira	Oxnard	Jagger	Perigo	Nordhoff
+boys	215	130	1st Place Match	0	F	3-0	Salvador	Santos	Ventura	Xavier	Goitia	Ventura
+boys	215	131	3rd Place Match	1	F	8-2	Arath	Gaspar Lira	Oxnard	Ethan	Fogata	Camarillo
+boys	285	31	Round 1	0	F	5-4	Angel	Pacheco	Ventura	Samuel	Aguilar	Ventura
+boys	285	66	Round 2	0	F	12-2	David	Melchor	San Pedro	Samuel	Aguilar	Ventura
+boys	285	88	Round 3	0	F	8-1	David	Melchor	San Pedro	Angel	Pacheco	Ventura

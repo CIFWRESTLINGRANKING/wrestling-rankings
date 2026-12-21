@@ -1,0 +1,156 @@
+# event: GIRLS 52nd Annual Green and Gold (San Marin High School, Novato)
+# date: 2026-12-12
+# source: flowrestling event-hub 16214973, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+# note: classes ran 1 lb over (growth allowance); mapped to the standard class
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100		3rd Place Match	1	D	12-11	Lam	Mai	Newark Memorial	Elysha	Gamboa	Vanden
+girls	100		1st Place Match	0	M	16-6	Kensie	White	Cloverdale	Adayleen	Avalos	Heritage  (Brentwood)
+girls	100		Semifinal	0	F	8-3	Adayleen	Avalos	Heritage  (Brentwood)	Elysha	Gamboa	Vanden
+girls	100		Semifinal	0	F	7-0	Kensie	White	Cloverdale	Lam	Mai	Newark Memorial
+girls	100		Cons. Semi	1	F	6-0	Lam	Mai	Newark Memorial	Kylee	Menegon	St Helena
+girls	100		Cons. Round 2	1	F	12-5	Kylee	Menegon	St Helena	Olivia	Christos	Analy
+girls	100		Quarterfinal	0	F	3-0	Elysha	Gamboa	Vanden	Kylee	Menegon	St Helena
+girls	100		Quarterfinal	0	F	16-4	Adayleen	Avalos	Heritage  (Brentwood)	Olivia	Christos	Analy
+girls	105		3rd Place Match	1	F	6-0	Milan	Kagaoan	Arroyo  (San Lorenzo)	Adriana	Leon	Archie Williams High School
+girls	105		1st Place Match	0	D	9-4	Liliana	Trujillo	Heritage  (Brentwood)	Aislyn	Yuen	George Washington
+girls	105		Semifinal	0	F	4-0	Liliana	Trujillo	Heritage  (Brentwood)	Adriana	Leon	Archie Williams High School
+girls	105		Semifinal	0	F	6-0	Aislyn	Yuen	George Washington	Garyn	Estill	Santa Rosa
+girls	105		Cons. Semi	1	F	3-2	Adriana	Leon	Archie Williams High School	Emma	Grillo	Novato
+girls	105		Cons. Semi	1	F	3-0	Milan	Kagaoan	Arroyo  (San Lorenzo)	Garyn	Estill	Santa Rosa
+girls	105		5th Place Match	1	F	3-0	Garyn	Estill	Santa Rosa	Emma	Grillo	Novato
+girls	105		Quarterfinal	0	F	6-1	Liliana	Trujillo	Heritage  (Brentwood)	Milan	Kagaoan	Arroyo  (San Lorenzo)
+girls	105		Quarterfinal	0	F	7-1	Garyn	Estill	Santa Rosa	Emma	Grillo	Novato
+girls	110		3rd Place Match	1	F	11-8	Leatata	Simmons	Heritage  (Brentwood)	Amelhia	Arpilleda	Armijo
+girls	110		1st Place Match	0	F	3-3	Alessandra	Carmona	Alhambra  (Martinez)	Abigail	Ortiz Meza	Napa
+girls	110		Semifinal	0	F	18-5	Abigail	Ortiz Meza	Napa	Leatata	Simmons	Heritage  (Brentwood)
+girls	110		Semifinal	0	F	13-5	Alessandra	Carmona	Alhambra  (Martinez)	Amelhia	Arpilleda	Armijo
+girls	110		Cons. Semi	1	F	11-1	Leatata	Simmons	Heritage  (Brentwood)	Charlotte	McKay	Terra Linda
+girls	110		Cons. Semi	1	F	3-0	Amelhia	Arpilleda	Armijo	Jordyn	McCulloch	Analy
+girls	110		5th Place Match	1	F	3-0	Charlotte	McKay	Terra Linda	Jordyn	McCulloch	Analy
+girls	110		Cons. Round 2	1	D	6-3	Charlotte	McKay	Terra Linda	Charlize	Hill	Middletown
+girls	110		Cons. Round 2	1	F	7-2	Jordyn	McCulloch	Analy	Myla	Downs	Vanden
+girls	110		Cons. Round 1	1	F	5-0	Jordyn	McCulloch	Analy	Amy	Pacheco-Gomez	Analy
+girls	110		Quarterfinal	0	F	3-0	Leatata	Simmons	Heritage  (Brentwood)	Amy	Pacheco-Gomez	Analy
+girls	110		Quarterfinal	0	F	3-0	Abigail	Ortiz Meza	Napa	Myla	Downs	Vanden
+girls	110		Quarterfinal	0	M	13-5	Amelhia	Arpilleda	Armijo	Charlotte	McKay	Terra Linda
+girls	110		Quarterfinal	0	F	7-0	Alessandra	Carmona	Alhambra  (Martinez)	Charlize	Hill	Middletown
+girls	110		Champ. Round 1	0	F	3-0	Charlize	Hill	Middletown	Jordyn	McCulloch	Analy
+girls	115		3rd Place Match	1	F	9-2	Camila	Remigio Garcia	Armijo	winnie	O`Callaghan	Sacred Heart Cathedral Prep
+girls	115		1st Place Match	0	F	3-0	Molly	Lloyd Hutchinson	Novato	Mariah	Main	Arroyo  (San Lorenzo)
+girls	115		Semifinal	0	D	9-4	Mariah	Main	Arroyo  (San Lorenzo)	Camila	Remigio Garcia	Armijo
+girls	115		Semifinal	0	F	5-4	Molly	Lloyd Hutchinson	Novato	winnie	O`Callaghan	Sacred Heart Cathedral Prep
+girls	115		Cons. Semi	1	D	5-4	Camila	Remigio Garcia	Armijo	Mishell	Cardona	Abraham Lincoln (San Fran)
+girls	115		Cons. Semi	1	F	11-1	winnie	O`Callaghan	Sacred Heart Cathedral Prep	Kyliah	Norman	Antelope
+girls	115		5th Place Match	1	INJ	27-16	Mishell	Cardona	Abraham Lincoln (San Fran)	Kyliah	Norman	Antelope
+girls	115		Cons. Round 2	1	F	9-0	Kyliah	Norman	Antelope	Ella	Fereira	Heritage  (Brentwood)
+girls	115		Cons. Round 1	1	F	7-6	Kyliah	Norman	Antelope	Aisha	Gaytan	Piner
+girls	115		Quarterfinal	0	F	3-0	Mariah	Main	Arroyo  (San Lorenzo)	Ella	Fereira	Heritage  (Brentwood)
+girls	115		Quarterfinal	0	F	3-0	Camila	Remigio Garcia	Armijo	Aisha	Gaytan	Piner
+girls	115		Quarterfinal	0	F	7-0	winnie	O`Callaghan	Sacred Heart Cathedral Prep	Mishell	Cardona	Abraham Lincoln (San Fran)
+girls	115		Champ. Round 1	0	F	10-11	Mishell	Cardona	Abraham Lincoln (San Fran)	Kyliah	Norman	Antelope
+girls	120		3rd Place Match	1	F	3-0	Irene	Stoilova	Terra Linda	Bailey	Tselentis	Santa Rosa
+girls	120		1st Place Match	0	F	10-1	Aubrey	Finer	Heritage  (Brentwood)	Ariana	E. Gaytan	Piner
+girls	120		Semifinal	0	F	3-0	Aubrey	Finer	Heritage  (Brentwood)	Lanah	Kathiri	Heritage  (Brentwood)
+girls	120		Semifinal	0	F	5-3	Ariana	E. Gaytan	Piner	Rachel	Carb	Novato
+girls	120		Cons. Semi	1	F	9-9	Bailey	Tselentis	Santa Rosa	Lanah	Kathiri	Heritage  (Brentwood)
+girls	120		Cons. Semi	1	D	9-3	Irene	Stoilova	Terra Linda	Rachel	Carb	Novato
+girls	120		5th Place Match	1	F	10-6	Lanah	Kathiri	Heritage  (Brentwood)	Rachel	Carb	Novato
+girls	120		Cons. Round 2	1	F	3-1	Bailey	Tselentis	Santa Rosa	Alana	Erickson	San Marin
+girls	120		Cons. Round 1	1	F	3-1	Bailey	Tselentis	Santa Rosa	Danielle	Uyeda	Vanden
+girls	120		Cons. Round 1	1	F	3-0	Irene	Stoilova	Terra Linda	Harleigh	Marshall	Vanden
+girls	120		Quarterfinal	0	D	13-7	Aubrey	Finer	Heritage  (Brentwood)	Irene	Stoilova	Terra Linda
+girls	120		Quarterfinal	0	F	8-1	Ariana	E. Gaytan	Piner	Danielle	Uyeda	Vanden
+girls	120		Champ. Round 1	0	F	20-8	Aubrey	Finer	Heritage  (Brentwood)	Bailey	Tselentis	Santa Rosa
+girls	120		Champ. Round 1	0	F	3-6	Lanah	Kathiri	Heritage  (Brentwood)	Alana	Erickson	San Marin
+girls	120		Champ. Round 1	0	F	3-0	Ariana	E. Gaytan	Piner	Harleigh	Marshall	Vanden
+girls	125		3rd Place Match	1	F	2-8	Jinessa	Andrews	Santa Rosa	Jasmin	Garcia	Novato
+girls	125		1st Place Match	0	F	8-9	Amiyah	Simmons	Heritage  (Brentwood)	Riley	Van Iderstine	Cloverdale
+girls	125		Semifinal	0	F	3-0	Amiyah	Simmons	Heritage  (Brentwood)	Jasmin	Garcia	Novato
+girls	125		Semifinal	0	F	6-0	Riley	Van Iderstine	Cloverdale	Jinessa	Andrews	Santa Rosa
+girls	125		Cons. Semi	1	F	3-0	Jasmin	Garcia	Novato	Miya	McLoy	Newark Memorial
+girls	125		Cons. Semi	1	F	3-0	Jinessa	Andrews	Santa Rosa	Diana	Glasgow	Middletown
+girls	125		5th Place Match	1	F	3-0	Miya	McLoy	Newark Memorial	Diana	Glasgow	Middletown
+girls	125		Cons. Round 2	1	F	5-6	Miya	McLoy	Newark Memorial	Emma	Stark	Middletown
+girls	125		Cons. Round 1	1	F	5-0	Diana	Glasgow	Middletown	Lesha	Kathiri	Heritage  (Brentwood)
+girls	125		Quarterfinal	0	F	17-7	Amiyah	Simmons	Heritage  (Brentwood)	Lesha	Kathiri	Heritage  (Brentwood)
+girls	125		Quarterfinal	0	F	3-0	Riley	Van Iderstine	Cloverdale	Emma	Stark	Middletown
+girls	125		Quarterfinal	0	F	7-5	Jinessa	Andrews	Santa Rosa	Miya	McLoy	Newark Memorial
+girls	125		Champ. Round 1	0	F	6-3	Emma	Stark	Middletown	Diana	Glasgow	Middletown
+girls	130		3rd Place Match	1	F	6-0	Kivian	Gracie	Heritage  (Brentwood)	Serena	Dimas	Healdsburg
+girls	130		1st Place Match	0	F	3-0	Melanie	Feng	Mills	Alma	Alvord	George Washington
+girls	130		Semifinal	0	F	3-0	Melanie	Feng	Mills	Serena	Dimas	Healdsburg
+girls	130		Semifinal	0	F	5-3	Alma	Alvord	George Washington	Kivian	Gracie	Heritage  (Brentwood)
+girls	130		Cons. Semi	1	D	5-0	Serena	Dimas	Healdsburg	Amaya	Williams	Armijo
+girls	130		Cons. Semi	1	F	3-0	Kivian	Gracie	Heritage  (Brentwood)	Elly	Muñoz	Sacred Heart Cathedral Prep
+girls	130		5th Place Match	1	F	9-12	Amaya	Williams	Armijo	Elly	Muñoz	Sacred Heart Cathedral Prep
+girls	130		Cons. Round 2	1	F	8-0	Amaya	Williams	Armijo	Ella	Cokic	Sacred Heart Cathedral Prep
+girls	130		Cons. Round 2	1	F	6-0	Elly	Muñoz	Sacred Heart Cathedral Prep	Tiana	Kylie Bautista	Sacred Heart Cathedral Prep
+girls	130		Cons. Round 1	1	F	3-0	Ella	Cokic	Sacred Heart Cathedral Prep	Saoirse	Pumar-Reid	Sacred Heart Cathedral Prep
+girls	130		Quarterfinal	0	F	3-0	Serena	Dimas	Healdsburg	Tiana	Kylie Bautista	Sacred Heart Cathedral Prep
+girls	130		Quarterfinal	0	F	3-0	Melanie	Feng	Mills	Elly	Muñoz	Sacred Heart Cathedral Prep
+girls	130		Quarterfinal	0	F	11-0	Alma	Alvord	George Washington	Amaya	Williams	Armijo
+girls	130		Quarterfinal	0	F	3-0	Kivian	Gracie	Heritage  (Brentwood)	Ella	Cokic	Sacred Heart Cathedral Prep
+girls	130		Champ. Round 1	0	T	25-9	Tiana	Kylie Bautista	Sacred Heart Cathedral Prep	Saoirse	Pumar-Reid	Sacred Heart Cathedral Prep
+girls	135		3rd Place Match	1	F	5-0	Alexa	Leon Zambrano	Napa	Kacey	Clark	San Marin
+girls	135		1st Place Match	0	F	3-6	Amari	Simmons	Heritage  (Brentwood)	Mya	McCutchan	Cloverdale
+girls	135		Semifinal	0	F	6-1	Mya	McCutchan	Cloverdale	Alexa	Leon Zambrano	Napa
+girls	135		Semifinal	0	F	3-0	Amari	Simmons	Heritage  (Brentwood)	Kacey	Clark	San Marin
+girls	135		Cons. Semi	1	F	11-1	Alexa	Leon Zambrano	Napa	Brooklynn	Kurzhals	Analy
+girls	135		Quarterfinal	0	D	14-8	Kacey	Clark	San Marin	Brooklynn	Kurzhals	Analy
+girls	140		3rd Place Match	1	F	7-0	Raquel	Cordova	Cloverdale	Mileen	Pabalan	Arroyo  (San Lorenzo)
+girls	140		1st Place Match	0	F	3-0	Jaycelin	Smith	Heritage  (Brentwood)	Shelby	Paoli	Analy
+girls	140		Semifinal	0	F	3-0	Shelby	Paoli	Analy	Jannelle	Simi	Napa
+girls	140		Semifinal	0	F	3-0	Jaycelin	Smith	Heritage  (Brentwood)	Raquel	Cordova	Cloverdale
+girls	140		Cons. Semi	1	F	9-0	Mileen	Pabalan	Arroyo  (San Lorenzo)	Jannelle	Simi	Napa
+girls	140		Cons. Semi	1	F	8-6	Raquel	Cordova	Cloverdale	Eleanor	Fox	San Marin
+girls	140		5th Place Match	1	F	9-1	Eleanor	Fox	San Marin	Jannelle	Simi	Napa
+girls	140		Cons. Round 2	1	M	10-2	Mileen	Pabalan	Arroyo  (San Lorenzo)	Ruby	Rodriguez	Oakland Military Institute
+girls	140		Quarterfinal	0	F	6-2	Shelby	Paoli	Analy	Eleanor	Fox	San Marin
+girls	140		Quarterfinal	0	F	3-1	Raquel	Cordova	Cloverdale	Mileen	Pabalan	Arroyo  (San Lorenzo)
+girls	140		Quarterfinal	0	F	3-0	Jaycelin	Smith	Heritage  (Brentwood)	Ruby	Rodriguez	Oakland Military Institute
+girls	145		3rd Place Match	1	F	6-3	Harmony	DeKeyrel	Credo	Isabella	La Voy	Sacred Heart Cathedral Prep
+girls	145		1st Place Match	0	F	7-0	Georgia	Emerson	Middletown	Arianna	Ricco	Analy
+girls	145		Semifinal	0	F	3-0	Arianna	Ricco	Analy	Andrea	Rodas	Heritage  (Brentwood)
+girls	145		Semifinal	0	F	4-9	Georgia	Emerson	Middletown	Harmony	DeKeyrel	Credo
+girls	145		Cons. Semi	1	F	5-0	Isabella	La Voy	Sacred Heart Cathedral Prep	Andrea	Rodas	Heritage  (Brentwood)
+girls	145		Quarterfinal	0	F	10-0	Harmony	DeKeyrel	Credo	Isabella	La Voy	Sacred Heart Cathedral Prep
+girls	155		3rd Place Match	1	F	10-1	Norah	Grigsby	Heritage  (Brentwood)	Chloe	Messer	Arroyo  (San Lorenzo)
+girls	155		1st Place Match	0	F	9-5	Catania	Dekeyrel	San Marin	Gianna	Hernandez	Newark Memorial
+girls	155		Semifinal	0	F	7-0	Gianna	Hernandez	Newark Memorial	Chloe	Messer	Arroyo  (San Lorenzo)
+girls	155		Semifinal	0	F	7-0	Catania	Dekeyrel	San Marin	Inary	Macias-Mendoza	Sacred Heart Cathedral Prep
+girls	155		Cons. Semi	1	F	3-0	Chloe	Messer	Arroyo  (San Lorenzo)	Madalynn	Thompson	Middletown
+girls	155		Cons. Semi	1	FF	0-0	Norah	Grigsby	Heritage  (Brentwood)	Inary	Macias-Mendoza	Sacred Heart Cathedral Prep
+girls	155		5th Place Match	1	INJ	0-0	Madalynn	Thompson	Middletown	Inary	Macias-Mendoza	Sacred Heart Cathedral Prep
+girls	155		Cons. Round 2	1	F	6-3	Madalynn	Thompson	Middletown	Arely	Torres	Napa
+girls	155		Cons. Round 1	1	F	3-0	Arely	Torres	Napa	Esmeralda	Castillejo-Chavez	Analy
+girls	155		Quarterfinal	0	D	16-14	Gianna	Hernandez	Newark Memorial	Norah	Grigsby	Heritage  (Brentwood)
+girls	155		Quarterfinal	0	F	3-0	Inary	Macias-Mendoza	Sacred Heart Cathedral Prep	Madalynn	Thompson	Middletown
+girls	155		Quarterfinal	0	F	3-0	Catania	Dekeyrel	San Marin	Arely	Torres	Napa
+girls	155		Champ. Round 1	0	F	3-0	Gianna	Hernandez	Newark Memorial	Esmeralda	Castillejo-Chavez	Analy
+girls	170		3rd Place Match	1	F	4-6	Genavieve	DeMauro	Piner	Elizabeth	Afoa	Abraham Lincoln (San Fran)
+girls	170		1st Place Match	0	F	3-0	Brooklyn	Tuttle	Heritage  (Brentwood)	Fernanda	Herrera-Perez	Arroyo  (San Lorenzo)
+girls	170		Semifinal	0	D	10-3	Fernanda	Herrera-Perez	Arroyo  (San Lorenzo)	Elizabeth	Afoa	Abraham Lincoln (San Fran)
+girls	170		Semifinal	0	F	2-3	Brooklyn	Tuttle	Heritage  (Brentwood)	Abryanna	Alfaro	Santa Rosa
+girls	170		Cons. Semi	1	F	11-1	Elizabeth	Afoa	Abraham Lincoln (San Fran)	Janiyah	Raney	Burton High School
+girls	170		Cons. Semi	1	INJ	7-5	Genavieve	DeMauro	Piner	Abryanna	Alfaro	Santa Rosa
+girls	170		5th Place Match	1	MF	0-0	Janiyah	Raney	Burton High School	Abryanna	Alfaro	Santa Rosa
+girls	170		Cons. Round 2	1	F	5-0	Janiyah	Raney	Burton High School	Brooklynn	Green	St Helena
+girls	170		Cons. Round 1	1	F	3-0	Genavieve	DeMauro	Piner	Yaritza	Madrigal	Newark Memorial
+girls	170		Quarterfinal	0	F	0-0	Fernanda	Herrera-Perez	Arroyo  (San Lorenzo)	Yaritza	Madrigal	Newark Memorial
+girls	170		Quarterfinal	0	F	0-3	Abryanna	Alfaro	Santa Rosa	Brooklynn	Green	St Helena
+girls	170		Quarterfinal	0	F	0-3	Brooklyn	Tuttle	Heritage  (Brentwood)	Janiyah	Raney	Burton High School
+girls	170		Champ. Round 1	0	F	3-0	Janiyah	Raney	Burton High School	Genavieve	DeMauro	Piner
+girls	190		3rd Place Match	1	F	3-0	Susana	Falani	Burton High School	Nathalia	Romo	San Marin
+girls	190		1st Place Match	0	F	3-0	Dasani	Thomas	Oakland Military Institute	Jocelyn	Conrado-Boslar	Novato
+girls	190		Semifinal	0	F	10-0	Dasani	Thomas	Oakland Military Institute	Stephanie	Hernandez Cortez	Napa
+girls	190		Semifinal	0	F	7-0	Jocelyn	Conrado-Boslar	Novato	Layla	Pulido	Piner
+girls	190		Cons. Semi	1	F	5-2	Susana	Falani	Burton High School	Stephanie	Hernandez Cortez	Napa
+girls	190		Cons. Semi	1	F	2-3	Nathalia	Romo	San Marin	Layla	Pulido	Piner
+girls	190		5th Place Match	1	F	3-2	Layla	Pulido	Piner	Stephanie	Hernandez Cortez	Napa
+girls	190		Cons. Round 2	1	MF	0-0	Nathalia	Romo	San Marin	Santiana	Williams	Santa Rosa
+girls	190		Quarterfinal	0	F	3-0	Dasani	Thomas	Oakland Military Institute	Santiana	Williams	Santa Rosa
+girls	190		Quarterfinal	0	F	2-3	Stephanie	Hernandez Cortez	Napa	Nathalia	Romo	San Marin
+girls	190		Quarterfinal	0	F	3-0	Jocelyn	Conrado-Boslar	Novato	Susana	Falani	Burton High School
+girls	235		1st Place Match	0	T	19-4	Kelailah	Johnson	Mills	Marysabela	Torres Tinoco	Oakland Military Institute

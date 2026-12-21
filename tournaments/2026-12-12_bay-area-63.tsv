@@ -1,0 +1,684 @@
+# event: Bay Area 63 (Castro Valley High School, Castro Valley)
+# date: 2026-12-12
+# source: flowrestling event-hub 16330401, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+# note: classes ran 1 lb over (growth allowance); mapped to the standard class
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	F	15-5	Karlo	Teodoro	Castro Valley	Jonathan	Escat	California
+boys	106	2	Champ. Round 1	0	F	3-0	Arjun	Pathak	Dougherty Valley	Maxwell	Franzen	Oakland Tech Senior H S
+boys	106	3	Champ. Round 1	0	F	6-7	Jorge	Ortiz-Arias	American Canyon	GERARD	GALLEGOS	Milpitas
+boys	106	4	Champ. Round 1	0	T	18-0	Alexander	Ledezma	Mt Diablo	Calvin	Cortes	Albany
+boys	106	5	Champ. Round 1	0	F	9-0	Paul	Pham	James Logan	Rohan	Cronin	Leland
+boys	106	6	Champ. Round 1	0	F	4-7	Aiden	Burley	Acalanes	Benedict	Cordova	Clayton Valley
+boys	106	167	Quarterfinal	0	F	7-0	Jayce	Realiza	Amador Valley	Karlo	Teodoro	Castro Valley
+boys	106	168	Quarterfinal	0	F	3-0	Jorge	Ortiz-Arias	American Canyon	Arjun	Pathak	Dougherty Valley
+boys	106	169	Quarterfinal	0	F	3-0	Alexander	Ledezma	Mt Diablo	Paul	Pham	James Logan
+boys	106	170	Quarterfinal	0	F	11-0	Julian	Platero	Washington	Aiden	Burley	Acalanes
+boys	106	171	Cons. Round 1	1	F	3-0	GERARD	GALLEGOS	Milpitas	Maxwell	Franzen	Oakland Tech Senior H S
+boys	106	172	Cons. Round 1	1	F	3-0	Calvin	Cortes	Albany	Rohan	Cronin	Leland
+boys	106	336	Cons. Round 2	1	T	21-5	Jonathan	Escat	California	Aiden	Burley	Acalanes
+boys	106	337	Cons. Round 2	1	F	5-6	GERARD	GALLEGOS	Milpitas	Paul	Pham	James Logan
+boys	106	338	Cons. Round 2	1	D	13-12	Calvin	Cortes	Albany	Arjun	Pathak	Dougherty Valley
+boys	106	339	Cons. Round 2	1	T	18-1	Benedict	Cordova	Clayton Valley	Karlo	Teodoro	Castro Valley
+boys	106	494	Semifinal	0	F	3-0	Jayce	Realiza	Amador Valley	Jorge	Ortiz-Arias	American Canyon
+boys	106	495	Semifinal	0	D	15-8	Julian	Platero	Washington	Alexander	Ledezma	Mt Diablo
+boys	106	496	Cons. Round 3	1	D	20-17	Jonathan	Escat	California	GERARD	GALLEGOS	Milpitas
+boys	106	497	Cons. Round 3	1	F	8-4	Benedict	Cordova	Clayton Valley	Calvin	Cortes	Albany
+boys	106	601	Cons. Semi	1	T	17-2	Jonathan	Escat	California	Jorge	Ortiz-Arias	American Canyon
+boys	106	602	Cons. Semi	1	T	17-0	Benedict	Cordova	Clayton Valley	Alexander	Ledezma	Mt Diablo
+boys	106	616	1st Place Match	0	F	3-0	Jayce	Realiza	Amador Valley	Julian	Platero	Washington
+boys	106	643	3rd Place Match	1	F	5-7	Benedict	Cordova	Clayton Valley	Jonathan	Escat	California
+boys	106	683	5th Place Match	1	F	3-0	Alexander	Ledezma	Mt Diablo	Jorge	Ortiz-Arias	American Canyon
+boys	113	12	Champ. Round 1	0	F	6-4	Lucas	Breed	Emerald High School	Koby	Martinez	Sonoma Valley
+boys	113	13	Champ. Round 1	0	T	18-0	Gavin	Rey Pinlac	Milpitas	Max	Avila	Alameda
+boys	113	14	Champ. Round 1	0	F	6-1	Graham	Stolle	Washington	Abraheem	Ismail	Deer Valley
+boys	113	15	Champ. Round 1	0	F	14-16	Dominic	Manto	Castro Valley	Caleb	Solis	Clayton Valley
+boys	113	16	Champ. Round 1	0	D	10-9	Fernando	Rayas	Waterford	Tri	Ho	Kimball
+boys	113	17	Champ. Round 1	0	F	7-12	Darien	Tran	Tennyson	Ralph	Lazaro	Dougherty Valley
+boys	113	18	Champ. Round 1	0	F	7-0	Aaron	Tan	De Anza	Christian	Yip	Milpitas
+boys	113	19	Champ. Round 1	0	F	7-0	Annan	W Ngo	Silver Creek	Aidan	Bickford	Hayward
+boys	113	178	Champ. Round 2	0	T	21-4	Elham	Hashimi	Livermore	Lucas	Breed	Emerald High School
+boys	113	179	Champ. Round 2	0	F	10-0	Gavin	Rey Pinlac	Milpitas	Darrion	Huff	Antioch Senior
+boys	113	180	Champ. Round 2	0	T	15-0	Landon	Ormonde	Hilmar	Graham	Stolle	Washington
+boys	113	181	Champ. Round 2	0	F	6-1	Noah	Espinoza	Central Catholic	Dominic	Manto	Castro Valley
+boys	113	182	Champ. Round 2	0	F	12-3	Jayden	Dacanay	James Logan	Fernando	Rayas	Waterford
+boys	113	183	Champ. Round 2	0	F	24-11	Jaden	Antonio	Pittsburg Senior	Darien	Tran	Tennyson
+boys	113	184	Champ. Round 2	0	F	3-0	Aaron	Tan	De Anza	Frank	Westmoreland	Amador Valley
+boys	113	185	Champ. Round 2	0	F	10-0	Titus	Khamjoi	St. Mary`s	Annan	W Ngo	Silver Creek
+boys	113	340	Quarterfinal	0	T	19-4	Elham	Hashimi	Livermore	Gavin	Rey Pinlac	Milpitas
+boys	113	341	Quarterfinal	0	D	8-3	Noah	Espinoza	Central Catholic	Landon	Ormonde	Hilmar
+boys	113	342	Quarterfinal	0	F	5-1	Jayden	Dacanay	James Logan	Jaden	Antonio	Pittsburg Senior
+boys	113	343	Quarterfinal	0	F	9-0	Titus	Khamjoi	St. Mary`s	Aaron	Tan	De Anza
+boys	113	344	Cons. Round 2	1	D	11-6	Lucas	Breed	Emerald High School	Darrion	Huff	Antioch Senior
+boys	113	345	Cons. Round 2	1	M	14-0	Dominic	Manto	Castro Valley	Graham	Stolle	Washington
+boys	113	346	Cons. Round 2	1	T	19-4	Darien	Tran	Tennyson	Fernando	Rayas	Waterford
+boys	113	347	Cons. Round 2	1	T	16-1	Annan	W Ngo	Silver Creek	Frank	Westmoreland	Amador Valley
+boys	113	348	Cons. Round 2	1	D	3-1	Koby	Martinez	Sonoma Valley	Max	Avila	Alameda
+boys	113	349	Cons. Round 2	1	F	6-0	Abraheem	Ismail	Deer Valley	Caleb	Solis	Clayton Valley
+boys	113	350	Cons. Round 2	1	F	11-2	Ralph	Lazaro	Dougherty Valley	Tri	Ho	Kimball
+boys	113	351	Cons. Round 2	1	F	12-0	Christian	Yip	Milpitas	Aidan	Bickford	Hayward
+boys	113	498	Semifinal	0	M	16-3	Elham	Hashimi	Livermore	Noah	Espinoza	Central Catholic
+boys	113	499	Semifinal	0	D	17-10	Titus	Khamjoi	St. Mary`s	Jayden	Dacanay	James Logan
+boys	113	500	Cons. Round 3	1	F	7-0	Landon	Ormonde	Hilmar	Gavin	Rey Pinlac	Milpitas
+boys	113	501	Cons. Round 3	1	D	14-8	Jaden	Antonio	Pittsburg Senior	Aaron	Tan	De Anza
+boys	113	502	Cons. Round 3	1	D	13-8	Lucas	Breed	Emerald High School	Dominic	Manto	Castro Valley
+boys	113	503	Cons. Round 3	1	F	3-0	Annan	W Ngo	Silver Creek	Darien	Tran	Tennyson
+boys	113	504	Cons. Round 3	1	F	2-11	Koby	Martinez	Sonoma Valley	Abraheem	Ismail	Deer Valley
+boys	113	505	Cons. Round 3	1	F	8-4	Christian	Yip	Milpitas	Ralph	Lazaro	Dougherty Valley
+boys	113	603	1st Place Match	0	T	20-4	Elham	Hashimi	Livermore	Titus	Khamjoi	St. Mary`s
+boys	113	617	3rd Place Match	1	D	7-6	Noah	Espinoza	Central Catholic	Jayden	Dacanay	James Logan
+boys	113	630	5th Place Match	1	F	10-0	Landon	Ormonde	Hilmar	Jaden	Antonio	Pittsburg Senior
+boys	113	644	Consolation 1st	1	T	18-2	Annan	W Ngo	Silver Creek	Lucas	Breed	Emerald High School
+boys	113	645	Consolation 1st	1	F	1-0	Christian	Yip	Milpitas	Koby	Martinez	Sonoma Valley
+boys	113	646	7th Place Match	1	F	5-4	Aaron	Tan	De Anza	Gavin	Rey Pinlac	Milpitas
+boys	120	20	Champ. Round 1	0	F	3-0	Brandon	Bolanos	Liberty	Joseph	Contreras	Hayward
+boys	120	21	Champ. Round 1	0	T	17-0	Winston	Tran	Silver Creek	Avinash	Watts	Albany
+boys	120	22	Champ. Round 1	0	F	10-2	Nick	Nigro	Amador Valley	Charlie	Ziehn	Acalanes
+boys	120	23	Champ. Round 1	0	F	8-1	Massi	Nawabi	James Logan	Phoenix	Flores	Milpitas
+boys	120	24	Champ. Round 1	0	F	3-0	Xander	Figueiredo	Central Catholic	Gavin	J. Palmer	Maria Carrillo
+boys	120	25	Champ. Round 1	0	F	7-0	Colin	Alderete	Castro Valley	Cole	De La Mater	Angelo Rodriguez
+boys	120	26	Champ. Round 1	0	F	3-0	Ishanth	Nirudhodi	Emerald High School	Elijah	Salazar	American Canyon
+boys	120	27	Champ. Round 1	0	T	18-0	CYLISS	FARAGE	Leland	Jace	Sadorra	Central Catholic
+boys	120	28	Champ. Round 1	0	F	7-0	Nikolai	Soriano	Dos Palos	Nathan	Clarke	Alameda
+boys	120	186	Champ. Round 2	0	F	3-0	Cody	Holtberg	St. Mary`s	Brandon	Bolanos	Liberty
+boys	120	187	Champ. Round 2	0	F	6-1	Winston	Tran	Silver Creek	Nick	Nigro	Amador Valley
+boys	120	188	Champ. Round 2	0	D	7-3	Massi	Nawabi	James Logan	Nathan	Chow	California
+boys	120	189	Champ. Round 2	0	F	4-0	Xander	Figueiredo	Central Catholic	Brandon	Lin	Dougherty Valley
+boys	120	190	Champ. Round 2	0	T	17-2	Colton	Doan	Encinal	Colin	Alderete	Castro Valley
+boys	120	191	Champ. Round 2	0	T	18-0	Ezra	Valenzuela	Berkeley	Ishanth	Nirudhodi	Emerald High School
+boys	120	192	Champ. Round 2	0	T	18-0	CYLISS	FARAGE	Leland	Matthew	Demonteverde	Mt Diablo
+boys	120	193	Champ. Round 2	0	F	3-0	Gavin	Guevara	Clayton Valley	Nikolai	Soriano	Dos Palos
+boys	120	194	Cons. Round 1	1	T	20-2	Charlie	Ziehn	Acalanes	Avinash	Watts	Albany
+boys	120	352	Quarterfinal	0	F	8-3	Cody	Holtberg	St. Mary`s	Winston	Tran	Silver Creek
+boys	120	353	Quarterfinal	0	D	13-9	Xander	Figueiredo	Central Catholic	Massi	Nawabi	James Logan
+boys	120	354	Quarterfinal	0	T	20-1	Colton	Doan	Encinal	Ezra	Valenzuela	Berkeley
+boys	120	355	Quarterfinal	0	F	9-5	Gavin	Guevara	Clayton Valley	CYLISS	FARAGE	Leland
+boys	120	356	Cons. Round 2	1	F	3-0	Nick	Nigro	Amador Valley	Brandon	Bolanos	Liberty
+boys	120	357	Cons. Round 2	1	D	9-6	Nathan	Chow	California	Brandon	Lin	Dougherty Valley
+boys	120	358	Cons. Round 2	1	F	10-0	Colin	Alderete	Castro Valley	Ishanth	Nirudhodi	Emerald High School
+boys	120	359	Cons. Round 2	1	M	11-1	Nikolai	Soriano	Dos Palos	Matthew	Demonteverde	Mt Diablo
+boys	120	360	Cons. Round 2	1	F	8-0	Charlie	Ziehn	Acalanes	Joseph	Contreras	Hayward
+boys	120	361	Cons. Round 2	1	D	12-9	Phoenix	Flores	Milpitas	Gavin	J. Palmer	Maria Carrillo
+boys	120	362	Cons. Round 2	1	F	6-0	Cole	De La Mater	Angelo Rodriguez	Elijah	Salazar	American Canyon
+boys	120	363	Cons. Round 2	1	F	6-1	Nathan	Clarke	Alameda	Jace	Sadorra	Central Catholic
+boys	120	506	Semifinal	0	M	10-0	Cody	Holtberg	St. Mary`s	Xander	Figueiredo	Central Catholic
+boys	120	507	Semifinal	0	M	14-6	Colton	Doan	Encinal	Gavin	Guevara	Clayton Valley
+boys	120	508	Cons. Round 3	1	F	13-10	Massi	Nawabi	James Logan	Winston	Tran	Silver Creek
+boys	120	509	Cons. Round 3	1	F	7-4	Ezra	Valenzuela	Berkeley	CYLISS	FARAGE	Leland
+boys	120	510	Cons. Round 3	1	F	12-2	Nathan	Chow	California	Nick	Nigro	Amador Valley
+boys	120	511	Cons. Round 3	1	F	9-4	Colin	Alderete	Castro Valley	Nikolai	Soriano	Dos Palos
+boys	120	512	Cons. Round 3	1	M	15-5	Phoenix	Flores	Milpitas	Charlie	Ziehn	Acalanes
+boys	120	513	Cons. Round 3	1	D	9-2	Nathan	Clarke	Alameda	Cole	De La Mater	Angelo Rodriguez
+boys	120	604	1st Place Match	0	F	9-1	Cody	Holtberg	St. Mary`s	Colton	Doan	Encinal
+boys	120	618	3rd Place Match	1	F	3-3	Xander	Figueiredo	Central Catholic	Gavin	Guevara	Clayton Valley
+boys	120	631	5th Place Match	1	F	3-0	Massi	Nawabi	James Logan	Ezra	Valenzuela	Berkeley
+boys	120	647	Consolation 1st	1	F	15-3	Nathan	Chow	California	Colin	Alderete	Castro Valley
+boys	120	648	Consolation 1st	1	MF	4-0	Phoenix	Flores	Milpitas	Nathan	Clarke	Alameda
+boys	120	649	7th Place Match	1	M	19-5	CYLISS	FARAGE	Leland	Winston	Tran	Silver Creek
+boys	126	29	Champ. Round 1	0	F	10-1	Almas	Shirzad	Mt Diablo	IAN	YOON	Leland
+boys	126	30	Champ. Round 1	0	M	10-1	Keelan	Bailie	Maria Carrillo	Rey	Ryuu Ramirez	Jesse Bethel High School
+boys	126	31	Champ. Round 1	0	M	9-1	Giovanni	Del Monte	Liberty	Wager	Kovac	Oakland Tech Senior H S
+boys	126	32	Champ. Round 1	0	F	7-0	Luke	Staley	Amador Valley	Landon	Bautista	James Logan
+boys	126	33	Champ. Round 1	0	T	17-1	Lorenzo	Doria-Snyder	Angelo Rodriguez	Omar	Roohullah	Clayton Valley
+boys	126	34	Champ. Round 1	0	F	7-0	Branden	Ramirez	Antioch Senior	Joseph	Figueroa	Central Catholic
+boys	126	35	Champ. Round 1	0	D	16-9	Conor	Diggins	Sonoma Valley	Evin	Griggs	Hayward
+boys	126	36	Champ. Round 1	0	F	8-15	David	Moreno	American Canyon	Kawika	Roy	Silver Creek
+boys	126	37	Champ. Round 1	0	D	6-5	Alexis	Torres	Pittsburg Senior	Marcus	Dalander	Alameda
+boys	126	38	Champ. Round 1	0	FF	0-0	Jude	Burke	Redwood Christian High School	Esar	Hedayati	Dougherty Valley
+boys	126	39	Champ. Round 1	0	T	17-0	Eli	Ramirez	Dos Palos	Izaiah	Fuentes	Skyline
+boys	126	40	Champ. Round 1	0	F	3-0	Freddie	Salamy	Dublin	Hirsch	Peters	Acalanes
+boys	126	41	Champ. Round 1	0	F	5-0	Tristan	Desrosier	Castro Valley	Vince	Perez	Waterford
+boys	126	42	Champ. Round 1	0	T	17-1	Arlo	Gonzalez	Silver Creek	Owen	Basilio	Monte Vista
+boys	126	43	Champ. Round 1	0	T	18-3	Jordan	Baniqued	De Anza	Omar	Espinoza	Mt Eden
+boys	126	44	Champ. Round 1	0	F	7-0	Urijah	Flores	Milpitas	Marcos	Villasenor	Tennyson
+boys	126	195	Champ. Round 2	0	F	7-0	Almas	Shirzad	Mt Diablo	Keelan	Bailie	Maria Carrillo
+boys	126	196	Champ. Round 2	0	F	3-0	Luke	Staley	Amador Valley	Giovanni	Del Monte	Liberty
+boys	126	197	Champ. Round 2	0	D	6-3	Lorenzo	Doria-Snyder	Angelo Rodriguez	Branden	Ramirez	Antioch Senior
+boys	126	198	Champ. Round 2	0	F	3-0	David	Moreno	American Canyon	Conor	Diggins	Sonoma Valley
+boys	126	199	Champ. Round 2	0	F	14-3	Alexis	Torres	Pittsburg Senior	Jude	Burke	Redwood Christian High School
+boys	126	200	Champ. Round 2	0	D	9-6	Freddie	Salamy	Dublin	Eli	Ramirez	Dos Palos
+boys	126	201	Champ. Round 2	0	T	19-3	Tristan	Desrosier	Castro Valley	Arlo	Gonzalez	Silver Creek
+boys	126	202	Champ. Round 2	0	T	15-0	Urijah	Flores	Milpitas	Jordan	Baniqued	De Anza
+boys	126	203	Cons. Round 1	1	D	6-1	Rey	Ryuu Ramirez	Jesse Bethel High School	IAN	YOON	Leland
+boys	126	204	Cons. Round 1	1	F	4-5	Wager	Kovac	Oakland Tech Senior H S	Landon	Bautista	James Logan
+boys	126	205	Cons. Round 1	1	F	9-0	Joseph	Figueroa	Central Catholic	Omar	Roohullah	Clayton Valley
+boys	126	206	Cons. Round 1	1	T	17-1	Kawika	Roy	Silver Creek	Evin	Griggs	Hayward
+boys	126	207	Cons. Round 1	1	FF	0-0	Marcus	Dalander	Alameda	Esar	Hedayati	Dougherty Valley
+boys	126	208	Cons. Round 1	1	F	2-3	Izaiah	Fuentes	Skyline	Hirsch	Peters	Acalanes
+boys	126	209	Cons. Round 1	1	F	6-2	Owen	Basilio	Monte Vista	Vince	Perez	Waterford
+boys	126	210	Cons. Round 1	1	F	13-1	Omar	Espinoza	Mt Eden	Marcos	Villasenor	Tennyson
+boys	126	364	Quarterfinal	0	F	3-0	Almas	Shirzad	Mt Diablo	Luke	Staley	Amador Valley
+boys	126	365	Quarterfinal	0	D	20-16	Lorenzo	Doria-Snyder	Angelo Rodriguez	David	Moreno	American Canyon
+boys	126	366	Quarterfinal	0	T	21-4	Freddie	Salamy	Dublin	Alexis	Torres	Pittsburg Senior
+boys	126	367	Quarterfinal	0	D	13-10	Tristan	Desrosier	Castro Valley	Urijah	Flores	Milpitas
+boys	126	368	Cons. Round 2	1	F	11-1	Keelan	Bailie	Maria Carrillo	Giovanni	Del Monte	Liberty
+boys	126	369	Cons. Round 2	1	T	17-0	Branden	Ramirez	Antioch Senior	Conor	Diggins	Sonoma Valley
+boys	126	370	Cons. Round 2	1	D	11-5	Eli	Ramirez	Dos Palos	Jude	Burke	Redwood Christian High School
+boys	126	371	Cons. Round 2	1	T	17-1	Arlo	Gonzalez	Silver Creek	Jordan	Baniqued	De Anza
+boys	126	372	Cons. Round 2	1	D	12-5	Rey	Ryuu Ramirez	Jesse Bethel High School	Wager	Kovac	Oakland Tech Senior H S
+boys	126	373	Cons. Round 2	1	F	21-7	Kawika	Roy	Silver Creek	Joseph	Figueroa	Central Catholic
+boys	126	374	Cons. Round 2	1	T	15-0	Marcus	Dalander	Alameda	Izaiah	Fuentes	Skyline
+boys	126	375	Cons. Round 2	1	F	6-1	Omar	Espinoza	Mt Eden	Owen	Basilio	Monte Vista
+boys	126	514	Semifinal	0	F	7-0	Almas	Shirzad	Mt Diablo	Lorenzo	Doria-Snyder	Angelo Rodriguez
+boys	126	515	Semifinal	0	T	20-1	Tristan	Desrosier	Castro Valley	Freddie	Salamy	Dublin
+boys	126	516	Cons. Round 3	1	F	2-10	David	Moreno	American Canyon	Luke	Staley	Amador Valley
+boys	126	517	Cons. Round 3	1	F	7-1	Urijah	Flores	Milpitas	Alexis	Torres	Pittsburg Senior
+boys	126	518	Cons. Round 3	1	F	10-3	Branden	Ramirez	Antioch Senior	Keelan	Bailie	Maria Carrillo
+boys	126	519	Cons. Round 3	1	D	11-7	Arlo	Gonzalez	Silver Creek	Eli	Ramirez	Dos Palos
+boys	126	520	Cons. Round 3	1	F	3-0	Kawika	Roy	Silver Creek	Rey	Ryuu Ramirez	Jesse Bethel High School
+boys	126	521	Cons. Round 3	1	M	14-1	Marcus	Dalander	Alameda	Omar	Espinoza	Mt Eden
+boys	126	605	1st Place Match	0	F	11-5	Almas	Shirzad	Mt Diablo	Tristan	Desrosier	Castro Valley
+boys	126	619	3rd Place Match	1	D	1-0	Lorenzo	Doria-Snyder	Angelo Rodriguez	Freddie	Salamy	Dublin
+boys	126	632	5th Place Match	1	D	16-13	David	Moreno	American Canyon	Urijah	Flores	Milpitas
+boys	126	650	Consolation 1st	1	T	15-0	Arlo	Gonzalez	Silver Creek	Branden	Ramirez	Antioch Senior
+boys	126	651	Consolation 1st	1	MF	0-0	Kawika	Roy	Silver Creek	Marcus	Dalander	Alameda
+boys	126	652	7th Place Match	1	F	7-0	Luke	Staley	Amador Valley	Alexis	Torres	Pittsburg Senior
+boys	132	7	Prelim	0	T	23-5	Miguel	Arevalo	Maria Carrillo	Mason	McGrath	San Ramon Valley
+boys	132	8	Prelim	0	D	11-8	Jayden	A Hoang	Silver Creek	Jan	Pierre Dela Cruz	Central Catholic
+boys	132	45	Champ. Round 1	0	T	23-6	Eliazar	Valdez	Central Catholic	Andrew	Herrera	Liberty
+boys	132	46	Champ. Round 1	0	T	17-2	Miguel	Arevalo	Maria Carrillo	Henry	Odell	Washington
+boys	132	47	Champ. Round 1	0	F	3-0	Hunter	Vidal	James Logan	Keilan	DiDonna	Alameda
+boys	132	48	Champ. Round 1	0	F	3-0	Rocco	Betti	Monte Vista	Brian	Hsu	Hayward
+boys	132	49	Champ. Round 1	0	D	12-9	Peter	Togonon	St Patrick - St Vincent	Lucas	Obenza	Milpitas
+boys	132	50	Champ. Round 1	0	F	10-6	Michael	Ramos	Mt Eden	Vivaan	Ghafourpour	Livermore
+boys	132	51	Champ. Round 1	0	T	20-2	Fernando	Morales V	St. Mary`s	Antonio	Mabutas	Liberty
+boys	132	52	Champ. Round 1	0	F	5-0	Jaxon	Ziehn	Miramonte	Angel	Ramirez	Fremont  (Oakland)
+boys	132	53	Champ. Round 1	0	F	3-0	Jonathan	Noguera	Clayton Valley	Juan	Santos	Silver Creek
+boys	132	54	Champ. Round 1	0	F	3-0	Ashton	Wong	California	Joshua	Phillips	Berkeley
+boys	132	55	Champ. Round 1	0	F	3-0	Justus	Go	American Canyon	Daniel	Song	Foothill  (Pleasanton)
+boys	132	56	Champ. Round 1	0	T	22-4	Jaxen	Garcia	Encinal	Ivan	Arroyo	Tennyson
+boys	132	57	Champ. Round 1	0	D	9-2	Angel	Gonzalez	Dos Palos	Greyson	Sit	Athenian
+boys	132	58	Champ. Round 1	0	T	19-2	Derek	Wang	Dougherty Valley	Rayyan	Dawood	Emerald High School
+boys	132	59	Champ. Round 1	0	F	5-11	Jayden	A Hoang	Silver Creek	Ethan	Leiz	Angelo Rodriguez
+boys	132	60	Champ. Round 1	0	F	15-2	Aidan	Jeong	Castro Valley	Maddox	Grilli	San Ramon Valley
+boys	132	173	Prelim	0	M	11-3	Mason	McGrath	San Ramon Valley	Juan	Santos	Silver Creek
+boys	132	174	Prelim	0	M	13-5	Jan	Pierre Dela Cruz	Central Catholic	Vivaan	Ghafourpour	Livermore
+boys	132	211	Champ. Round 2	0	F	12-3	Eliazar	Valdez	Central Catholic	Miguel	Arevalo	Maria Carrillo
+boys	132	212	Champ. Round 2	0	F	3-0	Rocco	Betti	Monte Vista	Hunter	Vidal	James Logan
+boys	132	213	Champ. Round 2	0	D	9-4	Peter	Togonon	St Patrick - St Vincent	Michael	Ramos	Mt Eden
+boys	132	214	Champ. Round 2	0	D	7-2	Fernando	Morales V	St. Mary`s	Jaxon	Ziehn	Miramonte
+boys	132	215	Champ. Round 2	0	D	11-6	Ashton	Wong	California	Jonathan	Noguera	Clayton Valley
+boys	132	216	Champ. Round 2	0	D	13-10	Jaxen	Garcia	Encinal	Justus	Go	American Canyon
+boys	132	217	Champ. Round 2	0	T	15-0	Derek	Wang	Dougherty Valley	Angel	Gonzalez	Dos Palos
+boys	132	218	Champ. Round 2	0	F	13-2	Aidan	Jeong	Castro Valley	Jayden	A Hoang	Silver Creek
+boys	132	219	Cons. Round 1	1	F	6-2	Henry	Odell	Washington	Andrew	Herrera	Liberty
+boys	132	220	Cons. Round 1	1	F	3-3	Keilan	DiDonna	Alameda	Brian	Hsu	Hayward
+boys	132	221	Cons. Round 1	1	M	14-2	Jan	Pierre Dela Cruz	Central Catholic	Lucas	Obenza	Milpitas
+boys	132	222	Cons. Round 1	1	F	3-0	Antonio	Mabutas	Liberty	Angel	Ramirez	Fremont  (Oakland)
+boys	132	223	Cons. Round 1	1	T	18-0	Mason	McGrath	San Ramon Valley	Joshua	Phillips	Berkeley
+boys	132	224	Cons. Round 1	1	T	16-0	Ivan	Arroyo	Tennyson	Daniel	Song	Foothill  (Pleasanton)
+boys	132	225	Cons. Round 1	1	T	16-1	Rayyan	Dawood	Emerald High School	Greyson	Sit	Athenian
+boys	132	226	Cons. Round 1	1	M	18-6	Ethan	Leiz	Angelo Rodriguez	Maddox	Grilli	San Ramon Valley
+boys	132	376	Quarterfinal	0	T	20-3	Eliazar	Valdez	Central Catholic	Rocco	Betti	Monte Vista
+boys	132	377	Quarterfinal	0	T	18-2	Fernando	Morales V	St. Mary`s	Peter	Togonon	St Patrick - St Vincent
+boys	132	378	Quarterfinal	0	M	17-4	Ashton	Wong	California	Jaxen	Garcia	Encinal
+boys	132	379	Quarterfinal	0	T	17-2	Aidan	Jeong	Castro Valley	Derek	Wang	Dougherty Valley
+boys	132	380	Cons. Round 2	1	T	20-2	Miguel	Arevalo	Maria Carrillo	Hunter	Vidal	James Logan
+boys	132	381	Cons. Round 2	1	T	17-0	Jaxon	Ziehn	Miramonte	Michael	Ramos	Mt Eden
+boys	132	382	Cons. Round 2	1	T	16-0	Jonathan	Noguera	Clayton Valley	Justus	Go	American Canyon
+boys	132	383	Cons. Round 2	1	M	11-1	Jayden	A Hoang	Silver Creek	Angel	Gonzalez	Dos Palos
+boys	132	384	Cons. Round 2	1	F	3-0	Keilan	DiDonna	Alameda	Henry	Odell	Washington
+boys	132	385	Cons. Round 2	1	F	1-0	Jan	Pierre Dela Cruz	Central Catholic	Antonio	Mabutas	Liberty
+boys	132	386	Cons. Round 2	1	F	14-9	Ivan	Arroyo	Tennyson	Mason	McGrath	San Ramon Valley
+boys	132	387	Cons. Round 2	1	F	10-1	Rayyan	Dawood	Emerald High School	Ethan	Leiz	Angelo Rodriguez
+boys	132	522	Semifinal	0	T	19-4	Eliazar	Valdez	Central Catholic	Fernando	Morales V	St. Mary`s
+boys	132	523	Semifinal	0	D	1-0	Aidan	Jeong	Castro Valley	Ashton	Wong	California
+boys	132	524	Cons. Round 3	1	T	16-1	Rocco	Betti	Monte Vista	Peter	Togonon	St Patrick - St Vincent
+boys	132	525	Cons. Round 3	1	M	11-2	Derek	Wang	Dougherty Valley	Jaxen	Garcia	Encinal
+boys	132	526	Cons. Round 3	1	F	3-0	Miguel	Arevalo	Maria Carrillo	Jaxon	Ziehn	Miramonte
+boys	132	527	Cons. Round 3	1	T	18-2	Jonathan	Noguera	Clayton Valley	Jayden	A Hoang	Silver Creek
+boys	132	528	Cons. Round 3	1	M	12-0	Jan	Pierre Dela Cruz	Central Catholic	Keilan	DiDonna	Alameda
+boys	132	529	Cons. Round 3	1	D	13-7	Rayyan	Dawood	Emerald High School	Ivan	Arroyo	Tennyson
+boys	132	606	1st Place Match	0	T	18-2	Eliazar	Valdez	Central Catholic	Aidan	Jeong	Castro Valley
+boys	132	620	3rd Place Match	1	M	13-3	Ashton	Wong	California	Fernando	Morales V	St. Mary`s
+boys	132	633	5th Place Match	1	F	13-0	Rocco	Betti	Monte Vista	Derek	Wang	Dougherty Valley
+boys	132	653	Consolation 1st	1	F	10-2	Jonathan	Noguera	Clayton Valley	Miguel	Arevalo	Maria Carrillo
+boys	132	654	Consolation 1st	1	F	6-1	Rayyan	Dawood	Emerald High School	Jan	Pierre Dela Cruz	Central Catholic
+boys	132	655	7th Place Match	1	F	14-7	Jaxen	Garcia	Encinal	Peter	Togonon	St Patrick - St Vincent
+boys	138	61	Champ. Round 1	0	D	12-9	Auston	Nguyen	Milpitas	Gael	Mercado	Waterford
+boys	138	62	Champ. Round 1	0	T	16-0	Arkar	Hein	James Logan	Leonardo	Escobar	Kimball
+boys	138	63	Champ. Round 1	0	T	18-0	George	Brumm III	Washington	Jaden	Nguyen	Castro Valley
+boys	138	64	Champ. Round 1	0	T	19-3	Mason	Ozuna	Pittsburg Senior	Nick	Hammons	Acalanes
+boys	138	65	Champ. Round 1	0	F	13-7	Jose	Munoz	Hayward	Terrence	Li	Burlingame
+boys	138	66	Champ. Round 1	0	D	8-7	Scotty	Emery	Hilmar	Preston	Carter	American Canyon
+boys	138	67	Champ. Round 1	0	F	3-0	Yasir	Amin	Dublin	Eddie	Linscheid	Liberty
+boys	138	68	Champ. Round 1	0	T	15-0	Nicholas	Murray	Livermore	Xavier	Serrano	Dos Palos
+boys	138	69	Champ. Round 1	0	T	19-3	Xavior	Sanchez	Dougherty Valley	Waris	Pandher	Athenian
+boys	138	70	Champ. Round 1	0	T	23-5	Joe	Taddeo	Monte Vista	Juan	sotelo	Fremont  (Oakland)
+boys	138	71	Champ. Round 1	0	T	17-0	Shane	McGrath	San Ramon Valley	Ryan	Hackett	Leland
+boys	138	72	Champ. Round 1	0	F	6-0	Andrew	Grubbs	San Lorenzo	Kenzo	Donaldo	Campolindo
+boys	138	73	Champ. Round 1	0	F	5-0	Evan	Hawks-Garcia	Maria Carrillo	Ethan	Ackermann	California
+boys	138	74	Champ. Round 1	0	F	4-4	Zayd	Barukzai	Amador Valley	Jeremy	Hernandez	Castro Valley
+boys	138	75	Champ. Round 1	0	F	6-1	Joshua	Pullins	Antioch Senior	Mitansh	Singh	Silver Creek
+boys	138	227	Champ. Round 2	0	T	18-1	Ramon	Alavi	Amador Valley	Auston	Nguyen	Milpitas
+boys	138	228	Champ. Round 2	0	D	1-0	George	Brumm III	Washington	Arkar	Hein	James Logan
+boys	138	229	Champ. Round 2	0	T	19-3	Mason	Ozuna	Pittsburg Senior	Jose	Munoz	Hayward
+boys	138	230	Champ. Round 2	0	M	12-3	Scotty	Emery	Hilmar	Yasir	Amin	Dublin
+boys	138	231	Champ. Round 2	0	D	13-8	Xavior	Sanchez	Dougherty Valley	Nicholas	Murray	Livermore
+boys	138	232	Champ. Round 2	0	F	3-0	Shane	McGrath	San Ramon Valley	Joe	Taddeo	Monte Vista
+boys	138	233	Champ. Round 2	0	F	8-1	Evan	Hawks-Garcia	Maria Carrillo	Andrew	Grubbs	San Lorenzo
+boys	138	234	Champ. Round 2	0	F	3-0	Joshua	Pullins	Antioch Senior	Zayd	Barukzai	Amador Valley
+boys	138	235	Cons. Round 1	1	F	6-0	Jaden	Nguyen	Castro Valley	Leonardo	Escobar	Kimball
+boys	138	236	Cons. Round 1	1	F	8-10	Terrence	Li	Burlingame	Nick	Hammons	Acalanes
+boys	138	237	Cons. Round 1	1	T	17-1	Preston	Carter	American Canyon	Eddie	Linscheid	Liberty
+boys	138	238	Cons. Round 1	1	F	6-0	Xavier	Serrano	Dos Palos	Waris	Pandher	Athenian
+boys	138	239	Cons. Round 1	1	FF	0-0	Ryan	Hackett	Leland	Juan	sotelo	Fremont  (Oakland)
+boys	138	240	Cons. Round 1	1	T	15-0	Ethan	Ackermann	California	Kenzo	Donaldo	Campolindo
+boys	138	241	Cons. Round 1	1	F	4-0	Mitansh	Singh	Silver Creek	Jeremy	Hernandez	Castro Valley
+boys	138	388	Quarterfinal	0	F	13-7	Ramon	Alavi	Amador Valley	George	Brumm III	Washington
+boys	138	389	Quarterfinal	0	T	19-4	Mason	Ozuna	Pittsburg Senior	Scotty	Emery	Hilmar
+boys	138	390	Quarterfinal	0	F	3-0	Shane	McGrath	San Ramon Valley	Xavior	Sanchez	Dougherty Valley
+boys	138	391	Quarterfinal	0	F	9-2	Joshua	Pullins	Antioch Senior	Evan	Hawks-Garcia	Maria Carrillo
+boys	138	392	Cons. Round 2	1	M	11-1	Arkar	Hein	James Logan	Auston	Nguyen	Milpitas
+boys	138	393	Cons. Round 2	1	F	13-0	Yasir	Amin	Dublin	Jose	Munoz	Hayward
+boys	138	394	Cons. Round 2	1	T	15-0	Nicholas	Murray	Livermore	Joe	Taddeo	Monte Vista
+boys	138	395	Cons. Round 2	1	F	9-0	Zayd	Barukzai	Amador Valley	Andrew	Grubbs	San Lorenzo
+boys	138	396	Cons. Round 2	1	M	17-4	Jaden	Nguyen	Castro Valley	Gael	Mercado	Waterford
+boys	138	397	Cons. Round 2	1	M	10-0	Preston	Carter	American Canyon	Terrence	Li	Burlingame
+boys	138	398	Cons. Round 2	1	F	4-5	Ryan	Hackett	Leland	Xavier	Serrano	Dos Palos
+boys	138	399	Cons. Round 2	1	F	8-0	Mitansh	Singh	Silver Creek	Ethan	Ackermann	California
+boys	138	530	Semifinal	0	F	18-4	Mason	Ozuna	Pittsburg Senior	Ramon	Alavi	Amador Valley
+boys	138	531	Semifinal	0	D	10-4	Shane	McGrath	San Ramon Valley	Joshua	Pullins	Antioch Senior
+boys	138	532	Cons. Round 3	1	F	3-0	George	Brumm III	Washington	Scotty	Emery	Hilmar
+boys	138	533	Cons. Round 3	1	D	11-4	Evan	Hawks-Garcia	Maria Carrillo	Xavior	Sanchez	Dougherty Valley
+boys	138	534	Cons. Round 3	1	M	16-4	Arkar	Hein	James Logan	Yasir	Amin	Dublin
+boys	138	535	Cons. Round 3	1	M	10-2	Nicholas	Murray	Livermore	Zayd	Barukzai	Amador Valley
+boys	138	536	Cons. Round 3	1	F	3-1	Preston	Carter	American Canyon	Jaden	Nguyen	Castro Valley
+boys	138	537	Cons. Round 3	1	F	3-0	Mitansh	Singh	Silver Creek	Ryan	Hackett	Leland
+boys	138	607	1st Place Match	0	T	22-4	Mason	Ozuna	Pittsburg Senior	Shane	McGrath	San Ramon Valley
+boys	138	621	3rd Place Match	1	D	2-1	Ramon	Alavi	Amador Valley	Joshua	Pullins	Antioch Senior
+boys	138	634	5th Place Match	1	INJ	0-0	George	Brumm III	Washington	Evan	Hawks-Garcia	Maria Carrillo
+boys	138	656	Consolation 1st	1	T	16-0	Arkar	Hein	James Logan	Nicholas	Murray	Livermore
+boys	138	657	Consolation 1st	1	F	0-3	Preston	Carter	American Canyon	Mitansh	Singh	Silver Creek
+boys	138	658	7th Place Match	1	INJ	0-0	Xavior	Sanchez	Dougherty Valley	Scotty	Emery	Hilmar
+boys	144	9	Prelim	0	F	13-2	Darren	Villegas	Dougherty Valley	Irving	Wung	Leland
+boys	144	10	Prelim	0	F	4-4	Chingisbat	Odbayasakh	Albany	Jacob	Smith	Castro Valley
+boys	144	11	Prelim	0	F	2-7	Zach	Tsai	Burlingame	Troy	Cox	Maria Carrillo
+boys	144	76	Champ. Round 1	0	F	3-0	Jonah	(Helo) Blackwell	Central Catholic	Elijah	Simmons	Redwood Christian High School
+boys	144	77	Champ. Round 1	0	F	12-3	Sanjay	Krishnan	Dublin	Chingisbat	Odbayasakh	Albany
+boys	144	78	Champ. Round 1	0	F	3-0	Leonardo	Lopez	California	Xavier	Zahn	Kimball
+boys	144	79	Champ. Round 1	0	D	13-10	Michael	Santos	Orestimba	Noah	Galamay	Pittsburg Senior
+boys	144	80	Champ. Round 1	0	F	5-1	Morgan	En	Emerald High School	Jesse	La	Alameda
+boys	144	81	Champ. Round 1	0	T	19-1	Silas	Carrillo	Milpitas	Paxton	Kittredge	Burlingame
+boys	144	82	Champ. Round 1	0	F	5-1	Archer	Fox	Amador Valley	Apevat	Komthongpane	Waterford
+boys	144	83	Champ. Round 1	0	FF	0-0	Maxwell	Wroblewski	Sonoma Valley	Max	De Castro	James Logan
+boys	144	84	Champ. Round 1	0	T	19-1	Aiden	Platero	Washington	Malik	Nelson	Oakland Tech Senior H S
+boys	144	85	Champ. Round 1	0	F	10-1	Sean	Iniguez	Antioch Senior	Darren	Villegas	Dougherty Valley
+boys	144	86	Champ. Round 1	0	F	3-0	Jayden	Sayles	American Canyon	Edison	Cen	Castro Valley
+boys	144	87	Champ. Round 1	0	F	13-0	Nicholas	Tristan	St. Mary`s	Zach	Tsai	Burlingame
+boys	144	88	Champ. Round 1	0	F	10-2	Jalani	Hameed-Bolden	Jesse Bethel High School	Clayton	Lederer	Angelo Rodriguez
+boys	144	89	Champ. Round 1	0	F	9-2	Matt	Mendoza	Foothill  (Pleasanton)	Anthony	Garcia	San Lorenzo
+boys	144	90	Champ. Round 1	0	F	4-3	Blake	Gritten	Encinal	Landon	Page	Acalanes
+boys	144	91	Champ. Round 1	0	F	3-1	Max	Snow	Berkeley	Richard	Sierra	Livermore
+boys	144	175	Prelim	0	F	10-0	Jesse	La	Alameda	Irving	Wung	Leland
+boys	144	176	Prelim	0	F	4-0	Jacob	Smith	Castro Valley	Richard	Sierra	Livermore
+boys	144	177	Prelim	0	F	10-9	Apevat	Komthongpane	Waterford	Troy	Cox	Maria Carrillo
+boys	144	242	Champ. Round 2	0	F	3-0	Jonah	(Helo) Blackwell	Central Catholic	Sanjay	Krishnan	Dublin
+boys	144	243	Champ. Round 2	0	F	7-0	Michael	Santos	Orestimba	Leonardo	Lopez	California
+boys	144	244	Champ. Round 2	0	F	6-1	Morgan	En	Emerald High School	Silas	Carrillo	Milpitas
+boys	144	245	Champ. Round 2	0	F	5-4	Maxwell	Wroblewski	Sonoma Valley	Archer	Fox	Amador Valley
+boys	144	246	Champ. Round 2	0	F	3-2	Aiden	Platero	Washington	Sean	Iniguez	Antioch Senior
+boys	144	247	Champ. Round 2	0	T	26-8	Nicholas	Tristan	St. Mary`s	Jayden	Sayles	American Canyon
+boys	144	248	Champ. Round 2	0	F	9-13	Matt	Mendoza	Foothill  (Pleasanton)	Jalani	Hameed-Bolden	Jesse Bethel High School
+boys	144	249	Champ. Round 2	0	T	19-1	Max	Snow	Berkeley	Blake	Gritten	Encinal
+boys	144	250	Cons. Round 1	1	F	3-0	Chingisbat	Odbayasakh	Albany	Elijah	Simmons	Redwood Christian High School
+boys	144	251	Cons. Round 1	1	D	9-5	Noah	Galamay	Pittsburg Senior	Xavier	Zahn	Kimball
+boys	144	252	Cons. Round 1	1	D	7-5	Jesse	La	Alameda	Paxton	Kittredge	Burlingame
+boys	144	254	Cons. Round 1	1	F	3-0	Darren	Villegas	Dougherty Valley	Malik	Nelson	Oakland Tech Senior H S
+boys	144	255	Cons. Round 1	1	T	18-0	Edison	Cen	Castro Valley	Zach	Tsai	Burlingame
+boys	144	256	Cons. Round 1	1	F	3-7	Clayton	Lederer	Angelo Rodriguez	Anthony	Garcia	San Lorenzo
+boys	144	257	Cons. Round 1	1	F	12-1	Jacob	Smith	Castro Valley	Landon	Page	Acalanes
+boys	144	400	Quarterfinal	0	F	13-2	Jonah	(Helo) Blackwell	Central Catholic	Michael	Santos	Orestimba
+boys	144	401	Quarterfinal	0	D	3-2	Maxwell	Wroblewski	Sonoma Valley	Morgan	En	Emerald High School
+boys	144	402	Quarterfinal	0	F	7-4	Aiden	Platero	Washington	Nicholas	Tristan	St. Mary`s
+boys	144	403	Quarterfinal	0	T	18-1	Max	Snow	Berkeley	Matt	Mendoza	Foothill  (Pleasanton)
+boys	144	404	Cons. Round 2	1	F	9-1	Sanjay	Krishnan	Dublin	Leonardo	Lopez	California
+boys	144	405	Cons. Round 2	1	F	4-3	Archer	Fox	Amador Valley	Silas	Carrillo	Milpitas
+boys	144	406	Cons. Round 2	1	F	3-0	Jayden	Sayles	American Canyon	Sean	Iniguez	Antioch Senior
+boys	144	407	Cons. Round 2	1	F	3-0	Jalani	Hameed-Bolden	Jesse Bethel High School	Blake	Gritten	Encinal
+boys	144	408	Cons. Round 2	1	FF	0-0	Chingisbat	Odbayasakh	Albany	Noah	Galamay	Pittsburg Senior
+boys	144	409	Cons. Round 2	1	F	14-0	Apevat	Komthongpane	Waterford	Jesse	La	Alameda
+boys	144	410	Cons. Round 2	1	T	15-0	Edison	Cen	Castro Valley	Darren	Villegas	Dougherty Valley
+boys	144	411	Cons. Round 2	1	F	10-2	Jacob	Smith	Castro Valley	Clayton	Lederer	Angelo Rodriguez
+boys	144	538	Semifinal	0	F	14-1	Jonah	(Helo) Blackwell	Central Catholic	Maxwell	Wroblewski	Sonoma Valley
+boys	144	539	Semifinal	0	D	8-5	Aiden	Platero	Washington	Max	Snow	Berkeley
+boys	144	541	Cons. Round 3	1	F	10-0	Nicholas	Tristan	St. Mary`s	Matt	Mendoza	Foothill  (Pleasanton)
+boys	144	542	Cons. Round 3	1	M	12-1	Archer	Fox	Amador Valley	Sanjay	Krishnan	Dublin
+boys	144	543	Cons. Round 3	1	D	10-9	Jayden	Sayles	American Canyon	Jalani	Hameed-Bolden	Jesse Bethel High School
+boys	144	544	Cons. Round 3	1	F	2-0	Chingisbat	Odbayasakh	Albany	Apevat	Komthongpane	Waterford
+boys	144	545	Cons. Round 3	1	D	10-7	Jacob	Smith	Castro Valley	Edison	Cen	Castro Valley
+boys	144	608	1st Place Match	0	M	10-2	Jonah	(Helo) Blackwell	Central Catholic	Aiden	Platero	Washington
+boys	144	622	3rd Place Match	1	D	4-1	Max	Snow	Berkeley	Maxwell	Wroblewski	Sonoma Valley
+boys	144	635	5th Place Match	1	F	10-7	Nicholas	Tristan	St. Mary`s	Morgan	En	Emerald High School
+boys	144	659	Consolation 1st	1	F	0-0	Jayden	Sayles	American Canyon	Archer	Fox	Amador Valley
+boys	144	660	Consolation 1st	1	D	10-6	Jacob	Smith	Castro Valley	Chingisbat	Odbayasakh	Albany
+boys	150	92	Champ. Round 1	0	F	8-0	Brandon	Rodriguez	James Logan	Jayden	Parks	Liberty
+boys	150	93	Champ. Round 1	0	F	6-1	Gabriel	Peterman	Albany	Marc	Juneau	Milpitas
+boys	150	94	Champ. Round 1	0	F	6-0	Boden	Wilson Elsokkary	Foothill  (Pleasanton)	Skylar	Linnet	Angelo Rodriguez
+boys	150	95	Champ. Round 1	0	F	8-0	Dallas	Adams	Antioch Senior	Zo	Tabernero	American Canyon
+boys	150	96	Champ. Round 1	0	F	4-3	Abdul	Azimi	Mt Diablo	Landyn	Wheeler	Pittsburg Senior
+boys	150	97	Champ. Round 1	0	T	15-0	Dylan	Lange	Livermore	Ishaan	Agarwal	Dougherty Valley
+boys	150	98	Champ. Round 1	0	F	3-0	Roman	Moore	Amador Valley	Gustavo	Tello Gurrola	Silver Creek
+boys	150	99	Champ. Round 1	0	F	15-0	Angel	Nguyen	Central Catholic	Mason	Wright	Oakland Tech Senior H S
+boys	150	100	Champ. Round 1	0	F	13-3	Lucca	Chambrone	Maria Carrillo	Derick	Fontillas	Clayton Valley
+boys	150	101	Champ. Round 1	0	D	6-2	Fariz	Hajizada	Dublin	Yutak	Han	Leland
+boys	150	102	Champ. Round 1	0	F	5-0	Tyler	Coleman	Washington	Leif	Redemer	Redwood Christian High School
+boys	150	103	Champ. Round 1	0	F	14-0	Trenton	Palmer	Hayward	Yousuf	Noorzad	Berkeley
+boys	150	104	Champ. Round 1	0	F	12-6	Nate	Galindo	Dos Palos	Angelo	Harlan	Castro Valley
+boys	150	105	Champ. Round 1	0	T	15-0	Noah	Sandoval	Kimball	Rex	Ruport	Encinal
+boys	150	258	Champ. Round 2	0	F	8-3	Michah	Nance	Castlemont	Brandon	Rodriguez	James Logan
+boys	150	259	Champ. Round 2	0	T	16-1	Boden	Wilson Elsokkary	Foothill  (Pleasanton)	Gabriel	Peterman	Albany
+boys	150	260	Champ. Round 2	0	F	3-0	Dallas	Adams	Antioch Senior	Abdul	Azimi	Mt Diablo
+boys	150	261	Champ. Round 2	0	F	7-0	Roman	Moore	Amador Valley	Dylan	Lange	Livermore
+boys	150	262	Champ. Round 2	0	INJ	0-0	Angel	Nguyen	Central Catholic	Lucca	Chambrone	Maria Carrillo
+boys	150	263	Champ. Round 2	0	D	10-5	Tyler	Coleman	Washington	Fariz	Hajizada	Dublin
+boys	150	264	Champ. Round 2	0	D	14-11	Trenton	Palmer	Hayward	Nate	Galindo	Dos Palos
+boys	150	265	Champ. Round 2	0	F	6-0	Bezhan	Niazi	Alameda	Noah	Sandoval	Kimball
+boys	150	266	Cons. Round 1	1	F	8-3	Skylar	Linnet	Angelo Rodriguez	Marc	Juneau	Milpitas
+boys	150	267	Cons. Round 1	1	INJ	0-0	Zo	Tabernero	American Canyon	Landyn	Wheeler	Pittsburg Senior
+boys	150	268	Cons. Round 1	1	D	12-5	Gustavo	Tello Gurrola	Silver Creek	Ishaan	Agarwal	Dougherty Valley
+boys	150	269	Cons. Round 1	1	INJ	0-0	Mason	Wright	Oakland Tech Senior H S	Derick	Fontillas	Clayton Valley
+boys	150	270	Cons. Round 1	1	F	3-0	Yutak	Han	Leland	Leif	Redemer	Redwood Christian High School
+boys	150	271	Cons. Round 1	1	F	6-0	Angelo	Harlan	Castro Valley	Yousuf	Noorzad	Berkeley
+boys	150	412	Quarterfinal	0	F	7-14	Boden	Wilson Elsokkary	Foothill  (Pleasanton)	Michah	Nance	Castlemont
+boys	150	413	Quarterfinal	0	T	19-3	Roman	Moore	Amador Valley	Dallas	Adams	Antioch Senior
+boys	150	414	Quarterfinal	0	F	3-0	Angel	Nguyen	Central Catholic	Tyler	Coleman	Washington
+boys	150	415	Quarterfinal	0	T	17-2	Bezhan	Niazi	Alameda	Trenton	Palmer	Hayward
+boys	150	416	Cons. Round 2	1	D	8-1	Brandon	Rodriguez	James Logan	Gabriel	Peterman	Albany
+boys	150	417	Cons. Round 2	1	T	15-0	Dylan	Lange	Livermore	Abdul	Azimi	Mt Diablo
+boys	150	419	Cons. Round 2	1	F	3-1	Nate	Galindo	Dos Palos	Noah	Sandoval	Kimball
+boys	150	420	Cons. Round 2	1	F	10-0	Skylar	Linnet	Angelo Rodriguez	Jayden	Parks	Liberty
+boys	150	421	Cons. Round 2	1	F	3-4	Zo	Tabernero	American Canyon	Gustavo	Tello Gurrola	Silver Creek
+boys	150	422	Cons. Round 2	1	F	12-1	Mason	Wright	Oakland Tech Senior H S	Yutak	Han	Leland
+boys	150	423	Cons. Round 2	1	F	3-0	Rex	Ruport	Encinal	Angelo	Harlan	Castro Valley
+boys	150	546	Semifinal	0	D	14-7	Roman	Moore	Amador Valley	Boden	Wilson Elsokkary	Foothill  (Pleasanton)
+boys	150	547	Semifinal	0	T	16-0	Angel	Nguyen	Central Catholic	Bezhan	Niazi	Alameda
+boys	150	548	Cons. Round 3	1	INJ	0-0	Dallas	Adams	Antioch Senior	Michah	Nance	Castlemont
+boys	150	549	Cons. Round 3	1	INJ	0-0	Trenton	Palmer	Hayward	Tyler	Coleman	Washington
+boys	150	550	Cons. Round 3	1	F	16-2	Dylan	Lange	Livermore	Brandon	Rodriguez	James Logan
+boys	150	551	Cons. Round 3	1	F	6-4	Nate	Galindo	Dos Palos	Fariz	Hajizada	Dublin
+boys	150	552	Cons. Round 3	1	D	6-4	Zo	Tabernero	American Canyon	Skylar	Linnet	Angelo Rodriguez
+boys	150	553	Cons. Round 3	1	F	5-12	Mason	Wright	Oakland Tech Senior H S	Rex	Ruport	Encinal
+boys	150	609	1st Place Match	0	T	18-1	Angel	Nguyen	Central Catholic	Roman	Moore	Amador Valley
+boys	150	623	3rd Place Match	1	F	3-0	Bezhan	Niazi	Alameda	Boden	Wilson Elsokkary	Foothill  (Pleasanton)
+boys	150	636	5th Place Match	1	M	15-6	Dallas	Adams	Antioch Senior	Trenton	Palmer	Hayward
+boys	150	662	Consolation 1st	1	D	9-2	Nate	Galindo	Dos Palos	Dylan	Lange	Livermore
+boys	150	663	Consolation 1st	1	F	13-1	Mason	Wright	Oakland Tech Senior H S	Zo	Tabernero	American Canyon
+boys	157	106	Champ. Round 1	0	F	11-3	Andrew	Gerber	Waterford	Rahmanullah	Mulakhil	Alameda
+boys	157	107	Champ. Round 1	0	F	7-0	Zafir	Rahman	Foothill  (Pleasanton)	Isaac	Danh	Liberty
+boys	157	108	Champ. Round 1	0	F	10-2	Kevin	Ariunbold	Albany	Josiah	Jones	Liberty
+boys	157	109	Champ. Round 1	0	T	17-1	Keanu	Kahue	Jesse Bethel High School	Kin	Tsoi	Dougherty Valley
+boys	157	110	Champ. Round 1	0	F	11-1	Arvin	Shergill	San Ramon Valley	Ayden	Barocio	Dos Palos
+boys	157	111	Champ. Round 1	0	D	5-4	Noah	Soto	St Patrick - St Vincent	Carlos	Ayuzo Alfaro	American Canyon
+boys	157	112	Champ. Round 1	0	F	3-0	Alexander	Yu	California	Charles	Williams	Deer Valley
+boys	157	113	Champ. Round 1	0	F	3-0	Urfan	Habibzada	San Lorenzo	Sam	Archbold	Amador Valley
+boys	157	114	Champ. Round 1	0	F	16-3	Ignacio	Ayala	Maria Carrillo	Alejandro	Gutierrez	Silver Creek
+boys	157	115	Champ. Round 1	0	M	12-3	Cashton	Cervantes	Angelo Rodriguez	Carlos	Sanchez	Pittsburg Senior
+boys	157	116	Champ. Round 1	0	T	18-1	Caleb	Palmer	Hayward	Christian	Rubio	Milpitas
+boys	157	117	Champ. Round 1	0	D	11-8	Jodel	Biscocho	Antioch Senior	Nova	Hedlund	Acalanes
+boys	157	118	Champ. Round 1	0	F	7-1	Justus	Kim	Monte Vista	Jayden	Stipic	Castro Valley
+boys	157	272	Champ. Round 2	0	T	18-0	Lytning	Hazen	Dublin	Andrew	Gerber	Waterford
+boys	157	273	Champ. Round 2	0	D	10-9	Kevin	Ariunbold	Albany	Zafir	Rahman	Foothill  (Pleasanton)
+boys	157	274	Champ. Round 2	0	F	5-2	Keanu	Kahue	Jesse Bethel High School	Arvin	Shergill	San Ramon Valley
+boys	157	275	Champ. Round 2	0	D	7-2	Alexander	Yu	California	Noah	Soto	St Patrick - St Vincent
+boys	157	276	Champ. Round 2	0	F	15-1	Eric	Elola	Livermore	Urfan	Habibzada	San Lorenzo
+boys	157	277	Champ. Round 2	0	D	8-4	Ignacio	Ayala	Maria Carrillo	Cashton	Cervantes	Angelo Rodriguez
+boys	157	278	Champ. Round 2	0	T	18-2	Caleb	Palmer	Hayward	Jodel	Biscocho	Antioch Senior
+boys	157	279	Champ. Round 2	0	F	10-0	Maddex	Stipe	St. Mary`s	Justus	Kim	Monte Vista
+boys	157	280	Cons. Round 1	1	M	21-12	Josiah	Jones	Liberty	Isaac	Danh	Liberty
+boys	157	281	Cons. Round 1	1	F	3-6	Kin	Tsoi	Dougherty Valley	Ayden	Barocio	Dos Palos
+boys	157	282	Cons. Round 1	1	F	4-3	Charles	Williams	Deer Valley	Carlos	Ayuzo Alfaro	American Canyon
+boys	157	283	Cons. Round 1	1	F	7-4	Alejandro	Gutierrez	Silver Creek	Carlos	Sanchez	Pittsburg Senior
+boys	157	284	Cons. Round 1	1	F	6-1	Christian	Rubio	Milpitas	Nova	Hedlund	Acalanes
+boys	157	424	Quarterfinal	0	F	6-1	Lytning	Hazen	Dublin	Kevin	Ariunbold	Albany
+boys	157	425	Quarterfinal	0	T	17-1	Alexander	Yu	California	Keanu	Kahue	Jesse Bethel High School
+boys	157	426	Quarterfinal	0	F	11-4	Eric	Elola	Livermore	Ignacio	Ayala	Maria Carrillo
+boys	157	427	Quarterfinal	0	F	8-8	Caleb	Palmer	Hayward	Maddex	Stipe	St. Mary`s
+boys	157	428	Cons. Round 2	1	F	9-1	Zafir	Rahman	Foothill  (Pleasanton)	Andrew	Gerber	Waterford
+boys	157	429	Cons. Round 2	1	F	3-3	Noah	Soto	St Patrick - St Vincent	Arvin	Shergill	San Ramon Valley
+boys	157	430	Cons. Round 2	1	T	17-2	Cashton	Cervantes	Angelo Rodriguez	Urfan	Habibzada	San Lorenzo
+boys	157	431	Cons. Round 2	1	D	7-1	Justus	Kim	Monte Vista	Jodel	Biscocho	Antioch Senior
+boys	157	432	Cons. Round 2	1	M	24-15	Josiah	Jones	Liberty	Rahmanullah	Mulakhil	Alameda
+boys	157	433	Cons. Round 2	1	F	6-0	Charles	Williams	Deer Valley	Kin	Tsoi	Dougherty Valley
+boys	157	434	Cons. Round 2	1	F	3-0	Alejandro	Gutierrez	Silver Creek	Sam	Archbold	Amador Valley
+boys	157	435	Cons. Round 2	1	T	19-4	Christian	Rubio	Milpitas	Jayden	Stipic	Castro Valley
+boys	157	554	Semifinal	0	F	6-0	Lytning	Hazen	Dublin	Alexander	Yu	California
+boys	157	555	Semifinal	0	D	4-1	Caleb	Palmer	Hayward	Eric	Elola	Livermore
+boys	157	556	Cons. Round 3	1	D	8-5	Kevin	Ariunbold	Albany	Keanu	Kahue	Jesse Bethel High School
+boys	157	557	Cons. Round 3	1	F	3-1	Maddex	Stipe	St. Mary`s	Ignacio	Ayala	Maria Carrillo
+boys	157	558	Cons. Round 3	1	D	15-14	Zafir	Rahman	Foothill  (Pleasanton)	Noah	Soto	St Patrick - St Vincent
+boys	157	559	Cons. Round 3	1	T	16-1	Cashton	Cervantes	Angelo Rodriguez	Justus	Kim	Monte Vista
+boys	157	560	Cons. Round 3	1	F	13-20	Josiah	Jones	Liberty	Charles	Williams	Deer Valley
+boys	157	561	Cons. Round 3	1	F	6-8	Alejandro	Gutierrez	Silver Creek	Christian	Rubio	Milpitas
+boys	157	610	1st Place Match	0	T	18-2	Lytning	Hazen	Dublin	Caleb	Palmer	Hayward
+boys	157	624	3rd Place Match	1	M	11-3	Eric	Elola	Livermore	Alexander	Yu	California
+boys	157	637	5th Place Match	1	F	10-0	Maddex	Stipe	St. Mary`s	Kevin	Ariunbold	Albany
+boys	157	665	Consolation 1st	1	M	22-9	Cashton	Cervantes	Angelo Rodriguez	Zafir	Rahman	Foothill  (Pleasanton)
+boys	157	666	Consolation 1st	1	F	10-0	Alejandro	Gutierrez	Silver Creek	Josiah	Jones	Liberty
+boys	157	667	7th Place Match	1	INJ	0-0	Ignacio	Ayala	Maria Carrillo	Keanu	Kahue	Jesse Bethel High School
+boys	165	119	Champ. Round 1	0	M	13-5	Neev	Govindarajulu	Castro Valley	Stefan	Khodyush	Foothill  (Pleasanton)
+boys	165	120	Champ. Round 1	0	F	14-3	Caleb	Burke	Redwood Christian High School	Adrian	Flores	Maria Carrillo
+boys	165	121	Champ. Round 1	0	F	3-0	Julian	Lee	Burlingame	Angel	Lopez	San Lorenzo
+boys	165	122	Champ. Round 1	0	F	3-0	Adrian	Yeom	Amador Valley	Rohan	Sharma	Tennyson
+boys	165	123	Champ. Round 1	0	T	22-5	Quinton	Zanotto	Liberty	Mark	Velazquez	San Lorenzo
+boys	165	124	Champ. Round 1	0	F	15-7	Dylan	Go	Leland	Richie	Sunga	American Canyon
+boys	165	125	Champ. Round 1	0	F	18-4	Samuel	Armerding	Monte Vista	Lorenzo	Vi	Hayward
+boys	165	126	Champ. Round 1	0	F	6-1	Myles	Ramos	St Patrick - St Vincent	Connor	Ybarra	Kimball
+boys	165	127	Champ. Round 1	0	T	17-1	Santiago	Leyva	Clayton Valley	Nathan	Dean	Angelo Rodriguez
+boys	165	128	Champ. Round 1	0	T	18-3	Daniel	Hiltner	St. Mary`s	Kaden	Chau	Alameda
+boys	165	129	Champ. Round 1	0	F	3-0	Rocco	Caputi	Chesterton Academy of St. Serra	Jocaby	McDonald	Oakland Tech Senior H S
+boys	165	130	Champ. Round 1	0	F	6-1	Jayden	Butikofer	Livermore	Spencer	Marshall	California
+boys	165	131	Champ. Round 1	0	F	7-0	Kai	Roldan	Washington	Amin	Azizy	Dougherty Valley
+boys	165	132	Champ. Round 1	0	T	17-0	Seigo	Lee	Berkeley	Owen	Martinez	Albany
+boys	165	285	Champ. Round 2	0	T	17-2	Colton	Gonzalez	Central Catholic	Neev	Govindarajulu	Castro Valley
+boys	165	286	Champ. Round 2	0	F	4-0	Julian	Lee	Burlingame	Caleb	Burke	Redwood Christian High School
+boys	165	287	Champ. Round 2	0	F	9-0	Adrian	Yeom	Amador Valley	Quinton	Zanotto	Liberty
+boys	165	288	Champ. Round 2	0	F	3-0	Samuel	Armerding	Monte Vista	Dylan	Go	Leland
+boys	165	289	Champ. Round 2	0	F	11-0	Myles	Ramos	St Patrick - St Vincent	Santiago	Leyva	Clayton Valley
+boys	165	290	Champ. Round 2	0	F	7-0	Rocco	Caputi	Chesterton Academy of St. Serra	Daniel	Hiltner	St. Mary`s
+boys	165	291	Champ. Round 2	0	F	11-0	Jayden	Butikofer	Livermore	Kai	Roldan	Washington
+boys	165	292	Champ. Round 2	0	D	9-3	Elijah	Colon	Castro Valley	Seigo	Lee	Berkeley
+boys	165	293	Cons. Round 1	1	F	11-0	Adrian	Flores	Maria Carrillo	Angel	Lopez	San Lorenzo
+boys	165	294	Cons. Round 1	1	F	10-0	Rohan	Sharma	Tennyson	Mark	Velazquez	San Lorenzo
+boys	165	295	Cons. Round 1	1	F	7-0	Richie	Sunga	American Canyon	Lorenzo	Vi	Hayward
+boys	165	296	Cons. Round 1	1	F	4-0	Nathan	Dean	Angelo Rodriguez	Connor	Ybarra	Kimball
+boys	165	297	Cons. Round 1	1	F	3-0	Kaden	Chau	Alameda	Jocaby	McDonald	Oakland Tech Senior H S
+boys	165	298	Cons. Round 1	1	F	5-3	Amin	Azizy	Dougherty Valley	Spencer	Marshall	California
+boys	165	436	Quarterfinal	0	M	16-5	Colton	Gonzalez	Central Catholic	Julian	Lee	Burlingame
+boys	165	437	Quarterfinal	0	D	11-4	Samuel	Armerding	Monte Vista	Adrian	Yeom	Amador Valley
+boys	165	438	Quarterfinal	0	D	5-4	Myles	Ramos	St Patrick - St Vincent	Rocco	Caputi	Chesterton Academy of St. Serra
+boys	165	439	Quarterfinal	0	D	9-3	Elijah	Colon	Castro Valley	Jayden	Butikofer	Livermore
+boys	165	440	Cons. Round 2	1	D	9-4	Neev	Govindarajulu	Castro Valley	Caleb	Burke	Redwood Christian High School
+boys	165	441	Cons. Round 2	1	D	12-8	Dylan	Go	Leland	Quinton	Zanotto	Liberty
+boys	165	442	Cons. Round 2	1	D	13-9	Santiago	Leyva	Clayton Valley	Daniel	Hiltner	St. Mary`s
+boys	165	443	Cons. Round 2	1	F	2-6	Seigo	Lee	Berkeley	Kai	Roldan	Washington
+boys	165	444	Cons. Round 2	1	M	14-2	Stefan	Khodyush	Foothill  (Pleasanton)	Adrian	Flores	Maria Carrillo
+boys	165	445	Cons. Round 2	1	F	5-4	Richie	Sunga	American Canyon	Rohan	Sharma	Tennyson
+boys	165	446	Cons. Round 2	1	T	17-2	Kaden	Chau	Alameda	Nathan	Dean	Angelo Rodriguez
+boys	165	447	Cons. Round 2	1	F	8-0	Owen	Martinez	Albany	Amin	Azizy	Dougherty Valley
+boys	165	562	Semifinal	0	T	20-5	Colton	Gonzalez	Central Catholic	Samuel	Armerding	Monte Vista
+boys	165	563	Semifinal	0	F	7-0	Elijah	Colon	Castro Valley	Myles	Ramos	St Patrick - St Vincent
+boys	165	564	Cons. Round 3	1	D	7-1	Adrian	Yeom	Amador Valley	Julian	Lee	Burlingame
+boys	165	565	Cons. Round 3	1	F	8-2	Jayden	Butikofer	Livermore	Rocco	Caputi	Chesterton Academy of St. Serra
+boys	165	566	Cons. Round 3	1	F	9-1	Dylan	Go	Leland	Neev	Govindarajulu	Castro Valley
+boys	165	567	Cons. Round 3	1	T	16-0	Seigo	Lee	Berkeley	Santiago	Leyva	Clayton Valley
+boys	165	568	Cons. Round 3	1	T	19-3	Richie	Sunga	American Canyon	Stefan	Khodyush	Foothill  (Pleasanton)
+boys	165	569	Cons. Round 3	1	F	3-0	Kaden	Chau	Alameda	Owen	Martinez	Albany
+boys	165	611	1st Place Match	0	D	7-1	Colton	Gonzalez	Central Catholic	Elijah	Colon	Castro Valley
+boys	165	625	3rd Place Match	1	T	19-4	Samuel	Armerding	Monte Vista	Myles	Ramos	St Patrick - St Vincent
+boys	165	638	5th Place Match	1	D	8-3	Jayden	Butikofer	Livermore	Adrian	Yeom	Amador Valley
+boys	165	668	Consolation 1st	1	D	6-0	Seigo	Lee	Berkeley	Dylan	Go	Leland
+boys	165	669	Consolation 1st	1	D	16-13	Kaden	Chau	Alameda	Richie	Sunga	American Canyon
+boys	165	670	7th Place Match	1	T	19-4	Rocco	Caputi	Chesterton Academy of St. Serra	Julian	Lee	Burlingame
+boys	175	133	Champ. Round 1	0	M	10-2	Eric	Hernandez	Pittsburg Senior	Alvin	Ho	Castro Valley
+boys	175	134	Champ. Round 1	0	F	3-0	Ezra	Morales	Maria Carrillo	Evan	Weber	Clayton Valley
+boys	175	135	Champ. Round 1	0	F	8-3	Jadon	Cheng	Amador Valley	Ethan	Wilson	Athenian
+boys	175	136	Champ. Round 1	0	F	3-0	Hunter	Dumlao	Central Catholic	Vincent	Becker	Foothill  (Pleasanton)
+boys	175	137	Champ. Round 1	0	F	6-1	Liam	St. John	Acalanes	Max	Veaco	St. Mary`s
+boys	175	138	Champ. Round 1	0	F	6-0	Stefanos	Zarbalis	Skyline	Kanoa	Villondo	Milpitas
+boys	175	139	Champ. Round 1	0	D	16-9	Jaden	Lee	Mission San Jose High	Anjan	Chikkamath	Dublin
+boys	175	140	Champ. Round 1	0	F	10-1	Ben	Flanzer	Burlingame	Advay	Nagtode	Dougherty Valley
+boys	175	141	Champ. Round 1	0	M	11-3	Tony	Vatev	Amador Valley	Rasool	Mohammad	Kimball
+boys	175	299	Champ. Round 2	0	F	3-0	Oskar	Orr	Miramonte	Eric	Hernandez	Pittsburg Senior
+boys	175	300	Champ. Round 2	0	F	12-5	Jadon	Cheng	Amador Valley	Ezra	Morales	Maria Carrillo
+boys	175	301	Champ. Round 2	0	F	3-0	Hunter	Dumlao	Central Catholic	Tyrel	Mauia	San Lorenzo
+boys	175	302	Champ. Round 2	0	F	3-7	Damien	Lopez	Dos Palos	Liam	St. John	Acalanes
+boys	175	303	Champ. Round 2	0	F	5-3	Kenneth	Vega	Waterford	Stefanos	Zarbalis	Skyline
+boys	175	304	Champ. Round 2	0	F	10-9	Francisco	Villegas	James Logan	Jaden	Lee	Mission San Jose High
+boys	175	305	Champ. Round 2	0	T	18-3	Christian	Gildo	Antioch Senior	Ben	Flanzer	Burlingame
+boys	175	306	Champ. Round 2	0	D	16-9	Tony	Vatev	Amador Valley	Ezequiel	Camacho	Waterford
+boys	175	307	Cons. Round 1	1	F	3-0	Ethan	Wilson	Athenian	Evan	Weber	Clayton Valley
+boys	175	448	Quarterfinal	0	F	3-0	Oskar	Orr	Miramonte	Jadon	Cheng	Amador Valley
+boys	175	449	Quarterfinal	0	F	3-0	Hunter	Dumlao	Central Catholic	Damien	Lopez	Dos Palos
+boys	175	450	Quarterfinal	0	M	14-3	Francisco	Villegas	James Logan	Kenneth	Vega	Waterford
+boys	175	451	Quarterfinal	0	T	17-1	Tony	Vatev	Amador Valley	Christian	Gildo	Antioch Senior
+boys	175	452	Cons. Round 2	1	F	5-0	Eric	Hernandez	Pittsburg Senior	Ezra	Morales	Maria Carrillo
+boys	175	453	Cons. Round 2	1	F	5-3	Liam	St. John	Acalanes	Tyrel	Mauia	San Lorenzo
+boys	175	454	Cons. Round 2	1	F	3-0	Jaden	Lee	Mission San Jose High	Stefanos	Zarbalis	Skyline
+boys	175	455	Cons. Round 2	1	D	6-5	Ezequiel	Camacho	Waterford	Ben	Flanzer	Burlingame
+boys	175	456	Cons. Round 2	1	F	3-0	Alvin	Ho	Castro Valley	Ethan	Wilson	Athenian
+boys	175	457	Cons. Round 2	1	INJ	0-0	Max	Veaco	St. Mary`s	Vincent	Becker	Foothill  (Pleasanton)
+boys	175	458	Cons. Round 2	1	F	6-1	Anjan	Chikkamath	Dublin	Kanoa	Villondo	Milpitas
+boys	175	459	Cons. Round 2	1	F	3-0	Rasool	Mohammad	Kimball	Advay	Nagtode	Dougherty Valley
+boys	175	570	Semifinal	0	M	14-1	Oskar	Orr	Miramonte	Hunter	Dumlao	Central Catholic
+boys	175	571	Semifinal	0	D	9-7	Tony	Vatev	Amador Valley	Francisco	Villegas	James Logan
+boys	175	572	Cons. Round 3	1	T	19-1	Damien	Lopez	Dos Palos	Jadon	Cheng	Amador Valley
+boys	175	573	Cons. Round 3	1	D	7-5	Christian	Gildo	Antioch Senior	Kenneth	Vega	Waterford
+boys	175	574	Cons. Round 3	1	T	17-1	Eric	Hernandez	Pittsburg Senior	Liam	St. John	Acalanes
+boys	175	575	Cons. Round 3	1	F	9-7	Ezequiel	Camacho	Waterford	Jaden	Lee	Mission San Jose High
+boys	175	576	Cons. Round 3	1	M	15-4	Alvin	Ho	Castro Valley	Max	Veaco	St. Mary`s
+boys	175	577	Cons. Round 3	1	D	7-5	Anjan	Chikkamath	Dublin	Rasool	Mohammad	Kimball
+boys	175	612	1st Place Match	0	D	8-5	Oskar	Orr	Miramonte	Tony	Vatev	Amador Valley
+boys	175	626	3rd Place Match	1	M	9-0	Hunter	Dumlao	Central Catholic	Francisco	Villegas	James Logan
+boys	175	639	5th Place Match	1	M	12-1	Damien	Lopez	Dos Palos	Christian	Gildo	Antioch Senior
+boys	175	671	Consolation 1st	1	M	14-2	Eric	Hernandez	Pittsburg Senior	Ezequiel	Camacho	Waterford
+boys	175	672	Consolation 1st	1	D	4-1	Alvin	Ho	Castro Valley	Anjan	Chikkamath	Dublin
+boys	175	673	7th Place Match	1	F	6-3	Kenneth	Vega	Waterford	Jadon	Cheng	Amador Valley
+boys	190	142	Champ. Round 1	0	F	3-0	Carlos	Avalos	Clayton Valley	Riyansh	Shivakumar	Dougherty Valley
+boys	190	143	Champ. Round 1	0	F	6-3	Kade	Gregory	Amador Valley	Suliasi	Maumalanga	Redwood Christian High School
+boys	190	144	Champ. Round 1	0	F	3-3	Rayirth	Dey	Leland	Musawer	Nazary	Berkeley
+boys	190	145	Champ. Round 1	0	F	6-1	Esai	Sandez	Clayton Valley	Ryan	Crane	Acalanes
+boys	190	146	Champ. Round 1	0	F	16-2	Gabriel	Nunez	Burlingame	Tony	Garzon	Athenian
+boys	190	147	Champ. Round 1	0	F	3-0	Antonio	Ferretti	James Logan	Vsevolod	Chuiko	Alameda
+boys	190	148	Champ. Round 1	0	F	3-0	Jose	Martinez	American Canyon	Logan	Fanene	Skyline
+boys	190	149	Champ. Round 1	0	F	6-1	Ethan	Pacas	Jesse Bethel High School	Brayden	Le	Castro Valley
+boys	190	150	Champ. Round 1	0	F	11-0	Stuart	Preston	Angelo Rodriguez	Andy	Ostling	Campolindo
+boys	190	151	Champ. Round 1	0	F	3-0	Dolgion	Ayurzana	Burlingame	Eleasaro	Niuatoa	Hayward
+boys	190	152	Champ. Round 1	0	F	12-1	Maximiliano	Camacho	Waterford	Ryan	Martinez	Sonoma Valley
+boys	190	153	Champ. Round 1	0	D	9-3	Angel	Martinez	Livermore	Fernando	Escobedo	Dos Palos
+boys	190	308	Champ. Round 2	0	T	17-1	James	Emery	James Logan	Carlos	Avalos	Clayton Valley
+boys	190	309	Champ. Round 2	0	F	3-0	Kade	Gregory	Amador Valley	Rayirth	Dey	Leland
+boys	190	310	Champ. Round 2	0	F	4-0	Esai	Sandez	Clayton Valley	Gabriel	Nunez	Burlingame
+boys	190	311	Champ. Round 2	0	M	8-0	Davit	Baghdasaryan	Amador Valley	Antonio	Ferretti	James Logan
+boys	190	312	Champ. Round 2	0	F	3-0	Drake	Smith	Monte Vista	Jose	Martinez	American Canyon
+boys	190	313	Champ. Round 2	0	F	13-1	Stuart	Preston	Angelo Rodriguez	Ethan	Pacas	Jesse Bethel High School
+boys	190	314	Champ. Round 2	0	F	7-3	Dolgion	Ayurzana	Burlingame	Maximiliano	Camacho	Waterford
+boys	190	315	Champ. Round 2	0	F	7-0	Cole	Collins	Central Catholic	Angel	Martinez	Livermore
+boys	190	316	Cons. Round 1	1	F	3-0	Suliasi	Maumalanga	Redwood Christian High School	Musawer	Nazary	Berkeley
+boys	190	317	Cons. Round 1	1	F	10-0	Ryan	Crane	Acalanes	Tony	Garzon	Athenian
+boys	190	318	Cons. Round 1	1	F	11-2	Brayden	Le	Castro Valley	Andy	Ostling	Campolindo
+boys	190	319	Cons. Round 1	1	F	4-11	Ryan	Martinez	Sonoma Valley	Eleasaro	Niuatoa	Hayward
+boys	190	460	Quarterfinal	0	F	16-4	James	Emery	James Logan	Kade	Gregory	Amador Valley
+boys	190	461	Quarterfinal	0	F	4-6	Davit	Baghdasaryan	Amador Valley	Esai	Sandez	Clayton Valley
+boys	190	462	Quarterfinal	0	D	3-2	Stuart	Preston	Angelo Rodriguez	Drake	Smith	Monte Vista
+boys	190	463	Quarterfinal	0	F	10-0	Cole	Collins	Central Catholic	Dolgion	Ayurzana	Burlingame
+boys	190	464	Cons. Round 2	1	F	6-0	Carlos	Avalos	Clayton Valley	Rayirth	Dey	Leland
+boys	190	465	Cons. Round 2	1	F	7-3	Gabriel	Nunez	Burlingame	Antonio	Ferretti	James Logan
+boys	190	466	Cons. Round 2	1	F	6-1	Ethan	Pacas	Jesse Bethel High School	Jose	Martinez	American Canyon
+boys	190	467	Cons. Round 2	1	F	6-0	Maximiliano	Camacho	Waterford	Angel	Martinez	Livermore
+boys	190	468	Cons. Round 2	1	F	10-0	Suliasi	Maumalanga	Redwood Christian High School	Riyansh	Shivakumar	Dougherty Valley
+boys	190	469	Cons. Round 2	1	F	3-0	Ryan	Crane	Acalanes	Vsevolod	Chuiko	Alameda
+boys	190	470	Cons. Round 2	1	F	6-10	Brayden	Le	Castro Valley	Logan	Fanene	Skyline
+boys	190	471	Cons. Round 2	1	D	19-12	Fernando	Escobedo	Dos Palos	Ryan	Martinez	Sonoma Valley
+boys	190	578	Semifinal	0	F	5-0	James	Emery	James Logan	Davit	Baghdasaryan	Amador Valley
+boys	190	579	Semifinal	0	F	8-3	Stuart	Preston	Angelo Rodriguez	Cole	Collins	Central Catholic
+boys	190	580	Cons. Round 3	1	M	12-0	Esai	Sandez	Clayton Valley	Kade	Gregory	Amador Valley
+boys	190	581	Cons. Round 3	1	M	11-1	Dolgion	Ayurzana	Burlingame	Drake	Smith	Monte Vista
+boys	190	582	Cons. Round 3	1	F	10-0	Carlos	Avalos	Clayton Valley	Gabriel	Nunez	Burlingame
+boys	190	583	Cons. Round 3	1	F	16-2	Ethan	Pacas	Jesse Bethel High School	Maximiliano	Camacho	Waterford
+boys	190	584	Cons. Round 3	1	F	3-0	Ryan	Crane	Acalanes	Suliasi	Maumalanga	Redwood Christian High School
+boys	190	585	Cons. Round 3	1	F	7-1	Fernando	Escobedo	Dos Palos	Brayden	Le	Castro Valley
+boys	190	613	1st Place Match	0	F	3-0	James	Emery	James Logan	Stuart	Preston	Angelo Rodriguez
+boys	190	627	3rd Place Match	1	F	10-0	Cole	Collins	Central Catholic	Davit	Baghdasaryan	Amador Valley
+boys	190	640	5th Place Match	1	F	3-1	Esai	Sandez	Clayton Valley	Dolgion	Ayurzana	Burlingame
+boys	190	674	Consolation 1st	1	F	2-3	Carlos	Avalos	Clayton Valley	Ethan	Pacas	Jesse Bethel High School
+boys	190	675	Consolation 1st	1	F	10-4	Ryan	Crane	Acalanes	Fernando	Escobedo	Dos Palos
+boys	190	676	7th Place Match	1	F	10-0	Drake	Smith	Monte Vista	Kade	Gregory	Amador Valley
+boys	215	154	Champ. Round 1	0	F	3-0	Henry	Dolor	Clayton Valley	Henry	Hansen	Campolindo
+boys	215	155	Champ. Round 1	0	F	3-0	Case	Tyhurst	Central Catholic	Isaac	Ibarra	American Canyon
+boys	215	156	Champ. Round 1	0	F	7-2	Nathan	Estrada	Livermore	Theodore	Ng	Emerald High School
+boys	215	157	Champ. Round 1	0	F	9-4	Jonah	Castro	California	Juan	Molinares	Angelo Rodriguez
+boys	215	158	Champ. Round 1	0	F	10-1	Humberto	Barraza	Liberty	Brodie	Medieros	Burlingame
+boys	215	159	Champ. Round 1	0	F	5-3	Luis	Mejia	Sonoma Valley	John	Nguyen	Silver Creek
+boys	215	160	Champ. Round 1	0	F	11-2	Leo	Robles Lopez	Pittsburg Senior	Juan	Mendoza	Hayward
+boys	215	161	Champ. Round 1	0	T	17-0	Donovan	Cortez	Redwood Christian High School	Abdullah	Kohgadai	Encinal
+boys	215	320	Champ. Round 2	0	T	22-5	Isaac	Garcia	James Logan	Henry	Dolor	Clayton Valley
+boys	215	321	Champ. Round 2	0	F	3-0	Case	Tyhurst	Central Catholic	Damien	Hernandez	Maria Carrillo
+boys	215	322	Champ. Round 2	0	F	6-1	Nate	Ouellette	Amador Valley	Nathan	Estrada	Livermore
+boys	215	323	Champ. Round 2	0	F	3-0	Elijah	Zaidifard	San Ramon Valley	Jonah	Castro	California
+boys	215	324	Champ. Round 2	0	T	17-2	Justin	Hurd	Dos Palos	Humberto	Barraza	Liberty
+boys	215	325	Champ. Round 2	0	F	3-0	Mason	Munoz	Waterford	Luis	Mejia	Sonoma Valley
+boys	215	326	Champ. Round 2	0	T	19-4	Luciano	LoPresti	Albany	Leo	Robles Lopez	Pittsburg Senior
+boys	215	327	Champ. Round 2	0	F	6-0	Mehtaab	Bhangu	St. Mary`s	Donovan	Cortez	Redwood Christian High School
+boys	215	472	Quarterfinal	0	F	3-0	Isaac	Garcia	James Logan	Case	Tyhurst	Central Catholic
+boys	215	473	Quarterfinal	0	D	6-5	Elijah	Zaidifard	San Ramon Valley	Nate	Ouellette	Amador Valley
+boys	215	474	Quarterfinal	0	T	17-2	Justin	Hurd	Dos Palos	Mason	Munoz	Waterford
+boys	215	475	Quarterfinal	0	F	7-2	Mehtaab	Bhangu	St. Mary`s	Luciano	LoPresti	Albany
+boys	215	476	Cons. Round 2	1	F	11-0	Henry	Dolor	Clayton Valley	Damien	Hernandez	Maria Carrillo
+boys	215	477	Cons. Round 2	1	F	3-0	Nathan	Estrada	Livermore	Jonah	Castro	California
+boys	215	478	Cons. Round 2	1	F	5-3	Humberto	Barraza	Liberty	Luis	Mejia	Sonoma Valley
+boys	215	479	Cons. Round 2	1	F	22-8	Leo	Robles Lopez	Pittsburg Senior	Donovan	Cortez	Redwood Christian High School
+boys	215	480	Cons. Round 2	1	F	3-0	Isaac	Ibarra	American Canyon	Henry	Hansen	Campolindo
+boys	215	481	Cons. Round 2	1	F	1-5	Theodore	Ng	Emerald High School	Juan	Molinares	Angelo Rodriguez
+boys	215	482	Cons. Round 2	1	F	7-0	John	Nguyen	Silver Creek	Brodie	Medieros	Burlingame
+boys	215	483	Cons. Round 2	1	F	3-0	Juan	Mendoza	Hayward	Abdullah	Kohgadai	Encinal
+boys	215	586	Semifinal	0	T	16-1	Isaac	Garcia	James Logan	Elijah	Zaidifard	San Ramon Valley
+boys	215	587	Semifinal	0	F	3-0	Mehtaab	Bhangu	St. Mary`s	Justin	Hurd	Dos Palos
+boys	215	588	Cons. Round 3	1	D	2-0	Nate	Ouellette	Amador Valley	Case	Tyhurst	Central Catholic
+boys	215	589	Cons. Round 3	1	F	14-0	Luciano	LoPresti	Albany	Mason	Munoz	Waterford
+boys	215	590	Cons. Round 3	1	D	9-5	Henry	Dolor	Clayton Valley	Nathan	Estrada	Livermore
+boys	215	591	Cons. Round 3	1	F	3-0	Leo	Robles Lopez	Pittsburg Senior	Humberto	Barraza	Liberty
+boys	215	592	Cons. Round 3	1	F	7-2	Isaac	Ibarra	American Canyon	Theodore	Ng	Emerald High School
+boys	215	593	Cons. Round 3	1	F	4-3	Juan	Mendoza	Hayward	John	Nguyen	Silver Creek
+boys	215	614	1st Place Match	0	D	13-7	Mehtaab	Bhangu	St. Mary`s	Isaac	Garcia	James Logan
+boys	215	628	3rd Place Match	1	F	3-0	Justin	Hurd	Dos Palos	Elijah	Zaidifard	San Ramon Valley
+boys	215	641	5th Place Match	1	M	12-0	Luciano	LoPresti	Albany	Nate	Ouellette	Amador Valley
+boys	215	677	Consolation 1st	1	F	8-1	Leo	Robles Lopez	Pittsburg Senior	Henry	Dolor	Clayton Valley
+boys	215	678	Consolation 1st	1	F	10-0	Juan	Mendoza	Hayward	Isaac	Ibarra	American Canyon
+boys	215	679	7th Place Match	1	F	2-5	Mason	Munoz	Waterford	Case	Tyhurst	Central Catholic
+boys	285	162	Champ. Round 1	0	F	3-0	Sione	Taimani	San Lorenzo	Kamakazi	Naea	Redwood Christian High School
+boys	285	163	Champ. Round 1	0	M	18-8	Jone	Manuhapaii	Maria Carrillo	Frederick	Escobar	Hayward
+boys	285	164	Champ. Round 1	0	F	3-0	Diego	Magana	Skyline	Orlando	Esquivel	Dos Palos
+boys	285	165	Champ. Round 1	0	F	3-0	Louis	Gregoris	Central Catholic	Callum	Donaldson	American Canyon
+boys	285	166	Champ. Round 1	0	F	0-3	Kai	German	Athenian	Mason	Kirkpatrick	Angelo Rodriguez
+boys	285	328	Champ. Round 2	0	F	6-1	Eli	Swartz	Central Catholic	Julian	Herrera	Pittsburg Senior
+boys	285	329	Champ. Round 2	0	F	4-3	Eduardo	Alves Gomez	Burlingame	Noah	Burgess	San Ramon Valley
+boys	285	330	Champ. Round 2	0	F	4-0	Sione	Taimani	San Lorenzo	Jonathan	Arroyo	Kimball
+boys	285	331	Champ. Round 2	0	F	3-0	Ihsan	Zghoul	Monte Vista	Jone	Manuhapaii	Maria Carrillo
+boys	285	332	Champ. Round 2	0	F	3-0	Wallace	Moa	Tennyson	Diego	Magana	Skyline
+boys	285	333	Champ. Round 2	0	F	4-0	Thunder	Hazen	Dublin	Anaj	Pope	Antioch Senior
+boys	285	334	Champ. Round 2	0	F	3-0	Louis	Gregoris	Central Catholic	Clark	Newton	Livermore
+boys	285	335	Champ. Round 2	0	F	3-0	Homan	Sadiq	Castro Valley	Kai	German	Athenian
+boys	285	484	Quarterfinal	0	F	6-1	Eli	Swartz	Central Catholic	Eduardo	Alves Gomez	Burlingame
+boys	285	485	Quarterfinal	0	F	7-0	Ihsan	Zghoul	Monte Vista	Sione	Taimani	San Lorenzo
+boys	285	486	Quarterfinal	0	F	9-9	Thunder	Hazen	Dublin	Wallace	Moa	Tennyson
+boys	285	487	Quarterfinal	0	F	3-0	Homan	Sadiq	Castro Valley	Louis	Gregoris	Central Catholic
+boys	285	488	Cons. Round 2	1	F	10-1	Julian	Herrera	Pittsburg Senior	Noah	Burgess	San Ramon Valley
+boys	285	489	Cons. Round 2	1	F	3-0	Jonathan	Arroyo	Kimball	Jone	Manuhapaii	Maria Carrillo
+boys	285	490	Cons. Round 2	1	F	7-0	Anaj	Pope	Antioch Senior	Diego	Magana	Skyline
+boys	285	491	Cons. Round 2	1	D	10-3	Kai	German	Athenian	Clark	Newton	Livermore
+boys	285	492	Cons. Round 2	1	M	17-3	Kamakazi	Naea	Redwood Christian High School	Frederick	Escobar	Hayward
+boys	285	493	Cons. Round 2	1	F	3-0	Callum	Donaldson	American Canyon	Mason	Kirkpatrick	Angelo Rodriguez
+boys	285	594	Semifinal	0	F	3-0	Eli	Swartz	Central Catholic	Ihsan	Zghoul	Monte Vista
+boys	285	595	Semifinal	0	F	0-3	Homan	Sadiq	Castro Valley	Thunder	Hazen	Dublin
+boys	285	596	Cons. Round 3	1	F	3-3	Sione	Taimani	San Lorenzo	Eduardo	Alves Gomez	Burlingame
+boys	285	597	Cons. Round 3	1	INJ	0-0	Louis	Gregoris	Central Catholic	Wallace	Moa	Tennyson
+boys	285	598	Cons. Round 3	1	F	0-8	Julian	Herrera	Pittsburg Senior	Jonathan	Arroyo	Kimball
+boys	285	599	Cons. Round 3	1	F	2-3	Anaj	Pope	Antioch Senior	Kai	German	Athenian
+boys	285	600	Cons. Round 3	1	F	0-0	Callum	Donaldson	American Canyon	Orlando	Esquivel	Dos Palos
+boys	285	615	1st Place Match	0	M	11-2	Eli	Swartz	Central Catholic	Homan	Sadiq	Castro Valley
+boys	285	629	3rd Place Match	1	F	4-0	Thunder	Hazen	Dublin	Ihsan	Zghoul	Monte Vista
+boys	285	642	5th Place Match	1	F	6-0	Louis	Gregoris	Central Catholic	Sione	Taimani	San Lorenzo
+boys	285	680	Consolation 1st	1	F	11-0	Julian	Herrera	Pittsburg Senior	Anaj	Pope	Antioch Senior
+boys	285	681	Consolation 1st	1	F	3-0	Callum	Donaldson	American Canyon	Kamakazi	Naea	Redwood Christian High School

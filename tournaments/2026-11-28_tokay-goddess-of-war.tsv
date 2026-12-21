@@ -1,0 +1,392 @@
+# event: Tokay`s Goddess of War (Tokay High School, Lodi)
+# date: 2026-11-28
+# source: flowrestling event-hub 16251845, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	F	10-3	Julianna	Rodriguez	Clayton Valley School	Emily	Darer	Terra Nova
+girls	100	2	Champ. Round 1	0	F	3-0	Paige	Warne	Sonora  (Sonora)	Berina	Hunter	Lincoln  (Stockton)
+girls	100	3	Champ. Round 1	0	F	3-0	Avril	Gaona	Ceres	Layla	Garcia	Gregori
+girls	100	4	Champ. Round 1	0	F	11-3	Natalia	Nunez	Golden Valley (Merced)	Esmeralda	De La Cruz	Tokay
+girls	100	5	Champ. Round 1	0	F	3-0	Phoebe	Timm	Del Oro	Daniela	Rodriguez	Alhambra  (Martinez)
+girls	100	245	Quarterfinal	0	F	4-7	Julianna	Rodriguez	Clayton Valley School	Kylee	Jang	Laguna Creek H S
+girls	100	246	Quarterfinal	0	F	6-0	Paige	Warne	Sonora  (Sonora)	Ayumi	Del Rosario	Lathrop
+girls	100	247	Quarterfinal	0	F	3-0	Avril	Gaona	Ceres	Natalia	Nunez	Golden Valley (Merced)
+girls	100	248	Quarterfinal	0	F	8-4	Phoebe	Timm	Del Oro	Aubrey	Clark	Grace M Davis
+girls	100	249	Cons. Round 1	1	F	11-3	Layla	Garcia	Gregori	Esmeralda	De La Cruz	Tokay
+girls	100	518	Cons. Round 2	1	D	8-4	Aubrey	Clark	Grace M Davis	Emily	Darer	Terra Nova
+girls	100	519	Cons. Round 2	1	F	4-6	Natalia	Nunez	Golden Valley (Merced)	Berina	Hunter	Lincoln  (Stockton)
+girls	100	520	Cons. Round 2	1	F	6-1	Ayumi	Del Rosario	Lathrop	Layla	Garcia	Gregori
+girls	100	521	Cons. Round 2	1	T	18-1	Kylee	Jang	Laguna Creek H S	Daniela	Rodriguez	Alhambra  (Martinez)
+girls	100	733	Semifinal	0	T	17-1	Paige	Warne	Sonora  (Sonora)	Julianna	Rodriguez	Clayton Valley School
+girls	100	734	Semifinal	0	F	3-0	Phoebe	Timm	Del Oro	Avril	Gaona	Ceres
+girls	100	735	Cons. Round 3	1	F	7-0	Aubrey	Clark	Grace M Davis	Natalia	Nunez	Golden Valley (Merced)
+girls	100	736	Cons. Round 3	1	F	3-0	Kylee	Jang	Laguna Creek H S	Ayumi	Del Rosario	Lathrop
+girls	100	789	Cons. Semi	1	F	3-0	Aubrey	Clark	Grace M Davis	Julianna	Rodriguez	Clayton Valley School
+girls	100	790	Cons. Semi	1	F	0-0	Avril	Gaona	Ceres	Kylee	Jang	Laguna Creek H S
+girls	100	811	3rd Place Match	1	D	6-1	Aubrey	Clark	Grace M Davis	Avril	Gaona	Ceres
+girls	100	871	1st Place Match	0	F	6-3	Paige	Warne	Sonora  (Sonora)	Phoebe	Timm	Del Oro
+girls	105	6	Champ. Round 1	0	F	3-0	Olivia	Felix	Liberty	Zuyeily	Zepeda-Robles	Buhach Colony
+girls	105	7	Champ. Round 1	0	F	3-0	Lilli	Fjelstad	Placer	Jaelyn	Lum	Lathrop
+girls	105	8	Champ. Round 1	0	T	15-0	Mailee	Wong	Gregori	Merlina	Pantaleon Tomas	Liberty Ranch
+girls	105	9	Champ. Round 1	0	F	12-10	Janessa	Rawat	Foothill  (Pleasanton)	Victoria	Rivera	Tokay
+girls	105	250	Quarterfinal	0	F	12-0	Olivia	Felix	Liberty	Sophia	Anguiano	Deer Valley
+girls	105	251	Quarterfinal	0	F	3-0	Lilli	Fjelstad	Placer	Neveah	Hurtado Salinas	Fred C Beyer
+girls	105	252	Quarterfinal	0	F	11-2	Mailee	Wong	Gregori	Kennedy	Abbott	Whitney
+girls	105	253	Quarterfinal	0	F	3-0	Janessa	Rawat	Foothill  (Pleasanton)	Adelaide	Bocchino	Hillsdale
+girls	105	522	Cons. Round 2	1	F	10-0	Adelaide	Bocchino	Hillsdale	Zuyeily	Zepeda-Robles	Buhach Colony
+girls	105	523	Cons. Round 2	1	F	3-0	Kennedy	Abbott	Whitney	Jaelyn	Lum	Lathrop
+girls	105	524	Cons. Round 2	1	F	8-0	Neveah	Hurtado Salinas	Fred C Beyer	Merlina	Pantaleon Tomas	Liberty Ranch
+girls	105	525	Cons. Round 2	1	F	15-5	Sophia	Anguiano	Deer Valley	Victoria	Rivera	Tokay
+girls	105	737	Semifinal	0	INJ	0-11	Lilli	Fjelstad	Placer	Olivia	Felix	Liberty
+girls	105	738	Semifinal	0	F	0-0	Mailee	Wong	Gregori	Janessa	Rawat	Foothill  (Pleasanton)
+girls	105	739	Cons. Round 3	1	F	0-3	Kennedy	Abbott	Whitney	Adelaide	Bocchino	Hillsdale
+girls	105	740	Cons. Round 3	1	F	6-0	Sophia	Anguiano	Deer Valley	Neveah	Hurtado Salinas	Fred C Beyer
+girls	105	791	Cons. Semi	1	MF	0-0	Kennedy	Abbott	Whitney	Olivia	Felix	Liberty
+girls	105	792	Cons. Semi	1	F	8-1	Sophia	Anguiano	Deer Valley	Janessa	Rawat	Foothill  (Pleasanton)
+girls	105	812	3rd Place Match	1	F	4-7	Sophia	Anguiano	Deer Valley	Kennedy	Abbott	Whitney
+girls	105	872	1st Place Match	0	F	4-7	Mailee	Wong	Gregori	Lilli	Fjelstad	Placer
+girls	110	42	Champ. Round 1	0	F	15-2	Aaliyah	Kemplin	Modesto	Guneet	Kaur	Whitney
+girls	110	43	Champ. Round 1	0	F	12-9	Zoe	Russey	Alhambra  (Martinez)	Amelie	Pace	Terra Nova
+girls	110	289	Champ. Round 2	0	T	21-6	Lauren	Catiis	Twelve Bridges	Serah	Thomas	Manteca
+girls	110	290	Champ. Round 2	0	F	4-3	Alexa	Flores-garcia	Tracy	Gabriella	Cole	Ceres
+girls	110	291	Champ. Round 2	0	F	3-0	Aaliyah	Kemplin	Modesto	Makayla	Clark	Del Oro
+girls	110	292	Champ. Round 2	0	F	3-0	Dylann	Xi	Pleasant Grove	Valeria	Garcia Morales	Central Valley  (Ceres)
+girls	110	293	Champ. Round 2	0	F	3-0	Alexa	Juarez	Fred C Beyer	Emma	Arceo Guiterrez	Justin-Siena
+girls	110	294	Champ. Round 2	0	F	10-1	Zoe	Russey	Alhambra  (Martinez)	Alexandria	Purdy	Tokay
+girls	110	295	Champ. Round 2	0	T	17-1	Millie	Kelly	West Park High School	Melanie	Montalvo	Golden Valley (Merced)
+girls	110	296	Champ. Round 2	0	F	5-0	Tiffany	Krause	Fortuna	Valeria	Fuentes	Ukiah
+girls	110	547	Quarterfinal	0	F	12-3	Lauren	Catiis	Twelve Bridges	Alexa	Flores-garcia	Tracy
+girls	110	548	Quarterfinal	0	T	16-0	Dylann	Xi	Pleasant Grove	Aaliyah	Kemplin	Modesto
+girls	110	549	Quarterfinal	0	F	15-2	Alexa	Juarez	Fred C Beyer	Zoe	Russey	Alhambra  (Martinez)
+girls	110	550	Quarterfinal	0	D	9-6	Millie	Kelly	West Park High School	Tiffany	Krause	Fortuna
+girls	110	551	Cons. Round 2	1	F	7-0	Alexandria	Purdy	Tokay	Guneet	Kaur	Whitney
+girls	110	552	Cons. Round 2	1	F	3-0	Amelie	Pace	Terra Nova	Makayla	Clark	Del Oro
+girls	110	594	Semifinal	0	F	3-0	Lauren	Catiis	Twelve Bridges	Dylann	Xi	Pleasant Grove
+girls	110	595	Semifinal	0	F	10-0	Alexa	Juarez	Fred C Beyer	Millie	Kelly	West Park High School
+girls	110	596	Cons. Round 3	1	F	9-9	Aaliyah	Kemplin	Modesto	Alexa	Flores-garcia	Tracy
+girls	110	597	Cons. Round 3	1	F	10-10	Tiffany	Krause	Fortuna	Zoe	Russey	Alhambra  (Martinez)
+girls	110	598	Cons. Round 3	1	F	5-0	Melanie	Montalvo	Golden Valley (Merced)	Valeria	Fuentes	Ukiah
+girls	110	599	Cons. Round 3	1	F	3-0	Emma	Arceo Guiterrez	Justin-Siena	Alexandria	Purdy	Tokay
+girls	110	600	Cons. Round 3	1	F	2-0	Amelie	Pace	Terra Nova	Valeria	Garcia Morales	Central Valley  (Ceres)
+girls	110	601	Cons. Round 3	1	F	5-3	Gabriella	Cole	Ceres	Serah	Thomas	Manteca
+girls	110	765	Cons. Round 4	1	F	9-0	Aaliyah	Kemplin	Modesto	Millie	Kelly	West Park High School
+girls	110	766	Cons. Round 4	1	F	0-3	Dylann	Xi	Pleasant Grove	Tiffany	Krause	Fortuna
+girls	110	767	Cons. Round 4	1	F	15-1	Emma	Arceo Guiterrez	Justin-Siena	Melanie	Montalvo	Golden Valley (Merced)
+girls	110	768	Cons. Round 4	1	F	10-0	Gabriella	Cole	Ceres	Amelie	Pace	Terra Nova
+girls	110	793	Consolation 1st	1	F	6-5	Emma	Arceo Guiterrez	Justin-Siena	Gabriella	Cole	Ceres
+girls	110	813	3rd Place Match	1	F	0-3	Aaliyah	Kemplin	Modesto	Dylann	Xi	Pleasant Grove
+girls	110	873	1st Place Match	0	F	13-2	Lauren	Catiis	Twelve Bridges	Alexa	Juarez	Fred C Beyer
+girls	115	10	Champ. Round 1	0	F	3-0	Sophia	Azevedo	Hilmar	Samantha	Stout	Whitney
+girls	115	11	Champ. Round 1	0	F	3-0	Victoria	Hernandez	Grace M Davis	Emily	Luna	Salinas
+girls	115	12	Champ. Round 1	0	F	3-0	Vida	Medina	Fred C Beyer	Mia	Rabara	St. Mary`S
+girls	115	13	Champ. Round 1	0	F	7-0	Simran	Samra	Tokay	Abril	Resendiz	Gregori
+girls	115	14	Champ. Round 1	0	F	10-0	Eva	Young	Del Oro	Nakayla	Wilson	Edison Senior
+girls	115	254	Quarterfinal	0	F	3-0	Sophia	Azevedo	Hilmar	Averie	Claire	Lodi
+girls	115	255	Quarterfinal	0	F	7-4	Timothea	Maycon	Lathrop	Victoria	Hernandez	Grace M Davis
+girls	115	256	Quarterfinal	0	MF	1-7	Simran	Samra	Tokay	Vida	Medina	Fred C Beyer
+girls	115	257	Quarterfinal	0	F	2-3	McKenzie	Brais	West Park High School	Eva	Young	Del Oro
+girls	115	258	Cons. Round 1	1	F	3-0	Mia	Rabara	St. Mary`S	Abril	Resendiz	Gregori
+girls	115	526	Cons. Round 2	1	D	2-0	Eva	Young	Del Oro	Samantha	Stout	Whitney
+girls	115	527	Cons. Round 2	1	MF	0-0	Emily	Luna	Salinas	Vida	Medina	Fred C Beyer
+girls	115	528	Cons. Round 2	1	F	3-3	Victoria	Hernandez	Grace M Davis	Mia	Rabara	St. Mary`S
+girls	115	529	Cons. Round 2	1	F	3-0	Averie	Claire	Lodi	Nakayla	Wilson	Edison Senior
+girls	115	741	Semifinal	0	F	5-5	Timothea	Maycon	Lathrop	Sophia	Azevedo	Hilmar
+girls	115	742	Semifinal	0	F	11-5	McKenzie	Brais	West Park High School	Simran	Samra	Tokay
+girls	115	743	Cons. Round 3	1	F	9-1	Emily	Luna	Salinas	Eva	Young	Del Oro
+girls	115	744	Cons. Round 3	1	F	8-0	Victoria	Hernandez	Grace M Davis	Averie	Claire	Lodi
+girls	115	794	Cons. Semi	1	F	8-0	Sophia	Azevedo	Hilmar	Emily	Luna	Salinas
+girls	115	795	Cons. Semi	1	F	0-0	Victoria	Hernandez	Grace M Davis	Simran	Samra	Tokay
+girls	115	814	3rd Place Match	1	F	4-3	Sophia	Azevedo	Hilmar	Victoria	Hernandez	Grace M Davis
+girls	115	874	1st Place Match	0	F	3-0	Timothea	Maycon	Lathrop	McKenzie	Brais	West Park High School
+girls	120	44	Champ. Round 1	0	F	5-0	Solei	Tello	Clayton Valley School	Selena	Tirado	Windsor
+girls	120	45	Champ. Round 1	0	F	6-0	Melissa	Garcia	Manteca	Alisandra	Perez	Central Valley  (Ceres)
+girls	120	46	Champ. Round 1	0	F	6-0	Grace	Berg	Whitney	Syrah	Arranga	Lathrop
+girls	120	47	Champ. Round 1	0	F	3-0	Samantha	De La Cruz	Orestimba	Aneyscia	Pedraza	Ceres
+girls	120	48	Champ. Round 1	0	F	3-0	Malayna	Fradet	West Park High School	Aryanna	Reyes	Bear Creek
+girls	120	297	Champ. Round 2	0	M	16-3	Solei	Tello	Clayton Valley School	Marthlyn	Barrera	Thomas Downey
+girls	120	298	Champ. Round 2	0	F	3-0	Kayla	Castaneda	Fred C Beyer	Kiley	Vang	Enochs
+girls	120	299	Champ. Round 2	0	T	15-0	Zeeba	Jeddi	Tracy	Melissa	Garcia	Manteca
+girls	120	300	Champ. Round 2	0	F	3-0	Grace	Berg	Whitney	Monserrat	Ojeda Fregoso	Merrill West
+girls	120	301	Champ. Round 2	0	F	7-0	Jesirra	Persaud	Liberty	Hailyn	DeRose	Amador
+girls	120	302	Champ. Round 2	0	F	5-0	Samantha	De La Cruz	Orestimba	Praise	Ingram	Modesto
+girls	120	303	Champ. Round 2	0	F	3-0	Malayna	Fradet	West Park High School	Makena	Long	Del Oro
+girls	120	304	Champ. Round 2	0	T	17-2	Gabby	Ross	Patterson	Audrey	Gonzalez	Lodi
+girls	120	553	Quarterfinal	0	F	3-0	Solei	Tello	Clayton Valley School	Kayla	Castaneda	Fred C Beyer
+girls	120	554	Quarterfinal	0	F	15-2	Zeeba	Jeddi	Tracy	Grace	Berg	Whitney
+girls	120	555	Quarterfinal	0	F	9-0	Jesirra	Persaud	Liberty	Samantha	De La Cruz	Orestimba
+girls	120	556	Quarterfinal	0	F	10-3	Gabby	Ross	Patterson	Malayna	Fradet	West Park High School
+girls	120	557	Cons. Round 2	1	D	6-0	Selena	Tirado	Windsor	Audrey	Gonzalez	Lodi
+girls	120	558	Cons. Round 2	1	F	3-0	Praise	Ingram	Modesto	Alisandra	Perez	Central Valley  (Ceres)
+girls	120	559	Cons. Round 2	1	F	6-0	Hailyn	DeRose	Amador	Syrah	Arranga	Lathrop
+girls	120	560	Cons. Round 2	1	FF	0-0	Melissa	Garcia	Manteca	Aneyscia	Pedraza	Ceres
+girls	120	561	Cons. Round 2	1	F	6-0	Aryanna	Reyes	Bear Creek	Kiley	Vang	Enochs
+girls	120	602	Semifinal	0	D	2-0	Zeeba	Jeddi	Tracy	Solei	Tello	Clayton Valley School
+girls	120	603	Semifinal	0	D	12-8	Jesirra	Persaud	Liberty	Gabby	Ross	Patterson
+girls	120	604	Cons. Round 3	1	F	5-3	Grace	Berg	Whitney	Kayla	Castaneda	Fred C Beyer
+girls	120	605	Cons. Round 3	1	F	3-0	Samantha	De La Cruz	Orestimba	Malayna	Fradet	West Park High School
+girls	120	606	Cons. Round 3	1	F	4-3	Selena	Tirado	Windsor	Makena	Long	Del Oro
+girls	120	607	Cons. Round 3	1	F	10-1	Praise	Ingram	Modesto	Hailyn	DeRose	Amador
+girls	120	608	Cons. Round 3	1	F	11-0	Melissa	Garcia	Manteca	Monserrat	Ojeda Fregoso	Merrill West
+girls	120	609	Cons. Round 3	1	F	3-0	Marthlyn	Barrera	Thomas Downey	Aryanna	Reyes	Bear Creek
+girls	120	769	Cons. Round 4	1	D	4-1	Gabby	Ross	Patterson	Grace	Berg	Whitney
+girls	120	770	Cons. Round 4	1	M	11-1	Solei	Tello	Clayton Valley School	Samantha	De La Cruz	Orestimba
+girls	120	771	Cons. Round 4	1	F	6-0	Praise	Ingram	Modesto	Selena	Tirado	Windsor
+girls	120	772	Cons. Round 4	1	F	3-7	Marthlyn	Barrera	Thomas Downey	Melissa	Garcia	Manteca
+girls	120	796	Consolation 1st	1	D	8-5	Marthlyn	Barrera	Thomas Downey	Praise	Ingram	Modesto
+girls	120	815	3rd Place Match	1	M	13-2	Solei	Tello	Clayton Valley School	Gabby	Ross	Patterson
+girls	120	875	1st Place Match	0	D	12-8	Jesirra	Persaud	Liberty	Zeeba	Jeddi	Tracy
+girls	125	49	Champ. Round 1	0	F	3-0	Jordan	Gold	Liberty Ranch	Gelena	Vargas	Lodi
+girls	125	50	Champ. Round 1	0	F	3-0	Kylie	Gutierrez	Angelo Rodriguez	Audrey	Feliciano	Merrill West
+girls	125	51	Champ. Round 1	0	F	3-0	Lily	Smotherman	Ukiah	Storey	Kancianich	Calaveras
+girls	125	52	Champ. Round 1	0	F	3-0	Alina	Guillen	Foothill  (Pleasanton)	Heidi	Grossen	Summerville Union
+girls	125	305	Champ. Round 2	0	F	7-0	Desirey	Fernandez	Del Oro	Mia	Passariello	Liberty
+girls	125	306	Champ. Round 2	0	T	15-0	Jordan	Gold	Liberty Ranch	Margareth	Cacnio	Galt
+girls	125	307	Champ. Round 2	0	F	3-0	Gabriela	Ortiz	Grace M Davis	Gianna	Ginochio	Lathrop
+girls	125	308	Champ. Round 2	0	F	7-0	Kylie	Gutierrez	Angelo Rodriguez	Kayleigh	Douglas	Manteca
+girls	125	309	Champ. Round 2	0	F	3-1	Lily	Smotherman	Ukiah	Zoey	Hernandez	Thomas Downey
+girls	125	310	Champ. Round 2	0	F	5-0	Mishy	Akpawu	Whitney	Samantha	Yepez	Deer Valley
+girls	125	311	Champ. Round 2	0	F	0-9	Olivia	Benavidez	Salinas	Natalia	Rosales	Denair
+girls	125	312	Champ. Round 2	0	F	6-0	Alina	Guillen	Foothill  (Pleasanton)	Jade	Guzman	Clayton Valley School
+girls	125	562	Quarterfinal	0	F	3-0	Desirey	Fernandez	Del Oro	Jordan	Gold	Liberty Ranch
+girls	125	563	Quarterfinal	0	M	11-3	Gabriela	Ortiz	Grace M Davis	Kylie	Gutierrez	Angelo Rodriguez
+girls	125	564	Quarterfinal	0	F	4-3	Lily	Smotherman	Ukiah	Mishy	Akpawu	Whitney
+girls	125	565	Quarterfinal	0	F	5-0	Alina	Guillen	Foothill  (Pleasanton)	Olivia	Benavidez	Salinas
+girls	125	566	Cons. Round 2	1	F	3-1	Gelena	Vargas	Lodi	Natalia	Rosales	Denair
+girls	125	567	Cons. Round 2	1	F	4-0	Zoey	Hernandez	Thomas Downey	Audrey	Feliciano	Merrill West
+girls	125	568	Cons. Round 2	1	F	5-0	Storey	Kancianich	Calaveras	Kayleigh	Douglas	Manteca
+girls	125	569	Cons. Round 2	1	F	3-0	Mia	Passariello	Liberty	Heidi	Grossen	Summerville Union
+girls	125	610	Semifinal	0	F	3-0	Desirey	Fernandez	Del Oro	Gabriela	Ortiz	Grace M Davis
+girls	125	611	Semifinal	0	F	2-9	Alina	Guillen	Foothill  (Pleasanton)	Lily	Smotherman	Ukiah
+girls	125	612	Cons. Round 3	1	F	8-3	Kylie	Gutierrez	Angelo Rodriguez	Jordan	Gold	Liberty Ranch
+girls	125	613	Cons. Round 3	1	M	15-7	Mishy	Akpawu	Whitney	Olivia	Benavidez	Salinas
+girls	125	614	Cons. Round 3	1	F	3-0	Jade	Guzman	Clayton Valley School	Gelena	Vargas	Lodi
+girls	125	615	Cons. Round 3	1	F	11-1	Samantha	Yepez	Deer Valley	Zoey	Hernandez	Thomas Downey
+girls	125	616	Cons. Round 3	1	F	3-0	Storey	Kancianich	Calaveras	Gianna	Ginochio	Lathrop
+girls	125	617	Cons. Round 3	1	M	18-6	Margareth	Cacnio	Galt	Mia	Passariello	Liberty
+girls	125	773	Cons. Round 4	1	F	6-0	Lily	Smotherman	Ukiah	Kylie	Gutierrez	Angelo Rodriguez
+girls	125	774	Cons. Round 4	1	T	15-0	Gabriela	Ortiz	Grace M Davis	Mishy	Akpawu	Whitney
+girls	125	775	Cons. Round 4	1	F	6-4	Samantha	Yepez	Deer Valley	Jade	Guzman	Clayton Valley School
+girls	125	776	Cons. Round 4	1	F	13-9	Margareth	Cacnio	Galt	Storey	Kancianich	Calaveras
+girls	125	797	Consolation 1st	1	F	5-0	Margareth	Cacnio	Galt	Samantha	Yepez	Deer Valley
+girls	125	816	3rd Place Match	1	F	2-0	Lily	Smotherman	Ukiah	Gabriela	Ortiz	Grace M Davis
+girls	125	876	1st Place Match	0	F	9-0	Desirey	Fernandez	Del Oro	Alina	Guillen	Foothill  (Pleasanton)
+girls	130	53	Champ. Round 1	0	F	3-0	Ximena	Vazquez	Del Oro	Madelyn	Morales	Central Valley  (Ceres)
+girls	130	54	Champ. Round 1	0	F	3-0	Julianna	Hernandez	Tokay	Rose	Lease	Placer
+girls	130	55	Champ. Round 1	0	F	3-0	Annalie	Doss	Vacaville	Lily	Paniagua-Enriquez	Whitney
+girls	130	56	Champ. Round 1	0	F	7-0	Emma	Benedetti	Casa Grande	Jacqueline	Dahl	Galt
+girls	130	57	Champ. Round 1	0	F	6-0	Lilliana	Ramirez	Liberty	Joanna	Huerta-Gonzalez	Buhach Colony
+girls	130	58	Champ. Round 1	0	F	3-0	Sophia	Morrison Mosbarger	Justin-Siena	Sharon	Wheeling	Ceres
+girls	130	59	Champ. Round 1	0	F	3-0	Makenzie	Miguel	Denair	Aryanna	Rivera	Clayton Valley School
+girls	130	313	Champ. Round 2	0	M	15-1	Ximena	Vazquez	Del Oro	Bianca	Stork	Amador Valley
+girls	130	314	Champ. Round 2	0	F	3-1	Madison	Mcullough	Golden Valley (Merced)	Julianna	Hernandez	Tokay
+girls	130	315	Champ. Round 2	0	F	7-0	Annalie	Doss	Vacaville	Valeria	Lugo	Ukiah
+girls	130	316	Champ. Round 2	0	F	7-1	Emma	Benedetti	Casa Grande	Mia	Mendoza	Terra Nova
+girls	130	317	Champ. Round 2	0	M	19-7	Miroslava	Torres	Escalon	Lilliana	Ramirez	Liberty
+girls	130	318	Champ. Round 2	0	F	3-0	Sophia	Morrison Mosbarger	Justin-Siena	Ava	Jamison	Angelo Rodriguez
+girls	130	319	Champ. Round 2	0	F	3-0	Makenzie	Miguel	Denair	Tanya	Rajarathinam	Foothill  (Pleasanton)
+girls	130	320	Champ. Round 2	0	F	3-0	Breanna	Bragg	Manteca	Kaylee	Talisayan	Bear Creek
+girls	130	570	Quarterfinal	0	T	15-0	Ximena	Vazquez	Del Oro	Madison	Mcullough	Golden Valley (Merced)
+girls	130	571	Quarterfinal	0	F	8-2	Annalie	Doss	Vacaville	Emma	Benedetti	Casa Grande
+girls	130	572	Quarterfinal	0	F	9-1	Miroslava	Torres	Escalon	Sophia	Morrison Mosbarger	Justin-Siena
+girls	130	573	Quarterfinal	0	T	17-1	Breanna	Bragg	Manteca	Makenzie	Miguel	Denair
+girls	130	574	Cons. Round 2	1	F	2-7	Kaylee	Talisayan	Bear Creek	Madelyn	Morales	Central Valley  (Ceres)
+girls	130	575	Cons. Round 2	1	F	0-3	Rose	Lease	Placer	Tanya	Rajarathinam	Foothill  (Pleasanton)
+girls	130	576	Cons. Round 2	1	M	8-0	Lily	Paniagua-Enriquez	Whitney	Ava	Jamison	Angelo Rodriguez
+girls	130	577	Cons. Round 2	1	F	6-0	Lilliana	Ramirez	Liberty	Jacqueline	Dahl	Galt
+girls	130	578	Cons. Round 2	1	F	0-0	Mia	Mendoza	Terra Nova	Joanna	Huerta-Gonzalez	Buhach Colony
+girls	130	579	Cons. Round 2	1	F	3-1	Sharon	Wheeling	Ceres	Valeria	Lugo	Ukiah
+girls	130	580	Cons. Round 2	1	D	4-1	Aryanna	Rivera	Clayton Valley School	Julianna	Hernandez	Tokay
+girls	130	618	Semifinal	0	F	9-0	Ximena	Vazquez	Del Oro	Annalie	Doss	Vacaville
+girls	130	619	Semifinal	0	F	7-0	Breanna	Bragg	Manteca	Miroslava	Torres	Escalon
+girls	130	620	Cons. Round 3	1	D	8-4	Madison	Mcullough	Golden Valley (Merced)	Emma	Benedetti	Casa Grande
+girls	130	621	Cons. Round 3	1	F	3-0	Makenzie	Miguel	Denair	Sophia	Morrison Mosbarger	Justin-Siena
+girls	130	622	Cons. Round 3	1	F	3-0	Kaylee	Talisayan	Bear Creek	Rose	Lease	Placer
+girls	130	623	Cons. Round 3	1	F	11-0	Lilliana	Ramirez	Liberty	Lily	Paniagua-Enriquez	Whitney
+girls	130	624	Cons. Round 3	1	F	2-4	Sharon	Wheeling	Ceres	Mia	Mendoza	Terra Nova
+girls	130	625	Cons. Round 3	1	F	9-0	Bianca	Stork	Amador Valley	Aryanna	Rivera	Clayton Valley School
+girls	130	777	Cons. Round 4	1	T	15-0	Miroslava	Torres	Escalon	Madison	Mcullough	Golden Valley (Merced)
+girls	130	778	Cons. Round 4	1	F	1-6	Annalie	Doss	Vacaville	Makenzie	Miguel	Denair
+girls	130	779	Cons. Round 4	1	F	4-3	Lilliana	Ramirez	Liberty	Kaylee	Talisayan	Bear Creek
+girls	130	780	Cons. Round 4	1	F	6-0	Bianca	Stork	Amador Valley	Sharon	Wheeling	Ceres
+girls	130	798	Consolation 1st	1	F	12-2	Lilliana	Ramirez	Liberty	Bianca	Stork	Amador Valley
+girls	130	817	3rd Place Match	1	D	11-10	Annalie	Doss	Vacaville	Miroslava	Torres	Escalon
+girls	130	877	1st Place Match	0	D	3-2	Breanna	Bragg	Manteca	Ximena	Vazquez	Del Oro
+girls	135	15	Champ. Round 1	0	T	16-1	Zoe	Mireles	Tokay	Jen	Harness	Ukiah
+girls	135	16	Champ. Round 1	0	F	5-0	Cate	Brunton	Del Oro	Halo	Neufville	Sierra  (Manteca)
+girls	135	17	Champ. Round 1	0	T	19-4	Abigail	Schultz	Ceres	Diana	Sotelo	Edison Senior
+girls	135	18	Champ. Round 1	0	F	4-3	Kaylee	Miranda	Golden Valley (Merced)	Georgia	Yturria	Terra Nova
+girls	135	19	Champ. Round 1	0	F	3-0	Juliana	Garcia	Lincoln  (Stockton)	Paige	Wright	Hilmar
+girls	135	20	Champ. Round 1	0	F	3-0	Lily	Valencia	Calaveras	Alexa	Young	Linden
+girls	135	21	Champ. Round 1	0	F	3-0	Susan	Joseph	Manteca	Elissa	Vasquez	Lathrop
+girls	135	22	Champ. Round 1	0	F	3-0	Mikayla	Rayrao	Angelo Rodriguez	Nelmarie	Diaz	Central Valley  (Ceres)
+girls	135	259	Quarterfinal	0	F	10-0	Zoe	Mireles	Tokay	Cate	Brunton	Del Oro
+girls	135	260	Quarterfinal	0	F	14-9	Abigail	Schultz	Ceres	Kaylee	Miranda	Golden Valley (Merced)
+girls	135	261	Quarterfinal	0	F	3-3	Lily	Valencia	Calaveras	Juliana	Garcia	Lincoln  (Stockton)
+girls	135	262	Quarterfinal	0	F	3-0	Mikayla	Rayrao	Angelo Rodriguez	Susan	Joseph	Manteca
+girls	135	263	Cons. Round 1	1	F	3-0	Jen	Harness	Ukiah	Halo	Neufville	Sierra  (Manteca)
+girls	135	264	Cons. Round 1	1	F	10-0	Diana	Sotelo	Edison Senior	Georgia	Yturria	Terra Nova
+girls	135	265	Cons. Round 1	1	F	7-0	Paige	Wright	Hilmar	Alexa	Young	Linden
+girls	135	266	Cons. Round 1	1	F	3-0	Nelmarie	Diaz	Central Valley  (Ceres)	Elissa	Vasquez	Lathrop
+girls	135	530	Cons. Round 2	1	F	1-3	Susan	Joseph	Manteca	Jen	Harness	Ukiah
+girls	135	531	Cons. Round 2	1	F	11-6	Diana	Sotelo	Edison Senior	Juliana	Garcia	Lincoln  (Stockton)
+girls	135	532	Cons. Round 2	1	F	7-0	Kaylee	Miranda	Golden Valley (Merced)	Paige	Wright	Hilmar
+girls	135	533	Cons. Round 2	1	F	3-0	Cate	Brunton	Del Oro	Nelmarie	Diaz	Central Valley  (Ceres)
+girls	135	745	Semifinal	0	F	6-0	Zoe	Mireles	Tokay	Abigail	Schultz	Ceres
+girls	135	746	Semifinal	0	F	11-0	Mikayla	Rayrao	Angelo Rodriguez	Lily	Valencia	Calaveras
+girls	135	747	Cons. Round 3	1	F	14-9	Susan	Joseph	Manteca	Diana	Sotelo	Edison Senior
+girls	135	748	Cons. Round 3	1	T	15-0	Cate	Brunton	Del Oro	Kaylee	Miranda	Golden Valley (Merced)
+girls	135	799	Cons. Semi	1	F	2-0	Susan	Joseph	Manteca	Abigail	Schultz	Ceres
+girls	135	800	Cons. Semi	1	MF	0-0	Cate	Brunton	Del Oro	Lily	Valencia	Calaveras
+girls	135	818	3rd Place Match	1	F	3-0	Susan	Joseph	Manteca	Cate	Brunton	Del Oro
+girls	135	878	1st Place Match	0	T	18-0	Zoe	Mireles	Tokay	Mikayla	Rayrao	Angelo Rodriguez
+girls	140	23	Champ. Round 1	0	F	3-0	Evelynn	Thea	Lincoln  (Stockton)	Abbi	Picetti	Whitney
+girls	140	24	Champ. Round 1	0	F	3-5	Nevaeh	Alanis	Enochs	Addisyn	Prudhel	Central Valley  (Ceres)
+girls	140	25	Champ. Round 1	0	F	5-0	Madalyn	Alvarez	Linden	Sophia	Gonzales	Del Oro
+girls	140	26	Champ. Round 1	0	F	10-10	Ayla	Hernandez-Chavez	Fred C Beyer	Ritvika	Pala	Mountain House
+girls	140	27	Champ. Round 1	0	F	3-0	Jasmine	Lund	Tracy	Miley	Sayers	Lodi
+girls	140	28	Champ. Round 1	0	F	2-3	Rupreet	Dheraj	Manteca	Keioni	Ayala	Denair
+girls	140	29	Champ. Round 1	0	F	3-0	Ella	Wurtzer	Pleasant Grove	Keely	Nasura	Sonora  (Sonora)
+girls	140	30	Champ. Round 1	0	D	7-5	Yesenia	Marsellis	Escalon	Essence	Abasolo	Amador Valley
+girls	140	267	Quarterfinal	0	F	10-1	Evelynn	Thea	Lincoln  (Stockton)	Nevaeh	Alanis	Enochs
+girls	140	268	Quarterfinal	0	T	17-0	Ayla	Hernandez-Chavez	Fred C Beyer	Madalyn	Alvarez	Linden
+girls	140	269	Quarterfinal	0	F	0-0	Jasmine	Lund	Tracy	Rupreet	Dheraj	Manteca
+girls	140	270	Quarterfinal	0	F	2-6	Ella	Wurtzer	Pleasant Grove	Yesenia	Marsellis	Escalon
+girls	140	271	Cons. Round 1	1	F	3-0	Abbi	Picetti	Whitney	Addisyn	Prudhel	Central Valley  (Ceres)
+girls	140	272	Cons. Round 1	1	F	6-2	Sophia	Gonzales	Del Oro	Ritvika	Pala	Mountain House
+girls	140	273	Cons. Round 1	1	F	5-7	Keioni	Ayala	Denair	Miley	Sayers	Lodi
+girls	140	274	Cons. Round 1	1	F	6-0	Essence	Abasolo	Amador Valley	Keely	Nasura	Sonora  (Sonora)
+girls	140	534	Cons. Round 2	1	F	3-0	Yesenia	Marsellis	Escalon	Abbi	Picetti	Whitney
+girls	140	535	Cons. Round 2	1	F	3-3	Rupreet	Dheraj	Manteca	Sophia	Gonzales	Del Oro
+girls	140	536	Cons. Round 2	1	F	2-6	Keioni	Ayala	Denair	Madalyn	Alvarez	Linden
+girls	140	537	Cons. Round 2	1	F	7-1	Essence	Abasolo	Amador Valley	Nevaeh	Alanis	Enochs
+girls	140	749	Semifinal	0	F	3-0	Evelynn	Thea	Lincoln  (Stockton)	Ayla	Hernandez-Chavez	Fred C Beyer
+girls	140	750	Semifinal	0	F	3-0	Jasmine	Lund	Tracy	Ella	Wurtzer	Pleasant Grove
+girls	140	751	Cons. Round 3	1	F	3-0	Yesenia	Marsellis	Escalon	Rupreet	Dheraj	Manteca
+girls	140	752	Cons. Round 3	1	F	12-0	Essence	Abasolo	Amador Valley	Keioni	Ayala	Denair
+girls	140	801	Cons. Semi	1	T	16-0	Yesenia	Marsellis	Escalon	Ayla	Hernandez-Chavez	Fred C Beyer
+girls	140	802	Cons. Semi	1	F	10-0	Essence	Abasolo	Amador Valley	Ella	Wurtzer	Pleasant Grove
+girls	140	819	3rd Place Match	1	M	14-5	Essence	Abasolo	Amador Valley	Yesenia	Marsellis	Escalon
+girls	140	879	1st Place Match	0	F	2-1	Jasmine	Lund	Tracy	Evelynn	Thea	Lincoln  (Stockton)
+girls	145	31	Champ. Round 1	0	F	3-0	Brynn	Madden	Del Oro	Sakari	Carthledge	Edison Senior
+girls	145	32	Champ. Round 1	0	F	3-0	Lily	Arevalos	Lincoln  (Stockton)	Akanksha	Kaku	Foothill  (Pleasanton)
+girls	145	33	Champ. Round 1	0	F	13-1	Victoria	Clark	Lodi	Sunshine	Clark	Ukiah
+girls	145	34	Champ. Round 1	0	F	7-0	Ruby	Fleish	Windsor	Mezmeriah	Zuniga	Ceres
+girls	145	35	Champ. Round 1	0	F	2-3	Makaylee	Irwin	Summerville Union	Abagail	Amezcua	Bear Creek
+girls	145	36	Champ. Round 1	0	F	7-0	Kyra	Tumbarello	Gregori	Madison	Monahan	Fred C Beyer
+girls	145	275	Quarterfinal	0	F	6-1	Brynn	Madden	Del Oro	Lily	Arevalos	Lincoln  (Stockton)
+girls	145	276	Quarterfinal	0	F	9-5	Victoria	Clark	Lodi	Delaney	Gonzaga	Liberty
+girls	145	277	Quarterfinal	0	F	3-0	Ruby	Fleish	Windsor	Makaylee	Irwin	Summerville Union
+girls	145	278	Quarterfinal	0	T	16-0	Alexis	Mariscal	Sheldon	Kyra	Tumbarello	Gregori
+girls	145	279	Cons. Round 1	1	F	3-0	Sakari	Carthledge	Edison Senior	Akanksha	Kaku	Foothill  (Pleasanton)
+girls	145	280	Cons. Round 1	1	F	3-0	Mezmeriah	Zuniga	Ceres	Abagail	Amezcua	Bear Creek
+girls	145	538	Cons. Round 2	1	F	2-3	Kyra	Tumbarello	Gregori	Sakari	Carthledge	Edison Senior
+girls	145	539	Cons. Round 2	1	F	5-0	Sunshine	Clark	Ukiah	Makaylee	Irwin	Summerville Union
+girls	145	540	Cons. Round 2	1	F	7-0	Mezmeriah	Zuniga	Ceres	Delaney	Gonzaga	Liberty
+girls	145	541	Cons. Round 2	1	T	20-2	Lily	Arevalos	Lincoln  (Stockton)	Madison	Monahan	Fred C Beyer
+girls	145	753	Semifinal	0	F	10-0	Brynn	Madden	Del Oro	Victoria	Clark	Lodi
+girls	145	754	Semifinal	0	F	3-0	Alexis	Mariscal	Sheldon	Ruby	Fleish	Windsor
+girls	145	755	Cons. Round 3	1	F	6-0	Kyra	Tumbarello	Gregori	Sunshine	Clark	Ukiah
+girls	145	756	Cons. Round 3	1	F	3-1	Mezmeriah	Zuniga	Ceres	Lily	Arevalos	Lincoln  (Stockton)
+girls	145	803	Cons. Semi	1	D	12-6	Victoria	Clark	Lodi	Kyra	Tumbarello	Gregori
+girls	145	804	Cons. Semi	1	F	0-0	Mezmeriah	Zuniga	Ceres	Ruby	Fleish	Windsor
+girls	145	820	3rd Place Match	1	F	3-0	Victoria	Clark	Lodi	Mezmeriah	Zuniga	Ceres
+girls	145	880	1st Place Match	0	D	6-0	Alexis	Mariscal	Sheldon	Brynn	Madden	Del Oro
+girls	155	60	Champ. Round 1	0	F	7-5	Anndrea	Johnson	Linden	Navreet	Sandhu	Gregori
+girls	155	321	Champ. Round 2	0	D	9-7	Daniele	Allvord	Mesa Verde	Vanessa	Lee	Calaveras
+girls	155	322	Champ. Round 2	0	F	6-0	Elizabeth	Setter	Whitney	Mandy	Martinez	Manteca
+girls	155	323	Champ. Round 2	0	F	11-0	Caroline	Gordon	Del Oro	Anndrea	Johnson	Linden
+girls	155	324	Champ. Round 2	0	F	3-0	Julieta	Ceja-Hernandez	Tokay	Kierra	Medina	Vacaville
+girls	155	325	Champ. Round 2	0	F	6-0	Ava	Garcia	Lincoln  (Stockton)	Shweta	Porchezhiyan	Merrill West
+girls	155	326	Champ. Round 2	0	F	16-3	Liliana	Manzo	Buhach Colony	Isabella	Mora	Fortuna
+girls	155	327	Champ. Round 2	0	F	7-0	Nicali	Brown	Amador	Andrea	Hernandez Chavez	Fred C Beyer
+girls	155	328	Champ. Round 2	0	F	3-0	Yurehlly	Burgos	Golden Valley (Merced)	Angela	Alvarado	Central Valley  (Ceres)
+girls	155	581	Quarterfinal	0	F	5-0	Elizabeth	Setter	Whitney	Daniele	Allvord	Mesa Verde
+girls	155	582	Quarterfinal	0	F	3-0	Julieta	Ceja-Hernandez	Tokay	Caroline	Gordon	Del Oro
+girls	155	583	Quarterfinal	0	F	3-0	Ava	Garcia	Lincoln  (Stockton)	Liliana	Manzo	Buhach Colony
+girls	155	584	Quarterfinal	0	F	3-0	Yurehlly	Burgos	Golden Valley (Merced)	Nicali	Brown	Amador
+girls	155	585	Cons. Round 2	1	DQ	0-0	Navreet	Sandhu	Gregori	Isabella	Mora	Fortuna
+girls	155	626	Semifinal	0	F	3-0	Elizabeth	Setter	Whitney	Julieta	Ceja-Hernandez	Tokay
+girls	155	627	Semifinal	0	F	3-0	Ava	Garcia	Lincoln  (Stockton)	Yurehlly	Burgos	Golden Valley (Merced)
+girls	155	628	Cons. Round 3	1	D	12-10	Daniele	Allvord	Mesa Verde	Caroline	Gordon	Del Oro
+girls	155	629	Cons. Round 3	1	D	10-4	Liliana	Manzo	Buhach Colony	Nicali	Brown	Amador
+girls	155	630	Cons. Round 3	1	F	13-0	Angela	Alvarado	Central Valley  (Ceres)	Andrea	Hernandez Chavez	Fred C Beyer
+girls	155	631	Cons. Round 3	1	F	7-0	Shweta	Porchezhiyan	Merrill West	Navreet	Sandhu	Gregori
+girls	155	632	Cons. Round 3	1	F	9-1	Kierra	Medina	Vacaville	Anndrea	Johnson	Linden
+girls	155	633	Cons. Round 3	1	F	3-0	Vanessa	Lee	Calaveras	Mandy	Martinez	Manteca
+girls	155	781	Cons. Round 4	1	F	2-6	Daniele	Allvord	Mesa Verde	Yurehlly	Burgos	Golden Valley (Merced)
+girls	155	782	Cons. Round 4	1	M	12-1	Liliana	Manzo	Buhach Colony	Julieta	Ceja-Hernandez	Tokay
+girls	155	783	Cons. Round 4	1	F	6-0	Shweta	Porchezhiyan	Merrill West	Angela	Alvarado	Central Valley  (Ceres)
+girls	155	784	Cons. Round 4	1	F	3-0	Vanessa	Lee	Calaveras	Kierra	Medina	Vacaville
+girls	155	805	Consolation 1st	1	D	7-3	Shweta	Porchezhiyan	Merrill West	Vanessa	Lee	Calaveras
+girls	155	821	3rd Place Match	1	F	10-0	Liliana	Manzo	Buhach Colony	Daniele	Allvord	Mesa Verde
+girls	155	881	1st Place Match	0	F	3-0	Ava	Garcia	Lincoln  (Stockton)	Elizabeth	Setter	Whitney
+girls	170	61	Champ. Round 1	0	F	12-6	Ximena	Perez	Ukiah	Lesly	Hernandez	Central Valley  (Ceres)
+girls	170	62	Champ. Round 1	0	F	3-0	Madison	Fischer	Whitney	Lynsey	Shelley	Lodi
+girls	170	63	Champ. Round 1	0	F	6-1	Kenya	Brown	Chavez  (Stockton)	Yulissa	Rodriguez	Merrill West
+girls	170	64	Champ. Round 1	0	F	3-0	Isabella	Garcia	Angelo Rodriguez	Alyssa	Gonzaga	Liberty
+girls	170	329	Champ. Round 2	0	T	18-3	Sofia	Duran	Escalon	Christina	Vang	Golden Valley (Merced)
+girls	170	330	Champ. Round 2	0	F	3-0	Ximena	Perez	Ukiah	Lilly	John	Placer
+girls	170	331	Champ. Round 2	0	F	3-0	Madison	Fischer	Whitney	Nalia	Cilenti	West Park High School
+girls	170	332	Champ. Round 2	0	F	11-1	Emmyliah	Vaisau	Gregori	Annabella	Lopez	Manteca
+girls	170	333	Champ. Round 2	0	F	3-0	Josylyn	Glass	Sheldon	NancyTaylor	Moeakiola	Clayton Valley School
+girls	170	334	Champ. Round 2	0	F	7-0	Lily	Smith	East Nicolaus	Kenya	Brown	Chavez  (Stockton)
+girls	170	335	Champ. Round 2	0	F	5-0	Isabella	Garcia	Angelo Rodriguez	Kodie	Hoffman	Buhach Colony
+girls	170	336	Champ. Round 2	0	F	3-0	Emma	McLain	Liberty Ranch	Yeva	Bochkova	Terra Nova
+girls	170	586	Quarterfinal	0	F	7-0	Sofia	Duran	Escalon	Ximena	Perez	Ukiah
+girls	170	587	Quarterfinal	0	F	3-0	Emmyliah	Vaisau	Gregori	Madison	Fischer	Whitney
+girls	170	588	Quarterfinal	0	F	3-0	Josylyn	Glass	Sheldon	Lily	Smith	East Nicolaus
+girls	170	589	Quarterfinal	0	D	8-3	Emma	McLain	Liberty Ranch	Isabella	Garcia	Angelo Rodriguez
+girls	170	590	Cons. Round 2	1	F	0-0	Lesly	Hernandez	Central Valley  (Ceres)	Kodie	Hoffman	Buhach Colony
+girls	170	591	Cons. Round 2	1	F	0-3	Lynsey	Shelley	Lodi	Kenya	Brown	Chavez  (Stockton)
+girls	170	592	Cons. Round 2	1	F	2-3	Yulissa	Rodriguez	Merrill West	Nalia	Cilenti	West Park High School
+girls	170	593	Cons. Round 2	1	F	7-0	Alyssa	Gonzaga	Liberty	Lilly	John	Placer
+girls	170	634	Semifinal	0	F	4-5	Emmyliah	Vaisau	Gregori	Sofia	Duran	Escalon
+girls	170	635	Semifinal	0	M	12-1	Josylyn	Glass	Sheldon	Emma	McLain	Liberty Ranch
+girls	170	636	Cons. Round 3	1	F	7-0	Madison	Fischer	Whitney	Ximena	Perez	Ukiah
+girls	170	637	Cons. Round 3	1	F	3-1	Isabella	Garcia	Angelo Rodriguez	Lily	Smith	East Nicolaus
+girls	170	638	Cons. Round 3	1	F	3-0	Lesly	Hernandez	Central Valley  (Ceres)	Yeva	Bochkova	Terra Nova
+girls	170	639	Cons. Round 3	1	D	5-0	NancyTaylor	Moeakiola	Clayton Valley School	Lynsey	Shelley	Lodi
+girls	170	640	Cons. Round 3	1	D	8-1	Yulissa	Rodriguez	Merrill West	Annabella	Lopez	Manteca
+girls	170	641	Cons. Round 3	1	F	9-1	Christina	Vang	Golden Valley (Merced)	Alyssa	Gonzaga	Liberty
+girls	170	785	Cons. Round 4	1	F	11-0	Emma	McLain	Liberty Ranch	Madison	Fischer	Whitney
+girls	170	786	Cons. Round 4	1	F	1-0	Sofia	Duran	Escalon	Isabella	Garcia	Angelo Rodriguez
+girls	170	787	Cons. Round 4	1	F	0-1	Lesly	Hernandez	Central Valley  (Ceres)	NancyTaylor	Moeakiola	Clayton Valley School
+girls	170	788	Cons. Round 4	1	F	3-0	Christina	Vang	Golden Valley (Merced)	Yulissa	Rodriguez	Merrill West
+girls	170	806	Consolation 1st	1	F	3-0	Christina	Vang	Golden Valley (Merced)	Lesly	Hernandez	Central Valley  (Ceres)
+girls	170	822	3rd Place Match	1	F	7-4	Sofia	Duran	Escalon	Emma	McLain	Liberty Ranch
+girls	170	882	1st Place Match	0	F	10-0	Josylyn	Glass	Sheldon	Emmyliah	Vaisau	Gregori
+girls	190	37	Champ. Round 1	0	F	3-0	Andrea	Higareda-Avila	Buhach Colony	Arely	Ambriz	Hilmar
+girls	190	38	Champ. Round 1	0	F	3-0	Madison	Boelens	Lincoln  (Stockton)	Fabiola	Sanchez	Tokay
+girls	190	39	Champ. Round 1	0	F	3-1	Katherine	Gordon	Del Oro	Myla	Kirk	Fortuna
+girls	190	40	Champ. Round 1	0	F	3-0	Angelique	Murillo Garcia	Fred C Beyer	Treasure	Savoy	Central Valley  (Ceres)
+girls	190	281	Quarterfinal	0	F	0-0	Andrea	Higareda-Avila	Buhach Colony	Roxi	Lersch	Whitney
+girls	190	282	Quarterfinal	0	F	4-3	Madison	Boelens	Lincoln  (Stockton)	Kaylee	Petrasunas	Pleasant Grove
+girls	190	283	Quarterfinal	0	D	8-5	Katherine	Gordon	Del Oro	Bernice	Ortega	Linden
+girls	190	284	Quarterfinal	0	F	3-0	Angelique	Murillo Garcia	Fred C Beyer	Guadalupe	Fuentes Vasquez	Ukiah
+girls	190	542	Cons. Round 2	1	F	0-0	Arely	Ambriz	Hilmar	Guadalupe	Fuentes Vasquez	Ukiah
+girls	190	543	Cons. Round 2	1	F	10-1	Bernice	Ortega	Linden	Fabiola	Sanchez	Tokay
+girls	190	544	Cons. Round 2	1	F	5-0	Kaylee	Petrasunas	Pleasant Grove	Myla	Kirk	Fortuna
+girls	190	545	Cons. Round 2	1	F	5-3	Treasure	Savoy	Central Valley  (Ceres)	Roxi	Lersch	Whitney
+girls	190	757	Semifinal	0	F	5-3	Andrea	Higareda-Avila	Buhach Colony	Madison	Boelens	Lincoln  (Stockton)
+girls	190	758	Semifinal	0	F	5-0	Katherine	Gordon	Del Oro	Angelique	Murillo Garcia	Fred C Beyer
+girls	190	759	Cons. Round 3	1	F	3-0	Arely	Ambriz	Hilmar	Bernice	Ortega	Linden
+girls	190	760	Cons. Round 3	1	F	7-0	Kaylee	Petrasunas	Pleasant Grove	Treasure	Savoy	Central Valley  (Ceres)
+girls	190	807	Cons. Semi	1	F	2-2	Arely	Ambriz	Hilmar	Madison	Boelens	Lincoln  (Stockton)
+girls	190	808	Cons. Semi	1	F	6-1	Kaylee	Petrasunas	Pleasant Grove	Angelique	Murillo Garcia	Fred C Beyer
+girls	190	823	3rd Place Match	1	F	2-0	Kaylee	Petrasunas	Pleasant Grove	Arely	Ambriz	Hilmar
+girls	190	883	1st Place Match	0	D	8-4	Katherine	Gordon	Del Oro	Andrea	Higareda-Avila	Buhach Colony
+girls	235	41	Champ. Round 1	0	F	3-0	Micaela	Maldonado	Central Valley  (Ceres)	Mattie	Stapleton	Lodi
+girls	235	285	Quarterfinal	0	F	3-0	Jenna	Patzer	Vacaville	Margaret	King	Alhambra  (Martinez)
+girls	235	286	Quarterfinal	0	INJ	3-0	Jelsyn	Venegas-Hernandez	Golden Valley (Merced)	Mattie	Browning	Placer
+girls	235	287	Quarterfinal	0	F	3-1	Micaela	Maldonado	Central Valley  (Ceres)	Analiee	Silva	Mesa Verde
+girls	235	288	Quarterfinal	0	F	3-0	Liliana	Rios	Manteca	Christine	Herrera-Lozano	Ukiah
+girls	235	546	Cons. Round 2	1	FF	0-0	Mattie	Stapleton	Lodi	Mattie	Browning	Placer
+girls	235	761	Semifinal	0	F	3-0	Jenna	Patzer	Vacaville	Jelsyn	Venegas-Hernandez	Golden Valley (Merced)
+girls	235	762	Semifinal	0	F	3-0	Liliana	Rios	Manteca	Micaela	Maldonado	Central Valley  (Ceres)
+girls	235	763	Cons. Round 3	1	F	4-0	Analiee	Silva	Mesa Verde	Christine	Herrera-Lozano	Ukiah
+girls	235	764	Cons. Round 3	1	F	1-0	Mattie	Stapleton	Lodi	Margaret	King	Alhambra  (Martinez)
+girls	235	809	Cons. Semi	1	F	0-0	Jelsyn	Venegas-Hernandez	Golden Valley (Merced)	Analiee	Silva	Mesa Verde
+girls	235	810	Cons. Semi	1	F	3-0	Micaela	Maldonado	Central Valley  (Ceres)	Mattie	Stapleton	Lodi
+girls	235	824	3rd Place Match	1	F	2-6	Micaela	Maldonado	Central Valley  (Ceres)	Jelsyn	Venegas-Hernandez	Golden Valley (Merced)
+girls	235	884	1st Place Match	0	F	4-2	Liliana	Rios	Manteca	Jenna	Patzer	Vacaville

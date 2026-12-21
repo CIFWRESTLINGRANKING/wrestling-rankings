@@ -1,0 +1,462 @@
+# event: Battle of The Buttes-Boys Division(FULL) (River Valley High School, Yuba City)
+# date: 2026-12-12
+# source: flowrestling event-hub 16407539, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1039	Champ. Round 2	0	F	14-1	Rodney	Piparo	Golden Sierra	Sam	Kugelman	Sutter
+boys	106	1040	Champ. Round 2	0	F	9-6	James	Valdez	Inderkum	Francisco	Lopez	Will C. Wood
+boys	106	1041	Champ. Round 2	0	F	12-0	Aaron	Cao	Franklin  (Elk Grove)	DeAngelo	Ruggirello	Yuba City
+boys	106	1042	Champ. Round 2	0	F	7-0	Yama	Noori	River Valley	Robert	Schepps	Enterprise
+boys	106	1043	Champ. Round 2	0	D	9-3	Charles	Young	Whitney	Mateo	Gonzalez	Rio Linda
+boys	106	1044	Champ. Round 2	0	D	12-7	Jeremiah	Pamaran	Will C. Wood	Evan	Nguyen	Wheatland High School
+boys	106	1145	Quarterfinal	0	D	7-3	Tytus	Bongcaron	Tokay	Rodney	Piparo	Golden Sierra
+boys	106	1146	Quarterfinal	0	F	6-1	James	Valdez	Inderkum	Aaron	Cao	Franklin  (Elk Grove)
+boys	106	1147	Quarterfinal	0	F	5-0	Charles	Young	Whitney	Yama	Noori	River Valley
+boys	106	1148	Quarterfinal	0	F	3-0	Andrew	Williams	Pleasant Grove	Jeremiah	Pamaran	Will C. Wood
+boys	106	1239	Semifinal	0	F	3-0	Tytus	Bongcaron	Tokay	James	Valdez	Inderkum
+boys	106	1240	Semifinal	0	F	11-0	Andrew	Williams	Pleasant Grove	Charles	Young	Whitney
+boys	106	1267	Cons. Round 3	1	F	3-0	Rodney	Piparo	Golden Sierra	Aaron	Cao	Franklin  (Elk Grove)
+boys	106	1268	Cons. Round 3	1	F	3-0	Yama	Noori	River Valley	Jeremiah	Pamaran	Will C. Wood
+boys	106	1269	Cons. Round 3	1	F	7-2	Mateo	Gonzalez	Rio Linda	Robert	Schepps	Enterprise
+boys	106	1270	Cons. Round 3	1	F	3-0	Francisco	Lopez	Will C. Wood	DeAngelo	Ruggirello	Yuba City
+boys	106	1345	Cons. Round 4	1	F	14-0	Rodney	Piparo	Golden Sierra	Charles	Young	Whitney
+boys	106	1346	Cons. Round 4	1	F	5-3	James	Valdez	Inderkum	Yama	Noori	River Valley
+boys	106	1347	Cons. Round 4	1	T	17-2	Mateo	Gonzalez	Rio Linda	Evan	Nguyen	Wheatland High School
+boys	106	1348	Cons. Round 4	1	F	13-6	Sam	Kugelman	Sutter	Francisco	Lopez	Will C. Wood
+boys	106	1401	Consolation 1st	1	F	3-0	Sam	Kugelman	Sutter	Mateo	Gonzalez	Rio Linda
+boys	106	1415	5th Place Match	1	FF	0-0	Yama	Noori	River Valley	Charles	Young	Whitney
+boys	106	1429	3rd Place Match	1	F	5-0	Rodney	Piparo	Golden Sierra	James	Valdez	Inderkum
+boys	106	1443	1st Place Match	0	D	8-3	Tytus	Bongcaron	Tokay	Andrew	Williams	Pleasant Grove
+boys	113	1045	Champ. Round 2	0	T	17-0	Aiden	Salindong	Pleasant Valley	Micah	Roschmann	Roseville
+boys	113	1046	Champ. Round 2	0	F	17-8	Tamim	Faqiri	River Valley	Dillan	Sampson	Will C. Wood
+boys	113	1047	Champ. Round 2	0	D	7-5	Rayhan	McGee Rahman	River City	Dalton	Suda	Pleasant Grove
+boys	113	1048	Champ. Round 2	0	F	8-3	Ian	Stewart	East Nicolaus	Duy	Anh Nguyen	Inderkum
+boys	113	1049	Champ. Round 2	0	F	3-0	Matteo	Arriaga	Tokay	Carlos	Mojica	Gridley
+boys	113	1050	Champ. Round 2	0	T	16-0	Omar	Safi	Roseville	Gunner	Farlow	Oak Ridge
+boys	113	1051	Champ. Round 2	0	F	15-4	Giovanni	Martinez	Franklin  (Elk Grove)	Christopher	Sanchez	Marysville High
+boys	113	1052	Champ. Round 2	0	F	3-0	Mustafa	Mohammadi	Highland  (North Highlands)	Gabriel	McCartney	Whitney
+boys	113	1149	Quarterfinal	0	T	15-0	Aiden	Salindong	Pleasant Valley	Tamim	Faqiri	River Valley
+boys	113	1150	Quarterfinal	0	F	12-11	Rayhan	McGee Rahman	River City	Ian	Stewart	East Nicolaus
+boys	113	1151	Quarterfinal	0	T	19-1	Matteo	Arriaga	Tokay	Omar	Safi	Roseville
+boys	113	1152	Quarterfinal	0	F	14-0	Mustafa	Mohammadi	Highland  (North Highlands)	Giovanni	Martinez	Franklin  (Elk Grove)
+boys	113	1241	Semifinal	0	T	15-0	Aiden	Salindong	Pleasant Valley	Rayhan	McGee Rahman	River City
+boys	113	1242	Semifinal	0	D	11-6	Mustafa	Mohammadi	Highland  (North Highlands)	Matteo	Arriaga	Tokay
+boys	113	1271	Cons. Round 3	1	D	11-8	Tamim	Faqiri	River Valley	Ian	Stewart	East Nicolaus
+boys	113	1272	Cons. Round 3	1	M	14-0	Omar	Safi	Roseville	Giovanni	Martinez	Franklin  (Elk Grove)
+boys	113	1273	Cons. Round 3	1	F	3-0	Gabriel	McCartney	Whitney	Christopher	Sanchez	Marysville High
+boys	113	1274	Cons. Round 3	1	D	8-2	Gunner	Farlow	Oak Ridge	Carlos	Mojica	Gridley
+boys	113	1275	Cons. Round 3	1	F	6-7	Dalton	Suda	Pleasant Grove	Duy	Anh Nguyen	Inderkum
+boys	113	1276	Cons. Round 3	1	F	3-0	Micah	Roschmann	Roseville	Dillan	Sampson	Will C. Wood
+boys	113	1349	Cons. Round 4	1	T	15-0	Matteo	Arriaga	Tokay	Tamim	Faqiri	River Valley
+boys	113	1350	Cons. Round 4	1	F	3-0	Omar	Safi	Roseville	Rayhan	McGee Rahman	River City
+boys	113	1351	Cons. Round 4	1	D	3-0	Gabriel	McCartney	Whitney	Gunner	Farlow	Oak Ridge
+boys	113	1352	Cons. Round 4	1	T	19-4	Micah	Roschmann	Roseville	Dalton	Suda	Pleasant Grove
+boys	113	1402	Consolation 1st	1	F	3-0	Micah	Roschmann	Roseville	Gabriel	McCartney	Whitney
+boys	113	1416	5th Place Match	1	D	10-5	Rayhan	McGee Rahman	River City	Tamim	Faqiri	River Valley
+boys	113	1430	3rd Place Match	1	D	6-0	Matteo	Arriaga	Tokay	Omar	Safi	Roseville
+boys	113	1444	1st Place Match	0	M	15-6	Mustafa	Mohammadi	Highland  (North Highlands)	Aiden	Salindong	Pleasant Valley
+boys	120	1001	Champ. Round 1	0	D	11-6	Logan	Case	Lower Lake	Oliverr	Williams	Oak Ridge
+boys	120	1002	Champ. Round 1	0	F	3-0	Steven	moreno	Lindhurst	Logan	Ferguson	Lower Lake
+boys	120	1053	Champ. Round 2	0	F	7-0	Landon	Amick	Pleasant Grove	Logan	Case	Lower Lake
+boys	120	1054	Champ. Round 2	0	F	3-0	Mohammed	Al Shatari	Franklin  (Elk Grove)	Bentley	Borst	Yuba City
+boys	120	1055	Champ. Round 2	0	F	3-0	Aurod	Azabdaftari	Whitney	Nraug	Tshaj-Lij Vue	Enterprise
+boys	120	1056	Champ. Round 2	0	F	4-3	Tristan	Weaver	Placer	Wesley	Smith	Red Bluff
+boys	120	1057	Champ. Round 2	0	F	12-1	BRAYDEN	LIPSCOMB	West Valley  (Cottonwood)	Nadim	Faqiri	River Valley
+boys	120	1058	Champ. Round 2	0	D	11-4	Noah	Forget	Inderkum	Jonah	Rosa	Tokay
+boys	120	1059	Champ. Round 2	0	F	8-6	Usman	Safi	Roseville	Heston	Burrow	Wheatland High School
+boys	120	1060	Champ. Round 2	0	T	18-2	Murtaza	Mohammadi	Highland  (North Highlands)	Steven	moreno	Lindhurst
+boys	120	1153	Quarterfinal	0	F	3-0	Landon	Amick	Pleasant Grove	Mohammed	Al Shatari	Franklin  (Elk Grove)
+boys	120	1154	Cons. Round 2	1	F	12-1	Steven	moreno	Lindhurst	Oliverr	Williams	Oak Ridge
+boys	120	1155	Quarterfinal	0	F	6-1	Tristan	Weaver	Placer	Aurod	Azabdaftari	Whitney
+boys	120	1156	Quarterfinal	0	F	7-0	BRAYDEN	LIPSCOMB	West Valley  (Cottonwood)	Noah	Forget	Inderkum
+boys	120	1157	Quarterfinal	0	F	5-1	Murtaza	Mohammadi	Highland  (North Highlands)	Usman	Safi	Roseville
+boys	120	1158	Cons. Round 2	1	F	10-0	Logan	Case	Lower Lake	Logan	Ferguson	Lower Lake
+boys	120	1243	Semifinal	0	M	8-0	Landon	Amick	Pleasant Grove	Tristan	Weaver	Placer
+boys	120	1244	Semifinal	0	M	10-0	Murtaza	Mohammadi	Highland  (North Highlands)	BRAYDEN	LIPSCOMB	West Valley  (Cottonwood)
+boys	120	1277	Cons. Round 3	1	F	9-8	Aurod	Azabdaftari	Whitney	Mohammed	Al Shatari	Franklin  (Elk Grove)
+boys	120	1278	Cons. Round 3	1	T	17-1	Usman	Safi	Roseville	Noah	Forget	Inderkum
+boys	120	1279	Cons. Round 3	1	F	4-10	Steven	moreno	Lindhurst	Heston	Burrow	Wheatland High School
+boys	120	1280	Cons. Round 3	1	F	10-0	Jonah	Rosa	Tokay	Nadim	Faqiri	River Valley
+boys	120	1281	Cons. Round 3	1	F	8-0	Wesley	Smith	Red Bluff	Nraug	Tshaj-Lij Vue	Enterprise
+boys	120	1282	Cons. Round 3	1	F	4-7	Logan	Case	Lower Lake	Bentley	Borst	Yuba City
+boys	120	1353	Cons. Round 4	1	T	18-1	BRAYDEN	LIPSCOMB	West Valley  (Cottonwood)	Aurod	Azabdaftari	Whitney
+boys	120	1354	Cons. Round 4	1	F	7-0	Usman	Safi	Roseville	Tristan	Weaver	Placer
+boys	120	1355	Cons. Round 4	1	D	7-4	Steven	moreno	Lindhurst	Jonah	Rosa	Tokay
+boys	120	1356	Cons. Round 4	1	F	4-11	Logan	Case	Lower Lake	Wesley	Smith	Red Bluff
+boys	120	1403	Consolation 1st	1	T	17-0	Steven	moreno	Lindhurst	Logan	Case	Lower Lake
+boys	120	1417	5th Place Match	1	M	10-0	Aurod	Azabdaftari	Whitney	Tristan	Weaver	Placer
+boys	120	1431	3rd Place Match	1	F	3-1	BRAYDEN	LIPSCOMB	West Valley  (Cottonwood)	Usman	Safi	Roseville
+boys	120	1445	1st Place Match	0	D	2-1	Murtaza	Mohammadi	Highland  (North Highlands)	Landon	Amick	Pleasant Grove
+boys	126	1003	Champ. Round 1	0	F	6-2	Arthur	Littler	Marysville High	Karim	Akhtiamov	Inderkum
+boys	126	1004	Champ. Round 1	0	T	24-7	Alexes	Zapien	River Valley	Hassan	khan	Yuba City
+boys	126	1005	Champ. Round 1	0	F	2-3	Julian	Guzman	Lindhurst	Bryan	Kayson	Wheatland High School
+boys	126	1006	Champ. Round 1	0	F	10-1	Henry	Avila-Villarreal	Tokay	Gael	Frias	Lindhurst
+boys	126	1061	Champ. Round 2	0	T	20-3	Jabir	Mashriqi	River City	Arthur	Littler	Marysville High
+boys	126	1062	Champ. Round 2	0	F	17-6	Carlos	coronel	Lindhurst	Jacoby	Stringer	Red Bluff
+boys	126	1063	Champ. Round 2	0	F	3-0	Ian	Escobar-Cancinos	Whitney	Colin	Cha	Marysville High
+boys	126	1064	Champ. Round 2	0	D	11-6	Alexes	Zapien	River Valley	CASH	RODRIGUEZ	Enterprise
+boys	126	1065	Champ. Round 2	0	F	3-0	Ethan	Skelley-Garcia	River Valley	Julian	Guzman	Lindhurst
+boys	126	1066	Champ. Round 2	0	F	15-1	Trey	Morris	East Nicolaus	Christian	Porcayo	Gridley
+boys	126	1067	Champ. Round 2	0	F	3-7	Angel	Martinez	Whitney	Daniel	Cossio	Marysville High
+boys	126	1068	Champ. Round 2	0	F	5-1	Austin	Leach	Will C. Wood	Henry	Avila-Villarreal	Tokay
+boys	126	1159	Quarterfinal	0	T	19-1	Jabir	Mashriqi	River City	Carlos	coronel	Lindhurst
+boys	126	1160	Cons. Round 2	1	F	2-4	Henry	Avila-Villarreal	Tokay	Karim	Akhtiamov	Inderkum
+boys	126	1161	Quarterfinal	0	T	16-1	Ian	Escobar-Cancinos	Whitney	Alexes	Zapien	River Valley
+boys	126	1162	Cons. Round 2	1	F	3-0	Hassan	khan	Yuba City	Julian	Guzman	Lindhurst
+boys	126	1163	Quarterfinal	0	T	16-1	Ethan	Skelley-Garcia	River Valley	Trey	Morris	East Nicolaus
+boys	126	1164	Cons. Round 2	1	F	3-3	CASH	RODRIGUEZ	Enterprise	Bryan	Kayson	Wheatland High School
+boys	126	1165	Quarterfinal	0	D	8-6	Austin	Leach	Will C. Wood	Angel	Martinez	Whitney
+boys	126	1166	Cons. Round 2	1	F	3-0	Arthur	Littler	Marysville High	Gael	Frias	Lindhurst
+boys	126	1245	Semifinal	0	F	13-5	Jabir	Mashriqi	River City	Ian	Escobar-Cancinos	Whitney
+boys	126	1246	Semifinal	0	F	6-0	Ethan	Skelley-Garcia	River Valley	Austin	Leach	Will C. Wood
+boys	126	1283	Cons. Round 3	1	F	3-0	Carlos	coronel	Lindhurst	Alexes	Zapien	River Valley
+boys	126	1284	Cons. Round 3	1	F	8-0	Angel	Martinez	Whitney	Trey	Morris	East Nicolaus
+boys	126	1285	Cons. Round 3	1	F	5-3	Daniel	Cossio	Marysville High	Henry	Avila-Villarreal	Tokay
+boys	126	1286	Cons. Round 3	1	F	5-2	Hassan	khan	Yuba City	Christian	Porcayo	Gridley
+boys	126	1287	Cons. Round 3	1	F	3-0	CASH	RODRIGUEZ	Enterprise	Colin	Cha	Marysville High
+boys	126	1288	Cons. Round 3	1	F	9-2	Arthur	Littler	Marysville High	Jacoby	Stringer	Red Bluff
+boys	126	1357	Cons. Round 4	1	D	10-7	Austin	Leach	Will C. Wood	Carlos	coronel	Lindhurst
+boys	126	1358	Cons. Round 4	1	M	14-2	Ian	Escobar-Cancinos	Whitney	Angel	Martinez	Whitney
+boys	126	1359	Cons. Round 4	1	INJ	3-0	Hassan	khan	Yuba City	Daniel	Cossio	Marysville High
+boys	126	1360	Cons. Round 4	1	T	21-6	Arthur	Littler	Marysville High	CASH	RODRIGUEZ	Enterprise
+boys	126	1404	Consolation 1st	1	T	21-4	Arthur	Littler	Marysville High	Hassan	khan	Yuba City
+boys	126	1418	5th Place Match	1	F	9-7	Carlos	coronel	Lindhurst	Angel	Martinez	Whitney
+boys	126	1432	3rd Place Match	1	FF	0-0	Ian	Escobar-Cancinos	Whitney	Austin	Leach	Will C. Wood
+boys	126	1446	1st Place Match	0	D	12-11	Jabir	Mashriqi	River City	Ethan	Skelley-Garcia	River Valley
+boys	132	1007	Champ. Round 1	0	F	3-0	Angel	Garcia	Hiram Johnson	Edwar	de Jesus Sanchez	Lower Lake
+boys	132	1008	Champ. Round 1	0	F	7-0	Leo	Chang	Oak Ridge	Jacob	Rafanan	Lindhurst
+boys	132	1009	Champ. Round 1	0	F	10-0	Xauricio	Garcia	Yuba City	Gage	Fraga	Wheatland High School
+boys	132	1069	Champ. Round 2	0	F	15-6	AUSTIN	DOMKE	West Valley  (Cottonwood)	Angel	Garcia	Hiram Johnson
+boys	132	1070	Champ. Round 2	0	M	16-7	Zyrus	Perez	Marysville High	Osvaldo	Robles-Tovar	Enterprise
+boys	132	1071	Champ. Round 2	0	F	11-7	GAVIN	GALLARDO	West Valley  (Cottonwood)	Gobin	Bal	Franklin  (Elk Grove)
+boys	132	1072	Champ. Round 2	0	F	14-6	Eli	Petersen	Oak Ridge	Alex	Hawj	Rio Linda
+boys	132	1073	Champ. Round 2	0	D	9-6	Zachariah	Koh	Franklin  (Elk Grove)	Leo	Chang	Oak Ridge
+boys	132	1074	Champ. Round 2	0	F	5-1	Ivan	Perale	Lower Lake	Dominic	A. Trevino	Will C. Wood
+boys	132	1075	Champ. Round 2	0	F	5-1	Jace	Ramirez	Sutter	Mathew	Rosellini	Marysville High
+boys	132	1076	Champ. Round 2	0	T	16-0	Kayden	Summers	River Valley	Xauricio	Garcia	Yuba City
+boys	132	1167	Quarterfinal	0	F	7-0	AUSTIN	DOMKE	West Valley  (Cottonwood)	Zyrus	Perez	Marysville High
+boys	132	1168	Cons. Round 2	1	F	5-4	Xauricio	Garcia	Yuba City	Edwar	de Jesus Sanchez	Lower Lake
+boys	132	1169	Quarterfinal	0	M	18-7	GAVIN	GALLARDO	West Valley  (Cottonwood)	Eli	Petersen	Oak Ridge
+boys	132	1170	Quarterfinal	0	M	14-1	Ivan	Perale	Lower Lake	Zachariah	Koh	Franklin  (Elk Grove)
+boys	132	1171	Cons. Round 2	1	F	3-0	Alex	Hawj	Rio Linda	Jacob	Rafanan	Lindhurst
+boys	132	1172	Quarterfinal	0	F	3-2	Kayden	Summers	River Valley	Jace	Ramirez	Sutter
+boys	132	1173	Cons. Round 2	1	T	16-0	Angel	Garcia	Hiram Johnson	Gage	Fraga	Wheatland High School
+boys	132	1247	Semifinal	0	F	7-0	AUSTIN	DOMKE	West Valley  (Cottonwood)	GAVIN	GALLARDO	West Valley  (Cottonwood)
+boys	132	1248	Semifinal	0	M	10-2	Kayden	Summers	River Valley	Ivan	Perale	Lower Lake
+boys	132	1289	Cons. Round 3	1	T	17-0	Eli	Petersen	Oak Ridge	Zyrus	Perez	Marysville High
+boys	132	1290	Cons. Round 3	1	FF	0-0	Zachariah	Koh	Franklin  (Elk Grove)	Jace	Ramirez	Sutter
+boys	132	1291	Cons. Round 3	1	T	17-0	Xauricio	Garcia	Yuba City	Mathew	Rosellini	Marysville High
+boys	132	1292	Cons. Round 3	1	T	18-0	Leo	Chang	Oak Ridge	Dominic	A. Trevino	Will C. Wood
+boys	132	1293	Cons. Round 3	1	F	7-3	Alex	Hawj	Rio Linda	Gobin	Bal	Franklin  (Elk Grove)
+boys	132	1294	Cons. Round 3	1	T	18-0	Angel	Garcia	Hiram Johnson	Osvaldo	Robles-Tovar	Enterprise
+boys	132	1361	Cons. Round 4	1	T	19-2	Ivan	Perale	Lower Lake	Eli	Petersen	Oak Ridge
+boys	132	1362	Cons. Round 4	1	F	11-2	Zachariah	Koh	Franklin  (Elk Grove)	GAVIN	GALLARDO	West Valley  (Cottonwood)
+boys	132	1363	Cons. Round 4	1	F	0-7	Xauricio	Garcia	Yuba City	Leo	Chang	Oak Ridge
+boys	132	1364	Cons. Round 4	1	T	20-4	Angel	Garcia	Hiram Johnson	Alex	Hawj	Rio Linda
+boys	132	1405	Consolation 1st	1	D	12-5	Angel	Garcia	Hiram Johnson	Xauricio	Garcia	Yuba City
+boys	132	1419	5th Place Match	1	F	9-1	Eli	Petersen	Oak Ridge	GAVIN	GALLARDO	West Valley  (Cottonwood)
+boys	132	1433	3rd Place Match	1	F	4-0	Ivan	Perale	Lower Lake	Zachariah	Koh	Franklin  (Elk Grove)
+boys	132	1447	1st Place Match	0	M	11-2	AUSTIN	DOMKE	West Valley  (Cottonwood)	Kayden	Summers	River Valley
+boys	138	1010	Champ. Round 1	0	T	19-3	Donovan	Lee	Wheatland High School	Isaac	coronel	Lindhurst
+boys	138	1011	Champ. Round 1	0	D	12-9	Conner	Dixon	Red Bluff	Cristino	Serapio	Lower Lake
+boys	138	1012	Champ. Round 1	0	F	3-0	Angel	Gonzalez	Lindhurst	Adrian	Hernandez Canada	Marysville High
+boys	138	1013	Champ. Round 1	0	F	3-0	Rylyn	Butcherine	Whitney	Isidro	Hernandez	Yuba City
+boys	138	1014	Champ. Round 1	0	F	8-1	Michael	Parks	River City	Emiliano	Camargo	Lindhurst
+boys	138	1015	Champ. Round 1	0	F	3-0	Travis	Carrier	Live Oak	James	Spencer	Marysville High
+boys	138	1077	Champ. Round 2	0	F	3-0	Nathan	Solano	Franklin  (Elk Grove)	Donovan	Lee	Wheatland High School
+boys	138	1078	Champ. Round 2	0	D	7-0	James	Dionida	Oak Ridge	Gage	Tilton	Live Oak
+boys	138	1079	Champ. Round 2	0	T	17-2	BRYCE	MCCARLEY	West Valley  (Cottonwood)	Conner	Dixon	Red Bluff
+boys	138	1080	Champ. Round 2	0	D	15-10	Angel	Gonzalez	Lindhurst	Daniel	Romero	Tokay
+boys	138	1081	Champ. Round 2	0	T	18-2	Rylyn	Butcherine	Whitney	Colden	Winters	East Nicolaus
+boys	138	1082	Champ. Round 2	0	F	10-8	Dominic	Vue	Rio Linda	Michael	Parks	River City
+boys	138	1083	Champ. Round 2	0	T	18-3	Frankie	Suda	Pleasant Grove	Eli	del rio	Lindhurst
+boys	138	1084	Champ. Round 2	0	F	14-6	Jalen	Leal	Inderkum	Travis	Carrier	Live Oak
+boys	138	1174	Quarterfinal	0	F	7-0	Nathan	Solano	Franklin  (Elk Grove)	James	Dionida	Oak Ridge
+boys	138	1175	Cons. Round 2	1	T	17-2	Travis	Carrier	Live Oak	Isaac	coronel	Lindhurst
+boys	138	1176	Quarterfinal	0	F	3-0	Angel	Gonzalez	Lindhurst	BRYCE	MCCARLEY	West Valley  (Cottonwood)
+boys	138	1177	Cons. Round 2	1	T	17-1	Michael	Parks	River City	Cristino	Serapio	Lower Lake
+boys	138	1178	Cons. Round 2	1	F	7-0	Colden	Winters	East Nicolaus	Adrian	Hernandez Canada	Marysville High
+boys	138	1179	Quarterfinal	0	F	3-0	Dominic	Vue	Rio Linda	Rylyn	Butcherine	Whitney
+boys	138	1180	Cons. Round 2	1	F	5-0	Daniel	Romero	Tokay	Isidro	Hernandez	Yuba City
+boys	138	1181	Cons. Round 2	1	F	7-0	Conner	Dixon	Red Bluff	Emiliano	Camargo	Lindhurst
+boys	138	1182	Quarterfinal	0	F	3-0	Jalen	Leal	Inderkum	Frankie	Suda	Pleasant Grove
+boys	138	1183	Cons. Round 2	1	F	4-0	Donovan	Lee	Wheatland High School	James	Spencer	Marysville High
+boys	138	1249	Semifinal	0	F	11-1	Nathan	Solano	Franklin  (Elk Grove)	Angel	Gonzalez	Lindhurst
+boys	138	1250	Semifinal	0	T	15-0	Jalen	Leal	Inderkum	Dominic	Vue	Rio Linda
+boys	138	1295	Cons. Round 3	1	F	3-0	James	Dionida	Oak Ridge	BRYCE	MCCARLEY	West Valley  (Cottonwood)
+boys	138	1296	Cons. Round 3	1	D	5-3	Frankie	Suda	Pleasant Grove	Rylyn	Butcherine	Whitney
+boys	138	1297	Cons. Round 3	1	D	13-9	Travis	Carrier	Live Oak	Eli	del rio	Lindhurst
+boys	138	1298	Cons. Round 3	1	F	4-0	Colden	Winters	East Nicolaus	Michael	Parks	River City
+boys	138	1299	Cons. Round 3	1	F	9-0	Daniel	Romero	Tokay	Conner	Dixon	Red Bluff
+boys	138	1300	Cons. Round 3	1	T	18-3	Donovan	Lee	Wheatland High School	Gage	Tilton	Live Oak
+boys	138	1365	Cons. Round 4	1	D	7-1	James	Dionida	Oak Ridge	Dominic	Vue	Rio Linda
+boys	138	1366	Cons. Round 4	1	M	12-4	Frankie	Suda	Pleasant Grove	Angel	Gonzalez	Lindhurst
+boys	138	1367	Cons. Round 4	1	F	3-0	Travis	Carrier	Live Oak	Colden	Winters	East Nicolaus
+boys	138	1368	Cons. Round 4	1	D	13-6	Daniel	Romero	Tokay	Donovan	Lee	Wheatland High School
+boys	138	1406	Consolation 1st	1	M	15-6	Daniel	Romero	Tokay	Travis	Carrier	Live Oak
+boys	138	1420	5th Place Match	1	F	1-3	Angel	Gonzalez	Lindhurst	Dominic	Vue	Rio Linda
+boys	138	1434	3rd Place Match	1	D	4-0	Frankie	Suda	Pleasant Grove	James	Dionida	Oak Ridge
+boys	138	1448	1st Place Match	0	F	3-0	Nathan	Solano	Franklin  (Elk Grove)	Jalen	Leal	Inderkum
+boys	144	1016	Champ. Round 1	0	F	6-0	Adrian	Badell	Will C. Wood	Troy	Chavez	Yuba City
+boys	144	1017	Champ. Round 1	0	T	16-1	Jonathan	Burns	Wheatland High School	Luke	Womack	Sutter
+boys	144	1085	Champ. Round 2	0	F	12-0	Adrian	Badell	Will C. Wood	Xavier	Lopez	Inderkum
+boys	144	1086	Champ. Round 2	0	F	2-9	Matiullah	Rahmat	River City	AARON	BALDWIN	West Valley  (Cottonwood)
+boys	144	1087	Champ. Round 2	0	F	3-0	Cristian	Rodriguez	Pleasant Grove	Carter	Mader	Live Oak
+boys	144	1088	Champ. Round 2	0	F	10-1	Jose	Guillen	Gridley	Adin	Griffen	Lower Lake
+boys	144	1089	Champ. Round 2	0	F	7-0	Mason	Zeer	Tokay	Michael	Danzy	Enterprise
+boys	144	1090	Champ. Round 2	0	D	10-5	Drake	Singthavilay	Rio Linda	Roman	Dionida	Oak Ridge
+boys	144	1091	Champ. Round 2	0	F	9-2	Masir	Said	Franklin  (Elk Grove)	Asher	Owens	Whitney
+boys	144	1092	Champ. Round 2	0	F	10-1	Landon	Letsinger	Marysville High	Jonathan	Burns	Wheatland High School
+boys	144	1184	Quarterfinal	0	F	7-0	Adrian	Badell	Will C. Wood	Matiullah	Rahmat	River City
+boys	144	1185	Cons. Round 2	1	F	3-0	Jonathan	Burns	Wheatland High School	Troy	Chavez	Yuba City
+boys	144	1186	Quarterfinal	0	D	4-2	Cristian	Rodriguez	Pleasant Grove	Jose	Guillen	Gridley
+boys	144	1187	Quarterfinal	0	F	16-4	Mason	Zeer	Tokay	Drake	Singthavilay	Rio Linda
+boys	144	1188	Quarterfinal	0	F	5-4	Landon	Letsinger	Marysville High	Masir	Said	Franklin  (Elk Grove)
+boys	144	1189	Cons. Round 2	1	M	14-1	Xavier	Lopez	Inderkum	Luke	Womack	Sutter
+boys	144	1251	Semifinal	0	T	15-0	Adrian	Badell	Will C. Wood	Cristian	Rodriguez	Pleasant Grove
+boys	144	1252	Semifinal	0	D	8-5	Mason	Zeer	Tokay	Landon	Letsinger	Marysville High
+boys	144	1301	Cons. Round 3	1	D	5-0	Jose	Guillen	Gridley	Matiullah	Rahmat	River City
+boys	144	1302	Cons. Round 3	1	M	14-1	Masir	Said	Franklin  (Elk Grove)	Drake	Singthavilay	Rio Linda
+boys	144	1303	Cons. Round 3	1	FF	0-0	Jonathan	Burns	Wheatland High School	Asher	Owens	Whitney
+boys	144	1304	Cons. Round 3	1	F	3-0	Roman	Dionida	Oak Ridge	Michael	Danzy	Enterprise
+boys	144	1305	Cons. Round 3	1	F	7-0	Adin	Griffen	Lower Lake	Carter	Mader	Live Oak
+boys	144	1306	Cons. Round 3	1	F	6-0	Xavier	Lopez	Inderkum	AARON	BALDWIN	West Valley  (Cottonwood)
+boys	144	1369	Cons. Round 4	1	D	1-0	Landon	Letsinger	Marysville High	Jose	Guillen	Gridley
+boys	144	1370	Cons. Round 4	1	FF	0-0	Masir	Said	Franklin  (Elk Grove)	Cristian	Rodriguez	Pleasant Grove
+boys	144	1371	Cons. Round 4	1	D	6-3	Jonathan	Burns	Wheatland High School	Roman	Dionida	Oak Ridge
+boys	144	1372	Cons. Round 4	1	T	15-0	Xavier	Lopez	Inderkum	Adin	Griffen	Lower Lake
+boys	144	1407	Consolation 1st	1	F	3-0	Xavier	Lopez	Inderkum	Jonathan	Burns	Wheatland High School
+boys	144	1421	5th Place Match	1	FF	0-0	Jose	Guillen	Gridley	Cristian	Rodriguez	Pleasant Grove
+boys	144	1435	3rd Place Match	1	D	5-1	Landon	Letsinger	Marysville High	Masir	Said	Franklin  (Elk Grove)
+boys	144	1449	1st Place Match	0	T	19-3	Mason	Zeer	Tokay	Adrian	Badell	Will C. Wood
+boys	150	1018	Champ. Round 1	0	D	4-3	Amari	Smith	Inderkum	Saul	Rascon	Clear Lake
+boys	150	1019	Champ. Round 1	0	F	3-0	Thomas	Mondragon	Lindhurst	Zachary	Contreras	Live Oak
+boys	150	1020	Champ. Round 1	0	F	14-3	Gauge	Stamper	Marysville High	Indervir	Tiwana	Live Oak
+boys	150	1021	Champ. Round 1	0	F	7-0	Colby	Carlson	Golden Sierra	Henry	Parsons	Yuba City
+boys	150	1093	Champ. Round 2	0	F	11-1	Alex	Malato	Pleasant Grove	Amari	Smith	Inderkum
+boys	150	1094	Champ. Round 2	0	F	8-2	Jason	Quismondo	Tokay	Stanley	Womack	Sutter
+boys	150	1095	Champ. Round 2	0	T	17-0	Dominic	Campos	Pleasant Valley	Efrain	Ibarra-Maldonado	River Valley
+boys	150	1096	Champ. Round 2	0	F	3-0	CISCO	RODRIGUEZ	Enterprise	Thomas	Mondragon	Lindhurst
+boys	150	1097	Champ. Round 2	0	F	5-2	Gauge	Stamper	Marysville High	Will	Bramhill	East Nicolaus
+boys	150	1098	Champ. Round 2	0	F	3-0	Forrest	Hoermann	River City	Amari	Carr	Inderkum
+boys	150	1099	Champ. Round 2	0	F	6-1	Azaan	Khan	Tokay	Michael	Delancey	Franklin  (Elk Grove)
+boys	150	1100	Champ. Round 2	0	M	18-4	Adrian	Garza	Will C. Wood	Colby	Carlson	Golden Sierra
+boys	150	1190	Quarterfinal	0	F	6-1	Alex	Malato	Pleasant Grove	Jason	Quismondo	Tokay
+boys	150	1191	Cons. Round 2	1	F	1-6	Colby	Carlson	Golden Sierra	Saul	Rascon	Clear Lake
+boys	150	1192	Quarterfinal	0	F	3-3	Dominic	Campos	Pleasant Valley	CISCO	RODRIGUEZ	Enterprise
+boys	150	1193	Cons. Round 2	1	T	18-0	Will	Bramhill	East Nicolaus	Zachary	Contreras	Live Oak
+boys	150	1194	Quarterfinal	0	F	3-0	Gauge	Stamper	Marysville High	Forrest	Hoermann	River City
+boys	150	1195	Cons. Round 2	1	F	8-1	Thomas	Mondragon	Lindhurst	Indervir	Tiwana	Live Oak
+boys	150	1196	Quarterfinal	0	F	4-0	Adrian	Garza	Will C. Wood	Azaan	Khan	Tokay
+boys	150	1197	Cons. Round 2	1	F	6-0	Amari	Smith	Inderkum	Henry	Parsons	Yuba City
+boys	150	1253	Semifinal	0	T	15-0	Alex	Malato	Pleasant Grove	Dominic	Campos	Pleasant Valley
+boys	150	1254	Semifinal	0	F	6-3	Adrian	Garza	Will C. Wood	Gauge	Stamper	Marysville High
+boys	150	1307	Cons. Round 3	1	F	5-3	CISCO	RODRIGUEZ	Enterprise	Jason	Quismondo	Tokay
+boys	150	1308	Cons. Round 3	1	F	1-3	Forrest	Hoermann	River City	Azaan	Khan	Tokay
+boys	150	1309	Cons. Round 3	1	F	10-4	Colby	Carlson	Golden Sierra	Michael	Delancey	Franklin  (Elk Grove)
+boys	150	1310	Cons. Round 3	1	T	17-0	Will	Bramhill	East Nicolaus	Amari	Carr	Inderkum
+boys	150	1311	Cons. Round 3	1	F	6-1	Thomas	Mondragon	Lindhurst	Efrain	Ibarra-Maldonado	River Valley
+boys	150	1312	Cons. Round 3	1	F	0-0	Amari	Smith	Inderkum	Stanley	Womack	Sutter
+boys	150	1373	Cons. Round 4	1	F	3-0	Gauge	Stamper	Marysville High	CISCO	RODRIGUEZ	Enterprise
+boys	150	1374	Cons. Round 4	1	F	4-0	Forrest	Hoermann	River City	Dominic	Campos	Pleasant Valley
+boys	150	1375	Cons. Round 4	1	F	10-0	Colby	Carlson	Golden Sierra	Will	Bramhill	East Nicolaus
+boys	150	1376	Cons. Round 4	1	D	10-6	Amari	Smith	Inderkum	Thomas	Mondragon	Lindhurst
+boys	150	1408	Consolation 1st	1	F	8-5	Colby	Carlson	Golden Sierra	Amari	Smith	Inderkum
+boys	150	1422	5th Place Match	1	F	9-1	CISCO	RODRIGUEZ	Enterprise	Dominic	Campos	Pleasant Valley
+boys	150	1436	3rd Place Match	1	F	7-0	Gauge	Stamper	Marysville High	Forrest	Hoermann	River City
+boys	150	1450	1st Place Match	0	M	13-0	Alex	Malato	Pleasant Grove	Adrian	Garza	Will C. Wood
+boys	157	1022	Champ. Round 1	0	D	12-8	Luis	Talamantes	Tokay	Mauricio	Carillo	Inderkum
+boys	157	1023	Champ. Round 1	0	F	3-0	Justin	Saez	Clear Lake	Towfiq	Yazdanprast	River Valley
+boys	157	1024	Champ. Round 1	0	F	3-0	Gurjat	Clair	Yuba City	Quinn	Caldwell	Marysville High
+boys	157	1025	Champ. Round 1	0	F	7-2	Jermiah	Perez	Pleasant Grove	Jameson	Holt	Marysville High
+boys	157	1026	Champ. Round 1	0	F	13-7	Kyson	Williams	East Nicolaus	Brody	Romness	Sutter
+boys	157	1101	Champ. Round 2	0	F	12-1	Gage	Clark	Highland  (North Highlands)	Luis	Talamantes	Tokay
+boys	157	1102	Champ. Round 2	0	T	16-0	Gabe	Chung	Roseville	Jackson	Hagel	Placer
+boys	157	1103	Champ. Round 2	0	F	3-0	Matthew	English-Reed	Will C. Wood	Justin	Saez	Clear Lake
+boys	157	1104	Champ. Round 2	0	F	4-3	Maximus	McDonald	Whitney	Gurjat	Clair	Yuba City
+boys	157	1105	Champ. Round 2	0	F	3-0	Nathan	Harryman	Franklin  (Elk Grove)	Jermiah	Perez	Pleasant Grove
+boys	157	1106	Champ. Round 2	0	F	7-0	Sonny	Biggs	Placer	Joshua	Diaz	River City
+boys	157	1107	Champ. Round 2	0	M	13-0	Nicholas	Klotz	Roseville	Jason	Barnett	Inderkum
+boys	157	1108	Champ. Round 2	0	F	3-0	Logan	Hansen	Gridley	Kyson	Williams	East Nicolaus
+boys	157	1198	Quarterfinal	0	F	12-1	Gage	Clark	Highland  (North Highlands)	Gabe	Chung	Roseville
+boys	157	1199	Cons. Round 2	1	F	8-17	Mauricio	Carillo	Inderkum	Kyson	Williams	East Nicolaus
+boys	157	1200	Quarterfinal	0	T	17-1	Matthew	English-Reed	Will C. Wood	Maximus	McDonald	Whitney
+boys	157	1201	Cons. Round 2	1	F	11-5	Joshua	Diaz	River City	Towfiq	Yazdanprast	River Valley
+boys	157	1202	Cons. Round 2	1	F	3-0	Jermiah	Perez	Pleasant Grove	Quinn	Caldwell	Marysville High
+boys	157	1203	Quarterfinal	0	F	3-0	Nathan	Harryman	Franklin  (Elk Grove)	Sonny	Biggs	Placer
+boys	157	1204	Cons. Round 2	1	F	5-4	Gurjat	Clair	Yuba City	Jameson	Holt	Marysville High
+boys	157	1205	Quarterfinal	0	F	3-0	Logan	Hansen	Gridley	Nicholas	Klotz	Roseville
+boys	157	1206	Cons. Round 2	1	F	3-9	Luis	Talamantes	Tokay	Brody	Romness	Sutter
+boys	157	1255	Semifinal	0	MF	6-1	Gage	Clark	Highland  (North Highlands)	Matthew	English-Reed	Will C. Wood
+boys	157	1256	Semifinal	0	F	5-7	Logan	Hansen	Gridley	Nathan	Harryman	Franklin  (Elk Grove)
+boys	157	1313	Cons. Round 3	1	D	16-13	Maximus	McDonald	Whitney	Gabe	Chung	Roseville
+boys	157	1314	Cons. Round 3	1	F	10-1	Nicholas	Klotz	Roseville	Sonny	Biggs	Placer
+boys	157	1315	Cons. Round 3	1	F	7-1	Jason	Barnett	Inderkum	Mauricio	Carillo	Inderkum
+boys	157	1316	Cons. Round 3	1	T	17-1	Jermiah	Perez	Pleasant Grove	Joshua	Diaz	River City
+boys	157	1317	Cons. Round 3	1	F	3-0	Justin	Saez	Clear Lake	Gurjat	Clair	Yuba City
+boys	157	1318	Cons. Round 3	1	D	4-1	Luis	Talamantes	Tokay	Jackson	Hagel	Placer
+boys	157	1377	Cons. Round 4	1	FF	0-0	Maximus	McDonald	Whitney	Nathan	Harryman	Franklin  (Elk Grove)
+boys	157	1378	Cons. Round 4	1	MF	0-0	Nicholas	Klotz	Roseville	Matthew	English-Reed	Will C. Wood
+boys	157	1379	Cons. Round 4	1	M	16-8	Jason	Barnett	Inderkum	Jermiah	Perez	Pleasant Grove
+boys	157	1380	Cons. Round 4	1	D	11-7	Luis	Talamantes	Tokay	Justin	Saez	Clear Lake
+boys	157	1409	Consolation 1st	1	D	5-2	Luis	Talamantes	Tokay	Jason	Barnett	Inderkum
+boys	157	1423	5th Place Match	1	FF	0-0	Nathan	Harryman	Franklin  (Elk Grove)	Matthew	English-Reed	Will C. Wood
+boys	157	1437	3rd Place Match	1	F	10-2	Nicholas	Klotz	Roseville	Maximus	McDonald	Whitney
+boys	157	1451	1st Place Match	0	MF	0-0	Gage	Clark	Highland  (North Highlands)	Logan	Hansen	Gridley
+boys	165	1109	Champ. Round 2	0	F	5-0	Johnny	Delgado	Gridley	Agustin	Orozco	Yuba City
+boys	165	1110	Champ. Round 2	0	D	7-5	Luke	Slone	Lindhurst	Finn	Naylor	Placer
+boys	165	1111	Champ. Round 2	0	F	10-2	Branden	Cossio	Marysville High	Josiah	Priest-Myers	Franklin  (Elk Grove)
+boys	165	1112	Champ. Round 2	0	F	7-3	Gavin	Ottinger	East Nicolaus	Gustavo	Sandoval	Tokay
+boys	165	1207	Quarterfinal	0	F	3-0	Louis	Means	Rio Linda	Johnny	Delgado	Gridley
+boys	165	1208	Quarterfinal	0	F	10-7	Luke	Slone	Lindhurst	Lucas	Duncan	Pleasant Grove
+boys	165	1209	Quarterfinal	0	T	17-1	Ryan	Herring	Live Oak	Branden	Cossio	Marysville High
+boys	165	1210	Quarterfinal	0	T	17-2	Grayson	Gaspar	Inderkum	Gavin	Ottinger	East Nicolaus
+boys	165	1257	Semifinal	0	F	5-0	Louis	Means	Rio Linda	Luke	Slone	Lindhurst
+boys	165	1258	Semifinal	0	D	4-2	Ryan	Herring	Live Oak	Grayson	Gaspar	Inderkum
+boys	165	1319	Cons. Round 3	1	F	0-0	Johnny	Delgado	Gridley	Lucas	Duncan	Pleasant Grove
+boys	165	1320	Cons. Round 3	1	F	6-1	Branden	Cossio	Marysville High	Gavin	Ottinger	East Nicolaus
+boys	165	1381	Cons. Round 4	1	T	18-3	Grayson	Gaspar	Inderkum	Johnny	Delgado	Gridley
+boys	165	1382	Cons. Round 4	1	F	6-2	Branden	Cossio	Marysville High	Luke	Slone	Lindhurst
+boys	165	1383	Cons. Round 4	1	F	9-6	Josiah	Priest-Myers	Franklin  (Elk Grove)	Gustavo	Sandoval	Tokay
+boys	165	1384	Cons. Round 4	1	D	9-8	Agustin	Orozco	Yuba City	Finn	Naylor	Placer
+boys	165	1410	Consolation 1st	1	F	15-15	Josiah	Priest-Myers	Franklin  (Elk Grove)	Agustin	Orozco	Yuba City
+boys	165	1424	5th Place Match	1	F	7-1	Johnny	Delgado	Gridley	Luke	Slone	Lindhurst
+boys	165	1438	3rd Place Match	1	F	8-0	Grayson	Gaspar	Inderkum	Branden	Cossio	Marysville High
+boys	165	1452	1st Place Match	0	F	5-4	Ryan	Herring	Live Oak	Louis	Means	Rio Linda
+boys	175	1027	Champ. Round 1	0	F	4-3	Ismael	Collado Medina	Lower Lake	Tristin	Middleton	Red Bluff
+boys	175	1028	Champ. Round 1	0	D	7-4	Derek	Ajtzip	Roseville	Elijah	Bonnifet	Gridley
+boys	175	1029	Champ. Round 1	0	F	3-0	Ganon	Jackson	Marysville High	Nabi	Ebrahimi	Yuba City
+boys	175	1030	Champ. Round 1	0	F	3-0	Aadit	Shrestha	Franklin  (Elk Grove)	Hazrat	Amiri	Inderkum
+boys	175	1113	Champ. Round 2	0	T	16-0	Julian	Napoles	Tokay	Ismael	Collado Medina	Lower Lake
+boys	175	1114	Champ. Round 2	0	F	3-0	Leo	Giel	Oak Ridge	Jabez	Lim	Whitney
+boys	175	1115	Champ. Round 2	0	F	3-0	Arseniy	Snezhko	River City	Dustin	Feehan	Enterprise
+boys	175	1116	Champ. Round 2	0	F	4-3	RONAELE	RODRIGUEZ	West Valley  (Cottonwood)	Derek	Ajtzip	Roseville
+boys	175	1117	Champ. Round 2	0	F	3-0	Grayson	Spaid	Placer	Ganon	Jackson	Marysville High
+boys	175	1118	Champ. Round 2	0	F	5-0	Ethan	Gold	Will C. Wood	Cole	Sotka	Whitney
+boys	175	1119	Champ. Round 2	0	F	8-10	Brandon	Otero	River Valley	JACK	DAVIS	Pleasant Valley
+boys	175	1120	Champ. Round 2	0	F	8-1	Benjamin	Johnson	Pleasant Grove	Aadit	Shrestha	Franklin  (Elk Grove)
+boys	175	1211	Quarterfinal	0	F	8-0	Julian	Napoles	Tokay	Leo	Giel	Oak Ridge
+boys	175	1212	Cons. Round 2	1	T	21-5	Aadit	Shrestha	Franklin  (Elk Grove)	Tristin	Middleton	Red Bluff
+boys	175	1213	Quarterfinal	0	F	5-4	RONAELE	RODRIGUEZ	West Valley  (Cottonwood)	Arseniy	Snezhko	River City
+boys	175	1214	Cons. Round 2	1	F	4-7	Elijah	Bonnifet	Gridley	Ganon	Jackson	Marysville High
+boys	175	1215	Quarterfinal	0	F	9-6	Grayson	Spaid	Placer	Ethan	Gold	Will C. Wood
+boys	175	1216	Cons. Round 2	1	F	3-0	Derek	Ajtzip	Roseville	Nabi	Ebrahimi	Yuba City
+boys	175	1217	Quarterfinal	0	INJ	0-0	Brandon	Otero	River Valley	Benjamin	Johnson	Pleasant Grove
+boys	175	1218	Cons. Round 2	1	F	17-10	Hazrat	Amiri	Inderkum	Ismael	Collado Medina	Lower Lake
+boys	175	1259	Semifinal	0	F	6-0	Julian	Napoles	Tokay	RONAELE	RODRIGUEZ	West Valley  (Cottonwood)
+boys	175	1260	Semifinal	0	F	8-2	Grayson	Spaid	Placer	Brandon	Otero	River Valley
+boys	175	1321	Cons. Round 3	1	T	18-2	Arseniy	Snezhko	River City	Leo	Giel	Oak Ridge
+boys	175	1322	Cons. Round 3	1	MF	0-0	Ethan	Gold	Will C. Wood	Benjamin	Johnson	Pleasant Grove
+boys	175	1323	Cons. Round 3	1	F	4-5	Aadit	Shrestha	Franklin  (Elk Grove)	JACK	DAVIS	Pleasant Valley
+boys	175	1324	Cons. Round 3	1	T	17-0	Elijah	Bonnifet	Gridley	Cole	Sotka	Whitney
+boys	175	1325	Cons. Round 3	1	F	13-1	Derek	Ajtzip	Roseville	Dustin	Feehan	Enterprise
+boys	175	1326	Cons. Round 3	1	F	14-7	Hazrat	Amiri	Inderkum	Jabez	Lim	Whitney
+boys	175	1385	Cons. Round 4	1	F	9-4	Arseniy	Snezhko	River City	Brandon	Otero	River Valley
+boys	175	1386	Cons. Round 4	1	T	15-0	RONAELE	RODRIGUEZ	West Valley  (Cottonwood)	Ethan	Gold	Will C. Wood
+boys	175	1387	Cons. Round 4	1	F	6-6	Elijah	Bonnifet	Gridley	Aadit	Shrestha	Franklin  (Elk Grove)
+boys	175	1388	Cons. Round 4	1	F	6-2	Derek	Ajtzip	Roseville	Hazrat	Amiri	Inderkum
+boys	175	1411	Consolation 1st	1	F	13-2	Derek	Ajtzip	Roseville	Elijah	Bonnifet	Gridley
+boys	175	1425	5th Place Match	1	F	0-3	Ethan	Gold	Will C. Wood	Brandon	Otero	River Valley
+boys	175	1439	3rd Place Match	1	F	5-3	RONAELE	RODRIGUEZ	West Valley  (Cottonwood)	Arseniy	Snezhko	River City
+boys	175	1453	1st Place Match	0	F	3-0	Julian	Napoles	Tokay	Grayson	Spaid	Placer
+boys	190	1031	Champ. Round 1	0	F	4-3	Andres	Perez	Will C. Wood	Kallen	Montgomery	Enterprise
+boys	190	1032	Champ. Round 1	0	F	4-6	Jesse	Moore	Marysville High	CHRISTIAN	ANDERSON	West Valley  (Cottonwood)
+boys	190	1121	Champ. Round 2	0	T	21-4	Aj	Eden	Red Bluff	Caiden	Armstrong	Sutter
+boys	190	1122	Champ. Round 2	0	F	12-5	BILLY	SMITH	West Valley  (Cottonwood)	Andrew	Downard	Whitney
+boys	190	1123	Champ. Round 2	0	F	3-0	Lincoln	Den Boer	Pleasant Valley	Billy	Mankewich	River City
+boys	190	1124	Champ. Round 2	0	F	3-0	Mateo	Crespo	Will C. Wood	Asher	Lo	Tokay
+boys	190	1125	Champ. Round 2	0	F	3-0	Payton	Kittrell	River Valley	Andres	Perez	Will C. Wood
+boys	190	1126	Champ. Round 2	0	F	0-3	Joseph	Tronso	Lower Lake	Marshall	Palmer	Pleasant Valley
+boys	190	1127	Champ. Round 2	0	F	3-0	Braden	Davis	Pleasant Grove	Steven	Escobar	River City
+boys	190	1128	Champ. Round 2	0	F	3-0	Maximus	Duggins	Wheatland High School	Jesse	Moore	Marysville High
+boys	190	1219	Quarterfinal	0	F	5-4	Aj	Eden	Red Bluff	BILLY	SMITH	West Valley  (Cottonwood)
+boys	190	1220	Quarterfinal	0	D	4-2	Lincoln	Den Boer	Pleasant Valley	Mateo	Crespo	Will C. Wood
+boys	190	1221	Quarterfinal	0	F	3-0	Payton	Kittrell	River Valley	Joseph	Tronso	Lower Lake
+boys	190	1222	Cons. Round 2	1	F	3-0	Asher	Lo	Tokay	Kallen	Montgomery	Enterprise
+boys	190	1223	Quarterfinal	0	F	7-4	Maximus	Duggins	Wheatland High School	Braden	Davis	Pleasant Grove
+boys	190	1224	Cons. Round 2	1	F	10-2	CHRISTIAN	ANDERSON	West Valley  (Cottonwood)	Caiden	Armstrong	Sutter
+boys	190	1261	Semifinal	0	T	16-1	Aj	Eden	Red Bluff	Lincoln	Den Boer	Pleasant Valley
+boys	190	1262	Semifinal	0	D	4-2	Payton	Kittrell	River Valley	Maximus	Duggins	Wheatland High School
+boys	190	1327	Cons. Round 3	1	F	6-0	Mateo	Crespo	Will C. Wood	BILLY	SMITH	West Valley  (Cottonwood)
+boys	190	1328	Cons. Round 3	1	T	21-1	Braden	Davis	Pleasant Grove	Joseph	Tronso	Lower Lake
+boys	190	1329	Cons. Round 3	1	M	18-10	Jesse	Moore	Marysville High	Steven	Escobar	River City
+boys	190	1330	Cons. Round 3	1	F	3-0	Marshall	Palmer	Pleasant Valley	Andres	Perez	Will C. Wood
+boys	190	1331	Cons. Round 3	1	F	3-12	Asher	Lo	Tokay	Billy	Mankewich	River City
+boys	190	1332	Cons. Round 3	1	F	10-2	CHRISTIAN	ANDERSON	West Valley  (Cottonwood)	Andrew	Downard	Whitney
+boys	190	1389	Cons. Round 4	1	D	10-3	Maximus	Duggins	Wheatland High School	Mateo	Crespo	Will C. Wood
+boys	190	1390	Cons. Round 4	1	F	3-1	Braden	Davis	Pleasant Grove	Lincoln	Den Boer	Pleasant Valley
+boys	190	1391	Cons. Round 4	1	D	11-5	Marshall	Palmer	Pleasant Valley	Jesse	Moore	Marysville High
+boys	190	1392	Cons. Round 4	1	F	6-1	Asher	Lo	Tokay	CHRISTIAN	ANDERSON	West Valley  (Cottonwood)
+boys	190	1412	Consolation 1st	1	F	5-3	Asher	Lo	Tokay	Marshall	Palmer	Pleasant Valley
+boys	190	1426	5th Place Match	1	D	9-2	Lincoln	Den Boer	Pleasant Valley	Mateo	Crespo	Will C. Wood
+boys	190	1440	3rd Place Match	1	D	4-1	Maximus	Duggins	Wheatland High School	Braden	Davis	Pleasant Grove
+boys	190	1454	1st Place Match	0	T	16-0	Aj	Eden	Red Bluff	Payton	Kittrell	River Valley
+boys	215	1033	Champ. Round 1	0	F	11-1	Anthony	Coggins	Wheatland High School	Makai	Matsuoka	Enterprise
+boys	215	1034	Champ. Round 1	0	M	15-6	Gabril	Agoo	Will C. Wood	Chris	Vidrio-Perez	River City
+boys	215	1035	Champ. Round 1	0	D	9-7	Anthony	Lopez	Tokay	Alexander	Wilson	Oak Ridge
+boys	215	1129	Champ. Round 2	0	F	3-0	Duane	Bailon	Inderkum	Anthony	Coggins	Wheatland High School
+boys	215	1130	Champ. Round 2	0	F	5-0	Maezyn	McEachron	Roseville	Cody	Dewitt	River Valley
+boys	215	1131	Champ. Round 2	0	F	3-0	Dominick	Trujillo	Tokay	Sean	Rempel	Marysville High
+boys	215	1132	Champ. Round 2	0	F	3-0	CAYDEN	MALLINGER	Pleasant Valley	Julian	Ramirez	Yuba City
+boys	215	1133	Champ. Round 2	0	F	3-0	Austin	Curl	Red Bluff	Gabril	Agoo	Will C. Wood
+boys	215	1134	Champ. Round 2	0	F	7-0	Jeremy	Ramirez	Gridley	Andreas	Gonzalez	Placer
+boys	215	1135	Champ. Round 2	0	F	3-0	RYDER	THOMAS	West Valley  (Cottonwood)	Aaden	Austin	Live Oak
+boys	215	1136	Champ. Round 2	0	F	2-4	Gabriel	Macres	Pleasant Grove	Anthony	Lopez	Tokay
+boys	215	1225	Quarterfinal	0	M	26-17	Duane	Bailon	Inderkum	Maezyn	McEachron	Roseville
+boys	215	1226	Cons. Round 2	1	F	8-1	Anthony	Lopez	Tokay	Makai	Matsuoka	Enterprise
+boys	215	1227	Quarterfinal	0	D	5-2	Dominick	Trujillo	Tokay	CAYDEN	MALLINGER	Pleasant Valley
+boys	215	1228	Quarterfinal	0	F	6-0	Austin	Curl	Red Bluff	Jeremy	Ramirez	Gridley
+boys	215	1229	Cons. Round 2	1	F	0-3	Chris	Vidrio-Perez	River City	Julian	Ramirez	Yuba City
+boys	215	1230	Quarterfinal	0	T	18-3	Gabriel	Macres	Pleasant Grove	RYDER	THOMAS	West Valley  (Cottonwood)
+boys	215	1231	Cons. Round 2	1	F	4-2	Anthony	Coggins	Wheatland High School	Alexander	Wilson	Oak Ridge
+boys	215	1263	Semifinal	0	F	2-0	Dominick	Trujillo	Tokay	Duane	Bailon	Inderkum
+boys	215	1264	Semifinal	0	F	5-5	Gabriel	Macres	Pleasant Grove	Austin	Curl	Red Bluff
+boys	215	1333	Cons. Round 3	1	F	5-0	CAYDEN	MALLINGER	Pleasant Valley	Maezyn	McEachron	Roseville
+boys	215	1334	Cons. Round 3	1	F	7-9	Jeremy	Ramirez	Gridley	RYDER	THOMAS	West Valley  (Cottonwood)
+boys	215	1335	Cons. Round 3	1	F	4-0	Anthony	Lopez	Tokay	Aaden	Austin	Live Oak
+boys	215	1336	Cons. Round 3	1	F	3-0	Gabril	Agoo	Will C. Wood	Andreas	Gonzalez	Placer
+boys	215	1337	Cons. Round 3	1	F	0-0	Chris	Vidrio-Perez	River City	Sean	Rempel	Marysville High
+boys	215	1338	Cons. Round 3	1	F	9-0	Anthony	Coggins	Wheatland High School	Cody	Dewitt	River Valley
+boys	215	1393	Cons. Round 4	1	D	4-3	CAYDEN	MALLINGER	Pleasant Valley	Austin	Curl	Red Bluff
+boys	215	1394	Cons. Round 4	1	F	3-1	Duane	Bailon	Inderkum	Jeremy	Ramirez	Gridley
+boys	215	1395	Cons. Round 4	1	F	3-0	Anthony	Lopez	Tokay	Gabril	Agoo	Will C. Wood
+boys	215	1396	Cons. Round 4	1	D	9-6	Anthony	Coggins	Wheatland High School	Chris	Vidrio-Perez	River City
+boys	215	1413	Consolation 1st	1	D	7-2	Anthony	Coggins	Wheatland High School	Anthony	Lopez	Tokay
+boys	215	1427	5th Place Match	1	F	12-9	Austin	Curl	Red Bluff	Jeremy	Ramirez	Gridley
+boys	215	1441	3rd Place Match	1	F	3-0	CAYDEN	MALLINGER	Pleasant Valley	Duane	Bailon	Inderkum
+boys	215	1455	1st Place Match	0	F	13-1	Gabriel	Macres	Pleasant Grove	Dominick	Trujillo	Tokay
+boys	285	1036	Champ. Round 1	0	F	3-0	Mahkii	McEachron	Roseville	Samuel	Knowles	Marysville High
+boys	285	1037	Champ. Round 1	0	F	3-0	Knox	Barr	Wheatland High School	Aiden	Fitchie	Marysville High
+boys	285	1038	Champ. Round 1	0	F	15-2	Carson	Alvarez	Enterprise	Alexsis	Castellanos	Lower Lake
+boys	285	1137	Champ. Round 2	0	F	5-0	Miguel	Avina	Gridley	Mahkii	McEachron	Roseville
+boys	285	1138	Champ. Round 2	0	F	9-1	Marc	Mata	Tokay	Afonotele	Tolo	Inderkum
+boys	285	1139	Champ. Round 2	0	F	3-0	Sukhman	Dhaliwal	Pleasant Grove	Romel	Gordon	Hiram Johnson
+boys	285	1140	Champ. Round 2	0	F	2-6	Afele	Levi	Will C. Wood	Aaron	Onate	Lower Lake
+boys	285	1141	Champ. Round 2	0	F	3-0	Knox	Barr	Wheatland High School	Ayden	McGruder	Placer
+boys	285	1142	Champ. Round 2	0	F	2-0	Muhammad	Rashid	Tokay	Hunter	Middleton	Red Bluff
+boys	285	1143	Champ. Round 2	0	F	9-1	Silas	Hill	Lindhurst	Zeus	Velazquez	Inderkum
+boys	285	1144	Champ. Round 2	0	F	3-0	Derek	Young	River Valley	Carson	Alvarez	Enterprise
+boys	285	1232	Quarterfinal	0	F	3-0	Miguel	Avina	Gridley	Marc	Mata	Tokay
+boys	285	1233	Cons. Round 2	1	F	3-2	Carson	Alvarez	Enterprise	Samuel	Knowles	Marysville High
+boys	285	1234	Quarterfinal	0	F	12-8	Afele	Levi	Will C. Wood	Sukhman	Dhaliwal	Pleasant Grove
+boys	285	1235	Quarterfinal	0	F	3-0	Muhammad	Rashid	Tokay	Knox	Barr	Wheatland High School
+boys	285	1236	Cons. Round 2	1	F	3-0	Aaron	Onate	Lower Lake	Aiden	Fitchie	Marysville High
+boys	285	1237	Quarterfinal	0	T	17-0	Derek	Young	River Valley	Silas	Hill	Lindhurst
+boys	285	1238	Cons. Round 2	1	F	3-0	Mahkii	McEachron	Roseville	Alexsis	Castellanos	Lower Lake
+boys	285	1265	Semifinal	0	F	3-0	Miguel	Avina	Gridley	Afele	Levi	Will C. Wood
+boys	285	1266	Semifinal	0	F	2-0	Derek	Young	River Valley	Muhammad	Rashid	Tokay
+boys	285	1339	Cons. Round 3	1	F	3-0	Marc	Mata	Tokay	Sukhman	Dhaliwal	Pleasant Grove
+boys	285	1340	Cons. Round 3	1	F	6-0	Knox	Barr	Wheatland High School	Silas	Hill	Lindhurst
+boys	285	1341	Cons. Round 3	1	F	6-5	Carson	Alvarez	Enterprise	Zeus	Velazquez	Inderkum
+boys	285	1342	Cons. Round 3	1	F	3-0	Hunter	Middleton	Red Bluff	Ayden	McGruder	Placer
+boys	285	1343	Cons. Round 3	1	F	0-0	Aaron	Onate	Lower Lake	Romel	Gordon	Hiram Johnson
+boys	285	1344	Cons. Round 3	1	F	3-0	Mahkii	McEachron	Roseville	Afonotele	Tolo	Inderkum
+boys	285	1397	Cons. Round 4	1	FF	0-0	Muhammad	Rashid	Tokay	Marc	Mata	Tokay
+boys	285	1398	Cons. Round 4	1	F	0-0	Knox	Barr	Wheatland High School	Afele	Levi	Will C. Wood
+boys	285	1399	Cons. Round 4	1	F	3-1	Carson	Alvarez	Enterprise	Hunter	Middleton	Red Bluff
+boys	285	1400	Cons. Round 4	1	F	8-0	Mahkii	McEachron	Roseville	Aaron	Onate	Lower Lake
+boys	285	1414	Consolation 1st	1	F	3-0	Mahkii	McEachron	Roseville	Carson	Alvarez	Enterprise
+boys	285	1428	5th Place Match	1	F	6-1	Afele	Levi	Will C. Wood	Marc	Mata	Tokay
+boys	285	1442	3rd Place Match	1	F	6-0	Muhammad	Rashid	Tokay	Knox	Barr	Wheatland High School
+boys	285	1456	1st Place Match	0	MF	0-0	Derek	Young	River Valley	Miguel	Avina	Gridley

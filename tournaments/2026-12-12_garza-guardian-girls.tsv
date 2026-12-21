@@ -1,0 +1,301 @@
+# event: Garza`s Guardian Invitational (VG/JV) (Justin Garza Highschool, Fresno)
+# date: 2026-12-12
+# source: flowrestling event-hub 16149453, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	D	7-4	Sadie	Contreras	Bullard High School	Angelique	Quijano	Denair High School
+girls	100	2	Champ. Round 1	0	F	3-0	Jazmyn	Stimson	Justin Garza High School	Lexi	French	Sierra High School
+girls	100	5	Champ. Round 2	0	F	3-0	Jenna	Hernandez	Clovis North HS	Sadie	Contreras	Bullard High School
+girls	100	6	Champ. Round 2	0	F	9-0	Alyson	Xiong	Justin Garza High School	Emily	Yang	Sunnyside High School
+girls	100	7	Champ. Round 2	0	F	3-0	Ariel	Moua	Clovis East High School	Lyla	Siegel	Sierra Pacific HS
+girls	100	8	Champ. Round 2	0	F	3-0	Liseth	Beltran	Bullard High School	Jubilee	Huynh	Justin Garza High School
+girls	100	9	Champ. Round 2	0	F	3-0	Esmarie	Puentes	Santa Maria HS	Mari	Maghakyan	Clovis North HS
+girls	100	10	Champ. Round 2	0	F	3-0	Azalea	DerMinasian	Roosevelt High School	Angel	Ho	Clovis West High School
+girls	100	11	Champ. Round 2	0	F	3-0	Angelique	Villa	Madera High School	Mia	Ramos	Golden West HS
+girls	100	12	Champ. Round 2	0	F	3-0	Crystal	De La Cruz Valenzuela	Pioneer Valley HS	Jazmyn	Stimson	Justin Garza High School
+girls	100	70	Cons. Round 2	1	F	3-1	Jazmyn	Stimson	Justin Garza High School	Angelique	Quijano	Denair High School
+girls	100	71	Cons. Round 2	1	F	3-0	Sadie	Contreras	Bullard High School	Lexi	French	Sierra High School
+girls	100	124	Quarterfinal	0	T	16-0	Jenna	Hernandez	Clovis North HS	Alyson	Xiong	Justin Garza High School
+girls	100	125	Quarterfinal	0	F	10-0	Liseth	Beltran	Bullard High School	Ariel	Moua	Clovis East High School
+girls	100	126	Quarterfinal	0	F	3-0	Esmarie	Puentes	Santa Maria HS	Azalea	DerMinasian	Roosevelt High School
+girls	100	127	Quarterfinal	0	D	6-2	Crystal	De La Cruz Valenzuela	Pioneer Valley HS	Angelique	Villa	Madera High School
+girls	100	128	Cons. Round 3	1	DQ	15-12	Jazmyn	Stimson	Justin Garza High School	Mia	Ramos	Golden West HS
+girls	100	129	Cons. Round 3	1	F	8-0	Angel	Ho	Clovis West High School	Mari	Maghakyan	Clovis North HS
+girls	100	130	Cons. Round 3	1	F	7-0	Jubilee	Huynh	Justin Garza High School	Lyla	Siegel	Sierra Pacific HS
+girls	100	131	Cons. Round 3	1	F	7-0	Sadie	Contreras	Bullard High School	Emily	Yang	Sunnyside High School
+girls	100	213	Cons. Round 4	1	F	2-0	Azalea	DerMinasian	Roosevelt High School	Jazmyn	Stimson	Justin Garza High School
+girls	100	214	Cons. Round 4	1	D	6-2	Angel	Ho	Clovis West High School	Angelique	Villa	Madera High School
+girls	100	215	Cons. Round 4	1	F	10-0	Alyson	Xiong	Justin Garza High School	Jubilee	Huynh	Justin Garza High School
+girls	100	216	Cons. Round 4	1	F	9-1	Ariel	Moua	Clovis East High School	Sadie	Contreras	Bullard High School
+girls	100	225	Semifinal	0	T	17-2	Jenna	Hernandez	Clovis North HS	Liseth	Beltran	Bullard High School
+girls	100	226	Semifinal	0	F	3-0	Esmarie	Puentes	Santa Maria HS	Crystal	De La Cruz Valenzuela	Pioneer Valley HS
+girls	100	227	Cons. Round 5	1	D	12-8	Angel	Ho	Clovis West High School	Azalea	DerMinasian	Roosevelt High School
+girls	100	228	Cons. Round 5	1	T	17-1	Ariel	Moua	Clovis East High School	Alyson	Xiong	Justin Garza High School
+girls	100	259	Cons. Semi	1	F	3-0	Liseth	Beltran	Bullard High School	Angel	Ho	Clovis West High School
+girls	100	260	Cons. Semi	1	F	6-0	Ariel	Moua	Clovis East High School	Crystal	De La Cruz Valenzuela	Pioneer Valley HS
+girls	100	263	1st Place Match	0	D	10-6	Jenna	Hernandez	Clovis North HS	Esmarie	Puentes	Santa Maria HS
+girls	100	264	3rd Place Match	1	D	9-5	Liseth	Beltran	Bullard High School	Ariel	Moua	Clovis East High School
+girls	100	265	5th Place Match	1	M	13-3	Crystal	De La Cruz Valenzuela	Pioneer Valley HS	Angel	Ho	Clovis West High School
+girls	105	13	Champ. Round 1	0	F	13-2	Yolette	Esliman	Nipomo High School	Madilyn	Alvarado	Golden West HS
+girls	105	72	Quarterfinal	0	T	18-3	Yolette	Esliman	Nipomo High School	Alicia	Hurtado	Sunnyside High School
+girls	105	73	Quarterfinal	0	F	9-0	Alivia	Arcia	Justin Garza High School	Alexandria	Delgadillo	Kerman High School
+girls	105	74	Quarterfinal	0	F	5-3	Soila	Torres	Santa Maria HS	Zoe	Gonzalez	Tulare Western HS
+girls	105	75	Quarterfinal	0	F	15-7	Cielo	Razon	Clovis West High School	Sophie	Gomez	Kingsburg High School
+girls	105	132	Cons. Round 2	1	F	11-2	Sophie	Gomez	Kingsburg High School	Madilyn	Alvarado	Golden West HS
+girls	105	169	Semifinal	0	F	10-3	Yolette	Esliman	Nipomo High School	Alivia	Arcia	Justin Garza High School
+girls	105	170	Semifinal	0	M	13-0	Soila	Torres	Santa Maria HS	Cielo	Razon	Clovis West High School
+girls	105	171	Cons. Round 3	1	M	18-6	Sophie	Gomez	Kingsburg High School	Zoe	Gonzalez	Tulare Western HS
+girls	105	172	Cons. Round 3	1	F	0-3	Alicia	Hurtado	Sunnyside High School	Alexandria	Delgadillo	Kerman High School
+girls	105	229	Cons. Semi	1	F	7-1	Alivia	Arcia	Justin Garza High School	Sophie	Gomez	Kingsburg High School
+girls	105	230	Cons. Semi	1	F	7-0	Alicia	Hurtado	Sunnyside High School	Cielo	Razon	Clovis West High School
+girls	105	266	1st Place Match	0	D	5-0	Yolette	Esliman	Nipomo High School	Soila	Torres	Santa Maria HS
+girls	105	267	3rd Place Match	1	F	3-0	Alivia	Arcia	Justin Garza High School	Alicia	Hurtado	Sunnyside High School
+girls	105	268	5th Place Match	1	FF	0-0	Sophie	Gomez	Kingsburg High School	Cielo	Razon	Clovis West High School
+girls	110	14	Champ. Round 1	0	F	4-3	Laynie	Main	Sierra High School	Ruby	Silva	Mclane High School
+girls	110	15	Champ. Round 1	0	F	11-2	Danna	Hernandez	Pioneer Valley HS	Samantha	Guzman	Coalinga High School
+girls	110	16	Champ. Round 1	0	F	23-9	Nancy	Salvador	Santa Maria HS	Lexiana	Lopez	Denair High School
+girls	110	17	Champ. Round 1	0	F	1-3	Sophia	Robles	Justin Garza High School	Madilyn	Mendez	Nipomo High School
+girls	110	76	Quarterfinal	0	F	9-2	Natana	Albright	Clovis North HS	Laynie	Main	Sierra High School
+girls	110	77	Quarterfinal	0	F	3-0	Danna	Hernandez	Pioneer Valley HS	Stella	Marquez	Tulare Western HS
+girls	110	78	Quarterfinal	0	T	21-6	Leia	Keophilavanh	Bullard High School	Nancy	Salvador	Santa Maria HS
+girls	110	79	Quarterfinal	0	F	7-0	Jayleen	Quenga	Clovis West High School	Sophia	Robles	Justin Garza High School
+girls	110	133	Cons. Round 2	1	T	16-1	Sophia	Robles	Justin Garza High School	Ruby	Silva	Mclane High School
+girls	110	134	Cons. Round 2	1	F	5-6	Nancy	Salvador	Santa Maria HS	Samantha	Guzman	Coalinga High School
+girls	110	135	Cons. Round 2	1	MF	0-0	Stella	Marquez	Tulare Western HS	Lexiana	Lopez	Denair High School
+girls	110	136	Cons. Round 2	1	F	20-8	Madilyn	Mendez	Nipomo High School	Laynie	Main	Sierra High School
+girls	110	173	Semifinal	0	F	9-0	Natana	Albright	Clovis North HS	Danna	Hernandez	Pioneer Valley HS
+girls	110	174	Semifinal	0	F	3-0	Jayleen	Quenga	Clovis West High School	Leia	Keophilavanh	Bullard High School
+girls	110	175	Cons. Round 3	1	F	3-0	Sophia	Robles	Justin Garza High School	Nancy	Salvador	Santa Maria HS
+girls	110	176	Cons. Round 3	1	F	6-3	Stella	Marquez	Tulare Western HS	Madilyn	Mendez	Nipomo High School
+girls	110	231	Cons. Semi	1	M	8-0	Sophia	Robles	Justin Garza High School	Danna	Hernandez	Pioneer Valley HS
+girls	110	232	Cons. Semi	1	F	8-5	Leia	Keophilavanh	Bullard High School	Stella	Marquez	Tulare Western HS
+girls	110	269	1st Place Match	0	D	8-1	Natana	Albright	Clovis North HS	Jayleen	Quenga	Clovis West High School
+girls	110	270	3rd Place Match	1	M	9-0	Sophia	Robles	Justin Garza High School	Leia	Keophilavanh	Bullard High School
+girls	110	271	5th Place Match	1	F	3-0	Danna	Hernandez	Pioneer Valley HS	Stella	Marquez	Tulare Western HS
+girls	115	18	Champ. Round 1	0	F	3-0	Dezir	Jauregui	Roosevelt High School	Jayden	Reece	Denair High School
+girls	115	19	Champ. Round 1	0	F	3-0	Nahomi	Ventura	Sunnyside High School	Tayler	Ortega-Hick	Kerman High School
+girls	115	20	Champ. Round 1	0	T	21-6	Alex	Castillo	Nipomo High School	Arianny	Chavez	Madera High School
+girls	115	21	Champ. Round 1	0	F	3-0	Leo	Dine	Mclane High School	Emery	Murrieta	Fowler High School
+girls	115	22	Champ. Round 1	0	F	6-2	Eustolia	Trujillo	Tulare Western HS	Paris	Lefay	Justin Garza High School
+girls	115	23	Champ. Round 1	0	F	13-0	Rocio	Ayala	Nipomo High School	Brooklynn	Miller	Central High School
+girls	115	24	Champ. Round 1	0	F	4-3	Josilyn	Losoya	Bullard High School	Else	Rodriguez	Sierra Pacific HS
+girls	115	80	Quarterfinal	0	F	2-3	Dezir	Jauregui	Roosevelt High School	Chloe	Moua	Clovis East High School
+girls	115	81	Quarterfinal	0	F	5-0	Nahomi	Ventura	Sunnyside High School	Alex	Castillo	Nipomo High School
+girls	115	82	Quarterfinal	0	F	3-0	Eustolia	Trujillo	Tulare Western HS	Leo	Dine	Mclane High School
+girls	115	83	Quarterfinal	0	F	3-0	Josilyn	Losoya	Bullard High School	Rocio	Ayala	Nipomo High School
+girls	115	84	Cons. Round 1	1	T	16-0	Arianny	Chavez	Madera High School	Tayler	Ortega-Hick	Kerman High School
+girls	115	85	Cons. Round 1	1	F	3-0	Paris	Lefay	Justin Garza High School	Emery	Murrieta	Fowler High School
+girls	115	86	Cons. Round 1	1	F	3-0	Brooklynn	Miller	Central High School	Else	Rodriguez	Sierra Pacific HS
+girls	115	137	Cons. Round 2	1	F	3-0	Rocio	Ayala	Nipomo High School	Jayden	Reece	Denair High School
+girls	115	138	Cons. Round 2	1	F	10-3	Arianny	Chavez	Madera High School	Leo	Dine	Mclane High School
+girls	115	139	Cons. Round 2	1	T	15-0	Alex	Castillo	Nipomo High School	Paris	Lefay	Justin Garza High School
+girls	115	140	Cons. Round 2	1	F	4-13	Brooklynn	Miller	Central High School	Chloe	Moua	Clovis East High School
+girls	115	177	Semifinal	0	F	0-0	Nahomi	Ventura	Sunnyside High School	Dezir	Jauregui	Roosevelt High School
+girls	115	178	Semifinal	0	F	4-9	Josilyn	Losoya	Bullard High School	Eustolia	Trujillo	Tulare Western HS
+girls	115	179	Cons. Round 3	1	F	8-1	Rocio	Ayala	Nipomo High School	Arianny	Chavez	Madera High School
+girls	115	180	Cons. Round 3	1	MF	3-0	Alex	Castillo	Nipomo High School	Brooklynn	Miller	Central High School
+girls	115	233	Cons. Semi	1	M	10-1	Rocio	Ayala	Nipomo High School	Dezir	Jauregui	Roosevelt High School
+girls	115	234	Cons. Semi	1	F	3-0	Alex	Castillo	Nipomo High School	Eustolia	Trujillo	Tulare Western HS
+girls	115	272	1st Place Match	0	F	13-0	Nahomi	Ventura	Sunnyside High School	Josilyn	Losoya	Bullard High School
+girls	115	273	3rd Place Match	1	T	20-5	Rocio	Ayala	Nipomo High School	Alex	Castillo	Nipomo High School
+girls	115	274	5th Place Match	1	F	6-1	Dezir	Jauregui	Roosevelt High School	Eustolia	Trujillo	Tulare Western HS
+girls	120	25	Champ. Round 1	0	F	9-0	Audriana	Archuleta	Nipomo High School	Briana	Mayoral	Fowler High School
+girls	120	26	Champ. Round 1	0	F	3-0	Stephanie	Rosado	Tulare Western HS	Taylor	Mckinney	Sierra High School
+girls	120	27	Champ. Round 1	0	F	3-0	Emily	Maya	Bullard High School	McKenna	Duerksen	Golden West HS
+girls	120	28	Champ. Round 1	0	F	7-4	Emily	Avila	Clovis East High School	Lyzette	Ramirez	Golden West HS
+girls	120	87	Quarterfinal	0	F	3-0	Diana	Reyes	Santa Maria HS	Jazlyn	Ramirez	Pioneer Valley HS
+girls	120	88	Quarterfinal	0	F	3-0	Stephanie	Rosado	Tulare Western HS	Audriana	Archuleta	Nipomo High School
+girls	120	89	Quarterfinal	0	M	15-4	Strambi	Amelia	Kingsburg High School	Emily	Maya	Bullard High School
+girls	120	90	Quarterfinal	0	F	3-0	Mick	Martinez	Sunnyside High School	Emily	Avila	Clovis East High School
+girls	120	91	Cons. Round 1	1	F	4-3	Taylor	Mckinney	Sierra High School	Briana	Mayoral	Fowler High School
+girls	120	141	Cons. Round 2	1	F	3-0	Emily	Maya	Bullard High School	Taylor	Mckinney	Sierra High School
+girls	120	142	Cons. Round 2	1	D	5-3	Audriana	Archuleta	Nipomo High School	McKenna	Duerksen	Golden West HS
+girls	120	143	Cons. Round 2	1	F	10-0	Jazlyn	Ramirez	Pioneer Valley HS	Lyzette	Ramirez	Golden West HS
+girls	120	181	Semifinal	0	F	3-0	Diana	Reyes	Santa Maria HS	Stephanie	Rosado	Tulare Western HS
+girls	120	182	Semifinal	0	F	3-0	Mick	Martinez	Sunnyside High School	Strambi	Amelia	Kingsburg High School
+girls	120	183	Cons. Round 3	1	F	3-0	Emily	Maya	Bullard High School	Emily	Avila	Clovis East High School
+girls	120	184	Cons. Round 3	1	T	15-0	Audriana	Archuleta	Nipomo High School	Jazlyn	Ramirez	Pioneer Valley HS
+girls	120	235	Cons. Semi	1	F	5-3	Emily	Maya	Bullard High School	Stephanie	Rosado	Tulare Western HS
+girls	120	236	Cons. Semi	1	F	7-0	Strambi	Amelia	Kingsburg High School	Audriana	Archuleta	Nipomo High School
+girls	120	275	1st Place Match	0	F	8-7	Diana	Reyes	Santa Maria HS	Mick	Martinez	Sunnyside High School
+girls	120	276	3rd Place Match	1	D	7-0	Strambi	Amelia	Kingsburg High School	Emily	Maya	Bullard High School
+girls	120	277	5th Place Match	1	F	4-3	Stephanie	Rosado	Tulare Western HS	Audriana	Archuleta	Nipomo High School
+girls	125	29	Champ. Round 1	0	F	3-0	Yaneli	Castelan	Coalinga High School	Genessy	Arellano	Pioneer Valley HS
+girls	125	30	Champ. Round 1	0	F	2-3	Maria	Roman	Santa Maria HS	Mirella	Villa	Tulare Western HS
+girls	125	31	Champ. Round 1	0	F	5-0	Kayleena	Lee	Kerman High School	Gabriella	Kunzmann	Nipomo High School
+girls	125	32	Champ. Round 1	0	F	3-0	Karina	Moras	Santa Maria HS	Savanna	Venegas	Roosevelt High School
+girls	125	33	Champ. Round 1	0	F	3-0	Zoe	Zamora	Clovis West High School	Sofia	Aguilar Tamayo	Fowler High School
+girls	125	34	Champ. Round 1	0	FF	0-0	Natalia	Rosales	Denair High School	Naydelin	Bojorges	Santa Maria HS
+girls	125	35	Champ. Round 1	0	F	3-0	Elizabeth	Thao	Sunnyside High School	Itzel	Ayon	Golden West HS
+girls	125	36	Champ. Round 1	0	F	12-0	Maryn	Fluharty	Mariposa High School	Isabella	Gutierrez	Clovis South HS
+girls	125	92	Quarterfinal	0	F	16-8	Yaneli	Castelan	Coalinga High School	Maria	Roman	Santa Maria HS
+girls	125	93	Quarterfinal	0	T	20-5	Kayleena	Lee	Kerman High School	Karina	Moras	Santa Maria HS
+girls	125	94	Quarterfinal	0	F	5-0	Zoe	Zamora	Clovis West High School	Natalia	Rosales	Denair High School
+girls	125	95	Quarterfinal	0	F	10-8	Elizabeth	Thao	Sunnyside High School	Maryn	Fluharty	Mariposa High School
+girls	125	96	Cons. Round 1	1	M	10-0	Mirella	Villa	Tulare Western HS	Genessy	Arellano	Pioneer Valley HS
+girls	125	97	Cons. Round 1	1	F	6-0	Gabriella	Kunzmann	Nipomo High School	Savanna	Venegas	Roosevelt High School
+girls	125	98	Cons. Round 1	1	FF	0-0	Sofia	Aguilar Tamayo	Fowler High School	Naydelin	Bojorges	Santa Maria HS
+girls	125	99	Cons. Round 1	1	F	4-3	Itzel	Ayon	Golden West HS	Isabella	Gutierrez	Clovis South HS
+girls	125	144	Cons. Round 2	1	F	10-4	Mirella	Villa	Tulare Western HS	Maryn	Fluharty	Mariposa High School
+girls	125	145	Cons. Round 2	1	F	3-1	Natalia	Rosales	Denair High School	Gabriella	Kunzmann	Nipomo High School
+girls	125	146	Cons. Round 2	1	F	3-0	Karina	Moras	Santa Maria HS	Sofia	Aguilar Tamayo	Fowler High School
+girls	125	147	Cons. Round 2	1	F	10-0	Maria	Roman	Santa Maria HS	Itzel	Ayon	Golden West HS
+girls	125	185	Semifinal	0	M	14-0	Yaneli	Castelan	Coalinga High School	Kayleena	Lee	Kerman High School
+girls	125	186	Semifinal	0	F	16-2	Zoe	Zamora	Clovis West High School	Elizabeth	Thao	Sunnyside High School
+girls	125	187	Cons. Round 3	1	F	2-0	Natalia	Rosales	Denair High School	Mirella	Villa	Tulare Western HS
+girls	125	188	Cons. Round 3	1	M	11-0	Maria	Roman	Santa Maria HS	Karina	Moras	Santa Maria HS
+girls	125	237	Cons. Semi	1	D	12-9	Kayleena	Lee	Kerman High School	Natalia	Rosales	Denair High School
+girls	125	238	Cons. Semi	1	M	23-14	Maria	Roman	Santa Maria HS	Elizabeth	Thao	Sunnyside High School
+girls	125	278	1st Place Match	0	F	4-3	Zoe	Zamora	Clovis West High School	Yaneli	Castelan	Coalinga High School
+girls	125	279	3rd Place Match	1	D	10-9	Kayleena	Lee	Kerman High School	Maria	Roman	Santa Maria HS
+girls	125	280	5th Place Match	1	F	0-5	Elizabeth	Thao	Sunnyside High School	Natalia	Rosales	Denair High School
+girls	130	3	Champ. Round 1	0	F	9-2	Valeria	Gonzalez	Nipomo High School	America	Garabay	Mclane High School
+girls	130	4	Champ. Round 1	0	F	10-7	Mia	Mendoza Magana	Sierra Pacific HS	Mileydi	Rodriguez Zarate	Justin Garza High School
+girls	130	37	Champ. Round 2	0	F	6-1	Ava	Perez	Clovis West High School	Valeria	Gonzalez	Nipomo High School
+girls	130	38	Champ. Round 2	0	F	3-0	Vanessa	Chavez	Santa Maria HS	Xochild	Ortega	Fowler High School
+girls	130	39	Champ. Round 2	0	F	12-2	Olivia	Barrera	Central High School	Jaelyn	Dominguez	Sierra Pacific HS
+girls	130	40	Champ. Round 2	0	F	3-0	Madison	Cook-Sotelo	Justin Garza High School	Hiedi	Castillo	Tulare Western HS
+girls	130	41	Champ. Round 2	0	D	8-3	Cadence	Amies	Denair High School	Ruby	Venegas	Justin Garza High School
+girls	130	42	Champ. Round 2	0	F	3-0	Stephany	Rivera	Paso Robles HS	Lailani	Castillo	Justin Garza High School
+girls	130	43	Champ. Round 2	0	F	3-1	Evalyn	Lobaugh	Mariposa High School	Melody	Ramirez	Sunnyside High School
+girls	130	44	Champ. Round 2	0	F	11-8	Lauryn	Villegas	Kerman High School	Mia	Mendoza Magana	Sierra Pacific HS
+girls	130	100	Cons. Round 2	1	F	6-0	Mia	Mendoza Magana	Sierra Pacific HS	America	Garabay	Mclane High School
+girls	130	101	Cons. Round 2	1	F	6-14	Valeria	Gonzalez	Nipomo High School	Mileydi	Rodriguez Zarate	Justin Garza High School
+girls	130	148	Quarterfinal	0	F	9-2	Ava	Perez	Clovis West High School	Vanessa	Chavez	Santa Maria HS
+girls	130	149	Quarterfinal	0	F	9-2	Olivia	Barrera	Central High School	Madison	Cook-Sotelo	Justin Garza High School
+girls	130	150	Quarterfinal	0	T	24-5	Stephany	Rivera	Paso Robles HS	Cadence	Amies	Denair High School
+girls	130	151	Quarterfinal	0	F	3-0	Evalyn	Lobaugh	Mariposa High School	Lauryn	Villegas	Kerman High School
+girls	130	152	Cons. Round 3	1	D	7-1	Mia	Mendoza Magana	Sierra Pacific HS	Melody	Ramirez	Sunnyside High School
+girls	130	153	Cons. Round 3	1	F	6-1	Ruby	Venegas	Justin Garza High School	Lailani	Castillo	Justin Garza High School
+girls	130	154	Cons. Round 3	1	F	3-0	Jaelyn	Dominguez	Sierra Pacific HS	Hiedi	Castillo	Tulare Western HS
+girls	130	155	Cons. Round 3	1	F	3-0	Valeria	Gonzalez	Nipomo High School	Xochild	Ortega	Fowler High School
+girls	130	217	Cons. Round 4	1	D	8-7	Mia	Mendoza Magana	Sierra Pacific HS	Cadence	Amies	Denair High School
+girls	130	218	Cons. Round 4	1	F	3-0	Lauryn	Villegas	Kerman High School	Ruby	Venegas	Justin Garza High School
+girls	130	219	Cons. Round 4	1	M	9-0	Jaelyn	Dominguez	Sierra Pacific HS	Vanessa	Chavez	Santa Maria HS
+girls	130	220	Cons. Round 4	1	F	6-2	Madison	Cook-Sotelo	Justin Garza High School	Valeria	Gonzalez	Nipomo High School
+girls	130	239	Semifinal	0	F	6-6	Ava	Perez	Clovis West High School	Olivia	Barrera	Central High School
+girls	130	240	Semifinal	0	F	3-0	Evalyn	Lobaugh	Mariposa High School	Stephany	Rivera	Paso Robles HS
+girls	130	241	Cons. Round 5	1	F	10-0	Lauryn	Villegas	Kerman High School	Mia	Mendoza Magana	Sierra Pacific HS
+girls	130	242	Cons. Round 5	1	D	7-3	Madison	Cook-Sotelo	Justin Garza High School	Jaelyn	Dominguez	Sierra Pacific HS
+girls	130	261	Cons. Semi	1	F	3-0	Olivia	Barrera	Central High School	Lauryn	Villegas	Kerman High School
+girls	130	262	Cons. Semi	1	F	6-0	Stephany	Rivera	Paso Robles HS	Madison	Cook-Sotelo	Justin Garza High School
+girls	130	281	1st Place Match	0	F	7-0	Ava	Perez	Clovis West High School	Evalyn	Lobaugh	Mariposa High School
+girls	130	282	3rd Place Match	1	F	3-0	Olivia	Barrera	Central High School	Stephany	Rivera	Paso Robles HS
+girls	130	283	5th Place Match	1	F	9-4	Madison	Cook-Sotelo	Justin Garza High School	Lauryn	Villegas	Kerman High School
+girls	135	45	Champ. Round 1	0	F	3-4	Nevaeh	Cervantes	Coalinga High School	Kylie	O`Brien	Golden West HS
+girls	135	46	Champ. Round 1	0	F	3-0	Yastalin	Cortez	Santa Maria HS	Elsie	Tilton	Mariposa High School
+girls	135	47	Champ. Round 1	0	T	16-1	Taylor	Richardson	Sierra Pacific HS	Julianna	Lewis	Mclane High School
+girls	135	48	Champ. Round 1	0	F	3-0	Alyssa	Gutierrez	Sunnyside High School	Cristal	Rios	Roosevelt High School
+girls	135	49	Champ. Round 1	0	F	3-0	Maneli	Rocha	Pioneer Valley HS	Adilene	Oropeza	Golden West HS
+girls	135	50	Champ. Round 1	0	F	5-4	Melissa	Rubio	Santa Maria HS	Carolina	Tinoco	Kerman High School
+girls	135	102	Quarterfinal	0	F	3-0	Ingrid	Camacho	Tulare Western HS	Nevaeh	Cervantes	Coalinga High School
+girls	135	103	Quarterfinal	0	F	5-0	Taylor	Richardson	Sierra Pacific HS	Yastalin	Cortez	Santa Maria HS
+girls	135	104	Quarterfinal	0	F	14-1	Alyssa	Gutierrez	Sunnyside High School	Maneli	Rocha	Pioneer Valley HS
+girls	135	105	Quarterfinal	0	F	3-0	Jayme	Delsid	Kingsburg High School	Melissa	Rubio	Santa Maria HS
+girls	135	106	Cons. Round 1	1	M	12-4	Julianna	Lewis	Mclane High School	Elsie	Tilton	Mariposa High School
+girls	135	107	Cons. Round 1	1	F	11-0	Cristal	Rios	Roosevelt High School	Adilene	Oropeza	Golden West HS
+girls	135	156	Cons. Round 2	1	F	10-0	Melissa	Rubio	Santa Maria HS	Kylie	O`Brien	Golden West HS
+girls	135	157	Cons. Round 2	1	F	10-0	Julianna	Lewis	Mclane High School	Maneli	Rocha	Pioneer Valley HS
+girls	135	158	Cons. Round 2	1	F	6-0	Yastalin	Cortez	Santa Maria HS	Cristal	Rios	Roosevelt High School
+girls	135	159	Cons. Round 2	1	F	6-4	Nevaeh	Cervantes	Coalinga High School	Carolina	Tinoco	Kerman High School
+girls	135	189	Semifinal	0	F	0-5	Taylor	Richardson	Sierra Pacific HS	Ingrid	Camacho	Tulare Western HS
+girls	135	190	Semifinal	0	F	9-2	Alyssa	Gutierrez	Sunnyside High School	Jayme	Delsid	Kingsburg High School
+girls	135	191	Cons. Round 3	1	F	9-9	Melissa	Rubio	Santa Maria HS	Julianna	Lewis	Mclane High School
+girls	135	192	Cons. Round 3	1	F	3-0	Yastalin	Cortez	Santa Maria HS	Nevaeh	Cervantes	Coalinga High School
+girls	135	243	Cons. Semi	1	F	10-0	Ingrid	Camacho	Tulare Western HS	Melissa	Rubio	Santa Maria HS
+girls	135	244	Cons. Semi	1	F	3-0	Jayme	Delsid	Kingsburg High School	Yastalin	Cortez	Santa Maria HS
+girls	135	284	1st Place Match	0	F	2-6	Alyssa	Gutierrez	Sunnyside High School	Taylor	Richardson	Sierra Pacific HS
+girls	135	285	3rd Place Match	1	F	9-3	Ingrid	Camacho	Tulare Western HS	Jayme	Delsid	Kingsburg High School
+girls	135	286	5th Place Match	1	F	3-0	Yastalin	Cortez	Santa Maria HS	Melissa	Rubio	Santa Maria HS
+girls	140	64	Quarterfinal	0	F	3-0	Ivana	Mendoza	Sunnyside High School	Allora	Escobar	Sunnyside High School
+girls	140	65	Quarterfinal	0	F	4-3	Chanel	Sanchez	Kerman High School	Charlotte	Irwin	Clovis East High School
+girls	140	66	Quarterfinal	0	D	13-8	Jasmine	McClain	Coalinga High School	Lillian	Quinones	Sierra Pacific HS
+girls	140	193	Semifinal	0	F	4-5	Ivana	Mendoza	Sunnyside High School	Emma	Cabrera	Mclane High School
+girls	140	194	Semifinal	0	F	3-0	Chanel	Sanchez	Kerman High School	Jasmine	McClain	Coalinga High School
+girls	140	195	Cons. Round 1	1	F	13-0	Lillian	Quinones	Sierra Pacific HS	Charlotte	Irwin	Clovis East High School
+girls	140	221	Cons. Semi	1	F	0-0	Allora	Escobar	Sunnyside High School	Jasmine	McClain	Coalinga High School
+girls	140	222	Cons. Semi	1	F	3-0	Emma	Cabrera	Mclane High School	Lillian	Quinones	Sierra Pacific HS
+girls	140	245	1st Place Match	0	F	3-0	Chanel	Sanchez	Kerman High School	Ivana	Mendoza	Sunnyside High School
+girls	140	246	3rd Place Match	1	F	3-0	Emma	Cabrera	Mclane High School	Allora	Escobar	Sunnyside High School
+girls	140	247	5th Place Match	1	F	3-1	Lillian	Quinones	Sierra Pacific HS	Jasmine	McClain	Coalinga High School
+girls	145	67	Quarterfinal	0	M	9-1	Shirley	Olivares	Roosevelt High School	Betsaida	Lopez	Pioneer Valley HS
+girls	145	68	Quarterfinal	0	F	3-0	Seerat	Kaur	Kerman High School	London	LeFay	Justin Garza High School
+girls	145	69	Quarterfinal	0	F	3-0	Leia	Adams	Clovis South HS	Alysa	Albarran	Sunnyside High School
+girls	145	196	Semifinal	0	F	3-0	Marisa	Chavez	Mclane High School	Shirley	Olivares	Roosevelt High School
+girls	145	197	Semifinal	0	F	3-0	Leia	Adams	Clovis South HS	Seerat	Kaur	Kerman High School
+girls	145	198	Cons. Round 1	1	F	14-0	Alysa	Albarran	Sunnyside High School	London	LeFay	Justin Garza High School
+girls	145	223	Cons. Semi	1	F	6-1	Seerat	Kaur	Kerman High School	Betsaida	Lopez	Pioneer Valley HS
+girls	145	224	Cons. Semi	1	F	2-3	Alysa	Albarran	Sunnyside High School	Shirley	Olivares	Roosevelt High School
+girls	145	248	1st Place Match	0	F	9-1	Marisa	Chavez	Mclane High School	Leia	Adams	Clovis South HS
+girls	145	249	3rd Place Match	1	F	9-3	Alysa	Albarran	Sunnyside High School	Seerat	Kaur	Kerman High School
+girls	145	250	5th Place Match	1	F	6-1	Shirley	Olivares	Roosevelt High School	Betsaida	Lopez	Pioneer Valley HS
+girls	155	51	Champ. Round 1	0	F	3-0	Brianna	Thomas	Denair High School	Iris	Peralta	Coalinga High School
+girls	155	52	Champ. Round 1	0	F	6-6	Cristina	Lynch	Paso Robles HS	Alexis	Atondo	Mclane High School
+girls	155	53	Champ. Round 1	0	F	3-0	Aaliyah	Arnold	Santa Maria HS	Jasmine	Castanada	Justin Garza High School
+girls	155	54	Champ. Round 1	0	F	3-0	Fredicia	Onebunne	Golden West HS	Maria	Merino	Madera High School
+girls	155	55	Champ. Round 1	0	F	2-3	Valeria	Pacheco	Santa Maria HS	Sophia	Gonzales	Pioneer Valley HS
+girls	155	56	Champ. Round 1	0	F	5-3	Aileen	Arias	Nipomo High School	Azucena	Hernandez Mata	Kerman High School
+girls	155	57	Champ. Round 1	0	F	3-0	Keerat	Brar	Central High School	Jasmine	Aguilar	Roosevelt High School
+girls	155	58	Champ. Round 1	0	F	13-0	Sonia	Trujillo	Tulare Western HS	Caliyah	Gray	Roosevelt High School
+girls	155	108	Quarterfinal	0	F	3-0	Brianna	Thomas	Denair High School	Cristina	Lynch	Paso Robles HS
+girls	155	109	Quarterfinal	0	F	6-5	Aaliyah	Arnold	Santa Maria HS	Fredicia	Onebunne	Golden West HS
+girls	155	110	Quarterfinal	0	F	3-0	Valeria	Pacheco	Santa Maria HS	Aileen	Arias	Nipomo High School
+girls	155	111	Quarterfinal	0	F	3-0	Sonia	Trujillo	Tulare Western HS	Keerat	Brar	Central High School
+girls	155	112	Cons. Round 1	1	F	3-0	Iris	Peralta	Coalinga High School	Alexis	Atondo	Mclane High School
+girls	155	113	Cons. Round 1	1	F	18-5	Maria	Merino	Madera High School	Jasmine	Castanada	Justin Garza High School
+girls	155	114	Cons. Round 1	1	F	14-0	Sophia	Gonzales	Pioneer Valley HS	Azucena	Hernandez Mata	Kerman High School
+girls	155	115	Cons. Round 1	1	INJ	6-0	Caliyah	Gray	Roosevelt High School	Jasmine	Aguilar	Roosevelt High School
+girls	155	160	Cons. Round 2	1	F	3-0	Iris	Peralta	Coalinga High School	Keerat	Brar	Central High School
+girls	155	161	Cons. Round 2	1	D	6-5	Aileen	Arias	Nipomo High School	Maria	Merino	Madera High School
+girls	155	162	Cons. Round 2	1	T	17-2	Fredicia	Onebunne	Golden West HS	Sophia	Gonzales	Pioneer Valley HS
+girls	155	163	Cons. Round 2	1	F	5-1	Caliyah	Gray	Roosevelt High School	Cristina	Lynch	Paso Robles HS
+girls	155	199	Semifinal	0	T	17-0	Brianna	Thomas	Denair High School	Aaliyah	Arnold	Santa Maria HS
+girls	155	200	Semifinal	0	T	15-0	Valeria	Pacheco	Santa Maria HS	Sonia	Trujillo	Tulare Western HS
+girls	155	201	Cons. Round 3	1	F	5-5	Iris	Peralta	Coalinga High School	Aileen	Arias	Nipomo High School
+girls	155	202	Cons. Round 3	1	F	8-3	Fredicia	Onebunne	Golden West HS	Caliyah	Gray	Roosevelt High School
+girls	155	251	Cons. Semi	1	MF	9-1	Iris	Peralta	Coalinga High School	Aaliyah	Arnold	Santa Maria HS
+girls	155	252	Cons. Semi	1	F	8-1	Fredicia	Onebunne	Golden West HS	Sonia	Trujillo	Tulare Western HS
+girls	155	287	1st Place Match	0	F	3-0	Brianna	Thomas	Denair High School	Valeria	Pacheco	Santa Maria HS
+girls	155	288	3rd Place Match	1	F	3-0	Fredicia	Onebunne	Golden West HS	Iris	Peralta	Coalinga High School
+girls	155	289	5th Place Match	1	MF	0-0	Sonia	Trujillo	Tulare Western HS	Aaliyah	Arnold	Santa Maria HS
+girls	170	59	Champ. Round 1	0	F	10-0	Leilani	Mejia	Paso Robles HS	Natalia	Vega Lopez	Sunnyside High School
+girls	170	60	Champ. Round 1	0	F	3-0	D`Aricka	Johnson	Mariposa High School	Lore	Ortega	Roosevelt High School
+girls	170	61	Champ. Round 1	0	D	6-5	Hailey	Molina	Kerman High School	Anna	Benitez	Nipomo High School
+girls	170	116	Quarterfinal	0	FF	0-0	Nicole	Sanchez	Sierra Pacific HS	Italiby	Ramirez	Tulare Western HS
+girls	170	117	Quarterfinal	0	F	2-6	Leilani	Mejia	Paso Robles HS	Sumay	Vang	Sunnyside High School
+girls	170	118	Quarterfinal	0	F	6-1	Belinda	Matamoros	Golden West HS	D`Aricka	Johnson	Mariposa High School
+girls	170	119	Quarterfinal	0	F	3-0	Jayden	Lombera	Clovis South HS	Hailey	Molina	Kerman High School
+girls	170	164	Cons. Round 2	1	F	6-0	D`Aricka	Johnson	Mariposa High School	Natalia	Vega Lopez	Sunnyside High School
+girls	170	165	Cons. Round 2	1	F	7-0	Lore	Ortega	Roosevelt High School	Sumay	Vang	Sunnyside High School
+girls	170	166	Cons. Round 2	1	FF	0-0	Anna	Benitez	Nipomo High School	Italiby	Ramirez	Tulare Western HS
+girls	170	203	Semifinal	0	F	3-0	Leilani	Mejia	Paso Robles HS	Nicole	Sanchez	Sierra Pacific HS
+girls	170	204	Semifinal	0	D	7-4	Belinda	Matamoros	Golden West HS	Jayden	Lombera	Clovis South HS
+girls	170	205	Cons. Round 3	1	D	7-6	Hailey	Molina	Kerman High School	D`Aricka	Johnson	Mariposa High School
+girls	170	206	Cons. Round 3	1	F	0-0	Lore	Ortega	Roosevelt High School	Anna	Benitez	Nipomo High School
+girls	170	253	Cons. Semi	1	F	8-3	Hailey	Molina	Kerman High School	Nicole	Sanchez	Sierra Pacific HS
+girls	170	254	Cons. Semi	1	F	3-0	Jayden	Lombera	Clovis South HS	Lore	Ortega	Roosevelt High School
+girls	170	290	1st Place Match	0	F	1-0	Belinda	Matamoros	Golden West HS	Leilani	Mejia	Paso Robles HS
+girls	170	291	3rd Place Match	1	T	17-2	Jayden	Lombera	Clovis South HS	Hailey	Molina	Kerman High School
+girls	170	292	5th Place Match	1	F	3-0	Lore	Ortega	Roosevelt High School	Nicole	Sanchez	Sierra Pacific HS
+girls	190	62	Champ. Round 1	0	F	3-0	Unika	Hernandez	Fowler High School	Vaanika	Sharma	Fowler High School
+girls	190	63	Champ. Round 1	0	F	3-7	Sara	Nava	Kerman High School	Danna	Arias	Mclane High School
+girls	190	120	Quarterfinal	0	T	19-3	Tasi	Maumausolo Matagi	Nipomo High School	Unika	Hernandez	Fowler High School
+girls	190	121	Quarterfinal	0	F	5-3	Jaylah	Yom	Sunnyside High School	Aliz	Navarro	Santa Maria HS
+girls	190	122	Quarterfinal	0	F	3-0	Yvonne	Rincon	Pioneer Valley HS	Yvonne	Medina	Tulare Western HS
+girls	190	123	Quarterfinal	0	F	3-0	Roselie	Olea	Bullard High School	Sara	Nava	Kerman High School
+girls	190	167	Cons. Round 2	1	F	3-0	Sara	Nava	Kerman High School	Vaanika	Sharma	Fowler High School
+girls	190	168	Cons. Round 2	1	T	20-4	Danna	Arias	Mclane High School	Unika	Hernandez	Fowler High School
+girls	190	207	Semifinal	0	M	14-0	Tasi	Maumausolo Matagi	Nipomo High School	Jaylah	Yom	Sunnyside High School
+girls	190	208	Semifinal	0	F	5-3	Roselie	Olea	Bullard High School	Yvonne	Rincon	Pioneer Valley HS
+girls	190	209	Cons. Round 3	1	F	3-0	Sara	Nava	Kerman High School	Yvonne	Medina	Tulare Western HS
+girls	190	210	Cons. Round 3	1	F	3-0	Aliz	Navarro	Santa Maria HS	Danna	Arias	Mclane High School
+girls	190	255	Cons. Semi	1	MF	0-0	Sara	Nava	Kerman High School	Jaylah	Yom	Sunnyside High School
+girls	190	256	Cons. Semi	1	F	3-1	Yvonne	Rincon	Pioneer Valley HS	Aliz	Navarro	Santa Maria HS
+girls	190	293	1st Place Match	0	T	17-1	Tasi	Maumausolo Matagi	Nipomo High School	Roselie	Olea	Bullard High School
+girls	190	294	3rd Place Match	1	F	3-0	Yvonne	Rincon	Pioneer Valley HS	Sara	Nava	Kerman High School
+girls	190	295	5th Place Match	1	MF	0-0	Aliz	Navarro	Santa Maria HS	Jaylah	Yom	Sunnyside High School
+girls	235	211	Semifinal	0	FF	0-0	Taya	Maumausolo Matagi	Nipomo High School	Alexandra	Menchaca	Tulare Western HS
+girls	235	212	Semifinal	0	F	8-1	Delilah	Campos	Kerman High School	Tiffany	Jones	Golden West HS
+girls	235	257	1st Place Match	0	F	3-0	Taya	Maumausolo Matagi	Nipomo High School	Delilah	Campos	Kerman High School
+girls	235	258	3rd Place Match	1	FF	0-0	Tiffany	Jones	Golden West HS	Alexandra	Menchaca	Tulare Western HS

@@ -1,0 +1,532 @@
+# event: Dames of the Dungeon (Foothill High School, Santa Ana)
+# date: 2026-12-19
+# source: flowrestling event-hub 16548967, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1000	Champ. Round 1	0	F	3-0	Bella	Copeland	San Juan Hills	Daylin	Pilar Alonso	San Pasqual
+girls	100	1001	Champ. Round 1	0	F	7-1	Lucy	Warren	Redondo Union	Skyler	Winik	King, Martin Luther Jr
+girls	100	1002	Champ. Round 1	0	F	3-0	Eva	Salas	Santa Fe	Rachelle	Roman	Yucaipa
+girls	100	1088	Champ. Round 2	0	F	3-0	Lilah	Steinberg	Aliso Niguel	Kayla	Cheung	Northwood
+girls	100	1089	Champ. Round 2	0	F	3-1	Sofia	McNeal	Canyon  (Anheim)	Isabella	Escobedo	Murrieta Valley
+girls	100	1090	Champ. Round 2	0	D	5-3	Ryder	Kirk	Ventura	Bella	Copeland	San Juan Hills
+girls	100	1091	Champ. Round 2	0	F	3-0	Malaya	Trinidad	Mayfair	Anna	Harper	San Marino
+girls	100	1092	Champ. Round 2	0	F	6-0	Lucy	Warren	Redondo Union	Susana	Hernandez	Schurr
+girls	100	1093	Champ. Round 2	0	F	10-7	Diana	Jimenez	El Toro	Kamden	Nguyen	Foothill  (Santa Ana)
+girls	100	1094	Champ. Round 2	0	F	5-0	Isabella	Trejo Dominguez	Pacifica  (Oxnard)	Nawa	Qari	Gabielino
+girls	100	1095	Champ. Round 2	0	F	3-0	Eva	Salas	Santa Fe	Kshipra	Rau	Portola
+girls	100	1204	Quarterfinal	0	F	7-0	Lilah	Steinberg	Aliso Niguel	Sofia	McNeal	Canyon  (Anheim)
+girls	100	1205	Quarterfinal	0	F	3-0	Malaya	Trinidad	Mayfair	Ryder	Kirk	Ventura
+girls	100	1206	Quarterfinal	0	F	8-2	Lucy	Warren	Redondo Union	Diana	Jimenez	El Toro
+girls	100	1207	Quarterfinal	0	F	7-1	Eva	Salas	Santa Fe	Isabella	Trejo Dominguez	Pacifica  (Oxnard)
+girls	100	1208	Cons. Round 2	1	F	3-0	Kamden	Nguyen	Foothill  (Santa Ana)	Daylin	Pilar Alonso	San Pasqual
+girls	100	1209	Cons. Round 2	1	F	3-0	Skyler	Winik	King, Martin Luther Jr	Anna	Harper	San Marino
+girls	100	1210	Cons. Round 2	1	F	6-0	Kayla	Cheung	Northwood	Rachelle	Roman	Yucaipa
+girls	100	1320	Semifinal	0	F	3-0	Lilah	Steinberg	Aliso Niguel	Malaya	Trinidad	Mayfair
+girls	100	1321	Semifinal	0	F	3-0	Eva	Salas	Santa Fe	Lucy	Warren	Redondo Union
+girls	100	1322	Cons. Round 3	1	F	7-0	Sofia	McNeal	Canyon  (Anheim)	Ryder	Kirk	Ventura
+girls	100	1323	Cons. Round 3	1	F	4-2	Diana	Jimenez	El Toro	Isabella	Trejo Dominguez	Pacifica  (Oxnard)
+girls	100	1324	Cons. Round 3	1	F	9-2	Nawa	Qari	Gabielino	Kshipra	Rau	Portola
+girls	100	1325	Cons. Round 3	1	F	5-3	Kamden	Nguyen	Foothill  (Santa Ana)	Susana	Hernandez	Schurr
+girls	100	1326	Cons. Round 3	1	F	5-0	Skyler	Winik	King, Martin Luther Jr	Bella	Copeland	San Juan Hills
+girls	100	1327	Cons. Round 3	1	T	18-3	Kayla	Cheung	Northwood	Isabella	Escobedo	Murrieta Valley
+girls	100	1420	Cons. Round 4	1	F	3-0	Lucy	Warren	Redondo Union	Sofia	McNeal	Canyon  (Anheim)
+girls	100	1421	Cons. Round 4	1	F	3-1	Diana	Jimenez	El Toro	Malaya	Trinidad	Mayfair
+girls	100	1422	Cons. Round 4	1	F	3-0	Kamden	Nguyen	Foothill  (Santa Ana)	Nawa	Qari	Gabielino
+girls	100	1423	Cons. Round 4	1	F	0-3	Skyler	Winik	King, Martin Luther Jr	Kayla	Cheung	Northwood
+girls	100	1470	1st Place Match	0	D	8-5	Lilah	Steinberg	Aliso Niguel	Eva	Salas	Santa Fe
+girls	100	1471	3rd Place Match	1	D	6-3	Diana	Jimenez	El Toro	Lucy	Warren	Redondo Union
+girls	100	1472	5th Place Match	1	F	6-1	Sofia	McNeal	Canyon  (Anheim)	Malaya	Trinidad	Mayfair
+girls	100	1473	Consolation 1st	1	F	15-3	Kamden	Nguyen	Foothill  (Santa Ana)	Skyler	Winik	King, Martin Luther Jr
+girls	105	1003	Champ. Round 1	0	F	3-0	Kendall	Martinez	Redondo Union	Milkamary	Lara	San Pasqual
+girls	105	1004	Champ. Round 1	0	F	7-0	Kiara	Fernandez	Santa Fe	Jazmin	Hernandez	Tustin
+girls	105	1096	Champ. Round 2	0	F	15-4	Hayden	Yanagisawa	Mayfair	Emilia	Arellano	Alta Loma
+girls	105	1097	Champ. Round 2	0	F	3-0	Sofia	Manibog	San Marino	Shubhra	Shinde	Portola
+girls	105	1098	Champ. Round 2	0	F	8-1	Kendall	Martinez	Redondo Union	Scottirae	Branson	Yucaipa
+girls	105	1099	Champ. Round 2	0	F	3-0	Layla	Alvarado	Murrieta Mesa	Natalie	Wong	Gabielino
+girls	105	1100	Champ. Round 2	0	F	3-0	Kiara	Fernandez	Santa Fe	Natasha	Persuad	Canyon  (Anheim)
+girls	105	1101	Champ. Round 2	0	F	8-0	Selene	Lapiad	Rio Mesa	Kristen	Theobald	Schurr
+girls	105	1102	Champ. Round 2	0	F	4-6	Sophia	Zarate	King, Martin Luther Jr	Emily	Gallegos	Pacifica  (Oxnard)
+girls	105	1103	Champ. Round 2	0	F	3-0	Paige	Peters	Ventura	Giulia	Greco	Northwood
+girls	105	1211	Quarterfinal	0	T	19-4	Hayden	Yanagisawa	Mayfair	Sofia	Manibog	San Marino
+girls	105	1212	Quarterfinal	0	D	6-3	Kendall	Martinez	Redondo Union	Layla	Alvarado	Murrieta Mesa
+girls	105	1213	Quarterfinal	0	F	3-0	Kiara	Fernandez	Santa Fe	Selene	Lapiad	Rio Mesa
+girls	105	1214	Quarterfinal	0	F	10-1	Paige	Peters	Ventura	Sophia	Zarate	King, Martin Luther Jr
+girls	105	1215	Cons. Round 2	1	MF	3-0	Milkamary	Lara	San Pasqual	Kristen	Theobald	Schurr
+girls	105	1216	Cons. Round 2	1	F	3-0	Jazmin	Hernandez	Tustin	Natalie	Wong	Gabielino
+girls	105	1328	Semifinal	0	F	18-5	Hayden	Yanagisawa	Mayfair	Kendall	Martinez	Redondo Union
+girls	105	1329	Semifinal	0	D	6-0	Kiara	Fernandez	Santa Fe	Paige	Peters	Ventura
+girls	105	1330	Cons. Round 3	1	F	6-0	Layla	Alvarado	Murrieta Mesa	Sofia	Manibog	San Marino
+girls	105	1331	Cons. Round 3	1	M	9-0	Selene	Lapiad	Rio Mesa	Sophia	Zarate	King, Martin Luther Jr
+girls	105	1332	Cons. Round 3	1	F	9-4	Emily	Gallegos	Pacifica  (Oxnard)	Giulia	Greco	Northwood
+girls	105	1333	Cons. Round 3	1	F	6-0	Natasha	Persuad	Canyon  (Anheim)	Milkamary	Lara	San Pasqual
+girls	105	1334	Cons. Round 3	1	F	6-0	Scottirae	Branson	Yucaipa	Jazmin	Hernandez	Tustin
+girls	105	1335	Cons. Round 3	1	F	3-0	Emilia	Arellano	Alta Loma	Shubhra	Shinde	Portola
+girls	105	1424	Cons. Round 4	1	T	18-0	Paige	Peters	Ventura	Layla	Alvarado	Murrieta Mesa
+girls	105	1425	Cons. Round 4	1	D	8-7	Kendall	Martinez	Redondo Union	Selene	Lapiad	Rio Mesa
+girls	105	1426	Cons. Round 4	1	F	2-3	Emily	Gallegos	Pacifica  (Oxnard)	Natasha	Persuad	Canyon  (Anheim)
+girls	105	1427	Cons. Round 4	1	F	3-0	Scottirae	Branson	Yucaipa	Emilia	Arellano	Alta Loma
+girls	105	1474	1st Place Match	0	T	19-3	Hayden	Yanagisawa	Mayfair	Kiara	Fernandez	Santa Fe
+girls	105	1475	3rd Place Match	1	F	10-0	Paige	Peters	Ventura	Kendall	Martinez	Redondo Union
+girls	105	1476	5th Place Match	1	D	6-1	Layla	Alvarado	Murrieta Mesa	Selene	Lapiad	Rio Mesa
+girls	105	1477	Consolation 1st	1	F	3-0	Scottirae	Branson	Yucaipa	Emily	Gallegos	Pacifica  (Oxnard)
+girls	110	1005	Champ. Round 1	0	F	6-0	Coral	Vazquez	Norwalk	Isabella	Sanchez	Loara
+girls	110	1006	Champ. Round 1	0	F	4-6	Valentina	Ixtacop	Mayfair	Makenzie	White	Trabuco Hills
+girls	110	1007	Champ. Round 1	0	F	10-2	Madelyn	Wang	Gabielino	Carmen	Mora	Lakeside
+girls	110	1008	Champ. Round 1	0	F	7-0	Kiki	Chaisawasdi	El Toro	Ingrid	De La Luz	Pacific
+girls	110	1009	Champ. Round 1	0	F	3-0	Sophie	Tseng	Troy	Brooklyn	Fattaruso	El Modena
+girls	110	1010	Champ. Round 1	0	F	3-0	Jazile	Ortiz	Canyon  (Anheim)	Dasha	MacGrath	Eagle Rock
+girls	110	1011	Champ. Round 1	0	F	3-0	Jacqueline	Almazan	Pacifica  (Oxnard)	Ava	Del Castillo	Diamond Bar
+girls	110	1012	Champ. Round 1	0	M	10-2	Kate	Cardenas	Costa Mesa	Kaiya	Rodriguez	Santa Fe
+girls	110	1013	Champ. Round 1	0	F	5-5	Gisel	Ordaz	Northwood	Da`	Khiyah M. Brooks	Silverado
+girls	110	1014	Champ. Round 1	0	F	3-0	Willow	Martinez	Foothill  (Santa Ana)	Stacie	Salgado	San Juan Hills
+girls	110	1104	Champ. Round 2	0	F	6-1	Coral	Vazquez	Norwalk	Valentina	Ixtacop	Mayfair
+girls	110	1105	Champ. Round 2	0	D	12-5	Zada	Castro	Mission Viejo	Madelyn	Wang	Gabielino
+girls	110	1106	Champ. Round 2	0	F	3-0	Kiki	Chaisawasdi	El Toro	Abby	Nunez	Alta Loma
+girls	110	1107	Champ. Round 2	0	F	3-0	Sophie	Tseng	Troy	Yvonne	Valencia-Lopez	San Pasqual
+girls	110	1108	Champ. Round 2	0	F	3-0	Leylah	Ruiz	Trabuco Hills	Jazile	Ortiz	Canyon  (Anheim)
+girls	110	1109	Champ. Round 2	0	F	3-0	Averee	Roque	Yucaipa	Jacqueline	Almazan	Pacifica  (Oxnard)
+girls	110	1110	Champ. Round 2	0	F	8-7	Eva	Benson	Ventura	Kate	Cardenas	Costa Mesa
+girls	110	1111	Champ. Round 2	0	F	3-1	Willow	Martinez	Foothill  (Santa Ana)	Gisel	Ordaz	Northwood
+girls	110	1112	Cons. Round 1	1	F	3-0	Makenzie	White	Trabuco Hills	Isabella	Sanchez	Loara
+girls	110	1113	Cons. Round 1	1	F	8-1	Stacie	Salgado	San Juan Hills	Da`	Khiyah M. Brooks	Silverado
+girls	110	1217	Quarterfinal	0	D	6-0	Coral	Vazquez	Norwalk	Zada	Castro	Mission Viejo
+girls	110	1218	Quarterfinal	0	M	12-4	Sophie	Tseng	Troy	Kiki	Chaisawasdi	El Toro
+girls	110	1219	Quarterfinal	0	F	3-0	Leylah	Ruiz	Trabuco Hills	Averee	Roque	Yucaipa
+girls	110	1220	Quarterfinal	0	T	17-1	Willow	Martinez	Foothill  (Santa Ana)	Eva	Benson	Ventura
+girls	110	1221	Cons. Round 2	1	M	14-4	Makenzie	White	Trabuco Hills	Gisel	Ordaz	Northwood
+girls	110	1222	Cons. Round 2	1	F	6-0	Kate	Cardenas	Costa Mesa	Carmen	Mora	Lakeside
+girls	110	1223	Cons. Round 2	1	F	11-3	Jacqueline	Almazan	Pacifica  (Oxnard)	Ingrid	De La Luz	Pacific
+girls	110	1224	Cons. Round 2	1	F	9-1	Jazile	Ortiz	Canyon  (Anheim)	Brooklyn	Fattaruso	El Modena
+girls	110	1225	Cons. Round 2	1	F	6-0	Yvonne	Valencia-Lopez	San Pasqual	Dasha	MacGrath	Eagle Rock
+girls	110	1226	Cons. Round 2	1	MF	0-0	Ava	Del Castillo	Diamond Bar	Abby	Nunez	Alta Loma
+girls	110	1227	Cons. Round 2	1	F	3-0	Madelyn	Wang	Gabielino	Kaiya	Rodriguez	Santa Fe
+girls	110	1228	Cons. Round 2	1	F	3-0	Valentina	Ixtacop	Mayfair	Stacie	Salgado	San Juan Hills
+girls	110	1336	Semifinal	0	F	3-0	Coral	Vazquez	Norwalk	Sophie	Tseng	Troy
+girls	110	1337	Semifinal	0	F	14-0	Leylah	Ruiz	Trabuco Hills	Willow	Martinez	Foothill  (Santa Ana)
+girls	110	1338	Cons. Round 3	1	F	4-3	Kiki	Chaisawasdi	El Toro	Zada	Castro	Mission Viejo
+girls	110	1339	Cons. Round 3	1	F	3-0	Averee	Roque	Yucaipa	Eva	Benson	Ventura
+girls	110	1340	Cons. Round 3	1	F	11-0	Makenzie	White	Trabuco Hills	Kate	Cardenas	Costa Mesa
+girls	110	1341	Cons. Round 3	1	F	13-2	Jazile	Ortiz	Canyon  (Anheim)	Jacqueline	Almazan	Pacifica  (Oxnard)
+girls	110	1342	Cons. Round 3	1	D	8-2	Ava	Del Castillo	Diamond Bar	Yvonne	Valencia-Lopez	San Pasqual
+girls	110	1343	Cons. Round 3	1	F	8-6	Valentina	Ixtacop	Mayfair	Madelyn	Wang	Gabielino
+girls	110	1428	Cons. Round 4	1	F	4-0	Willow	Martinez	Foothill  (Santa Ana)	Kiki	Chaisawasdi	El Toro
+girls	110	1429	Cons. Round 4	1	F	9-0	Averee	Roque	Yucaipa	Sophie	Tseng	Troy
+girls	110	1430	Cons. Round 4	1	T	15-0	Makenzie	White	Trabuco Hills	Jazile	Ortiz	Canyon  (Anheim)
+girls	110	1431	Cons. Round 4	1	F	3-0	Valentina	Ixtacop	Mayfair	Ava	Del Castillo	Diamond Bar
+girls	110	1478	1st Place Match	0	F	9-7	Leylah	Ruiz	Trabuco Hills	Coral	Vazquez	Norwalk
+girls	110	1479	3rd Place Match	1	F	3-0	Averee	Roque	Yucaipa	Willow	Martinez	Foothill  (Santa Ana)
+girls	110	1480	5th Place Match	1	D	10-4	Sophie	Tseng	Troy	Kiki	Chaisawasdi	El Toro
+girls	110	1481	Consolation 1st	1	F	3-0	Valentina	Ixtacop	Mayfair	Makenzie	White	Trabuco Hills
+girls	115	1015	Champ. Round 1	0	F	14-1	Aya	Yoshitake	San Marino	Radha	Mahishi	Northwood
+girls	115	1016	Champ. Round 1	0	F	6-9	Romina	Castillo	Mayfair	Kimberlee	Diep	Gabielino
+girls	115	1017	Champ. Round 1	0	F	3-2	Melody	Hernandez	Pacifica  (Oxnard)	Keira	Sumner	Redondo Union
+girls	115	1018	Champ. Round 1	0	F	3-0	Angelina	Linn	Murrieta Mesa	Sadie	Tandy	Aliso Niguel
+girls	115	1019	Champ. Round 1	0	F	7-3	Norah	Georgie	Trabuco Hills	Layla	Frye	Murrieta Valley
+girls	115	1020	Champ. Round 1	0	F	9-1	Emma	Rafael	Beckman	Shanti	Paz	El Modena
+girls	115	1114	Champ. Round 2	0	T	19-3	Aya	Yoshitake	San Marino	Lauren	Sanchez	Lakeside
+girls	115	1115	Champ. Round 2	0	F	7-0	Romina	Castillo	Mayfair	Yasmin	Morin	Tustin
+girls	115	1116	Champ. Round 2	0	F	6-0	Dalia	Sabeh	Canyon  (Anheim)	Natalee	Lopez	Alta Loma
+girls	115	1117	Champ. Round 2	0	F	4-9	Melody	Hernandez	Pacifica  (Oxnard)	Aaliyah	Schaefer	Ventura
+girls	115	1118	Champ. Round 2	0	F	20-6	Aaliyah	Maestas	Pacifica  (Oxnard)	Angelina	Linn	Murrieta Mesa
+girls	115	1119	Champ. Round 2	0	F	4-3	Norah	Georgie	Trabuco Hills	Minhthu	Do	Diamond Bar
+girls	115	1120	Champ. Round 2	0	F	3-0	Riley	Morales	El Toro	Thanya	Nguyen	University High School (Irvine)
+girls	115	1121	Champ. Round 2	0	F	3-0	Victoria	Romero	Santa Fe	Emma	Rafael	Beckman
+girls	115	1229	Quarterfinal	0	F	17-3	Aya	Yoshitake	San Marino	Romina	Castillo	Mayfair
+girls	115	1230	Quarterfinal	0	F	2-3	Melody	Hernandez	Pacifica  (Oxnard)	Dalia	Sabeh	Canyon  (Anheim)
+girls	115	1231	Quarterfinal	0	F	3-0	Aaliyah	Maestas	Pacifica  (Oxnard)	Norah	Georgie	Trabuco Hills
+girls	115	1232	Quarterfinal	0	F	3-6	Victoria	Romero	Santa Fe	Riley	Morales	El Toro
+girls	115	1233	Cons. Round 2	1	F	2-3	Radha	Mahishi	Northwood	Emma	Rafael	Beckman
+girls	115	1234	Cons. Round 2	1	F	3-0	Kimberlee	Diep	Gabielino	Thanya	Nguyen	University High School (Irvine)
+girls	115	1235	Cons. Round 2	1	F	13-0	Keira	Sumner	Redondo Union	Angelina	Linn	Murrieta Mesa
+girls	115	1236	Cons. Round 2	1	F	4-0	Sadie	Tandy	Aliso Niguel	Aaliyah	Schaefer	Ventura
+girls	115	1237	Cons. Round 2	1	F	8-0	Layla	Frye	Murrieta Valley	Natalee	Lopez	Alta Loma
+girls	115	1238	Cons. Round 2	1	F	3-0	Lauren	Sanchez	Lakeside	Shanti	Paz	El Modena
+girls	115	1344	Semifinal	0	T	17-1	Aya	Yoshitake	San Marino	Melody	Hernandez	Pacifica  (Oxnard)
+girls	115	1345	Semifinal	0	F	7-1	Victoria	Romero	Santa Fe	Aaliyah	Maestas	Pacifica  (Oxnard)
+girls	115	1346	Cons. Round 3	1	F	3-0	Dalia	Sabeh	Canyon  (Anheim)	Romina	Castillo	Mayfair
+girls	115	1347	Cons. Round 3	1	F	7-3	Norah	Georgie	Trabuco Hills	Riley	Morales	El Toro
+girls	115	1348	Cons. Round 3	1	F	3-0	Kimberlee	Diep	Gabielino	Radha	Mahishi	Northwood
+girls	115	1349	Cons. Round 3	1	M	13-2	Keira	Sumner	Redondo Union	Minhthu	Do	Diamond Bar
+girls	115	1350	Cons. Round 3	1	D	7-5	Layla	Frye	Murrieta Valley	Sadie	Tandy	Aliso Niguel
+girls	115	1351	Cons. Round 3	1	F	3-0	Yasmin	Morin	Tustin	Lauren	Sanchez	Lakeside
+girls	115	1432	Cons. Round 4	1	F	6-5	Dalia	Sabeh	Canyon  (Anheim)	Aaliyah	Maestas	Pacifica  (Oxnard)
+girls	115	1433	Cons. Round 4	1	F	10-5	Norah	Georgie	Trabuco Hills	Melody	Hernandez	Pacifica  (Oxnard)
+girls	115	1434	Cons. Round 4	1	M	9-0	Keira	Sumner	Redondo Union	Kimberlee	Diep	Gabielino
+girls	115	1435	Cons. Round 4	1	F	9-0	Layla	Frye	Murrieta Valley	Yasmin	Morin	Tustin
+girls	115	1482	1st Place Match	0	T	19-3	Aya	Yoshitake	San Marino	Victoria	Romero	Santa Fe
+girls	115	1483	3rd Place Match	1	F	11-3	Norah	Georgie	Trabuco Hills	Dalia	Sabeh	Canyon  (Anheim)
+girls	115	1484	5th Place Match	1	F	3-0	Aaliyah	Maestas	Pacifica  (Oxnard)	Melody	Hernandez	Pacifica  (Oxnard)
+girls	115	1485	Consolation 1st	1	F	7-9	Keira	Sumner	Redondo Union	Layla	Frye	Murrieta Valley
+girls	120	1021	Champ. Round 1	0	F	12-5	Saleth	Ramos	Norwalk	Giuliana	Cordeiro	Santa Rosa Academy
+girls	120	1022	Champ. Round 1	0	F	16-10	Emma	Trevino	Aliso Niguel	Lily	Galindo	Lakeside
+girls	120	1023	Champ. Round 1	0	F	3-0	Sarai	Dominquez	Pacifica  (Oxnard)	Allison	Ruiz	Alta Loma
+girls	120	1024	Champ. Round 1	0	F	7-0	Alexis	Espinoza	Ventura	Amanda	Wilson	Foothill  (Santa Ana)
+girls	120	1025	Champ. Round 1	0	F	3-0	Isabella	Ochoa	Santa Fe	Rubi	Nunez	San Juan Hills
+girls	120	1026	Champ. Round 1	0	F	0-3	Jayla	Rodriguez	Rancho Cucamonga	Charlee	Zuniga	Trabuco Hills
+girls	120	1027	Champ. Round 1	0	F	3-0	Gwen	Leon	El Modena	Susana	Espinoza	Northwood
+girls	120	1028	Champ. Round 1	0	F	2-3	Sophia	Iraheta	Panorama	Emilia	De Santiago	Gabielino
+girls	120	1029	Champ. Round 1	0	F	11-4	Hailey	De La Torre	Silverado	Maelie	Espinal	Eagle Rock
+girls	120	1122	Champ. Round 2	0	F	3-0	Adriana	Matagi	Westminster	Saleth	Ramos	Norwalk
+girls	120	1123	Champ. Round 2	0	F	3-0	Kennedy	McSherry	Redondo Union	Emma	Trevino	Aliso Niguel
+girls	120	1124	Champ. Round 2	0	F	7-4	Ava	Mendez	Mayfair	Sarai	Dominquez	Pacifica  (Oxnard)
+girls	120	1125	Champ. Round 2	0	F	3-0	Alexis	Espinoza	Ventura	Mukta	Kotekar	University High School (Irvine)
+girls	120	1126	Champ. Round 2	0	F	9-0	Isabella	Ochoa	Santa Fe	Jayla	Rodriguez	Rancho Cucamonga
+girls	120	1127	Champ. Round 2	0	F	9-1	Gwen	Leon	El Modena	Kaylie	Theobald	Schurr
+girls	120	1128	Champ. Round 2	0	F	3-0	Arianna	Cook	Yucaipa	Sophia	Iraheta	Panorama
+girls	120	1129	Champ. Round 2	0	F	3-0	Jazzy	Chacon	Mission Viejo	Hailey	De La Torre	Silverado
+girls	120	1130	Cons. Round 1	1	T	17-0	Charlee	Zuniga	Trabuco Hills	Rubi	Nunez	San Juan Hills
+girls	120	1239	Quarterfinal	0	F	7-3	Adriana	Matagi	Westminster	Kennedy	McSherry	Redondo Union
+girls	120	1240	Quarterfinal	0	F	3-0	Alexis	Espinoza	Ventura	Ava	Mendez	Mayfair
+girls	120	1241	Quarterfinal	0	D	5-3	Gwen	Leon	El Modena	Isabella	Ochoa	Santa Fe
+girls	120	1242	Quarterfinal	0	F	0-0	Jazzy	Chacon	Mission Viejo	Arianna	Cook	Yucaipa
+girls	120	1243	Cons. Round 2	1	F	5-6	Hailey	De La Torre	Silverado	Giuliana	Cordeiro	Santa Rosa Academy
+girls	120	1244	Cons. Round 2	1	F	3-0	Lily	Galindo	Lakeside	Sophia	Iraheta	Panorama
+girls	120	1245	Cons. Round 2	1	MF	0-0	Allison	Ruiz	Alta Loma	Kaylie	Theobald	Schurr
+girls	120	1246	Cons. Round 2	1	F	3-0	Jayla	Rodriguez	Rancho Cucamonga	Amanda	Wilson	Foothill  (Santa Ana)
+girls	120	1247	Cons. Round 2	1	F	3-0	Charlee	Zuniga	Trabuco Hills	Mukta	Kotekar	University High School (Irvine)
+girls	120	1248	Cons. Round 2	1	F	6-1	Sarai	Dominquez	Pacifica  (Oxnard)	Susana	Espinoza	Northwood
+girls	120	1249	Cons. Round 2	1	F	3-0	Emma	Trevino	Aliso Niguel	Emilia	De Santiago	Gabielino
+girls	120	1250	Cons. Round 2	1	F	5-0	Saleth	Ramos	Norwalk	Maelie	Espinal	Eagle Rock
+girls	120	1352	Semifinal	0	D	9-3	Alexis	Espinoza	Ventura	Adriana	Matagi	Westminster
+girls	120	1353	Semifinal	0	F	6-1	Jazzy	Chacon	Mission Viejo	Gwen	Leon	El Modena
+girls	120	1354	Cons. Round 3	1	F	6-0	Ava	Mendez	Mayfair	Kennedy	McSherry	Redondo Union
+girls	120	1355	Cons. Round 3	1	D	6-4	Isabella	Ochoa	Santa Fe	Arianna	Cook	Yucaipa
+girls	120	1356	Cons. Round 3	1	F	11-2	Hailey	De La Torre	Silverado	Lily	Galindo	Lakeside
+girls	120	1357	Cons. Round 3	1	T	16-0	Jayla	Rodriguez	Rancho Cucamonga	Allison	Ruiz	Alta Loma
+girls	120	1358	Cons. Round 3	1	F	3-0	Sarai	Dominquez	Pacifica  (Oxnard)	Charlee	Zuniga	Trabuco Hills
+girls	120	1359	Cons. Round 3	1	F	4-3	Saleth	Ramos	Norwalk	Emma	Trevino	Aliso Niguel
+girls	120	1436	Cons. Round 4	1	F	3-0	Gwen	Leon	El Modena	Ava	Mendez	Mayfair
+girls	120	1437	Cons. Round 4	1	D	4-0	Isabella	Ochoa	Santa Fe	Adriana	Matagi	Westminster
+girls	120	1438	Cons. Round 4	1	F	3-0	Jayla	Rodriguez	Rancho Cucamonga	Hailey	De La Torre	Silverado
+girls	120	1439	Cons. Round 4	1	F	3-0	Sarai	Dominquez	Pacifica  (Oxnard)	Saleth	Ramos	Norwalk
+girls	120	1486	1st Place Match	0	F	3-3	Alexis	Espinoza	Ventura	Jazzy	Chacon	Mission Viejo
+girls	120	1487	3rd Place Match	1	D	5-2	Isabella	Ochoa	Santa Fe	Gwen	Leon	El Modena
+girls	120	1488	5th Place Match	1	D	7-0	Adriana	Matagi	Westminster	Ava	Mendez	Mayfair
+girls	120	1489	Consolation 1st	1	F	3-3	Sarai	Dominquez	Pacifica  (Oxnard)	Jayla	Rodriguez	Rancho Cucamonga
+girls	125	1030	Champ. Round 1	0	T	17-1	Alexia	Hernandez	Rio Mesa	Erin	Lee	Northwood
+girls	125	1031	Champ. Round 1	0	F	3-0	Giuliana	Francis	Yucaipa	Chloe	Ta	Gabielino
+girls	125	1032	Champ. Round 1	0	F	5-8	Brooke	Bae	San Juan Hills	Shabnam	Hamza	Diamond Bar
+girls	125	1033	Champ. Round 1	0	T	15-0	Viktoriya	Zviagentseva	King, Martin Luther Jr	Allie	Koch	San Pasqual
+girls	125	1034	Champ. Round 1	0	F	3-0	Savannah	Crouch	Murrieta Valley	Brianna	Mejia	Pacific
+girls	125	1035	Champ. Round 1	0	F	3-0	Eva	Nunez	Alta Loma	Bibiana	Maxia	El Modena
+girls	125	1036	Champ. Round 1	0	F	2-3	Wanyu	Chen	Valencia  (Placentia)	Scarlet	Hsieh	University High School (Irvine)
+girls	125	1037	Champ. Round 1	0	F	3-0	Rose	Patrick	Tustin	Mia	Martinez	Lakeside
+girls	125	1038	Champ. Round 1	0	F	3-0	Meah	Martinez	Ventura	Zoe	Moreno	Pacifica  (Oxnard)
+girls	125	1039	Champ. Round 1	0	F	8-7	Genesis	Mendoza	Yucaipa	Valerie	Martinez	Foothill  (Santa Ana)
+girls	125	1040	Champ. Round 1	0	F	3-0	Harmony	Marquez	San Dimas	Melanie	Magana	Santa Fe
+girls	125	1041	Champ. Round 1	0	FF	0-0	Valentina	Anhielo	Newport Harbor	Natalie	Arvizo	Murrieta Mesa
+girls	125	1042	Champ. Round 1	0	F	5-0	Brooklyn	Guy	Westminster	Nataly	Mendez	Silverado
+girls	125	1131	Champ. Round 2	0	F	3-0	Alexia	Hernandez	Rio Mesa	Annabelle	Sadowski	El Toro
+girls	125	1132	Champ. Round 2	0	T	17-1	Brooke	Bae	San Juan Hills	Giuliana	Francis	Yucaipa
+girls	125	1133	Champ. Round 2	0	F	3-0	Viktoriya	Zviagentseva	King, Martin Luther Jr	Savannah	Crouch	Murrieta Valley
+girls	125	1134	Champ. Round 2	0	F	6-0	Ziva	Jansen	Redondo Union	Eva	Nunez	Alta Loma
+girls	125	1135	Champ. Round 2	0	F	3-0	Wanyu	Chen	Valencia  (Placentia)	Amanda	Alvarado	Gabielino
+girls	125	1136	Champ. Round 2	0	F	3-0	Meah	Martinez	Ventura	Rose	Patrick	Tustin
+girls	125	1137	Champ. Round 2	0	F	3-0	Harmony	Marquez	San Dimas	Genesis	Mendoza	Yucaipa
+girls	125	1138	Champ. Round 2	0	T	17-2	Brooklyn	Guy	Westminster	Valentina	Anhielo	Newport Harbor
+girls	125	1139	Cons. Round 1	1	F	7-0	Shabnam	Hamza	Diamond Bar	Chloe	Ta	Gabielino
+girls	125	1140	Cons. Round 1	1	F	13-6	Allie	Koch	San Pasqual	Brianna	Mejia	Pacific
+girls	125	1141	Cons. Round 1	1	F	3-0	Zoe	Moreno	Pacifica  (Oxnard)	Mia	Martinez	Lakeside
+girls	125	1142	Cons. Round 1	1	F	9-1	Melanie	Magana	Santa Fe	Valerie	Martinez	Foothill  (Santa Ana)
+girls	125	1143	Cons. Round 1	1	F	11-9	Natalie	Arvizo	Murrieta Mesa	Nataly	Mendez	Silverado
+girls	125	1251	Quarterfinal	0	F	14-0	Alexia	Hernandez	Rio Mesa	Brooke	Bae	San Juan Hills
+girls	125	1252	Quarterfinal	0	F	2-3	Ziva	Jansen	Redondo Union	Viktoriya	Zviagentseva	King, Martin Luther Jr
+girls	125	1253	Quarterfinal	0	F	3-0	Wanyu	Chen	Valencia  (Placentia)	Meah	Martinez	Ventura
+girls	125	1254	Quarterfinal	0	F	3-0	Brooklyn	Guy	Westminster	Harmony	Marquez	San Dimas
+girls	125	1255	Cons. Round 2	1	T	20-3	Valentina	Anhielo	Newport Harbor	Erin	Lee	Northwood
+girls	125	1256	Cons. Round 2	1	F	3-0	Shabnam	Hamza	Diamond Bar	Genesis	Mendoza	Yucaipa
+girls	125	1257	Cons. Round 2	1	F	5-1	Rose	Patrick	Tustin	Allie	Koch	San Pasqual
+girls	125	1258	Cons. Round 2	1	F	8-2	Amanda	Alvarado	Gabielino	Bibiana	Maxia	El Modena
+girls	125	1259	Cons. Round 2	1	F	3-0	Scarlet	Hsieh	University High School (Irvine)	Eva	Nunez	Alta Loma
+girls	125	1260	Cons. Round 2	1	F	2-3	Zoe	Moreno	Pacifica  (Oxnard)	Savannah	Crouch	Murrieta Valley
+girls	125	1261	Cons. Round 2	1	F	11-0	Giuliana	Francis	Yucaipa	Melanie	Magana	Santa Fe
+girls	125	1262	Cons. Round 2	1	F	3-1	Annabelle	Sadowski	El Toro	Natalie	Arvizo	Murrieta Mesa
+girls	125	1360	Semifinal	0	T	16-0	Alexia	Hernandez	Rio Mesa	Ziva	Jansen	Redondo Union
+girls	125	1361	Semifinal	0	D	9-6	Wanyu	Chen	Valencia  (Placentia)	Brooklyn	Guy	Westminster
+girls	125	1362	Cons. Round 3	1	F	12-0	Brooke	Bae	San Juan Hills	Viktoriya	Zviagentseva	King, Martin Luther Jr
+girls	125	1363	Cons. Round 3	1	F	4-3	Harmony	Marquez	San Dimas	Meah	Martinez	Ventura
+girls	125	1364	Cons. Round 3	1	D	16-11	Valentina	Anhielo	Newport Harbor	Shabnam	Hamza	Diamond Bar
+girls	125	1365	Cons. Round 3	1	MF	0-0	Amanda	Alvarado	Gabielino	Rose	Patrick	Tustin
+girls	125	1366	Cons. Round 3	1	F	7-0	Scarlet	Hsieh	University High School (Irvine)	Zoe	Moreno	Pacifica  (Oxnard)
+girls	125	1367	Cons. Round 3	1	F	3-0	Giuliana	Francis	Yucaipa	Annabelle	Sadowski	El Toro
+girls	125	1440	Cons. Round 4	1	D	8-7	Brooklyn	Guy	Westminster	Brooke	Bae	San Juan Hills
+girls	125	1441	Cons. Round 4	1	F	4-6	Ziva	Jansen	Redondo Union	Harmony	Marquez	San Dimas
+girls	125	1442	Cons. Round 4	1	F	8-0	Valentina	Anhielo	Newport Harbor	Amanda	Alvarado	Gabielino
+girls	125	1443	Cons. Round 4	1	D	8-7	Scarlet	Hsieh	University High School (Irvine)	Giuliana	Francis	Yucaipa
+girls	125	1490	1st Place Match	0	M	9-1	Alexia	Hernandez	Rio Mesa	Wanyu	Chen	Valencia  (Placentia)
+girls	125	1491	3rd Place Match	1	M	8-0	Brooklyn	Guy	Westminster	Ziva	Jansen	Redondo Union
+girls	125	1492	5th Place Match	1	M	16-3	Brooke	Bae	San Juan Hills	Harmony	Marquez	San Dimas
+girls	125	1493	Consolation 1st	1	F	10-0	Valentina	Anhielo	Newport Harbor	Scarlet	Hsieh	University High School (Irvine)
+girls	130	1043	Champ. Round 1	0	F	6-1	Sommer	Aossey	Aliso Niguel	Delilah	Santisteban	Loara
+girls	130	1044	Champ. Round 1	0	F	7-2	Abigail	Sanchez	Santa Fe	Victoria	Melgoza	King, Martin Luther Jr
+girls	130	1045	Champ. Round 1	0	F	12-6	Mazie	Church	Murrieta Mesa	Lylah	DeVries	Norwalk
+girls	130	1046	Champ. Round 1	0	F	3-0	Abbygail	Villanueva	Troy	Randi	Kroenert	Lakeside
+girls	130	1144	Champ. Round 2	0	F	3-0	Savannah	Miller	El Toro	Donna	Alvayero	Silverado
+girls	130	1145	Champ. Round 2	0	M	16-5	Sommer	Aossey	Aliso Niguel	Ruby	Jasso	Panorama
+girls	130	1146	Champ. Round 2	0	F	9-1	Amy	Cervantes	Mission Viejo	Keyleyanne	Daugherty	Yucaipa
+girls	130	1147	Champ. Round 2	0	F	3-0	Abigail	Sanchez	Santa Fe	Brenda	Trejo	Tustin
+girls	130	1148	Champ. Round 2	0	F	6-1	Lia	Flores	Trabuco Hills	Mazie	Church	Murrieta Mesa
+girls	130	1149	Champ. Round 2	0	F	5-0	Isabella	Arzuaga	Redondo Union	Alma	Avina	Alta Loma
+girls	130	1150	Champ. Round 2	0	F	7-3	Eneani	Gomez	Pacifica  (Oxnard)	Taylor	McMahon	Ventura
+girls	130	1151	Champ. Round 2	0	F	3-0	Abbygail	Villanueva	Troy	Ashley	Aleman	Gabielino
+girls	130	1263	Quarterfinal	0	F	9-0	Savannah	Miller	El Toro	Sommer	Aossey	Aliso Niguel
+girls	130	1264	Quarterfinal	0	F	3-0	Amy	Cervantes	Mission Viejo	Abigail	Sanchez	Santa Fe
+girls	130	1265	Quarterfinal	0	M	9-0	Lia	Flores	Trabuco Hills	Isabella	Arzuaga	Redondo Union
+girls	130	1266	Quarterfinal	0	M	9-1	Abbygail	Villanueva	Troy	Eneani	Gomez	Pacifica  (Oxnard)
+girls	130	1267	Cons. Round 2	1	F	3-0	Taylor	McMahon	Ventura	Delilah	Santisteban	Loara
+girls	130	1268	Cons. Round 2	1	D	10-0	Mazie	Church	Murrieta Mesa	Victoria	Melgoza	King, Martin Luther Jr
+girls	130	1269	Cons. Round 2	1	F	10-0	Lylah	DeVries	Norwalk	Brenda	Trejo	Tustin
+girls	130	1270	Cons. Round 2	1	F	3-0	Donna	Alvayero	Silverado	Randi	Kroenert	Lakeside
+girls	130	1368	Semifinal	0	F	11-7	Savannah	Miller	El Toro	Amy	Cervantes	Mission Viejo
+girls	130	1369	Semifinal	0	F	3-0	Abbygail	Villanueva	Troy	Lia	Flores	Trabuco Hills
+girls	130	1370	Cons. Round 3	1	F	11-0	Sommer	Aossey	Aliso Niguel	Abigail	Sanchez	Santa Fe
+girls	130	1371	Cons. Round 3	1	D	7-0	Eneani	Gomez	Pacifica  (Oxnard)	Isabella	Arzuaga	Redondo Union
+girls	130	1372	Cons. Round 3	1	F	3-0	Taylor	McMahon	Ventura	Ashley	Aleman	Gabielino
+girls	130	1373	Cons. Round 3	1	M	9-0	Mazie	Church	Murrieta Mesa	Alma	Avina	Alta Loma
+girls	130	1374	Cons. Round 3	1	F	0-6	Lylah	DeVries	Norwalk	Keyleyanne	Daugherty	Yucaipa
+girls	130	1375	Cons. Round 3	1	F	3-0	Ruby	Jasso	Panorama	Donna	Alvayero	Silverado
+girls	130	1444	Cons. Round 4	1	T	21-5	Lia	Flores	Trabuco Hills	Sommer	Aossey	Aliso Niguel
+girls	130	1445	Cons. Round 4	1	F	18-5	Amy	Cervantes	Mission Viejo	Eneani	Gomez	Pacifica  (Oxnard)
+girls	130	1446	Cons. Round 4	1	T	15-0	Mazie	Church	Murrieta Mesa	Taylor	McMahon	Ventura
+girls	130	1447	Cons. Round 4	1	F	3-0	Lylah	DeVries	Norwalk	Ruby	Jasso	Panorama
+girls	130	1494	1st Place Match	0	D	11-10	Savannah	Miller	El Toro	Abbygail	Villanueva	Troy
+girls	130	1495	3rd Place Match	1	F	7-3	Lia	Flores	Trabuco Hills	Amy	Cervantes	Mission Viejo
+girls	130	1496	5th Place Match	1	F	0-0	Sommer	Aossey	Aliso Niguel	Eneani	Gomez	Pacifica  (Oxnard)
+girls	130	1497	Consolation 1st	1	F	3-0	Lylah	DeVries	Norwalk	Mazie	Church	Murrieta Mesa
+girls	135	1047	Champ. Round 1	0	F	3-0	Sophia	Saenz	King, Martin Luther Jr	Maral	Erdenesuren	San Marino
+girls	135	1048	Champ. Round 1	0	F	3-0	Myoki	McCoy	Silverado	Natalie	Moreno	Ventura
+girls	135	1049	Champ. Round 1	0	F	7-0	Delaney	McGowan	Alta Loma	Lesly	Lopez	Pacifica  (Oxnard)
+girls	135	1050	Champ. Round 1	0	F	3-3	Elizabeth	Schalnat	San Pasqual	Esmeralda	Romero	Gabielino
+girls	135	1051	Champ. Round 1	0	F	11-3	Victoria	Andy	Rancho Cucamonga	Jayleen	Alvarez	Pacific
+girls	135	1052	Champ. Round 1	0	F	3-0	Isabel	Noyola	El Toro	Emma	Miller	Canyon  (Anheim)
+girls	135	1152	Champ. Round 2	0	F	3-0	Emily	Warren	Redondo Union	Kayleigh	Cole	Murrieta Mesa
+girls	135	1153	Champ. Round 2	0	F	3-0	Sophia	Saenz	King, Martin Luther Jr	Amanda	Chavez	Schurr
+girls	135	1154	Champ. Round 2	0	F	3-0	Lucia	Cater	Foothill  (Santa Ana)	Myoki	McCoy	Silverado
+girls	135	1155	Champ. Round 2	0	F	3-0	Delaney	McGowan	Alta Loma	Luzangela	Mejia	Costa Mesa
+girls	135	1156	Champ. Round 2	0	F	3-0	Vienna	Meshkati	Aliso Niguel	Elizabeth	Schalnat	San Pasqual
+girls	135	1157	Champ. Round 2	0	F	3-0	Aleksa	Fuentes	Panorama	Dalilah	Castaneda	Norwalk
+girls	135	1158	Champ. Round 2	0	F	3-0	Sophia	Quintana	Yucaipa	Victoria	Andy	Rancho Cucamonga
+girls	135	1159	Champ. Round 2	0	MF	0-0	Audrey	Hansen	King, Martin Luther Jr	Isabel	Noyola	El Toro
+girls	135	1271	Quarterfinal	0	F	3-0	Emily	Warren	Redondo Union	Sophia	Saenz	King, Martin Luther Jr
+girls	135	1272	Quarterfinal	0	D	6-0	Delaney	McGowan	Alta Loma	Lucia	Cater	Foothill  (Santa Ana)
+girls	135	1273	Quarterfinal	0	F	5-2	Vienna	Meshkati	Aliso Niguel	Aleksa	Fuentes	Panorama
+girls	135	1274	Quarterfinal	0	M	14-4	Sophia	Quintana	Yucaipa	Audrey	Hansen	King, Martin Luther Jr
+girls	135	1275	Cons. Round 2	1	F	3-3	Maral	Erdenesuren	San Marino	Victoria	Andy	Rancho Cucamonga
+girls	135	1276	Cons. Round 2	1	T	18-2	Dalilah	Castaneda	Norwalk	Natalie	Moreno	Ventura
+girls	135	1277	Cons. Round 2	1	F	3-0	Lesly	Lopez	Pacifica  (Oxnard)	Elizabeth	Schalnat	San Pasqual
+girls	135	1278	Cons. Round 2	1	F	3-0	Luzangela	Mejia	Costa Mesa	Esmeralda	Romero	Gabielino
+girls	135	1279	Cons. Round 2	1	F	2-6	Amanda	Chavez	Schurr	Jayleen	Alvarez	Pacific
+girls	135	1280	Cons. Round 2	1	D	8-4	Emma	Miller	Canyon  (Anheim)	Kayleigh	Cole	Murrieta Mesa
+girls	135	1376	Semifinal	0	F	14-4	Emily	Warren	Redondo Union	Delaney	McGowan	Alta Loma
+girls	135	1377	Semifinal	0	F	6-1	Sophia	Quintana	Yucaipa	Vienna	Meshkati	Aliso Niguel
+girls	135	1378	Cons. Round 3	1	F	6-0	Lucia	Cater	Foothill  (Santa Ana)	Sophia	Saenz	King, Martin Luther Jr
+girls	135	1379	Cons. Round 3	1	T	17-0	Aleksa	Fuentes	Panorama	Audrey	Hansen	King, Martin Luther Jr
+girls	135	1380	Cons. Round 3	1	MF	0-0	Maral	Erdenesuren	San Marino	Isabel	Noyola	El Toro
+girls	135	1381	Cons. Round 3	1	F	0-0	Lesly	Lopez	Pacifica  (Oxnard)	Dalilah	Castaneda	Norwalk
+girls	135	1382	Cons. Round 3	1	F	3-0	Luzangela	Mejia	Costa Mesa	Myoki	McCoy	Silverado
+girls	135	1383	Cons. Round 3	1	F	5-2	Emma	Miller	Canyon  (Anheim)	Amanda	Chavez	Schurr
+girls	135	1448	Cons. Round 4	1	F	6-0	Vienna	Meshkati	Aliso Niguel	Lucia	Cater	Foothill  (Santa Ana)
+girls	135	1449	Cons. Round 4	1	M	14-6	Delaney	McGowan	Alta Loma	Aleksa	Fuentes	Panorama
+girls	135	1450	Cons. Round 4	1	F	3-4	Lesly	Lopez	Pacifica  (Oxnard)	Maral	Erdenesuren	San Marino
+girls	135	1451	Cons. Round 4	1	F	3-0	Luzangela	Mejia	Costa Mesa	Emma	Miller	Canyon  (Anheim)
+girls	135	1498	1st Place Match	0	F	3-0	Emily	Warren	Redondo Union	Sophia	Quintana	Yucaipa
+girls	135	1499	3rd Place Match	1	M	10-2	Delaney	McGowan	Alta Loma	Vienna	Meshkati	Aliso Niguel
+girls	135	1500	5th Place Match	1	F	0-0	Aleksa	Fuentes	Panorama	Lucia	Cater	Foothill  (Santa Ana)
+girls	135	1501	Consolation 1st	1	F	11-6	Luzangela	Mejia	Costa Mesa	Lesly	Lopez	Pacifica  (Oxnard)
+girls	140	1053	Champ. Round 1	0	F	3-0	Clara	Soares	Newport Harbor	Jocelyn	Silva	Costa Mesa
+girls	140	1054	Champ. Round 1	0	F	4-3	Chelsie	Ramos	Ventura	Olivia	Low	Diamond Bar
+girls	140	1055	Champ. Round 1	0	F	3-0	Grace	Davis	San Marino	Victoria	Martinez	Pacifica  (Oxnard)
+girls	140	1056	Champ. Round 1	0	F	3-0	Evelyn	Lopez	Murrieta Mesa	Kimberly	Nieto	Foothill  (Santa Ana)
+girls	140	1057	Champ. Round 1	0	F	3-0	Madeline	Parti	Yucaipa	Gianna	McFarlane	Gabielino
+girls	140	1160	Champ. Round 2	0	F	3-0	Anika	Bittner	Rio Mesa	Clara	Soares	Newport Harbor
+girls	140	1161	Champ. Round 2	0	F	8-3	Janiya	Hughes	Silverado	Chelsie	Ramos	Ventura
+girls	140	1162	Champ. Round 2	0	F	3-0	Grace	Davis	San Marino	Gabrielle	Mendoza	Gabielino
+girls	140	1163	Champ. Round 2	0	F	7-0	Alana	Solano	Alta Loma	Khayla	Dominguez	Foothill  (Santa Ana)
+girls	140	1164	Champ. Round 2	0	F	0-1	Evelyn	Lopez	Murrieta Mesa	Katelyn	Chen	Portola
+girls	140	1165	Champ. Round 2	0	F	8-7	Sandra	Boles	Beckman	Madeline	Allen	Rancho Cucamonga
+girls	140	1166	Champ. Round 2	0	F	3-0	Azlyn	Rivas	Mission Viejo	Madeline	Parti	Yucaipa
+girls	140	1167	Champ. Round 2	0	F	3-0	Mia	Clark	Santa Rosa Academy	Jazmin	Ramos	El Toro
+girls	140	1281	Quarterfinal	0	F	3-0	Anika	Bittner	Rio Mesa	Janiya	Hughes	Silverado
+girls	140	1282	Quarterfinal	0	D	9-3	Alana	Solano	Alta Loma	Grace	Davis	San Marino
+girls	140	1283	Quarterfinal	0	F	5-0	Evelyn	Lopez	Murrieta Mesa	Sandra	Boles	Beckman
+girls	140	1284	Quarterfinal	0	T	16-1	Mia	Clark	Santa Rosa Academy	Azlyn	Rivas	Mission Viejo
+girls	140	1285	Cons. Round 2	1	F	3-0	Jazmin	Ramos	El Toro	Jocelyn	Silva	Costa Mesa
+girls	140	1286	Cons. Round 2	1	F	7-6	Madeline	Parti	Yucaipa	Olivia	Low	Diamond Bar
+girls	140	1287	Cons. Round 2	1	F	6-0	Madeline	Allen	Rancho Cucamonga	Victoria	Martinez	Pacifica  (Oxnard)
+girls	140	1288	Cons. Round 2	1	F	5-0	Kimberly	Nieto	Foothill  (Santa Ana)	Khayla	Dominguez	Foothill  (Santa Ana)
+girls	140	1289	Cons. Round 2	1	F	3-0	Chelsie	Ramos	Ventura	Gianna	McFarlane	Gabielino
+girls	140	1384	Semifinal	0	D	12-8	Alana	Solano	Alta Loma	Anika	Bittner	Rio Mesa
+girls	140	1385	Semifinal	0	D	3-1	Mia	Clark	Santa Rosa Academy	Evelyn	Lopez	Murrieta Mesa
+girls	140	1386	Cons. Round 3	1	D	8-1	Grace	Davis	San Marino	Janiya	Hughes	Silverado
+girls	140	1387	Cons. Round 3	1	MF	0-0	Sandra	Boles	Beckman	Azlyn	Rivas	Mission Viejo
+girls	140	1388	Cons. Round 3	1	F	3-1	Jazmin	Ramos	El Toro	Madeline	Parti	Yucaipa
+girls	140	1389	Cons. Round 3	1	F	6-1	Katelyn	Chen	Portola	Madeline	Allen	Rancho Cucamonga
+girls	140	1390	Cons. Round 3	1	F	3-0	Kimberly	Nieto	Foothill  (Santa Ana)	Gabrielle	Mendoza	Gabielino
+girls	140	1391	Cons. Round 3	1	F	7-0	Clara	Soares	Newport Harbor	Chelsie	Ramos	Ventura
+girls	140	1452	Cons. Round 4	1	F	10-9	Grace	Davis	San Marino	Evelyn	Lopez	Murrieta Mesa
+girls	140	1453	Cons. Round 4	1	F	3-0	Anika	Bittner	Rio Mesa	Sandra	Boles	Beckman
+girls	140	1454	Cons. Round 4	1	F	6-1	Katelyn	Chen	Portola	Jazmin	Ramos	El Toro
+girls	140	1455	Cons. Round 4	1	F	2-7	Kimberly	Nieto	Foothill  (Santa Ana)	Clara	Soares	Newport Harbor
+girls	140	1502	1st Place Match	0	M	15-7	Alana	Solano	Alta Loma	Mia	Clark	Santa Rosa Academy
+girls	140	1503	3rd Place Match	1	F	6-0	Anika	Bittner	Rio Mesa	Grace	Davis	San Marino
+girls	140	1504	5th Place Match	1	F	4-3	Evelyn	Lopez	Murrieta Mesa	Sandra	Boles	Beckman
+girls	140	1505	Consolation 1st	1	F	15-2	Katelyn	Chen	Portola	Kimberly	Nieto	Foothill  (Santa Ana)
+girls	145	1058	Champ. Round 1	0	F	2-3	Shirley	Dong	Gabielino	Amanda	Orozco	Newport Harbor
+girls	145	1059	Champ. Round 1	0	F	7-0	Amena	Mustafa	Murrieta Mesa	Marina	Valdes	Mayfair
+girls	145	1060	Champ. Round 1	0	F	3-0	Yasmeen	Aossey	Aliso Niguel	Arina	Islamova	Portola
+girls	145	1061	Champ. Round 1	0	F	3-0	Nahla	McKoy	Santa Fe	Janet	Hernandez	Schurr
+girls	145	1062	Champ. Round 1	0	D	12-9	Milly	Grubb	Ventura	Kennedee	Veit	Yucaipa
+girls	145	1063	Champ. Round 1	0	F	3-0	Lilly	Costante	Alta Loma	Eva	Zalewski	Portola
+girls	145	1064	Champ. Round 1	0	F	3-0	Lilianne	Donan	Silverado	Layla	Nye	Redondo Union
+girls	145	1168	Quarterfinal	0	F	10-1	Ashlynn	Lynch	Northwood	Shirley	Dong	Gabielino
+girls	145	1169	Quarterfinal	0	F	7-3	Yasmeen	Aossey	Aliso Niguel	Amena	Mustafa	Murrieta Mesa
+girls	145	1170	Quarterfinal	0	T	18-2	Nahla	McKoy	Santa Fe	Milly	Grubb	Ventura
+girls	145	1171	Quarterfinal	0	F	3-0	Lilianne	Donan	Silverado	Lilly	Costante	Alta Loma
+girls	145	1172	Cons. Round 1	1	F	3-0	Marina	Valdes	Mayfair	Arina	Islamova	Portola
+girls	145	1173	Cons. Round 1	1	F	6-3	Kennedee	Veit	Yucaipa	Janet	Hernandez	Schurr
+girls	145	1174	Cons. Round 1	1	F	4-5	Layla	Nye	Redondo Union	Eva	Zalewski	Portola
+girls	145	1290	Cons. Round 2	1	F	7-0	Lilly	Costante	Alta Loma	Amanda	Orozco	Newport Harbor
+girls	145	1291	Cons. Round 2	1	F	0-3	Milly	Grubb	Ventura	Marina	Valdes	Mayfair
+girls	145	1292	Cons. Round 2	1	M	19-11	Amena	Mustafa	Murrieta Mesa	Kennedee	Veit	Yucaipa
+girls	145	1293	Cons. Round 2	1	F	3-1	Shirley	Dong	Gabielino	Layla	Nye	Redondo Union
+girls	145	1392	Semifinal	0	F	5-0	Ashlynn	Lynch	Northwood	Yasmeen	Aossey	Aliso Niguel
+girls	145	1393	Semifinal	0	D	7-3	Lilianne	Donan	Silverado	Nahla	McKoy	Santa Fe
+girls	145	1394	Cons. Round 3	1	F	0-9	Milly	Grubb	Ventura	Lilly	Costante	Alta Loma
+girls	145	1395	Cons. Round 3	1	F	11-1	Amena	Mustafa	Murrieta Mesa	Shirley	Dong	Gabielino
+girls	145	1456	Cons. Semi	1	F	0-11	Yasmeen	Aossey	Aliso Niguel	Milly	Grubb	Ventura
+girls	145	1457	Cons. Semi	1	F	9-0	Nahla	McKoy	Santa Fe	Amena	Mustafa	Murrieta Mesa
+girls	145	1506	1st Place Match	0	F	3-0	Ashlynn	Lynch	Northwood	Lilianne	Donan	Silverado
+girls	145	1507	3rd Place Match	1	D	3-0	Nahla	McKoy	Santa Fe	Yasmeen	Aossey	Aliso Niguel
+girls	145	1508	5th Place Match	1	F	4-0	Amena	Mustafa	Murrieta Mesa	Milly	Grubb	Ventura
+girls	145	1509	7th Place Match	1	MF	0-0	Shirley	Dong	Gabielino	Lilly	Costante	Alta Loma
+girls	155	1065	Champ. Round 1	0	F	3-0	Tasi	Quitugua	El Toro	Izabella	Quiroz	King, Martin Luther Jr
+girls	155	1066	Champ. Round 1	0	F	3-0	Faith	Laase	Silverado	Juliana	Morris	Portola
+girls	155	1067	Champ. Round 1	0	F	3-0	Marian	Carlson	Tustin	Lo	Reigelman	Ventura
+girls	155	1068	Champ. Round 1	0	F	3-0	Ruby	De Jesus	Norwalk	Bailey	Richards	Trabuco Hills
+girls	155	1069	Champ. Round 1	0	F	3-2	Alexis	Burgos	Mayfair	Yzabella	Igancio	Norwalk
+girls	155	1070	Champ. Round 1	0	F	3-0	Alondra	Ramirez-Guerrero	San Pasqual	Zulal	Cengiz	Portola
+girls	155	1071	Champ. Round 1	0	F	2-1	Savannah	Martinez	Foothill  (Santa Ana)	Aliyah	Soto	Costa Mesa
+girls	155	1072	Champ. Round 1	0	F	6-4	Tobi	Malomo	El Modena	Lilybeth	Gomez	Newport Harbor
+girls	155	1175	Quarterfinal	0	F	15-1	Tasi	Quitugua	El Toro	Faith	Laase	Silverado
+girls	155	1176	Quarterfinal	0	F	4-3	Marian	Carlson	Tustin	Ruby	De Jesus	Norwalk
+girls	155	1177	Quarterfinal	0	F	3-0	Alexis	Burgos	Mayfair	Alondra	Ramirez-Guerrero	San Pasqual
+girls	155	1178	Quarterfinal	0	T	15-0	Tobi	Malomo	El Modena	Savannah	Martinez	Foothill  (Santa Ana)
+girls	155	1179	Cons. Round 1	1	F	6-3	Izabella	Quiroz	King, Martin Luther Jr	Juliana	Morris	Portola
+girls	155	1180	Cons. Round 1	1	F	3-0	Bailey	Richards	Trabuco Hills	Lo	Reigelman	Ventura
+girls	155	1181	Cons. Round 1	1	F	3-0	Yzabella	Igancio	Norwalk	Zulal	Cengiz	Portola
+girls	155	1182	Cons. Round 1	1	F	3-0	Lilybeth	Gomez	Newport Harbor	Aliyah	Soto	Costa Mesa
+girls	155	1294	Cons. Round 2	1	F	12-0	Savannah	Martinez	Foothill  (Santa Ana)	Izabella	Quiroz	King, Martin Luther Jr
+girls	155	1295	Cons. Round 2	1	F	3-0	Alondra	Ramirez-Guerrero	San Pasqual	Bailey	Richards	Trabuco Hills
+girls	155	1296	Cons. Round 2	1	F	6-1	Ruby	De Jesus	Norwalk	Yzabella	Igancio	Norwalk
+girls	155	1297	Cons. Round 2	1	T	16-0	Lilybeth	Gomez	Newport Harbor	Faith	Laase	Silverado
+girls	155	1396	Semifinal	0	F	3-0	Tasi	Quitugua	El Toro	Marian	Carlson	Tustin
+girls	155	1397	Semifinal	0	F	8-1	Tobi	Malomo	El Modena	Alexis	Burgos	Mayfair
+girls	155	1398	Cons. Round 3	1	M	12-4	Alondra	Ramirez-Guerrero	San Pasqual	Savannah	Martinez	Foothill  (Santa Ana)
+girls	155	1399	Cons. Round 3	1	F	10-0	Ruby	De Jesus	Norwalk	Lilybeth	Gomez	Newport Harbor
+girls	155	1458	Cons. Semi	1	F	6-4	Alondra	Ramirez-Guerrero	San Pasqual	Marian	Carlson	Tustin
+girls	155	1459	Cons. Semi	1	F	3-0	Ruby	De Jesus	Norwalk	Alexis	Burgos	Mayfair
+girls	155	1510	1st Place Match	0	D	6-3	Tasi	Quitugua	El Toro	Tobi	Malomo	El Modena
+girls	155	1511	3rd Place Match	1	F	11-0	Ruby	De Jesus	Norwalk	Alondra	Ramirez-Guerrero	San Pasqual
+girls	155	1512	5th Place Match	1	MF	0-0	Alexis	Burgos	Mayfair	Marian	Carlson	Tustin
+girls	155	1513	7th Place Match	1	F	10-0	Lilybeth	Gomez	Newport Harbor	Savannah	Martinez	Foothill  (Santa Ana)
+girls	170	1073	Champ. Round 1	0	F	3-0	Olivia	Hartley	Aliso Niguel	Kalya	Sales	Tustin
+girls	170	1074	Champ. Round 1	0	F	11-3	Abigail	Leanos	Silverado	Allison	Rodriguez	Redondo Union
+girls	170	1075	Champ. Round 1	0	F	3-0	Tzitlaly	Rojas	Pacifica  (Oxnard)	Saanvi	Kukade	Portola
+girls	170	1076	Champ. Round 1	0	F	6-0	Lily	Flores	Schurr	Elena	Schneider	Alta Loma
+girls	170	1077	Champ. Round 1	0	F	3-0	Hanna	Morales	Mission Viejo	Sophia	Avila	Pacifica  (Oxnard)
+girls	170	1078	Champ. Round 1	0	T	20-4	Chloe	Ledergerber	Trabuco Hills	Roxanne	Serrato	Santa Fe
+girls	170	1079	Champ. Round 1	0	F	7-1	Yvonne	Santamaria	Foothill  (Santa Ana)	Alia	Velasquez	Norwalk
+girls	170	1080	Champ. Round 1	0	F	3-0	Jordyn	Garrett	Portola	Skyleen	Karnopp	San Pasqual
+girls	170	1081	Champ. Round 1	0	F	5-0	Alannah	Fuiava	Mayfair	Ariana	Flores	University High School (Irvine)
+girls	170	1183	Champ. Round 2	0	F	3-0	Samya	Bazile	Pacifica  (Oxnard)	Olivia	Hartley	Aliso Niguel
+girls	170	1184	Champ. Round 2	0	F	6-0	Sophia	Tubbs	Yucaipa	Abigail	Leanos	Silverado
+girls	170	1185	Champ. Round 2	0	F	14-1	Tzitlaly	Rojas	Pacifica  (Oxnard)	Guadalupe	Abarca	Valencia  (Placentia)
+girls	170	1186	Champ. Round 2	0	F	5-0	Lily	Flores	Schurr	Merelyn	Flores	El Toro
+girls	170	1187	Champ. Round 2	0	M	11-2	Hanna	Morales	Mission Viejo	Danielle	Teng	Canyon  (Anheim)
+girls	170	1188	Champ. Round 2	0	F	3-0	Yvonne	Santamaria	Foothill  (Santa Ana)	Chloe	Ledergerber	Trabuco Hills
+girls	170	1189	Champ. Round 2	0	F	3-0	Jordyn	Garrett	Portola	Diana	Perea	Gabielino
+girls	170	1190	Champ. Round 2	0	F	5-0	Alannah	Fuiava	Mayfair	Emely	Jimenez	Lakeside
+girls	170	1191	Cons. Round 1	1	F	4-3	Roxanne	Serrato	Santa Fe	Alia	Velasquez	Norwalk
+girls	170	1298	Quarterfinal	0	F	3-0	Samya	Bazile	Pacifica  (Oxnard)	Sophia	Tubbs	Yucaipa
+girls	170	1299	Quarterfinal	0	F	9-1	Lily	Flores	Schurr	Tzitlaly	Rojas	Pacifica  (Oxnard)
+girls	170	1300	Quarterfinal	0	D	5-0	Yvonne	Santamaria	Foothill  (Santa Ana)	Hanna	Morales	Mission Viejo
+girls	170	1301	Quarterfinal	0	F	7-0	Alannah	Fuiava	Mayfair	Jordyn	Garrett	Portola
+girls	170	1302	Cons. Round 2	1	F	5-3	Emely	Jimenez	Lakeside	Kalya	Sales	Tustin
+girls	170	1303	Cons. Round 2	1	F	7-0	Allison	Rodriguez	Redondo Union	Diana	Perea	Gabielino
+girls	170	1304	Cons. Round 2	1	F	3-0	Chloe	Ledergerber	Trabuco Hills	Saanvi	Kukade	Portola
+girls	170	1305	Cons. Round 2	1	F	13-1	Danielle	Teng	Canyon  (Anheim)	Elena	Schneider	Alta Loma
+girls	170	1306	Cons. Round 2	1	F	4-8	Sophia	Avila	Pacifica  (Oxnard)	Merelyn	Flores	El Toro
+girls	170	1307	Cons. Round 2	1	F	2-0	Guadalupe	Abarca	Valencia  (Placentia)	Roxanne	Serrato	Santa Fe
+girls	170	1308	Cons. Round 2	1	F	0-6	Skyleen	Karnopp	San Pasqual	Abigail	Leanos	Silverado
+girls	170	1309	Cons. Round 2	1	F	6-0	Olivia	Hartley	Aliso Niguel	Ariana	Flores	University High School (Irvine)
+girls	170	1400	Semifinal	0	F	3-1	Samya	Bazile	Pacifica  (Oxnard)	Lily	Flores	Schurr
+girls	170	1401	Semifinal	0	F	3-0	Alannah	Fuiava	Mayfair	Yvonne	Santamaria	Foothill  (Santa Ana)
+girls	170	1402	Cons. Round 3	1	F	11-2	Sophia	Tubbs	Yucaipa	Tzitlaly	Rojas	Pacifica  (Oxnard)
+girls	170	1403	Cons. Round 3	1	D	7-3	Hanna	Morales	Mission Viejo	Jordyn	Garrett	Portola
+girls	170	1404	Cons. Round 3	1	F	0-0	Allison	Rodriguez	Redondo Union	Emely	Jimenez	Lakeside
+girls	170	1405	Cons. Round 3	1	F	3-0	Danielle	Teng	Canyon  (Anheim)	Chloe	Ledergerber	Trabuco Hills
+girls	170	1406	Cons. Round 3	1	F	3-0	Guadalupe	Abarca	Valencia  (Placentia)	Sophia	Avila	Pacifica  (Oxnard)
+girls	170	1407	Cons. Round 3	1	F	3-0	Olivia	Hartley	Aliso Niguel	Skyleen	Karnopp	San Pasqual
+girls	170	1460	Cons. Round 4	1	F	2-1	Sophia	Tubbs	Yucaipa	Yvonne	Santamaria	Foothill  (Santa Ana)
+girls	170	1461	Cons. Round 4	1	F	3-0	Lily	Flores	Schurr	Hanna	Morales	Mission Viejo
+girls	170	1462	Cons. Round 4	1	F	5-4	Danielle	Teng	Canyon  (Anheim)	Allison	Rodriguez	Redondo Union
+girls	170	1463	Cons. Round 4	1	F	4-0	Guadalupe	Abarca	Valencia  (Placentia)	Olivia	Hartley	Aliso Niguel
+girls	170	1514	1st Place Match	0	F	3-0	Samya	Bazile	Pacifica  (Oxnard)	Alannah	Fuiava	Mayfair
+girls	170	1515	3rd Place Match	1	F	0-0	Lily	Flores	Schurr	Sophia	Tubbs	Yucaipa
+girls	170	1516	5th Place Match	1	D	2-0	Yvonne	Santamaria	Foothill  (Santa Ana)	Hanna	Morales	Mission Viejo
+girls	170	1517	Consolation 1st	1	F	3-0	Guadalupe	Abarca	Valencia  (Placentia)	Danielle	Teng	Canyon  (Anheim)
+girls	190	1082	Champ. Round 1	0	F	3-0	Katherine	Padilla-Rodriguez	Silverado	Yeralda	Neri	San Juan Hills
+girls	190	1083	Champ. Round 1	0	F	2-3	Avah	Martinez	Foothill  (Santa Ana)	Laura	Hutto	San Pasqual
+girls	190	1192	Champ. Round 2	0	F	3-0	Graesyn	Lee	Ventura	Madelynn	Ganivet	Loara
+girls	190	1193	Champ. Round 2	0	F	7-3	Diya	Poojary	Beckman	Layla	Lopez	El Toro
+girls	190	1194	Champ. Round 2	0	F	3-0	Katia	Rojo	San Pasqual	Shianne	Russell	Alta Loma
+girls	190	1195	Champ. Round 2	0	F	3-0	Ashley	Magdaleno	Pacifica  (Oxnard)	Katherine	Padilla-Rodriguez	Silverado
+girls	190	1196	Champ. Round 2	0	F	4-3	Izabella	Diaz	Santa Fe	Michelle	Rodriguez	Rio Mesa
+girls	190	1197	Champ. Round 2	0	F	3-0	Emmalie	Echeverria	University High School (Irvine)	River	Moncrief	Murrieta Valley
+girls	190	1198	Champ. Round 2	0	F	11-3	Kacie	Brincat	Redondo Union	Lauralynn	Garcia	Costa Mesa
+girls	190	1199	Champ. Round 2	0	F	1-0	Avah	Martinez	Foothill  (Santa Ana)	Leila	Kalani Dumandan	Mayfair
+girls	190	1310	Quarterfinal	0	MF	0-0	Graesyn	Lee	Ventura	Diya	Poojary	Beckman
+girls	190	1311	Quarterfinal	0	F	3-0	Ashley	Magdaleno	Pacifica  (Oxnard)	Katia	Rojo	San Pasqual
+girls	190	1312	Quarterfinal	0	F	3-0	Izabella	Diaz	Santa Fe	Emmalie	Echeverria	University High School (Irvine)
+girls	190	1313	Quarterfinal	0	F	2-3	Kacie	Brincat	Redondo Union	Avah	Martinez	Foothill  (Santa Ana)
+girls	190	1314	Cons. Round 2	1	F	3-0	Michelle	Rodriguez	Rio Mesa	Yeralda	Neri	San Juan Hills
+girls	190	1315	Cons. Round 2	1	F	5-0	Laura	Hutto	San Pasqual	Madelynn	Ganivet	Loara
+girls	190	1408	Semifinal	0	F	3-0	Ashley	Magdaleno	Pacifica  (Oxnard)	Graesyn	Lee	Ventura
+girls	190	1409	Semifinal	0	F	4-7	Izabella	Diaz	Santa Fe	Kacie	Brincat	Redondo Union
+girls	190	1410	Cons. Round 3	1	MF	0-0	Katia	Rojo	San Pasqual	Diya	Poojary	Beckman
+girls	190	1411	Cons. Round 3	1	F	3-0	Avah	Martinez	Foothill  (Santa Ana)	Emmalie	Echeverria	University High School (Irvine)
+girls	190	1412	Cons. Round 3	1	F	3-0	Lauralynn	Garcia	Costa Mesa	Leila	Kalani Dumandan	Mayfair
+girls	190	1413	Cons. Round 3	1	F	3-0	Michelle	Rodriguez	Rio Mesa	River	Moncrief	Murrieta Valley
+girls	190	1414	Cons. Round 3	1	F	0-3	Katherine	Padilla-Rodriguez	Silverado	Shianne	Russell	Alta Loma
+girls	190	1415	Cons. Round 3	1	F	3-0	Layla	Lopez	El Toro	Laura	Hutto	San Pasqual
+girls	190	1464	Cons. Round 4	1	F	4-13	Kacie	Brincat	Redondo Union	Katia	Rojo	San Pasqual
+girls	190	1465	Cons. Round 4	1	F	11-4	Graesyn	Lee	Ventura	Avah	Martinez	Foothill  (Santa Ana)
+girls	190	1466	Cons. Round 4	1	D	1-0	Michelle	Rodriguez	Rio Mesa	Lauralynn	Garcia	Costa Mesa
+girls	190	1467	Cons. Round 4	1	F	3-0	Layla	Lopez	El Toro	Katherine	Padilla-Rodriguez	Silverado
+girls	190	1518	1st Place Match	0	F	0-3	Ashley	Magdaleno	Pacifica  (Oxnard)	Izabella	Diaz	Santa Fe
+girls	190	1519	3rd Place Match	1	F	3-0	Kacie	Brincat	Redondo Union	Graesyn	Lee	Ventura
+girls	190	1520	5th Place Match	1	F	0-0	Avah	Martinez	Foothill  (Santa Ana)	Katia	Rojo	San Pasqual
+girls	190	1521	Consolation 1st	1	F	2-1	Michelle	Rodriguez	Rio Mesa	Layla	Lopez	El Toro
+girls	235	1084	Champ. Round 1	0	F	3-0	Tatiana	Velez	Foothill  (Santa Ana)	Yavitza	Chavez	Costa Mesa
+girls	235	1085	Champ. Round 1	0	F	3-0	Sofia	Galeana	Foothill  (Santa Ana)	Layla	Marquez	Redondo Union
+girls	235	1086	Champ. Round 1	0	F	3-0	Tayana	Wambulu	Eagle Rock	Alyce	Hernandez	Foothill  (Santa Ana)
+girls	235	1087	Champ. Round 1	0	F	6-0	Zinnia	Cain	Beckman	Yomaris	Madero	Valencia  (Placentia)
+girls	235	1200	Quarterfinal	0	F	3-0	Tatiana	Velez	Foothill  (Santa Ana)	Franchesca	Rivas-Lara	Silverado
+girls	235	1201	Quarterfinal	0	F	0-0	Alexis	Luna	Santa Fe	Sofia	Galeana	Foothill  (Santa Ana)
+girls	235	1202	Quarterfinal	0	F	3-0	Tayana	Wambulu	Eagle Rock	Nayeli	Rodas-Hochen	Alta Loma
+girls	235	1203	Quarterfinal	0	F	4-0	Alize	Hernandez	Ventura	Zinnia	Cain	Beckman
+girls	235	1316	Cons. Round 2	1	F	3-0	Zinnia	Cain	Beckman	Yavitza	Chavez	Costa Mesa
+girls	235	1317	Cons. Round 2	1	F	3-0	Layla	Marquez	Redondo Union	Nayeli	Rodas-Hochen	Alta Loma
+girls	235	1318	Cons. Round 2	1	F	2-0	Alyce	Hernandez	Foothill  (Santa Ana)	Sofia	Galeana	Foothill  (Santa Ana)
+girls	235	1319	Cons. Round 2	1	F	7-0	Yomaris	Madero	Valencia  (Placentia)	Franchesca	Rivas-Lara	Silverado
+girls	235	1416	Semifinal	0	F	3-0	Tatiana	Velez	Foothill  (Santa Ana)	Alexis	Luna	Santa Fe
+girls	235	1417	Semifinal	0	F	2-0	Tayana	Wambulu	Eagle Rock	Alize	Hernandez	Ventura
+girls	235	1418	Cons. Round 3	1	F	3-0	Zinnia	Cain	Beckman	Layla	Marquez	Redondo Union
+girls	235	1419	Cons. Round 3	1	F	1-0	Alyce	Hernandez	Foothill  (Santa Ana)	Yomaris	Madero	Valencia  (Placentia)
+girls	235	1468	Cons. Semi	1	F	2-0	Alexis	Luna	Santa Fe	Zinnia	Cain	Beckman
+girls	235	1469	Cons. Semi	1	F	2-0	Alyce	Hernandez	Foothill  (Santa Ana)	Alize	Hernandez	Ventura
+girls	235	1522	1st Place Match	0	F	4-4	Tatiana	Velez	Foothill  (Santa Ana)	Tayana	Wambulu	Eagle Rock
+girls	235	1523	3rd Place Match	1	D	7-5	Alexis	Luna	Santa Fe	Alyce	Hernandez	Foothill  (Santa Ana)
+girls	235	1524	5th Place Match	1	F	2-2	Alize	Hernandez	Ventura	Zinnia	Cain	Beckman
+girls	235	1525	7th Place Match	1	F	3-0	Yomaris	Madero	Valencia  (Placentia)	Layla	Marquez	Redondo Union

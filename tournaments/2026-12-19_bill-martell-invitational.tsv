@@ -1,0 +1,510 @@
+# event: 2026 Bill Martell Invitational (Northgate High School, Walnut Creek)
+# date: 2026-12-19
+# source: flowrestling event-hub 16545682, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	78	Champ. Round 2	0	M	21-8	Emanuel	Robles	Thomas Downey	Aiden	Burley	Acalanes
+boys	106	79	Champ. Round 2	0	F	0-4	Benedict	Cordova	Clayton Valley School	Keoni	Cisneros	John F Kennedy -Fremont
+boys	106	80	Champ. Round 2	0	D	8-2	Bryce	Christensen	Benicia	Calvin	Cortes	Albany
+boys	106	188	Quarterfinal	0	F	4-0	Uriah	Hov	Arroyo  (San Lorenzo)	Emanuel	Robles	Thomas Downey
+boys	106	189	Quarterfinal	0	F	6-0	Tristan	Posadas	John F Kennedy -Fremont	Julian	Platero	Washington  (Fremont)
+boys	106	190	Quarterfinal	0	T	23-7	Ryan	Shirazi	Dela Salle  Of Concord	Benedict	Cordova	Clayton Valley School
+boys	106	191	Quarterfinal	0	F	14-6	Gianni	Interdonato	Concord	Bryce	Christensen	Benicia
+boys	106	302	Semifinal	0	T	15-0	Tristan	Posadas	John F Kennedy -Fremont	Uriah	Hov	Arroyo  (San Lorenzo)
+boys	106	303	Semifinal	0	M	17-8	Ryan	Shirazi	Dela Salle  Of Concord	Gianni	Interdonato	Concord
+boys	106	304	Cons. Round 3	1	MF	0-0	Emanuel	Robles	Thomas Downey	Julian	Platero	Washington  (Fremont)
+boys	106	305	Cons. Round 3	1	D	13-8	Benedict	Cordova	Clayton Valley School	Bryce	Christensen	Benicia
+boys	106	403	Cons. Round 4	1	D	5-2	Gianni	Interdonato	Concord	Emanuel	Robles	Thomas Downey
+boys	106	404	Cons. Round 4	1	D	9-4	Uriah	Hov	Arroyo  (San Lorenzo)	Benedict	Cordova	Clayton Valley School
+boys	106	405	Cons. Round 4	1	D	9-6	Keoni	Cisneros	John F Kennedy -Fremont	Calvin	Cortes	Albany
+boys	106	458	1st Place Match	0	D	9-5	Ryan	Shirazi	Dela Salle  Of Concord	Tristan	Posadas	John F Kennedy -Fremont
+boys	106	459	3rd Place Match	1	D	5-2	Gianni	Interdonato	Concord	Uriah	Hov	Arroyo  (San Lorenzo)
+boys	106	460	5th Place Match	1	D	12-10	Emanuel	Robles	Thomas Downey	Benedict	Cordova	Clayton Valley School
+boys	106	461	Consolation 1st	1	F	11-7	Aiden	Burley	Acalanes	Keoni	Cisneros	John F Kennedy -Fremont
+boys	113	10	Champ. Round 1	0	F	5-0	Sean	Tran	Castro Valley	Paulo	Martinez	Maria Carrillo
+boys	113	11	Champ. Round 1	0	T	21-6	Graham	Stolle	Washington  (Fremont)	Max	Avila	Alameda
+boys	113	12	Champ. Round 1	0	F	8-4	Joseph	Surnee	Las Lomas	Graham	Hayworth	Dela Salle  Of Concord
+boys	113	13	Champ. Round 1	0	D	10-6	Walter	Kawahara	Las Lomas	Seifaldeen	Atfeh	Northgate
+boys	113	14	Champ. Round 1	0	F	6-0	Abraheem	Ismail	Deer Valley	Luke	Martinez	Livermore
+boys	113	81	Champ. Round 2	0	F	13-1	Rama	Valencerina	John F Kennedy -Fremont	Sean	Tran	Castro Valley
+boys	113	82	Champ. Round 2	0	F	3-0	Canon	Young	Northgate	Ismail	Khairzada	James Logan High School
+boys	113	83	Champ. Round 2	0	F	14-0	Oronald	Lee	Arroyo  (San Lorenzo)	Graham	Stolle	Washington  (Fremont)
+boys	113	84	Champ. Round 2	0	F	4-3	Dylan	Diamonon	James Logan High School	Joseph	Surnee	Las Lomas
+boys	113	85	Champ. Round 2	0	T	19-4	Rex	Kohner	Redwood -Larkspur	Walter	Kawahara	Las Lomas
+boys	113	86	Champ. Round 2	0	T	25-8	Mason	Pava	James Logan High School	Gavin	Rey Pinlac	Milpitas
+boys	113	87	Champ. Round 2	0	F	0-3	Braden	Arriola	Alhambra  (Martinez)	Caleb	Solis	Clayton Valley School
+boys	113	88	Champ. Round 2	0	T	15-0	Enzo	Ramirez	Liberty	Abraheem	Ismail	Deer Valley
+boys	113	192	Quarterfinal	0	F	11-0	Rama	Valencerina	John F Kennedy -Fremont	Canon	Young	Northgate
+boys	113	193	Cons. Round 2	1	F	6-1	Abraheem	Ismail	Deer Valley	Paulo	Martinez	Maria Carrillo
+boys	113	194	Quarterfinal	0	F	3-4	Oronald	Lee	Arroyo  (San Lorenzo)	Dylan	Diamonon	James Logan High School
+boys	113	195	Cons. Round 2	1	M	16-2	Gavin	Rey Pinlac	Milpitas	Max	Avila	Alameda
+boys	113	196	Cons. Round 2	1	M	14-5	Walter	Kawahara	Las Lomas	Graham	Hayworth	Dela Salle  Of Concord
+boys	113	197	Quarterfinal	0	T	16-1	Rex	Kohner	Redwood -Larkspur	Mason	Pava	James Logan High School
+boys	113	198	Cons. Round 2	1	D	6-0	Joseph	Surnee	Las Lomas	Seifaldeen	Atfeh	Northgate
+boys	113	199	Quarterfinal	0	F	11-0	Enzo	Ramirez	Liberty	Braden	Arriola	Alhambra  (Martinez)
+boys	113	200	Cons. Round 2	1	F	11-0	Sean	Tran	Castro Valley	Luke	Martinez	Livermore
+boys	113	306	Semifinal	0	F	14-1	Rama	Valencerina	John F Kennedy -Fremont	Oronald	Lee	Arroyo  (San Lorenzo)
+boys	113	307	Semifinal	0	M	19-6	Enzo	Ramirez	Liberty	Rex	Kohner	Redwood -Larkspur
+boys	113	308	Cons. Round 3	1	F	6-0	Dylan	Diamonon	James Logan High School	Canon	Young	Northgate
+boys	113	309	Cons. Round 3	1	F	4-3	Mason	Pava	James Logan High School	Braden	Arriola	Alhambra  (Martinez)
+boys	113	310	Cons. Round 3	1	F	0-7	Abraheem	Ismail	Deer Valley	Caleb	Solis	Clayton Valley School
+boys	113	311	Cons. Round 3	1	M	13-3	Gavin	Rey Pinlac	Milpitas	Walter	Kawahara	Las Lomas
+boys	113	312	Cons. Round 3	1	F	13-0	Graham	Stolle	Washington  (Fremont)	Joseph	Surnee	Las Lomas
+boys	113	313	Cons. Round 3	1	F	3-0	Sean	Tran	Castro Valley	Ismail	Khairzada	James Logan High School
+boys	113	406	Cons. Round 4	1	F	11-0	Dylan	Diamonon	James Logan High School	Rex	Kohner	Redwood -Larkspur
+boys	113	407	Cons. Round 4	1	F	7-0	Oronald	Lee	Arroyo  (San Lorenzo)	Mason	Pava	James Logan High School
+boys	113	408	Cons. Round 4	1	F	4-7	Abraheem	Ismail	Deer Valley	Gavin	Rey Pinlac	Milpitas
+boys	113	409	Cons. Round 4	1	T	20-2	Sean	Tran	Castro Valley	Graham	Stolle	Washington  (Fremont)
+boys	113	462	1st Place Match	0	F	3-0	Rama	Valencerina	John F Kennedy -Fremont	Enzo	Ramirez	Liberty
+boys	113	463	3rd Place Match	1	F	0-3	Oronald	Lee	Arroyo  (San Lorenzo)	Dylan	Diamonon	James Logan High School
+boys	113	464	5th Place Match	1	T	17-2	Rex	Kohner	Redwood -Larkspur	Mason	Pava	James Logan High School
+boys	113	465	Consolation 1st	1	T	19-2	Sean	Tran	Castro Valley	Abraheem	Ismail	Deer Valley
+boys	120	15	Champ. Round 1	0	F	16-7	Massi	Nawabi	James Logan High School	Aaron	Tan	De Anza
+boys	120	16	Champ. Round 1	0	F	9-4	Charlie	Ziehn	Acalanes	Brandon	Bolanos	Liberty
+boys	120	89	Champ. Round 2	0	T	17-2	Roscoe	Juachon	Las Lomas	Massi	Nawabi	James Logan High School
+boys	120	90	Champ. Round 2	0	D	6-4	Matthew	Demonteverde	Mt Diablo	Liam	Nichols	Castro Valley
+boys	120	91	Champ. Round 2	0	F	11-0	Michael	Marrero	San Leandro	Avinash	Watts	Albany
+boys	120	92	Champ. Round 2	0	T	17-1	Brandon	Lin	Dougherty Valley	Temuun	Shinebayar	American
+boys	120	93	Champ. Round 2	0	F	6-0	Colton	Doan	Encinal	Adrian	Carmona	Alhambra  (Martinez)
+boys	120	94	Champ. Round 2	0	F	7-0	Jayson	Sanchez	Liberty	Koen	Bautista	Benicia
+boys	120	95	Champ. Round 2	0	F	14-0	Jalon	Samonte	John F Kennedy -Fremont	Aidan	Shields	Redwood -Larkspur
+boys	120	96	Champ. Round 2	0	F	8-1	Domenico	Novosel	Dela Salle  Of Concord	Charlie	Ziehn	Acalanes
+boys	120	201	Quarterfinal	0	F	7-1	Roscoe	Juachon	Las Lomas	Matthew	Demonteverde	Mt Diablo
+boys	120	202	Cons. Round 2	1	F	6-1	Aaron	Tan	De Anza	Charlie	Ziehn	Acalanes
+boys	120	203	Quarterfinal	0	M	13-3	Brandon	Lin	Dougherty Valley	Michael	Marrero	San Leandro
+boys	120	204	Quarterfinal	0	D	7-4	Jayson	Sanchez	Liberty	Colton	Doan	Encinal
+boys	120	205	Quarterfinal	0	F	11-0	Domenico	Novosel	Dela Salle  Of Concord	Jalon	Samonte	John F Kennedy -Fremont
+boys	120	206	Cons. Round 2	1	T	17-0	Massi	Nawabi	James Logan High School	Brandon	Bolanos	Liberty
+boys	120	314	Semifinal	0	F	20-5	Roscoe	Juachon	Las Lomas	Brandon	Lin	Dougherty Valley
+boys	120	315	Semifinal	0	F	4-3	Domenico	Novosel	Dela Salle  Of Concord	Jayson	Sanchez	Liberty
+boys	120	316	Cons. Round 3	1	F	5-10	Michael	Marrero	San Leandro	Matthew	Demonteverde	Mt Diablo
+boys	120	317	Cons. Round 3	1	D	7-4	Colton	Doan	Encinal	Jalon	Samonte	John F Kennedy -Fremont
+boys	120	318	Cons. Round 3	1	F	12-0	Aaron	Tan	De Anza	Aidan	Shields	Redwood -Larkspur
+boys	120	319	Cons. Round 3	1	F	5-7	Adrian	Carmona	Alhambra  (Martinez)	Koen	Bautista	Benicia
+boys	120	320	Cons. Round 3	1	F	5-4	Avinash	Watts	Albany	Temuun	Shinebayar	American
+boys	120	321	Cons. Round 3	1	F	3-0	Massi	Nawabi	James Logan High School	Liam	Nichols	Castro Valley
+boys	120	410	Cons. Round 4	1	MF	0-0	Michael	Marrero	San Leandro	Jayson	Sanchez	Liberty
+boys	120	411	Cons. Round 4	1	M	11-0	Brandon	Lin	Dougherty Valley	Colton	Doan	Encinal
+boys	120	412	Cons. Round 4	1	F	3-1	Aaron	Tan	De Anza	Adrian	Carmona	Alhambra  (Martinez)
+boys	120	413	Cons. Round 4	1	F	10-2	Massi	Nawabi	James Logan High School	Avinash	Watts	Albany
+boys	120	466	1st Place Match	0	F	11-10	Domenico	Novosel	Dela Salle  Of Concord	Roscoe	Juachon	Las Lomas
+boys	120	467	3rd Place Match	1	D	14-11	Brandon	Lin	Dougherty Valley	Michael	Marrero	San Leandro
+boys	120	468	5th Place Match	1	MF	0-0	Colton	Doan	Encinal	Jayson	Sanchez	Liberty
+boys	120	469	Consolation 1st	1	T	18-3	Massi	Nawabi	James Logan High School	Aaron	Tan	De Anza
+boys	126	17	Champ. Round 1	0	D	3-1	Eduardo	Sanchez	Rancho Cotate	Landon	Bautista	James Logan High School
+boys	126	18	Champ. Round 1	0	T	25-8	Keelan	Bailie	Maria Carrillo	Evan	Aromin	Alameda
+boys	126	19	Champ. Round 1	0	F	3-0	Giovanni	Del Monte	Liberty	Caleb	Eckalbar	Northgate
+boys	126	97	Champ. Round 2	0	T	20-3	Almas	Shirzad	Mt Diablo	Eduardo	Sanchez	Rancho Cotate
+boys	126	98	Champ. Round 2	0	F	9-7	Owen	Basilio	Monte Vista  (Danville)	Micah	Chen	American
+boys	126	99	Champ. Round 2	0	F	15-9	Aidan	Gibson	Vintage	Jordan	Baniqued	De Anza
+boys	126	100	Champ. Round 2	0	M	19-6	Tristan	Bartonico	Liberty	Jett	Gonzalez	Las Lomas
+boys	126	101	Champ. Round 2	0	T	17-2	Gavin	Guevara	Clayton Valley School	Keelan	Bailie	Maria Carrillo
+boys	126	102	Champ. Round 2	0	F	3-0	Urijah	Flores	Milpitas	Dante	Jimenez Camarena	Ygnacio Valley
+boys	126	103	Champ. Round 2	0	F	16-6	Daniel	Gonzalez	Arroyo  (San Lorenzo)	Jeremy	Gorman	Redwood -Larkspur
+boys	126	104	Champ. Round 2	0	T	17-1	Roman	Frye	Windsor	Giovanni	Del Monte	Liberty
+boys	126	207	Quarterfinal	0	F	13-4	Almas	Shirzad	Mt Diablo	Owen	Basilio	Monte Vista  (Danville)
+boys	126	208	Cons. Round 2	1	T	21-3	Giovanni	Del Monte	Liberty	Landon	Bautista	James Logan High School
+boys	126	209	Quarterfinal	0	T	18-3	Tristan	Bartonico	Liberty	Aidan	Gibson	Vintage
+boys	126	210	Quarterfinal	0	T	19-4	Gavin	Guevara	Clayton Valley School	Urijah	Flores	Milpitas
+boys	126	211	Cons. Round 2	1	T	20-5	Jett	Gonzalez	Las Lomas	Evan	Aromin	Alameda
+boys	126	212	Quarterfinal	0	F	10-1	Roman	Frye	Windsor	Daniel	Gonzalez	Arroyo  (San Lorenzo)
+boys	126	213	Cons. Round 2	1	F	9-0	Caleb	Eckalbar	Northgate	Eduardo	Sanchez	Rancho Cotate
+boys	126	322	Semifinal	0	D	12-6	Almas	Shirzad	Mt Diablo	Tristan	Bartonico	Liberty
+boys	126	323	Semifinal	0	D	9-6	Roman	Frye	Windsor	Gavin	Guevara	Clayton Valley School
+boys	126	324	Cons. Round 3	1	F	9-1	Aidan	Gibson	Vintage	Owen	Basilio	Monte Vista  (Danville)
+boys	126	325	Cons. Round 3	1	MF	0-0	Daniel	Gonzalez	Arroyo  (San Lorenzo)	Urijah	Flores	Milpitas
+boys	126	326	Cons. Round 3	1	T	18-3	Giovanni	Del Monte	Liberty	Jeremy	Gorman	Redwood -Larkspur
+boys	126	327	Cons. Round 3	1	D	7-0	Keelan	Bailie	Maria Carrillo	Dante	Jimenez Camarena	Ygnacio Valley
+boys	126	328	Cons. Round 3	1	D	10-6	Jett	Gonzalez	Las Lomas	Jordan	Baniqued	De Anza
+boys	126	329	Cons. Round 3	1	F	7-2	Micah	Chen	American	Caleb	Eckalbar	Northgate
+boys	126	414	Cons. Round 4	1	F	5-0	Gavin	Guevara	Clayton Valley School	Aidan	Gibson	Vintage
+boys	126	415	Cons. Round 4	1	MF	0-0	Daniel	Gonzalez	Arroyo  (San Lorenzo)	Tristan	Bartonico	Liberty
+boys	126	416	Cons. Round 4	1	D	3-2	Giovanni	Del Monte	Liberty	Keelan	Bailie	Maria Carrillo
+boys	126	417	Cons. Round 4	1	D	10-5	Jett	Gonzalez	Las Lomas	Micah	Chen	American
+boys	126	470	1st Place Match	0	D	12-6	Roman	Frye	Windsor	Almas	Shirzad	Mt Diablo
+boys	126	471	3rd Place Match	1	F	3-1	Gavin	Guevara	Clayton Valley School	Daniel	Gonzalez	Arroyo  (San Lorenzo)
+boys	126	472	5th Place Match	1	MF	0-0	Aidan	Gibson	Vintage	Tristan	Bartonico	Liberty
+boys	126	473	Consolation 1st	1	D	11-6	Giovanni	Del Monte	Liberty	Jett	Gonzalez	Las Lomas
+boys	132	20	Champ. Round 1	0	T	16-1	Jaxon	Ziehn	Miramonte	Hunter	Vidal	James Logan High School
+boys	132	21	Champ. Round 1	0	F	3-0	Andrew	Peetaneelapalin	John F Kennedy -Fremont	Norris	Huang	Castro Valley
+boys	132	22	Champ. Round 1	0	F	15-4	Miguel	Arevalo	Maria Carrillo	Hiram	Suhail	Benicia
+boys	132	23	Champ. Round 1	0	F	9-0	Antonio	Mabutas	Liberty	Solomon	Michael	John F Kennedy -Fremont
+boys	132	24	Champ. Round 1	0	F	16-8	Damir	Tologonov	Las Lomas	Yonathan	Tsegay	San Leandro
+boys	132	25	Champ. Round 1	0	F	15-1	Nicholas	Murray	Livermore	Joshua	Fan	Castro Valley
+boys	132	26	Champ. Round 1	0	M	12-4	Jesse	Gusman	Northgate	Mario	Jones	Dela Salle  Of Concord
+boys	132	105	Champ. Round 2	0	D	5-3	Haris	Nurakhunov	Northgate	Jaxon	Ziehn	Miramonte
+boys	132	106	Champ. Round 2	0	D	11-9	Mason	McGrath	San Ramon Valley	Henry	Odell	Washington  (Fremont)
+boys	132	107	Champ. Round 2	0	F	13-2	James	Santos	Arroyo  (San Lorenzo)	Andrew	Peetaneelapalin	John F Kennedy -Fremont
+boys	132	108	Champ. Round 2	0	M	16-4	Miguel	Arevalo	Maria Carrillo	Titan	Estep	Windsor
+boys	132	109	Champ. Round 2	0	F	3-0	Isaac	Chang	American	Antonio	Mabutas	Liberty
+boys	132	110	Champ. Round 2	0	T	17-2	Braxton	Unson	Benicia	Damir	Tologonov	Las Lomas
+boys	132	111	Champ. Round 2	0	F	6-2	Noah	Gutierrez	Rancho Cotate	Nicholas	Murray	Livermore
+boys	132	112	Champ. Round 2	0	MF	6-3	Rocco	Betti	Monte Vista  (Danville)	Jesse	Gusman	Northgate
+boys	132	214	Quarterfinal	0	T	17-2	Haris	Nurakhunov	Northgate	Mason	McGrath	San Ramon Valley
+boys	132	215	Cons. Round 2	1	MF	0-0	Hunter	Vidal	James Logan High School	Jesse	Gusman	Northgate
+boys	132	216	Quarterfinal	0	T	17-1	Miguel	Arevalo	Maria Carrillo	James	Santos	Arroyo  (San Lorenzo)
+boys	132	217	Cons. Round 2	1	T	15-0	Norris	Huang	Castro Valley	Damir	Tologonov	Las Lomas
+boys	132	218	Cons. Round 2	1	F	3-0	Hiram	Suhail	Benicia	Antonio	Mabutas	Liberty
+boys	132	219	Quarterfinal	0	D	4-0	Isaac	Chang	American	Braxton	Unson	Benicia
+boys	132	220	Cons. Round 2	1	F	6-0	Titan	Estep	Windsor	Solomon	Michael	John F Kennedy -Fremont
+boys	132	221	Cons. Round 2	1	D	15-8	Yonathan	Tsegay	San Leandro	Andrew	Peetaneelapalin	John F Kennedy -Fremont
+boys	132	222	Quarterfinal	0	MF	0-0	Noah	Gutierrez	Rancho Cotate	Rocco	Betti	Monte Vista  (Danville)
+boys	132	223	Cons. Round 2	1	F	0-0	Henry	Odell	Washington  (Fremont)	Joshua	Fan	Castro Valley
+boys	132	224	Cons. Round 2	1	D	10-4	Jaxon	Ziehn	Miramonte	Mario	Jones	Dela Salle  Of Concord
+boys	132	330	Semifinal	0	T	17-0	Haris	Nurakhunov	Northgate	Miguel	Arevalo	Maria Carrillo
+boys	132	331	Semifinal	0	M	12-0	Isaac	Chang	American	Noah	Gutierrez	Rancho Cotate
+boys	132	332	Cons. Round 3	1	F	1-3	Mason	McGrath	San Ramon Valley	James	Santos	Arroyo  (San Lorenzo)
+boys	132	333	Cons. Round 3	1	MF	0-0	Braxton	Unson	Benicia	Rocco	Betti	Monte Vista  (Danville)
+boys	132	334	Cons. Round 3	1	T	23-5	Hunter	Vidal	James Logan High School	Nicholas	Murray	Livermore
+boys	132	335	Cons. Round 3	1	F	3-2	Hiram	Suhail	Benicia	Norris	Huang	Castro Valley
+boys	132	336	Cons. Round 3	1	F	7-0	Titan	Estep	Windsor	Yonathan	Tsegay	San Leandro
+boys	132	337	Cons. Round 3	1	T	15-0	Jaxon	Ziehn	Miramonte	Henry	Odell	Washington  (Fremont)
+boys	132	418	Cons. Round 4	1	T	17-2	Noah	Gutierrez	Rancho Cotate	Mason	McGrath	San Ramon Valley
+boys	132	419	Cons. Round 4	1	F	7-5	Braxton	Unson	Benicia	Miguel	Arevalo	Maria Carrillo
+boys	132	420	Cons. Round 4	1	F	10-0	Hunter	Vidal	James Logan High School	Hiram	Suhail	Benicia
+boys	132	421	Cons. Round 4	1	M	12-0	Jaxon	Ziehn	Miramonte	Titan	Estep	Windsor
+boys	132	474	1st Place Match	0	D	4-2	Haris	Nurakhunov	Northgate	Isaac	Chang	American
+boys	132	475	3rd Place Match	1	F	4-4	Braxton	Unson	Benicia	Noah	Gutierrez	Rancho Cotate
+boys	132	476	5th Place Match	1	D	7-3	Miguel	Arevalo	Maria Carrillo	Mason	McGrath	San Ramon Valley
+boys	132	477	Consolation 1st	1	F	3-0	Jaxon	Ziehn	Miramonte	Hunter	Vidal	James Logan High School
+boys	138	27	Champ. Round 1	0	MF	0-0	Jacob	Pierson	Benicia	Aasim	Naeemi	James Logan High School
+boys	138	28	Champ. Round 1	0	F	11-2	Ethan	Ruff	Clayton Valley School	Jeremy	Hernandez	Castro Valley
+boys	138	29	Champ. Round 1	0	F	3-0	Tyler	Wexler	Dela Salle  Of Concord	Yiu	Him Tse	San Leandro
+boys	138	30	Champ. Round 1	0	F	3-0	Kadin	Puccetti	Rancho Cotate	Dylan	Michael	Las Lomas
+boys	138	31	Champ. Round 1	0	F	14-0	Bryan	Juarez	Ygnacio Valley	William	Valladolid	Northgate
+boys	138	32	Champ. Round 1	0	M	16-7	Ari	Wilson	Albany	Auston	Nguyen	Milpitas
+boys	138	33	Champ. Round 1	0	T	20-4	Yasir	Amin	Dublin	Jordan	Bermudez	Vintage
+boys	138	34	Champ. Round 1	0	T	15-0	Arkar	Hein	James Logan High School	Peter	Herdell	St Helena
+boys	138	35	Champ. Round 1	0	M	13-0	Joe	Taddeo	Monte Vista  (Danville)	Stephen	Mah	Encinal
+boys	138	36	Champ. Round 1	0	F	9-0	George	Brumm III	Washington  (Fremont)	Grant	Ngim	Dublin
+boys	138	37	Champ. Round 1	0	F	3-0	Noah	Kuriakose	American	Jerold	Bautista	John F Kennedy -Fremont
+boys	138	38	Champ. Round 1	0	M	22-8	Caleb	Weightman	Vintage	Colton	Kao	Campolindo
+boys	138	39	Champ. Round 1	0	D	16-12	Adan	Guzman	Arroyo  (San Lorenzo)	Richard	Sierra	Livermore
+boys	138	113	Champ. Round 2	0	F	3-0	Shane	McGrath	San Ramon Valley	Jacob	Pierson	Benicia
+boys	138	114	Champ. Round 2	0	F	5-2	Ethan	Ruff	Clayton Valley School	Tyler	Wexler	Dela Salle  Of Concord
+boys	138	115	Cons. Round 1	1	F	3-2	Jeremy	Hernandez	Castro Valley	Yiu	Him Tse	San Leandro
+boys	138	116	Champ. Round 2	0	D	12-9	Bryan	Juarez	Ygnacio Valley	Kadin	Puccetti	Rancho Cotate
+boys	138	117	Cons. Round 1	1	T	17-2	Dylan	Michael	Las Lomas	William	Valladolid	Northgate
+boys	138	118	Champ. Round 2	0	F	14-4	Yasir	Amin	Dublin	Ari	Wilson	Albany
+boys	138	119	Cons. Round 1	1	F	3-1	Jordan	Bermudez	Vintage	Auston	Nguyen	Milpitas
+boys	138	120	Champ. Round 2	0	D	5-4	Cole	Millan	Liberty	Arkar	Hein	James Logan High School
+boys	138	121	Champ. Round 2	0	F	5-0	George	Brumm III	Washington  (Fremont)	Joe	Taddeo	Monte Vista  (Danville)
+boys	138	122	Cons. Round 1	1	D	6-0	Grant	Ngim	Dublin	Stephen	Mah	Encinal
+boys	138	123	Champ. Round 2	0	F	17-4	Noah	Kuriakose	American	Caleb	Weightman	Vintage
+boys	138	124	Cons. Round 1	1	D	5-3	Jerold	Bautista	John F Kennedy -Fremont	Colton	Kao	Campolindo
+boys	138	125	Champ. Round 2	0	T	17-2	Mason	Ozuna	Pittsburg Senior	Adan	Guzman	Arroyo  (San Lorenzo)
+boys	138	225	Quarterfinal	0	MF	0-0	Shane	McGrath	San Ramon Valley	Ethan	Ruff	Clayton Valley School
+boys	138	226	Cons. Round 2	1	MF	0-0	Adan	Guzman	Arroyo  (San Lorenzo)	Aasim	Naeemi	James Logan High School
+boys	138	227	Cons. Round 2	1	F	13-2	Jeremy	Hernandez	Castro Valley	Caleb	Weightman	Vintage
+boys	138	228	Quarterfinal	0	M	16-8	Yasir	Amin	Dublin	Bryan	Juarez	Ygnacio Valley
+boys	138	229	Cons. Round 2	1	F	6-0	Dylan	Michael	Las Lomas	Joe	Taddeo	Monte Vista  (Danville)
+boys	138	230	Cons. Round 2	1	T	17-1	Arkar	Hein	James Logan High School	Jordan	Bermudez	Vintage
+boys	138	231	Quarterfinal	0	F	3-3	Cole	Millan	Liberty	George	Brumm III	Washington  (Fremont)
+boys	138	232	Cons. Round 2	1	F	3-0	Ari	Wilson	Albany	Peter	Herdell	St Helena
+boys	138	233	Cons. Round 2	1	F	7-0	Kadin	Puccetti	Rancho Cotate	Grant	Ngim	Dublin
+boys	138	234	Quarterfinal	0	M	15-4	Mason	Ozuna	Pittsburg Senior	Noah	Kuriakose	American
+boys	138	235	Cons. Round 2	1	F	5-1	Tyler	Wexler	Dela Salle  Of Concord	Jerold	Bautista	John F Kennedy -Fremont
+boys	138	236	Cons. Round 2	1	MF	0-0	Jacob	Pierson	Benicia	Richard	Sierra	Livermore
+boys	138	338	Semifinal	0	F	3-1	Shane	McGrath	San Ramon Valley	Yasir	Amin	Dublin
+boys	138	339	Semifinal	0	F	15-3	Mason	Ozuna	Pittsburg Senior	Cole	Millan	Liberty
+boys	138	340	Cons. Round 3	1	MF	0-0	Bryan	Juarez	Ygnacio Valley	Ethan	Ruff	Clayton Valley School
+boys	138	341	Cons. Round 3	1	T	16-1	Noah	Kuriakose	American	George	Brumm III	Washington  (Fremont)
+boys	138	342	Cons. Round 3	1	F	3-3	Jeremy	Hernandez	Castro Valley	Adan	Guzman	Arroyo  (San Lorenzo)
+boys	138	343	Cons. Round 3	1	F	4-3	Arkar	Hein	James Logan High School	Dylan	Michael	Las Lomas
+boys	138	344	Cons. Round 3	1	F	6-3	Kadin	Puccetti	Rancho Cotate	Ari	Wilson	Albany
+boys	138	345	Cons. Round 3	1	T	15-0	Tyler	Wexler	Dela Salle  Of Concord	Jacob	Pierson	Benicia
+boys	138	422	Cons. Round 4	1	T	15-0	Cole	Millan	Liberty	Bryan	Juarez	Ygnacio Valley
+boys	138	423	Cons. Round 4	1	F	10-1	Noah	Kuriakose	American	Yasir	Amin	Dublin
+boys	138	424	Cons. Round 4	1	D	7-1	Arkar	Hein	James Logan High School	Jeremy	Hernandez	Castro Valley
+boys	138	425	Cons. Round 4	1	F	0-0	Kadin	Puccetti	Rancho Cotate	Tyler	Wexler	Dela Salle  Of Concord
+boys	138	478	1st Place Match	0	F	4-7	Mason	Ozuna	Pittsburg Senior	Shane	McGrath	San Ramon Valley
+boys	138	479	3rd Place Match	1	F	3-1	Noah	Kuriakose	American	Cole	Millan	Liberty
+boys	138	480	5th Place Match	1	F	0-3	Yasir	Amin	Dublin	Bryan	Juarez	Ygnacio Valley
+boys	138	481	Consolation 1st	1	D	7-0	Arkar	Hein	James Logan High School	Kadin	Puccetti	Rancho Cotate
+boys	144	40	Champ. Round 1	0	D	10-4	William	Drury	Campolindo	Allen	McKimmey	Arroyo  (San Lorenzo)
+boys	144	41	Champ. Round 1	0	T	19-4	Maxton	Meyer	Alameda	Joseph	Martinez	Rancho Cotate
+boys	144	42	Champ. Round 1	0	T	17-0	Luke	Haynie	San Ramon Valley	Fabian	Castaneda	Northgate
+boys	144	43	Champ. Round 1	0	F	3-0	Angelo	Harlan	Castro Valley	Derick	Fontillas	Clayton Valley School
+boys	144	44	Champ. Round 1	0	F	6-1	Roberto	Camacho	John F Kennedy -Fremont	Mikel	Campos	Livermore
+boys	144	45	Champ. Round 1	0	F	3-1	James	Lord	Liberty	Silas	Carrillo	Milpitas
+boys	144	46	Champ. Round 1	0	F	4-3	Jonathan	Seymour	Concord	Jeonah	Sran	Monte Vista  (Danville)
+boys	144	47	Champ. Round 1	0	T	17-2	Gabe	Aparico	Granada	Gabriel	Peterman	Albany
+boys	144	48	Champ. Round 1	0	M	10-0	Landon	Page	Acalanes	Lucien	Jambois	St Helena
+boys	144	49	Champ. Round 1	0	F	3-0	William	Wang	Northgate	Gabriel	Soriano	Benicia
+boys	144	126	Champ. Round 2	0	T	19-1	Finn	Hura	Miramonte	William	Drury	Campolindo
+boys	144	127	Champ. Round 2	0	F	6-0	Luke	Haynie	San Ramon Valley	Maxton	Meyer	Alameda
+boys	144	128	Cons. Round 1	1	MF	0-0	Joseph	Martinez	Rancho Cotate	Fabian	Castaneda	Northgate
+boys	144	129	Champ. Round 2	0	F	4-3	Carter	Camilosa	Liberty	Angelo	Harlan	Castro Valley
+boys	144	130	Champ. Round 2	0	F	17-1	Harrison	Koseba	Windsor	Roberto	Camacho	John F Kennedy -Fremont
+boys	144	131	Champ. Round 2	0	D	11-5	Cyrus	Tamplen	Dela Salle  Of Concord	James	Lord	Liberty
+boys	144	132	Champ. Round 2	0	F	3-0	Jonathan	Seymour	Concord	Mekai	Allen	De Anza
+boys	144	133	Champ. Round 2	0	F	10-4	Gabe	Aparico	Granada	Landon	Page	Acalanes
+boys	144	134	Cons. Round 1	1	T	18-2	Gabriel	Peterman	Albany	Lucien	Jambois	St Helena
+boys	144	135	Champ. Round 2	0	F	14-1	Aiden	Platero	Washington  (Fremont)	William	Wang	Northgate
+boys	144	237	Quarterfinal	0	T	16-1	Finn	Hura	Miramonte	Luke	Haynie	San Ramon Valley
+boys	144	238	Cons. Round 2	1	F	6-6	Allen	McKimmey	Arroyo  (San Lorenzo)	William	Wang	Northgate
+boys	144	239	Cons. Round 2	1	INJ	16-2	Landon	Page	Acalanes	Joseph	Martinez	Rancho Cotate
+boys	144	240	Quarterfinal	0	M	17-5	Harrison	Koseba	Windsor	Carter	Camilosa	Liberty
+boys	144	241	Cons. Round 2	1	F	14-1	Mekai	Allen	De Anza	Derick	Fontillas	Clayton Valley School
+boys	144	242	Cons. Round 2	1	F	3-0	James	Lord	Liberty	Mikel	Campos	Livermore
+boys	144	243	Quarterfinal	0	F	3-7	Cyrus	Tamplen	Dela Salle  Of Concord	Jonathan	Seymour	Concord
+boys	144	244	Cons. Round 2	1	M	14-2	Silas	Carrillo	Milpitas	Roberto	Camacho	John F Kennedy -Fremont
+boys	144	245	Cons. Round 2	1	F	3-0	Jeonah	Sran	Monte Vista  (Danville)	Angelo	Harlan	Castro Valley
+boys	144	246	Quarterfinal	0	F	1-6	Aiden	Platero	Washington  (Fremont)	Gabe	Aparico	Granada
+boys	144	247	Cons. Round 2	1	F	3-1	Maxton	Meyer	Alameda	Gabriel	Peterman	Albany
+boys	144	248	Cons. Round 2	1	D	13-11	William	Drury	Campolindo	Gabriel	Soriano	Benicia
+boys	144	346	Semifinal	0	MF	0-0	Harrison	Koseba	Windsor	Finn	Hura	Miramonte
+boys	144	347	Semifinal	0	T	17-1	Aiden	Platero	Washington  (Fremont)	Cyrus	Tamplen	Dela Salle  Of Concord
+boys	144	348	Cons. Round 3	1	F	6-3	Carter	Camilosa	Liberty	Luke	Haynie	San Ramon Valley
+boys	144	349	Cons. Round 3	1	F	9-9	Jonathan	Seymour	Concord	Gabe	Aparico	Granada
+boys	144	350	Cons. Round 3	1	T	16-0	Landon	Page	Acalanes	Allen	McKimmey	Arroyo  (San Lorenzo)
+boys	144	351	Cons. Round 3	1	M	16-5	James	Lord	Liberty	Mekai	Allen	De Anza
+boys	144	352	Cons. Round 3	1	F	4-3	Silas	Carrillo	Milpitas	Jeonah	Sran	Monte Vista  (Danville)
+boys	144	353	Cons. Round 3	1	F	4-3	Maxton	Meyer	Alameda	William	Drury	Campolindo
+boys	144	426	Cons. Round 4	1	D	11-8	Cyrus	Tamplen	Dela Salle  Of Concord	Carter	Camilosa	Liberty
+boys	144	427	Cons. Round 4	1	MF	0-0	Jonathan	Seymour	Concord	Finn	Hura	Miramonte
+boys	144	428	Cons. Round 4	1	F	5-5	James	Lord	Liberty	Landon	Page	Acalanes
+boys	144	429	Cons. Round 4	1	F	8-4	Maxton	Meyer	Alameda	Silas	Carrillo	Milpitas
+boys	144	482	1st Place Match	0	M	10-2	Aiden	Platero	Washington  (Fremont)	Harrison	Koseba	Windsor
+boys	144	483	3rd Place Match	1	D	5-2	Cyrus	Tamplen	Dela Salle  Of Concord	Jonathan	Seymour	Concord
+boys	144	484	5th Place Match	1	MF	0-0	Carter	Camilosa	Liberty	Finn	Hura	Miramonte
+boys	144	485	Consolation 1st	1	F	6-0	James	Lord	Liberty	Maxton	Meyer	Alameda
+boys	150	50	Champ. Round 1	0	F	10-0	Griffin	Palbicki	San Ramon Valley	Pin	Han (Hank) Lee	Campolindo
+boys	150	51	Champ. Round 1	0	F	3-0	Sanjay	Krishnan	Dublin	Ellis	Chen	Northgate
+boys	150	52	Champ. Round 1	0	F	3-0	Xavier	Spratt	Rancho Cotate	Jayden	Parks	Liberty
+boys	150	53	Champ. Round 1	0	F	9-2	Daniel	Aguayo	Dela Salle  Of Concord	Devin	Gonzalez	Granada
+boys	150	54	Champ. Round 1	0	T	18-3	Brandon	Rodriguez	James Logan High School	william	ray	St Helena
+boys	150	55	Champ. Round 1	0	F	3-0	Lupin	Lee	American	Joel	Libiran	James Logan High School
+boys	150	56	Champ. Round 1	0	F	21-8	Evan	Blue-Gibson	Maria Carrillo	Matteo	Pretari	Benicia
+boys	150	57	Champ. Round 1	0	F	3-0	Wyatt	Stepkowski	Granada	Miles	Kwon	Albany
+boys	150	58	Champ. Round 1	0	T	17-2	Isaiah	Gonzalez	Alameda	Marc	Juneau	Milpitas
+boys	150	136	Champ. Round 2	0	F	3-4	Bezhan	Niazi	Alameda	Griffin	Palbicki	San Ramon Valley
+boys	150	137	Champ. Round 2	0	T	17-1	Xavier	Spratt	Rancho Cotate	Sanjay	Krishnan	Dublin
+boys	150	138	Cons. Round 1	1	T	15-0	Jayden	Parks	Liberty	Ellis	Chen	Northgate
+boys	150	139	Champ. Round 2	0	D	10-4	Daniel	Aguayo	Dela Salle  Of Concord	Jacob	Payne	Arroyo  (San Lorenzo)
+boys	150	140	Champ. Round 2	0	D	7-3	Brandon	Rodriguez	James Logan High School	Kevin	Ariunbold	Albany
+boys	150	141	Champ. Round 2	0	T	16-1	Jon	Leamer	Vintage	Lupin	Lee	American
+boys	150	142	Champ. Round 2	0	F	0-0	Leonidas	Dawson	Concord	Evan	Blue-Gibson	Maria Carrillo
+boys	150	143	Champ. Round 2	0	D	8-5	Wyatt	Stepkowski	Granada	Tyler	Coleman	Washington  (Fremont)
+boys	150	144	Champ. Round 2	0	F	3-0	Philip	Hong	Las Lomas	Isaiah	Gonzalez	Alameda
+boys	150	249	Quarterfinal	0	F	6-0	Bezhan	Niazi	Alameda	Xavier	Spratt	Rancho Cotate
+boys	150	250	Cons. Round 2	1	F	3-0	Isaiah	Gonzalez	Alameda	Pin	Han (Hank) Lee	Campolindo
+boys	150	251	Cons. Round 2	1	MF	0-0	Jayden	Parks	Liberty	Tyler	Coleman	Washington  (Fremont)
+boys	150	252	Quarterfinal	0	D	8-5	Daniel	Aguayo	Dela Salle  Of Concord	Brandon	Rodriguez	James Logan High School
+boys	150	253	Cons. Round 2	1	T	16-0	Devin	Gonzalez	Granada	Evan	Blue-Gibson	Maria Carrillo
+boys	150	254	Cons. Round 2	1	T	15-0	Lupin	Lee	American	william	ray	St Helena
+boys	150	255	Quarterfinal	0	F	6-0	Jon	Leamer	Vintage	Leonidas	Dawson	Concord
+boys	150	256	Cons. Round 2	1	D	7-0	Kevin	Ariunbold	Albany	Joel	Libiran	James Logan High School
+boys	150	257	Cons. Round 2	1	DQ	0-0	Matteo	Pretari	Benicia	Jacob	Payne	Arroyo  (San Lorenzo)
+boys	150	258	Quarterfinal	0	F	3-0	Philip	Hong	Las Lomas	Wyatt	Stepkowski	Granada
+boys	150	259	Cons. Round 2	1	F	7-3	Sanjay	Krishnan	Dublin	Miles	Kwon	Albany
+boys	150	260	Cons. Round 2	1	F	6-1	Griffin	Palbicki	San Ramon Valley	Marc	Juneau	Milpitas
+boys	150	354	Semifinal	0	F	3-0	Bezhan	Niazi	Alameda	Daniel	Aguayo	Dela Salle  Of Concord
+boys	150	355	Semifinal	0	M	10-2	Philip	Hong	Las Lomas	Jon	Leamer	Vintage
+boys	150	356	Cons. Round 3	1	D	7-0	Brandon	Rodriguez	James Logan High School	Xavier	Spratt	Rancho Cotate
+boys	150	357	Cons. Round 3	1	T	15-0	Leonidas	Dawson	Concord	Wyatt	Stepkowski	Granada
+boys	150	358	Cons. Round 3	1	M	15-5	Isaiah	Gonzalez	Alameda	Jayden	Parks	Liberty
+boys	150	359	Cons. Round 3	1	F	6-1	Devin	Gonzalez	Granada	Lupin	Lee	American
+boys	150	360	Cons. Round 3	1	M	10-1	Kevin	Ariunbold	Albany	Matteo	Pretari	Benicia
+boys	150	361	Cons. Round 3	1	T	16-1	Sanjay	Krishnan	Dublin	Griffin	Palbicki	San Ramon Valley
+boys	150	430	Cons. Round 4	1	F	6-0	Jon	Leamer	Vintage	Brandon	Rodriguez	James Logan High School
+boys	150	431	Cons. Round 4	1	FF	0-0	Leonidas	Dawson	Concord	Daniel	Aguayo	Dela Salle  Of Concord
+boys	150	432	Cons. Round 4	1	F	0-0	Isaiah	Gonzalez	Alameda	Devin	Gonzalez	Granada
+boys	150	433	Cons. Round 4	1	D	5-3	Kevin	Ariunbold	Albany	Sanjay	Krishnan	Dublin
+boys	150	486	1st Place Match	0	F	10-4	Bezhan	Niazi	Alameda	Philip	Hong	Las Lomas
+boys	150	487	3rd Place Match	1	D	10-5	Jon	Leamer	Vintage	Leonidas	Dawson	Concord
+boys	150	488	5th Place Match	1	D	2-1	Brandon	Rodriguez	James Logan High School	Daniel	Aguayo	Dela Salle  Of Concord
+boys	150	489	Consolation 1st	1	D	11-7	Isaiah	Gonzalez	Alameda	Kevin	Ariunbold	Albany
+boys	157	59	Champ. Round 1	0	D	20-13	Andres	Garcia	Thomas Downey	Shan	Sagcal	James Logan High School
+boys	157	60	Champ. Round 1	0	F	3-0	Jayden	Yamsuan	Arroyo  (San Lorenzo)	Nicholas	Berkowitz	Redwood -Larkspur
+boys	157	61	Champ. Round 1	0	F	3-0	Coby	Liu	American	Josiah	Jones	Liberty
+boys	157	62	Champ. Round 1	0	F	6-0	Anthony	Gil	John F Kennedy -Fremont	Ezra	Crockett	San Ramon Valley
+boys	157	63	Champ. Round 1	0	F	4-3	Justus	Kim	Monte Vista  (Danville)	Rahmanullah	Mulakhil	Alameda
+boys	157	64	Champ. Round 1	0	D	8-7	Ivan	Kuznetsov	American	Fariz	Hajizada	Dublin
+boys	157	65	Champ. Round 1	0	F	3-0	Quinton	Zanotto	Liberty	Justin	Beucler	Alhambra  (Martinez)
+boys	157	66	Champ. Round 1	0	F	6-6	Charles	Williams	Deer Valley	Owen	Martinez	Albany
+boys	157	67	Champ. Round 1	0	F	7-0	Rocky	Chestnut	Benicia	Charlie	Payne	Granada
+boys	157	68	Champ. Round 1	0	T	21-5	Christian	Rubio	Milpitas	Jayden	Stipic	Castro Valley
+boys	157	145	Champ. Round 2	0	F	3-0	Lytning	Hazen	Dublin	Andres	Garcia	Thomas Downey
+boys	157	146	Champ. Round 2	0	D	10-9	Coby	Liu	American	Jayden	Yamsuan	Arroyo  (San Lorenzo)
+boys	157	147	Cons. Round 1	1	F	6-0	Nicholas	Berkowitz	Redwood -Larkspur	Josiah	Jones	Liberty
+boys	157	148	Champ. Round 2	0	T	21-5	Lucas	Ayson	Northgate	Anthony	Gil	John F Kennedy -Fremont
+boys	157	149	Champ. Round 2	0	D	8-5	Ignacio	Ayala	Maria Carrillo	Justus	Kim	Monte Vista  (Danville)
+boys	157	150	Champ. Round 2	0	F	3-0	Alexander	Escobar	Concord	Ivan	Kuznetsov	American
+boys	157	151	Champ. Round 2	0	M	17-3	Kayden	Chappelle	James Logan High School	Quinton	Zanotto	Liberty
+boys	157	152	Champ. Round 2	0	F	10-5	Rocky	Chestnut	Benicia	Charles	Williams	Deer Valley
+boys	157	153	Cons. Round 1	1	F	3-0	Owen	Martinez	Albany	Charlie	Payne	Granada
+boys	157	154	Champ. Round 2	0	F	7-0	Geraldo	Reyes Keo	John F Kennedy -Fremont	Christian	Rubio	Milpitas
+boys	157	261	Quarterfinal	0	F	12-3	Lytning	Hazen	Dublin	Coby	Liu	American
+boys	157	262	Cons. Round 2	1	M	13-4	Christian	Rubio	Milpitas	Shan	Sagcal	James Logan High School
+boys	157	263	Cons. Round 2	1	D	11-9	Charles	Williams	Deer Valley	Nicholas	Berkowitz	Redwood -Larkspur
+boys	157	264	Quarterfinal	0	D	10-3	Ignacio	Ayala	Maria Carrillo	Lucas	Ayson	Northgate
+boys	157	265	Cons. Round 2	1	F	11-2	Quinton	Zanotto	Liberty	Ezra	Crockett	San Ramon Valley
+boys	157	266	Cons. Round 2	1	F	10-0	Ivan	Kuznetsov	American	Rahmanullah	Mulakhil	Alameda
+boys	157	267	Quarterfinal	0	F	6-1	Alexander	Escobar	Concord	Kayden	Chappelle	James Logan High School
+boys	157	268	Cons. Round 2	1	D	5-1	Fariz	Hajizada	Dublin	Justus	Kim	Monte Vista  (Danville)
+boys	157	269	Cons. Round 2	1	F	13-1	Anthony	Gil	John F Kennedy -Fremont	Justin	Beucler	Alhambra  (Martinez)
+boys	157	270	Quarterfinal	0	F	7-0	Geraldo	Reyes Keo	John F Kennedy -Fremont	Rocky	Chestnut	Benicia
+boys	157	271	Cons. Round 2	1	D	8-4	Owen	Martinez	Albany	Jayden	Yamsuan	Arroyo  (San Lorenzo)
+boys	157	272	Cons. Round 2	1	M	15-6	Jayden	Stipic	Castro Valley	Andres	Garcia	Thomas Downey
+boys	157	362	Semifinal	0	F	6-1	Lytning	Hazen	Dublin	Ignacio	Ayala	Maria Carrillo
+boys	157	363	Semifinal	0	F	20-7	Alexander	Escobar	Concord	Geraldo	Reyes Keo	John F Kennedy -Fremont
+boys	157	364	Cons. Round 3	1	D	5-1	Lucas	Ayson	Northgate	Coby	Liu	American
+boys	157	365	Cons. Round 3	1	D	6-1	Kayden	Chappelle	James Logan High School	Rocky	Chestnut	Benicia
+boys	157	366	Cons. Round 3	1	F	7-3	Christian	Rubio	Milpitas	Charles	Williams	Deer Valley
+boys	157	367	Cons. Round 3	1	F	10-3	Ivan	Kuznetsov	American	Quinton	Zanotto	Liberty
+boys	157	368	Cons. Round 3	1	D	14-10	Fariz	Hajizada	Dublin	Anthony	Gil	John F Kennedy -Fremont
+boys	157	369	Cons. Round 3	1	F	7-0	Owen	Martinez	Albany	Jayden	Stipic	Castro Valley
+boys	157	434	Cons. Round 4	1	F	9-6	Geraldo	Reyes Keo	John F Kennedy -Fremont	Lucas	Ayson	Northgate
+boys	157	435	Cons. Round 4	1	M	12-3	Ignacio	Ayala	Maria Carrillo	Kayden	Chappelle	James Logan High School
+boys	157	436	Cons. Round 4	1	F	3-3	Ivan	Kuznetsov	American	Christian	Rubio	Milpitas
+boys	157	437	Cons. Round 4	1	F	3-0	Fariz	Hajizada	Dublin	Owen	Martinez	Albany
+boys	157	490	1st Place Match	0	T	22-4	Lytning	Hazen	Dublin	Alexander	Escobar	Concord
+boys	157	491	3rd Place Match	1	F	3-0	Geraldo	Reyes Keo	John F Kennedy -Fremont	Ignacio	Ayala	Maria Carrillo
+boys	157	492	5th Place Match	1	D	10-9	Kayden	Chappelle	James Logan High School	Lucas	Ayson	Northgate
+boys	157	493	Consolation 1st	1	D	6-5	Fariz	Hajizada	Dublin	Ivan	Kuznetsov	American
+boys	165	69	Champ. Round 1	0	F	0-0	Anjan	Chikkamath	Dublin	Dominic	Wells	Granada
+boys	165	70	Champ. Round 1	0	D	10-4	Wyatt	Huot	Dela Salle  Of Concord	Jack	Bailey	Alhambra  (Martinez)
+boys	165	71	Champ. Round 1	0	D	10-5	Daniel	Soto	Thomas Downey	Neev	Govindarajulu	Castro Valley
+boys	165	72	Champ. Round 1	0	F	10-0	Malachi	Amaya	Thomas Downey	Adrian	Flores	Maria Carrillo
+boys	165	73	Champ. Round 1	0	F	5-6	Santiago	Leyva	Clayton Valley School	Juaquin	Murray	Arroyo  (San Lorenzo)
+boys	165	155	Champ. Round 2	0	T	15-0	Samuel	Armerding	Monte Vista  (Danville)	Anjan	Chikkamath	Dublin
+boys	165	156	Champ. Round 2	0	T	16-1	Kai	Roldan	Washington  (Fremont)	Grayson	Wentworth	Northgate
+boys	165	157	Champ. Round 2	0	F	7-0	Angel	Guzman Rodriguez	Concord	Wyatt	Huot	Dela Salle  Of Concord
+boys	165	158	Champ. Round 2	0	M	14-5	Nathan	Nguyen	John F Kennedy -Fremont	Daniel	Soto	Thomas Downey
+boys	165	159	Champ. Round 2	0	F	0-0	Malachi	Amaya	Thomas Downey	Rocco	Caputi	Chesterton Academy of St. Serra
+boys	165	160	Champ. Round 2	0	T	18-0	Kaden	Chau	Alameda	Owen	Andre	Northgate
+boys	165	161	Champ. Round 2	0	F	3-0	Jayden	Lim	American	Siegfried	Von-Hessert	St Helena
+boys	165	162	Champ. Round 2	0	F	13-0	Gabriel	Martinez	John F Kennedy -Fremont	Santiago	Leyva	Clayton Valley School
+boys	165	273	Quarterfinal	0	F	4-3	Samuel	Armerding	Monte Vista  (Danville)	Kai	Roldan	Washington  (Fremont)
+boys	165	274	Cons. Round 2	1	F	3-0	Santiago	Leyva	Clayton Valley School	Dominic	Wells	Granada
+boys	165	275	Quarterfinal	0	F	14-4	Angel	Guzman Rodriguez	Concord	Nathan	Nguyen	John F Kennedy -Fremont
+boys	165	276	Cons. Round 2	1	F	2-0	Owen	Andre	Northgate	Jack	Bailey	Alhambra  (Martinez)
+boys	165	277	Cons. Round 2	1	MF	0-0	Rocco	Caputi	Chesterton Academy of St. Serra	Neev	Govindarajulu	Castro Valley
+boys	165	278	Quarterfinal	0	F	3-0	Malachi	Amaya	Thomas Downey	Kaden	Chau	Alameda
+boys	165	279	Cons. Round 2	1	D	4-1	Daniel	Soto	Thomas Downey	Adrian	Flores	Maria Carrillo
+boys	165	280	Quarterfinal	0	F	14-1	Gabriel	Martinez	John F Kennedy -Fremont	Jayden	Lim	American
+boys	165	281	Cons. Round 2	1	F	7-3	Anjan	Chikkamath	Dublin	Juaquin	Murray	Arroyo  (San Lorenzo)
+boys	165	370	Semifinal	0	F	3-0	Samuel	Armerding	Monte Vista  (Danville)	Angel	Guzman Rodriguez	Concord
+boys	165	371	Semifinal	0	M	11-0	Gabriel	Martinez	John F Kennedy -Fremont	Malachi	Amaya	Thomas Downey
+boys	165	372	Cons. Round 3	1	T	15-0	Kai	Roldan	Washington  (Fremont)	Nathan	Nguyen	John F Kennedy -Fremont
+boys	165	373	Cons. Round 3	1	D	10-5	Jayden	Lim	American	Kaden	Chau	Alameda
+boys	165	374	Cons. Round 3	1	F	7-0	Santiago	Leyva	Clayton Valley School	Siegfried	Von-Hessert	St Helena
+boys	165	375	Cons. Round 3	1	F	11-1	Rocco	Caputi	Chesterton Academy of St. Serra	Owen	Andre	Northgate
+boys	165	376	Cons. Round 3	1	F	3-0	Daniel	Soto	Thomas Downey	Wyatt	Huot	Dela Salle  Of Concord
+boys	165	377	Cons. Round 3	1	M	9-1	Grayson	Wentworth	Northgate	Anjan	Chikkamath	Dublin
+boys	165	438	Cons. Round 4	1	F	5-1	Malachi	Amaya	Thomas Downey	Kai	Roldan	Washington  (Fremont)
+boys	165	439	Cons. Round 4	1	M	15-2	Angel	Guzman Rodriguez	Concord	Jayden	Lim	American
+boys	165	440	Cons. Round 4	1	F	5-7	Rocco	Caputi	Chesterton Academy of St. Serra	Santiago	Leyva	Clayton Valley School
+boys	165	441	Cons. Round 4	1	D	5-0	Daniel	Soto	Thomas Downey	Grayson	Wentworth	Northgate
+boys	165	494	1st Place Match	0	D	5-0	Gabriel	Martinez	John F Kennedy -Fremont	Samuel	Armerding	Monte Vista  (Danville)
+boys	165	495	3rd Place Match	1	F	9-5	Malachi	Amaya	Thomas Downey	Angel	Guzman Rodriguez	Concord
+boys	165	496	5th Place Match	1	MF	0-0	Jayden	Lim	American	Kai	Roldan	Washington  (Fremont)
+boys	165	497	Consolation 1st	1	D	15-8	Daniel	Soto	Thomas Downey	Rocco	Caputi	Chesterton Academy of St. Serra
+boys	175	163	Champ. Round 2	0	T	21-4	Joshua	Dickerson	Arroyo  (San Lorenzo)	Evan	Hackett	Alameda
+boys	175	164	Champ. Round 2	0	T	18-3	Nehemiah	Roberts	Rancho Cotate	Carlos	Avalos	Clayton Valley School
+boys	175	165	Champ. Round 2	0	F	3-0	Tanner	Smith	Arroyo  (San Lorenzo)	Viggo	Anderson	St Helena
+boys	175	166	Champ. Round 2	0	F	18-6	Oskar	Orr	Miramonte	Alvin	Ho	Castro Valley
+boys	175	167	Champ. Round 2	0	F	10-1	Rand	Gordon	John F Kennedy -Fremont	Kanoa	Villondo	Milpitas
+boys	175	168	Champ. Round 2	0	D	9-7	Tysin	Costella	Vintage	John	Benitez	Rancho Cotate
+boys	175	169	Champ. Round 2	0	F	3-0	Antonio	Colombana	Dela Salle  Of Concord	Raymond	Santiago	Benicia
+boys	175	170	Champ. Round 2	0	F	3-0	Alonso	Sanchez	Thomas Downey	Luis	Galvan	Windsor
+boys	175	282	Quarterfinal	0	F	3-0	Joshua	Dickerson	Arroyo  (San Lorenzo)	Nehemiah	Roberts	Rancho Cotate
+boys	175	283	Quarterfinal	0	F	3-0	Tanner	Smith	Arroyo  (San Lorenzo)	Oskar	Orr	Miramonte
+boys	175	284	Quarterfinal	0	D	8-4	Rand	Gordon	John F Kennedy -Fremont	Tysin	Costella	Vintage
+boys	175	285	Quarterfinal	0	D	10-3	Alonso	Sanchez	Thomas Downey	Antonio	Colombana	Dela Salle  Of Concord
+boys	175	378	Semifinal	0	F	5-3	Joshua	Dickerson	Arroyo  (San Lorenzo)	Tanner	Smith	Arroyo  (San Lorenzo)
+boys	175	379	Semifinal	0	T	21-5	Alonso	Sanchez	Thomas Downey	Rand	Gordon	John F Kennedy -Fremont
+boys	175	380	Cons. Round 3	1	M	14-3	Oskar	Orr	Miramonte	Nehemiah	Roberts	Rancho Cotate
+boys	175	381	Cons. Round 3	1	INJ	0-0	Tysin	Costella	Vintage	Antonio	Colombana	Dela Salle  Of Concord
+boys	175	382	Cons. Round 3	1	D	8-1	Raymond	Santiago	Benicia	Luis	Galvan	Windsor
+boys	175	383	Cons. Round 3	1	MF	0-0	Kanoa	Villondo	Milpitas	John	Benitez	Rancho Cotate
+boys	175	384	Cons. Round 3	1	F	2-0	Alvin	Ho	Castro Valley	Viggo	Anderson	St Helena
+boys	175	385	Cons. Round 3	1	F	5-0	Carlos	Avalos	Clayton Valley School	Evan	Hackett	Alameda
+boys	175	442	Cons. Round 4	1	D	10-5	Oskar	Orr	Miramonte	Rand	Gordon	John F Kennedy -Fremont
+boys	175	443	Cons. Round 4	1	D	3-0	Tanner	Smith	Arroyo  (San Lorenzo)	Tysin	Costella	Vintage
+boys	175	444	Cons. Round 4	1	F	7-0	Raymond	Santiago	Benicia	Kanoa	Villondo	Milpitas
+boys	175	445	Cons. Round 4	1	F	2-3	Carlos	Avalos	Clayton Valley School	Alvin	Ho	Castro Valley
+boys	175	498	1st Place Match	0	M	12-3	Alonso	Sanchez	Thomas Downey	Joshua	Dickerson	Arroyo  (San Lorenzo)
+boys	175	499	3rd Place Match	1	M	9-0	Oskar	Orr	Miramonte	Tanner	Smith	Arroyo  (San Lorenzo)
+boys	175	500	5th Place Match	1	D	9-5	Rand	Gordon	John F Kennedy -Fremont	Tysin	Costella	Vintage
+boys	175	501	Consolation 1st	1	F	3-0	Carlos	Avalos	Clayton Valley School	Raymond	Santiago	Benicia
+boys	190	74	Champ. Round 1	0	T	18-1	Antonio	Ferretti	James Logan High School	Nathaniel	Trujillo	Benicia
+boys	190	75	Champ. Round 1	0	D	8-3	Ronin	Shihabi	Monte Vista  (Danville)	Micah	Peterson	Berean Christian
+boys	190	76	Champ. Round 1	0	F	7-6	Armoni	Ayala	De Anza	Tony	Garzon	Athenian
+boys	190	77	Champ. Round 1	0	F	3-0	Matthew	Lee	American	Henry	Plummer	Granada
+boys	190	171	Champ. Round 2	0	D	5-2	Antonio	Ferretti	James Logan High School	Jesse	Clendenen	Windsor
+boys	190	172	Champ. Round 2	0	F	3-0	Ryan	Crane	Acalanes	joseph	hoskins	St Helena
+boys	190	173	Champ. Round 2	0	T	17-0	Gio	Chamberlain	Dela Salle  Of Concord	Vsevolod	Chuiko	Alameda
+boys	190	174	Champ. Round 2	0	F	6-0	Esai	Sandez	Clayton Valley School	Ronin	Shihabi	Monte Vista  (Danville)
+boys	190	175	Champ. Round 2	0	D	10-8	Oscar	Chavez	James Logan High School	Armoni	Ayala	De Anza
+boys	190	176	Champ. Round 2	0	F	3-0	Sergio	Quintan	Maria Carrillo	Brayden	Le	Castro Valley
+boys	190	177	Champ. Round 2	0	M	8-0	Eli	Fogel	Liberty	Angel	Martinez	Livermore
+boys	190	178	Champ. Round 2	0	F	7-0	Jacob	Dickerson	Arroyo  (San Lorenzo)	Matthew	Lee	American
+boys	190	286	Quarterfinal	0	F	7-0	Ryan	Crane	Acalanes	Antonio	Ferretti	James Logan High School
+boys	190	287	Cons. Round 2	1	T	17-2	Nathaniel	Trujillo	Benicia	Matthew	Lee	American
+boys	190	288	Quarterfinal	0	F	0-0	Esai	Sandez	Clayton Valley School	Gio	Chamberlain	Dela Salle  Of Concord
+boys	190	289	Cons. Round 2	1	T	17-2	Armoni	Ayala	De Anza	Micah	Peterson	Berean Christian
+boys	190	290	Quarterfinal	0	F	5-2	Sergio	Quintan	Maria Carrillo	Oscar	Chavez	James Logan High School
+boys	190	291	Cons. Round 2	1	F	13-10	Ronin	Shihabi	Monte Vista  (Danville)	Tony	Garzon	Athenian
+boys	190	292	Quarterfinal	0	D	10-4	Jacob	Dickerson	Arroyo  (San Lorenzo)	Eli	Fogel	Liberty
+boys	190	293	Cons. Round 2	1	F	3-0	Jesse	Clendenen	Windsor	Henry	Plummer	Granada
+boys	190	386	Semifinal	0	F	10-2	Ryan	Crane	Acalanes	Esai	Sandez	Clayton Valley School
+boys	190	387	Semifinal	0	F	11-3	Jacob	Dickerson	Arroyo  (San Lorenzo)	Sergio	Quintan	Maria Carrillo
+boys	190	388	Cons. Round 3	1	F	10-6	Antonio	Ferretti	James Logan High School	Gio	Chamberlain	Dela Salle  Of Concord
+boys	190	389	Cons. Round 3	1	D	5-4	Eli	Fogel	Liberty	Oscar	Chavez	James Logan High School
+boys	190	390	Cons. Round 3	1	D	10-4	Nathaniel	Trujillo	Benicia	Angel	Martinez	Livermore
+boys	190	391	Cons. Round 3	1	F	3-1	Armoni	Ayala	De Anza	Brayden	Le	Castro Valley
+boys	190	392	Cons. Round 3	1	F	20-7	Vsevolod	Chuiko	Alameda	Ronin	Shihabi	Monte Vista  (Danville)
+boys	190	393	Cons. Round 3	1	F	3-0	joseph	hoskins	St Helena	Jesse	Clendenen	Windsor
+boys	190	446	Cons. Round 4	1	D	4-2	Antonio	Ferretti	James Logan High School	Sergio	Quintan	Maria Carrillo
+boys	190	447	Cons. Round 4	1	F	3-1	Esai	Sandez	Clayton Valley School	Eli	Fogel	Liberty
+boys	190	448	Cons. Round 4	1	F	7-4	Armoni	Ayala	De Anza	Nathaniel	Trujillo	Benicia
+boys	190	449	Cons. Round 4	1	F	3-0	joseph	hoskins	St Helena	Vsevolod	Chuiko	Alameda
+boys	190	502	1st Place Match	0	F	2-3	Ryan	Crane	Acalanes	Jacob	Dickerson	Arroyo  (San Lorenzo)
+boys	190	503	3rd Place Match	1	T	15-0	Esai	Sandez	Clayton Valley School	Antonio	Ferretti	James Logan High School
+boys	190	504	5th Place Match	1	F	8-4	Eli	Fogel	Liberty	Sergio	Quintan	Maria Carrillo
+boys	190	505	Consolation 1st	1	F	3-0	Armoni	Ayala	De Anza	joseph	hoskins	St Helena
+boys	215	179	Champ. Round 2	0	F	3-0	Benjamin	Neymark	Castro Valley	Nathan	Estrada	Livermore
+boys	215	180	Champ. Round 2	0	F	13-5	Henry	Abundes	St Helena	Hugo	Vera	Granada
+boys	215	181	Champ. Round 2	0	M	15-4	Elijah	Zaidifard	San Ramon Valley	Damien	Hernandez	Maria Carrillo
+boys	215	182	Champ. Round 2	0	F	11-0	Joseph	Descalzo	Northgate	Aadhitya	Nagaraj	American
+boys	215	294	Quarterfinal	0	FF	0-0	Luciano	LoPresti	Albany	Benjamin	Neymark	Castro Valley
+boys	215	295	Quarterfinal	0	F	3-6	Henry	Abundes	St Helena	Arlo	Goldberg	Las Lomas
+boys	215	296	Quarterfinal	0	F	5-0	Abdullah	Barhoush	Milpitas	Elijah	Zaidifard	San Ramon Valley
+boys	215	297	Quarterfinal	0	F	3-0	LJ	Olson	Dela Salle  Of Concord	Joseph	Descalzo	Northgate
+boys	215	394	Semifinal	0	T	16-1	Luciano	LoPresti	Albany	Henry	Abundes	St Helena
+boys	215	395	Semifinal	0	T	22-6	LJ	Olson	Dela Salle  Of Concord	Abdullah	Barhoush	Milpitas
+boys	215	396	Cons. Round 3	1	FF	0-0	Arlo	Goldberg	Las Lomas	Benjamin	Neymark	Castro Valley
+boys	215	397	Cons. Round 3	1	D	9-3	Joseph	Descalzo	Northgate	Elijah	Zaidifard	San Ramon Valley
+boys	215	450	Cons. Round 4	1	F	10-5	Abdullah	Barhoush	Milpitas	Arlo	Goldberg	Las Lomas
+boys	215	451	Cons. Round 4	1	F	4-3	Henry	Abundes	St Helena	Joseph	Descalzo	Northgate
+boys	215	452	Cons. Round 4	1	F	7-0	Damien	Hernandez	Maria Carrillo	Aadhitya	Nagaraj	American
+boys	215	453	Cons. Round 4	1	D	6-1	Nathan	Estrada	Livermore	Hugo	Vera	Granada
+boys	215	506	1st Place Match	0	M	13-2	Luciano	LoPresti	Albany	LJ	Olson	Dela Salle  Of Concord
+boys	215	507	3rd Place Match	1	F	6-0	Abdullah	Barhoush	Milpitas	Henry	Abundes	St Helena
+boys	215	508	5th Place Match	1	D	15-9	Arlo	Goldberg	Las Lomas	Joseph	Descalzo	Northgate
+boys	215	509	Consolation 1st	1	D	11-7	Nathan	Estrada	Livermore	Damien	Hernandez	Maria Carrillo
+boys	285	183	Champ. Round 2	0	F	6-6	Tristan	Abella	Arroyo  (San Lorenzo)	Alu	Mikaio	De Anza
+boys	285	184	Champ. Round 2	0	F	3-0	Ryder	Shay-Reynolds	Thomas Downey	Subhan	Zarif	Encinal
+boys	285	185	Champ. Round 2	0	M	12-3	Andres	Canela	Benicia	Ryder	Chernila	Windsor
+boys	285	186	Champ. Round 2	0	F	3-0	Logan	Houck	Liberty	Noah	Burgess	San Ramon Valley
+boys	285	187	Champ. Round 2	0	F	3-3	Liam	Shiffer Francis	Dela Salle  Of Concord	Clark	Newton	Livermore
+boys	285	298	Quarterfinal	0	T	24-5	Callon	Lopez	Rancho Cotate	Tristan	Abella	Arroyo  (San Lorenzo)
+boys	285	299	Quarterfinal	0	M	14-5	Ryder	Shay-Reynolds	Thomas Downey	Andres	Canela	Benicia
+boys	285	300	Quarterfinal	0	F	2-7	Ihsan	Zghoul	Monte Vista  (Danville)	Logan	Houck	Liberty
+boys	285	301	Quarterfinal	0	F	3-0	Thunder	Hazen	Dublin	Liam	Shiffer Francis	Dela Salle  Of Concord
+boys	285	398	Semifinal	0	M	16-6	Callon	Lopez	Rancho Cotate	Ryder	Shay-Reynolds	Thomas Downey
+boys	285	399	Semifinal	0	F	3-0	Thunder	Hazen	Dublin	Ihsan	Zghoul	Monte Vista  (Danville)
+boys	285	400	Cons. Round 3	1	F	0-0	Andres	Canela	Benicia	Tristan	Abella	Arroyo  (San Lorenzo)
+boys	285	401	Cons. Round 3	1	F	3-0	Logan	Houck	Liberty	Liam	Shiffer Francis	Dela Salle  Of Concord
+boys	285	402	Cons. Round 3	1	F	3-0	Ryder	Chernila	Windsor	Subhan	Zarif	Encinal
+boys	285	454	Cons. Round 4	1	F	3-0	Ihsan	Zghoul	Monte Vista  (Danville)	Andres	Canela	Benicia
+boys	285	455	Cons. Round 4	1	F	2-5	Ryder	Shay-Reynolds	Thomas Downey	Logan	Houck	Liberty
+boys	285	456	Cons. Round 4	1	F	4-2	Clark	Newton	Livermore	Noah	Burgess	San Ramon Valley
+boys	285	457	Cons. Round 4	1	F	10-0	Ryder	Chernila	Windsor	Alu	Mikaio	De Anza
+boys	285	510	1st Place Match	0	D	7-0	Thunder	Hazen	Dublin	Callon	Lopez	Rancho Cotate
+boys	285	511	3rd Place Match	1	F	0-4	Ryder	Shay-Reynolds	Thomas Downey	Ihsan	Zghoul	Monte Vista  (Danville)
+boys	285	512	5th Place Match	1	MF	0-0	Logan	Houck	Liberty	Andres	Canela	Benicia
+boys	285	513	Consolation 1st	1	F	7-0	Ryder	Chernila	Windsor	Clark	Newton	Livermore

@@ -1,0 +1,118 @@
+# event: 5th Annual KD Kickoff (Trinity High School, Weaverville)
+# date: 2026-12-04
+# source: flowrestling event-hub 16411400, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106		1st Place Match	0	T	15-0	Jacob	Fay	Los Molinos	Damien	Burditt	Trinity High School
+boys	106		3rd Place Match	1	F	4-3	Owen	Moriarity	Modoc	Desmond	Gilbert	Anderson Union
+boys	106		Cons. Semi	1	F	8-2	Desmond	Gilbert	Anderson Union	Ezra	Scalf	Los Molinos
+boys	106		Cons. Semi	1	F	4-3	Owen	Moriarity	Modoc	Cameron	Teaster	Quincy
+boys	106		Semifinal	0	M	15-5	Jacob	Fay	Los Molinos	Owen	Moriarity	Modoc
+boys	106		Semifinal	0	F	7-0	Damien	Burditt	Trinity High School	Ezra	Scalf	Los Molinos
+boys	106		Quarterfinal	0	F	6-5	Owen	Moriarity	Modoc	Desmond	Gilbert	Anderson Union
+boys	106		Quarterfinal	0	F	2-3	Damien	Burditt	Trinity High School	Cameron	Teaster	Quincy
+boys	113		1st Place Match	0	T	15-0	Jayden	Shea	Quincy	Jason	Wood	Los Molinos
+boys	113		3rd Place Match	1	F	3-6	Emmett	Kroll	Quincy	Octavian	Harrison	Portola Jr./Sr. High School
+boys	113		Cons. Semi	1	F	3-2	Emmett	Kroll	Quincy	Lucas	Craven	Anderson Union
+boys	113		Cons. Semi	1	F	9-1	Octavian	Harrison	Portola Jr./Sr. High School	Layton	Ruth	Central Valley A Team
+boys	113		Semifinal	0	F	3-1	Jason	Wood	Los Molinos	Layton	Ruth	Central Valley A Team
+boys	113		Semifinal	0	M	15-5	Jayden	Shea	Quincy	Emmett	Kroll	Quincy
+boys	113		Quarterfinal	0	D	14-11	Layton	Ruth	Central Valley A Team	Lucas	Craven	Anderson Union
+boys	113		Quarterfinal	0	F	3-0	Jayden	Shea	Quincy	Octavian	Harrison	Portola Jr./Sr. High School
+boys	120		Round 3	0	F	6-0	Trent	Cunningham	Anderson Union	Coltinn	Fain	Anderson Union
+boys	120		Round 3	0	F	3-3	Payton	Bertram	Trinity High School	Sean	Colter	Trinity High School
+boys	120		Round 2	0	F	3-0	Sean	Colter	Trinity High School	Trent	Cunningham	Anderson Union
+boys	120		Round 2	0	F	14-2	Payton	Bertram	Trinity High School	Coltinn	Fain	Anderson Union
+boys	120		Round 1	0	F	0-0	Sean	Colter	Trinity High School	Coltinn	Fain	Anderson Union
+boys	120		Round 1	0	F	3-0	Payton	Bertram	Trinity High School	Trent	Cunningham	Anderson Union
+boys	132		Round 3	0	T	19-3	Gunner	Kramer	Modoc	Von	Whitlock	Modoc
+boys	132		Round 3	0	F	14-2	Christian	Chaves-Sandoval	Modoc	Grant	Christianson	Portola Jr./Sr. High School
+boys	132		Round 2	0	T	21-6	Gunner	Kramer	Modoc	Christian	Chaves-Sandoval	Modoc
+boys	132		Round 2	0	F	3-0	Von	Whitlock	Modoc	Grant	Christianson	Portola Jr./Sr. High School
+boys	132		Round 1	0	F	0-0	Von	Whitlock	Modoc	Christian	Chaves-Sandoval	Modoc
+boys	132		Round 1	0	F	3-0	Gunner	Kramer	Modoc	Grant	Christianson	Portola Jr./Sr. High School
+boys	138		Cons. Round 1	1	T	17-1	Bodee	Hunter	Modoc	Bobby	Mendoza	Portola Jr./Sr. High School
+boys	138		1st Place Match	0	D	15-8	Angelo	Steger	Central Valley A Team	Will	Macfarlane	Fall River
+boys	138		3rd Place Match	1	F	3-0	Charlie	Goodman	Trinity High School	Bodee	Hunter	Modoc
+boys	138		Cons. Semi	1	F	5-3	Charlie	Goodman	Trinity High School	Jesse	Hale	Portola Jr./Sr. High School
+boys	138		Cons. Semi	1	F	11-6	Bodee	Hunter	Modoc	Sunny	Barnes	Los Molinos
+boys	138		Semifinal	0	F	2-3	Angelo	Steger	Central Valley A Team	Sunny	Barnes	Los Molinos
+boys	138		Semifinal	0	F	12-5	Will	Macfarlane	Fall River	Charlie	Goodman	Trinity High School
+boys	138		Quarterfinal	0	F	0-3	Angelo	Steger	Central Valley A Team	Jesse	Hale	Portola Jr./Sr. High School
+boys	138		Quarterfinal	0	F	0-0	Charlie	Goodman	Trinity High School	Bodee	Hunter	Modoc
+boys	138		Quarterfinal	0	F	0-0	Will	Macfarlane	Fall River	Bobby	Mendoza	Portola Jr./Sr. High School
+boys	144		1st Place Match	0	F	4-5	Erech	Morris	Central Valley A Team	Blaze	Gonzales	Anderson Union
+boys	144		3rd Place Match	1	T	18-0	Zeke	Schottel	Burney	Dean	Reuman	Trinity High School
+boys	144		Cons. Semi	1	F	8-7	Zeke	Schottel	Burney	Oscar	Roche	Portola Jr./Sr. High School
+boys	144		Semifinal	0	F	6-0	Erech	Morris	Central Valley A Team	Oscar	Roche	Portola Jr./Sr. High School
+boys	144		Semifinal	0	F	7-0	Blaze	Gonzales	Anderson Union	Dean	Reuman	Trinity High School
+boys	144		Quarterfinal	0	F	0-0	Blaze	Gonzales	Anderson Union	Zeke	Schottel	Burney
+boys	150		Round 3	0	F	3-0	Tristan	Hicks	Trinity High School	Levi	Toaetolu	Modoc
+boys	150		Round 3	0	F	2-7	Connor	Reach	Central Valley A Team	Chase	Ryan	Central Valley B Team
+boys	150		Round 2	0	F	5-3	Levi	Toaetolu	Modoc	Chase	Ryan	Central Valley B Team
+boys	150		Round 2	0	F	3-0	Tristan	Hicks	Trinity High School	Connor	Reach	Central Valley A Team
+boys	150		Round 1	0	F	0-0	Tristan	Hicks	Trinity High School	Chase	Ryan	Central Valley B Team
+boys	150		Round 1	0	F	0-0	Levi	Toaetolu	Modoc	Connor	Reach	Central Valley A Team
+boys	157		Cons. Round 1	1	F	4-0	Noah	Reach	Central Valley A Team	Tanner	Duxbury	Central Valley B Team
+boys	157		Cons. Round 1	1	F	3-0	Malachi	Tucker	Modoc	Nikolas	Chester	Etna Union
+boys	157		1st Place Match	0	D	9-2	Dakota	Lewis	Portola Jr./Sr. High School	Garrett	Beal	Etna Union
+boys	157		3rd Place Match	1	M	16-3	Caden	Ferrari	Los Molinos	Noah	Reach	Central Valley A Team
+boys	157		Cons. Semi	1	F	7-0	Noah	Reach	Central Valley A Team	Josiah	Emerson	Anderson Union
+boys	157		Cons. Semi	1	F	3-3	Caden	Ferrari	Los Molinos	Malachi	Tucker	Modoc
+boys	157		Semifinal	0	D	14-12	Dakota	Lewis	Portola Jr./Sr. High School	Caden	Ferrari	Los Molinos
+boys	157		Semifinal	0	F	3-4	Garrett	Beal	Etna Union	Josiah	Emerson	Anderson Union
+boys	157		Quarterfinal	0	M	17-3	Caden	Ferrari	Los Molinos	Noah	Reach	Central Valley A Team
+boys	157		Quarterfinal	0	T	22-4	Dakota	Lewis	Portola Jr./Sr. High School	Tanner	Duxbury	Central Valley B Team
+boys	157		Quarterfinal	0	F	3-0	Garrett	Beal	Etna Union	Nikolas	Chester	Etna Union
+boys	157		Quarterfinal	0	F	11-3	Josiah	Emerson	Anderson Union	Malachi	Tucker	Modoc
+boys	165		Cons. Round 1	1	F	11-3	Andy	Lievsay	Trinity High School	Abel	Edwards	Central Valley A Team
+boys	165		1st Place Match	0	F	3-0	Lincoln	Main	Modoc	Ramsey	Pedotti	Modoc
+boys	165		3rd Place Match	1	F	3-0	Luke	Kennedy	Los Molinos	Brook	Bonner	Central Valley B Team
+boys	165		Cons. Semi	1	F	6-1	Luke	Kennedy	Los Molinos	Andy	Lievsay	Trinity High School
+boys	165		Cons. Semi	1	F	3-0	Brook	Bonner	Central Valley B Team	Cameron	Cusworth	Burney
+boys	165		Semifinal	0	F	3-0	Ramsey	Pedotti	Modoc	Cameron	Cusworth	Burney
+boys	165		Semifinal	0	F	2-7	Lincoln	Main	Modoc	Luke	Kennedy	Los Molinos
+boys	165		Quarterfinal	0	F	6-7	Ramsey	Pedotti	Modoc	Andy	Lievsay	Trinity High School
+boys	165		Quarterfinal	0	DQ	0-0	Cameron	Cusworth	Burney	Abel	Edwards	Central Valley A Team
+boys	165		Quarterfinal	0	F	0-0	Luke	Kennedy	Los Molinos	Brook	Bonner	Central Valley B Team
+boys	175		1st Place Match	0	F	5-0	Isaac	Faulkner	Trinity High School	Cobin	Moon	Los Molinos
+boys	175		3rd Place Match	1	F	3-0	Dale	O`Neil	Modoc	Jace	Hernandez	Central Valley A Team
+boys	175		Cons. Semi	1	F	10-1	Jace	Hernandez	Central Valley A Team	Osten	Macias	Central Valley B Team
+boys	175		Semifinal	0	F	9-2	Cobin	Moon	Los Molinos	Jace	Hernandez	Central Valley A Team
+boys	175		Semifinal	0	T	18-2	Isaac	Faulkner	Trinity High School	Dale	O`Neil	Modoc
+boys	175		Quarterfinal	0	F	9-2	Dale	O`Neil	Modoc	Osten	Macias	Central Valley B Team
+boys	190		Cons. Round 1	1	F	7-0	Ray	Goodale	Portola Jr./Sr. High School	Dean	Carpenter	Trinity High School
+boys	190		1st Place Match	0	F	3-0	Vanden	Main	Modoc	Logan	Wearin	Portola Jr./Sr. High School
+boys	190		3rd Place Match	1	F	5-3	Ray	Goodale	Portola Jr./Sr. High School	Gage	Barrow	Trinity High School
+boys	190		Cons. Semi	1	F	5-6	Gage	Barrow	Trinity High School	Noble	Martin	Central Valley A Team
+boys	190		Cons. Semi	1	F	10-0	Ray	Goodale	Portola Jr./Sr. High School	Aydan	Wood	Modoc
+boys	190		Semifinal	0	F	3-0	Logan	Wearin	Portola Jr./Sr. High School	Aydan	Wood	Modoc
+boys	190		Semifinal	0	F	13-1	Vanden	Main	Modoc	Gage	Barrow	Trinity High School
+boys	190		Quarterfinal	0	F	0-0	Aydan	Wood	Modoc	Noble	Martin	Central Valley A Team
+boys	190		Quarterfinal	0	F	4-3	Gage	Barrow	Trinity High School	Dean	Carpenter	Trinity High School
+boys	190		Quarterfinal	0	F	3-0	Vanden	Main	Modoc	Ray	Goodale	Portola Jr./Sr. High School
+boys	215		1st Place Match	0	F	8-2	Thomas	Vierra	Central Valley A Team	Alex	Roberts	Trinity High School
+boys	215		3rd Place Match	1	F	7-0	Wyatt	Ingram	Modoc	Landyn	Joiner	Anderson Union
+boys	215		Cons. Semi	1	FF	0-0	Landyn	Joiner	Anderson Union	Alikhan	`Ali` Kumarovich Sulawnov	Quincy
+boys	215		Cons. Semi	1	F	3-0	Wyatt	Ingram	Modoc	Jonah	Tellez	Los Molinos
+boys	215		Semifinal	0	F	7-7	Thomas	Vierra	Central Valley A Team	Wyatt	Ingram	Modoc
+boys	215		Semifinal	0	F	3-0	Alex	Roberts	Trinity High School	Alikhan	`Ali` Kumarovich Sulawnov	Quincy
+boys	215		Quarterfinal	0	F	5-0	Thomas	Vierra	Central Valley A Team	Landyn	Joiner	Anderson Union
+boys	215		Quarterfinal	0	F	3-0	Alikhan	`Ali` Kumarovich Sulawnov	Quincy	Jonah	Tellez	Los Molinos
+boys	285		Cons. Round 1	1	F	3-0	Cayden	King-Bethel	Central Valley B Team	Mateo	Najera	Portola Jr./Sr. High School
+boys	285		1st Place Match	0	F	3-0	Vincent	Steger	Central Valley A Team	Nickolas	Estep	Trinity High School
+boys	285		3rd Place Match	1	F	9-0	James	Ricky	Portola Jr./Sr. High School	Adian	Rodgers	Central Valley B Team
+boys	285		Cons. Semi	1	D	9-5	Adian	Rodgers	Central Valley B Team	Cayden	King-Bethel	Central Valley B Team
+boys	285		Cons. Semi	1	F	3-1	James	Ricky	Portola Jr./Sr. High School	Phillip	Vue	Los Molinos
+boys	285		Semifinal	0	F	3-0	Nickolas	Estep	Trinity High School	James	Ricky	Portola Jr./Sr. High School
+boys	285		Semifinal	0	F	3-0	Vincent	Steger	Central Valley A Team	Adian	Rodgers	Central Valley B Team
+boys	285		Quarterfinal	0	F	9-4	Nickolas	Estep	Trinity High School	Cayden	King-Bethel	Central Valley B Team
+boys	285		Quarterfinal	0	F	17-8	James	Ricky	Portola Jr./Sr. High School	Mateo	Najera	Portola Jr./Sr. High School
+boys	285		Quarterfinal	0	F	3-0	Adian	Rodgers	Central Valley B Team	Phillip	Vue	Los Molinos
+girls	135		3rd Place Match	1	F	5-2	Sophia	Isbell	Trinity High School	Emmaline	Lyons	Trinity High School
+girls	135		Cons. Semi	1	F	3-0	Emmaline	Lyons	Trinity High School	Alisha	Young	Central Valley A Team
+girls	135		1st Place Match	0	F	3-0	Gracelynn	Morris	Central Valley A Team	Jocelyn	Williams	Portola Jr./Sr. High School
+girls	135		Semifinal	0	F	0-3	Jocelyn	Williams	Portola Jr./Sr. High School	Alisha	Young	Central Valley A Team
+girls	135		Semifinal	0	F	12-0	Gracelynn	Morris	Central Valley A Team	Sophia	Isbell	Trinity High School
+girls	135		Quarterfinal	0	F	3-0	Sophia	Isbell	Trinity High School	Emmaline	Lyons	Trinity High School

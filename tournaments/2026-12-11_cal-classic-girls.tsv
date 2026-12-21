@@ -1,0 +1,290 @@
+# event: GIRLS CAL Classic 2026 (Reedley High School, Reedley)
+# date: 2026-12-11
+# source: flowrestling event-hub 16462184, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	F	3-1	Kelis	Tucker	Parlier	Ximena	Rodriguez	Dos Palos
+girls	100	56	Quarterfinal	0	F	5-0	Zada	Contreras	Sanger A	Kelis	Tucker	Parlier
+girls	100	57	Quarterfinal	0	D	10-6	Star	Miranda	Mt. Whitney	Maria	Sahagun	Redwood
+girls	100	58	Quarterfinal	0	F	11-0	Evelyn	Solis-Granados	Mission Oaks A	Samantha	Duran	Sanger B
+girls	100	59	Quarterfinal	0	F	3-0	Camila	Ramos	Reedley	Arianna	Welch	Morro Bay
+girls	100	126	Cons. Round 2	1	F	5-8	Arianna	Welch	Morro Bay	Ximena	Rodriguez	Dos Palos
+girls	100	163	Semifinal	0	T	17-1	Zada	Contreras	Sanger A	Star	Miranda	Mt. Whitney
+girls	100	164	Semifinal	0	F	8-0	Evelyn	Solis-Granados	Mission Oaks A	Camila	Ramos	Reedley
+girls	100	165	Cons. Round 3	1	F	3-4	Samantha	Duran	Sanger B	Arianna	Welch	Morro Bay
+girls	100	166	Cons. Round 3	1	F	6-0	Maria	Sahagun	Redwood	Kelis	Tucker	Parlier
+girls	100	217	Cons. Semi	1	F	3-0	Samantha	Duran	Sanger B	Star	Miranda	Mt. Whitney
+girls	100	218	Cons. Semi	1	F	3-3	Camila	Ramos	Reedley	Maria	Sahagun	Redwood
+girls	100	246	1st Place Match	0	F	7-2	Zada	Contreras	Sanger A	Evelyn	Solis-Granados	Mission Oaks A
+girls	100	247	3rd Place Match	1	M	10-2	Camila	Ramos	Reedley	Samantha	Duran	Sanger B
+girls	100	248	5th Place Match	1	F	6-6	Star	Miranda	Mt. Whitney	Maria	Sahagun	Redwood
+girls	105	2	Champ. Round 1	0	F	4-0	Amarise	Pecina	Sanger A	Natalie	Macias	Ceasar Chavez
+girls	105	3	Champ. Round 1	0	F	3-0	Aaliyah	Mota	El Diamonte	Fatima	Goncalves	Dos Palos
+girls	105	4	Champ. Round 1	0	F	3-0	Leilani	Ulyanna Valencia	Reedley	Charlotte	Werner	Corcoran
+girls	105	5	Champ. Round 1	0	F	13-2	Julissa	Lara	Ceasar Chavez	Daniella	Velasquez	Caruthers
+girls	105	60	Quarterfinal	0	T	15-0	Ellie	Hernandez	Redwood	Amarise	Pecina	Sanger A
+girls	105	61	Quarterfinal	0	F	3-0	Alina	Espinola	Chowchilla	Aaliyah	Mota	El Diamonte
+girls	105	62	Quarterfinal	0	F	12-9	Kaitlyn	Arevalo	Mission Oaks A	Leilani	Ulyanna Valencia	Reedley
+girls	105	63	Quarterfinal	0	F	3-0	Jocelyn	Arambula	Golden Valley	Julissa	Lara	Ceasar Chavez
+girls	105	127	Cons. Round 2	1	F	9-3	Julissa	Lara	Ceasar Chavez	Natalie	Macias	Ceasar Chavez
+girls	105	128	Cons. Round 2	1	F	0-0	Leilani	Ulyanna Valencia	Reedley	Fatima	Goncalves	Dos Palos
+girls	105	129	Cons. Round 2	1	F	3-0	Charlotte	Werner	Corcoran	Aaliyah	Mota	El Diamonte
+girls	105	130	Cons. Round 2	1	F	6-3	Amarise	Pecina	Sanger A	Daniella	Velasquez	Caruthers
+girls	105	167	Semifinal	0	F	2-3	Ellie	Hernandez	Redwood	Alina	Espinola	Chowchilla
+girls	105	168	Semifinal	0	F	3-0	Jocelyn	Arambula	Golden Valley	Kaitlyn	Arevalo	Mission Oaks A
+girls	105	169	Cons. Round 3	1	M	10-2	Julissa	Lara	Ceasar Chavez	Leilani	Ulyanna Valencia	Reedley
+girls	105	170	Cons. Round 3	1	F	4-0	Amarise	Pecina	Sanger A	Charlotte	Werner	Corcoran
+girls	105	219	Cons. Semi	1	F	0-0	Alina	Espinola	Chowchilla	Julissa	Lara	Ceasar Chavez
+girls	105	220	Cons. Semi	1	F	5-6	Amarise	Pecina	Sanger A	Kaitlyn	Arevalo	Mission Oaks A
+girls	105	249	1st Place Match	0	F	6-1	Ellie	Hernandez	Redwood	Jocelyn	Arambula	Golden Valley
+girls	105	250	3rd Place Match	1	M	14-5	Amarise	Pecina	Sanger A	Alina	Espinola	Chowchilla
+girls	105	251	5th Place Match	1	FF	0-0	Kaitlyn	Arevalo	Mission Oaks A	Julissa	Lara	Ceasar Chavez
+girls	110	6	Champ. Round 1	0	F	3-0	Erabella	Castro	Mission Oaks A	yoselin	hernandez	Dos Palos
+girls	110	7	Champ. Round 1	0	INJ	0-0	Kayla	Gamboa	Ceasar Chavez	Ximena	Moreno	Sanger B
+girls	110	8	Champ. Round 1	0	F	4-0	Destiny	Morales	Dinuba	Mikayla	Tello	El Diamonte
+girls	110	9	Champ. Round 1	0	F	20-14	Elizabeth	Gomez	Chowchilla	Annalee	Avina	Mt. Whitney
+girls	110	10	Champ. Round 1	0	F	12-6	Samantha	Guzman	Coalinga	Alexis	Ramos	Golden Valley
+girls	110	11	Champ. Round 1	0	F	2-4	Dezirae	See	Mission Oaks B	Leslie	Montano	Reedley
+girls	110	12	Champ. Round 1	0	F	3-0	Jaylene	Reyes	Sanger A	Kaylee	Lara	Firebaugh
+girls	110	13	Champ. Round 1	0	F	13-1	Mia	Caro	Redwood	Gemma	Arreola	Sanger B
+girls	110	64	Quarterfinal	0	F	6-1	Erabella	Castro	Mission Oaks A	Kayla	Gamboa	Ceasar Chavez
+girls	110	65	Quarterfinal	0	F	8-2	Elizabeth	Gomez	Chowchilla	Destiny	Morales	Dinuba
+girls	110	66	Quarterfinal	0	F	6-0	Samantha	Guzman	Coalinga	Dezirae	See	Mission Oaks B
+girls	110	67	Quarterfinal	0	M	10-2	Mia	Caro	Redwood	Jaylene	Reyes	Sanger A
+girls	110	68	Cons. Round 1	1	INJ	0-0	yoselin	hernandez	Dos Palos	Ximena	Moreno	Sanger B
+girls	110	69	Cons. Round 1	1	F	2-3	Annalee	Avina	Mt. Whitney	Mikayla	Tello	El Diamonte
+girls	110	70	Cons. Round 1	1	F	3-0	Alexis	Ramos	Golden Valley	Leslie	Montano	Reedley
+girls	110	71	Cons. Round 1	1	F	2-7	Gemma	Arreola	Sanger B	Kaylee	Lara	Firebaugh
+girls	110	131	Cons. Round 2	1	F	0-0	Jaylene	Reyes	Sanger A	yoselin	hernandez	Dos Palos
+girls	110	132	Cons. Round 2	1	F	3-0	Annalee	Avina	Mt. Whitney	Dezirae	See	Mission Oaks B
+girls	110	133	Cons. Round 2	1	F	6-0	Destiny	Morales	Dinuba	Alexis	Ramos	Golden Valley
+girls	110	134	Cons. Round 2	1	F	3-0	Kayla	Gamboa	Ceasar Chavez	Gemma	Arreola	Sanger B
+girls	110	171	Semifinal	0	F	2-4	Erabella	Castro	Mission Oaks A	Elizabeth	Gomez	Chowchilla
+girls	110	172	Semifinal	0	T	17-2	Mia	Caro	Redwood	Samantha	Guzman	Coalinga
+girls	110	173	Cons. Round 3	1	F	8-0	Jaylene	Reyes	Sanger A	Annalee	Avina	Mt. Whitney
+girls	110	174	Cons. Round 3	1	F	10-1	Kayla	Gamboa	Ceasar Chavez	Destiny	Morales	Dinuba
+girls	110	221	Cons. Semi	1	T	16-1	Elizabeth	Gomez	Chowchilla	Jaylene	Reyes	Sanger A
+girls	110	222	Cons. Semi	1	F	0-0	Kayla	Gamboa	Ceasar Chavez	Samantha	Guzman	Coalinga
+girls	110	252	1st Place Match	0	M	8-0	Mia	Caro	Redwood	Erabella	Castro	Mission Oaks A
+girls	110	253	3rd Place Match	1	F	6-6	Elizabeth	Gomez	Chowchilla	Kayla	Gamboa	Ceasar Chavez
+girls	110	254	5th Place Match	1	F	3-5	Jaylene	Reyes	Sanger A	Samantha	Guzman	Coalinga
+girls	115	14	Champ. Round 1	0	F	3-0	Victoria	Arredando	Mission Oaks B	Paula	Castillo	Santa Yanez
+girls	115	72	Quarterfinal	0	F	14-1	Emily	Gonzales	Ceasar Chavez	Victoria	Arredando	Mission Oaks B
+girls	115	73	Quarterfinal	0	F	4-3	Lilian	Ellis	Sanger A	Jillian	Morris	Mt. Whitney
+girls	115	74	Quarterfinal	0	F	3-0	Persephine	Ramirez	El Diamonte	Katelyn	Rios	Mission Oaks A
+girls	115	75	Quarterfinal	0	F	3-0	Presley	Blevins	Hoover	Delilah	Rodriguez	Caruthers
+girls	115	135	Cons. Round 2	1	F	6-1	Delilah	Rodriguez	Caruthers	Paula	Castillo	Santa Yanez
+girls	115	175	Semifinal	0	F	5-0	Emily	Gonzales	Ceasar Chavez	Lilian	Ellis	Sanger A
+girls	115	176	Semifinal	0	F	0-3	Persephine	Ramirez	El Diamonte	Presley	Blevins	Hoover
+girls	115	177	Cons. Round 3	1	F	2-3	Katelyn	Rios	Mission Oaks A	Delilah	Rodriguez	Caruthers
+girls	115	178	Cons. Round 3	1	F	7-0	Jillian	Morris	Mt. Whitney	Victoria	Arredando	Mission Oaks B
+girls	115	223	Cons. Semi	1	F	3-0	Lilian	Ellis	Sanger A	Katelyn	Rios	Mission Oaks A
+girls	115	224	Cons. Semi	1	F	6-0	Jillian	Morris	Mt. Whitney	Presley	Blevins	Hoover
+girls	115	255	1st Place Match	0	F	3-0	Emily	Gonzales	Ceasar Chavez	Persephine	Ramirez	El Diamonte
+girls	115	256	3rd Place Match	1	D	12-10	Jillian	Morris	Mt. Whitney	Lilian	Ellis	Sanger A
+girls	115	257	5th Place Match	1	F	2-3	Presley	Blevins	Hoover	Katelyn	Rios	Mission Oaks A
+girls	120	15	Champ. Round 1	0	F	13-1	Gabrielle	Caro	Redwood	Melanie	Gonzalez-Vizcarra	Chowchilla
+girls	120	16	Champ. Round 1	0	F	3-0	Amber	David	El Diamonte	Riley	Hernandez	Corcoran
+girls	120	17	Champ. Round 1	0	M	18-5	Chanel	Sisyan	Reedley	Dayaceli	Guzman	Sanger B
+girls	120	18	Champ. Round 1	0	F	6-3	Giselle	Padilla	Mission Oaks B	Elizabeth	Ibarra	Sanger B
+girls	120	19	Champ. Round 1	0	F	3-0	Miriam	Herevia	Dinuba	Mia	Guillen Rosas	Orange Cove
+girls	120	20	Champ. Round 1	0	F	3-0	Olivia	Toone	Corcoran	Everly	Bardonnex	Mission Oaks A
+girls	120	21	Champ. Round 1	0	F	7-0	Emery	German	Dos Palos	Gracie	White	Mission Oaks B
+girls	120	22	Champ. Round 1	0	F	3-0	Madison	Munoz	Sanger A	Mariah	Taguada	Caruthers
+girls	120	76	Quarterfinal	0	F	3-0	Gabrielle	Caro	Redwood	Amber	David	El Diamonte
+girls	120	77	Quarterfinal	0	F	3-0	Giselle	Padilla	Mission Oaks B	Chanel	Sisyan	Reedley
+girls	120	78	Quarterfinal	0	F	3-0	Miriam	Herevia	Dinuba	Olivia	Toone	Corcoran
+girls	120	79	Quarterfinal	0	D	12-8	Emery	German	Dos Palos	Madison	Munoz	Sanger A
+girls	120	80	Cons. Round 1	1	F	7-0	Melanie	Gonzalez-Vizcarra	Chowchilla	Riley	Hernandez	Corcoran
+girls	120	81	Cons. Round 1	1	F	9-0	Dayaceli	Guzman	Sanger B	Elizabeth	Ibarra	Sanger B
+girls	120	82	Cons. Round 1	1	F	3-0	Everly	Bardonnex	Mission Oaks A	Mia	Guillen Rosas	Orange Cove
+girls	120	83	Cons. Round 1	1	F	7-0	Mariah	Taguada	Caruthers	Gracie	White	Mission Oaks B
+girls	120	136	Cons. Round 2	1	F	3-0	Madison	Munoz	Sanger A	Melanie	Gonzalez-Vizcarra	Chowchilla
+girls	120	137	Cons. Round 2	1	F	10-0	Olivia	Toone	Corcoran	Dayaceli	Guzman	Sanger B
+girls	120	138	Cons. Round 2	1	F	9-0	Everly	Bardonnex	Mission Oaks A	Chanel	Sisyan	Reedley
+girls	120	139	Cons. Round 2	1	F	2-10	Mariah	Taguada	Caruthers	Amber	David	El Diamonte
+girls	120	179	Semifinal	0	F	3-0	Gabrielle	Caro	Redwood	Giselle	Padilla	Mission Oaks B
+girls	120	180	Semifinal	0	F	5-6	Emery	German	Dos Palos	Miriam	Herevia	Dinuba
+girls	120	181	Cons. Round 3	1	F	10-0	Madison	Munoz	Sanger A	Olivia	Toone	Corcoran
+girls	120	182	Cons. Round 3	1	F	5-0	Everly	Bardonnex	Mission Oaks A	Mariah	Taguada	Caruthers
+girls	120	225	Cons. Semi	1	F	7-0	Madison	Munoz	Sanger A	Giselle	Padilla	Mission Oaks B
+girls	120	226	Cons. Semi	1	F	0-0	Miriam	Herevia	Dinuba	Everly	Bardonnex	Mission Oaks A
+girls	120	258	1st Place Match	0	F	13-14	Gabrielle	Caro	Redwood	Emery	German	Dos Palos
+girls	120	259	3rd Place Match	1	F	10-0	Madison	Munoz	Sanger A	Miriam	Herevia	Dinuba
+girls	120	260	5th Place Match	1	F	4-3	Everly	Bardonnex	Mission Oaks A	Giselle	Padilla	Mission Oaks B
+girls	125	23	Champ. Round 1	0	F	3-0	Guadalupe	Molina	Orosi	Scarlett	Rios	Sanger A
+girls	125	24	Champ. Round 1	0	F	8-6	Jasmine	Martinez Juarez	Orange Cove	Stefani	Aceves	Sanger B
+girls	125	25	Champ. Round 1	0	F	3-0	Zikora	Malone	Golden Valley	Lesly	Pineda	Caruthers
+girls	125	26	Champ. Round 1	0	F	5-0	Renae	Payne	Mission Oaks B	Leila	Burgess	Sanger B
+girls	125	84	Quarterfinal	0	F	3-0	Nahela	Jamaleddin	Corcoran	Guadalupe	Molina	Orosi
+girls	125	85	Quarterfinal	0	F	5-0	Aubrey	Flores	Mission Oaks A	Jasmine	Martinez Juarez	Orange Cove
+girls	125	86	Quarterfinal	0	F	3-0	Jocelyn	Ochoa	Reedley	Zikora	Malone	Golden Valley
+girls	125	87	Quarterfinal	0	F	13-0	Yaneli	Castelan	Coalinga	Renae	Payne	Mission Oaks B
+girls	125	140	Cons. Round 2	1	F	2-0	Renae	Payne	Mission Oaks B	Scarlett	Rios	Sanger A
+girls	125	141	Cons. Round 2	1	F	3-0	Zikora	Malone	Golden Valley	Stefani	Aceves	Sanger B
+girls	125	142	Cons. Round 2	1	F	9-1	Jasmine	Martinez Juarez	Orange Cove	Lesly	Pineda	Caruthers
+girls	125	143	Cons. Round 2	1	F	6-0	Guadalupe	Molina	Orosi	Leila	Burgess	Sanger B
+girls	125	183	Semifinal	0	D	10-8	Nahela	Jamaleddin	Corcoran	Aubrey	Flores	Mission Oaks A
+girls	125	184	Semifinal	0	F	5-2	Jocelyn	Ochoa	Reedley	Yaneli	Castelan	Coalinga
+girls	125	185	Cons. Round 3	1	F	8-0	Zikora	Malone	Golden Valley	Renae	Payne	Mission Oaks B
+girls	125	186	Cons. Round 3	1	FF	0-0	Guadalupe	Molina	Orosi	Jasmine	Martinez Juarez	Orange Cove
+girls	125	227	Cons. Semi	1	F	3-0	Zikora	Malone	Golden Valley	Aubrey	Flores	Mission Oaks A
+girls	125	228	Cons. Semi	1	D	8-5	Yaneli	Castelan	Coalinga	Guadalupe	Molina	Orosi
+girls	125	261	1st Place Match	0	F	4-0	Jocelyn	Ochoa	Reedley	Nahela	Jamaleddin	Corcoran
+girls	125	262	3rd Place Match	1	F	14-0	Yaneli	Castelan	Coalinga	Zikora	Malone	Golden Valley
+girls	125	263	5th Place Match	1	F	9-4	Guadalupe	Molina	Orosi	Aubrey	Flores	Mission Oaks A
+girls	130	27	Champ. Round 1	0	F	2-0	Jovana	Rodriguez	Lindsay	Ozara	Rodriguez	Mission Oaks B
+girls	130	28	Champ. Round 1	0	F	2-3	Makayla	Rajskup	Sanger B	Analeah	Macias	Parlier
+girls	130	88	Quarterfinal	0	F	15-2	Kenzie	Herrera	Reedley	Jovana	Rodriguez	Lindsay
+girls	130	89	Quarterfinal	0	F	2-3	Mikaela	Parker	Sanger B	Arisbeth	Garcia	Lindsay
+girls	130	90	Quarterfinal	0	F	6-0	Klaryssa	Rodriguez	El Diamonte	Gabrielle	Payne	Mission Oaks A
+girls	130	91	Quarterfinal	0	F	18-5	Neveah	Arredondo	Sanger A	Makayla	Rajskup	Sanger B
+girls	130	144	Cons. Round 2	1	F	7-0	Makayla	Rajskup	Sanger B	Ozara	Rodriguez	Mission Oaks B
+girls	130	145	Cons. Round 2	1	F	13-12	Jovana	Rodriguez	Lindsay	Analeah	Macias	Parlier
+girls	130	187	Semifinal	0	F	9-2	Kenzie	Herrera	Reedley	Mikaela	Parker	Sanger B
+girls	130	188	Semifinal	0	M	9-0	Neveah	Arredondo	Sanger A	Klaryssa	Rodriguez	El Diamonte
+girls	130	189	Cons. Round 3	1	F	12-0	Gabrielle	Payne	Mission Oaks A	Makayla	Rajskup	Sanger B
+girls	130	190	Cons. Round 3	1	F	0-0	Arisbeth	Garcia	Lindsay	Jovana	Rodriguez	Lindsay
+girls	130	229	Cons. Semi	1	F	12-1	Gabrielle	Payne	Mission Oaks A	Mikaela	Parker	Sanger B
+girls	130	230	Cons. Semi	1	F	7-0	Klaryssa	Rodriguez	El Diamonte	Arisbeth	Garcia	Lindsay
+girls	130	264	1st Place Match	0	D	6-1	Kenzie	Herrera	Reedley	Neveah	Arredondo	Sanger A
+girls	130	265	3rd Place Match	1	F	6-0	Gabrielle	Payne	Mission Oaks A	Klaryssa	Rodriguez	El Diamonte
+girls	130	266	5th Place Match	1	D	7-6	Arisbeth	Garcia	Lindsay	Mikaela	Parker	Sanger B
+girls	135	52	Quarterfinal	0	F	3-0	Bennedetta	Weddell	Redwood	Karina	Lugo	Mt. Whitney
+girls	135	53	Quarterfinal	0	F	3-0	Destiny	Juarez	Sanger A	Leslie	Hernandez	Lindsay
+girls	135	54	Quarterfinal	0	F	6-0	Julianna	Dean	Reedley	Alysha	Zarate	Sanger B
+girls	135	55	Quarterfinal	0	F	3-0	Jasell	Hernandez	Mt. Whitney	Ariana	Mercado	Golden Valley
+girls	135	122	Semifinal	0	F	3-0	Bennedetta	Weddell	Redwood	Destiny	Juarez	Sanger A
+girls	135	123	Semifinal	0	F	2-7	Jasell	Hernandez	Mt. Whitney	Julianna	Dean	Reedley
+girls	135	124	Cons. Round 1	1	F	3-0	Karina	Lugo	Mt. Whitney	Leslie	Hernandez	Lindsay
+girls	135	125	Cons. Round 1	1	INJ	0-0	Ariana	Mercado	Golden Valley	Alysha	Zarate	Sanger B
+girls	135	215	Cons. Semi	1	F	0-0	Julianna	Dean	Reedley	Karina	Lugo	Mt. Whitney
+girls	135	216	Cons. Semi	1	F	11-0	Ariana	Mercado	Golden Valley	Destiny	Juarez	Sanger A
+girls	135	243	1st Place Match	0	F	7-0	Jasell	Hernandez	Mt. Whitney	Bennedetta	Weddell	Redwood
+girls	135	244	3rd Place Match	1	D	14-7	Ariana	Mercado	Golden Valley	Julianna	Dean	Reedley
+girls	135	245	5th Place Match	1	F	0-3	Destiny	Juarez	Sanger A	Karina	Lugo	Mt. Whitney
+girls	140	29	Champ. Round 1	0	F	3-1	Camila	Bernaga	Sanger A	Alicia	Campa	Firebaugh
+girls	140	92	Quarterfinal	0	F	3-0	Madeline	Bridgeford	Reedley	Jasmine	McClain	Coalinga
+girls	140	93	Quarterfinal	0	F	7-6	Alisia	Velazquez	Reedley	brenda	verdeja	Dos Palos
+girls	140	94	Quarterfinal	0	F	3-0	Camila	Bernaga	Sanger A	Alondra	Vasquez	Ceasar Chavez
+girls	140	95	Quarterfinal	0	F	6-1	Gracyn	Valdez	El Diamonte	Genesis	Cruz	Sanger B
+girls	140	146	Cons. Round 2	1	F	3-0	Alicia	Campa	Firebaugh	brenda	verdeja	Dos Palos
+girls	140	191	Semifinal	0	F	3-0	Madeline	Bridgeford	Reedley	Alisia	Velazquez	Reedley
+girls	140	192	Semifinal	0	F	3-0	Gracyn	Valdez	El Diamonte	Camila	Bernaga	Sanger A
+girls	140	193	Cons. Round 3	1	F	3-0	Alondra	Vasquez	Ceasar Chavez	Genesis	Cruz	Sanger B
+girls	140	194	Cons. Round 3	1	F	3-0	Alicia	Campa	Firebaugh	Jasmine	McClain	Coalinga
+girls	140	231	Cons. Semi	1	F	3-0	Alondra	Vasquez	Ceasar Chavez	Alisia	Velazquez	Reedley
+girls	140	232	Cons. Semi	1	F	7-0	Camila	Bernaga	Sanger A	Alicia	Campa	Firebaugh
+girls	140	267	1st Place Match	0	F	7-0	Gracyn	Valdez	El Diamonte	Madeline	Bridgeford	Reedley
+girls	140	268	3rd Place Match	1	F	9-0	Camila	Bernaga	Sanger A	Alondra	Vasquez	Ceasar Chavez
+girls	140	269	5th Place Match	1	F	16-2	Alicia	Campa	Firebaugh	Alisia	Velazquez	Reedley
+girls	145	30	Champ. Round 1	0	F	13-4	Seriah	Santibanes	Sanger A	Arlene	Moso	Mission Oaks B
+girls	145	31	Champ. Round 1	0	F	2-3	Donna	Torres	Corcoran	Bella	Maciel	Reedley
+girls	145	96	Quarterfinal	0	INJ	12-4	Seriah	Santibanes	Sanger A	Caroline	Jimenez	Dinuba
+girls	145	97	Quarterfinal	0	F	7-0	Gricelda	Carreon	Redwood	Skylar	Anderson	Mission Oaks A
+girls	145	98	Quarterfinal	0	F	3-0	Patricia	Arroyo	Reedley	Nina	Bovadillo	Hoover
+girls	145	99	Quarterfinal	0	F	4-3	Dallana	Margarito	Santa Yanez	Donna	Torres	Corcoran
+girls	145	147	Cons. Round 2	1	F	7-0	Arlene	Moso	Mission Oaks B	Donna	Torres	Corcoran
+girls	145	148	Cons. Round 2	1	INJ	0-0	Bella	Maciel	Reedley	Caroline	Jimenez	Dinuba
+girls	145	195	Semifinal	0	F	10-6	Seriah	Santibanes	Sanger A	Gricelda	Carreon	Redwood
+girls	145	196	Semifinal	0	F	11-0	Patricia	Arroyo	Reedley	Dallana	Margarito	Santa Yanez
+girls	145	197	Cons. Round 3	1	F	3-0	Arlene	Moso	Mission Oaks B	Nina	Bovadillo	Hoover
+girls	145	198	Cons. Round 3	1	F	6-0	Skylar	Anderson	Mission Oaks A	Bella	Maciel	Reedley
+girls	145	233	Cons. Semi	1	F	2-0	Gricelda	Carreon	Redwood	Arlene	Moso	Mission Oaks B
+girls	145	234	Cons. Semi	1	T	17-1	Dallana	Margarito	Santa Yanez	Skylar	Anderson	Mission Oaks A
+girls	145	270	1st Place Match	0	F	3-0	Patricia	Arroyo	Reedley	Seriah	Santibanes	Sanger A
+girls	145	271	3rd Place Match	1	F	6-1	Dallana	Margarito	Santa Yanez	Gricelda	Carreon	Redwood
+girls	145	272	5th Place Match	1	F	3-0	Skylar	Anderson	Mission Oaks A	Arlene	Moso	Mission Oaks B
+girls	155	32	Champ. Round 1	0	F	3-0	Iris	Peralta	Coalinga	Brittany	Chavez	Morro Bay
+girls	155	33	Champ. Round 1	0	T	21-5	Nicole	Melchor	Orosi	Kimberly	Romero	Sanger B
+girls	155	34	Champ. Round 1	0	F	3-0	Andrea	Garcia	Santa Yanez	Ariana	Lemus	Reedley
+girls	155	35	Champ. Round 1	0	F	3-0	Maria	Linan	Mission Oaks A	Camila	Melendez	Mission Oaks B
+girls	155	36	Champ. Round 1	0	F	6-0	Crystal	Lopez	Coalinga	Girlany	Zapata Jarquin	Mission Oaks B
+girls	155	100	Quarterfinal	0	F	3-0	Jayde	Dominguez	Corcoran	Iris	Peralta	Coalinga
+girls	155	101	Quarterfinal	0	F	11-0	Nicole	Melchor	Orosi	Andrea	Garcia	Santa Yanez
+girls	155	102	Quarterfinal	0	F	0-0	Allyana	Reyes	Sanger A	Maria	Linan	Mission Oaks A
+girls	155	103	Quarterfinal	0	F	2-3	Crystal	Lopez	Coalinga	Geneaja	Hayes	Hoover
+girls	155	104	Cons. Round 1	1	F	0-0	Ariana	Lemus	Reedley	Kimberly	Romero	Sanger B
+girls	155	149	Cons. Round 2	1	F	3-0	Geneaja	Hayes	Hoover	Brittany	Chavez	Morro Bay
+girls	155	150	Cons. Round 2	1	F	3-0	Ariana	Lemus	Reedley	Maria	Linan	Mission Oaks A
+girls	155	151	Cons. Round 2	1	F	5-0	Andrea	Garcia	Santa Yanez	Camila	Melendez	Mission Oaks B
+girls	155	152	Cons. Round 2	1	F	3-0	Iris	Peralta	Coalinga	Girlany	Zapata Jarquin	Mission Oaks B
+girls	155	199	Semifinal	0	F	6-3	Nicole	Melchor	Orosi	Jayde	Dominguez	Corcoran
+girls	155	200	Semifinal	0	F	10-5	Allyana	Reyes	Sanger A	Crystal	Lopez	Coalinga
+girls	155	201	Cons. Round 3	1	F	4-0	Geneaja	Hayes	Hoover	Ariana	Lemus	Reedley
+girls	155	202	Cons. Round 3	1	F	7-3	Iris	Peralta	Coalinga	Andrea	Garcia	Santa Yanez
+girls	155	235	Cons. Semi	1	M	13-2	Geneaja	Hayes	Hoover	Jayde	Dominguez	Corcoran
+girls	155	236	Cons. Semi	1	F	9-1	Iris	Peralta	Coalinga	Crystal	Lopez	Coalinga
+girls	155	273	1st Place Match	0	F	3-0	Nicole	Melchor	Orosi	Allyana	Reyes	Sanger A
+girls	155	274	3rd Place Match	1	D	9-6	Geneaja	Hayes	Hoover	Iris	Peralta	Coalinga
+girls	155	275	5th Place Match	1	F	10-0	Jayde	Dominguez	Corcoran	Crystal	Lopez	Coalinga
+girls	170	37	Champ. Round 1	0	F	3-0	Mercedes	Amador	Firebaugh	Alina	Barrientez	Sanger A
+girls	170	38	Champ. Round 1	0	F	3-0	Harper	Mendonsa	Mission Oaks B	Maylyn	Jacobo	Firebaugh
+girls	170	39	Champ. Round 1	0	D	12-7	Isabella	Urbano	Reedley	Emma	Gutierrez	Lindsay
+girls	170	40	Champ. Round 1	0	F	3-0	Keira	O`Brien	El Diamonte	Bethany	Briseno	Parlier
+girls	170	41	Champ. Round 1	0	F	3-0	Samantha	Perez	Lindsay	Genesis	Esquivel	Ceasar Chavez
+girls	170	42	Champ. Round 1	0	D	3-0	Serenity	Veracruz	Mission Oaks B	Alina	Maye Higareda	Ceasar Chavez
+girls	170	105	Quarterfinal	0	F	4-0	Angelica	Gaona	Mission Oaks A	Mercedes	Amador	Firebaugh
+girls	170	106	Quarterfinal	0	F	6-3	Harper	Mendonsa	Mission Oaks B	Isabella	Urbano	Reedley
+girls	170	107	Quarterfinal	0	F	3-0	Keira	O`Brien	El Diamonte	Samantha	Perez	Lindsay
+girls	170	108	Quarterfinal	0	F	3-0	Liz	Flores Oliva	Reedley	Serenity	Veracruz	Mission Oaks B
+girls	170	109	Cons. Round 1	1	F	3-0	Emma	Gutierrez	Lindsay	Maylyn	Jacobo	Firebaugh
+girls	170	110	Cons. Round 1	1	F	3-0	Bethany	Briseno	Parlier	Genesis	Esquivel	Ceasar Chavez
+girls	170	153	Cons. Round 2	1	FF	0-0	Serenity	Veracruz	Mission Oaks B	Alina	Barrientez	Sanger A
+girls	170	154	Cons. Round 2	1	F	3-3	Emma	Gutierrez	Lindsay	Samantha	Perez	Lindsay
+girls	170	155	Cons. Round 2	1	D	8-3	Bethany	Briseno	Parlier	Isabella	Urbano	Reedley
+girls	170	156	Cons. Round 2	1	F	3-0	Mercedes	Amador	Firebaugh	Alina	Maye Higareda	Ceasar Chavez
+girls	170	203	Semifinal	0	F	2-3	Harper	Mendonsa	Mission Oaks B	Angelica	Gaona	Mission Oaks A
+girls	170	204	Semifinal	0	F	2-5	Keira	O`Brien	El Diamonte	Liz	Flores Oliva	Reedley
+girls	170	205	Cons. Round 3	1	F	0-0	Emma	Gutierrez	Lindsay	Serenity	Veracruz	Mission Oaks B
+girls	170	206	Cons. Round 3	1	F	3-7	Mercedes	Amador	Firebaugh	Bethany	Briseno	Parlier
+girls	170	237	Cons. Semi	1	F	3-0	Angelica	Gaona	Mission Oaks A	Emma	Gutierrez	Lindsay
+girls	170	238	Cons. Semi	1	D	5-4	Liz	Flores Oliva	Reedley	Mercedes	Amador	Firebaugh
+girls	170	276	1st Place Match	0	F	3-0	Keira	O`Brien	El Diamonte	Harper	Mendonsa	Mission Oaks B
+girls	170	277	3rd Place Match	1	F	2-3	Liz	Flores Oliva	Reedley	Angelica	Gaona	Mission Oaks A
+girls	170	278	5th Place Match	1	F	3-0	Mercedes	Amador	Firebaugh	Emma	Gutierrez	Lindsay
+girls	190	43	Champ. Round 1	0	F	3-0	Sophia	Shafer	El Diamonte	Khloe	Jimenez	El Diamonte
+girls	190	44	Champ. Round 1	0	F	6-6	Aritzel	Palomo	Firebaugh	Kyla	Bezada	Sanger West
+girls	190	45	Champ. Round 1	0	F	3-0	Natalie	Lopez	Golden Valley	Valerie	Gilman Cerda	Corcoran
+girls	190	46	Champ. Round 1	0	F	3-0	Alyssa	Nieto	Hoover	Esmerelda	Acevedo	Caruthers
+girls	190	47	Champ. Round 1	0	F	3-1	Cassie	Carrillo	Corcoran	Fernanda	Gonzalez	Ceasar Chavez
+girls	190	48	Champ. Round 1	0	F	7-0	Rosa	Ramierz	Reedley	Aubrianna	Ibarra	Mission Oaks B
+girls	190	49	Champ. Round 1	0	F	3-0	Silvia	Gomez	Mission Oaks A	Keiry	Cruz Sanchez	Orosi
+girls	190	111	Quarterfinal	0	F	3-0	Aalyah	Rodriguez	Orange Cove	Sophia	Shafer	El Diamonte
+girls	190	112	Quarterfinal	0	F	9-12	Natalie	Lopez	Golden Valley	Aritzel	Palomo	Firebaugh
+girls	190	113	Quarterfinal	0	F	3-0	Alyssa	Nieto	Hoover	Cassie	Carrillo	Corcoran
+girls	190	114	Quarterfinal	0	F	3-0	Silvia	Gomez	Mission Oaks A	Rosa	Ramierz	Reedley
+girls	190	115	Cons. Round 1	1	F	8-0	Kyla	Bezada	Sanger West	Valerie	Gilman Cerda	Corcoran
+girls	190	116	Cons. Round 1	1	F	10-0	Esmerelda	Acevedo	Caruthers	Fernanda	Gonzalez	Ceasar Chavez
+girls	190	117	Cons. Round 1	1	INJ	0-3	Keiry	Cruz Sanchez	Orosi	Aubrianna	Ibarra	Mission Oaks B
+girls	190	157	Cons. Round 2	1	F	1-1	Rosa	Ramierz	Reedley	Khloe	Jimenez	El Diamonte
+girls	190	158	Cons. Round 2	1	FF	0-0	Kyla	Bezada	Sanger West	Cassie	Carrillo	Corcoran
+girls	190	159	Cons. Round 2	1	F	2-2	Aritzel	Palomo	Firebaugh	Esmerelda	Acevedo	Caruthers
+girls	190	160	Cons. Round 2	1	F	3-0	Sophia	Shafer	El Diamonte	Keiry	Cruz Sanchez	Orosi
+girls	190	207	Semifinal	0	F	3-0	Aalyah	Rodriguez	Orange Cove	Natalie	Lopez	Golden Valley
+girls	190	208	Semifinal	0	DQ	0-0	Alyssa	Nieto	Hoover	Silvia	Gomez	Mission Oaks A
+girls	190	209	Cons. Round 3	1	F	3-0	Rosa	Ramierz	Reedley	Kyla	Bezada	Sanger West
+girls	190	210	Cons. Round 3	1	F	6-0	Sophia	Shafer	El Diamonte	Aritzel	Palomo	Firebaugh
+girls	190	239	Cons. Semi	1	F	3-0	Natalie	Lopez	Golden Valley	Rosa	Ramierz	Reedley
+girls	190	240	Cons. Semi	1	FF	0-0	Sophia	Shafer	El Diamonte	Silvia	Gomez	Mission Oaks A
+girls	190	279	1st Place Match	0	F	3-0	Aalyah	Rodriguez	Orange Cove	Alyssa	Nieto	Hoover
+girls	190	280	3rd Place Match	1	F	2-3	Natalie	Lopez	Golden Valley	Sophia	Shafer	El Diamonte
+girls	190	281	5th Place Match	1	FF	0-0	Rosa	Ramierz	Reedley	Silvia	Gomez	Mission Oaks A
+girls	235	50	Champ. Round 1	0	F	0-3	Michelle	Davila	Orosi	Mariya	Ramirez	El Diamonte
+girls	235	51	Champ. Round 1	0	F	3-0	Emily	Cano	Parlier	Ryanne	Lisk	Hoover
+girls	235	118	Quarterfinal	0	FF	0-0	Sadie	Lopez	Mt. Whitney	Michelle	Davila	Orosi
+girls	235	119	Quarterfinal	0	F	6-6	Evelyn	Murgia	Reedley	Mia	Rivera	Hoover
+girls	235	120	Quarterfinal	0	F	3-0	Emily	Banuelos	Golden Valley	Alexis	Soto	Lindsay
+girls	235	121	Quarterfinal	0	F	0-3	Isabele	Biggs	El Diamonte	Emily	Cano	Parlier
+girls	235	161	Cons. Round 2	1	F	3-0	Emily	Cano	Parlier	Mariya	Ramirez	El Diamonte
+girls	235	162	Cons. Round 2	1	FF	0-0	Ryanne	Lisk	Hoover	Michelle	Davila	Orosi
+girls	235	211	Semifinal	0	F	5-3	Sadie	Lopez	Mt. Whitney	Evelyn	Murgia	Reedley
+girls	235	212	Semifinal	0	F	3-0	Emily	Banuelos	Golden Valley	Isabele	Biggs	El Diamonte
+girls	235	213	Cons. Round 3	1	F	3-0	Alexis	Soto	Lindsay	Emily	Cano	Parlier
+girls	235	214	Cons. Round 3	1	F	3-0	Mia	Rivera	Hoover	Ryanne	Lisk	Hoover
+girls	235	241	Cons. Semi	1	F	7-0	Alexis	Soto	Lindsay	Evelyn	Murgia	Reedley
+girls	235	242	Cons. Semi	1	F	3-0	Mia	Rivera	Hoover	Isabele	Biggs	El Diamonte
+girls	235	282	1st Place Match	0	D	3-0	Sadie	Lopez	Mt. Whitney	Emily	Banuelos	Golden Valley
+girls	235	283	3rd Place Match	1	F	12-1	Alexis	Soto	Lindsay	Mia	Rivera	Hoover
+girls	235	284	5th Place Match	1	FF	0-0	Isabele	Biggs	El Diamonte	Evelyn	Murgia	Reedley

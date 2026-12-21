@@ -1,0 +1,118 @@
+# event: Joe Seay Memorial (South High School, Bakersfield)
+# date: 2026-12-19
+# source: flowrestling event-hub 16381149, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	4	Quarterfinal	0	F	3-0	Xzavier	Villanueva	South	Andre	Cordova	Tehachapi
+boys	106	31	Semifinal	0	F	8-1	Cameron	Jingco	Simi Valley	Xzavier	Villanueva	South
+boys	106	32	Semifinal	0	D	16-12	Josue	Anaya	North	Daniel	Mandajano	Mc Farland
+boys	106	60	Cons. Semi	1	M	11-3	Andre	Cordova	Tehachapi	Daniel	Mandajano	Mc Farland
+boys	106	87	1st Place Match	0	F	3-0	Cameron	Jingco	Simi Valley	Josue	Anaya	North
+boys	106	88	3rd Place Match	1	F	6-2	Xzavier	Villanueva	South	Andre	Cordova	Tehachapi
+boys	120	5	Quarterfinal	0	M	20-7	Carlos	Garcia-Torres	Tehachapi	David	Arreola	South
+boys	120	33	Semifinal	0	D	6-2	Carlos	Garcia-Torres	Tehachapi	Zac	Sklov	Simi Valley
+boys	120	34	Semifinal	0	F	13-0	Niko	Garcia	South	Noah	Vartanian	Simi Valley
+boys	120	61	Cons. Semi	1	M	16-3	Noah	Vartanian	Simi Valley	David	Arreola	South
+boys	120	89	1st Place Match	0	F	7-0	Niko	Garcia	South	Carlos	Garcia-Torres	Tehachapi
+boys	120	90	3rd Place Match	1	FF	0-0	Zac	Sklov	Simi Valley	Noah	Vartanian	Simi Valley
+boys	126	1	Champ. Round 1	0	D	9-6	Julian	Salmeron	Mira Monte	Thomas	Matthews	Tehachapi
+boys	126	23	Quarterfinal	0	T	19-4	Adan	Board	Garces	Julian	Salmeron	Mira Monte
+boys	126	24	Quarterfinal	0	F	7-6	Owen	Schneider	Tehachapi	Korry	Sanchez	Bakersfield Christian
+boys	126	25	Quarterfinal	0	F	3-0	Kingston	Perez	South	Micah	Maldonado	Shafter
+boys	126	26	Quarterfinal	0	F	3-0	Gerry	Stalker	Simi Valley	Jonathan	Ruiz	Mc Farland
+boys	126	57	Cons. Round 1	1	F	0-3	Thomas	Matthews	Tehachapi	Micah	Maldonado	Shafter
+boys	126	75	Cons. Round 2	1	F	13-0	Korry	Sanchez	Bakersfield Christian	Julian	Salmeron	Mira Monte
+boys	126	76	Cons. Round 2	1	F	8-7	Thomas	Matthews	Tehachapi	Jonathan	Ruiz	Mc Farland
+boys	126	79	Semifinal	0	M	13-0	Adan	Board	Garces	Owen	Schneider	Tehachapi
+boys	126	80	Semifinal	0	F	3-4	Gerry	Stalker	Simi Valley	Kingston	Perez	South
+boys	126	81	Cons. Semi	1	F	3-0	Korry	Sanchez	Bakersfield Christian	Kingston	Perez	South
+boys	126	82	Cons. Semi	1	T	16-0	Owen	Schneider	Tehachapi	Thomas	Matthews	Tehachapi
+boys	126	109	1st Place Match	0	F	2-3	Adan	Board	Garces	Gerry	Stalker	Simi Valley
+boys	126	110	3rd Place Match	1	F	11-5	Owen	Schneider	Tehachapi	Korry	Sanchez	Bakersfield Christian
+boys	132	2	Champ. Round 1	0	F	14-3	Kain	Kelley	North	Joseph	Perez	Tehachapi
+boys	132	3	Champ. Round 1	0	M	15-3	Tytan	Denton	North	Joseph	Dorantes	Simi Valley
+boys	132	27	Quarterfinal	0	D	7-3	Rivaan	Balyan	Simi Valley	Kain	Kelley	North
+boys	132	28	Quarterfinal	0	F	10-7	Devyn	Bernal	Mira Monte	Julian	Sida	Shafter
+boys	132	29	Quarterfinal	0	F	5-0	Miguel	Zuniga	Golden Valley  (Bakersfield)	Ryan	Cantu	Robert F. Kennedy
+boys	132	30	Quarterfinal	0	F	3-0	Josiah	Ruelas	Bakersfield Christian	Tytan	Denton	North
+boys	132	58	Cons. Round 1	1	F	11-2	Kain	Kelley	North	Joseph	Perez	Tehachapi
+boys	132	59	Cons. Round 1	1	F	9-9	Joseph	Dorantes	Simi Valley	Tytan	Denton	North
+boys	132	77	Cons. Round 2	1	F	13-7	Kain	Kelley	North	Julian	Sida	Shafter
+boys	132	78	Cons. Round 2	1	F	9-1	Ryan	Cantu	Robert F. Kennedy	Joseph	Dorantes	Simi Valley
+boys	132	83	Semifinal	0	F	14-0	Rivaan	Balyan	Simi Valley	Devyn	Bernal	Mira Monte
+boys	132	84	Semifinal	0	M	14-1	Josiah	Ruelas	Bakersfield Christian	Miguel	Zuniga	Golden Valley  (Bakersfield)
+boys	132	85	Cons. Semi	1	T	18-3	Kain	Kelley	North	Miguel	Zuniga	Golden Valley  (Bakersfield)
+boys	132	86	Cons. Semi	1	F	3-1	Devyn	Bernal	Mira Monte	Ryan	Cantu	Robert F. Kennedy
+boys	132	111	1st Place Match	0	M	11-1	Rivaan	Balyan	Simi Valley	Josiah	Ruelas	Bakersfield Christian
+boys	132	112	3rd Place Match	1	T	19-3	Kain	Kelley	North	Devyn	Bernal	Mira Monte
+boys	138	6	Quarterfinal	0	M	12-2	Jonathan	Quezada	Shafter	Jonathan	Clark	North
+boys	138	35	Semifinal	0	F	11-0	Nathan	Sanchez	Garces	Jonathan	Quezada	Shafter
+boys	138	36	Semifinal	0	F	13-11	Myles	Halphin	North	Ayden	Morales	Nipomo
+boys	138	62	Cons. Semi	1	T	16-1	Ayden	Morales	Nipomo	Jonathan	Clark	North
+boys	138	91	1st Place Match	0	D	9-7	Myles	Halphin	North	Nathan	Sanchez	Garces
+boys	138	92	3rd Place Match	1	F	3-0	Jonathan	Quezada	Shafter	Ayden	Morales	Nipomo
+boys	144	7	Quarterfinal	0	F	3-0	Myles	Dobrow	Simi Valley	Henry	Santiago	Mc Farland
+boys	144	37	Semifinal	0	F	3-0	Jaylen	De La Cueva	Robert F. Kennedy	Myles	Dobrow	Simi Valley
+boys	144	38	Semifinal	0	T	17-1	Cash	Debilzan	Nipomo	Juan	Chavez	Mc Farland
+boys	144	63	Cons. Semi	1	F	3-0	Juan	Chavez	Mc Farland	Henry	Santiago	Mc Farland
+boys	144	93	1st Place Match	0	F	14-9	Jaylen	De La Cueva	Robert F. Kennedy	Cash	Debilzan	Nipomo
+boys	144	94	3rd Place Match	1	F	6-0	Juan	Chavez	Mc Farland	Myles	Dobrow	Simi Valley
+boys	150	8	Quarterfinal	0	M	12-1	Jacob	Ceballos	Shafter	Jesse	West	North
+boys	150	9	Quarterfinal	0	F	5-0	Cillian	Baker	Garces	Mason	Grisby	Tehachapi
+boys	150	10	Quarterfinal	0	T	15-0	Hunter	Winkle	Nipomo	Levon	Scott	Golden Valley  (Bakersfield)
+boys	150	39	Semifinal	0	M	10-0	Jacob	Ceballos	Shafter	Joshua	Caravallo	Robert F. Kennedy
+boys	150	40	Semifinal	0	T	17-1	Hunter	Winkle	Nipomo	Cillian	Baker	Garces
+boys	150	41	Cons. Round 1	1	F	0-0	Levon	Scott	Golden Valley  (Bakersfield)	Mason	Grisby	Tehachapi
+boys	150	64	Cons. Semi	1	F	10-0	Cillian	Baker	Garces	Jesse	West	North
+boys	150	65	Cons. Semi	1	F	3-3	Levon	Scott	Golden Valley  (Bakersfield)	Joshua	Caravallo	Robert F. Kennedy
+boys	150	95	1st Place Match	0	F	15-4	Hunter	Winkle	Nipomo	Jacob	Ceballos	Shafter
+boys	150	96	3rd Place Match	1	F	3-0	Levon	Scott	Golden Valley  (Bakersfield)	Cillian	Baker	Garces
+boys	157	11	Quarterfinal	0	D	7-5	Premier	Johnson	Mira Monte	Derek	Lopez	Robert F. Kennedy
+boys	157	12	Quarterfinal	0	T	19-4	Kobe	Powell	South	Anthony	Martinez	Garces
+boys	157	42	Semifinal	0	F	3-0	David	Sanchez	South	Premier	Johnson	Mira Monte
+boys	157	43	Semifinal	0	F	4-3	Kobe	Powell	South	Julian	Gonzalez	Shafter
+boys	157	66	Cons. Semi	1	D	10-7	Derek	Lopez	Robert F. Kennedy	Julian	Gonzalez	Shafter
+boys	157	67	Cons. Semi	1	INJ	0-0	Premier	Johnson	Mira Monte	Anthony	Martinez	Garces
+boys	157	97	1st Place Match	0	T	18-0	David	Sanchez	South	Kobe	Powell	South
+boys	157	98	3rd Place Match	1	M	18-8	Premier	Johnson	Mira Monte	Derek	Lopez	Robert F. Kennedy
+boys	165	13	Quarterfinal	0	M	11-0	David	Cook	Tehachapi	Emanuel	Hernandez	Mira Monte
+boys	165	44	Semifinal	0	D	9-3	Agustin	Alcantar	Nipomo	David	Cook	Tehachapi
+boys	165	45	Semifinal	0	F	4-3	Ryan	Barahona	South	Ethan	Ghaffery	Simi Valley
+boys	165	68	Cons. Semi	1	F	2-4	Ethan	Ghaffery	Simi Valley	Emanuel	Hernandez	Mira Monte
+boys	165	99	1st Place Match	0	M	12-2	Agustin	Alcantar	Nipomo	Ryan	Barahona	South
+boys	165	100	3rd Place Match	1	F	2-3	David	Cook	Tehachapi	Ethan	Ghaffery	Simi Valley
+boys	175	14	Quarterfinal	0	F	3-0	Perez	Peter	Mc Farland	Brayden	Perez	North
+boys	175	15	Quarterfinal	0	T	19-2	Ethan	Jaramillo	Golden Valley  (Bakersfield)	Romeo	Hernandez	Shafter
+boys	175	46	Semifinal	0	F	3-0	Parker	Shepherd	Bakersfield Christian	Perez	Peter	Mc Farland
+boys	175	47	Semifinal	0	F	7-0	Connor	Duel	Simi Valley	Ethan	Jaramillo	Golden Valley  (Bakersfield)
+boys	175	69	Cons. Semi	1	F	3-0	Ethan	Jaramillo	Golden Valley  (Bakersfield)	Brayden	Perez	North
+boys	175	70	Cons. Semi	1	F	8-7	Perez	Peter	Mc Farland	Romeo	Hernandez	Shafter
+boys	175	101	1st Place Match	0	T	17-1	Parker	Shepherd	Bakersfield Christian	Connor	Duel	Simi Valley
+boys	175	102	3rd Place Match	1	F	6-0	Perez	Peter	Mc Farland	Ethan	Jaramillo	Golden Valley  (Bakersfield)
+boys	190	48	Semifinal	0	F	3-0	Steven	Argueta	Mira Monte	Jackson	Robinson	Tehachapi
+boys	190	49	Semifinal	0	F	3-0	justice	davis	North	Ryan	Daves	Golden Valley  (Bakersfield)
+boys	190	103	1st Place Match	0	D	11-7	justice	davis	North	Steven	Argueta	Mira Monte
+boys	190	104	3rd Place Match	1	F	3-0	Jackson	Robinson	Tehachapi	Ryan	Daves	Golden Valley  (Bakersfield)
+boys	215	16	Quarterfinal	0	F	11-5	Silas	Anderson	Tehachapi	CeasarIvan	Chavez	Robert F. Kennedy
+boys	215	17	Quarterfinal	0	F	9-4	Dillon	Grant	North	Kaden	Lenix Hutchinson	South
+boys	215	18	Quarterfinal	0	F	6-0	Anthony	Lara	Robert F. Kennedy	Colt	Ocampo	Bakersfield Christian
+boys	215	50	Semifinal	0	F	3-0	Keanu	Garcia	Garces	Silas	Anderson	Tehachapi
+boys	215	51	Semifinal	0	T	20-3	Anthony	Lara	Robert F. Kennedy	Dillon	Grant	North
+boys	215	52	Cons. Round 1	1	F	3-0	Colt	Ocampo	Bakersfield Christian	Kaden	Lenix Hutchinson	South
+boys	215	71	Cons. Semi	1	F	13-3	Dillon	Grant	North	CeasarIvan	Chavez	Robert F. Kennedy
+boys	215	72	Cons. Semi	1	F	7-0	Colt	Ocampo	Bakersfield Christian	Silas	Anderson	Tehachapi
+boys	215	105	1st Place Match	0	F	6-0	Keanu	Garcia	Garces	Anthony	Lara	Robert F. Kennedy
+boys	215	106	3rd Place Match	1	F	11-0	Colt	Ocampo	Bakersfield Christian	Dillon	Grant	North
+boys	285	19	Quarterfinal	0	F	13-3	Bryce	Whittaker	Simi Valley	Hunter	Terrell	Tehachapi
+boys	285	20	Quarterfinal	0	F	0-0	Angel	Vargas	Shafter	Miguel	Diaz	Mc Farland
+boys	285	21	Quarterfinal	0	F	8-11	Ben	Garcia	Robert F. Kennedy	Matthew	Hernandez	Robert F. Kennedy
+boys	285	22	Quarterfinal	0	D	1-0	Xavier	Moland	Garces	Kayne	Valles	South
+boys	285	53	Semifinal	0	F	7-0	Angel	Vargas	Shafter	Bryce	Whittaker	Simi Valley
+boys	285	54	Semifinal	0	F	3-0	Xavier	Moland	Garces	Ben	Garcia	Robert F. Kennedy
+boys	285	55	Cons. Round 1	1	F	3-0	Miguel	Diaz	Mc Farland	Hunter	Terrell	Tehachapi
+boys	285	56	Cons. Round 1	1	F	11-0	Kayne	Valles	South	Matthew	Hernandez	Robert F. Kennedy
+boys	285	73	Cons. Semi	1	F	6-1	Ben	Garcia	Robert F. Kennedy	Miguel	Diaz	Mc Farland
+boys	285	74	Cons. Semi	1	T	18-3	Kayne	Valles	South	Bryce	Whittaker	Simi Valley
+boys	285	107	1st Place Match	0	D	4-3	Angel	Vargas	Shafter	Xavier	Moland	Garces
+boys	285	108	3rd Place Match	1	F	6-0	Kayne	Valles	South	Ben	Garcia	Robert F. Kennedy

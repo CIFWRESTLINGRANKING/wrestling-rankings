@@ -1,0 +1,457 @@
+# event: Cal Classic 2026 (Reedley High School, Reedley)
+# date: 2026-12-12
+# source: flowrestling event-hub 16462204, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	52	Champ. Round 1	0	F	7-0	Ethan	Yang	Sunnyside	Travis	Diaz	Tulare Union
+boys	106	150	Quarterfinal	0	F	14-1	Matthew	Vinet	Mt. Whitney	Ethan	Yang	Sunnyside
+boys	106	151	Quarterfinal	0	T	16-0	Nathan	Gonzales	Sanger	Bernardino	Huerta	Corcoran
+boys	106	152	Quarterfinal	0	F	3-0	Adrian	De La Cruz Valenzuela	Pioneer Valley	Jaydon	Chavez	Reedley B
+boys	106	153	Quarterfinal	0	F	9-0	Gabriel	Barraza	Coalinga	Noah	Hernandez	Tulare Western
+boys	106	215	Cons. Round 2	1	T	15-0	Noah	Hernandez	Tulare Western	Travis	Diaz	Tulare Union
+boys	106	312	Semifinal	0	F	7-0	Nathan	Gonzales	Sanger	Matthew	Vinet	Mt. Whitney
+boys	106	313	Semifinal	0	F	3-0	Adrian	De La Cruz Valenzuela	Pioneer Valley	Gabriel	Barraza	Coalinga
+boys	106	314	Cons. Semi	1	F	1-9	Noah	Hernandez	Tulare Western	Jaydon	Chavez	Reedley B
+boys	106	315	Cons. Semi	1	F	13-1	Bernardino	Huerta	Corcoran	Ethan	Yang	Sunnyside
+boys	106	368	1st Place Match	0	D	13-7	Adrian	De La Cruz Valenzuela	Pioneer Valley	Nathan	Gonzales	Sanger
+boys	106	369	3rd Place Match	1	M	21-9	Matthew	Vinet	Mt. Whitney	Gabriel	Barraza	Coalinga
+boys	106	370	5th Place Match	1	M	22-9	Bernardino	Huerta	Corcoran	Noah	Hernandez	Tulare Western
+boys	113	53	Champ. Round 1	0	T	15-0	Emilio	Trejo	Coalinga	James	Mendoza	Sanger
+boys	113	54	Champ. Round 1	0	F	3-0	Israel	Morales	Pioneer Valley	Max	Rodriguez	Dinuba
+boys	113	55	Champ. Round 1	0	F	3-0	Hunter	Higgins	Chowchilla	Samuel	Villarreal	Mt. Whitney
+boys	113	56	Champ. Round 1	0	F	8-3	Matthew	Benavides	Mission Oak	Isaac	Rodriguez	Bullard
+boys	113	154	Quarterfinal	0	F	8-0	Aiden	Talavera	Reedley A	Emilio	Trejo	Coalinga
+boys	113	155	Quarterfinal	0	D	1-0	Cole	Arellano	Santa Yanez	Israel	Morales	Pioneer Valley
+boys	113	156	Quarterfinal	0	F	3-0	Sonny	Lopez	Washington Union	Hunter	Higgins	Chowchilla
+boys	113	157	Quarterfinal	0	T	15-0	Steven	Garcia	Firebaugh	Matthew	Benavides	Mission Oak
+boys	113	216	Cons. Round 2	1	M	10-1	James	Mendoza	Sanger	Matthew	Benavides	Mission Oak
+boys	113	217	Cons. Round 2	1	F	3-0	Hunter	Higgins	Chowchilla	Max	Rodriguez	Dinuba
+boys	113	218	Cons. Round 2	1	D	7-3	Israel	Morales	Pioneer Valley	Samuel	Villarreal	Mt. Whitney
+boys	113	219	Cons. Round 2	1	F	3-0	Emilio	Trejo	Coalinga	Isaac	Rodriguez	Bullard
+boys	113	316	Semifinal	0	F	6-1	Aiden	Talavera	Reedley A	Cole	Arellano	Santa Yanez
+boys	113	317	Semifinal	0	M	12-0	Steven	Garcia	Firebaugh	Sonny	Lopez	Washington Union
+boys	113	318	Cons. Semi	1	F	0-0	James	Mendoza	Sanger	Hunter	Higgins	Chowchilla
+boys	113	319	Cons. Semi	1	F	3-0	Emilio	Trejo	Coalinga	Israel	Morales	Pioneer Valley
+boys	113	371	1st Place Match	0	M	14-1	Aiden	Talavera	Reedley A	Steven	Garcia	Firebaugh
+boys	113	372	3rd Place Match	1	F	11-1	Sonny	Lopez	Washington Union	Cole	Arellano	Santa Yanez
+boys	113	373	5th Place Match	1	T	24-8	Emilio	Trejo	Coalinga	James	Mendoza	Sanger
+boys	120	1	Champ. Round 1	0	T	17-2	Kevin	Martinez-Ramirez	Chowchilla	Mason	Fuentez	Bullard
+boys	120	2	Champ. Round 1	0	F	10-2	Seth	Anaya	Tulare Union	Zavier	Hernandez	Lindsay
+boys	120	3	Champ. Round 1	0	F	12-1	Dreyten	Xiong	Sanger West	Uriel	Calderon	Dinuba
+boys	120	4	Champ. Round 1	0	F	3-0	Daniel	Salinas	Arroyo Grande	Andres	Pacheco	Parlier
+boys	120	63	Champ. Round 2	0	F	6-1	Reo	Thao	Sunnyside	Kevin	Martinez-Ramirez	Chowchilla
+boys	120	64	Champ. Round 2	0	F	3-0	Adrian	Medina	Corcoran	Brandon	Piceno	Reedley B
+boys	120	65	Champ. Round 2	0	F	8-0	Ryan	Gomez	Sanger	Adrian	Paz	Pioneer Valley
+boys	120	66	Champ. Round 2	0	F	6-0	Aiden	Medina	Firebaugh	Seth	Anaya	Tulare Union
+boys	120	67	Champ. Round 2	0	F	8-4	Liam	Howard	Mt. Whitney	Dreyten	Xiong	Sanger West
+boys	120	68	Champ. Round 2	0	F	7-0	Brandon	Gomes	Mission Oak	Roman	Solez	Tulare Western
+boys	120	69	Champ. Round 2	0	T	15-0	Linkin	Vasquez	Redwood	Liam	Fewell	Santa Yanez
+boys	120	70	Champ. Round 2	0	T	17-0	Cristian	Bustos	Reedley A	Daniel	Salinas	Arroyo Grande
+boys	120	164	Cons. Round 2	1	F	13-0	Daniel	Salinas	Arroyo Grande	Mason	Fuentez	Bullard
+boys	120	165	Cons. Round 2	1	F	5-0	Dreyten	Xiong	Sanger West	Zavier	Hernandez	Lindsay
+boys	120	166	Cons. Round 2	1	F	4-4	Seth	Anaya	Tulare Union	Uriel	Calderon	Dinuba
+boys	120	167	Cons. Round 2	1	M	19-6	Kevin	Martinez-Ramirez	Chowchilla	Andres	Pacheco	Parlier
+boys	120	224	Quarterfinal	0	T	16-0	Reo	Thao	Sunnyside	Adrian	Medina	Corcoran
+boys	120	225	Quarterfinal	0	F	8-1	Aiden	Medina	Firebaugh	Ryan	Gomez	Sanger
+boys	120	226	Quarterfinal	0	F	7-6	Liam	Howard	Mt. Whitney	Brandon	Gomes	Mission Oak
+boys	120	227	Quarterfinal	0	T	16-1	Cristian	Bustos	Reedley A	Linkin	Vasquez	Redwood
+boys	120	228	Cons. Round 3	1	F	3-0	Daniel	Salinas	Arroyo Grande	Liam	Fewell	Santa Yanez
+boys	120	229	Cons. Round 3	1	T	16-0	Dreyten	Xiong	Sanger West	Roman	Solez	Tulare Western
+boys	120	230	Cons. Round 3	1	D	12-9	Seth	Anaya	Tulare Union	Adrian	Paz	Pioneer Valley
+boys	120	231	Cons. Round 3	1	T	16-0	Kevin	Martinez-Ramirez	Chowchilla	Brandon	Piceno	Reedley B
+boys	120	324	Cons. Round 4	1	F	4-7	Brandon	Gomes	Mission Oak	Daniel	Salinas	Arroyo Grande
+boys	120	325	Cons. Round 4	1	T	17-2	Linkin	Vasquez	Redwood	Dreyten	Xiong	Sanger West
+boys	120	326	Cons. Round 4	1	F	8-14	Adrian	Medina	Corcoran	Seth	Anaya	Tulare Union
+boys	120	327	Cons. Round 4	1	F	3-0	Ryan	Gomez	Sanger	Kevin	Martinez-Ramirez	Chowchilla
+boys	120	377	Semifinal	0	M	14-6	Reo	Thao	Sunnyside	Aiden	Medina	Firebaugh
+boys	120	378	Semifinal	0	T	17-2	Cristian	Bustos	Reedley A	Liam	Howard	Mt. Whitney
+boys	120	379	Cons. Semi	1	F	1-6	Brandon	Gomes	Mission Oak	Linkin	Vasquez	Redwood
+boys	120	380	Cons. Semi	1	T	15-0	Ryan	Gomez	Sanger	Adrian	Medina	Corcoran
+boys	120	421	1st Place Match	0	M	16-3	Cristian	Bustos	Reedley A	Reo	Thao	Sunnyside
+boys	120	422	3rd Place Match	1	D	9-8	Aiden	Medina	Firebaugh	Liam	Howard	Mt. Whitney
+boys	120	423	5th Place Match	1	D	6-3	Brandon	Gomes	Mission Oak	Ryan	Gomez	Sanger
+boys	126	5	Champ. Round 1	0	D	7-1	Jericho	Gomez	Mt. Whitney	Giovanni	Olmos	Lindsay
+boys	126	6	Champ. Round 1	0	F	10-16	Jacob	Monsalud	Santa Yanez	Jose	Gonzalez	Tulare Union
+boys	126	7	Champ. Round 1	0	D	7-3	Nihaal	Tiwana	El Diamante	Isaiah	Garcia	Dinuba
+boys	126	71	Champ. Round 2	0	T	18-1	Jordan	Medrano	Cesar Chavez	Jericho	Gomez	Mt. Whitney
+boys	126	72	Champ. Round 2	0	F	6-0	Xavier	Hernandez	Corcoran	Javier	Oliveros	Reedley C
+boys	126	73	Champ. Round 2	0	F	4-3	Billy	Green	Arroyo Grande	Esteban	Bustos	Sunnyside
+boys	126	74	Champ. Round 2	0	F	15-1	Alessandro	Barrios	Redwood	Jonathan	Davis	Firebaugh
+boys	126	75	Champ. Round 2	0	F	10-0	Julian	Flores IV	Hanford West	Jacob	Monsalud	Santa Yanez
+boys	126	76	Champ. Round 2	0	F	11-0	Jose	Flores Ramirez	Pioneer Valley	Jared	Smiley	Tulare Western
+boys	126	77	Champ. Round 2	0	F	3-0	Jairo	Chun	Mission Oak	Gage	Rhodes	Reedley B
+boys	126	78	Champ. Round 2	0	F	9-0	Jaycen	Olivas	Reedley A	Nihaal	Tiwana	El Diamante
+boys	126	168	Cons. Round 2	1	D	5-2	Nihaal	Tiwana	El Diamante	Giovanni	Olmos	Lindsay
+boys	126	169	Cons. Round 2	1	F	4-0	Jonathan	Davis	Firebaugh	Jose	Gonzalez	Tulare Union
+boys	126	170	Cons. Round 2	1	D	4-1	Jericho	Gomez	Mt. Whitney	Isaiah	Garcia	Dinuba
+boys	126	232	Quarterfinal	0	T	19-1	Jordan	Medrano	Cesar Chavez	Xavier	Hernandez	Corcoran
+boys	126	233	Quarterfinal	0	T	21-6	Alessandro	Barrios	Redwood	Billy	Green	Arroyo Grande
+boys	126	234	Quarterfinal	0	F	3-0	Julian	Flores IV	Hanford West	Jose	Flores Ramirez	Pioneer Valley
+boys	126	235	Quarterfinal	0	D	12-6	Jairo	Chun	Mission Oak	Jaycen	Olivas	Reedley A
+boys	126	236	Cons. Round 3	1	F	3-0	Gage	Rhodes	Reedley B	Nihaal	Tiwana	El Diamante
+boys	126	237	Cons. Round 3	1	F	7-3	Jacob	Monsalud	Santa Yanez	Jared	Smiley	Tulare Western
+boys	126	238	Cons. Round 3	1	F	6-0	Esteban	Bustos	Sunnyside	Jonathan	Davis	Firebaugh
+boys	126	239	Cons. Round 3	1	M	17-9	Jericho	Gomez	Mt. Whitney	Javier	Oliveros	Reedley C
+boys	126	328	Cons. Round 4	1	F	3-0	Jose	Flores Ramirez	Pioneer Valley	Gage	Rhodes	Reedley B
+boys	126	329	Cons. Round 4	1	F	7-0	Jaycen	Olivas	Reedley A	Jacob	Monsalud	Santa Yanez
+boys	126	330	Cons. Round 4	1	F	2-3	Esteban	Bustos	Sunnyside	Xavier	Hernandez	Corcoran
+boys	126	331	Cons. Round 4	1	F	7-0	Billy	Green	Arroyo Grande	Jericho	Gomez	Mt. Whitney
+boys	126	381	Semifinal	0	F	3-0	Jordan	Medrano	Cesar Chavez	Alessandro	Barrios	Redwood
+boys	126	382	Semifinal	0	F	7-3	Julian	Flores IV	Hanford West	Jairo	Chun	Mission Oak
+boys	126	383	Cons. Semi	1	D	5-2	Jaycen	Olivas	Reedley A	Jose	Flores Ramirez	Pioneer Valley
+boys	126	384	Cons. Semi	1	D	7-2	Billy	Green	Arroyo Grande	Esteban	Bustos	Sunnyside
+boys	126	425	1st Place Match	0	T	18-1	Jordan	Medrano	Cesar Chavez	Julian	Flores IV	Hanford West
+boys	126	426	3rd Place Match	1	D	14-12	Jairo	Chun	Mission Oak	Alessandro	Barrios	Redwood
+boys	126	427	5th Place Match	1	D	6-0	Jaycen	Olivas	Reedley A	Billy	Green	Arroyo Grande
+boys	132	8	Champ. Round 1	0	F	7-0	Kane	Diaz	Dinuba	Donald	Moorw	Yosemite
+boys	132	9	Champ. Round 1	0	F	6-2	Giovanni	Guzman	Tulare Union	Robert	Macias	Cesar Chavez
+boys	132	10	Champ. Round 1	0	F	8-2	Benjamin	Baker	Nipomo	Diego	Moreno	Lindsay
+boys	132	11	Champ. Round 1	0	T	18-2	Ian	Reyes	Reedley C	Alexander	Torres	Sunnyside
+boys	132	12	Champ. Round 1	0	F	11-0	Mathew	Klassen	Sanger	Ethan	Sanchez	Reedley B
+boys	132	79	Champ. Round 2	0	F	7-0	Angel	Zefarino	Reedley A	Kane	Diaz	Dinuba
+boys	132	80	Champ. Round 2	0	F	9-2	Leodan	Mendoza-Lagunas	Pioneer Valley	Kaleb	Kassner	Corcoran
+boys	132	81	Champ. Round 2	0	F	3-0	Jaden	Medina	Mission Oak	Giovanni	Guzman	Tulare Union
+boys	132	82	Champ. Round 2	0	T	17-0	Levi	Pedila	Arroyo Grande	Benjamin	Baker	Nipomo
+boys	132	83	Champ. Round 2	0	F	5-0	Eli	Archuleta	Redwood	Ian	Reyes	Reedley C
+boys	132	84	Champ. Round 2	0	F	3-1	Aden	Sierra	Sanger	Matthew	Rodriguez	Washington Union
+boys	132	85	Champ. Round 2	0	F	17-1	Gavin	Olivas	Mt. Whitney	Josiah	Garcia	Firebaugh
+boys	132	86	Champ. Round 2	0	F	13-5	Mathew	Klassen	Sanger	Sean	Smiley	Tulare Western
+boys	132	171	Cons. Round 2	1	F	3-0	Sean	Smiley	Tulare Western	Donald	Moorw	Yosemite
+boys	132	172	Cons. Round 2	1	M	13-1	Matthew	Rodriguez	Washington Union	Robert	Macias	Cesar Chavez
+boys	132	173	Cons. Round 2	1	F	7-0	Ian	Reyes	Reedley C	Diego	Moreno	Lindsay
+boys	132	174	Cons. Round 2	1	F	3-0	Benjamin	Baker	Nipomo	Alexander	Torres	Sunnyside
+boys	132	175	Cons. Round 2	1	F	3-0	Kane	Diaz	Dinuba	Ethan	Sanchez	Reedley B
+boys	132	240	Quarterfinal	0	D	19-12	Leodan	Mendoza-Lagunas	Pioneer Valley	Angel	Zefarino	Reedley A
+boys	132	241	Quarterfinal	0	F	8-10	Levi	Pedila	Arroyo Grande	Jaden	Medina	Mission Oak
+boys	132	242	Quarterfinal	0	F	8-1	Eli	Archuleta	Redwood	Aden	Sierra	Sanger
+boys	132	243	Quarterfinal	0	F	5-6	Gavin	Olivas	Mt. Whitney	Mathew	Klassen	Sanger
+boys	132	244	Cons. Round 3	1	F	5-0	Sean	Smiley	Tulare Western	Josiah	Garcia	Firebaugh
+boys	132	245	Cons. Round 3	1	F	12-1	Matthew	Rodriguez	Washington Union	Ian	Reyes	Reedley C
+boys	132	246	Cons. Round 3	1	F	5-1	Benjamin	Baker	Nipomo	Giovanni	Guzman	Tulare Union
+boys	132	247	Cons. Round 3	1	F	6-0	Kane	Diaz	Dinuba	Kaleb	Kassner	Corcoran
+boys	132	332	Cons. Round 4	1	D	9-3	Aden	Sierra	Sanger	Sean	Smiley	Tulare Western
+boys	132	333	Cons. Round 4	1	F	3-0	Mathew	Klassen	Sanger	Matthew	Rodriguez	Washington Union
+boys	132	334	Cons. Round 4	1	T	17-0	Angel	Zefarino	Reedley A	Benjamin	Baker	Nipomo
+boys	132	335	Cons. Round 4	1	F	10-14	Kane	Diaz	Dinuba	Jaden	Medina	Mission Oak
+boys	132	385	Semifinal	0	F	3-0	Levi	Pedila	Arroyo Grande	Leodan	Mendoza-Lagunas	Pioneer Valley
+boys	132	386	Semifinal	0	M	20-8	Eli	Archuleta	Redwood	Gavin	Olivas	Mt. Whitney
+boys	132	387	Cons. Semi	1	F	0-7	Aden	Sierra	Sanger	Mathew	Klassen	Sanger
+boys	132	388	Cons. Semi	1	F	12-2	Angel	Zefarino	Reedley A	Kane	Diaz	Dinuba
+boys	132	429	1st Place Match	0	M	20-6	Eli	Archuleta	Redwood	Levi	Pedila	Arroyo Grande
+boys	132	430	3rd Place Match	1	T	15-0	Gavin	Olivas	Mt. Whitney	Leodan	Mendoza-Lagunas	Pioneer Valley
+boys	132	431	5th Place Match	1	F	3-0	Aden	Sierra	Sanger	Angel	Zefarino	Reedley A
+boys	138	13	Champ. Round 1	0	T	18-1	Ayden	Morales	Nipomo	Brandon	Lee	Caruthers
+boys	138	14	Champ. Round 1	0	F	5-0	Luke	Elliott	Santa Yanez	David	Salado-Catarino	El Diamante
+boys	138	15	Champ. Round 1	0	F	16-3	Isiah	Enos	Redwood	Emanuel	Guzman Salas	Tulare Union
+boys	138	16	Champ. Round 1	0	F	12-4	Sergio	Sanchez	Pioneer Valley	Alberto	Silva	Orosi
+boys	138	17	Champ. Round 1	0	T	18-3	Tyson	Cervantez	Tulare Western	Ivan	Zepeda	Caruthers
+boys	138	18	Champ. Round 1	0	F	6-0	Nehemiah	Uribe	Hanford West	Jack	Willoughby	Yosemite
+boys	138	87	Champ. Round 2	0	F	14-0	Jonah	Rusca	Reedley A	Ayden	Morales	Nipomo
+boys	138	88	Champ. Round 2	0	D	4-1	Max	Vargas	Orange Cove	Daniel	Andrade Jimenez	Lindsay
+boys	138	89	Champ. Round 2	0	F	16-2	Modesto	Rivas	Mt. Whitney	Luke	Elliott	Santa Yanez
+boys	138	90	Champ. Round 2	0	D	13-8	Joseph	Mateo Alavez	Arroyo Grande	Isiah	Enos	Redwood
+boys	138	91	Champ. Round 2	0	F	9-1	Jesus	Garcia	Sanger	Sergio	Sanchez	Pioneer Valley
+boys	138	92	Champ. Round 2	0	F	5-3	Tyson	Cervantez	Tulare Western	Wyatt	Brooks	Reedley B
+boys	138	93	Champ. Round 2	0	F	3-0	Agbayani	Candolita	Cesar Chavez	Oliver	Reyes	Sunnyside
+boys	138	94	Champ. Round 2	0	T	18-3	Vincent	Jr. Peyron	Mission Oak	Nehemiah	Uribe	Hanford West
+boys	138	176	Cons. Round 2	1	F	12-0	Nehemiah	Uribe	Hanford West	Brandon	Lee	Caruthers
+boys	138	177	Cons. Round 2	1	M	16-5	Wyatt	Brooks	Reedley B	David	Salado-Catarino	El Diamante
+boys	138	178	Cons. Round 2	1	F	3-0	Sergio	Sanchez	Pioneer Valley	Emanuel	Guzman Salas	Tulare Union
+boys	138	179	Cons. Round 2	1	D	9-6	Alberto	Silva	Orosi	Isiah	Enos	Redwood
+boys	138	180	Cons. Round 2	1	F	3-0	Luke	Elliott	Santa Yanez	Ivan	Zepeda	Caruthers
+boys	138	181	Cons. Round 2	1	F	6-0	Ayden	Morales	Nipomo	Jack	Willoughby	Yosemite
+boys	138	248	Quarterfinal	0	F	16-2	Jonah	Rusca	Reedley A	Max	Vargas	Orange Cove
+boys	138	249	Quarterfinal	0	D	13-10	Modesto	Rivas	Mt. Whitney	Joseph	Mateo Alavez	Arroyo Grande
+boys	138	250	Quarterfinal	0	F	13-0	Jesus	Garcia	Sanger	Tyson	Cervantez	Tulare Western
+boys	138	251	Quarterfinal	0	F	7-0	Vincent	Jr. Peyron	Mission Oak	Agbayani	Candolita	Cesar Chavez
+boys	138	252	Cons. Round 3	1	T	22-6	Nehemiah	Uribe	Hanford West	Oliver	Reyes	Sunnyside
+boys	138	253	Cons. Round 3	1	F	3-0	Sergio	Sanchez	Pioneer Valley	Wyatt	Brooks	Reedley B
+boys	138	254	Cons. Round 3	1	D	12-6	Alberto	Silva	Orosi	Luke	Elliott	Santa Yanez
+boys	138	255	Cons. Round 3	1	F	12-1	Ayden	Morales	Nipomo	Daniel	Andrade Jimenez	Lindsay
+boys	138	336	Cons. Round 4	1	T	15-0	Nehemiah	Uribe	Hanford West	Tyson	Cervantez	Tulare Western
+boys	138	337	Cons. Round 4	1	F	8-17	Sergio	Sanchez	Pioneer Valley	Agbayani	Candolita	Cesar Chavez
+boys	138	338	Cons. Round 4	1	F	6-0	Alberto	Silva	Orosi	Max	Vargas	Orange Cove
+boys	138	339	Cons. Round 4	1	T	18-2	Joseph	Mateo Alavez	Arroyo Grande	Ayden	Morales	Nipomo
+boys	138	389	Semifinal	0	T	15-0	Jonah	Rusca	Reedley A	Modesto	Rivas	Mt. Whitney
+boys	138	390	Semifinal	0	T	23-7	Vincent	Jr. Peyron	Mission Oak	Jesus	Garcia	Sanger
+boys	138	391	Cons. Semi	1	F	2-3	Nehemiah	Uribe	Hanford West	Sergio	Sanchez	Pioneer Valley
+boys	138	392	Cons. Semi	1	D	7-6	Alberto	Silva	Orosi	Joseph	Mateo Alavez	Arroyo Grande
+boys	138	433	1st Place Match	0	D	4-1	Jonah	Rusca	Reedley A	Vincent	Jr. Peyron	Mission Oak
+boys	138	434	3rd Place Match	1	D	8-7	Jesus	Garcia	Sanger	Modesto	Rivas	Mt. Whitney
+boys	138	435	5th Place Match	1	F	3-3	Nehemiah	Uribe	Hanford West	Alberto	Silva	Orosi
+boys	144	19	Champ. Round 1	0	F	3-0	Cash	Debilzan	Nipomo	Devin	Esquibel	Reedley A
+boys	144	20	Champ. Round 1	0	F	7-0	Braxton	Crutchfield	Reedley C	Jesus	Alcantar	Lindsay
+boys	144	21	Champ. Round 1	0	D	7-3	Aaron	Her	Sanger West	Ricky	Limon	Pioneer Valley
+boys	144	22	Champ. Round 1	0	F	6-7	Angel	Anguiano	Caruthers	Joshua	Villeral	Mt. Whitney
+boys	144	23	Champ. Round 1	0	F	3-0	Christian	Avina	Cesar Chavez	Jack	Golembiewski	Arroyo Grande
+boys	144	24	Champ. Round 1	0	F	2-0	Brennen	Cardenas	Sanger	Arath	Huesca	Corcoran
+boys	144	25	Champ. Round 1	0	F	7-0	Levi	Leedy	Bullard	Brian	Carmona	Dinuba
+boys	144	95	Champ. Round 2	0	F	6-0	Liam	Henson	Mission Oak	Cash	Debilzan	Nipomo
+boys	144	96	Champ. Round 2	0	F	3-1	Jude	Baker	Redwood	Bryan	Bustos	Sunnyside
+boys	144	97	Champ. Round 2	0	F	3-0	Ameer	Mohammed	Tulare Western	Braxton	Crutchfield	Reedley C
+boys	144	98	Champ. Round 2	0	F	3-0	Jacob	Salazar	Yosemite	Aaron	Her	Sanger West
+boys	144	99	Champ. Round 2	0	F	15-0	Naun	Mendez	Firebaugh	Angel	Anguiano	Caruthers
+boys	144	100	Champ. Round 2	0	M	15-6	Brennen	Cardenas	Sanger	Mark	Grove	Reedley B
+boys	144	101	Champ. Round 2	0	F	5-0	Aeden	Ortega	El Diamante	Levi	Leedy	Bullard
+boys	144	182	Cons. Round 2	1	F	7-0	Levi	Leedy	Bullard	Devin	Esquibel	Reedley A
+boys	144	184	Cons. Round 2	1	D	8-1	Angel	Anguiano	Caruthers	Ricky	Limon	Pioneer Valley
+boys	144	185	Cons. Round 2	1	F	6-1	Aaron	Her	Sanger West	Joshua	Villeral	Mt. Whitney
+boys	144	186	Cons. Round 2	1	F	5-3	Braxton	Crutchfield	Reedley C	Jack	Golembiewski	Arroyo Grande
+boys	144	187	Cons. Round 2	1	F	8-0	Bryan	Bustos	Sunnyside	Arath	Huesca	Corcoran
+boys	144	188	Cons. Round 2	1	F	7-0	Cash	Debilzan	Nipomo	Brian	Carmona	Dinuba
+boys	144	256	Quarterfinal	0	F	0-0	Liam	Henson	Mission Oak	Jude	Baker	Redwood
+boys	144	257	Quarterfinal	0	D	7-5	Ameer	Mohammed	Tulare Western	Jacob	Salazar	Yosemite
+boys	144	258	Quarterfinal	0	F	3-0	Naun	Mendez	Firebaugh	Christian	Avina	Cesar Chavez
+boys	144	259	Quarterfinal	0	F	3-0	Aeden	Ortega	El Diamante	Brennen	Cardenas	Sanger
+boys	144	260	Cons. Round 3	1	F	3-0	Levi	Leedy	Bullard	Mark	Grove	Reedley B
+boys	144	261	Cons. Round 3	1	F	6-0	Angel	Anguiano	Caruthers	Jesus	Alcantar	Lindsay
+boys	144	262	Cons. Round 3	1	F	3-0	Braxton	Crutchfield	Reedley C	Aaron	Her	Sanger West
+boys	144	263	Cons. Round 3	1	M	10-0	Bryan	Bustos	Sunnyside	Cash	Debilzan	Nipomo
+boys	144	340	Cons. Round 4	1	F	11-1	Levi	Leedy	Bullard	Christian	Avina	Cesar Chavez
+boys	144	341	Cons. Round 4	1	D	10-5	Brennen	Cardenas	Sanger	Angel	Anguiano	Caruthers
+boys	144	342	Cons. Round 4	1	F	7-0	Jude	Baker	Redwood	Braxton	Crutchfield	Reedley C
+boys	144	343	Cons. Round 4	1	T	20-4	Jacob	Salazar	Yosemite	Bryan	Bustos	Sunnyside
+boys	144	393	Semifinal	0	T	23-4	Liam	Henson	Mission Oak	Ameer	Mohammed	Tulare Western
+boys	144	394	Semifinal	0	M	17-3	Aeden	Ortega	El Diamante	Naun	Mendez	Firebaugh
+boys	144	395	Cons. Semi	1	F	3-0	Levi	Leedy	Bullard	Brennen	Cardenas	Sanger
+boys	144	396	Cons. Semi	1	F	0-0	Jude	Baker	Redwood	Jacob	Salazar	Yosemite
+boys	144	437	1st Place Match	0	F	9-0	Aeden	Ortega	El Diamante	Liam	Henson	Mission Oak
+boys	144	438	3rd Place Match	1	F	6-0	Naun	Mendez	Firebaugh	Ameer	Mohammed	Tulare Western
+boys	144	439	5th Place Match	1	F	7-10	Jude	Baker	Redwood	Levi	Leedy	Bullard
+boys	150	26	Champ. Round 1	0	F	3-3	Stephen	Willis	Caruthers	Adrian	Enriquez	Sunnyside
+boys	150	27	Champ. Round 1	0	F	3-0	Dylan	Costa	Mission Oak	Malachi	Avelar	Cesar Chavez
+boys	150	28	Champ. Round 1	0	T	16-0	Aaron	Saldana	Hoover	Tony	Ramirez	Lindsay
+boys	150	29	Champ. Round 1	0	F	12-2	Anthony	Gamboa	Redwood	Brandon	Contreras	Dinuba
+boys	150	30	Champ. Round 1	0	F	12-6	Joseph	Gonzalez	Sanger West	Santiago	Cuellar	Reedley B
+boys	150	31	Champ. Round 1	0	F	13-0	Levi	Peña	Washington Union	Brandon	Sanchez	Tulare Union
+boys	150	32	Champ. Round 1	0	F	7-0	Andres	Gonzalez	Bullard	Antonio	Hernandez	Tulare Western
+boys	150	102	Champ. Round 2	0	T	16-1	Ozzy	Silveira	Chowchilla	Stephen	Willis	Caruthers
+boys	150	103	Champ. Round 2	0	M	17-9	Noe	Escobar	Orange Cove	Hunter	Winkle	Nipomo
+boys	150	104	Champ. Round 2	0	D	13-6	Dylan	Costa	Mission Oak	Aydin	Vega	Sanger
+boys	150	105	Champ. Round 2	0	M	12-0	Cole	Johnston	Arroyo Grande	Aaron	Saldana	Hoover
+boys	150	106	Champ. Round 2	0	T	18-0	Curren	Lane	Santa Yanez	Anthony	Gamboa	Redwood
+boys	150	107	Champ. Round 2	0	M	16-8	Nolan	Smither	Reedley A	Joseph	Gonzalez	Sanger West
+boys	150	108	Champ. Round 2	0	F	6-3	Levi	Peña	Washington Union	Crossificio	Zaragoza	Reedley C
+boys	150	109	Champ. Round 2	0	D	8-5	Andres	Gonzalez	Bullard	Nathaniel	Lopez	Mt. Whitney
+boys	150	189	Cons. Round 2	1	F	3-0	Nathaniel	Lopez	Mt. Whitney	Adrian	Enriquez	Sunnyside
+boys	150	190	Cons. Round 2	1	F	10-0	Joseph	Gonzalez	Sanger West	Malachi	Avelar	Cesar Chavez
+boys	150	191	Cons. Round 2	1	MF	0-0	Anthony	Gamboa	Redwood	Tony	Ramirez	Lindsay
+boys	150	192	Cons. Round 2	1	D	8-5	Aaron	Saldana	Hoover	Brandon	Contreras	Dinuba
+boys	150	193	Cons. Round 2	1	F	13-0	Aydin	Vega	Sanger	Santiago	Cuellar	Reedley B
+boys	150	194	Cons. Round 2	1	M	15-4	Hunter	Winkle	Nipomo	Brandon	Sanchez	Tulare Union
+boys	150	195	Cons. Round 2	1	F	10-0	Stephen	Willis	Caruthers	Antonio	Hernandez	Tulare Western
+boys	150	264	Quarterfinal	0	F	6-0	Ozzy	Silveira	Chowchilla	Noe	Escobar	Orange Cove
+boys	150	265	Quarterfinal	0	D	10-4	Cole	Johnston	Arroyo Grande	Dylan	Costa	Mission Oak
+boys	150	266	Quarterfinal	0	D	3-0	Curren	Lane	Santa Yanez	Nolan	Smither	Reedley A
+boys	150	267	Quarterfinal	0	F	2-3	Levi	Peña	Washington Union	Andres	Gonzalez	Bullard
+boys	150	268	Cons. Round 3	1	F	15-2	Nathaniel	Lopez	Mt. Whitney	Crossificio	Zaragoza	Reedley C
+boys	150	269	Cons. Round 3	1	M	8-0	Anthony	Gamboa	Redwood	Joseph	Gonzalez	Sanger West
+boys	150	270	Cons. Round 3	1	F	8-2	Aydin	Vega	Sanger	Aaron	Saldana	Hoover
+boys	150	271	Cons. Round 3	1	F	3-0	Stephen	Willis	Caruthers	Hunter	Winkle	Nipomo
+boys	150	344	Cons. Round 4	1	D	9-4	Nolan	Smither	Reedley A	Nathaniel	Lopez	Mt. Whitney
+boys	150	345	Cons. Round 4	1	M	11-2	Anthony	Gamboa	Redwood	Andres	Gonzalez	Bullard
+boys	150	346	Cons. Round 4	1	F	3-0	Aydin	Vega	Sanger	Noe	Escobar	Orange Cove
+boys	150	347	Cons. Round 4	1	F	7-5	Stephen	Willis	Caruthers	Dylan	Costa	Mission Oak
+boys	150	397	Semifinal	0	F	3-0	Ozzy	Silveira	Chowchilla	Cole	Johnston	Arroyo Grande
+boys	150	398	Semifinal	0	T	15-0	Curren	Lane	Santa Yanez	Levi	Peña	Washington Union
+boys	150	399	Cons. Semi	1	D	4-1	Anthony	Gamboa	Redwood	Nolan	Smither	Reedley A
+boys	150	400	Cons. Semi	1	M	15-6	Stephen	Willis	Caruthers	Aydin	Vega	Sanger
+boys	150	441	1st Place Match	0	F	3-0	Ozzy	Silveira	Chowchilla	Curren	Lane	Santa Yanez
+boys	150	442	3rd Place Match	1	F	8-3	Cole	Johnston	Arroyo Grande	Levi	Peña	Washington Union
+boys	150	443	5th Place Match	1	M	10-0	Anthony	Gamboa	Redwood	Stephen	Willis	Caruthers
+boys	157	33	Champ. Round 1	0	F	3-0	Vicente	Guardado	Mt. Whitney	Atticus	Vitug	Sanger West
+boys	157	110	Champ. Round 2	0	M	11-0	Elias	Gonzales	Sanger	Vicente	Guardado	Mt. Whitney
+boys	157	111	Champ. Round 2	0	F	14-0	Jacob	Garcia	Hoover	Damian	Gilbuena	Reedley B
+boys	157	112	Champ. Round 2	0	F	10-0	Jeremiah	Rosa	Firebaugh	Frankie	Mendoza	Sunnyside
+boys	157	113	Champ. Round 2	0	F	3-0	Marcos	Nunez	Coalinga	Jose	Guevara Vazquez	Caruthers
+boys	157	114	Champ. Round 2	0	F	7-0	Matthew	Munoz	Tulare Union	Jeffry	Whittaker	Nipomo
+boys	157	115	Champ. Round 2	0	M	10-1	Jackson	Hefflefinger	Redwood	Daniel	Ramirez-Padilla	Tulare Western
+boys	157	116	Champ. Round 2	0	F	7-4	Airec	Corral	El Diamante	Efrain	Marquez	Corcoran
+boys	157	117	Champ. Round 2	0	F	4-3	Vlad	Cuellar	Reedley A	Ezekiel	Rico	Bullard
+boys	157	196	Cons. Round 2	1	F	0-0	Atticus	Vitug	Sanger West	Ezekiel	Rico	Bullard
+boys	157	272	Quarterfinal	0	T	18-2	Elias	Gonzales	Sanger	Jacob	Garcia	Hoover
+boys	157	273	Quarterfinal	0	F	3-8	Marcos	Nunez	Coalinga	Jeremiah	Rosa	Firebaugh
+boys	157	274	Quarterfinal	0	F	15-9	Matthew	Munoz	Tulare Union	Jackson	Hefflefinger	Redwood
+boys	157	275	Quarterfinal	0	F	3-0	Vlad	Cuellar	Reedley A	Airec	Corral	El Diamante
+boys	157	276	Cons. Round 3	1	F	10-0	Atticus	Vitug	Sanger West	Efrain	Marquez	Corcoran
+boys	157	277	Cons. Round 3	1	F	12-2	Daniel	Ramirez-Padilla	Tulare Western	Jeffry	Whittaker	Nipomo
+boys	157	278	Cons. Round 3	1	F	6-0	Jose	Guevara Vazquez	Caruthers	Frankie	Mendoza	Sunnyside
+boys	157	279	Cons. Round 3	1	F	3-0	Vicente	Guardado	Mt. Whitney	Damian	Gilbuena	Reedley B
+boys	157	348	Cons. Round 4	1	F	4-0	Atticus	Vitug	Sanger West	Jackson	Hefflefinger	Redwood
+boys	157	349	Cons. Round 4	1	F	7-3	Daniel	Ramirez-Padilla	Tulare Western	Airec	Corral	El Diamante
+boys	157	350	Cons. Round 4	1	F	4-3	Jacob	Garcia	Hoover	Jose	Guevara Vazquez	Caruthers
+boys	157	351	Cons. Round 4	1	F	5-7	Vicente	Guardado	Mt. Whitney	Jeremiah	Rosa	Firebaugh
+boys	157	401	Semifinal	0	M	13-1	Elias	Gonzales	Sanger	Marcos	Nunez	Coalinga
+boys	157	402	Semifinal	0	T	16-1	Vlad	Cuellar	Reedley A	Matthew	Munoz	Tulare Union
+boys	157	403	Cons. Semi	1	F	3-0	Atticus	Vitug	Sanger West	Daniel	Ramirez-Padilla	Tulare Western
+boys	157	404	Cons. Semi	1	D	15-13	Jacob	Garcia	Hoover	Vicente	Guardado	Mt. Whitney
+boys	157	445	1st Place Match	0	D	3-0	Vlad	Cuellar	Reedley A	Elias	Gonzales	Sanger
+boys	157	446	3rd Place Match	1	D	5-3	Marcos	Nunez	Coalinga	Matthew	Munoz	Tulare Union
+boys	157	447	5th Place Match	1	F	9-6	Jacob	Garcia	Hoover	Atticus	Vitug	Sanger West
+boys	165	34	Champ. Round 1	0	D	8-5	Agustin	Alcantar	Nipomo	Ismael	Sanchez	Sanger West
+boys	165	35	Champ. Round 1	0	M	12-3	Baldomore	Vargas	Corcoran	Antony	Luna	Sunnyside
+boys	165	36	Champ. Round 1	0	F	12-2	Landin	Dominguez	Mt. Whitney	Max	Reyes	Reedley C
+boys	165	37	Champ. Round 1	0	F	3-0	Mikey	Vargas	Coalinga	Xavier	Sambrano	Dinuba
+boys	165	38	Champ. Round 1	0	F	3-0	Hayden	Smith	Yosemite	Christopher	Halstrom	Lindsay
+boys	165	39	Champ. Round 1	0	F	10-10	Sam	Alcantar	Arroyo Grande	Valentin	Herrera	Orosi
+boys	165	40	Champ. Round 1	0	F	7-0	Anakin	Alderete	Bullard	David	Torres	Caruthers
+boys	165	118	Champ. Round 2	0	M	14-4	Malachi	King	Mission Oak	Agustin	Alcantar	Nipomo
+boys	165	119	Champ. Round 2	0	T	19-4	Matthew	Diaz	Pioneer Valley	Yeshua	Silva	Redwood
+boys	165	120	Champ. Round 2	0	F	14-2	Miguel	Salazar	Sanger	Baldomore	Vargas	Corcoran
+boys	165	121	Champ. Round 2	0	F	10-10	Landin	Dominguez	Mt. Whitney	Liam	Womack	Tulare Union
+boys	165	122	Champ. Round 2	0	F	3-0	Mikey	Vargas	Coalinga	Jaxon	Celaya	Reedley A
+boys	165	123	Champ. Round 2	0	F	7-0	Jaden	Guzman	Cesar Chavez	Hayden	Smith	Yosemite
+boys	165	124	Champ. Round 2	0	F	8-0	Sam	Alcantar	Arroyo Grande	Moises	Quirarte	Tulare Western
+boys	165	125	Champ. Round 2	0	F	2-10	Anakin	Alderete	Bullard	Hayden	Pahler	Santa Yanez
+boys	165	197	Cons. Round 2	1	M	12-4	Hayden	Pahler	Santa Yanez	Ismael	Sanchez	Sanger West
+boys	165	198	Cons. Round 2	1	F	3-0	Hayden	Smith	Yosemite	Antony	Luna	Sunnyside
+boys	165	199	Cons. Round 2	1	T	19-3	Jaxon	Celaya	Reedley A	Max	Reyes	Reedley C
+boys	165	200	Cons. Round 2	1	D	7-5	Xavier	Sambrano	Dinuba	Liam	Womack	Tulare Union
+boys	165	201	Cons. Round 2	1	F	6-1	Christopher	Halstrom	Lindsay	Baldomore	Vargas	Corcoran
+boys	165	202	Cons. Round 2	1	F	7-0	Yeshua	Silva	Redwood	Valentin	Herrera	Orosi
+boys	165	203	Cons. Round 2	1	F	7-0	Agustin	Alcantar	Nipomo	David	Torres	Caruthers
+boys	165	280	Quarterfinal	0	T	16-1	Malachi	King	Mission Oak	Matthew	Diaz	Pioneer Valley
+boys	165	281	Quarterfinal	0	F	4-3	Miguel	Salazar	Sanger	Landin	Dominguez	Mt. Whitney
+boys	165	282	Quarterfinal	0	F	2-3	Mikey	Vargas	Coalinga	Jaden	Guzman	Cesar Chavez
+boys	165	283	Quarterfinal	0	F	3-0	Anakin	Alderete	Bullard	Sam	Alcantar	Arroyo Grande
+boys	165	284	Cons. Round 3	1	T	16-0	Hayden	Pahler	Santa Yanez	Moises	Quirarte	Tulare Western
+boys	165	285	Cons. Round 3	1	F	9-0	Jaxon	Celaya	Reedley A	Hayden	Smith	Yosemite
+boys	165	286	Cons. Round 3	1	F	6-0	Xavier	Sambrano	Dinuba	Christopher	Halstrom	Lindsay
+boys	165	287	Cons. Round 3	1	F	3-0	Agustin	Alcantar	Nipomo	Yeshua	Silva	Redwood
+boys	165	352	Cons. Round 4	1	F	9-9	Hayden	Pahler	Santa Yanez	Jaden	Guzman	Cesar Chavez
+boys	165	353	Cons. Round 4	1	F	6-0	Jaxon	Celaya	Reedley A	Sam	Alcantar	Arroyo Grande
+boys	165	354	Cons. Round 4	1	F	3-4	Matthew	Diaz	Pioneer Valley	Xavier	Sambrano	Dinuba
+boys	165	355	Cons. Round 4	1	F	10-0	Agustin	Alcantar	Nipomo	Landin	Dominguez	Mt. Whitney
+boys	165	405	Semifinal	0	F	7-0	Malachi	King	Mission Oak	Miguel	Salazar	Sanger
+boys	165	406	Semifinal	0	MF	0-0	Anakin	Alderete	Bullard	Mikey	Vargas	Coalinga
+boys	165	407	Cons. Semi	1	F	3-7	Jaxon	Celaya	Reedley A	Hayden	Pahler	Santa Yanez
+boys	165	408	Cons. Semi	1	M	13-4	Agustin	Alcantar	Nipomo	Matthew	Diaz	Pioneer Valley
+boys	165	449	1st Place Match	0	F	5-2	Malachi	King	Mission Oak	Anakin	Alderete	Bullard
+boys	165	450	3rd Place Match	1	MF	0-0	Miguel	Salazar	Sanger	Mikey	Vargas	Coalinga
+boys	165	451	5th Place Match	1	D	15-12	Jaxon	Celaya	Reedley A	Agustin	Alcantar	Nipomo
+boys	175	41	Champ. Round 1	0	F	3-0	Andrew	Benavides	Dinuba	Logan	Buell	Mt. Whitney
+boys	175	42	Champ. Round 1	0	F	3-0	Esteban	Carranza	Corcoran	Ernesto	Miranda	Parlier
+boys	175	43	Champ. Round 1	0	F	12-7	Trever	Vera	Caruthers	Julio	Garza	Coalinga
+boys	175	44	Champ. Round 1	0	F	13-5	Idrees	Sulieman	Chowchilla	Arturo	Ramirez	Orange Cove
+boys	175	45	Champ. Round 1	0	F	3-0	Jose	Escobar	Orosi	Elias	Morales	El Diamante
+boys	175	46	Champ. Round 1	0	F	9-5	Noah	Stiers	Yosemite	Angel	Zacarias	Reedley C
+boys	175	126	Champ. Round 2	0	T	16-1	Seth	Henson	Mission Oak	Andrew	Benavides	Dinuba
+boys	175	127	Champ. Round 2	0	F	8-1	Brian	Escareno	Reedley A	Justin	Platero	Tulare Western
+boys	175	128	Champ. Round 2	0	F	7-0	Esteban	Carranza	Corcoran	Axel	Martinez	Reedley B
+boys	175	129	Champ. Round 2	0	F	24-10	Samuel	Hoehn	Redwood	Trever	Vera	Caruthers
+boys	175	130	Champ. Round 2	0	F	3-0	Horacio	Jacuinde	Bullard	Idrees	Sulieman	Chowchilla
+boys	175	131	Champ. Round 2	0	F	8-3	Isaac	Olivera	Pioneer Valley	Jose	Escobar	Orosi
+boys	175	132	Champ. Round 2	0	F	5-0	Rider	Silva	Santa Yanez	Julian	Pedro	Firebaugh
+boys	175	133	Champ. Round 2	0	F	3-0	Cristian	Arreola	Sanger	Noah	Stiers	Yosemite
+boys	175	204	Cons. Round 2	1	F	3-0	Logan	Buell	Mt. Whitney	Noah	Stiers	Yosemite
+boys	175	205	Cons. Round 2	1	F	5-0	Jose	Escobar	Orosi	Ernesto	Miranda	Parlier
+boys	175	206	Cons. Round 2	1	F	6-0	Julio	Garza	Coalinga	Idrees	Sulieman	Chowchilla
+boys	175	207	Cons. Round 2	1	F	15-0	Trever	Vera	Caruthers	Arturo	Ramirez	Orange Cove
+boys	175	208	Cons. Round 2	1	T	18-0	Axel	Martinez	Reedley B	Elias	Morales	El Diamante
+boys	175	209	Cons. Round 2	1	F	3-0	Andrew	Benavides	Dinuba	Angel	Zacarias	Reedley C
+boys	175	288	Quarterfinal	0	D	9-5	Seth	Henson	Mission Oak	Brian	Escareno	Reedley A
+boys	175	289	Quarterfinal	0	F	6-1	Esteban	Carranza	Corcoran	Samuel	Hoehn	Redwood
+boys	175	290	Quarterfinal	0	F	3-0	Horacio	Jacuinde	Bullard	Isaac	Olivera	Pioneer Valley
+boys	175	291	Quarterfinal	0	F	3-0	Cristian	Arreola	Sanger	Rider	Silva	Santa Yanez
+boys	175	292	Cons. Round 3	1	F	3-1	Logan	Buell	Mt. Whitney	Julian	Pedro	Firebaugh
+boys	175	293	Cons. Round 3	1	D	10-5	Jose	Escobar	Orosi	Julio	Garza	Coalinga
+boys	175	294	Cons. Round 3	1	F	3-0	Trever	Vera	Caruthers	Axel	Martinez	Reedley B
+boys	175	295	Cons. Round 3	1	F	6-2	Andrew	Benavides	Dinuba	Justin	Platero	Tulare Western
+boys	175	356	Cons. Round 4	1	M	11-0	Isaac	Olivera	Pioneer Valley	Logan	Buell	Mt. Whitney
+boys	175	357	Cons. Round 4	1	F	3-5	Rider	Silva	Santa Yanez	Jose	Escobar	Orosi
+boys	175	358	Cons. Round 4	1	F	7-0	Brian	Escareno	Reedley A	Trever	Vera	Caruthers
+boys	175	359	Cons. Round 4	1	F	7-0	Andrew	Benavides	Dinuba	Samuel	Hoehn	Redwood
+boys	175	409	Semifinal	0	F	3-0	Seth	Henson	Mission Oak	Esteban	Carranza	Corcoran
+boys	175	410	Semifinal	0	M	9-1	Horacio	Jacuinde	Bullard	Cristian	Arreola	Sanger
+boys	175	411	Cons. Semi	1	F	9-2	Isaac	Olivera	Pioneer Valley	Rider	Silva	Santa Yanez
+boys	175	412	Cons. Semi	1	F	3-0	Brian	Escareno	Reedley A	Andrew	Benavides	Dinuba
+boys	175	453	1st Place Match	0	D	8-7	Seth	Henson	Mission Oak	Horacio	Jacuinde	Bullard
+boys	175	454	3rd Place Match	1	F	7-0	Cristian	Arreola	Sanger	Esteban	Carranza	Corcoran
+boys	175	455	5th Place Match	1	M	13-3	Brian	Escareno	Reedley A	Isaac	Olivera	Pioneer Valley
+boys	190	47	Champ. Round 1	0	F	8-3	Marcel	Lopez	Mt. Whitney	Jacob	Martinez	Reedley C
+boys	190	48	Champ. Round 1	0	F	7-0	Elijah	Carson	Caruthers	Joe	Aguirre	Cesar Chavez
+boys	190	49	Champ. Round 1	0	F	3-0	Joshua	Elias	Corcoran	Mateo	Villanueva	Pioneer Valley
+boys	190	134	Champ. Round 2	0	F	10-0	Nathan	Salazar	Cesar Chavez	Marcel	Lopez	Mt. Whitney
+boys	190	135	Champ. Round 2	0	F	7-0	Jeremiah	Espino	Mission Oak	Eliseo	Ambriz	Reedley B
+boys	190	136	Champ. Round 2	0	F	3-0	Arturo	Centeno	Coalinga	Erik	Espinoza	Lindsay
+boys	190	137	Champ. Round 2	0	F	7-0	Connor	Sicks	Tulare Union	Jacob	Michealson	Santa Yanez
+boys	190	138	Champ. Round 2	0	D	15-12	Elijah	Carson	Caruthers	Andrid	Moreno Sanchez	Firebaugh
+boys	190	139	Champ. Round 2	0	F	3-0	Jayden	Castro	Tulare Western	Jacoby	Darden	Sunnyside
+boys	190	140	Champ. Round 2	0	F	7-0	Jordan	Castaneda	Reedley A	Anthony	Aguirre	El Diamante
+boys	190	141	Champ. Round 2	0	F	3-0	Drake	Fields	Sanger	Joshua	Elias	Corcoran
+boys	190	210	Cons. Round 2	1	F	18-8	Joshua	Elias	Corcoran	Jacob	Martinez	Reedley C
+boys	190	211	Cons. Round 2	1	F	1-8	Jacob	Michealson	Santa Yanez	Joe	Aguirre	Cesar Chavez
+boys	190	212	Cons. Round 2	1	T	18-1	Marcel	Lopez	Mt. Whitney	Mateo	Villanueva	Pioneer Valley
+boys	190	296	Quarterfinal	0	F	7-2	Nathan	Salazar	Cesar Chavez	Jeremiah	Espino	Mission Oak
+boys	190	297	Quarterfinal	0	F	6-1	Connor	Sicks	Tulare Union	Arturo	Centeno	Coalinga
+boys	190	298	Quarterfinal	0	F	3-12	Elijah	Carson	Caruthers	Jayden	Castro	Tulare Western
+boys	190	299	Quarterfinal	0	F	12-2	Drake	Fields	Sanger	Jordan	Castaneda	Reedley A
+boys	190	300	Cons. Round 3	1	F	6-1	Anthony	Aguirre	El Diamante	Joshua	Elias	Corcoran
+boys	190	301	Cons. Round 3	1	F	4-0	Andrid	Moreno Sanchez	Firebaugh	Jacoby	Darden	Sunnyside
+boys	190	302	Cons. Round 3	1	F	5-0	Jacob	Michealson	Santa Yanez	Erik	Espinoza	Lindsay
+boys	190	303	Cons. Round 3	1	F	3-0	Marcel	Lopez	Mt. Whitney	Eliseo	Ambriz	Reedley B
+boys	190	360	Cons. Round 4	1	F	10-2	Jayden	Castro	Tulare Western	Anthony	Aguirre	El Diamante
+boys	190	361	Cons. Round 4	1	D	7-1	Jordan	Castaneda	Reedley A	Andrid	Moreno Sanchez	Firebaugh
+boys	190	362	Cons. Round 4	1	F	14-0	Jeremiah	Espino	Mission Oak	Jacob	Michealson	Santa Yanez
+boys	190	363	Cons. Round 4	1	F	9-2	Marcel	Lopez	Mt. Whitney	Arturo	Centeno	Coalinga
+boys	190	413	Semifinal	0	F	3-0	Nathan	Salazar	Cesar Chavez	Connor	Sicks	Tulare Union
+boys	190	414	Semifinal	0	F	2-3	Drake	Fields	Sanger	Elijah	Carson	Caruthers
+boys	190	415	Cons. Semi	1	D	7-0	Jayden	Castro	Tulare Western	Jordan	Castaneda	Reedley A
+boys	190	416	Cons. Semi	1	F	2-0	Marcel	Lopez	Mt. Whitney	Jeremiah	Espino	Mission Oak
+boys	190	457	1st Place Match	0	M	23-13	Nathan	Salazar	Cesar Chavez	Drake	Fields	Sanger
+boys	190	458	3rd Place Match	1	F	16-4	Elijah	Carson	Caruthers	Connor	Sicks	Tulare Union
+boys	215	57	Champ. Round 1	0	F	13-1	Logan	Gomez Hernandez	Chowchilla	Kong	Moua	Sanger West
+boys	215	58	Champ. Round 1	0	F	2-3	Samuel	Servin	Tulare Western	Nathaniel	Flores	Cesar Chavez
+boys	215	59	Champ. Round 1	0	F	13-9	Oscar	Olvera	Mission Oak	Lorenzo	Coffee	Hanford West
+boys	215	60	Champ. Round 1	0	F	7-0	Joseph	Castro	Hoover	Oscar	Pasillas	Tulare Union
+boys	215	61	Champ. Round 1	0	F	11-9	Jared	Ortiz	Firebaugh	John	Domenici	Reedley B
+boys	215	62	Champ. Round 1	0	F	7-0	Bentley	Rivas	Mt. Whitney	Elijah	Ramey	Reedley A
+boys	215	158	Quarterfinal	0	F	3-0	Jaxon	Burgess	Sanger	Logan	Gomez Hernandez	Chowchilla
+boys	215	159	Quarterfinal	0	M	21-12	Oscar	Olvera	Mission Oak	Samuel	Servin	Tulare Western
+boys	215	160	Quarterfinal	0	F	7-0	Jared	Ortiz	Firebaugh	Joseph	Castro	Hoover
+boys	215	161	Quarterfinal	0	F	18-2	Adrian	Valenzuela	Pioneer Valley	Bentley	Rivas	Mt. Whitney
+boys	215	162	Cons. Round 1	1	F	2-3	Nathaniel	Flores	Cesar Chavez	Lorenzo	Coffee	Hanford West
+boys	215	163	Cons. Round 1	1	F	2-5	Oscar	Pasillas	Tulare Union	John	Domenici	Reedley B
+boys	215	220	Cons. Round 2	1	F	3-0	Bentley	Rivas	Mt. Whitney	Kong	Moua	Sanger West
+boys	215	221	Cons. Round 2	1	F	10-0	Nathaniel	Flores	Cesar Chavez	Joseph	Castro	Hoover
+boys	215	222	Cons. Round 2	1	F	8-1	Samuel	Servin	Tulare Western	Oscar	Pasillas	Tulare Union
+boys	215	223	Cons. Round 2	1	F	3-0	Logan	Gomez Hernandez	Chowchilla	Elijah	Ramey	Reedley A
+boys	215	320	Semifinal	0	F	8-6	Jaxon	Burgess	Sanger	Oscar	Olvera	Mission Oak
+boys	215	321	Semifinal	0	F	3-0	Adrian	Valenzuela	Pioneer Valley	Jared	Ortiz	Firebaugh
+boys	215	322	Cons. Semi	1	F	3-1	Nathaniel	Flores	Cesar Chavez	Bentley	Rivas	Mt. Whitney
+boys	215	323	Cons. Semi	1	F	10-0	Samuel	Servin	Tulare Western	Logan	Gomez Hernandez	Chowchilla
+boys	215	374	1st Place Match	0	D	11-5	Adrian	Valenzuela	Pioneer Valley	Jaxon	Burgess	Sanger
+boys	215	375	3rd Place Match	1	F	3-0	Oscar	Olvera	Mission Oak	Jared	Ortiz	Firebaugh
+boys	215	376	5th Place Match	1	F	3-0	Nathaniel	Flores	Cesar Chavez	Samuel	Servin	Tulare Western
+boys	285	50	Champ. Round 1	0	D	5-4	Logan	Ortega	Orosi	Ajai	Garcia	Hanford West
+boys	285	51	Champ. Round 1	0	F	3-0	Xander	Aquino	Chowchilla	Heratio	Marshall	Tulare Union
+boys	285	142	Champ. Round 2	0	F	7-0	Kirpal	Singh	Sanger West	Logan	Ortega	Orosi
+boys	285	143	Champ. Round 2	0	F	4-3	Josiah	Garcia	Cesar Chavez	Alan	Padilla	Mission Oak
+boys	285	144	Champ. Round 2	0	D	5-2	Ronin	Lorona	Bullard	Christian	Camacho	Yosemite
+boys	285	145	Champ. Round 2	0	F	3-0	Elijah	Hernandez	Arroyo Grande	Cade	Mustin	Mt. Whitney
+boys	285	146	Champ. Round 2	0	F	3-0	Luke	Toone	Corcoran	Taylor	Holt	Sunnyside
+boys	285	147	Champ. Round 2	0	INJ	0-0	Mason	Nelson	Reedley B	Isaiah	Gonzalez	Dinuba
+boys	285	148	Champ. Round 2	0	F	3-0	Damian	Arellano	Reedley A	Jameson	Barcellos	Lindsay
+boys	285	149	Champ. Round 2	0	F	7-0	Vicente	Cardoza	Firebaugh	Xander	Aquino	Chowchilla
+boys	285	213	Cons. Round 2	1	F	9-0	Xander	Aquino	Chowchilla	Ajai	Garcia	Hanford West
+boys	285	214	Cons. Round 2	1	F	3-0	Logan	Ortega	Orosi	Heratio	Marshall	Tulare Union
+boys	285	304	Quarterfinal	0	F	3-0	Kirpal	Singh	Sanger West	Josiah	Garcia	Cesar Chavez
+boys	285	305	Quarterfinal	0	F	6-5	Ronin	Lorona	Bullard	Elijah	Hernandez	Arroyo Grande
+boys	285	306	Quarterfinal	0	F	3-0	Luke	Toone	Corcoran	Mason	Nelson	Reedley B
+boys	285	307	Quarterfinal	0	F	6-0	Vicente	Cardoza	Firebaugh	Damian	Arellano	Reedley A
+boys	285	308	Cons. Round 3	1	F	3-0	Xander	Aquino	Chowchilla	Jameson	Barcellos	Lindsay
+boys	285	309	Cons. Round 3	1	F	5-0	Isaiah	Gonzalez	Dinuba	Taylor	Holt	Sunnyside
+boys	285	310	Cons. Round 3	1	F	7-0	Christian	Camacho	Yosemite	Cade	Mustin	Mt. Whitney
+boys	285	311	Cons. Round 3	1	F	0-0	Alan	Padilla	Mission Oak	Logan	Ortega	Orosi
+boys	285	364	Cons. Round 4	1	INJ	0-0	Xander	Aquino	Chowchilla	Mason	Nelson	Reedley B
+boys	285	365	Cons. Round 4	1	FF	0-0	Damian	Arellano	Reedley A	Isaiah	Gonzalez	Dinuba
+boys	285	366	Cons. Round 4	1	D	3-0	Christian	Camacho	Yosemite	Josiah	Garcia	Cesar Chavez
+boys	285	367	Cons. Round 4	1	FF	0-0	Elijah	Hernandez	Arroyo Grande	Alan	Padilla	Mission Oak
+boys	285	417	Semifinal	0	F	3-0	Kirpal	Singh	Sanger West	Ronin	Lorona	Bullard
+boys	285	418	Semifinal	0	F	0-7	Vicente	Cardoza	Firebaugh	Luke	Toone	Corcoran
+boys	285	419	Cons. Semi	1	F	8-6	Xander	Aquino	Chowchilla	Damian	Arellano	Reedley A
+boys	285	420	Cons. Semi	1	F	0-0	Elijah	Hernandez	Arroyo Grande	Christian	Camacho	Yosemite
+boys	285	461	1st Place Match	0	F	2-3	Vicente	Cardoza	Firebaugh	Kirpal	Singh	Sanger West
+boys	285	462	3rd Place Match	1	F	4-0	Luke	Toone	Corcoran	Ronin	Lorona	Bullard
+boys	285	463	5th Place Match	1	F	4-0	Elijah	Hernandez	Arroyo Grande	Xander	Aquino	Chowchilla

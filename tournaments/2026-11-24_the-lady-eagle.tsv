@@ -1,0 +1,298 @@
+# event: The Lady Eagle (Eisenhower High School, Rialto)
+# date: 2026-11-24
+# source: flowrestling event-hub 16422870, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	M	10-0	mariah	mayorga	Eisenhower	Sara	Muro	Great Oak
+girls	100	2	Champ. Round 1	0	F	9-0	Noellie	Ramos	Carter	Supriya	Gurung	Valencia
+girls	100	3	Champ. Round 1	0	F	3-1	Christabel	Villegas	Carter	Jeerah	Zeledon	AB Miller
+girls	100	4	Champ. Round 1	0	F	3-0	Ava	Perez	Bishop Amat	Elisha	Vargas	Corona
+girls	100	57	Quarterfinal	0	F	3-0	mariah	mayorga	Eisenhower	Sandra	Wu	Alhambra
+girls	100	58	Quarterfinal	0	F	3-0	Noellie	Ramos	Carter	Nevaeh	Madrid	AB Miller
+girls	100	59	Quarterfinal	0	F	3-0	Christabel	Villegas	Carter	Kaylee	Liu	Ayala
+girls	100	60	Quarterfinal	0	F	3-6	Ava	Perez	Bishop Amat	Elena	Martinez	Great Oak
+girls	100	127	Cons. Round 2	1	F	3-0	Elena	Martinez	Great Oak	Sara	Muro	Great Oak
+girls	100	128	Cons. Round 2	1	M	12-2	Kaylee	Liu	Ayala	Supriya	Gurung	Valencia
+girls	100	129	Cons. Round 2	1	F	9-2	Nevaeh	Madrid	AB Miller	Jeerah	Zeledon	AB Miller
+girls	100	130	Cons. Round 2	1	F	7-2	Sandra	Wu	Alhambra	Elisha	Vargas	Corona
+girls	100	168	Semifinal	0	F	6-0	Noellie	Ramos	Carter	mariah	mayorga	Eisenhower
+girls	100	169	Semifinal	0	F	7-6	Ava	Perez	Bishop Amat	Christabel	Villegas	Carter
+girls	100	170	Cons. Round 3	1	F	3-1	Elena	Martinez	Great Oak	Kaylee	Liu	Ayala
+girls	100	171	Cons. Round 3	1	F	3-0	Sandra	Wu	Alhambra	Nevaeh	Madrid	AB Miller
+girls	100	223	Cons. Semi	1	F	7-1	mariah	mayorga	Eisenhower	Elena	Martinez	Great Oak
+girls	100	224	Cons. Semi	1	F	10-0	Christabel	Villegas	Carter	Sandra	Wu	Alhambra
+girls	100	251	1st Place Match	0	F	9-0	Noellie	Ramos	Carter	Ava	Perez	Bishop Amat
+girls	100	252	3rd Place Match	1	F	3-0	mariah	mayorga	Eisenhower	Christabel	Villegas	Carter
+girls	100	253	5th Place Match	1	F	3-0	Elena	Martinez	Great Oak	Sandra	Wu	Alhambra
+girls	105	5	Champ. Round 1	0	F	3-0	Genesis	Velasco	Fontana	Jaelyn	Hernandez	Seagerstrom
+girls	105	6	Champ. Round 1	0	F	3-0	Jaslene	Del Toro	Arlington	Ziahli	Munoz	Bishop Amat
+girls	105	7	Champ. Round 1	0	F	7-0	Andrea	Lee	Corona	Saige	Bautista	Bishop Amat
+girls	105	8	Champ. Round 1	0	F	6-2	Denisse	Archundia	Carter	Judah	Hughes	Valencia
+girls	105	9	Champ. Round 1	0	F	6-4	Rita	Tang	Great Oak	Lily	Noriega	Bishop Amat
+girls	105	10	Champ. Round 1	0	F	6-0	Ariana	Salcido	San Bernardino	Melanie	Olvera	Fontana
+girls	105	61	Quarterfinal	0	F	9-0	Alexis	Smith	Great Oak	Genesis	Velasco	Fontana
+girls	105	62	Quarterfinal	0	F	7-0	Andrea	Lee	Corona	Jaslene	Del Toro	Arlington
+girls	105	63	Quarterfinal	0	F	2-5	Rita	Tang	Great Oak	Denisse	Archundia	Carter
+girls	105	64	Quarterfinal	0	F	10-0	Ariana	Salcido	San Bernardino	Arianna	Orozco	Bloomington
+girls	105	65	Cons. Round 1	1	F	3-0	Saige	Bautista	Bishop Amat	Ziahli	Munoz	Bishop Amat
+girls	105	66	Cons. Round 1	1	D	22-21	Lily	Noriega	Bishop Amat	Judah	Hughes	Valencia
+girls	105	131	Cons. Round 2	1	F	5-0	Jaelyn	Hernandez	Seagerstrom	Arianna	Orozco	Bloomington
+girls	105	132	Cons. Round 2	1	F	3-0	Saige	Bautista	Bishop Amat	Denisse	Archundia	Carter
+girls	105	133	Cons. Round 2	1	FF	0-0	Jaslene	Del Toro	Arlington	Lily	Noriega	Bishop Amat
+girls	105	134	Cons. Round 2	1	F	2-0	Genesis	Velasco	Fontana	Melanie	Olvera	Fontana
+girls	105	172	Semifinal	0	F	3-0	Alexis	Smith	Great Oak	Andrea	Lee	Corona
+girls	105	173	Semifinal	0	D	5-4	Rita	Tang	Great Oak	Ariana	Salcido	San Bernardino
+girls	105	174	Cons. Round 3	1	F	3-0	Saige	Bautista	Bishop Amat	Jaelyn	Hernandez	Seagerstrom
+girls	105	175	Cons. Round 3	1	F	3-2	Genesis	Velasco	Fontana	Jaslene	Del Toro	Arlington
+girls	105	225	Cons. Semi	1	F	0-3	Andrea	Lee	Corona	Saige	Bautista	Bishop Amat
+girls	105	226	Cons. Semi	1	F	5-5	Genesis	Velasco	Fontana	Ariana	Salcido	San Bernardino
+girls	105	255	1st Place Match	0	F	3-0	Alexis	Smith	Great Oak	Rita	Tang	Great Oak
+girls	105	256	3rd Place Match	1	MF	0-0	Andrea	Lee	Corona	Genesis	Velasco	Fontana
+girls	105	257	5th Place Match	1	FF	0-0	Saige	Bautista	Bishop Amat	Ariana	Salcido	San Bernardino
+girls	110	11	Champ. Round 1	0	F	6-1	jocelyn	torres	Eisenhower	Anabella	Delgadillo	Corona
+girls	110	12	Champ. Round 1	0	FF	0-0	Audree	Avendano	Fontana	Nancy	Gonzalez	Corona
+girls	110	67	Quarterfinal	0	F	16-2	jocelyn	torres	Eisenhower	Delia	Hernandez	Great Oak
+girls	110	68	Quarterfinal	0	F	7-1	Rachelynne	Patolot	Bishop Amat	Emily	Ruhland	Aquinas
+girls	110	69	Quarterfinal	0	F	6-0	Azayla	Tovar	Liberty	Athena	Ramirez	Fontana
+girls	110	70	Quarterfinal	0	F	3-0	Emma	Navarro	Ayala	Audree	Avendano	Fontana
+girls	110	135	Cons. Round 2	1	F	8-3	Anabella	Delgadillo	Corona	Audree	Avendano	Fontana
+girls	110	136	Cons. Round 2	1	F	3-0	Delia	Hernandez	Great Oak	Nancy	Gonzalez	Corona
+girls	110	176	Semifinal	0	M	14-0	jocelyn	torres	Eisenhower	Rachelynne	Patolot	Bishop Amat
+girls	110	177	Semifinal	0	F	3-0	Azayla	Tovar	Liberty	Emma	Navarro	Ayala
+girls	110	178	Cons. Round 3	1	F	5-0	Athena	Ramirez	Fontana	Anabella	Delgadillo	Corona
+girls	110	179	Cons. Round 3	1	F	5-3	Delia	Hernandez	Great Oak	Emily	Ruhland	Aquinas
+girls	110	227	Cons. Semi	1	F	12-3	Athena	Ramirez	Fontana	Rachelynne	Patolot	Bishop Amat
+girls	110	228	Cons. Semi	1	F	0-0	Delia	Hernandez	Great Oak	Emma	Navarro	Ayala
+girls	110	259	1st Place Match	0	F	3-0	jocelyn	torres	Eisenhower	Azayla	Tovar	Liberty
+girls	110	260	3rd Place Match	1	F	3-0	Athena	Ramirez	Fontana	Delia	Hernandez	Great Oak
+girls	110	261	5th Place Match	1	F	7-0	Rachelynne	Patolot	Bishop Amat	Emma	Navarro	Ayala
+girls	115	13	Champ. Round 1	0	M	8-0	Averi	Torres	Ayala	catherine	sanchez	Eisenhower
+girls	115	14	Champ. Round 1	0	F	3-0	laylonie	lopez	Eisenhower	Mila	Mata	Corona
+girls	115	71	Quarterfinal	0	F	3-0	Samah	Shrader	Great Oak	Averi	Torres	Ayala
+girls	115	72	Quarterfinal	0	F	6-1	Alyssa	Hua	Eagle Rock	Jayda	Ramos	Aquinas
+girls	115	73	Quarterfinal	0	M	24-11	Quinn	Delgadillo	Liberty	Dayana	Cruz	Ontario
+girls	115	74	Quarterfinal	0	F	4-0	laylonie	lopez	Eisenhower	amaya	cornwell	Montclair
+girls	115	137	Cons. Round 2	1	D	3-0	amaya	cornwell	Montclair	catherine	sanchez	Eisenhower
+girls	115	138	Cons. Round 2	1	F	8-3	Averi	Torres	Ayala	Mila	Mata	Corona
+girls	115	180	Semifinal	0	F	3-0	Samah	Shrader	Great Oak	Alyssa	Hua	Eagle Rock
+girls	115	181	Semifinal	0	F	3-0	laylonie	lopez	Eisenhower	Quinn	Delgadillo	Liberty
+girls	115	182	Cons. Round 3	1	F	3-0	amaya	cornwell	Montclair	Dayana	Cruz	Ontario
+girls	115	183	Cons. Round 3	1	F	9-2	Averi	Torres	Ayala	Jayda	Ramos	Aquinas
+girls	115	229	Cons. Semi	1	F	3-0	amaya	cornwell	Montclair	Alyssa	Hua	Eagle Rock
+girls	115	230	Cons. Semi	1	F	4-9	Averi	Torres	Ayala	Quinn	Delgadillo	Liberty
+girls	115	263	1st Place Match	0	F	0-3	Samah	Shrader	Great Oak	laylonie	lopez	Eisenhower
+girls	115	264	3rd Place Match	1	F	0-0	Averi	Torres	Ayala	amaya	cornwell	Montclair
+girls	115	265	5th Place Match	1	F	4-6	Quinn	Delgadillo	Liberty	Alyssa	Hua	Eagle Rock
+girls	120	15	Champ. Round 1	0	F	3-0	victoria	gonzalez	Eisenhower	Savannah	Gonzales	Fontana
+girls	120	16	Champ. Round 1	0	F	11-0	Citlalli	Enriquez	Chino Hills	Diana	Melchor Pacheco	Fontana
+girls	120	75	Quarterfinal	0	F	7-5	Kinsley	Navarro	Great Oak	victoria	gonzalez	Eisenhower
+girls	120	76	Quarterfinal	0	F	3-0	Viviana	Jimenez	Valencia	Lily	Frutos-Aragon	San Gorgonio
+girls	120	77	Quarterfinal	0	F	7-0	Angelina	Cash	Liberty	Gianna	Gil	Bishop Amat
+girls	120	78	Quarterfinal	0	F	3-0	Citlalli	Enriquez	Chino Hills	Maelie	Espinal	Eagle Rock
+girls	120	139	Cons. Round 2	1	F	6-0	Savannah	Gonzales	Fontana	Maelie	Espinal	Eagle Rock
+girls	120	140	Cons. Round 2	1	F	3-0	victoria	gonzalez	Eisenhower	Diana	Melchor Pacheco	Fontana
+girls	120	184	Semifinal	0	F	3-0	Kinsley	Navarro	Great Oak	Viviana	Jimenez	Valencia
+girls	120	185	Semifinal	0	T	15-0	Citlalli	Enriquez	Chino Hills	Angelina	Cash	Liberty
+girls	120	186	Cons. Round 3	1	F	0-0	Gianna	Gil	Bishop Amat	Savannah	Gonzales	Fontana
+girls	120	187	Cons. Round 3	1	F	3-0	victoria	gonzalez	Eisenhower	Lily	Frutos-Aragon	San Gorgonio
+girls	120	231	Cons. Semi	1	F	5-2	Gianna	Gil	Bishop Amat	Viviana	Jimenez	Valencia
+girls	120	232	Cons. Semi	1	F	4-3	victoria	gonzalez	Eisenhower	Angelina	Cash	Liberty
+girls	120	267	1st Place Match	0	F	3-0	Citlalli	Enriquez	Chino Hills	Kinsley	Navarro	Great Oak
+girls	120	268	3rd Place Match	1	F	3-0	victoria	gonzalez	Eisenhower	Gianna	Gil	Bishop Amat
+girls	120	269	5th Place Match	1	FF	0-0	Angelina	Cash	Liberty	Viviana	Jimenez	Valencia
+girls	125	17	Champ. Round 1	0	F	5-0	Azyah	Rice	Eisenhower	Devan	Remp	Arlington
+girls	125	18	Champ. Round 1	0	F	3-0	Grace	Perez	Bishop Amat	Miranda	Cortes	Corona
+girls	125	19	Champ. Round 1	0	F	7-0	Ayari	Castaneda	Fontana	Natalia	Flores	Liberty
+girls	125	20	Champ. Round 1	0	F	3-1	Khloe	Garza	Bloomington	Jaylinn	Chairez	Fontana
+girls	125	21	Champ. Round 1	0	F	9-2	Mila	Cal Ortiz	Great Oak	Nyomi	Manzo	Arlington
+girls	125	22	Champ. Round 1	0	M	13-3	Amaya	Chea	Fontana	Giuliana	Aguilar	Bishop Amat
+girls	125	23	Champ. Round 1	0	F	3-0	Zoe	Artia	Ayala	Delilah	Chavez	Bishop Amat
+girls	125	24	Champ. Round 1	0	F	3-4	Kassandra	Martinez	Ontario	Rosio	Gonzalez	Carter
+girls	125	79	Quarterfinal	0	F	3-0	Azyah	Rice	Eisenhower	Grace	Perez	Bishop Amat
+girls	125	80	Quarterfinal	0	F	2-8	Khloe	Garza	Bloomington	Ayari	Castaneda	Fontana
+girls	125	81	Quarterfinal	0	F	3-0	Mila	Cal Ortiz	Great Oak	Amaya	Chea	Fontana
+girls	125	82	Quarterfinal	0	F	0-0	Kassandra	Martinez	Ontario	Zoe	Artia	Ayala
+girls	125	83	Cons. Round 1	1	F	3-0	Devan	Remp	Arlington	Miranda	Cortes	Corona
+girls	125	84	Cons. Round 1	1	F	3-0	Natalia	Flores	Liberty	Jaylinn	Chairez	Fontana
+girls	125	85	Cons. Round 1	1	F	3-0	Giuliana	Aguilar	Bishop Amat	Nyomi	Manzo	Arlington
+girls	125	86	Cons. Round 1	1	F	3-0	Rosio	Gonzalez	Carter	Delilah	Chavez	Bishop Amat
+girls	125	141	Cons. Round 2	1	F	3-1	Devan	Remp	Arlington	Zoe	Artia	Ayala
+girls	125	142	Cons. Round 2	1	F	12-1	Amaya	Chea	Fontana	Natalia	Flores	Liberty
+girls	125	143	Cons. Round 2	1	M	19-7	Ayari	Castaneda	Fontana	Giuliana	Aguilar	Bishop Amat
+girls	125	144	Cons. Round 2	1	F	5-1	Rosio	Gonzalez	Carter	Grace	Perez	Bishop Amat
+girls	125	188	Semifinal	0	F	3-0	Azyah	Rice	Eisenhower	Khloe	Garza	Bloomington
+girls	125	189	Semifinal	0	F	10-0	Mila	Cal Ortiz	Great Oak	Kassandra	Martinez	Ontario
+girls	125	190	Cons. Round 3	1	F	1-4	Devan	Remp	Arlington	Amaya	Chea	Fontana
+girls	125	191	Cons. Round 3	1	D	13-7	Ayari	Castaneda	Fontana	Rosio	Gonzalez	Carter
+girls	125	233	Cons. Semi	1	F	2-0	Devan	Remp	Arlington	Khloe	Garza	Bloomington
+girls	125	234	Cons. Semi	1	F	3-0	Kassandra	Martinez	Ontario	Ayari	Castaneda	Fontana
+girls	125	271	1st Place Match	0	F	13-2	Azyah	Rice	Eisenhower	Mila	Cal Ortiz	Great Oak
+girls	125	272	3rd Place Match	1	MF	0-0	Kassandra	Martinez	Ontario	Devan	Remp	Arlington
+girls	125	273	5th Place Match	1	F	6-4	Khloe	Garza	Bloomington	Ayari	Castaneda	Fontana
+girls	130	25	Champ. Round 1	0	F	3-0	Camila	Zaragoza	Seagerstrom	Haley	Garcia	Corona
+girls	130	26	Champ. Round 1	0	F	8-3	Jasmine	Eisenbeisz	Corona	Patricia	Orozco	San Gorgonio
+girls	130	27	Champ. Round 1	0	F	11-0	Aileen	Mendez	Carter	Shena	Yang	San Gorgonio
+girls	130	28	Champ. Round 1	0	F	4-3	Allyson	Martinez	Montclair	Andrea	Trejo	Alhambra
+girls	130	29	Champ. Round 1	0	M	13-0	Zoe	Clements	Chino Hills	MaryJane	Vargas	Carter
+girls	130	30	Champ. Round 1	0	F	5-4	Sofia	Nunez	Seagerstrom	Fatima	Enriquez	Chino Hills
+girls	130	87	Quarterfinal	0	F	7-0	Makayla	Dimatulac	Great Oak	Camila	Zaragoza	Seagerstrom
+girls	130	88	Quarterfinal	0	F	3-0	Aileen	Mendez	Carter	Jasmine	Eisenbeisz	Corona
+girls	130	89	Quarterfinal	0	F	3-0	Zoe	Clements	Chino Hills	Allyson	Martinez	Montclair
+girls	130	90	Quarterfinal	0	D	12-9	Cindy	Romaneko	Liberty	Sofia	Nunez	Seagerstrom
+girls	130	91	Cons. Round 1	1	F	9-1	Patricia	Orozco	San Gorgonio	Shena	Yang	San Gorgonio
+girls	130	92	Cons. Round 1	1	F	3-0	MaryJane	Vargas	Carter	Andrea	Trejo	Alhambra
+girls	130	145	Cons. Round 2	1	F	7-0	Sofia	Nunez	Seagerstrom	Haley	Garcia	Corona
+girls	130	146	Cons. Round 2	1	F	7-0	Patricia	Orozco	San Gorgonio	Allyson	Martinez	Montclair
+girls	130	147	Cons. Round 2	1	F	13-1	MaryJane	Vargas	Carter	Jasmine	Eisenbeisz	Corona
+girls	130	148	Cons. Round 2	1	F	10-0	Camila	Zaragoza	Seagerstrom	Fatima	Enriquez	Chino Hills
+girls	130	192	Semifinal	0	F	0-3	Makayla	Dimatulac	Great Oak	Aileen	Mendez	Carter
+girls	130	193	Semifinal	0	F	8-0	Zoe	Clements	Chino Hills	Cindy	Romaneko	Liberty
+girls	130	194	Cons. Round 3	1	F	1-3	Sofia	Nunez	Seagerstrom	Patricia	Orozco	San Gorgonio
+girls	130	195	Cons. Round 3	1	F	3-7	Camila	Zaragoza	Seagerstrom	MaryJane	Vargas	Carter
+girls	130	235	Cons. Semi	1	F	1-3	Aileen	Mendez	Carter	Sofia	Nunez	Seagerstrom
+girls	130	236	Cons. Semi	1	F	12-7	Camila	Zaragoza	Seagerstrom	Cindy	Romaneko	Liberty
+girls	130	275	1st Place Match	0	F	11-3	Zoe	Clements	Chino Hills	Makayla	Dimatulac	Great Oak
+girls	130	276	3rd Place Match	1	F	3-3	Camila	Zaragoza	Seagerstrom	Aileen	Mendez	Carter
+girls	130	277	5th Place Match	1	F	0-2	Cindy	Romaneko	Liberty	Sofia	Nunez	Seagerstrom
+girls	135	31	Champ. Round 1	0	F	6-4	Scarlett	Sapien	Fontana	Amber	Ko	Ayala
+girls	135	93	Quarterfinal	0	F	0-0	Ava	Reiss	Redlands	Scarlett	Sapien	Fontana
+girls	135	94	Quarterfinal	0	F	9-0	Miya	Ruiz	Great Oak	Alexa	Cruz	Ontario
+girls	135	95	Quarterfinal	0	F	3-0	evolet	palacios morales	Montclair	Juna	Tzec	Eagle Rock
+girls	135	96	Quarterfinal	0	F	6-1	Reagan	Kelly	Alhambra	nevaeh	morales	Montclair
+girls	135	149	Cons. Round 2	1	F	3-0	Amber	Ko	Ayala	nevaeh	morales	Montclair
+girls	135	196	Semifinal	0	F	6-2	Miya	Ruiz	Great Oak	Ava	Reiss	Redlands
+girls	135	197	Semifinal	0	F	2-3	evolet	palacios morales	Montclair	Reagan	Kelly	Alhambra
+girls	135	198	Cons. Round 3	1	F	3-0	Amber	Ko	Ayala	Juna	Tzec	Eagle Rock
+girls	135	199	Cons. Round 3	1	F	7-0	Alexa	Cruz	Ontario	Scarlett	Sapien	Fontana
+girls	135	237	Cons. Semi	1	F	13-1	Ava	Reiss	Redlands	Amber	Ko	Ayala
+girls	135	238	Cons. Semi	1	T	15-0	Reagan	Kelly	Alhambra	Alexa	Cruz	Ontario
+girls	135	279	1st Place Match	0	F	10-12	evolet	palacios morales	Montclair	Miya	Ruiz	Great Oak
+girls	135	280	3rd Place Match	1	F	4-4	Reagan	Kelly	Alhambra	Ava	Reiss	Redlands
+girls	135	281	5th Place Match	1	F	5-3	Alexa	Cruz	Ontario	Amber	Ko	Ayala
+girls	140	32	Champ. Round 1	0	F	3-0	Claire	Shermak	Corona	Ivanka	Perez	Bishop Amat
+girls	140	33	Champ. Round 1	0	F	5-0	Monica	Barrientos	San Gorgonio	Rayana	Simmons	Carter
+girls	140	97	Quarterfinal	0	F	9-2	Gianna	McMahon	Great Oak	Claire	Shermak	Corona
+girls	140	98	Quarterfinal	0	F	3-0	Danielle	Ibarra	Liberty	adrina	claudio	Montclair
+girls	140	99	Quarterfinal	0	F	4-0	Ashlynn	Wallace	Arlington	Savannah	Barajas	Montclair
+girls	140	100	Quarterfinal	0	D	13-6	Monica	Barrientos	San Gorgonio	Crystal	Martinez	Ontario
+girls	140	150	Cons. Round 2	1	F	9-0	Crystal	Martinez	Ontario	Ivanka	Perez	Bishop Amat
+girls	140	151	Cons. Round 2	1	F	6-0	Claire	Shermak	Corona	Rayana	Simmons	Carter
+girls	140	200	Semifinal	0	F	7-4	Danielle	Ibarra	Liberty	Gianna	McMahon	Great Oak
+girls	140	201	Semifinal	0	F	7-0	Monica	Barrientos	San Gorgonio	Ashlynn	Wallace	Arlington
+girls	140	202	Cons. Round 3	1	F	10-0	Crystal	Martinez	Ontario	Savannah	Barajas	Montclair
+girls	140	203	Cons. Round 3	1	F	10-3	Claire	Shermak	Corona	adrina	claudio	Montclair
+girls	140	239	Cons. Semi	1	F	1-2	Gianna	McMahon	Great Oak	Crystal	Martinez	Ontario
+girls	140	240	Cons. Semi	1	F	4-0	Claire	Shermak	Corona	Ashlynn	Wallace	Arlington
+girls	140	283	1st Place Match	0	F	3-0	Monica	Barrientos	San Gorgonio	Danielle	Ibarra	Liberty
+girls	140	284	3rd Place Match	1	F	5-10	Gianna	McMahon	Great Oak	Claire	Shermak	Corona
+girls	140	285	5th Place Match	1	F	6-1	Crystal	Martinez	Ontario	Ashlynn	Wallace	Arlington
+girls	145	34	Champ. Round 1	0	F	6-3	Isabela	Roman	Great Oak	Anush	Ghazarians	Eagle Rock
+girls	145	35	Champ. Round 1	0	F	3-0	Bridgette	Carranza	Bishop Amat	Ivorrie	Moran	Chino Hills
+girls	145	36	Champ. Round 1	0	T	17-2	Annette	Hurtado	Montclair	Ariel	Arias	Bloomington
+girls	145	37	Champ. Round 1	0	F	13-1	Misk	Shamel	Great Oak	Jaylene	Rasura	AB Miller
+girls	145	38	Champ. Round 1	0	F	3-0	Kenya	Garcia	Montclair	Valeria	Garcia	Corona
+girls	145	39	Champ. Round 1	0	F	6-11	Amairany	Belmont	Fontana	Eva	Leon	Bishop Amat
+girls	145	40	Champ. Round 1	0	F	3-0	Amya	Hubbard	Liberty	Arely	Peralta-Soto	Seagerstrom
+girls	145	41	Champ. Round 1	0	F	3-0	Hay`lee	Moses-Johnson	Carter	Eileen	Estrada	Alhambra
+girls	145	101	Quarterfinal	0	F	3-0	Bridgette	Carranza	Bishop Amat	Isabela	Roman	Great Oak
+girls	145	102	Quarterfinal	0	F	3-0	Misk	Shamel	Great Oak	Annette	Hurtado	Montclair
+girls	145	103	Quarterfinal	0	F	6-0	Amairany	Belmont	Fontana	Kenya	Garcia	Montclair
+girls	145	104	Quarterfinal	0	F	9-0	Amya	Hubbard	Liberty	Hay`lee	Moses-Johnson	Carter
+girls	145	105	Cons. Round 1	1	F	4-3	Anush	Ghazarians	Eagle Rock	Ivorrie	Moran	Chino Hills
+girls	145	106	Cons. Round 1	1	F	11-0	Jaylene	Rasura	AB Miller	Ariel	Arias	Bloomington
+girls	145	107	Cons. Round 1	1	F	3-0	Valeria	Garcia	Corona	Eva	Leon	Bishop Amat
+girls	145	108	Cons. Round 1	1	F	3-0	Eileen	Estrada	Alhambra	Arely	Peralta-Soto	Seagerstrom
+girls	145	152	Cons. Round 2	1	F	13-4	Hay`lee	Moses-Johnson	Carter	Anush	Ghazarians	Eagle Rock
+girls	145	153	Cons. Round 2	1	F	3-3	Kenya	Garcia	Montclair	Jaylene	Rasura	AB Miller
+girls	145	154	Cons. Round 2	1	F	3-0	Valeria	Garcia	Corona	Annette	Hurtado	Montclair
+girls	145	155	Cons. Round 2	1	F	3-0	Eileen	Estrada	Alhambra	Isabela	Roman	Great Oak
+girls	145	204	Semifinal	0	F	12-2	Misk	Shamel	Great Oak	Bridgette	Carranza	Bishop Amat
+girls	145	205	Semifinal	0	F	7-0	Amya	Hubbard	Liberty	Amairany	Belmont	Fontana
+girls	145	206	Cons. Round 3	1	F	0-3	Kenya	Garcia	Montclair	Hay`lee	Moses-Johnson	Carter
+girls	145	207	Cons. Round 3	1	F	10-0	Eileen	Estrada	Alhambra	Valeria	Garcia	Corona
+girls	145	241	Cons. Semi	1	F	2-3	Bridgette	Carranza	Bishop Amat	Kenya	Garcia	Montclair
+girls	145	242	Cons. Semi	1	F	3-0	Eileen	Estrada	Alhambra	Amairany	Belmont	Fontana
+girls	145	287	1st Place Match	0	F	3-3	Amya	Hubbard	Liberty	Misk	Shamel	Great Oak
+girls	145	288	3rd Place Match	1	F	3-0	Eileen	Estrada	Alhambra	Bridgette	Carranza	Bishop Amat
+girls	145	289	5th Place Match	1	F	3-0	Amairany	Belmont	Fontana	Kenya	Garcia	Montclair
+girls	155	42	Champ. Round 1	0	F	8-1	Bella	Chavarin	Ayala	Lauryn	Aguirre	Chino Hills
+girls	155	43	Champ. Round 1	0	F	3-0	Maya	Nicholson	Eagle Rock	Ruby	Torres	Corona
+girls	155	44	Champ. Round 1	0	F	5-0	Niylah	Tinson	Corona	Zarah	Iman	Eagle Rock
+girls	155	45	Champ. Round 1	0	F	3-0	Nel	Flores	San Bernardino	Kassandra	Plunk	Bishop Amat
+girls	155	109	Quarterfinal	0	F	3-0	Bella	Chavarin	Ayala	Jayde	Jackson	Redlands
+girls	155	110	Quarterfinal	0	F	8-2	Emma	Peguero	Redlands	Maya	Nicholson	Eagle Rock
+girls	155	111	Quarterfinal	0	F	7-1	abigail	muro	Montclair	Niylah	Tinson	Corona
+girls	155	112	Quarterfinal	0	D	13-8	Nya	Awuma	Alhambra	Nel	Flores	San Bernardino
+girls	155	156	Cons. Round 2	1	F	6-4	Nel	Flores	San Bernardino	Lauryn	Aguirre	Chino Hills
+girls	155	157	Cons. Round 2	1	F	3-0	Niylah	Tinson	Corona	Ruby	Torres	Corona
+girls	155	158	Cons. Round 2	1	F	7-0	Maya	Nicholson	Eagle Rock	Zarah	Iman	Eagle Rock
+girls	155	159	Cons. Round 2	1	F	3-0	Jayde	Jackson	Redlands	Kassandra	Plunk	Bishop Amat
+girls	155	208	Semifinal	0	F	3-0	Bella	Chavarin	Ayala	Emma	Peguero	Redlands
+girls	155	209	Semifinal	0	F	2-4	abigail	muro	Montclair	Nya	Awuma	Alhambra
+girls	155	210	Cons. Round 3	1	D	13-11	Niylah	Tinson	Corona	Nel	Flores	San Bernardino
+girls	155	211	Cons. Round 3	1	FF	0-0	Jayde	Jackson	Redlands	Maya	Nicholson	Eagle Rock
+girls	155	243	Cons. Semi	1	F	12-5	Niylah	Tinson	Corona	Emma	Peguero	Redlands
+girls	155	244	Cons. Semi	1	F	6-1	Jayde	Jackson	Redlands	Nya	Awuma	Alhambra
+girls	155	291	1st Place Match	0	F	4-0	Bella	Chavarin	Ayala	abigail	muro	Montclair
+girls	155	292	3rd Place Match	1	F	11-2	Jayde	Jackson	Redlands	Niylah	Tinson	Corona
+girls	155	293	5th Place Match	1	F	3-0	Nya	Awuma	Alhambra	Emma	Peguero	Redlands
+girls	170	46	Champ. Round 1	0	F	3-0	Nah`Laeyah	Jones	San Gorgonio	Dixie	Vieth	Valencia
+girls	170	47	Champ. Round 1	0	M	10-0	Nyla	Henderson	Liberty	Vicky	Aguilar	Seagerstrom
+girls	170	48	Champ. Round 1	0	F	6-0	Itzel	Gonzalez	Arlington	Clarissa	Ocampo	Valencia
+girls	170	49	Champ. Round 1	0	F	3-0	Izabella	Uriarte	San Bernardino	Ninivei	Estrada	Bloomington
+girls	170	50	Champ. Round 1	0	F	3-1	Kallie	Ramirez	San Bernardino	Tracie	Rogers	Liberty
+girls	170	51	Champ. Round 1	0	F	3-0	Claire	Duarte	Eagle Rock	Leah	Chavez	Bishop Amat
+girls	170	113	Quarterfinal	0	F	14-3	Elizaveta	Kliueva	Great Oak	Nah`Laeyah	Jones	San Gorgonio
+girls	170	114	Quarterfinal	0	M	14-0	Nyla	Henderson	Liberty	Itzel	Gonzalez	Arlington
+girls	170	115	Quarterfinal	0	F	7-2	Izabella	Uriarte	San Bernardino	Kallie	Ramirez	San Bernardino
+girls	170	116	Quarterfinal	0	F	3-0	Claire	Duarte	Eagle Rock	gloria	martinez	Montclair
+girls	170	117	Cons. Round 1	1	F	3-0	Vicky	Aguilar	Seagerstrom	Clarissa	Ocampo	Valencia
+girls	170	118	Cons. Round 1	1	F	7-0	Ninivei	Estrada	Bloomington	Tracie	Rogers	Liberty
+girls	170	160	Cons. Round 2	1	F	3-0	gloria	martinez	Montclair	Dixie	Vieth	Valencia
+girls	170	161	Cons. Round 2	1	F	3-0	Vicky	Aguilar	Seagerstrom	Kallie	Ramirez	San Bernardino
+girls	170	162	Cons. Round 2	1	F	3-0	Ninivei	Estrada	Bloomington	Itzel	Gonzalez	Arlington
+girls	170	163	Cons. Round 2	1	F	5-1	Nah`Laeyah	Jones	San Gorgonio	Leah	Chavez	Bishop Amat
+girls	170	212	Semifinal	0	F	0-0	Elizaveta	Kliueva	Great Oak	Nyla	Henderson	Liberty
+girls	170	213	Semifinal	0	F	5-0	Claire	Duarte	Eagle Rock	Izabella	Uriarte	San Bernardino
+girls	170	214	Cons. Round 3	1	M	9-0	gloria	martinez	Montclair	Vicky	Aguilar	Seagerstrom
+girls	170	215	Cons. Round 3	1	F	3-1	Ninivei	Estrada	Bloomington	Nah`Laeyah	Jones	San Gorgonio
+girls	170	245	Cons. Semi	1	D	6-2	gloria	martinez	Montclair	Nyla	Henderson	Liberty
+girls	170	246	Cons. Semi	1	MF	0-0	Ninivei	Estrada	Bloomington	Izabella	Uriarte	San Bernardino
+girls	170	295	1st Place Match	0	F	3-0	Elizaveta	Kliueva	Great Oak	Claire	Duarte	Eagle Rock
+girls	170	296	3rd Place Match	1	F	5-7	Ninivei	Estrada	Bloomington	gloria	martinez	Montclair
+girls	170	297	5th Place Match	1	FF	0-0	Nyla	Henderson	Liberty	Izabella	Uriarte	San Bernardino
+girls	190	119	Quarterfinal	0	F	3-0	Emily	Avila	Arlington	Gabriella	Chavez	Seagerstrom
+girls	190	120	Quarterfinal	0	F	7-0	Daniela	Rosales	Corona	Bethsalve	Soto	AB Miller
+girls	190	121	Quarterfinal	0	F	3-0	Gabriella	Clary	Liberty	Jayla	Rangel	Carter
+girls	190	216	Semifinal	0	F	3-0	Emily	Avila	Arlington	Clare	Maley	Great Oak
+girls	190	217	Semifinal	0	F	3-0	Daniela	Rosales	Corona	Gabriella	Clary	Liberty
+girls	190	218	Cons. Round 3	1	F	0-3	Bethsalve	Soto	AB Miller	Jayla	Rangel	Carter
+girls	190	247	Cons. Semi	1	F	3-0	Bethsalve	Soto	AB Miller	Clare	Maley	Great Oak
+girls	190	248	Cons. Semi	1	F	7-3	Gabriella	Clary	Liberty	Gabriella	Chavez	Seagerstrom
+girls	190	299	1st Place Match	0	F	6-0	Emily	Avila	Arlington	Daniela	Rosales	Corona
+girls	190	300	3rd Place Match	1	F	7-0	Gabriella	Clary	Liberty	Bethsalve	Soto	AB Miller
+girls	190	301	5th Place Match	1	F	6-2	Clare	Maley	Great Oak	Gabriella	Chavez	Seagerstrom
+girls	235	52	Champ. Round 1	0	F	3-0	Saydee	Chavez	Seagerstrom	Emmy	Vargas	Arlington
+girls	235	53	Champ. Round 1	0	F	0-3	Eva	Gutierrez	Bishop Amat	Kiyomi	Dulam-Camacho	Eagle Rock
+girls	235	54	Champ. Round 1	0	F	3-0	Isabella	Martinez	Redlands	Delilah	Espinoza	San Gorgonio
+girls	235	55	Champ. Round 1	0	INJ	3-0	Aniyah	Williams	San Gorgonio	Anabelle	Garcia	Carter
+girls	235	56	Champ. Round 1	0	F	7-0	Jayleen	Zendejas	Bishop Amat	Arissa	Gamont	Montclair
+girls	235	122	Quarterfinal	0	F	3-0	Mekaylah	Loiussaint	Great Oak	Saydee	Chavez	Seagerstrom
+girls	235	123	Quarterfinal	0	F	4-4	Isabella	Martinez	Redlands	Eva	Gutierrez	Bishop Amat
+girls	235	124	Quarterfinal	0	F	3-0	Aniyah	Williams	San Gorgonio	Miley	Ammons	San Gorgonio
+girls	235	125	Quarterfinal	0	F	3-0	Tayana	Wambulu	Eagle Rock	Jayleen	Zendejas	Bishop Amat
+girls	235	126	Cons. Round 1	1	F	2-6	Kiyomi	Dulam-Camacho	Eagle Rock	Delilah	Espinoza	San Gorgonio
+girls	235	164	Cons. Round 2	1	F	3-0	Jayleen	Zendejas	Bishop Amat	Emmy	Vargas	Arlington
+girls	235	165	Cons. Round 2	1	F	10-0	Miley	Ammons	San Gorgonio	Kiyomi	Dulam-Camacho	Eagle Rock
+girls	235	166	Cons. Round 2	1	F	3-0	Eva	Gutierrez	Bishop Amat	Anabelle	Garcia	Carter
+girls	235	167	Cons. Round 2	1	F	0-3	Saydee	Chavez	Seagerstrom	Arissa	Gamont	Montclair
+girls	235	219	Semifinal	0	F	9-0	Mekaylah	Loiussaint	Great Oak	Isabella	Martinez	Redlands
+girls	235	220	Semifinal	0	F	6-1	Tayana	Wambulu	Eagle Rock	Aniyah	Williams	San Gorgonio
+girls	235	221	Cons. Round 3	1	F	12-6	Jayleen	Zendejas	Bishop Amat	Miley	Ammons	San Gorgonio
+girls	235	222	Cons. Round 3	1	F	5-0	Saydee	Chavez	Seagerstrom	Eva	Gutierrez	Bishop Amat
+girls	235	249	Cons. Semi	1	F	3-0	Isabella	Martinez	Redlands	Jayleen	Zendejas	Bishop Amat
+girls	235	250	Cons. Semi	1	F	5-3	Aniyah	Williams	San Gorgonio	Saydee	Chavez	Seagerstrom
+girls	235	303	1st Place Match	0	F	1-3	Tayana	Wambulu	Eagle Rock	Mekaylah	Loiussaint	Great Oak
+girls	235	304	3rd Place Match	1	F	3-2	Aniyah	Williams	San Gorgonio	Isabella	Martinez	Redlands
+girls	235	305	5th Place Match	1	F	0-0	Jayleen	Zendejas	Bishop Amat	Saydee	Chavez	Seagerstrom

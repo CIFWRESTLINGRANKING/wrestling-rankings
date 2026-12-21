@@ -1,0 +1,312 @@
+# event: Girls Roseville rumble (Roseville High School, Roseville)
+# date: 2026-12-05
+# source: flowrestling event-hub 16490267, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	F	0-0	Rachelle	Shin	LINCOLN STOCK.	Baylie	Bettencourt	PARADISE
+girls	100	2	Champ. Round 1	0	FF	0-0	Anala	porras	C.k. Mclatchy	Pascale	Qarmont	Oakmont
+girls	100	3	Champ. Round 1	0	F	0-0	Brianna	Estonilo	FRANKLIN	Ashlan	Gonzales	WOODCREEK
+girls	100	82	Quarterfinal	0	F	9-1	Gia	Machado	WILL C WOOD	Rachelle	Shin	LINCOLN STOCK.
+girls	100	84	Quarterfinal	0	F	3-0	Savannah	Yang	GRANT	Anala	porras	C.k. Mclatchy
+girls	100	85	Quarterfinal	0	F	5-0	Brianna	Estonilo	FRANKLIN	Aashi	Budwar	MNT HOUSE
+girls	100	166	Cons. Round 2	1	F	3-0	Baylie	Bettencourt	PARADISE	Aashi	Budwar	MNT HOUSE
+girls	100	168	Cons. Round 2	1	F	3-3	Rachelle	Shin	LINCOLN STOCK.	Ashlan	Gonzales	WOODCREEK
+girls	100	223	Semifinal	0	F	3-0	Gia	Machado	WILL C WOOD	Andrea	Sanchez	RIVER CITY
+girls	100	224	Semifinal	0	F	0-7	Brianna	Estonilo	FRANKLIN	Savannah	Yang	GRANT
+girls	100	225	Cons. Round 3	1	F	5-2	Baylie	Bettencourt	PARADISE	Anala	porras	C.k. Mclatchy
+girls	100	291	Cons. Semi	1	F	3-0	Andrea	Sanchez	RIVER CITY	Baylie	Bettencourt	PARADISE
+girls	100	323	1st Place Match	0	F	3-0	Gia	Machado	WILL C WOOD	Brianna	Estonilo	FRANKLIN
+girls	100	325	5th Place Match	1	F	10-7	Savannah	Yang	GRANT	Baylie	Bettencourt	PARADISE
+girls	105	4	Champ. Round 1	0	F	7-0	Jazabel	Ramirez	LINCOLN STOCK.	Victoria	Fierro	Esparto
+girls	105	5	Champ. Round 1	0	FF	0-0	Angela	Galevski	Oakmont	Lilyana	(angel) Quintanilla	WILL C WOOD
+girls	105	6	Champ. Round 1	0	T	19-4	Mailani	Black	ROSEVILLE	Sadie	Powell	WILL C WOOD
+girls	105	7	Champ. Round 1	0	F	3-0	Alyssa	Cabera	RIVER CITY	Mercedes	Vang	GRANT
+girls	105	8	Champ. Round 1	0	FF	0-0	Aleah	Platte	ANTELOPE	Camryn	Moss	PARADISE
+girls	105	9	Champ. Round 1	0	D	9-3	Abbie	Bettencourt	PARADISE	Alexandra	Lopez	RIVER CITY
+girls	105	10	Champ. Round 1	0	F	3-0	Lilli	Fjelstad	Placer	Adithi	Kamleshwaran	MNT HOUSE
+girls	105	86	Quarterfinal	0	FF	0-0	Jazabel	Ramirez	LINCOLN STOCK.	Mauricio	Mejia	MNT HOUSE
+girls	105	87	Quarterfinal	0	D	12-5	Mailani	Black	ROSEVILLE	Angela	Galevski	Oakmont
+girls	105	88	Quarterfinal	0	F	3-0	Alyssa	Cabera	RIVER CITY	Aleah	Platte	ANTELOPE
+girls	105	89	Quarterfinal	0	F	3-0	Lilli	Fjelstad	Placer	Abbie	Bettencourt	PARADISE
+girls	105	90	Cons. Round 1	1	FF	0-0	Sadie	Powell	WILL C WOOD	Lilyana	(angel) Quintanilla	WILL C WOOD
+girls	105	91	Cons. Round 1	1	MF	0-0	Mercedes	Vang	GRANT	Camryn	Moss	PARADISE
+girls	105	92	Cons. Round 1	1	F	6-0	Adithi	Kamleshwaran	MNT HOUSE	Alexandra	Lopez	RIVER CITY
+girls	105	169	Cons. Round 2	1	F	9-3	Abbie	Bettencourt	PARADISE	Victoria	Fierro	Esparto
+girls	105	170	Cons. Round 2	1	F	3-0	Sadie	Powell	WILL C WOOD	Aleah	Platte	ANTELOPE
+girls	105	171	Cons. Round 2	1	F	0-0	Angela	Galevski	Oakmont	Mercedes	Vang	GRANT
+girls	105	172	Cons. Round 2	1	FF	0-0	Adithi	Kamleshwaran	MNT HOUSE	Mauricio	Mejia	MNT HOUSE
+girls	105	227	Semifinal	0	F	3-3	Jazabel	Ramirez	LINCOLN STOCK.	Mailani	Black	ROSEVILLE
+girls	105	228	Semifinal	0	F	6-0	Lilli	Fjelstad	Placer	Alyssa	Cabera	RIVER CITY
+girls	105	229	Cons. Round 3	1	F	2-3	Sadie	Powell	WILL C WOOD	Abbie	Bettencourt	PARADISE
+girls	105	230	Cons. Round 3	1	F	0-0	Adithi	Kamleshwaran	MNT HOUSE	Angela	Galevski	Oakmont
+girls	105	293	Cons. Semi	1	F	5-2	Sadie	Powell	WILL C WOOD	Mailani	Black	ROSEVILLE
+girls	105	294	Cons. Semi	1	F	14-2	Alyssa	Cabera	RIVER CITY	Adithi	Kamleshwaran	MNT HOUSE
+girls	105	326	1st Place Match	0	FF	0-0	Lilli	Fjelstad	Placer	Jazabel	Ramirez	LINCOLN STOCK.
+girls	105	327	3rd Place Match	1	F	12-3	Alyssa	Cabera	RIVER CITY	Sadie	Powell	WILL C WOOD
+girls	105	328	5th Place Match	1	F	6-0	Adithi	Kamleshwaran	MNT HOUSE	Mailani	Black	ROSEVILLE
+girls	110	11	Champ. Round 1	0	FF	0-0	Thaleia	Canares	LINCOLN STOCK.	Bailey	Franco	WILL C WOOD
+girls	110	12	Champ. Round 1	0	F	2-3	Leah	Rodriguez	ROSEVILLE	Frencheska	Fang	FRANKLIN
+girls	110	13	Champ. Round 1	0	F	10-6	Avaya	Hernandez	FRANKLIN	Kae-leonya	Lyles	ENCINA
+girls	110	94	Quarterfinal	0	F	3-1	Thaleia	Canares	LINCOLN STOCK.	Arianna	Jaime	MNT HOUSE
+girls	110	95	Quarterfinal	0	F	10-8	Leah	Rodriguez	ROSEVILLE	Violet	Stemmer	DIXON
+girls	110	96	Quarterfinal	0	F	3-0	Avaya	Hernandez	FRANKLIN	Casie	Valle	Esparto
+girls	110	173	Cons. Round 2	1	FF	0-0	Violet	Stemmer	DIXON	Bailey	Franco	WILL C WOOD
+girls	110	174	Cons. Round 2	1	F	2-3	Arianna	Jaime	MNT HOUSE	Frencheska	Fang	FRANKLIN
+girls	110	232	Semifinal	0	M	18-6	Avaya	Hernandez	FRANKLIN	Leah	Rodriguez	ROSEVILLE
+girls	110	233	Cons. Round 3	1	F	0-0	Violet	Stemmer	DIXON	Casie	Valle	Esparto
+girls	110	234	Cons. Round 3	1	F	5-0	Clara	De Oliveira Rosa	WOODCREEK	Arianna	Jaime	MNT HOUSE
+girls	110	295	Cons. Semi	1	FF	0-0	Violet	Stemmer	DIXON	Thaleia	Canares	LINCOLN STOCK.
+girls	110	296	Cons. Semi	1	F	3-0	Clara	De Oliveira Rosa	WOODCREEK	Leah	Rodriguez	ROSEVILLE
+girls	110	330	3rd Place Match	1	F	3-0	Clara	De Oliveira Rosa	WOODCREEK	Violet	Stemmer	DIXON
+girls	110	331	5th Place Match	1	FF	0-0	Leah	Rodriguez	ROSEVILLE	Thaleia	Canares	LINCOLN STOCK.
+girls	115	14	Champ. Round 1	0	F	7-0	Madisynn	Dosier	WILL C WOOD	Alina	Retes	MNT HOUSE
+girls	115	15	Champ. Round 1	0	F	5-0	Brook	Raubach	woodland	Lilgjai	Strong	ENCINA
+girls	115	16	Champ. Round 1	0	FF	0-0	Bria	Walsh	Oakmont	Neila	Mack	WILL C WOOD
+girls	115	17	Champ. Round 1	0	FF	0-0	Sarah	Lin	Oakmont	Sophia	Bodnar	MNT HOUSE
+girls	115	18	Champ. Round 1	0	F	3-0	Jaslene	Rodriguez-Patino	FRANKLIN	Allyson	Juarez	RIVER CITY
+girls	115	20	Champ. Round 1	0	F	7-0	Maeliana	Gogue	DIXON	Nina	Corchero	NEVADA UNION
+girls	115	97	Quarterfinal	0	T	20-4	Marah	Cooney	NEVADA UNION	Madisynn	Dosier	WILL C WOOD
+girls	115	98	Quarterfinal	0	F	3-0	Brook	Raubach	woodland	Bria	Walsh	Oakmont
+girls	115	99	Quarterfinal	0	F	6-0	Jaslene	Rodriguez-Patino	FRANKLIN	Sarah	Lin	Oakmont
+girls	115	100	Quarterfinal	0	F	5-6	Maeliana	Gogue	DIXON	Sophia	Vanzandt	NEVADA UNION
+girls	115	101	Cons. Round 1	1	FF	0-0	Lilgjai	Strong	ENCINA	Neila	Mack	WILL C WOOD
+girls	115	102	Cons. Round 1	1	FF	0-0	Allyson	Juarez	RIVER CITY	Sophia	Bodnar	MNT HOUSE
+girls	115	176	Cons. Round 2	1	FF	0-0	Sophia	Vanzandt	NEVADA UNION	Alina	Retes	MNT HOUSE
+girls	115	177	Cons. Round 2	1	F	22-12	Lilgjai	Strong	ENCINA	Sarah	Lin	Oakmont
+girls	115	178	Cons. Round 2	1	F	3-0	Allyson	Juarez	RIVER CITY	Bria	Walsh	Oakmont
+girls	115	179	Cons. Round 2	1	D	11-10	Madisynn	Dosier	WILL C WOOD	Nina	Corchero	NEVADA UNION
+girls	115	235	Semifinal	0	F	7-4	Brook	Raubach	woodland	Marah	Cooney	NEVADA UNION
+girls	115	236	Semifinal	0	F	2-3	Jaslene	Rodriguez-Patino	FRANKLIN	Maeliana	Gogue	DIXON
+girls	115	237	Cons. Round 3	1	F	0-0	Sophia	Vanzandt	NEVADA UNION	Lilgjai	Strong	ENCINA
+girls	115	238	Cons. Round 3	1	F	10-0	Allyson	Juarez	RIVER CITY	Madisynn	Dosier	WILL C WOOD
+girls	115	297	Cons. Semi	1	FF	0-0	Sophia	Vanzandt	NEVADA UNION	Marah	Cooney	NEVADA UNION
+girls	115	298	Cons. Semi	1	F	0-0	Maeliana	Gogue	DIXON	Allyson	Juarez	RIVER CITY
+girls	115	332	1st Place Match	0	F	7-0	Jaslene	Rodriguez-Patino	FRANKLIN	Brook	Raubach	woodland
+girls	115	333	3rd Place Match	1	F	3-2	Maeliana	Gogue	DIXON	Sophia	Vanzandt	NEVADA UNION
+girls	115	334	5th Place Match	1	FF	0-0	Allyson	Juarez	RIVER CITY	Marah	Cooney	NEVADA UNION
+girls	120	21	Champ. Round 1	0	F	3-0	Kyliah	Norman	ANTELOPE	Sahasra	Boddu	MNT HOUSE
+girls	120	22	Champ. Round 1	0	T	17-0	Victoria	Elopre	LINCOLN STOCK.	Londynn	Derenzi	WILL C WOOD
+girls	120	23	Champ. Round 1	0	F	7-0	Ahrieeyah	Blackwell	WOODCREEK	Han	Son	HIRAM JONSON
+girls	120	24	Champ. Round 1	0	F	3-0	Raizel	Saahni	MNT HOUSE	Elizabeth	nunn	Oakmont
+girls	120	25	Champ. Round 1	0	F	0-0	Gianna	Ott	FRANKLIN	Bella	Meders	CLEAR LAKE
+girls	120	26	Champ. Round 1	0	F	12-3	Charlotte	Beyer	RIVER CITY	Asya	Bush	CLEAR LAKE
+girls	120	27	Champ. Round 1	0	T	18-0	Kitty	Coca	ROSEVILLE	Gia	Michel	HIRAM JONSON
+girls	120	104	Quarterfinal	0	F	2-5	Kyliah	Norman	ANTELOPE	Madison	Khuu	RIVER CITY
+girls	120	105	Quarterfinal	0	F	4-3	Ahrieeyah	Blackwell	WOODCREEK	Victoria	Elopre	LINCOLN STOCK.
+girls	120	106	Quarterfinal	0	F	3-0	Gianna	Ott	FRANKLIN	Raizel	Saahni	MNT HOUSE
+girls	120	107	Quarterfinal	0	D	4-2	Kitty	Coca	ROSEVILLE	Charlotte	Beyer	RIVER CITY
+girls	120	108	Cons. Round 1	1	F	4-3	Han	Son	HIRAM JONSON	Londynn	Derenzi	WILL C WOOD
+girls	120	109	Cons. Round 1	1	F	3-0	Bella	Meders	CLEAR LAKE	Elizabeth	nunn	Oakmont
+girls	120	110	Cons. Round 1	1	F	7-3	Gia	Michel	HIRAM JONSON	Asya	Bush	CLEAR LAKE
+girls	120	180	Cons. Round 2	1	F	3-0	Charlotte	Beyer	RIVER CITY	Sahasra	Boddu	MNT HOUSE
+girls	120	181	Cons. Round 2	1	F	3-0	Han	Son	HIRAM JONSON	Raizel	Saahni	MNT HOUSE
+girls	120	182	Cons. Round 2	1	F	2-3	Bella	Meders	CLEAR LAKE	Victoria	Elopre	LINCOLN STOCK.
+girls	120	183	Cons. Round 2	1	M	9-1	Madison	Khuu	RIVER CITY	Gia	Michel	HIRAM JONSON
+girls	120	239	Semifinal	0	T	15-0	Ahrieeyah	Blackwell	WOODCREEK	Kyliah	Norman	ANTELOPE
+girls	120	240	Semifinal	0	F	9-0	Kitty	Coca	ROSEVILLE	Gianna	Ott	FRANKLIN
+girls	120	241	Cons. Round 3	1	F	3-0	Charlotte	Beyer	RIVER CITY	Han	Son	HIRAM JONSON
+girls	120	242	Cons. Round 3	1	F	3-0	Bella	Meders	CLEAR LAKE	Madison	Khuu	RIVER CITY
+girls	120	299	Cons. Semi	1	F	12-3	Charlotte	Beyer	RIVER CITY	Kyliah	Norman	ANTELOPE
+girls	120	300	Cons. Semi	1	F	2-5	Gianna	Ott	FRANKLIN	Bella	Meders	CLEAR LAKE
+girls	120	335	1st Place Match	0	F	6-1	Kitty	Coca	ROSEVILLE	Ahrieeyah	Blackwell	WOODCREEK
+girls	120	336	3rd Place Match	1	F	3-0	Charlotte	Beyer	RIVER CITY	Gianna	Ott	FRANKLIN
+girls	120	337	5th Place Match	1	F	7-4	Kyliah	Norman	ANTELOPE	Bella	Meders	CLEAR LAKE
+girls	125	51	Champ. Round 1	0	F	4-3	Lana	Cearley	LINCOLN STOCK.	Maya	Michaeloff	WOODCREEK
+girls	125	52	Champ. Round 1	0	FF	0-0	Hannah	Tingey	DIXON	Cedar	Stone	Oakmont
+girls	125	53	Champ. Round 1	0	F	11-2	Arielle	McGrew	FRANKLIN	Lucille	Dumm	Oakmont
+girls	125	65	Champ. Round 2	0	F	10-0	Faith	Raji	WILL C WOOD	Lana	Cearley	LINCOLN STOCK.
+girls	125	66	Champ. Round 2	0	F	3-1	Liliana	Cortes	CLEAR LAKE	Selena	Idleburgh	ENCINA
+girls	125	67	Champ. Round 2	0	F	2-3	Sidney	Chao	RIVER CITY	Julieta	Duenas	WINTERS
+girls	125	69	Champ. Round 2	0	F	5-7	Hannah	Tingey	DIXON	Ellie	Young	Placer
+girls	125	70	Champ. Round 2	0	T	16-0	Lindsay	Gomez	RIVER CITY	Ravyn	Gonzales	GRANT
+girls	125	71	Champ. Round 2	0	F	5-0	Valeria	Ortega	CLEAR LAKE	Valerie	Murillo	ENCINA
+girls	125	72	Champ. Round 2	0	T	15-0	Arielle	McGrew	FRANKLIN	Emma	Georgianna	Placer
+girls	125	152	Quarterfinal	0	F	3-0	Faith	Raji	WILL C WOOD	Liliana	Cortes	CLEAR LAKE
+girls	125	154	Quarterfinal	0	F	3-0	Lindsay	Gomez	RIVER CITY	Hannah	Tingey	DIXON
+girls	125	155	Quarterfinal	0	F	17-5	Arielle	McGrew	FRANKLIN	Valeria	Ortega	CLEAR LAKE
+girls	125	156	Cons. Round 2	1	F	2-3	Emma	Georgianna	Placer	Maya	Michaeloff	WOODCREEK
+girls	125	158	Cons. Round 2	1	F	3-0	Lana	Cearley	LINCOLN STOCK.	Lucille	Dumm	Oakmont
+girls	125	202	Semifinal	0	F	7-0	Arielle	McGrew	FRANKLIN	Lindsay	Gomez	RIVER CITY
+girls	125	203	Cons. Round 3	1	F	3-0	Liliana	Cortes	CLEAR LAKE	Sidney	Chao	RIVER CITY
+girls	125	204	Cons. Round 3	1	F	3-0	Valeria	Ortega	CLEAR LAKE	Hannah	Tingey	DIXON
+girls	125	205	Cons. Round 3	1	F	3-0	Emma	Georgianna	Placer	Valerie	Murillo	ENCINA
+girls	125	206	Cons. Round 3	1	F	6-7	Ravyn	Gonzales	GRANT	Ellie	Young	Placer
+girls	125	207	Cons. Round 3	1	F	12-2	Jenna	Nam	WINTERS	Julieta	Duenas	WINTERS
+girls	125	208	Cons. Round 3	1	F	3-0	Lana	Cearley	LINCOLN STOCK.	Selena	Idleburgh	ENCINA
+girls	125	274	Cons. Round 4	1	F	10-0	Liliana	Cortes	CLEAR LAKE	Lindsay	Gomez	RIVER CITY
+girls	125	276	Cons. Round 4	1	F	6-0	Emma	Georgianna	Placer	Ravyn	Gonzales	GRANT
+girls	125	277	Cons. Round 4	1	FF	0-0	Jenna	Nam	WINTERS	Lana	Cearley	LINCOLN STOCK.
+girls	125	315	1st Place Match	0	F	3-0	Faith	Raji	WILL C WOOD	Arielle	McGrew	FRANKLIN
+girls	125	317	5th Place Match	1	F	6-0	Valeria	Ortega	CLEAR LAKE	Lindsay	Gomez	RIVER CITY
+girls	125	318	Consolation 1st	1	F	3-0	Emma	Georgianna	Placer	Jenna	Nam	WINTERS
+girls	130	28	Champ. Round 1	0	F	3-0	Hasanat	Sadat	WOODCREEK	Sofia	Facchinelli	Oakmont
+girls	130	29	Champ. Round 1	0	D	3-1	Ela	Olivry	WOODCREEK	Laurel	Harms	Oakmont
+girls	130	57	Quarterfinal	0	F	3-0	Cynthia	Clark	PARADISE	Kiandra	Jimenez	CLEAR LAKE
+girls	130	111	Quarterfinal	0	F	3-0	Amaya	Glotch	WILL C WOOD	Hasanat	Sadat	WOODCREEK
+girls	130	112	Quarterfinal	0	F	4-3	Isabela	Escobar	DIXON	Maya	Wakefield	FRANKLIN
+girls	130	113	Quarterfinal	0	F	0-3	Johana	Jones	woodland	Ella	Bolyarde	WILL C WOOD
+girls	130	114	Quarterfinal	0	F	3-0	Aiyanna	Vitello	NEVADA UNION	Ela	Olivry	WOODCREEK
+girls	130	146	Semifinal	0	FF	0-0	Cynthia	Clark	PARADISE	Sophia	Sweet	Placer
+girls	130	184	Cons. Round 2	1	F	4-3	Ela	Olivry	WOODCREEK	Sofia	Facchinelli	Oakmont
+girls	130	185	Cons. Round 2	1	F	9-5	Laurel	Harms	Oakmont	Hasanat	Sadat	WOODCREEK
+girls	130	217	Cons. Semi	1	FF	0-0	Vivyanna	Gomez	PARADISE	Sophia	Sweet	Placer
+girls	130	243	Semifinal	0	F	10-4	Amaya	Glotch	WILL C WOOD	Isabela	Escobar	DIXON
+girls	130	244	Semifinal	0	F	7-0	Johana	Jones	woodland	Aiyanna	Vitello	NEVADA UNION
+girls	130	245	Cons. Round 3	1	F	2-3	Ella	Bolyarde	WILL C WOOD	Ela	Olivry	WOODCREEK
+girls	130	246	Cons. Round 3	1	F	7-0	Maya	Wakefield	FRANKLIN	Laurel	Harms	Oakmont
+girls	130	282	1st Place Match	0	F	3-0	Cynthia	Clark	PARADISE	Sadie	Stubbert	Placer
+girls	130	284	5th Place Match	1	FF	0-0	Kiandra	Jimenez	CLEAR LAKE	Sophia	Sweet	Placer
+girls	130	301	Cons. Semi	1	F	16-4	Isabela	Escobar	DIXON	Ella	Bolyarde	WILL C WOOD
+girls	130	302	Cons. Semi	1	F	3-0	Maya	Wakefield	FRANKLIN	Aiyanna	Vitello	NEVADA UNION
+girls	130	338	1st Place Match	0	F	3-0	Amaya	Glotch	WILL C WOOD	Johana	Jones	woodland
+girls	130	339	3rd Place Match	1	F	7-0	Maya	Wakefield	FRANKLIN	Isabela	Escobar	DIXON
+girls	130	340	5th Place Match	1	F	3-3	Aiyanna	Vitello	NEVADA UNION	Ella	Bolyarde	WILL C WOOD
+girls	135	30	Champ. Round 1	0	F	11-0	Eniyah	Marii Brown	LINCOLN STOCK.	Disha	Challa	KIMBALL
+girls	135	31	Champ. Round 1	0	F	3-0	Peyton	Sale	WOODCREEK	Kennedi	Neal	WILL C WOOD
+girls	135	32	Champ. Round 1	0	F	5-0	Avangeline	Williams	WOODCREEK	Mikaela	Lo	GRANT
+girls	135	33	Champ. Round 1	0	F	3-3	Alivia	Grossman	Oakmont	Ramatoulaye	James	NEVADA UNION
+girls	135	34	Champ. Round 1	0	F	7-3	Jade	Lee	WOODCREEK	Gigi	Geiger	C.k. Mclatchy
+girls	135	35	Champ. Round 1	0	F	3-0	HAILEY	REGNIER	PARADISE	Kalana	Chambers	DIXON
+girls	135	36	Champ. Round 1	0	F	3-0	Nyasha	Jackson	WILL C WOOD	Hayden	Pierce	ROSEVILLE
+girls	135	115	Quarterfinal	0	F	6-5	Eniyah	Marii Brown	LINCOLN STOCK.	Gabriella	Morales	MNT HOUSE
+girls	135	116	Quarterfinal	0	F	3-0	Peyton	Sale	WOODCREEK	Avangeline	Williams	WOODCREEK
+girls	135	117	Quarterfinal	0	F	3-0	Alivia	Grossman	Oakmont	Jade	Lee	WOODCREEK
+girls	135	118	Quarterfinal	0	F	3-2	Nyasha	Jackson	WILL C WOOD	HAILEY	REGNIER	PARADISE
+girls	135	119	Cons. Round 1	1	F	3-0	Kennedi	Neal	WILL C WOOD	Mikaela	Lo	GRANT
+girls	135	120	Cons. Round 1	1	F	7-0	Ramatoulaye	James	NEVADA UNION	Gigi	Geiger	C.k. Mclatchy
+girls	135	121	Cons. Round 1	1	F	11-2	Hayden	Pierce	ROSEVILLE	Kalana	Chambers	DIXON
+girls	135	147	Semifinal	0	F	7-0	Grayson	Wenzel	RIVER CITY	Rhythm	Vishnoi	MNT HOUSE
+girls	135	148	Semifinal	0	F	2-3	Zoe	Bardakjian	Placer	Avary	Finato	Placer
+girls	135	186	Cons. Round 2	1	F	3-0	HAILEY	REGNIER	PARADISE	Disha	Challa	KIMBALL
+girls	135	187	Cons. Round 2	1	F	3-0	Kennedi	Neal	WILL C WOOD	Jade	Lee	WOODCREEK
+girls	135	188	Cons. Round 2	1	F	3-0	Ramatoulaye	James	NEVADA UNION	Avangeline	Williams	WOODCREEK
+girls	135	189	Cons. Round 2	1	FF	0-0	Hayden	Pierce	ROSEVILLE	Gabriella	Morales	MNT HOUSE
+girls	135	247	Semifinal	0	FF	0-0	Peyton	Sale	WOODCREEK	Eniyah	Marii Brown	LINCOLN STOCK.
+girls	135	248	Semifinal	0	F	7-4	Nyasha	Jackson	WILL C WOOD	Alivia	Grossman	Oakmont
+girls	135	249	Cons. Round 3	1	F	11-2	HAILEY	REGNIER	PARADISE	Kennedi	Neal	WILL C WOOD
+girls	135	250	Cons. Round 3	1	F	3-0	Ramatoulaye	James	NEVADA UNION	Hayden	Pierce	ROSEVILLE
+girls	135	285	1st Place Match	0	F	7-0	Grayson	Wenzel	RIVER CITY	Zoe	Bardakjian	Placer
+girls	135	286	3rd Place Match	1	FF	0-0	Rhythm	Vishnoi	MNT HOUSE	Avary	Finato	Placer
+girls	135	303	Cons. Semi	1	FF	0-0	HAILEY	REGNIER	PARADISE	Eniyah	Marii Brown	LINCOLN STOCK.
+girls	135	304	Cons. Semi	1	F	5-7	Alivia	Grossman	Oakmont	Ramatoulaye	James	NEVADA UNION
+girls	135	341	1st Place Match	0	F	3-0	Nyasha	Jackson	WILL C WOOD	Peyton	Sale	WOODCREEK
+girls	135	342	3rd Place Match	1	F	3-0	HAILEY	REGNIER	PARADISE	Alivia	Grossman	Oakmont
+girls	135	343	5th Place Match	1	FF	0-0	Ramatoulaye	James	NEVADA UNION	Eniyah	Marii Brown	LINCOLN STOCK.
+girls	140	37	Champ. Round 1	0	F	14-2	Jessica	Sanchez	WEST CAMPUS	Ava	Deaver	HIRAM JONSON
+girls	140	38	Champ. Round 1	0	F	3-0	Abby	Wangberg	CLEAR LAKE	Zoey	Miniger	Oakmont
+girls	140	39	Champ. Round 1	0	F	6-0	Izabelle	Hendon	WOODCREEK	Addisyn	Adams	NEVADA UNION
+girls	140	122	Quarterfinal	0	F	11-10	Jessica	Sanchez	WEST CAMPUS	Ritvika	Pala	MNT HOUSE
+girls	140	123	Quarterfinal	0	F	3-0	Carolina	Vera	HIRAM JONSON	Mechelle	Thomas	GRANT
+girls	140	124	Quarterfinal	0	F	12-6	Abby	Wangberg	CLEAR LAKE	Brenna	Kanzler-olson	Placer
+girls	140	125	Quarterfinal	0	F	2-3	Izzy	Green	NEVADA UNION	Izabelle	Hendon	WOODCREEK
+girls	140	190	Cons. Round 2	1	F	12-0	Izabelle	Hendon	WOODCREEK	Ava	Deaver	HIRAM JONSON
+girls	140	191	Cons. Round 2	1	F	5-1	Mechelle	Thomas	GRANT	Zoey	Miniger	Oakmont
+girls	140	192	Cons. Round 2	1	F	7-0	Ritvika	Pala	MNT HOUSE	Addisyn	Adams	NEVADA UNION
+girls	140	251	Semifinal	0	T	15-0	Jessica	Sanchez	WEST CAMPUS	Carolina	Vera	HIRAM JONSON
+girls	140	252	Semifinal	0	D	15-8	Izzy	Green	NEVADA UNION	Abby	Wangberg	CLEAR LAKE
+girls	140	253	Cons. Round 3	1	F	3-0	Izabelle	Hendon	WOODCREEK	Brenna	Kanzler-olson	Placer
+girls	140	254	Cons. Round 3	1	F	3-0	Ritvika	Pala	MNT HOUSE	Mechelle	Thomas	GRANT
+girls	140	305	Cons. Semi	1	F	3-0	Izabelle	Hendon	WOODCREEK	Carolina	Vera	HIRAM JONSON
+girls	140	306	Cons. Semi	1	F	3-0	Ritvika	Pala	MNT HOUSE	Abby	Wangberg	CLEAR LAKE
+girls	140	344	1st Place Match	0	F	3-0	Jessica	Sanchez	WEST CAMPUS	Izzy	Green	NEVADA UNION
+girls	140	345	3rd Place Match	1	F	6-0	Ritvika	Pala	MNT HOUSE	Izabelle	Hendon	WOODCREEK
+girls	140	346	5th Place Match	1	F	10-5	Abby	Wangberg	CLEAR LAKE	Carolina	Vera	HIRAM JONSON
+girls	145	40	Champ. Round 1	0	F	7-14	Cashayla	Jackson	WILL C WOOD	Taylor	Breckenridge	Esparto
+girls	145	41	Champ. Round 1	0	F	3-0	Brandy	Jenkins	ROSEVILLE	Avary	Sepulveda	WOODCREEK
+girls	145	42	Champ. Round 1	0	F	0-3	Raiden	Maddox	NEVADA UNION	Gabriela	Hootman	PARADISE
+girls	145	126	Quarterfinal	0	T	17-0	Brandy	Jenkins	ROSEVILLE	Cashayla	Jackson	WILL C WOOD
+girls	145	127	Quarterfinal	0	F	3-0	Karen	Isabella-Leon	DIXON	Isabella	Navarro	KIMBALL
+girls	145	128	Quarterfinal	0	F	16-6	Mia	McConnell	WEST CAMPUS	Viktoria	Auer	DIXON
+girls	145	129	Quarterfinal	0	F	12-1	Jackie	Ortiz	WILL C WOOD	Raiden	Maddox	NEVADA UNION
+girls	145	130	Cons. Round 1	1	F	3-0	Taylor	Breckenridge	Esparto	Avary	Sepulveda	WOODCREEK
+girls	145	193	Cons. Round 2	1	F	4-0	Taylor	Breckenridge	Esparto	Raiden	Maddox	NEVADA UNION
+girls	145	194	Cons. Round 2	1	D	13-9	Cashayla	Jackson	WILL C WOOD	Gabriela	Hootman	PARADISE
+girls	145	221	Cons. Semi	1	F	3-0	Janae	Conn	HIRAM JONSON	Shawna	Nam	WINTERS
+girls	145	222	Cons. Semi	1	T	18-2	Halle	King	Placer	Alejandra	Hernandez	DIXON
+girls	145	255	Semifinal	0	F	8-5	Brandy	Jenkins	ROSEVILLE	Karen	Isabella-Leon	DIXON
+girls	145	256	Semifinal	0	F	8-15	Mia	McConnell	WEST CAMPUS	Jackie	Ortiz	WILL C WOOD
+girls	145	257	Cons. Round 3	1	F	3-0	Taylor	Breckenridge	Esparto	Viktoria	Auer	DIXON
+girls	145	258	Cons. Round 3	1	F	10-0	Isabella	Navarro	KIMBALL	Cashayla	Jackson	WILL C WOOD
+girls	145	289	3rd Place Match	1	F	4-3	Janae	Conn	HIRAM JONSON	Halle	King	Placer
+girls	145	290	5th Place Match	1	FF	0-0	Shawna	Nam	WINTERS	Alejandra	Hernandez	DIXON
+girls	145	307	Cons. Semi	1	F	2-7	Karen	Isabella-Leon	DIXON	Taylor	Breckenridge	Esparto
+girls	145	308	Cons. Semi	1	F	10-0	Isabella	Navarro	KIMBALL	Jackie	Ortiz	WILL C WOOD
+girls	145	347	1st Place Match	0	F	3-0	Brandy	Jenkins	ROSEVILLE	Mia	McConnell	WEST CAMPUS
+girls	145	348	3rd Place Match	1	F	3-3	Isabella	Navarro	KIMBALL	Karen	Isabella-Leon	DIXON
+girls	145	349	5th Place Match	1	F	3-0	Taylor	Breckenridge	Esparto	Jackie	Ortiz	WILL C WOOD
+girls	155	43	Champ. Round 1	0	F	7-0	Abigail	English-reed	WILL C WOOD	Leila	Orlando	WOODCREEK
+girls	155	44	Champ. Round 1	0	F	3-1	Ariel	Perez	CLEAR LAKE	Lily	Sjuneson-walsh	NEVADA UNION
+girls	155	45	Champ. Round 1	0	D	12-5	Jayleen	Guzman	KIMBALL	Amelia	Newell	MNT HOUSE
+girls	155	46	Champ. Round 1	0	F	1-6	Lily	Regnier	PARADISE	Emilynne	Mason	NEVADA UNION
+girls	155	47	Champ. Round 1	0	F	3-10	Nylah	Bell	FRANKLIN	Nenevy	Fejeran	RIVER CITY
+girls	155	48	Champ. Round 1	0	D	6-1	Andrea	Martinez	WILL C WOOD	Isabel	Gonzalez	WOODCREEK
+girls	155	131	Quarterfinal	0	F	8-5	Abigail	English-reed	WILL C WOOD	Ariel	Perez	CLEAR LAKE
+girls	155	132	Quarterfinal	0	F	6-1	Kierra	Davis	LINCOLN STOCK.	Jayleen	Guzman	KIMBALL
+girls	155	133	Quarterfinal	0	F	3-14	Lily	Regnier	PARADISE	Nylah	Bell	FRANKLIN
+girls	155	134	Quarterfinal	0	F	3-0	Amelie	Emerson	Placer	Andrea	Martinez	WILL C WOOD
+girls	155	135	Cons. Round 1	1	F	3-0	Leila	Orlando	WOODCREEK	Lily	Sjuneson-walsh	NEVADA UNION
+girls	155	136	Cons. Round 1	1	F	3-0	Nenevy	Fejeran	RIVER CITY	Emilynne	Mason	NEVADA UNION
+girls	155	195	Cons. Round 2	1	F	3-0	Leila	Orlando	WOODCREEK	Andrea	Martinez	WILL C WOOD
+girls	155	196	Cons. Round 2	1	F	3-0	Nylah	Bell	FRANKLIN	Amelia	Newell	MNT HOUSE
+girls	155	197	Cons. Round 2	1	F	8-0	Nenevy	Fejeran	RIVER CITY	Jayleen	Guzman	KIMBALL
+girls	155	198	Cons. Round 2	1	F	13-2	Ariel	Perez	CLEAR LAKE	Isabel	Gonzalez	WOODCREEK
+girls	155	259	Semifinal	0	FF	0-0	Abigail	English-reed	WILL C WOOD	Kierra	Davis	LINCOLN STOCK.
+girls	155	260	Semifinal	0	F	3-0	Amelie	Emerson	Placer	Lily	Regnier	PARADISE
+girls	155	261	Cons. Round 3	1	F	3-0	Leila	Orlando	WOODCREEK	Nylah	Bell	FRANKLIN
+girls	155	262	Cons. Round 3	1	F	3-0	Nenevy	Fejeran	RIVER CITY	Ariel	Perez	CLEAR LAKE
+girls	155	309	Cons. Semi	1	FF	0-0	Leila	Orlando	WOODCREEK	Kierra	Davis	LINCOLN STOCK.
+girls	155	310	Cons. Semi	1	F	0-0	Nenevy	Fejeran	RIVER CITY	Lily	Regnier	PARADISE
+girls	155	350	1st Place Match	0	F	10-0	Abigail	English-reed	WILL C WOOD	Amelie	Emerson	Placer
+girls	155	351	3rd Place Match	1	F	12-10	Nenevy	Fejeran	RIVER CITY	Leila	Orlando	WOODCREEK
+girls	155	352	5th Place Match	1	FF	0-0	Lily	Regnier	PARADISE	Kierra	Davis	LINCOLN STOCK.
+girls	170	54	Champ. Round 1	0	F	3-0	Riley	Arechiga	MNT HOUSE	Niya	Kumar	MNT HOUSE
+girls	170	55	Champ. Round 1	0	F	3-0	Catherine	Bland	Oakmont	Ariel	Ibarra	woodland
+girls	170	73	Champ. Round 2	0	F	5-3	Catherine	Bland	Oakmont	Riley	Arechiga	MNT HOUSE
+girls	170	74	Champ. Round 2	0	F	13-0	Rosie	Fristoe	RIVER CITY	Ema	Vasquez	CLEAR LAKE
+girls	170	75	Champ. Round 2	0	F	3-0	Lily	Smith	EAST NIC	Veronica	Celaya	GRANT
+girls	170	76	Champ. Round 2	0	F	7-0	Crystal	Nelson	HIRAM JONSON	Emilia	Hannan	OROVILLE
+girls	170	77	Champ. Round 2	0	T	17-2	Layla	Entabi	KIMBALL	Lucy	Walker	Placer
+girls	170	78	Champ. Round 2	0	F	6-3	Camellia	Clement	C.k. Mclatchy	Yuriko	Luke	HIRAM JONSON
+girls	170	80	Champ. Round 2	0	M	15-2	Cali	Sturgeon	Placer	Traya	Kummara	KIMBALL
+girls	170	81	Cons. Round 1	1	F	1-3	Niya	Kumar	MNT HOUSE	Ariel	Ibarra	woodland
+girls	170	159	Quarterfinal	0	F	6-2	Catherine	Bland	Oakmont	Rosie	Fristoe	RIVER CITY
+girls	170	160	Quarterfinal	0	F	10-0	Lily	Smith	EAST NIC	Crystal	Nelson	HIRAM JONSON
+girls	170	161	Quarterfinal	0	F	3-3	Camellia	Clement	C.k. Mclatchy	Layla	Entabi	KIMBALL
+girls	170	162	Quarterfinal	0	F	6-11	Cali	Sturgeon	Placer	Makeleta	Maile	ENCINA
+girls	170	163	Cons. Round 2	1	F	12-9	Traya	Kummara	KIMBALL	Niya	Kumar	MNT HOUSE
+girls	170	209	Semifinal	0	D	4-3	Catherine	Bland	Oakmont	Lily	Smith	EAST NIC
+girls	170	210	Semifinal	0	F	2-3	Camellia	Clement	C.k. Mclatchy	Cali	Sturgeon	Placer
+girls	170	211	Cons. Round 3	1	M	9-1	Rosie	Fristoe	RIVER CITY	Crystal	Nelson	HIRAM JONSON
+girls	170	212	Cons. Round 3	1	F	12-1	Makeleta	Maile	ENCINA	Layla	Entabi	KIMBALL
+girls	170	214	Cons. Round 3	1	F	7-0	Lucy	Walker	Placer	Yuriko	Luke	HIRAM JONSON
+girls	170	215	Cons. Round 3	1	F	3-0	Veronica	Celaya	GRANT	Emilia	Hannan	OROVILLE
+girls	170	216	Cons. Round 3	1	F	6-0	Ema	Vasquez	CLEAR LAKE	Riley	Arechiga	MNT HOUSE
+girls	170	278	Cons. Round 4	1	F	5-0	Rosie	Fristoe	RIVER CITY	Cali	Sturgeon	Placer
+girls	170	279	Cons. Round 4	1	T	20-4	Lily	Smith	EAST NIC	Makeleta	Maile	ENCINA
+girls	170	280	Cons. Round 4	1	F	3-0	Lucy	Walker	Placer	Traya	Kummara	KIMBALL
+girls	170	281	Cons. Round 4	1	F	5-1	Ema	Vasquez	CLEAR LAKE	Veronica	Celaya	GRANT
+girls	170	319	1st Place Match	0	F	3-0	Catherine	Bland	Oakmont	Camellia	Clement	C.k. Mclatchy
+girls	170	320	3rd Place Match	1	F	3-1	Lily	Smith	EAST NIC	Rosie	Fristoe	RIVER CITY
+girls	170	321	5th Place Match	1	T	16-1	Makeleta	Maile	ENCINA	Cali	Sturgeon	Placer
+girls	170	322	Consolation 1st	1	F	3-0	Ema	Vasquez	CLEAR LAKE	Lucy	Walker	Placer
+girls	190	137	Quarterfinal	0	FF	0-0	Lydia	Esparza	LINCOLN STOCK.	Autumn	Seda	WILL C WOOD
+girls	190	138	Quarterfinal	0	F	3-3	Sulamita	Gabarayev	RIVER CITY	Angelina	Maggitti	CLEAR LAKE
+girls	190	263	Semifinal	0	FF	0-0	Sulamita	Gabarayev	RIVER CITY	Lydia	Esparza	LINCOLN STOCK.
+girls	190	266	Cons. Round 3	1	FF	0-0	Angelina	Maggitti	CLEAR LAKE	Autumn	Seda	WILL C WOOD
+girls	190	353	1st Place Match	0	F	3-0	Oluwadarasimi	Soyombo	GRANT	Sulamita	Gabarayev	RIVER CITY
+girls	235	50	Champ. Round 1	0	F	3-0	Isabella	Bland	Oakmont	Lorel-Lei	Skipper	OROVILLE
+girls	235	63	Round 1	0	F	2-0	Kathryn	Walker	MNT HOUSE	Vivian	Shahade	NEVADA UNION
+girls	235	141	Quarterfinal	0	INJ	8-0	Dayanna	Aguilar-bermúdez	WILL C WOOD	Isabella	Bland	Oakmont
+girls	235	142	Quarterfinal	0	F	3-0	Eafric	Gomez figueroa	GRANT	Vidali	Ceja	WINTERS
+girls	235	143	Quarterfinal	0	F	2-0	Nancy	Hernandez	HIRAM JONSON	Maiyah	Gomez	C.k. Mclatchy
+girls	235	144	Quarterfinal	0	F	3-7	Mattie	Browning	Placer	Keyanna	Fuentes	Esparto
+girls	235	200	Cons. Round 2	1	F	3-10	Keyanna	Fuentes	Esparto	Lorel-Lei	Skipper	OROVILLE
+girls	235	267	Semifinal	0	F	3-0	Eafric	Gomez figueroa	GRANT	Dayanna	Aguilar-bermúdez	WILL C WOOD
+girls	235	268	Semifinal	0	F	3-0	Nancy	Hernandez	HIRAM JONSON	Mattie	Browning	Placer
+girls	235	269	Cons. Round 3	1	F	2-5	Maiyah	Gomez	C.k. Mclatchy	Keyanna	Fuentes	Esparto
+girls	235	270	Cons. Round 3	1	F	0-0	Isabella	Bland	Oakmont	Vidali	Ceja	WINTERS
+girls	235	313	Cons. Semi	1	F	0-0	Dayanna	Aguilar-bermúdez	WILL C WOOD	Maiyah	Gomez	C.k. Mclatchy
+girls	235	314	Cons. Semi	1	FF	0-0	Mattie	Browning	Placer	Isabella	Bland	Oakmont
+girls	235	356	1st Place Match	0	F	7-0	Nancy	Hernandez	HIRAM JONSON	Eafric	Gomez figueroa	GRANT
+girls	235	357	3rd Place Match	1	F	2-0	Dayanna	Aguilar-bermúdez	WILL C WOOD	Mattie	Browning	Placer

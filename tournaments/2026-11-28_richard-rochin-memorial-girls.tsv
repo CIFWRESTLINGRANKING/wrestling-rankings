@@ -1,0 +1,136 @@
+# event: Richard Rochin Memorial 2026 (Woodlake High School, Woodlake)
+# date: 2026-11-28
+# source: flowrestling event-hub 16100890, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1012	Quarterfinal	0	F	5-3	Kelis	Tucker	Parlier HS	Camila	Ramos	Reedley
+girls	100	1013	Quarterfinal	0	F	3-0	Liliana	Jara	Farmersville	Star	Miranda	Mt. Whitney
+girls	100	1014	Quarterfinal	0	F	3-0	Leilani	Ulyanna Valencia	Reedley	Vicenta	Ramirez	Exeter
+girls	100	1015	Quarterfinal	0	F	3-0	Blanca	Antionio-Guzman	Mt. Whitney	Mia	Ramos	Golden West
+girls	100	1048	Semifinal	0	F	7-9	Kelis	Tucker	Parlier HS	Liliana	Jara	Farmersville
+girls	100	1049	Semifinal	0	F	7-0	Blanca	Antionio-Guzman	Mt. Whitney	Leilani	Ulyanna Valencia	Reedley
+girls	100	1050	Cons. Semi	1	T	21-5	Camila	Ramos	Reedley	Star	Miranda	Mt. Whitney
+girls	100	1051	Cons. Semi	1	F	3-0	Mia	Ramos	Golden West	Vicenta	Ramirez	Exeter
+girls	100	1097	1st Place Match	0	F	6-1	Blanca	Antionio-Guzman	Mt. Whitney	Kelis	Tucker	Parlier HS
+girls	100	1098	3rd Place Match	1	F	1-0	Leilani	Ulyanna Valencia	Reedley	Liliana	Jara	Farmersville
+girls	100	1099	5th Place Match	1	F	3-0	Camila	Ramos	Reedley	Mia	Ramos	Golden West
+girls	105	1016	Quarterfinal	0	F	3-0	Jocelyn	Lacsina	RFK	Maria	Ortiz	Farmersville
+girls	105	1017	Quarterfinal	0	F	3-0	Aaliyah	Mota	El Diamante	Melanie	Rivera	Exeter
+girls	105	1018	Quarterfinal	0	F	3-0	Aileen	Silva	Reedley	April	Carillo	Shafter
+girls	105	1052	Semifinal	0	F	4-3	Kayla	Barron	Delano	Jocelyn	Lacsina	RFK
+girls	105	1053	Semifinal	0	F	6-5	Aileen	Silva	Reedley	Aaliyah	Mota	El Diamante
+girls	105	1054	Cons. Semi	1	F	15-1	April	Carillo	Shafter	Melanie	Rivera	Exeter
+girls	105	1100	1st Place Match	0	F	3-0	Kayla	Barron	Delano	Aileen	Silva	Reedley
+girls	105	1101	3rd Place Match	1	F	3-3	Aaliyah	Mota	El Diamante	Jocelyn	Lacsina	RFK
+girls	105	1102	5th Place Match	1	F	6-12	April	Carillo	Shafter	Maria	Ortiz	Farmersville
+girls	110	1019	Quarterfinal	0	F	6-4	Leslie	Montano	Reedley	Alejandra	Jimenez	Woodlake
+girls	110	1020	Quarterfinal	0	F	3-0	Estrella	Olivera	Farmersville	Aaliyah	Manriquez	El Diamante
+girls	110	1021	Quarterfinal	0	F	3-0	Sadie	Thompson	Yosemite	Angie	Escalera	Farmersville
+girls	110	1055	Semifinal	0	F	4-11	Leslie	Montano	Reedley	Estrella	Olivera	Farmersville
+girls	110	1056	Semifinal	0	F	6-5	Sadie	Thompson	Yosemite	Mikayla	Tello	El Diamante
+girls	110	1057	Cons. Semi	1	D	6-3	Alejandra	Jimenez	Woodlake	Aaliyah	Manriquez	El Diamante
+girls	110	1103	1st Place Match	0	F	3-0	Sadie	Thompson	Yosemite	Leslie	Montano	Reedley
+girls	110	1104	3rd Place Match	1	F	11-0	Estrella	Olivera	Farmersville	Mikayla	Tello	El Diamante
+girls	110	1105	5th Place Match	1	FF	0-0	Alejandra	Jimenez	Woodlake	Angie	Escalera	Farmersville
+girls	115	1023	Quarterfinal	0	F	3-0	Persephine	Ramirez	El Diamante	Cristal	Torres	Shafter
+girls	115	1024	Quarterfinal	0	F	3-0	Alexandra	Guzman	Woodlake	Estefanny	Ortiz	Farmersville
+girls	115	1025	Quarterfinal	0	D	10-4	Eydi	Marcia	RFK	Yocelin	Martinez	Porterville
+girls	115	1026	Quarterfinal	0	F	11-3	Juliana	Lopez	Woodlake	Bella	Ruelas	Shafter
+girls	115	1059	Semifinal	0	F	3-0	Persephine	Ramirez	El Diamante	Alexandra	Guzman	Woodlake
+girls	115	1060	Semifinal	0	F	9-1	Juliana	Lopez	Woodlake	Eydi	Marcia	RFK
+girls	115	1061	Cons. Semi	1	F	7-1	Cristal	Torres	Shafter	Estefanny	Ortiz	Farmersville
+girls	115	1062	Cons. Semi	1	F	5-2	Yocelin	Martinez	Porterville	Bella	Ruelas	Shafter
+girls	115	1106	1st Place Match	0	F	9-0	Persephine	Ramirez	El Diamante	Juliana	Lopez	Woodlake
+girls	115	1107	3rd Place Match	1	F	3-0	Alexandra	Guzman	Woodlake	Eydi	Marcia	RFK
+girls	115	1108	5th Place Match	1	F	3-0	Yocelin	Martinez	Porterville	Cristal	Torres	Shafter
+girls	120	1027	Quarterfinal	0	F	4-3	Chanel	Sisyan	Reedley	Jessabella	Gonzalez	Shafter
+girls	120	1028	Quarterfinal	0	F	11-3	Lyzette	Ramirez	Golden West	Princess	Vargas	Woodlake
+girls	120	1029	Quarterfinal	0	INJ	0-3	Ruby	Diaz	Selma HS	Angelina	Perez	Golden West
+girls	120	1030	Quarterfinal	0	F	3-0	Jizelle	Foley	Woodlake	Paloma	Garcia	Porterville
+girls	120	1063	Semifinal	0	F	12-0	Chanel	Sisyan	Reedley	Lyzette	Ramirez	Golden West
+girls	120	1064	Semifinal	0	F	10-3	Jizelle	Foley	Woodlake	Ruby	Diaz	Selma HS
+girls	120	1065	Cons. Semi	1	F	3-0	Jessabella	Gonzalez	Shafter	Princess	Vargas	Woodlake
+girls	120	1066	Cons. Semi	1	F	8-3	Angelina	Perez	Golden West	Paloma	Garcia	Porterville
+girls	120	1109	1st Place Match	0	F	3-0	Jizelle	Foley	Woodlake	Chanel	Sisyan	Reedley
+girls	120	1110	3rd Place Match	1	F	4-3	Ruby	Diaz	Selma HS	Lyzette	Ramirez	Golden West
+girls	120	1111	5th Place Match	1	F	3-0	Angelina	Perez	Golden West	Jessabella	Gonzalez	Shafter
+girls	125	1001	Champ. Round 1	0	F	12-0	Adilene	Moreno	Mt. Whitney	MaryJane	Nava	RFK
+girls	125	1002	Champ. Round 1	0	F	3-0	Natalina	Ceballos	Porterville	Jaelyn	Corona	Hoover
+girls	125	1003	Champ. Round 1	0	F	3-0	Natalie	Gonzalez	Golden West	Vanessa	Anaya	Farmersville
+girls	125	1004	Champ. Round 1	0	F	3-0	Camila	Amezcua	Farmersville	Duerksen	McKenna	Golden West
+girls	125	1040	Quarterfinal	0	F	3-0	Adilene	Moreno	Mt. Whitney	Aislin	Perez	Delano
+girls	125	1041	Quarterfinal	0	F	3-0	Natalina	Ceballos	Porterville	Riley	Hernandez	Corcoran
+girls	125	1042	Quarterfinal	0	F	9-7	Natalie	Gonzalez	Golden West	Amber	David	El Diamante
+girls	125	1043	Quarterfinal	0	F	11-1	Camila	Amezcua	Farmersville	Olivia	Toone	Corcoran
+girls	125	1083	Cons. Round 1	1	D	7-4	MaryJane	Nava	RFK	Olivia	Toone	Corcoran
+girls	125	1084	Cons. Round 1	1	F	3-0	Amber	David	El Diamante	Jaelyn	Corona	Hoover
+girls	125	1085	Cons. Round 1	1	F	3-0	Riley	Hernandez	Corcoran	Vanessa	Anaya	Farmersville
+girls	125	1086	Cons. Round 1	1	F	3-0	Aislin	Perez	Delano	Duerksen	McKenna	Golden West
+girls	125	1089	Semifinal	0	F	3-0	Adilene	Moreno	Mt. Whitney	Natalina	Ceballos	Porterville
+girls	125	1090	Semifinal	0	F	3-0	Camila	Amezcua	Farmersville	Natalie	Gonzalez	Golden West
+girls	125	1100	Cons. Semi	1	F	9-1	MaryJane	Nava	RFK	Amber	David	El Diamante
+girls	125	1101	Cons. Semi	1	F	3-0	Aislin	Perez	Delano	Riley	Hernandez	Corcoran
+girls	125	1127	1st Place Match	0	F	4-4	Camila	Amezcua	Farmersville	Adilene	Moreno	Mt. Whitney
+girls	125	1128	3rd Place Match	1	F	6-1	Natalie	Gonzalez	Golden West	Natalina	Ceballos	Porterville
+girls	125	1129	5th Place Match	1	F	2-14	Aislin	Perez	Delano	MaryJane	Nava	RFK
+girls	130	1031	Quarterfinal	0	F	3-1	Jordyn	Floyd	Woodlake	Aaliyah	Alvarez	Farmersville
+girls	130	1032	Quarterfinal	0	FF	0-0	Sophia	Lopez	Hoover	Emily	Cortez	Porterville
+girls	130	1033	Quarterfinal	0	T	21-5	Jasmine	Martinez Juarez	Orange Cove	Analeah	Macias	Parlier HS
+girls	130	1067	Semifinal	0	F	4-0	Jordyn	Floyd	Woodlake	Sarah	Rayos	El Diamante
+girls	130	1068	Semifinal	0	F	9-11	Jasmine	Martinez Juarez	Orange Cove	Sophia	Lopez	Hoover
+girls	130	1069	Cons. Semi	1	F	2-3	Emily	Cortez	Porterville	Analeah	Macias	Parlier HS
+girls	130	1112	1st Place Match	0	INJ	0-0	Jordyn	Floyd	Woodlake	Jasmine	Martinez Juarez	Orange Cove
+girls	130	1113	3rd Place Match	1	F	3-0	Sophia	Lopez	Hoover	Sarah	Rayos	El Diamante
+girls	130	1114	5th Place Match	1	F	7-5	Aaliyah	Alvarez	Farmersville	Emily	Cortez	Porterville
+girls	135	1034	Quarterfinal	0	F	5-4	Karina	Sanchez	Mt. Whitney	Sophia	Guitierrez	Shafter
+girls	135	1035	Quarterfinal	0	F	0-0	Alexsandra	Ramos	Farmersville	Kylie	O`Brien	Golden West
+girls	135	1036	Quarterfinal	0	FF	0-0	Jacquelyn	Demacabalin	RFK	Adilene	Oropeza	Golden West
+girls	135	1037	Quarterfinal	0	F	7-2	Jahzara	Castillo	Selma HS	Cecilia	Gonzalez	Woodlake
+girls	135	1070	Semifinal	0	F	2-5	Alexsandra	Ramos	Farmersville	Karina	Sanchez	Mt. Whitney
+girls	135	1071	Semifinal	0	F	0-3	Jacquelyn	Demacabalin	RFK	Jahzara	Castillo	Selma HS
+girls	135	1072	Cons. Semi	1	F	3-0	Sophia	Guitierrez	Shafter	Kylie	O`Brien	Golden West
+girls	135	1073	Cons. Semi	1	F	4-8	Cecilia	Gonzalez	Woodlake	Adilene	Oropeza	Golden West
+girls	135	1115	1st Place Match	0	F	3-0	Jacquelyn	Demacabalin	RFK	Alexsandra	Ramos	Farmersville
+girls	135	1116	3rd Place Match	1	F	5-0	Jahzara	Castillo	Selma HS	Karina	Sanchez	Mt. Whitney
+girls	135	1117	5th Place Match	1	F	3-0	Sophia	Guitierrez	Shafter	Cecilia	Gonzalez	Woodlake
+girls	140	1007	Round 1	0	F	5-6	Evony	Garcia	Farmersville	Fernanda	Vale	Shafter
+girls	140	1008	Round 1	0	F	2-3	Mayra	Andrade	Porterville	Elena	Garcia	Shafter
+girls	140	1078	Round 2	0	F	3-0	Elena	Garcia	Shafter	Evony	Garcia	Farmersville
+girls	140	1079	Round 2	0	F	3-0	Mayra	Andrade	Porterville	Fernanda	Vale	Shafter
+girls	140	1122	Round 3	0	F	3-0	Mayra	Andrade	Porterville	Evony	Garcia	Farmersville
+girls	140	1123	Round 3	0	F	12-2	Elena	Garcia	Shafter	Fernanda	Vale	Shafter
+girls	145	1038	Quarterfinal	0	F	4-3	Nina	Bovadillo	Hoover	Paola	Garcia	Shafter
+girls	145	1074	Semifinal	0	F	3-0	Nina	Bovadillo	Hoover	Isabella	Lopez	Woodlake
+girls	145	1075	Semifinal	0	F	3-0	Jaqueline	Alvarenga	Farmersville	Makayla	Hernandez	Woodlake
+girls	145	1118	1st Place Match	0	F	3-0	Jaqueline	Alvarenga	Farmersville	Nina	Bovadillo	Hoover
+girls	145	1119	3rd Place Match	1	F	4-3	Makayla	Hernandez	Woodlake	Isabella	Lopez	Woodlake
+girls	155	1039	Quarterfinal	0	T	19-3	Donna	Torres	Corcoran	Estacey	Alvarado	Hoover
+girls	155	1076	Semifinal	0	F	3-0	Patricia	Arroyo	Reedley	Donna	Torres	Corcoran
+girls	155	1077	Semifinal	0	F	7-0	Jayde	Dominguez	Corcoran	Ariana	Lemus	Reedley
+girls	155	1120	1st Place Match	0	F	4-0	Patricia	Arroyo	Reedley	Jayde	Dominguez	Corcoran
+girls	155	1121	3rd Place Match	1	F	6-1	Ariana	Lemus	Reedley	Donna	Torres	Corcoran
+girls	170	1009	Round 1	0	D	10-3	Belinda	Matamoros	Golden West	Isabella	Urbano	Reedley
+girls	170	1080	Round 2	0	F	7-0	Isabella	Urbano	Reedley	Destiney	Aldape	Farmersville
+girls	170	1124	Round 3	0	F	3-0	Belinda	Matamoros	Golden West	Destiney	Aldape	Farmersville
+girls	190	1005	Champ. Round 1	0	F	7-0	Kaitlyn	Lopez	Selma HS	Alyssa	Ruiz	RFK
+girls	190	1006	Champ. Round 1	0	F	6-4	Isabella	Romero	Golden West	Bethany	Briseno	Parlier HS
+girls	190	1044	Quarterfinal	0	F	3-0	Ava	Rodriguez	Selma HS	Liz	Flores Oliva	Reedley
+girls	190	1045	Quarterfinal	0	F	14-5	KarleyAnn	Alvarado	Hoover	Rosa	Ramierz	Reedley
+girls	190	1046	Quarterfinal	0	F	7-0	Kaitlyn	Lopez	Selma HS	Sophia	Shafer	El Diamante
+girls	190	1047	Quarterfinal	0	F	3-0	Isabella	Romero	Golden West	Cassie	Carrillo	Corcoran
+girls	190	1087	Cons. Round 1	1	D	8-1	Rosa	Ramierz	Reedley	Alyssa	Ruiz	RFK
+girls	190	1088	Cons. Round 1	1	F	2-3	Liz	Flores Oliva	Reedley	Bethany	Briseno	Parlier HS
+girls	190	1093	Semifinal	0	F	3-0	Ava	Rodriguez	Selma HS	KarleyAnn	Alvarado	Hoover
+girls	190	1094	Semifinal	0	F	7-7	Isabella	Romero	Golden West	Kaitlyn	Lopez	Selma HS
+girls	190	1095	Cons. Semi	1	F	5-7	Cassie	Carrillo	Corcoran	Sophia	Shafer	El Diamante
+girls	190	1102	Cons. Semi	1	F	3-0	Liz	Flores Oliva	Reedley	Rosa	Ramierz	Reedley
+girls	190	1130	1st Place Match	0	F	8-0	Ava	Rodriguez	Selma HS	Isabella	Romero	Golden West
+girls	190	1131	3rd Place Match	1	F	3-1	Kaitlyn	Lopez	Selma HS	KarleyAnn	Alvarado	Hoover
+girls	190	1132	5th Place Match	1	F	2-4	Liz	Flores Oliva	Reedley	Cassie	Carrillo	Corcoran
+girls	235	1010	Round 1	0	F	5-0	Mia	Rivera	Hoover	Emily	Cano	Parlier HS
+girls	235	1011	Round 1	0	F	3-0	Khloe	Jimenez	El Diamante	Ryanne	Lisk	Hoover
+girls	235	1081	Round 2	0	F	7-0	Mia	Rivera	Hoover	Ryanne	Lisk	Hoover
+girls	235	1082	Round 2	0	F	3-0	Emily	Cano	Parlier HS	Khloe	Jimenez	El Diamante
+girls	235	1125	Round 3	0	F	3-0	Mia	Rivera	Hoover	Khloe	Jimenez	El Diamante
+girls	235	1126	Round 3	0	F	3-0	Emily	Cano	Parlier HS	Ryanne	Lisk	Hoover

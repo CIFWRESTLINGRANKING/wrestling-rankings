@@ -1,0 +1,334 @@
+# event: 8th Annual Old Dutch (Ernest Righetti High School, Santa Maria)
+# date: 2026-12-05
+# source: flowrestling event-hub 16219065, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	7	Champ. Round 1	0	T	17-0	Nathan	Gonzales	Sanger	Brody	Roberts	Nordhoff
+boys	106	77	Quarterfinal	0	M	12-2	Adrian	De La Cruz Valenzuela	Pioneer Valley	Nathan	Gonzales	Sanger
+boys	106	78	Quarterfinal	0	F	3-1	Victor	Cedano	North	Kenith	Nino	Soledad
+boys	106	79	Quarterfinal	0	M	16-3	Marcus	Fore	Santa Barbara	Clive	Holland	Atascadero
+boys	106	80	Quarterfinal	0	T	18-0	Isaiah	Perez	Soledad	Jacob	De Guzman	San Luis Obispo
+boys	106	146	Cons. Round 2	1	F	9-5	Brody	Roberts	Nordhoff	Jacob	De Guzman	San Luis Obispo
+boys	106	185	Semifinal	0	T	18-0	Adrian	De La Cruz Valenzuela	Pioneer Valley	Victor	Cedano	North
+boys	106	186	Semifinal	0	F	9-2	Marcus	Fore	Santa Barbara	Isaiah	Perez	Soledad
+boys	106	213	Cons. Round 3	1	F	2-4	Brody	Roberts	Nordhoff	Clive	Holland	Atascadero
+boys	106	214	Cons. Round 3	1	T	18-0	Nathan	Gonzales	Sanger	Kenith	Nino	Soledad
+boys	106	253	Cons. Semi	1	D	12-10	Brody	Roberts	Nordhoff	Victor	Cedano	North
+boys	106	254	Cons. Semi	1	F	0-0	Nathan	Gonzales	Sanger	Isaiah	Perez	Soledad
+boys	106	290	5th Place Match	1	F	6-12	Isaiah	Perez	Soledad	Victor	Cedano	North
+boys	106	304	3rd Place Match	1	T	15-0	Nathan	Gonzales	Sanger	Brody	Roberts	Nordhoff
+boys	106	318	1st Place Match	0	T	15-0	Adrian	De La Cruz Valenzuela	Pioneer Valley	Marcus	Fore	Santa Barbara
+boys	113	8	Champ. Round 1	0	T	16-1	Adrian	Vera	North	Sterling	Jones	Independence  (Bakersfield)
+boys	113	9	Champ. Round 1	0	D	8-6	Israel	Morales	Pioneer Valley	Cole	Arellano	Santa Ynez Valley U H S
+boys	113	10	Champ. Round 1	0	F	7-0	Lucas	Loew	San Luis Obispo	Cyrus	Blum	Atascadero
+boys	113	11	Champ. Round 1	0	T	17-1	Kevin	Martinez	Santa Maria	maxwell	DiNardo	Santa Barbara
+boys	113	81	Quarterfinal	0	F	3-0	Adrian	Vera	North	Teegan	Glasmeier	Atascadero
+boys	113	82	Quarterfinal	0	D	10-5	Jonathan	Almaguer	Righetti	Israel	Morales	Pioneer Valley
+boys	113	83	Quarterfinal	0	T	17-1	Lucas	Loew	San Luis Obispo	Mason	Collins	Lompoc
+boys	113	84	Quarterfinal	0	F	5-4	Kevin	Martinez	Santa Maria	Eric	Duenas	Paso Robles
+boys	113	147	Cons. Round 2	1	F	4-3	Sterling	Jones	Independence  (Bakersfield)	Eric	Duenas	Paso Robles
+boys	113	148	Cons. Round 2	1	D	7-1	Cole	Arellano	Santa Ynez Valley U H S	Mason	Collins	Lompoc
+boys	113	149	Cons. Round 2	1	F	12-1	Israel	Morales	Pioneer Valley	Cyrus	Blum	Atascadero
+boys	113	150	Cons. Round 2	1	D	16-11	maxwell	DiNardo	Santa Barbara	Teegan	Glasmeier	Atascadero
+boys	113	187	Semifinal	0	F	7-0	Adrian	Vera	North	Jonathan	Almaguer	Righetti
+boys	113	188	Semifinal	0	F	6-1	Lucas	Loew	San Luis Obispo	Kevin	Martinez	Santa Maria
+boys	113	215	Cons. Round 3	1	M	14-5	Cole	Arellano	Santa Ynez Valley U H S	Sterling	Jones	Independence  (Bakersfield)
+boys	113	216	Cons. Round 3	1	D	12-8	Israel	Morales	Pioneer Valley	maxwell	DiNardo	Santa Barbara
+boys	113	255	Cons. Semi	1	D	9-8	Cole	Arellano	Santa Ynez Valley U H S	Jonathan	Almaguer	Righetti
+boys	113	256	Cons. Semi	1	M	12-2	Israel	Morales	Pioneer Valley	Kevin	Martinez	Santa Maria
+boys	113	291	5th Place Match	1	F	5-0	Jonathan	Almaguer	Righetti	Kevin	Martinez	Santa Maria
+boys	113	305	3rd Place Match	1	D	2-0	Cole	Arellano	Santa Ynez Valley U H S	Israel	Morales	Pioneer Valley
+boys	113	319	1st Place Match	0	F	6-7	Adrian	Vera	North	Lucas	Loew	San Luis Obispo
+boys	120	12	Champ. Round 1	0	T	17-2	Jr	Avila	Righetti	Jose	Alfaro	Soledad
+boys	120	13	Champ. Round 1	0	F	18-6	Tyce	Day	St. Joseph/Santa Maria	Adrian	Paz	Pioneer Valley
+boys	120	14	Champ. Round 1	0	F	12-1	Isaiah	Ybarra	Righetti	Jose	Leon	St Francis
+boys	120	85	Quarterfinal	0	F	16-2	Jr	Avila	Righetti	Halin	Carbahaugh	Cabrillo
+boys	120	86	Quarterfinal	0	F	8-15	Ryan	Gomez	Sanger	Tyce	Day	St. Joseph/Santa Maria
+boys	120	87	Quarterfinal	0	F	11-3	Isaiah	Ybarra	Righetti	Kayden	Kaholi	Lompoc
+boys	120	88	Quarterfinal	0	F	3-0	Landon	Quirk	Nordhoff	Daniel	Salinas	Arroyo Grande
+boys	120	151	Cons. Round 2	1	F	2-3	Daniel	Salinas	Arroyo Grande	Jose	Alfaro	Soledad
+boys	120	152	Cons. Round 2	1	F	12-0	Kayden	Kaholi	Lompoc	Adrian	Paz	Pioneer Valley
+boys	120	153	Cons. Round 2	1	T	21-4	Tyce	Day	St. Joseph/Santa Maria	Jose	Leon	St Francis
+boys	120	189	Semifinal	0	F	6-3	Jr	Avila	Righetti	Ryan	Gomez	Sanger
+boys	120	190	Semifinal	0	F	8-1	Landon	Quirk	Nordhoff	Isaiah	Ybarra	Righetti
+boys	120	217	Cons. Round 3	1	F	8-0	Daniel	Salinas	Arroyo Grande	Kayden	Kaholi	Lompoc
+boys	120	218	Cons. Round 3	1	D	6-4	Tyce	Day	St. Joseph/Santa Maria	Halin	Carbahaugh	Cabrillo
+boys	120	257	Cons. Semi	1	D	12-11	Ryan	Gomez	Sanger	Daniel	Salinas	Arroyo Grande
+boys	120	258	Cons. Semi	1	F	2-6	Isaiah	Ybarra	Righetti	Tyce	Day	St. Joseph/Santa Maria
+boys	120	292	5th Place Match	1	F	3-0	Tyce	Day	St. Joseph/Santa Maria	Daniel	Salinas	Arroyo Grande
+boys	120	306	3rd Place Match	1	F	6-3	Isaiah	Ybarra	Righetti	Ryan	Gomez	Sanger
+boys	120	320	1st Place Match	0	F	3-6	Landon	Quirk	Nordhoff	Jr	Avila	Righetti
+boys	126	15	Champ. Round 1	0	M	11-2	Mike	Almaguer	Righetti	Rocky	Villanueva	Sanger
+boys	126	16	Champ. Round 1	0	F	0-0	Brody	Anderberg	Cabrillo	Andres	Ortiz	Nordhoff
+boys	126	17	Champ. Round 1	0	M	12-3	jonathan	Gomez	Santa Barbara	Jose	Flores Ramirez	Pioneer Valley
+boys	126	18	Champ. Round 1	0	F	6-0	Dylan	Limon	St. Joseph/Santa Maria	Liam	Fewell	Santa Ynez Valley U H S
+boys	126	19	Champ. Round 1	0	F	8-1	Jayden	Zaragoza	Lompoc	Beau	Hummel	St Francis
+boys	126	20	Champ. Round 1	0	F	7-0	Billy	Green	Arroyo Grande	Darian	Vences	Pioneer Valley
+boys	126	89	Quarterfinal	0	F	5-0	Mike	Almaguer	Righetti	Brody	Anderberg	Cabrillo
+boys	126	90	Quarterfinal	0	D	7-5	Maverick	Ortiz	Paso Robles	jonathan	Gomez	Santa Barbara
+boys	126	91	Quarterfinal	0	T	16-0	Dylan	Limon	St. Joseph/Santa Maria	Jaxson	Adam	North
+boys	126	92	Quarterfinal	0	F	4-7	Billy	Green	Arroyo Grande	Jayden	Zaragoza	Lompoc
+boys	126	93	Cons. Round 1	1	F	10-0	Rocky	Villanueva	Sanger	Andres	Ortiz	Nordhoff
+boys	126	94	Cons. Round 1	1	F	7-0	Beau	Hummel	St Francis	Darian	Vences	Pioneer Valley
+boys	126	154	Cons. Round 2	1	M	20-6	Jayden	Zaragoza	Lompoc	Rocky	Villanueva	Sanger
+boys	126	155	Cons. Round 2	1	F	4-0	Jose	Flores Ramirez	Pioneer Valley	Jaxson	Adam	North
+boys	126	156	Cons. Round 2	1	F	5-0	jonathan	Gomez	Santa Barbara	Liam	Fewell	Santa Ynez Valley U H S
+boys	126	157	Cons. Round 2	1	F	11-3	Beau	Hummel	St Francis	Brody	Anderberg	Cabrillo
+boys	126	191	Semifinal	0	T	19-3	Mike	Almaguer	Righetti	Maverick	Ortiz	Paso Robles
+boys	126	192	Semifinal	0	D	7-4	Dylan	Limon	St. Joseph/Santa Maria	Billy	Green	Arroyo Grande
+boys	126	219	Cons. Round 3	1	M	27-16	Jayden	Zaragoza	Lompoc	Jose	Flores Ramirez	Pioneer Valley
+boys	126	220	Cons. Round 3	1	T	20-3	jonathan	Gomez	Santa Barbara	Beau	Hummel	St Francis
+boys	126	259	Cons. Semi	1	T	18-2	Jayden	Zaragoza	Lompoc	Maverick	Ortiz	Paso Robles
+boys	126	260	Cons. Semi	1	M	10-0	jonathan	Gomez	Santa Barbara	Billy	Green	Arroyo Grande
+boys	126	293	5th Place Match	1	D	8-2	Billy	Green	Arroyo Grande	Maverick	Ortiz	Paso Robles
+boys	126	307	3rd Place Match	1	M	20-11	jonathan	Gomez	Santa Barbara	Jayden	Zaragoza	Lompoc
+boys	126	321	1st Place Match	0	F	14-2	Mike	Almaguer	Righetti	Dylan	Limon	St. Joseph/Santa Maria
+boys	132	1	Champ. Round 1	0	F	5-0	Ethan	Ortega	Righetti	Chase	Nyznyk	San Luis Obispo
+boys	132	2	Champ. Round 1	0	FF	0-0	Cyrus	Cruz Cabalitasan	Pioneer Valley	Johann	Perez	Soledad
+boys	132	3	Champ. Round 1	0	T	16-0	Marco	Ramirez	Santa Maria	Aiden	Humphreys	Paso Robles
+boys	132	21	Champ. Round 2	0	T	17-0	Francisco	Beltran	Independence  (Bakersfield)	Tin	Tin Huy	Atascadero
+boys	132	22	Champ. Round 2	0	T	16-0	Domonic	Huffman	Paso Robles	Ethan	Ortega	Righetti
+boys	132	23	Champ. Round 2	0	D	7-5	Cyrus	Cruz Cabalitasan	Pioneer Valley	Kaeleb	Lorigo	Santa Barbara
+boys	132	24	Champ. Round 2	0	F	3-0	Aden	Sierra	Sanger	Brett	Winters	Nordhoff
+boys	132	25	Champ. Round 2	0	F	11-0	Levi	Pedia	Arroyo Grande	Jacob	Monsalud	Santa Ynez Valley U H S
+boys	132	26	Champ. Round 2	0	M	14-3	Luke	Farias	St. Joseph/Santa Maria	Kain	Kelley	North
+boys	132	27	Champ. Round 2	0	F	14-2	Marco	Ramirez	Santa Maria	Benji	Jimenez	Nordhoff
+boys	132	28	Champ. Round 2	0	F	12-0	Steve	Martinez	Righetti	Dane	Bodily	Morro Bay
+boys	132	95	Quarterfinal	0	F	15-2	Francisco	Beltran	Independence  (Bakersfield)	Domonic	Huffman	Paso Robles
+boys	132	96	Quarterfinal	0	D	23-18	Aden	Sierra	Sanger	Cyrus	Cruz Cabalitasan	Pioneer Valley
+boys	132	97	Quarterfinal	0	D	1-0	Luke	Farias	St. Joseph/Santa Maria	Levi	Pedia	Arroyo Grande
+boys	132	98	Quarterfinal	0	T	20-2	Steve	Martinez	Righetti	Marco	Ramirez	Santa Maria
+boys	132	99	Cons. Round 2	1	F	3-0	Chase	Nyznyk	San Luis Obispo	Benji	Jimenez	Nordhoff
+boys	132	100	Cons. Round 2	1	T	16-0	Kain	Kelley	North	Johann	Perez	Soledad
+boys	132	101	Cons. Round 2	1	F	5-10	Ethan	Ortega	Righetti	Aiden	Humphreys	Paso Robles
+boys	132	193	Semifinal	0	M	11-1	Francisco	Beltran	Independence  (Bakersfield)	Aden	Sierra	Sanger
+boys	132	194	Semifinal	0	T	16-1	Steve	Martinez	Righetti	Luke	Farias	St. Joseph/Santa Maria
+boys	132	221	Cons. Round 3	1	T	18-2	Cyrus	Cruz Cabalitasan	Pioneer Valley	Domonic	Huffman	Paso Robles
+boys	132	222	Cons. Round 3	1	D	5-4	Levi	Pedia	Arroyo Grande	Marco	Ramirez	Santa Maria
+boys	132	223	Cons. Round 3	1	F	9-0	Dane	Bodily	Morro Bay	Chase	Nyznyk	San Luis Obispo
+boys	132	224	Cons. Round 3	1	F	9-0	Kain	Kelley	North	Jacob	Monsalud	Santa Ynez Valley U H S
+boys	132	225	Cons. Round 3	1	D	8-7	Brett	Winters	Nordhoff	Kaeleb	Lorigo	Santa Barbara
+boys	132	226	Cons. Round 3	1	D	18-13	Tin	Tin Huy	Atascadero	Ethan	Ortega	Righetti
+boys	132	261	Cons. Round 4	1	F	10-3	Luke	Farias	St. Joseph/Santa Maria	Cyrus	Cruz Cabalitasan	Pioneer Valley
+boys	132	262	Cons. Round 4	1	D	7-1	Aden	Sierra	Sanger	Levi	Pedia	Arroyo Grande
+boys	132	263	Cons. Round 4	1	T	18-1	Kain	Kelley	North	Dane	Bodily	Morro Bay
+boys	132	264	Cons. Round 4	1	INJ	0-0	Brett	Winters	Nordhoff	Tin	Tin Huy	Atascadero
+boys	132	287	Consolation 1st	1	T	19-4	Kain	Kelley	North	Brett	Winters	Nordhoff
+boys	132	294	5th Place Match	1	D	9-6	Levi	Pedia	Arroyo Grande	Cyrus	Cruz Cabalitasan	Pioneer Valley
+boys	132	308	3rd Place Match	1	D	8-7	Aden	Sierra	Sanger	Luke	Farias	St. Joseph/Santa Maria
+boys	132	322	1st Place Match	0	F	3-0	Steve	Martinez	Righetti	Francisco	Beltran	Independence  (Bakersfield)
+boys	138	29	Champ. Round 1	0	F	6-2	Joseph	Mateo Alavez	Arroyo Grande	Jonathan	Clark	North
+boys	138	30	Champ. Round 1	0	T	17-0	Jesus	Garcia	Sanger	Leodan	Mendoza Lagunas	Pioneer Valley
+boys	138	31	Champ. Round 1	0	F	8-0	Yavin	McNew	Atascadero	Uriel	Rivera	Santa Maria
+boys	138	32	Champ. Round 1	0	F	3-0	Aaron	Villalobos	Paso Robles	Jacob	Garcia	Cabrillo
+boys	138	33	Champ. Round 1	0	F	13-1	Antonio	Vargas	Righetti	Tytan	Denton	North
+boys	138	102	Quarterfinal	0	F	2-6	Joseph	Mateo Alavez	Arroyo Grande	Farren	Nielsen	Righetti
+boys	138	103	Quarterfinal	0	T	22-4	Jesus	Garcia	Sanger	Johnny	Tabarez	Paso Robles
+boys	138	104	Quarterfinal	0	F	12-4	Yavin	McNew	Atascadero	Aaron	Villalobos	Paso Robles
+boys	138	105	Quarterfinal	0	D	9-2	Antonio	Vargas	Righetti	Reuben	Hernandez	St. Joseph/Santa Maria
+boys	138	106	Cons. Round 1	1	F	5-3	Uriel	Rivera	Santa Maria	Jacob	Garcia	Cabrillo
+boys	138	158	Cons. Round 2	1	F	9-1	Reuben	Hernandez	St. Joseph/Santa Maria	Jonathan	Clark	North
+boys	138	159	Cons. Round 2	1	F	8-4	Leodan	Mendoza Lagunas	Pioneer Valley	Aaron	Villalobos	Paso Robles
+boys	138	160	Cons. Round 2	1	F	6-0	Johnny	Tabarez	Paso Robles	Uriel	Rivera	Santa Maria
+boys	138	161	Cons. Round 2	1	F	13-1	Farren	Nielsen	Righetti	Tytan	Denton	North
+boys	138	195	Semifinal	0	D	9-8	Jesus	Garcia	Sanger	Joseph	Mateo Alavez	Arroyo Grande
+boys	138	196	Semifinal	0	F	10-0	Antonio	Vargas	Righetti	Yavin	McNew	Atascadero
+boys	138	227	Cons. Round 3	1	F	1-6	Leodan	Mendoza Lagunas	Pioneer Valley	Reuben	Hernandez	St. Joseph/Santa Maria
+boys	138	228	Cons. Round 3	1	T	16-1	Farren	Nielsen	Righetti	Johnny	Tabarez	Paso Robles
+boys	138	265	Cons. Semi	1	F	9-1	Joseph	Mateo Alavez	Arroyo Grande	Leodan	Mendoza Lagunas	Pioneer Valley
+boys	138	266	Cons. Semi	1	F	12-1	Farren	Nielsen	Righetti	Yavin	McNew	Atascadero
+boys	138	295	5th Place Match	1	F	3-0	Yavin	McNew	Atascadero	Leodan	Mendoza Lagunas	Pioneer Valley
+boys	138	309	3rd Place Match	1	D	16-10	Farren	Nielsen	Righetti	Joseph	Mateo Alavez	Arroyo Grande
+boys	138	323	1st Place Match	0	D	9-5	Jesus	Garcia	Sanger	Antonio	Vargas	Righetti
+boys	144	4	Champ. Round 1	0	D	4-1	Caden	Cooper	Cabrillo	Sergio	Sanchez	Pioneer Valley
+boys	144	5	Champ. Round 1	0	F	3-0	isaiah	Mendez	Righetti	Brennen	Cardenas	Sanger
+boys	144	34	Champ. Round 2	0	F	6-2	Raiden	Hackett	Atascadero	Maximo	Cornejo	Nordhoff
+boys	144	35	Champ. Round 2	0	F	9-5	daniel	plancarte	Santa Barbara	Juan	Cerpas	St. Joseph/Santa Maria
+boys	144	36	Champ. Round 2	0	F	4-3	Luke	Elliott	Santa Ynez Valley U H S	Jack	Golembieski	Arroyo Grande
+boys	144	37	Champ. Round 2	0	F	3-0	Ozzy	De La Rosa	Independence  (Bakersfield)	Caden	Cooper	Cabrillo
+boys	144	38	Champ. Round 2	0	F	3-0	Cris	Kwasi	Lompoc	Myles	Halphin	North
+boys	144	39	Champ. Round 2	0	F	10-1	Alexander	Avendano	Santa Maria	Roberto	Vasquez	Pioneer Valley
+boys	144	40	Champ. Round 2	0	F	3-0	Sebastien	Muralles	Independence  (Bakersfield)	Ian	Wroldsen	San Luis Obispo
+boys	144	41	Champ. Round 2	0	F	11-0	isaiah	Mendez	Righetti	Breydan	Botello	Soledad
+boys	144	107	Quarterfinal	0	F	7-7	Raiden	Hackett	Atascadero	daniel	plancarte	Santa Barbara
+boys	144	108	Quarterfinal	0	F	3-0	Ozzy	De La Rosa	Independence  (Bakersfield)	Luke	Elliott	Santa Ynez Valley U H S
+boys	144	109	Quarterfinal	0	T	18-0	Cris	Kwasi	Lompoc	Alexander	Avendano	Santa Maria
+boys	144	110	Quarterfinal	0	F	3-0	isaiah	Mendez	Righetti	Sebastien	Muralles	Independence  (Bakersfield)
+boys	144	111	Cons. Round 2	1	F	10-1	Myles	Halphin	North	Sergio	Sanchez	Pioneer Valley
+boys	144	112	Cons. Round 2	1	F	10-0	Maximo	Cornejo	Nordhoff	Brennen	Cardenas	Sanger
+boys	144	197	Semifinal	0	F	0-3	Raiden	Hackett	Atascadero	Ozzy	De La Rosa	Independence  (Bakersfield)
+boys	144	198	Semifinal	0	T	16-1	isaiah	Mendez	Righetti	Cris	Kwasi	Lompoc
+boys	144	229	Cons. Round 3	1	F	3-0	daniel	plancarte	Santa Barbara	Luke	Elliott	Santa Ynez Valley U H S
+boys	144	230	Cons. Round 3	1	D	13-12	Sebastien	Muralles	Independence  (Bakersfield)	Alexander	Avendano	Santa Maria
+boys	144	231	Cons. Round 3	1	F	0-0	Breydan	Botello	Soledad	Ian	Wroldsen	San Luis Obispo
+boys	144	232	Cons. Round 3	1	F	3-0	Myles	Halphin	North	Roberto	Vasquez	Pioneer Valley
+boys	144	233	Cons. Round 3	1	F	6-0	Caden	Cooper	Cabrillo	Jack	Golembieski	Arroyo Grande
+boys	144	234	Cons. Round 3	1	F	11-0	Maximo	Cornejo	Nordhoff	Juan	Cerpas	St. Joseph/Santa Maria
+boys	144	267	Cons. Round 4	1	F	6-0	Cris	Kwasi	Lompoc	daniel	plancarte	Santa Barbara
+boys	144	268	Cons. Round 4	1	F	10-0	Sebastien	Muralles	Independence  (Bakersfield)	Ozzy	De La Rosa	Independence  (Bakersfield)
+boys	144	269	Cons. Round 4	1	F	10-4	Myles	Halphin	North	Breydan	Botello	Soledad
+boys	144	270	Cons. Round 4	1	M	14-3	Maximo	Cornejo	Nordhoff	Caden	Cooper	Cabrillo
+boys	144	288	Consolation 1st	1	D	4-1	Maximo	Cornejo	Nordhoff	Myles	Halphin	North
+boys	144	296	5th Place Match	1	F	9-3	daniel	plancarte	Santa Barbara	Ozzy	De La Rosa	Independence  (Bakersfield)
+boys	144	310	3rd Place Match	1	D	6-1	Cris	Kwasi	Lompoc	Sebastien	Muralles	Independence  (Bakersfield)
+boys	144	324	1st Place Match	0	F	9-0	isaiah	Mendez	Righetti	Raiden	Hackett	Atascadero
+boys	150	42	Champ. Round 1	0	F	10-1	Cole	Johnston	Arroyo Grande	Caleb	Cooper	Atascadero
+boys	150	43	Champ. Round 1	0	M	12-0	Jacob	Rodriguez	Righetti	Kain	Kallay	Nordhoff
+boys	150	44	Champ. Round 1	0	F	3-0	Dominic	Ramos	Independence  (Bakersfield)	Ismael	Jimenez	Righetti
+boys	150	45	Champ. Round 1	0	F	7-0	Vincente	Espinoza	Righetti	Ethan	Beirne	Nordhoff
+boys	150	46	Champ. Round 1	0	F	3-0	Cole	Ferrer	Morro Bay	Iyari	Romo	Atascadero
+boys	150	113	Quarterfinal	0	D	4-1	Cole	Johnston	Arroyo Grande	Jacob	Rodriguez	Righetti
+boys	150	114	Quarterfinal	0	F	15-3	Braden	Sioredas	San Luis Obispo Classical Academy	Dominic	Ramos	Independence  (Bakersfield)
+boys	150	115	Quarterfinal	0	F	7-0	Vincente	Espinoza	Righetti	Manuel	Martinez	Santa Maria
+boys	150	116	Quarterfinal	0	F	10-0	Cole	Ferrer	Morro Bay	AJ	Thomas	Lompoc
+boys	150	117	Cons. Round 1	1	F	9-2	Caleb	Cooper	Atascadero	Kain	Kallay	Nordhoff
+boys	150	162	Cons. Round 2	1	F	10-1	Caleb	Cooper	Atascadero	AJ	Thomas	Lompoc
+boys	150	163	Cons. Round 2	1	F	6-2	Ismael	Jimenez	Righetti	Manuel	Martinez	Santa Maria
+boys	150	164	Cons. Round 2	1	F	8-0	Dominic	Ramos	Independence  (Bakersfield)	Ethan	Beirne	Nordhoff
+boys	150	165	Cons. Round 2	1	T	19-3	Jacob	Rodriguez	Righetti	Iyari	Romo	Atascadero
+boys	150	199	Semifinal	0	D	5-4	Cole	Johnston	Arroyo Grande	Braden	Sioredas	San Luis Obispo Classical Academy
+boys	150	200	Semifinal	0	D	4-3	Cole	Ferrer	Morro Bay	Vincente	Espinoza	Righetti
+boys	150	235	Cons. Round 3	1	D	12-7	Ismael	Jimenez	Righetti	Caleb	Cooper	Atascadero
+boys	150	236	Cons. Round 3	1	D	6-0	Dominic	Ramos	Independence  (Bakersfield)	Jacob	Rodriguez	Righetti
+boys	150	271	Cons. Semi	1	F	7-15	Ismael	Jimenez	Righetti	Braden	Sioredas	San Luis Obispo Classical Academy
+boys	150	272	Cons. Semi	1	F	9-10	Vincente	Espinoza	Righetti	Dominic	Ramos	Independence  (Bakersfield)
+boys	150	297	5th Place Match	1	F	0-0	Braden	Sioredas	San Luis Obispo Classical Academy	Dominic	Ramos	Independence  (Bakersfield)
+boys	150	311	3rd Place Match	1	F	1-4	Vincente	Espinoza	Righetti	Ismael	Jimenez	Righetti
+boys	150	325	1st Place Match	0	D	4-0	Cole	Ferrer	Morro Bay	Cole	Johnston	Arroyo Grande
+boys	157	47	Champ. Round 1	0	F	13-2	Xander	Fronhofer	Nordhoff	Fabian	Torres	Lompoc
+boys	157	48	Champ. Round 1	0	D	10-4	Ethan	Gonzalez	Righetti	Jewed	Oliver	Independence  (Bakersfield)
+boys	157	49	Champ. Round 1	0	F	3-0	Isaiah	Arredondo	Sanger	Ryan	Hodson	St. Joseph/Santa Maria
+boys	157	50	Champ. Round 1	0	F	14-0	Calan	Childress	Righetti	Aydin	Vega	Sanger
+boys	157	51	Champ. Round 1	0	F	6-1	Rowan	Joseph	St Francis	Jameson	Larson	Atascadero
+boys	157	118	Quarterfinal	0	T	18-1	Xander	Fronhofer	Nordhoff	Aaron	Salas	Soledad
+boys	157	119	Quarterfinal	0	F	3-0	Isaiah	Arredondo	Sanger	Ethan	Gonzalez	Righetti
+boys	157	120	Quarterfinal	0	D	7-6	Calan	Childress	Righetti	Mason	Bishop	Righetti
+boys	157	121	Quarterfinal	0	F	3-0	Rowan	Joseph	St Francis	Jesse	West	North
+boys	157	122	Cons. Round 1	1	F	7-0	Ryan	Hodson	St. Joseph/Santa Maria	Jewed	Oliver	Independence  (Bakersfield)
+boys	157	166	Cons. Round 2	1	F	14-6	Fabian	Torres	Lompoc	Jesse	West	North
+boys	157	167	Cons. Round 2	1	F	8-2	Mason	Bishop	Righetti	Ryan	Hodson	St. Joseph/Santa Maria
+boys	157	168	Cons. Round 2	1	F	10-0	Aydin	Vega	Sanger	Ethan	Gonzalez	Righetti
+boys	157	169	Cons. Round 2	1	F	9-2	Jameson	Larson	Atascadero	Aaron	Salas	Soledad
+boys	157	201	Semifinal	0	T	20-3	Xander	Fronhofer	Nordhoff	Isaiah	Arredondo	Sanger
+boys	157	202	Semifinal	0	D	8-4	Rowan	Joseph	St Francis	Calan	Childress	Righetti
+boys	157	237	Cons. Round 3	1	F	13-0	Mason	Bishop	Righetti	Fabian	Torres	Lompoc
+boys	157	238	Cons. Round 3	1	F	7-0	Aydin	Vega	Sanger	Jameson	Larson	Atascadero
+boys	157	273	Cons. Semi	1	F	15-5	Isaiah	Arredondo	Sanger	Mason	Bishop	Righetti
+boys	157	274	Cons. Semi	1	F	5-0	Calan	Childress	Righetti	Aydin	Vega	Sanger
+boys	157	298	5th Place Match	1	FF	0-0	Aydin	Vega	Sanger	Mason	Bishop	Righetti
+boys	157	312	3rd Place Match	1	D	12-5	Isaiah	Arredondo	Sanger	Calan	Childress	Righetti
+boys	157	326	1st Place Match	0	F	3-0	Xander	Fronhofer	Nordhoff	Rowan	Joseph	St Francis
+boys	165	52	Champ. Round 1	0	F	11-0	Jamie	Rodriguez	Righetti	Shahram	Afnan	Soledad
+boys	165	53	Champ. Round 1	0	F	17-4	Blake	Schafer	San Luis Obispo	Darius	Robinson	North
+boys	165	54	Champ. Round 1	0	F	3-0	Alexander	Beltran	Independence  (Bakersfield)	Hayden	Pahler	Santa Ynez Valley U H S
+boys	165	55	Champ. Round 1	0	F	7-0	Carter	Hochman	Atascadero	Sam	Alcantar	Arroyo Grande
+boys	165	56	Champ. Round 1	0	F	2-3	Jacob	Masingale	San Luis Obispo	Miguel	Salazar	Sanger
+boys	165	57	Champ. Round 1	0	F	7-0	Isaac	Ramirez	Independence  (Bakersfield)	Marvin	Valencia	Righetti
+boys	165	123	Quarterfinal	0	T	19-3	Jamie	Rodriguez	Righetti	Blake	Schafer	San Luis Obispo
+boys	165	124	Quarterfinal	0	F	3-0	Alexander	Beltran	Independence  (Bakersfield)	Arman	Lemmel	Lompoc
+boys	165	125	Quarterfinal	0	F	5-0	Carter	Hochman	Atascadero	Jacob	Masingale	San Luis Obispo
+boys	165	126	Quarterfinal	0	F	7-0	Isaac	Ramirez	Independence  (Bakersfield)	Matthew	Diaz	Pioneer Valley
+boys	165	127	Cons. Round 1	1	F	7-1	Shahram	Afnan	Soledad	Darius	Robinson	North
+boys	165	128	Cons. Round 1	1	D	19-14	Miguel	Salazar	Sanger	Sam	Alcantar	Arroyo Grande
+boys	165	170	Cons. Round 2	1	F	6-1	Matthew	Diaz	Pioneer Valley	Shahram	Afnan	Soledad
+boys	165	171	Cons. Round 2	1	T	18-2	Hayden	Pahler	Santa Ynez Valley U H S	Jacob	Masingale	San Luis Obispo
+boys	165	172	Cons. Round 2	1	F	3-0	Miguel	Salazar	Sanger	Arman	Lemmel	Lompoc
+boys	165	173	Cons. Round 2	1	F	7-0	Blake	Schafer	San Luis Obispo	Marvin	Valencia	Righetti
+boys	165	203	Semifinal	0	F	11-0	Jamie	Rodriguez	Righetti	Alexander	Beltran	Independence  (Bakersfield)
+boys	165	204	Semifinal	0	F	3-0	Carter	Hochman	Atascadero	Isaac	Ramirez	Independence  (Bakersfield)
+boys	165	239	Cons. Round 3	1	F	14-3	Hayden	Pahler	Santa Ynez Valley U H S	Matthew	Diaz	Pioneer Valley
+boys	165	240	Cons. Round 3	1	F	13-1	Blake	Schafer	San Luis Obispo	Miguel	Salazar	Sanger
+boys	165	275	Cons. Semi	1	M	10-2	Hayden	Pahler	Santa Ynez Valley U H S	Alexander	Beltran	Independence  (Bakersfield)
+boys	165	276	Cons. Semi	1	D	12-7	Isaac	Ramirez	Independence  (Bakersfield)	Blake	Schafer	San Luis Obispo
+boys	165	299	5th Place Match	1	D	3-1	Alexander	Beltran	Independence  (Bakersfield)	Blake	Schafer	San Luis Obispo
+boys	165	313	3rd Place Match	1	M	10-2	Isaac	Ramirez	Independence  (Bakersfield)	Hayden	Pahler	Santa Ynez Valley U H S
+boys	165	327	1st Place Match	0	F	6-2	Jamie	Rodriguez	Righetti	Carter	Hochman	Atascadero
+boys	175	58	Champ. Round 1	0	F	3-0	Cristian	Arreola	Sanger	Maverick	Ingles	Atascadero
+boys	175	59	Champ. Round 1	0	D	7-6	Rider	Silva	Santa Ynez Valley U H S	Dylan	Ybarra	Righetti
+boys	175	60	Champ. Round 1	0	F	3-0	Nathan	Franco	Independence  (Bakersfield)	Dante	DeLuna	Lompoc
+boys	175	61	Champ. Round 1	0	F	13-2	Ryder	Williams	St Francis	cristofer	Cruz	Santa Barbara
+boys	175	129	Quarterfinal	0	F	3-0	Cristian	Arreola	Sanger	Ian	Manrrero	Lompoc
+boys	175	130	Quarterfinal	0	F	9-1	Rider	Silva	Santa Ynez Valley U H S	Martin	Perez	Santa Barbara
+boys	175	131	Quarterfinal	0	F	5-0	William	Borgsmiller	San Luis Obispo	Nathan	Franco	Independence  (Bakersfield)
+boys	175	132	Quarterfinal	0	F	3-0	Ryder	Williams	St Francis	Jayden	Carrasco	Soledad
+boys	175	174	Cons. Round 2	1	F	6-1	Maverick	Ingles	Atascadero	Jayden	Carrasco	Soledad
+boys	175	175	Cons. Round 2	1	F	3-1	Nathan	Franco	Independence  (Bakersfield)	Dylan	Ybarra	Righetti
+boys	175	176	Cons. Round 2	1	D	10-5	Martin	Perez	Santa Barbara	Dante	DeLuna	Lompoc
+boys	175	177	Cons. Round 2	1	F	10-0	cristofer	Cruz	Santa Barbara	Ian	Manrrero	Lompoc
+boys	175	205	Semifinal	0	F	5-0	Cristian	Arreola	Sanger	Rider	Silva	Santa Ynez Valley U H S
+boys	175	206	Semifinal	0	F	6-2	William	Borgsmiller	San Luis Obispo	Ryder	Williams	St Francis
+boys	175	241	Cons. Round 3	1	F	11-2	Maverick	Ingles	Atascadero	Nathan	Franco	Independence  (Bakersfield)
+boys	175	242	Cons. Round 3	1	F	20-12	cristofer	Cruz	Santa Barbara	Martin	Perez	Santa Barbara
+boys	175	277	Cons. Semi	1	D	4-2	Maverick	Ingles	Atascadero	Rider	Silva	Santa Ynez Valley U H S
+boys	175	278	Cons. Semi	1	T	15-0	Ryder	Williams	St Francis	cristofer	Cruz	Santa Barbara
+boys	175	300	5th Place Match	1	F	4-0	Rider	Silva	Santa Ynez Valley U H S	cristofer	Cruz	Santa Barbara
+boys	175	314	3rd Place Match	1	F	8-1	Ryder	Williams	St Francis	Maverick	Ingles	Atascadero
+boys	175	328	1st Place Match	0	D	4-3	William	Borgsmiller	San Luis Obispo	Cristian	Arreola	Sanger
+boys	190	62	Champ. Round 2	0	F	0-0	Drake	Fields	Sanger	Elias	Nadrous	Paso Robles
+boys	190	63	Champ. Round 2	0	F	8-3	Brodie	Wood	Morro Bay	Anthony	Perez	Santa Maria
+boys	190	64	Champ. Round 2	0	F	0-0	Gunnar	Babb	Righetti	Jeffery	Serrano	North
+boys	190	65	Champ. Round 2	0	F	3-0	Uryjah	Ochoa	Independence  (Bakersfield)	Isaac	Olivera	Pioneer Valley
+boys	190	66	Champ. Round 2	0	T	17-2	Tyler	Andrews	Nordhoff	Andres	Castillo	Soledad
+boys	190	67	Champ. Round 2	0	F	7-0	David	Brambila	Independence  (Bakersfield)	Thao	Tyseng	Sanger
+boys	190	68	Champ. Round 2	0	F	7-1	Mateo	Villanueva	Pioneer Valley	Jacob	Michealson	Santa Ynez Valley U H S
+boys	190	69	Champ. Round 2	0	T	19-2	Mike	Mendez	Righetti	Hugo	Martinez	Santa Maria
+boys	190	133	Quarterfinal	0	F	3-0	Drake	Fields	Sanger	Brodie	Wood	Morro Bay
+boys	190	134	Quarterfinal	0	F	5-0	Uryjah	Ochoa	Independence  (Bakersfield)	Gunnar	Babb	Righetti
+boys	190	135	Quarterfinal	0	M	11-2	Tyler	Andrews	Nordhoff	David	Brambila	Independence  (Bakersfield)
+boys	190	136	Quarterfinal	0	T	18-2	Mike	Mendez	Righetti	Mateo	Villanueva	Pioneer Valley
+boys	190	207	Semifinal	0	F	3-0	Drake	Fields	Sanger	Uryjah	Ochoa	Independence  (Bakersfield)
+boys	190	208	Semifinal	0	INJ	9-7	Mike	Mendez	Righetti	Tyler	Andrews	Nordhoff
+boys	190	243	Cons. Round 3	1	F	3-0	Brodie	Wood	Morro Bay	Gunnar	Babb	Righetti
+boys	190	244	Cons. Round 3	1	F	0-0	David	Brambila	Independence  (Bakersfield)	Mateo	Villanueva	Pioneer Valley
+boys	190	245	Cons. Round 3	1	F	15-1	Hugo	Martinez	Santa Maria	Jacob	Michealson	Santa Ynez Valley U H S
+boys	190	246	Cons. Round 3	1	INJ	0-0	Andres	Castillo	Soledad	Thao	Tyseng	Sanger
+boys	190	247	Cons. Round 3	1	F	3-0	Isaac	Olivera	Pioneer Valley	Jeffery	Serrano	North
+boys	190	248	Cons. Round 3	1	M	10-2	Anthony	Perez	Santa Maria	Elias	Nadrous	Paso Robles
+boys	190	279	Cons. Round 4	1	INJ	0-0	Brodie	Wood	Morro Bay	Tyler	Andrews	Nordhoff
+boys	190	280	Cons. Round 4	1	F	19-17	David	Brambila	Independence  (Bakersfield)	Uryjah	Ochoa	Independence  (Bakersfield)
+boys	190	281	Cons. Round 4	1	F	2-10	Hugo	Martinez	Santa Maria	Andres	Castillo	Soledad
+boys	190	282	Cons. Round 4	1	T	16-1	Isaac	Olivera	Pioneer Valley	Anthony	Perez	Santa Maria
+boys	190	289	Consolation 1st	1	T	16-0	Isaac	Olivera	Pioneer Valley	Hugo	Martinez	Santa Maria
+boys	190	301	5th Place Match	1	INJ	0-0	Uryjah	Ochoa	Independence  (Bakersfield)	Tyler	Andrews	Nordhoff
+boys	190	315	3rd Place Match	1	F	5-2	Brodie	Wood	Morro Bay	David	Brambila	Independence  (Bakersfield)
+boys	190	329	1st Place Match	0	M	9-0	Mike	Mendez	Righetti	Drake	Fields	Sanger
+boys	215	70	Champ. Round 1	0	F	0-0	Adrian	Valenzuela	Pioneer Valley	rogelio	leon	Santa Barbara
+boys	215	71	Champ. Round 1	0	F	3-0	Aaron	Flores	Righetti	Gunner	Pommerville	St. Joseph/Santa Maria
+boys	215	72	Champ. Round 1	0	M	21-7	Mitchel	Landvogt	San Luis Obispo	Zario	Vineyard	Lompoc
+boys	215	73	Champ. Round 1	0	F	3-0	Jaxon	Burgess	Sanger	Justice	Davis	North
+boys	215	138	Quarterfinal	0	F	9-2	Adrian	Valenzuela	Pioneer Valley	Isaak	Pelayo	North
+boys	215	139	Quarterfinal	0	F	0-0	Charles	Jacobs	San Luis Obispo	Aaron	Flores	Righetti
+boys	215	140	Quarterfinal	0	M	12-2	Vincent	Akdag	Atascadero	Mitchel	Landvogt	San Luis Obispo
+boys	215	141	Quarterfinal	0	F	3-0	Jaxon	Burgess	Sanger	Manuel	Villalobos	Soledad
+boys	215	178	Cons. Round 2	1	D	9-4	Manuel	Villalobos	Soledad	rogelio	leon	Santa Barbara
+boys	215	179	Cons. Round 2	1	F	8-7	Gunner	Pommerville	St. Joseph/Santa Maria	Mitchel	Landvogt	San Luis Obispo
+boys	215	180	Cons. Round 2	1	F	7-0	Aaron	Flores	Righetti	Zario	Vineyard	Lompoc
+boys	215	181	Cons. Round 2	1	D	3-1	Justice	Davis	North	Isaak	Pelayo	North
+boys	215	209	Semifinal	0	F	6-1	Adrian	Valenzuela	Pioneer Valley	Charles	Jacobs	San Luis Obispo
+boys	215	210	Semifinal	0	F	3-0	Jaxon	Burgess	Sanger	Vincent	Akdag	Atascadero
+boys	215	249	Cons. Round 3	1	F	3-0	Gunner	Pommerville	St. Joseph/Santa Maria	Manuel	Villalobos	Soledad
+boys	215	250	Cons. Round 3	1	D	6-5	Justice	Davis	North	Aaron	Flores	Righetti
+boys	215	283	Cons. Semi	1	F	3-0	Charles	Jacobs	San Luis Obispo	Gunner	Pommerville	St. Joseph/Santa Maria
+boys	215	284	Cons. Semi	1	F	2-4	Vincent	Akdag	Atascadero	Justice	Davis	North
+boys	215	302	5th Place Match	1	F	3-0	Gunner	Pommerville	St. Joseph/Santa Maria	Justice	Davis	North
+boys	215	316	3rd Place Match	1	F	3-3	Vincent	Akdag	Atascadero	Charles	Jacobs	San Luis Obispo
+boys	215	330	1st Place Match	0	D	7-2	Jaxon	Burgess	Sanger	Adrian	Valenzuela	Pioneer Valley
+boys	285	74	Champ. Round 1	0	F	10-1	Ricky	Gaoteote	St Francis	Matthew	Villalobos	Soledad
+boys	285	75	Champ. Round 1	0	M	16-5	Jonah	Angulo	Pioneer Valley	Giovanni	Guerrero	Lompoc
+boys	285	76	Champ. Round 1	0	F	3-0	Cannon	Rosenlieb	Morro Bay	Elijah	Hernandez	Arroyo Grande
+boys	285	142	Quarterfinal	0	F	3-1	Ricky	Gaoteote	St Francis	Charles	Thornburgh	Independence  (Bakersfield)
+boys	285	143	Quarterfinal	0	F	3-0	Warren	Oetting	North	Jonah	Angulo	Pioneer Valley
+boys	285	144	Quarterfinal	0	F	3-0	Cannon	Rosenlieb	Morro Bay	David	Sandoval	Atascadero
+boys	285	145	Quarterfinal	0	F	3-0	Mateo	Jimenez	St Francis	Kingston	Zavala	San Luis Obispo
+boys	285	182	Cons. Round 2	1	F	6-0	Kingston	Zavala	San Luis Obispo	Matthew	Villalobos	Soledad
+boys	285	183	Cons. Round 2	1	F	0-0	David	Sandoval	Atascadero	Giovanni	Guerrero	Lompoc
+boys	285	184	Cons. Round 2	1	F	7-0	Elijah	Hernandez	Arroyo Grande	Jonah	Angulo	Pioneer Valley
+boys	285	211	Semifinal	0	D	1-0	Ricky	Gaoteote	St Francis	Warren	Oetting	North
+boys	285	212	Semifinal	0	T	16-1	Mateo	Jimenez	St Francis	Cannon	Rosenlieb	Morro Bay
+boys	285	251	Cons. Round 3	1	F	3-0	David	Sandoval	Atascadero	Kingston	Zavala	San Luis Obispo
+boys	285	252	Cons. Round 3	1	M	9-0	Elijah	Hernandez	Arroyo Grande	Charles	Thornburgh	Independence  (Bakersfield)
+boys	285	285	Cons. Semi	1	D	4-0	Warren	Oetting	North	David	Sandoval	Atascadero
+boys	285	286	Cons. Semi	1	F	3-0	Cannon	Rosenlieb	Morro Bay	Elijah	Hernandez	Arroyo Grande
+boys	285	303	5th Place Match	1	F	4-0	Elijah	Hernandez	Arroyo Grande	David	Sandoval	Atascadero
+boys	285	331	1st Place Match	0	D	3-2	Ricky	Gaoteote	St Francis	Mateo	Jimenez	St Francis

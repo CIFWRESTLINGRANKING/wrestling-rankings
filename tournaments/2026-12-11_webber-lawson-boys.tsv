@@ -1,0 +1,860 @@
+# event: Webber Lawson Boys & Girls Varsity Tourn (Fremont High School, Sunnyvale)
+# date: 2026-12-11
+# source: flowrestling event-hub 16513257, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	F	3-0	Joshua	Nevarez	Santa Teresa	Brylan	Duran	Bear Creek
+boys	106	2	Champ. Round 1	0	F	3-0	Owen	Cha	Fremont  (Sunnyvale)	Kyner	Zuckerman	Chico
+boys	106	3	Champ. Round 1	0	F	3-0	Enzo	Coriano	Archbishop Riordan	Aiden	Chen	King`S Academy
+boys	106	4	Champ. Round 1	0	D	12-7	Luca	Gordon	Junipero Serra	Aaden	Lopez	Gilroy
+boys	106	5	Champ. Round 1	0	F	6-0	Tristan	Posadas	John F Kennedy -Fremont	Jordon	Vo	Independence
+boys	106	6	Champ. Round 1	0	T	15-0	Axel	Vento	Clovis	Sage	Willis	Palo Alto Hs
+boys	106	7	Champ. Round 1	0	FF	0-0	Warren	Chandler	John H Pitman	Elijah	Schoenstein	Woodside
+boys	106	97	Champ. Round 2	0	F	6-1	Manuel	Cacoilo	Gilroy	Joshua	Nevarez	Santa Teresa
+boys	106	98	Champ. Round 2	0	F	3-0	Owen	Cha	Fremont  (Sunnyvale)	Elias	Selianitis	El Camino  (South San Francisco)
+boys	106	99	Champ. Round 2	0	F	3-0	Jorge	Arceo-Lopez	Menlo-Atherton	Enzo	Coriano	Archbishop Riordan
+boys	106	100	Champ. Round 2	0	FF	0-0	Logan	Hoang	Vista del Lago	Devan	Acosta	John H Pitman
+boys	106	101	Champ. Round 2	0	F	7-0	Luca	Gordon	Junipero Serra	Nicholas	Steinbach	Hollister High School
+boys	106	102	Champ. Round 2	0	F	6-0	Tristan	Posadas	John F Kennedy -Fremont	Jace	Granger	Petaluma High Shcool
+boys	106	103	Champ. Round 2	0	D	8-5	Axel	Vento	Clovis	Jackson	Yung	Cosumnes Oaks
+boys	106	104	Champ. Round 2	0	T	15-0	Warren	Chandler	John H Pitman	Jeswin	Kallupurackal	American
+boys	106	338	Quarterfinal	0	T	21-5	Manuel	Cacoilo	Gilroy	Owen	Cha	Fremont  (Sunnyvale)
+boys	106	339	Cons. Round 2	1	F	7-0	Jeswin	Kallupurackal	American	Brylan	Duran	Bear Creek
+boys	106	340	Cons. Round 2	1	D	8-6	Jackson	Yung	Cosumnes Oaks	Kyner	Zuckerman	Chico
+boys	106	341	Quarterfinal	0	D	5-0	Logan	Hoang	Vista del Lago	Jorge	Arceo-Lopez	Menlo-Atherton
+boys	106	342	Cons. Round 2	1	F	9-1	Jace	Granger	Petaluma High Shcool	Aiden	Chen	King`S Academy
+boys	106	343	Quarterfinal	0	T	21-5	Luca	Gordon	Junipero Serra	Tristan	Posadas	John F Kennedy -Fremont
+boys	106	344	Cons. Round 2	1	FF	0-0	Aaden	Lopez	Gilroy	Devan	Acosta	John H Pitman
+boys	106	345	Cons. Round 2	1	F	3-0	Jordon	Vo	Independence	Enzo	Coriano	Archbishop Riordan
+boys	106	346	Quarterfinal	0	F	3-0	Warren	Chandler	John H Pitman	Axel	Vento	Clovis
+boys	106	347	Cons. Round 2	1	D	9-6	Elias	Selianitis	El Camino  (South San Francisco)	Sage	Willis	Palo Alto Hs
+boys	106	348	Cons. Round 2	1	INJ	0-0	Joshua	Nevarez	Santa Teresa	Elijah	Schoenstein	Woodside
+boys	106	541	Cons. Round 3	1	D	8-5	Owen	Cha	Fremont  (Sunnyvale)	Jorge	Arceo-Lopez	Menlo-Atherton
+boys	106	542	Cons. Round 3	1	F	3-0	Tristan	Posadas	John F Kennedy -Fremont	Axel	Vento	Clovis
+boys	106	543	Cons. Round 3	1	F	3-0	Jeswin	Kallupurackal	American	Jackson	Yung	Cosumnes Oaks
+boys	106	544	Cons. Round 3	1	F	7-0	Nicholas	Steinbach	Hollister High School	Jace	Granger	Petaluma High Shcool
+boys	106	545	Cons. Round 3	1	M	9-0	Aaden	Lopez	Gilroy	Jordon	Vo	Independence
+boys	106	546	Cons. Round 3	1	M	15-6	Joshua	Nevarez	Santa Teresa	Elias	Selianitis	El Camino  (South San Francisco)
+boys	106	679	Semifinal	0	F	7-1	Manuel	Cacoilo	Gilroy	Logan	Hoang	Vista del Lago
+boys	106	680	Semifinal	0	F	10-1	Luca	Gordon	Junipero Serra	Warren	Chandler	John H Pitman
+boys	106	707	Cons. Round 4	1	D	4-3	Warren	Chandler	John H Pitman	Owen	Cha	Fremont  (Sunnyvale)
+boys	106	708	Cons. Round 4	1	D	7-2	Logan	Hoang	Vista del Lago	Tristan	Posadas	John F Kennedy -Fremont
+boys	106	709	Cons. Round 4	1	F	9-0	Jeswin	Kallupurackal	American	Nicholas	Steinbach	Hollister High School
+boys	106	710	Cons. Round 4	1	F	5-0	Aaden	Lopez	Gilroy	Joshua	Nevarez	Santa Teresa
+boys	106	781	Consolation 1st	1	F	10-1	Aaden	Lopez	Gilroy	Jeswin	Kallupurackal	American
+boys	106	813	1st Place Match	0	M	16-4	Manuel	Cacoilo	Gilroy	Luca	Gordon	Junipero Serra
+boys	106	827	3rd Place Match	1	D	7-4	Logan	Hoang	Vista del Lago	Warren	Chandler	John H Pitman
+boys	106	841	5th Place Match	1	F	6-3	Tristan	Posadas	John F Kennedy -Fremont	Owen	Cha	Fremont  (Sunnyvale)
+boys	113	8	Champ. Round 1	0	F	3-0	Roman	Fonseca	Gilroy	Reyansh	Sardesa	Irvington
+boys	113	9	Champ. Round 1	0	M	13-4	Jaedin	Chin	El Camino  (South San Francisco)	Jacob	Sok	Fremont  (Sunnyvale)
+boys	113	10	Champ. Round 1	0	F	1-5	Landon	Leal	Christopher	Ethan	Talisayan	Bear Creek
+boys	113	11	Champ. Round 1	0	M	13-3	Emanuel	Rojas	Matilda	Ryan	Huang	Lynbrook
+boys	113	12	Champ. Round 1	0	D	3-0	Brian	Martinez	Hollister High School	Andy	Ocampos	Petaluma High Shcool
+boys	113	13	Champ. Round 1	0	M	18-10	Brandon	Ho	Vista del Lago	Kalel	Anderson	Petaluma High Shcool
+boys	113	14	Champ. Round 1	0	T	15-0	Enzo	Ramirez	Liberty	Mason	Muirbrook	John H Pitman
+boys	113	15	Champ. Round 1	0	T	15-0	Qusay	Altowiti	North Monterey County Hs	Gavin	Aragon Perez	Rancho San Juan
+boys	113	16	Champ. Round 1	0	F	3-0	Josh	Olaes	John H Pitman	Jaeden	Gunawan	Irvington
+boys	113	17	Champ. Round 1	0	F	6-1	Triton	Paris	Clovis	Isaac	Lee	Chico
+boys	113	18	Champ. Round 1	0	F	10-0	Maddux	Guerra	Gilroy	Frank	Fernandez	Los Banos
+boys	113	19	Champ. Round 1	0	T	17-1	Jalon	Samonte	John F Kennedy -Fremont	Albert	Pinto	American
+boys	113	20	Champ. Round 1	0	M	17-8	Vidal	Morales Rodriguez	Menlo-Atherton	Cody	Chu	Gunn
+boys	113	21	Champ. Round 1	0	F	7-0	Niko	Selianitis	El Camino  (South San Francisco)	Mateo	Guerrero	Los Altos
+boys	113	105	Champ. Round 2	0	F	6-1	Roman	Fonseca	Gilroy	Jaedin	Chin	El Camino  (South San Francisco)
+boys	113	106	Cons. Round 1	1	F	5-1	Jacob	Sok	Fremont  (Sunnyvale)	Reyansh	Sardesa	Irvington
+boys	113	107	Champ. Round 2	0	T	19-3	Emanuel	Rojas	Matilda	Landon	Leal	Christopher
+boys	113	108	Cons. Round 1	1	INJ	0-0	Ryan	Huang	Lynbrook	Ethan	Talisayan	Bear Creek
+boys	113	109	Champ. Round 2	0	F	3-3	Brian	Martinez	Hollister High School	Kade	Garcia	Santa Teresa
+boys	113	110	Champ. Round 2	0	F	3-0	Enzo	Ramirez	Liberty	Brandon	Ho	Vista del Lago
+boys	113	111	Cons. Round 1	1	F	16-3	Mason	Muirbrook	John H Pitman	Kalel	Anderson	Petaluma High Shcool
+boys	113	112	Champ. Round 2	0	F	17-7	Qusay	Altowiti	North Monterey County Hs	Cristian	Morales	Matilda
+boys	113	113	Champ. Round 2	0	F	3-0	Josh	Olaes	John H Pitman	Triton	Paris	Clovis
+boys	113	114	Cons. Round 1	1	F	7-0	Isaac	Lee	Chico	Jaeden	Gunawan	Irvington
+boys	113	115	Champ. Round 2	0	M	10-2	Maddux	Guerra	Gilroy	Jalon	Samonte	John F Kennedy -Fremont
+boys	113	116	Cons. Round 1	1	M	10-0	Frank	Fernandez	Los Banos	Albert	Pinto	American
+boys	113	117	Champ. Round 2	0	F	6-1	Niko	Selianitis	El Camino  (South San Francisco)	Vidal	Morales Rodriguez	Menlo-Atherton
+boys	113	118	Cons. Round 1	1	T	18-3	Mateo	Guerrero	Los Altos	Cody	Chu	Gunn
+boys	113	349	Quarterfinal	0	F	12-5	Roman	Fonseca	Gilroy	Emanuel	Rojas	Matilda
+boys	113	350	Cons. Round 2	1	F	6-1	Jacob	Sok	Fremont  (Sunnyvale)	Vidal	Morales Rodriguez	Menlo-Atherton
+boys	113	351	Cons. Round 2	1	M	16-3	Jalon	Samonte	John F Kennedy -Fremont	Ryan	Huang	Lynbrook
+boys	113	352	Quarterfinal	0	T	17-0	Enzo	Ramirez	Liberty	Brian	Martinez	Hollister High School
+boys	113	353	Cons. Round 2	1	F	5-0	Triton	Paris	Clovis	Andy	Ocampos	Petaluma High Shcool
+boys	113	354	Cons. Round 2	1	M	12-4	Mason	Muirbrook	John H Pitman	Cristian	Morales	Matilda
+boys	113	355	Quarterfinal	0	F	6-3	Qusay	Altowiti	North Monterey County Hs	Josh	Olaes	John H Pitman
+boys	113	356	Cons. Round 2	1	M	13-4	Brandon	Ho	Vista del Lago	Gavin	Aragon Perez	Rancho San Juan
+boys	113	357	Cons. Round 2	1	D	7-2	Kade	Garcia	Santa Teresa	Isaac	Lee	Chico
+boys	113	358	Quarterfinal	0	F	6-1	Niko	Selianitis	El Camino  (South San Francisco)	Maddux	Guerra	Gilroy
+boys	113	359	Cons. Round 2	1	D	5-2	Landon	Leal	Christopher	Frank	Fernandez	Los Banos
+boys	113	360	Cons. Round 2	1	T	19-3	Jaedin	Chin	El Camino  (South San Francisco)	Mateo	Guerrero	Los Altos
+boys	113	547	Cons. Round 3	1	F	8-0	Emanuel	Rojas	Matilda	Brian	Martinez	Hollister High School
+boys	113	548	Cons. Round 3	1	MF	0-0	Josh	Olaes	John H Pitman	Maddux	Guerra	Gilroy
+boys	113	549	Cons. Round 3	1	T	18-0	Jalon	Samonte	John F Kennedy -Fremont	Jacob	Sok	Fremont  (Sunnyvale)
+boys	113	550	Cons. Round 3	1	F	3-0	Triton	Paris	Clovis	Mason	Muirbrook	John H Pitman
+boys	113	551	Cons. Round 3	1	D	9-4	Kade	Garcia	Santa Teresa	Brandon	Ho	Vista del Lago
+boys	113	552	Cons. Round 3	1	D	7-5	Landon	Leal	Christopher	Jaedin	Chin	El Camino  (South San Francisco)
+boys	113	681	Semifinal	0	F	14-0	Roman	Fonseca	Gilroy	Enzo	Ramirez	Liberty
+boys	113	682	Semifinal	0	F	6-1	Niko	Selianitis	El Camino  (South San Francisco)	Qusay	Altowiti	North Monterey County Hs
+boys	113	711	Cons. Round 4	1	F	11-3	Qusay	Altowiti	North Monterey County Hs	Emanuel	Rojas	Matilda
+boys	113	712	Cons. Round 4	1	T	15-0	Enzo	Ramirez	Liberty	Josh	Olaes	John H Pitman
+boys	113	713	Cons. Round 4	1	M	14-1	Jalon	Samonte	John F Kennedy -Fremont	Triton	Paris	Clovis
+boys	113	714	Cons. Round 4	1	M	10-2	Landon	Leal	Christopher	Kade	Garcia	Santa Teresa
+boys	113	782	Consolation 1st	1	T	15-0	Jalon	Samonte	John F Kennedy -Fremont	Landon	Leal	Christopher
+boys	113	814	1st Place Match	0	T	18-2	Roman	Fonseca	Gilroy	Niko	Selianitis	El Camino  (South San Francisco)
+boys	113	828	3rd Place Match	1	D	10-5	Qusay	Altowiti	North Monterey County Hs	Enzo	Ramirez	Liberty
+boys	113	842	5th Place Match	1	F	8-0	Emanuel	Rojas	Matilda	Josh	Olaes	John H Pitman
+boys	120	22	Champ. Prelim.	0	F	3-1	Jeremiah	Aguilar	Kathleen MacDonald High School	Angel	Lemus Torres	American
+boys	120	23	Champ. Prelim.	0	F	7-0	Antonio	Castro	El Camino  (South San Francisco)	Huanning	(Luke) Zhang	King`S Academy
+boys	120	119	Champ. Round 1	0	F	5-1	Bryce	Dacoco	John H Pitman	Mahmood	Al-Hasasneh	South San Francisco H S
+boys	120	120	Champ. Round 1	0	T	20-5	Julian	Rodriguez	Los Banos	Daniel	Balbas	Hollister High School
+boys	120	121	Champ. Round 1	0	F	3-0	JACOB	ALLEN	Christopher	Kingson	Yam	Bear Creek
+boys	120	122	Champ. Round 1	0	F	10-1	Diego	Rodriguez	Alisal	Antonio	Castro	El Camino  (South San Francisco)
+boys	120	123	Champ. Round 1	0	T	16-0	Jayson	Sanchez	Liberty	Isaiah	Sandoval-Quiroz	Freedom
+boys	120	124	Champ. Round 1	0	T	17-0	Drew	Benavente	Aragon	Kade	Gee	Lowell
+boys	120	125	Champ. Round 1	0	T	19-4	Ryan	Muehlbauer	Chico	Rodrigo	Sandoval	Buhach Colony
+boys	120	126	Champ. Round 1	0	T	22-6	Artasam	Feizi	Los Gatos	Brodie	Henderson	Orland
+boys	120	127	Champ. Round 1	0	F	3-0	Rama	Valencerina	John F Kennedy -Fremont	Colson	Tatham	Clovis
+boys	120	128	Champ. Round 1	0	F	7-0	Tirso	Cabitac	Capuchino	Jeremiah	Aguilar	Kathleen MacDonald High School
+boys	120	129	Champ. Round 1	0	M	15-2	Dustin	Hong	Lynbrook	William	Silva Martinez	Menlo-Atherton
+boys	120	130	Champ. Round 1	0	F	5-0	Liam	Reddam	Chico	Carlos	Segura	Hollister High School
+boys	120	131	Champ. Round 1	0	T	17-1	Kenneth	Godoy	Palo Alto Hs	Noah	Buenrostro	Los Banos
+boys	120	132	Champ. Round 1	0	F	7-0	Dilan	Patel	Santa Teresa	Jacob	Lanchinibre	Vista del Lago
+boys	120	133	Champ. Round 1	0	D	6-5	Benson	Ma	Lowell	Yari	Diaz	North Monterey County Hs
+boys	120	134	Champ. Round 1	0	T	18-1	Ryder	Doleschal	Junipero Serra	Nico	Nurisso	St Francis
+boys	120	298	Cons. Prelim.	1	D	9-3	Angel	Lemus Torres	American	Kade	Gee	Lowell
+boys	120	299	Cons. Prelim.	1	F	6-0	Yari	Diaz	North Monterey County Hs	Huanning	(Luke) Zhang	King`S Academy
+boys	120	361	Champ. Round 2	0	T	20-4	Bryce	Dacoco	John H Pitman	Julian	Rodriguez	Los Banos
+boys	120	362	Champ. Round 2	0	T	17-1	Diego	Rodriguez	Alisal	JACOB	ALLEN	Christopher
+boys	120	363	Champ. Round 2	0	T	18-2	Jayson	Sanchez	Liberty	Drew	Benavente	Aragon
+boys	120	364	Champ. Round 2	0	F	16-3	Artasam	Feizi	Los Gatos	Ryan	Muehlbauer	Chico
+boys	120	365	Champ. Round 2	0	F	7-5	Rama	Valencerina	John F Kennedy -Fremont	Tirso	Cabitac	Capuchino
+boys	120	366	Champ. Round 2	0	F	18-1	Liam	Reddam	Chico	Dustin	Hong	Lynbrook
+boys	120	367	Champ. Round 2	0	F	16-0	Kenneth	Godoy	Palo Alto Hs	Dilan	Patel	Santa Teresa
+boys	120	368	Champ. Round 2	0	T	15-0	Ryder	Doleschal	Junipero Serra	Benson	Ma	Lowell
+boys	120	369	Cons. Round 1	1	T	18-3	Mahmood	Al-Hasasneh	South San Francisco H S	Daniel	Balbas	Hollister High School
+boys	120	370	Cons. Round 1	1	D	10-4	Antonio	Castro	El Camino  (South San Francisco)	Kingson	Yam	Bear Creek
+boys	120	371	Cons. Round 1	1	T	19-3	Isaiah	Sandoval-Quiroz	Freedom	Angel	Lemus Torres	American
+boys	120	372	Cons. Round 1	1	F	3-0	Brodie	Henderson	Orland	Rodrigo	Sandoval	Buhach Colony
+boys	120	373	Cons. Round 1	1	M	17-3	Colson	Tatham	Clovis	Jeremiah	Aguilar	Kathleen MacDonald High School
+boys	120	374	Cons. Round 1	1	D	13-8	William	Silva Martinez	Menlo-Atherton	Carlos	Segura	Hollister High School
+boys	120	375	Cons. Round 1	1	M	16-4	Noah	Buenrostro	Los Banos	Jacob	Lanchinibre	Vista del Lago
+boys	120	376	Cons. Round 1	1	F	6-9	Yari	Diaz	North Monterey County Hs	Nico	Nurisso	St Francis
+boys	120	553	Quarterfinal	0	F	6-1	Bryce	Dacoco	John H Pitman	Diego	Rodriguez	Alisal
+boys	120	554	Quarterfinal	0	D	16-11	Artasam	Feizi	Los Gatos	Jayson	Sanchez	Liberty
+boys	120	555	Quarterfinal	0	F	3-0	Rama	Valencerina	John F Kennedy -Fremont	Liam	Reddam	Chico
+boys	120	556	Quarterfinal	0	F	12-0	Ryder	Doleschal	Junipero Serra	Kenneth	Godoy	Palo Alto Hs
+boys	120	557	Cons. Round 2	1	D	13-8	JACOB	ALLEN	Christopher	Julian	Rodriguez	Los Banos
+boys	120	558	Cons. Round 2	1	F	4-0	Drew	Benavente	Aragon	Ryan	Muehlbauer	Chico
+boys	120	559	Cons. Round 2	1	T	17-1	Tirso	Cabitac	Capuchino	Dustin	Hong	Lynbrook
+boys	120	560	Cons. Round 2	1	F	5-0	Dilan	Patel	Santa Teresa	Benson	Ma	Lowell
+boys	120	561	Cons. Round 2	1	T	17-2	Mahmood	Al-Hasasneh	South San Francisco H S	Antonio	Castro	El Camino  (South San Francisco)
+boys	120	562	Cons. Round 2	1	T	17-0	Brodie	Henderson	Orland	Isaiah	Sandoval-Quiroz	Freedom
+boys	120	563	Cons. Round 2	1	F	9-0	Colson	Tatham	Clovis	William	Silva Martinez	Menlo-Atherton
+boys	120	564	Cons. Round 2	1	D	15-8	Noah	Buenrostro	Los Banos	Yari	Diaz	North Monterey County Hs
+boys	120	683	Semifinal	0	T	19-2	Bryce	Dacoco	John H Pitman	Artasam	Feizi	Los Gatos
+boys	120	684	Semifinal	0	F	3-0	Ryder	Doleschal	Junipero Serra	Rama	Valencerina	John F Kennedy -Fremont
+boys	120	715	Cons. Round 3	1	M	13-5	Jayson	Sanchez	Liberty	Diego	Rodriguez	Alisal
+boys	120	716	Cons. Round 3	1	F	8-0	Kenneth	Godoy	Palo Alto Hs	Liam	Reddam	Chico
+boys	120	717	Cons. Round 3	1	F	3-0	JACOB	ALLEN	Christopher	Drew	Benavente	Aragon
+boys	120	718	Cons. Round 3	1	M	9-0	Tirso	Cabitac	Capuchino	Dilan	Patel	Santa Teresa
+boys	120	719	Cons. Round 3	1	T	17-1	Brodie	Henderson	Orland	Mahmood	Al-Hasasneh	South San Francisco H S
+boys	120	720	Cons. Round 3	1	T	15-0	Colson	Tatham	Clovis	Noah	Buenrostro	Los Banos
+boys	120	783	Consolation 1st	1	F	3-0	JACOB	ALLEN	Christopher	Tirso	Cabitac	Capuchino
+boys	120	784	Consolation 1st	1	M	14-0	Brodie	Henderson	Orland	Colson	Tatham	Clovis
+boys	120	785	7th Place Match	1	F	12-4	Diego	Rodriguez	Alisal	Liam	Reddam	Chico
+boys	120	815	1st Place Match	0	T	17-2	Bryce	Dacoco	John H Pitman	Ryder	Doleschal	Junipero Serra
+boys	120	829	3rd Place Match	1	D	4-1	Artasam	Feizi	Los Gatos	Rama	Valencerina	John F Kennedy -Fremont
+boys	120	843	5th Place Match	1	T	18-1	Jayson	Sanchez	Liberty	Kenneth	Godoy	Palo Alto Hs
+boys	126	24	Champ. Prelim.	0	FF	0-0	Darian	Camacho	Independence	Torello	Pasion	Aragon
+boys	126	25	Champ. Prelim.	0	F	6-1	Nathaniel	Wisniewski	Los Gatos	Jack	Archer	Petaluma High Shcool
+boys	126	26	Champ. Prelim.	0	F	9-1	Israel	Espinoza	Alisal	Emmanuel	Ortiz Bautista	Watsonville
+boys	126	27	Champ. Prelim.	0	F	7-0	Moises	Salvatier	Los Banos	Joaquin	Aguirre	Irvington
+boys	126	28	Champ. Prelim.	0	F	3-0	Julian	Lopez	Monterey	Jasper	Madsen	Carmel
+boys	126	29	Champ. Prelim.	0	F	0-3	Orestes	Montero	Hollister High School	Julien	Bagarino	Santa Teresa
+boys	126	30	Champ. Prelim.	0	F	3-0	Zaiden	Davis	Vista del Lago	Robert	Gamble	Buhach Colony
+boys	126	135	Champ. Round 1	0	F	9-2	Eli	Mendoza	Gilroy	Israel	Espinoza	Alisal
+boys	126	136	Champ. Round 1	0	F	15-1	Thomas	Miller	Orland	Andre	Viray	Irvington
+boys	126	137	Champ. Round 1	0	F	12-14	Julian	Lopez	Monterey	Cole	Ottman	Hillsdale
+boys	126	138	Champ. Round 1	0	F	3-0	Aydan	McCune	Fremont  (Sunnyvale)	Darian	Camacho	Independence
+boys	126	139	Champ. Round 1	0	F	3-0	Dylan	Powell	Lowell	Morgan	Prajapati	San Lorenzo Valley
+boys	126	140	Champ. Round 1	0	F	0-3	Zaiden	Davis	Vista del Lago	Micah	Chen	American
+boys	126	141	Champ. Round 1	0	T	18-2	Kaeyo	Nadonza	El Camino  (South San Francisco)	Adrian	Mora	Menlo-Atherton
+boys	126	142	Champ. Round 1	0	F	6-0	Landen	Squires	Fremont  (Sunnyvale)	Lincoln	Barkdull	Hollister High School
+boys	126	143	Champ. Round 1	0	F	7-0	Jesse	Chavez Jr.	Capuchino	Orlando	Gonzalez	Bear Creek
+boys	126	144	Champ. Round 1	0	F	7-1	Dan	Arwatz	Mt. View	Aidan	Yang	Gunn
+boys	126	145	Champ. Round 1	0	T	18-2	Adam	Lee	Archbishop Mitty	Samuel	Lopez	Carmel
+boys	126	146	Champ. Round 1	0	F	11-0	Atlas	Perez	Clovis	Vejas	Titus	Palo Alto Hs
+boys	126	147	Champ. Round 1	0	F	6-0	Christian	Bravo	Pacheco	Nathaniel	Wisniewski	Los Gatos
+boys	126	148	Champ. Round 1	0	F	13-6	Javy	Gray	John H Pitman	Orestes	Montero	Hollister High School
+boys	126	149	Champ. Round 1	0	F	7-4	Moises	Salvatier	Los Banos	Jorge	Ramirez	North Monterey County Hs
+boys	126	150	Champ. Round 1	0	F	6-1	Logan	Hayashi	Clovis	Luke	McIntosh	Matilda
+boys	126	300	Cons. Prelim.	1	FF	0-0	Orlando	Gonzalez	Bear Creek	Torello	Pasion	Aragon
+boys	126	301	Cons. Prelim.	1	F	4-3	Lincoln	Barkdull	Hollister High School	Jack	Archer	Petaluma High Shcool
+boys	126	302	Cons. Prelim.	1	F	12-4	Emmanuel	Ortiz Bautista	Watsonville	Samuel	Lopez	Carmel
+boys	126	303	Cons. Prelim.	1	T	16-0	Morgan	Prajapati	San Lorenzo Valley	Joaquin	Aguirre	Irvington
+boys	126	304	Cons. Prelim.	1	F	10-11	Vejas	Titus	Palo Alto Hs	Jasper	Madsen	Carmel
+boys	126	305	Cons. Prelim.	1	F	11-0	Adrian	Mora	Menlo-Atherton	Julien	Bagarino	Santa Teresa
+boys	126	306	Cons. Prelim.	1	D	8-5	Robert	Gamble	Buhach Colony	Luke	McIntosh	Matilda
+boys	126	377	Champ. Round 2	0	F	12-3	Eli	Mendoza	Gilroy	Thomas	Miller	Orland
+boys	126	378	Champ. Round 2	0	F	6-10	Aydan	McCune	Fremont  (Sunnyvale)	Julian	Lopez	Monterey
+boys	126	379	Champ. Round 2	0	F	11-0	Dylan	Powell	Lowell	Zaiden	Davis	Vista del Lago
+boys	126	380	Champ. Round 2	0	F	9-0	Landen	Squires	Fremont  (Sunnyvale)	Kaeyo	Nadonza	El Camino  (South San Francisco)
+boys	126	381	Champ. Round 2	0	F	3-0	Jesse	Chavez Jr.	Capuchino	Dan	Arwatz	Mt. View
+boys	126	382	Champ. Round 2	0	F	3-0	Atlas	Perez	Clovis	Adam	Lee	Archbishop Mitty
+boys	126	383	Champ. Round 2	0	T	17-1	Javy	Gray	John H Pitman	Christian	Bravo	Pacheco
+boys	126	384	Champ. Round 2	0	F	7-0	Logan	Hayashi	Clovis	Moises	Salvatier	Los Banos
+boys	126	385	Cons. Round 1	1	T	20-4	Israel	Espinoza	Alisal	Andre	Viray	Irvington
+boys	126	386	Cons. Round 1	1	F	14-0	Cole	Ottman	Hillsdale	Darian	Camacho	Independence
+boys	126	387	Cons. Round 1	1	T	15-0	Micah	Chen	American	Morgan	Prajapati	San Lorenzo Valley
+boys	126	388	Cons. Round 1	1	F	2-3	Lincoln	Barkdull	Hollister High School	Adrian	Mora	Menlo-Atherton
+boys	126	389	Cons. Round 1	1	INJ	0-0	Orlando	Gonzalez	Bear Creek	Aidan	Yang	Gunn
+boys	126	390	Cons. Round 1	1	F	0-0	Vejas	Titus	Palo Alto Hs	Emmanuel	Ortiz Bautista	Watsonville
+boys	126	391	Cons. Round 1	1	F	16-10	Orestes	Montero	Hollister High School	Nathaniel	Wisniewski	Los Gatos
+boys	126	392	Cons. Round 1	1	F	9-4	Jorge	Ramirez	North Monterey County Hs	Robert	Gamble	Buhach Colony
+boys	126	565	Quarterfinal	0	F	12-3	Eli	Mendoza	Gilroy	Aydan	McCune	Fremont  (Sunnyvale)
+boys	126	566	Quarterfinal	0	D	7-4	Dylan	Powell	Lowell	Landen	Squires	Fremont  (Sunnyvale)
+boys	126	567	Quarterfinal	0	T	24-6	Jesse	Chavez Jr.	Capuchino	Atlas	Perez	Clovis
+boys	126	568	Quarterfinal	0	M	14-3	Logan	Hayashi	Clovis	Javy	Gray	John H Pitman
+boys	126	569	Cons. Round 2	1	M	10-1	Julian	Lopez	Monterey	Thomas	Miller	Orland
+boys	126	570	Cons. Round 2	1	F	0-0	Zaiden	Davis	Vista del Lago	Kaeyo	Nadonza	El Camino  (South San Francisco)
+boys	126	571	Cons. Round 2	1	F	9-2	Adam	Lee	Archbishop Mitty	Dan	Arwatz	Mt. View
+boys	126	572	Cons. Round 2	1	F	3-0	Christian	Bravo	Pacheco	Moises	Salvatier	Los Banos
+boys	126	573	Cons. Round 2	1	T	21-5	Israel	Espinoza	Alisal	Cole	Ottman	Hillsdale
+boys	126	574	Cons. Round 2	1	F	7-0	Micah	Chen	American	Lincoln	Barkdull	Hollister High School
+boys	126	575	Cons. Round 2	1	F	4-0	Vejas	Titus	Palo Alto Hs	Orlando	Gonzalez	Bear Creek
+boys	126	576	Cons. Round 2	1	T	17-0	Orestes	Montero	Hollister High School	Jorge	Ramirez	North Monterey County Hs
+boys	126	685	Semifinal	0	F	6-1	Eli	Mendoza	Gilroy	Dylan	Powell	Lowell
+boys	126	686	Semifinal	0	F	7-3	Jesse	Chavez Jr.	Capuchino	Logan	Hayashi	Clovis
+boys	126	721	Cons. Round 3	1	M	9-0	Landen	Squires	Fremont  (Sunnyvale)	Aydan	McCune	Fremont  (Sunnyvale)
+boys	126	722	Cons. Round 3	1	F	5-11	Javy	Gray	John H Pitman	Atlas	Perez	Clovis
+boys	126	723	Cons. Round 3	1	F	3-0	Zaiden	Davis	Vista del Lago	Julian	Lopez	Monterey
+boys	126	724	Cons. Round 3	1	F	7-1	Adam	Lee	Archbishop Mitty	Christian	Bravo	Pacheco
+boys	126	725	Cons. Round 3	1	F	3-0	Micah	Chen	American	Israel	Espinoza	Alisal
+boys	126	726	Cons. Round 3	1	F	10-0	Orestes	Montero	Hollister High School	Vejas	Titus	Palo Alto Hs
+boys	126	786	Consolation 1st	1	F	7-0	Adam	Lee	Archbishop Mitty	Zaiden	Davis	Vista del Lago
+boys	126	787	Consolation 1st	1	F	3-0	Orestes	Montero	Hollister High School	Micah	Chen	American
+boys	126	788	7th Place Match	1	T	17-2	Atlas	Perez	Clovis	Aydan	McCune	Fremont  (Sunnyvale)
+boys	126	816	1st Place Match	0	T	16-0	Eli	Mendoza	Gilroy	Jesse	Chavez Jr.	Capuchino
+boys	126	830	3rd Place Match	1	T	21-3	Logan	Hayashi	Clovis	Dylan	Powell	Lowell
+boys	126	844	5th Place Match	1	M	17-7	Javy	Gray	John H Pitman	Landen	Squires	Fremont  (Sunnyvale)
+boys	132	31	Champ. Prelim.	0	T	21-6	Steven	Han	Mt. View	Austin	Shovkoplayas	Gunn
+boys	132	32	Champ. Prelim.	0	F	5-0	Sage	Gon	El Camino  (South San Francisco)	Beau	Hummel	St Francis
+boys	132	33	Champ. Prelim.	0	F	6-3	Riley	Ballard	Gilroy	Zeke	Rangel	Chico
+boys	132	151	Champ. Round 1	0	F	3-0	Luke	Tran	Independence	Alejandro	Gonzalez	Freedom
+boys	132	152	Champ. Round 1	0	F	0-3	Devendra	Deo	Archbishop Riordan	Daniel	Gonzalez-Avila	Watsonville
+boys	132	153	Champ. Round 1	0	F	9-0	Sage	Gon	El Camino  (South San Francisco)	Zain	Francis	Woodside
+boys	132	154	Champ. Round 1	0	F	7-0	Roshan	Nawbatt	Santa Clara Senior	Yohansh	Valencia	Kathleen MacDonald High School
+boys	132	155	Champ. Round 1	0	F	7-0	Romi	Cohen	John H Pitman	Enoch	Lee	King`S Academy
+boys	132	156	Champ. Round 1	0	F	9-7	Logan	Leal	Christopher	Kordell	Baker	Los Gatos
+boys	132	157	Champ. Round 1	0	T	16-1	Andrew	Peetaneelapalin	John F Kennedy -Fremont	Jaron	Northcutt	Santa Teresa
+boys	132	158	Champ. Round 1	0	T	18-3	Carson	Quesada	Hollister High School	Noah	Lee	Irvington
+boys	132	159	Champ. Round 1	0	F	3-0	Riley	Ballard	Gilroy	Aiden	Marunde	Vista del Lago
+boys	132	160	Champ. Round 1	0	F	3-0	Eric	Santamaria	Fremont  (Sunnyvale)	Alexander	Rodriguez Ochoa	Woodside
+boys	132	161	Champ. Round 1	0	F	7-3	David	De Camp	Cosumnes Oaks	David	Devy	Hillsdale
+boys	132	162	Champ. Round 1	0	FF	0-0	Patrick	Garcia	Alisal	Cayleb	Christelis	Homestead
+boys	132	163	Champ. Round 1	0	D	17-16	Taras	Didoszak	Monterey	Steven	Han	Mt. View
+boys	132	164	Champ. Round 1	0	F	5-9	Henry	Fallice	Junipero Serra	Shea	Donnelly	Terra Nova
+boys	132	165	Champ. Round 1	0	T	17-2	Jacob	Dominguez	Clovis	Nick	Ostoja	Hollister High School
+boys	132	166	Champ. Round 1	0	F	6-0	Brenden	Siu	Capuchino	Xavier	Ibarra	North Monterey County Hs
+boys	132	307	Cons. Prelim.	1	INJ	3-0	Jaron	Northcutt	Santa Teresa	Austin	Shovkoplayas	Gunn
+boys	132	308	Cons. Prelim.	1	FF	0-0	Beau	Hummel	St Francis	Cayleb	Christelis	Homestead
+boys	132	309	Cons. Prelim.	1	D	4-3	Zeke	Rangel	Chico	Enoch	Lee	King`S Academy
+boys	132	393	Champ. Round 2	0	F	12-2	Luke	Tran	Independence	Devendra	Deo	Archbishop Riordan
+boys	132	394	Champ. Round 2	0	F	3-1	Roshan	Nawbatt	Santa Clara Senior	Sage	Gon	El Camino  (South San Francisco)
+boys	132	395	Champ. Round 2	0	T	21-5	Romi	Cohen	John H Pitman	Logan	Leal	Christopher
+boys	132	396	Champ. Round 2	0	F	6-1	Carson	Quesada	Hollister High School	Andrew	Peetaneelapalin	John F Kennedy -Fremont
+boys	132	397	Champ. Round 2	0	F	7-0	Riley	Ballard	Gilroy	Eric	Santamaria	Fremont  (Sunnyvale)
+boys	132	398	Champ. Round 2	0	T	21-5	Patrick	Garcia	Alisal	David	De Camp	Cosumnes Oaks
+boys	132	399	Champ. Round 2	0	T	17-2	Henry	Fallice	Junipero Serra	Taras	Didoszak	Monterey
+boys	132	400	Champ. Round 2	0	F	11-0	Jacob	Dominguez	Clovis	Brenden	Siu	Capuchino
+boys	132	401	Cons. Round 1	1	F	0-0	Daniel	Gonzalez-Avila	Watsonville	Alejandro	Gonzalez	Freedom
+boys	132	402	Cons. Round 1	1	F	7-0	Zain	Francis	Woodside	Yohansh	Valencia	Kathleen MacDonald High School
+boys	132	403	Cons. Round 1	1	M	11-2	Zeke	Rangel	Chico	Kordell	Baker	Los Gatos
+boys	132	404	Cons. Round 1	1	F	9-2	Jaron	Northcutt	Santa Teresa	Noah	Lee	Irvington
+boys	132	405	Cons. Round 1	1	F	7-3	Aiden	Marunde	Vista del Lago	Alexander	Rodriguez Ochoa	Woodside
+boys	132	406	Cons. Round 1	1	F	9-2	Beau	Hummel	St Francis	David	Devy	Hillsdale
+boys	132	407	Cons. Round 1	1	MF	0-0	Steven	Han	Mt. View	Shea	Donnelly	Terra Nova
+boys	132	408	Cons. Round 1	1	D	8-1	Nick	Ostoja	Hollister High School	Xavier	Ibarra	North Monterey County Hs
+boys	132	577	Quarterfinal	0	T	17-2	Luke	Tran	Independence	Roshan	Nawbatt	Santa Clara Senior
+boys	132	578	Quarterfinal	0	D	2-1	Romi	Cohen	John H Pitman	Carson	Quesada	Hollister High School
+boys	132	579	Quarterfinal	0	T	19-4	Riley	Ballard	Gilroy	Patrick	Garcia	Alisal
+boys	132	580	Quarterfinal	0	T	17-0	Jacob	Dominguez	Clovis	Henry	Fallice	Junipero Serra
+boys	132	581	Cons. Round 2	1	F	13-1	Sage	Gon	El Camino  (South San Francisco)	Devendra	Deo	Archbishop Riordan
+boys	132	582	Cons. Round 2	1	F	8-8	Logan	Leal	Christopher	Andrew	Peetaneelapalin	John F Kennedy -Fremont
+boys	132	583	Cons. Round 2	1	D	15-8	David	De Camp	Cosumnes Oaks	Eric	Santamaria	Fremont  (Sunnyvale)
+boys	132	584	Cons. Round 2	1	F	12-4	Brenden	Siu	Capuchino	Taras	Didoszak	Monterey
+boys	132	585	Cons. Round 2	1	F	3-0	Daniel	Gonzalez-Avila	Watsonville	Zain	Francis	Woodside
+boys	132	586	Cons. Round 2	1	M	13-1	Zeke	Rangel	Chico	Jaron	Northcutt	Santa Teresa
+boys	132	587	Cons. Round 2	1	F	17-16	Aiden	Marunde	Vista del Lago	Beau	Hummel	St Francis
+boys	132	588	Cons. Round 2	1	F	10-3	Nick	Ostoja	Hollister High School	Steven	Han	Mt. View
+boys	132	687	Semifinal	0	F	6-1	Luke	Tran	Independence	Romi	Cohen	John H Pitman
+boys	132	688	Semifinal	0	D	6-3	Jacob	Dominguez	Clovis	Riley	Ballard	Gilroy
+boys	132	727	Cons. Round 3	1	T	20-2	Carson	Quesada	Hollister High School	Roshan	Nawbatt	Santa Clara Senior
+boys	132	728	Cons. Round 3	1	F	4-3	Patrick	Garcia	Alisal	Henry	Fallice	Junipero Serra
+boys	132	729	Cons. Round 3	1	D	8-7	Logan	Leal	Christopher	Sage	Gon	El Camino  (South San Francisco)
+boys	132	730	Cons. Round 3	1	F	3-0	Brenden	Siu	Capuchino	David	De Camp	Cosumnes Oaks
+boys	132	731	Cons. Round 3	1	F	3-0	Zeke	Rangel	Chico	Daniel	Gonzalez-Avila	Watsonville
+boys	132	732	Cons. Round 3	1	M	11-0	Nick	Ostoja	Hollister High School	Aiden	Marunde	Vista del Lago
+boys	132	789	Consolation 1st	1	MF	0-0	Brenden	Siu	Capuchino	Logan	Leal	Christopher
+boys	132	790	Consolation 1st	1	F	3-0	Nick	Ostoja	Hollister High School	Zeke	Rangel	Chico
+boys	132	791	7th Place Match	1	F	4-3	Henry	Fallice	Junipero Serra	Roshan	Nawbatt	Santa Clara Senior
+boys	132	817	1st Place Match	0	D	8-3	Jacob	Dominguez	Clovis	Luke	Tran	Independence
+boys	132	831	3rd Place Match	1	M	12-1	Romi	Cohen	John H Pitman	Riley	Ballard	Gilroy
+boys	132	845	5th Place Match	1	F	12-0	Carson	Quesada	Hollister High School	Patrick	Garcia	Alisal
+boys	138	34	Champ. Prelim.	0	F	6-1	Juan	Sanchez Rodriguez	Homestead	Deveon	Johnson	Rancho San Juan
+boys	138	35	Champ. Prelim.	0	F	16-3	Brian	Miller	Palo Alto Hs	Joseph	Rivera	Menlo-Atherton
+boys	138	36	Champ. Prelim.	0	F	3-0	Ray	Marin	St Francis	Alvin	Cha	Orland
+boys	138	37	Champ. Prelim.	0	F	4-4	Nico	Pena	Buhach Colony	Anthony	Querubin	Freedom
+boys	138	38	Champ. Prelim.	0	F	9-0	BRANDON	BRUNS	Christopher	Alex	Goldston	King`S Academy
+boys	138	39	Champ. Prelim.	0	T	20-3	Romeo	Castro	El Camino  (South San Francisco)	Andy	Ramirez	Monterey
+boys	138	167	Champ. Round 1	0	FF	0-0	Brian	Miller	Palo Alto Hs	Edgar	Rivas	Alisal
+boys	138	168	Champ. Round 1	0	T	18-3	Cameron	Conner	Clovis	Daithi	Donnelly	Terra Nova
+boys	138	169	Champ. Round 1	0	T	18-1	Noah	Kuriakose	American	Brady	Bautista	Junipero Serra
+boys	138	170	Champ. Round 1	0	F	13-0	Romeo	Castro	El Camino  (South San Francisco)	Tyler	Shen	Lynbrook
+boys	138	171	Champ. Round 1	0	FF	0-0	Cole	Millan	Liberty	Ulises	Rugerio Gonzalez	Woodside
+boys	138	172	Champ. Round 1	0	F	13-4	Britesen	Comello	Carmel	Ivan	Landin	Half Moon Bay
+boys	138	173	Champ. Round 1	0	F	4-3	Nico	Pena	Buhach Colony	Cesar	Ferreira	Hillsdale
+boys	138	174	Champ. Round 1	0	T	16-1	Isaac	Chang	American	Jad	Elbadawi	Santa Teresa
+boys	138	175	Champ. Round 1	0	F	12-3	BRANDON	BRUNS	Christopher	Shekie	Jackson	Bear Creek
+boys	138	176	Champ. Round 1	0	F	7-1	Nikita	Kapbasov	Palo Alto Hs	Juan	Sanchez Rodriguez	Homestead
+boys	138	177	Champ. Round 1	0	D	9-4	Puol	Rendon	Alisal	Ray	Marin	St Francis
+boys	138	178	Champ. Round 1	0	T	15-0	Landon	Lake	Clovis	Lisandro	Barrientos	Cosumnes Oaks
+boys	138	179	Champ. Round 1	0	F	9-1	Lukas	Lucatero	Hollister High School	Luke	Gentilcore	Vista del Lago
+boys	138	180	Champ. Round 1	0	F	5-11	Ronin	Blackner	Capuchino	Jerold	Bautista	John F Kennedy -Fremont
+boys	138	181	Champ. Round 1	0	F	6-1	Kieran	M. Bharwani	Mt. View	Brennan	Prowse Clayton	Carmel
+boys	138	182	Champ. Round 1	0	T	17-2	Mateo	Heredia	Gilroy	Jose	Rodriguez III	Los Banos
+boys	138	310	Cons. Prelim.	1	FF	0-0	Deveon	Johnson	Rancho San Juan	Ulises	Rugerio Gonzalez	Woodside
+boys	138	311	Cons. Prelim.	1	D	10-7	Joseph	Rivera	Menlo-Atherton	Brennan	Prowse Clayton	Carmel
+boys	138	312	Cons. Prelim.	1	T	15-0	Brady	Bautista	Junipero Serra	Alvin	Cha	Orland
+boys	138	313	Cons. Prelim.	1	F	5-11	Luke	Gentilcore	Vista del Lago	Anthony	Querubin	Freedom
+boys	138	314	Cons. Prelim.	1	T	17-2	Ivan	Landin	Half Moon Bay	Alex	Goldston	King`S Academy
+boys	138	315	Cons. Prelim.	1	F	10-0	Jerold	Bautista	John F Kennedy -Fremont	Andy	Ramirez	Monterey
+boys	138	409	Champ. Round 2	0	M	13-5	Brian	Miller	Palo Alto Hs	Cameron	Conner	Clovis
+boys	138	410	Champ. Round 2	0	T	17-2	Noah	Kuriakose	American	Romeo	Castro	El Camino  (South San Francisco)
+boys	138	411	Champ. Round 2	0	T	16-0	Cole	Millan	Liberty	Britesen	Comello	Carmel
+boys	138	412	Champ. Round 2	0	F	7-0	Isaac	Chang	American	Nico	Pena	Buhach Colony
+boys	138	413	Champ. Round 2	0	F	6-1	BRANDON	BRUNS	Christopher	Nikita	Kapbasov	Palo Alto Hs
+boys	138	414	Champ. Round 2	0	D	7-4	Puol	Rendon	Alisal	Landon	Lake	Clovis
+boys	138	415	Champ. Round 2	0	F	11-1	Lukas	Lucatero	Hollister High School	Ronin	Blackner	Capuchino
+boys	138	416	Champ. Round 2	0	T	17-1	Mateo	Heredia	Gilroy	Kieran	M. Bharwani	Mt. View
+boys	138	417	Cons. Round 1	1	FF	0-0	Daithi	Donnelly	Terra Nova	Edgar	Rivas	Alisal
+boys	138	418	Cons. Round 1	1	D	11-8	Brady	Bautista	Junipero Serra	Tyler	Shen	Lynbrook
+boys	138	419	Cons. Round 1	1	F	3-0	Ivan	Landin	Half Moon Bay	Deveon	Johnson	Rancho San Juan
+boys	138	420	Cons. Round 1	1	T	18-1	Jad	Elbadawi	Santa Teresa	Cesar	Ferreira	Hillsdale
+boys	138	421	Cons. Round 1	1	F	3-0	Juan	Sanchez Rodriguez	Homestead	Shekie	Jackson	Bear Creek
+boys	138	422	Cons. Round 1	1	F	19-3	Ray	Marin	St Francis	Lisandro	Barrientos	Cosumnes Oaks
+boys	138	423	Cons. Round 1	1	F	3-0	Jerold	Bautista	John F Kennedy -Fremont	Luke	Gentilcore	Vista del Lago
+boys	138	424	Cons. Round 1	1	M	18-4	Jose	Rodriguez III	Los Banos	Joseph	Rivera	Menlo-Atherton
+boys	138	589	Quarterfinal	0	M	17-6	Brian	Miller	Palo Alto Hs	Noah	Kuriakose	American
+boys	138	590	Quarterfinal	0	D	7-4	Cole	Millan	Liberty	Isaac	Chang	American
+boys	138	591	Quarterfinal	0	M	17-7	Puol	Rendon	Alisal	BRANDON	BRUNS	Christopher
+boys	138	592	Quarterfinal	0	T	17-0	Mateo	Heredia	Gilroy	Lukas	Lucatero	Hollister High School
+boys	138	593	Cons. Round 2	1	T	15-0	Cameron	Conner	Clovis	Romeo	Castro	El Camino  (South San Francisco)
+boys	138	594	Cons. Round 2	1	F	9-0	Britesen	Comello	Carmel	Nico	Pena	Buhach Colony
+boys	138	595	Cons. Round 2	1	T	15-0	Landon	Lake	Clovis	Nikita	Kapbasov	Palo Alto Hs
+boys	138	596	Cons. Round 2	1	F	0-0	Kieran	M. Bharwani	Mt. View	Ronin	Blackner	Capuchino
+boys	138	597	Cons. Round 2	1	M	11-2	Brady	Bautista	Junipero Serra	Daithi	Donnelly	Terra Nova
+boys	138	598	Cons. Round 2	1	M	14-4	Jad	Elbadawi	Santa Teresa	Ivan	Landin	Half Moon Bay
+boys	138	599	Cons. Round 2	1	M	19-8	Ray	Marin	St Francis	Juan	Sanchez Rodriguez	Homestead
+boys	138	600	Cons. Round 2	1	M	10-1	Jose	Rodriguez III	Los Banos	Jerold	Bautista	John F Kennedy -Fremont
+boys	138	689	Semifinal	0	F	7-0	Brian	Miller	Palo Alto Hs	Cole	Millan	Liberty
+boys	138	690	Semifinal	0	D	11-10	Mateo	Heredia	Gilroy	Puol	Rendon	Alisal
+boys	138	733	Cons. Round 3	1	D	8-6	Isaac	Chang	American	Noah	Kuriakose	American
+boys	138	734	Cons. Round 3	1	INJ	0-0	Lukas	Lucatero	Hollister High School	BRANDON	BRUNS	Christopher
+boys	138	735	Cons. Round 3	1	D	9-6	Britesen	Comello	Carmel	Cameron	Conner	Clovis
+boys	138	736	Cons. Round 3	1	T	18-2	Landon	Lake	Clovis	Kieran	M. Bharwani	Mt. View
+boys	138	737	Cons. Round 3	1	F	7-6	Brady	Bautista	Junipero Serra	Jad	Elbadawi	Santa Teresa
+boys	138	738	Cons. Round 3	1	F	13-2	Ray	Marin	St Francis	Jose	Rodriguez III	Los Banos
+boys	138	792	Consolation 1st	1	D	7-5	Landon	Lake	Clovis	Britesen	Comello	Carmel
+boys	138	793	Consolation 1st	1	F	7-0	Ray	Marin	St Francis	Brady	Bautista	Junipero Serra
+boys	138	794	7th Place Match	1	MF	0-0	Noah	Kuriakose	American	BRANDON	BRUNS	Christopher
+boys	138	818	1st Place Match	0	D	8-7	Brian	Miller	Palo Alto Hs	Mateo	Heredia	Gilroy
+boys	138	832	3rd Place Match	1	D	9-5	Puol	Rendon	Alisal	Cole	Millan	Liberty
+boys	138	846	5th Place Match	1	D	7-1	Isaac	Chang	American	Lukas	Lucatero	Hollister High School
+boys	144	40	Champ. Prelim.	0	F	3-0	Sean	Hennessy	Capuchino	Sayed	Hamet	Irvington
+boys	144	41	Champ. Prelim.	0	F	0-0	Murphy	Massey-O`Hanlon	Gilroy	Adrian	Salazar	Alisal
+boys	144	42	Champ. Prelim.	0	FF	0-0	Niko	Wiseman	Terra Nova	Efrain	Pio	Rancho San Juan
+boys	144	43	Champ. Prelim.	0	F	0-0	Gabriel	Gonzalez	Los Gatos	Mayz	Richards	Woodside
+boys	144	44	Champ. Prelim.	0	F	0-0	Nasser	Alazab	Freedom	Jayden	Goo	Bear Creek
+boys	144	183	Champ. Round 1	0	F	12-0	Gabrial	Garcia-Procopio	Half Moon Bay	Gabriel	Gonzalez	Los Gatos
+boys	144	184	Champ. Round 1	0	F	14-5	Soham	Dalal	Lynbrook	Mateo	Verlanic	Lowell
+boys	144	185	Champ. Round 1	0	F	3-0	Carter	Camilosa	Liberty	Jacob	Jefferson	Archbishop Mitty
+boys	144	186	Champ. Round 1	0	F	7-4	Parker	Rollins	Chico	Kaiden	Pena	Watsonville
+boys	144	187	Champ. Round 1	0	T	17-0	Carlos	Adragna	Gilroy	Hector	Alcantara	Petaluma High Shcool
+boys	144	188	Champ. Round 1	0	F	6-0	Simon	Yang	Menlo-Atherton	Alfredo	Ramos Najera	Independence
+boys	144	189	Champ. Round 1	0	D	12-5	Daniel	Capote	John H Pitman	Donatello	Cativo	Palo Alto Hs
+boys	144	190	Champ. Round 1	0	F	3-2	Matthew	Lundstrom	Mt. View	Emilio	Camozzi	Junipero Serra
+boys	144	191	Champ. Round 1	0	F	9-2	Leonidas	Marinopoulos	Los Altos	Michael	(Roman) Fierro	Clovis
+boys	144	192	Champ. Round 1	0	T	20-2	Arthur	Fernandez	Los Banos	Patryk	Prudencio	Independence
+boys	144	193	Champ. Round 1	0	F	3-0	Aaron	Mendez	Pacheco	Hayden	Perez	Buhach Colony
+boys	144	194	Champ. Round 1	0	D	5-1	Mateo	Arcadio Delos Santos	Fremont  (Sunnyvale)	Murphy	Massey-O`Hanlon	Gilroy
+boys	144	195	Champ. Round 1	0	F	6-1	Cristobal	Mares	North Monterey County Hs	Niko	Wiseman	Terra Nova
+boys	144	196	Champ. Round 1	0	T	17-0	James	Lord	Liberty	Daniel	Sopapunta	Homestead
+boys	144	197	Champ. Round 1	0	D	9-4	JADEN	LUSTRE	Christopher	Sean	Hennessy	Capuchino
+boys	144	198	Champ. Round 1	0	F	8-0	Nasser	Alazab	Freedom	Kevin	Le	Terra Nova
+boys	144	316	Cons. Prelim.	1	F	9-2	Hector	Alcantara	Petaluma High Shcool	Sayed	Hamet	Irvington
+boys	144	317	Cons. Prelim.	1	F	14-0	Adrian	Salazar	Alisal	Hayden	Perez	Buhach Colony
+boys	144	318	Cons. Prelim.	1	FF	0-0	Emilio	Camozzi	Junipero Serra	Efrain	Pio	Rancho San Juan
+boys	144	319	Cons. Prelim.	1	F	3-0	Michael	(Roman) Fierro	Clovis	Mayz	Richards	Woodside
+boys	144	320	Cons. Prelim.	1	F	8-4	Kaiden	Pena	Watsonville	Jayden	Goo	Bear Creek
+boys	144	425	Champ. Round 2	0	F	3-0	Gabrial	Garcia-Procopio	Half Moon Bay	Soham	Dalal	Lynbrook
+boys	144	426	Champ. Round 2	0	F	3-0	Carter	Camilosa	Liberty	Parker	Rollins	Chico
+boys	144	427	Champ. Round 2	0	D	8-7	Carlos	Adragna	Gilroy	Simon	Yang	Menlo-Atherton
+boys	144	428	Champ. Round 2	0	F	3-0	Matthew	Lundstrom	Mt. View	Daniel	Capote	John H Pitman
+boys	144	429	Champ. Round 2	0	F	8-4	Leonidas	Marinopoulos	Los Altos	Arthur	Fernandez	Los Banos
+boys	144	430	Champ. Round 2	0	F	3-0	Mateo	Arcadio Delos Santos	Fremont  (Sunnyvale)	Aaron	Mendez	Pacheco
+boys	144	431	Champ. Round 2	0	M	15-3	Cristobal	Mares	North Monterey County Hs	James	Lord	Liberty
+boys	144	432	Champ. Round 2	0	F	14-3	JADEN	LUSTRE	Christopher	Nasser	Alazab	Freedom
+boys	144	433	Cons. Round 1	1	F	2-10	Mateo	Verlanic	Lowell	Gabriel	Gonzalez	Los Gatos
+boys	144	434	Cons. Round 1	1	F	6-0	Kaiden	Pena	Watsonville	Jacob	Jefferson	Archbishop Mitty
+boys	144	435	Cons. Round 1	1	M	10-0	Alfredo	Ramos Najera	Independence	Hector	Alcantara	Petaluma High Shcool
+boys	144	436	Cons. Round 1	1	F	4-3	Donatello	Cativo	Palo Alto Hs	Emilio	Camozzi	Junipero Serra
+boys	144	437	Cons. Round 1	1	M	13-3	Michael	(Roman) Fierro	Clovis	Patryk	Prudencio	Independence
+boys	144	438	Cons. Round 1	1	F	7-0	Murphy	Massey-O`Hanlon	Gilroy	Adrian	Salazar	Alisal
+boys	144	439	Cons. Round 1	1	F	7-7	Niko	Wiseman	Terra Nova	Daniel	Sopapunta	Homestead
+boys	144	440	Cons. Round 1	1	F	3-0	Sean	Hennessy	Capuchino	Kevin	Le	Terra Nova
+boys	144	601	Quarterfinal	0	T	15-0	Gabrial	Garcia-Procopio	Half Moon Bay	Carter	Camilosa	Liberty
+boys	144	602	Quarterfinal	0	D	4-1	Carlos	Adragna	Gilroy	Matthew	Lundstrom	Mt. View
+boys	144	603	Quarterfinal	0	M	13-2	Leonidas	Marinopoulos	Los Altos	Mateo	Arcadio Delos Santos	Fremont  (Sunnyvale)
+boys	144	604	Quarterfinal	0	D	6-4	JADEN	LUSTRE	Christopher	Cristobal	Mares	North Monterey County Hs
+boys	144	605	Cons. Round 2	1	M	16-3	Parker	Rollins	Chico	Soham	Dalal	Lynbrook
+boys	144	606	Cons. Round 2	1	T	16-1	Daniel	Capote	John H Pitman	Simon	Yang	Menlo-Atherton
+boys	144	607	Cons. Round 2	1	F	10-2	Arthur	Fernandez	Los Banos	Aaron	Mendez	Pacheco
+boys	144	608	Cons. Round 2	1	T	19-3	James	Lord	Liberty	Nasser	Alazab	Freedom
+boys	144	609	Cons. Round 2	1	M	19-6	Kaiden	Pena	Watsonville	Mateo	Verlanic	Lowell
+boys	144	610	Cons. Round 2	1	F	7-0	Donatello	Cativo	Palo Alto Hs	Alfredo	Ramos Najera	Independence
+boys	144	611	Cons. Round 2	1	INJ	0-0	Murphy	Massey-O`Hanlon	Gilroy	Michael	(Roman) Fierro	Clovis
+boys	144	612	Cons. Round 2	1	F	8-0	Sean	Hennessy	Capuchino	Niko	Wiseman	Terra Nova
+boys	144	691	Semifinal	0	F	3-0	Gabrial	Garcia-Procopio	Half Moon Bay	Carlos	Adragna	Gilroy
+boys	144	692	Semifinal	0	T	16-0	Leonidas	Marinopoulos	Los Altos	JADEN	LUSTRE	Christopher
+boys	144	739	Cons. Round 3	1	M	10-1	Matthew	Lundstrom	Mt. View	Carter	Camilosa	Liberty
+boys	144	740	Cons. Round 3	1	F	11-0	Mateo	Arcadio Delos Santos	Fremont  (Sunnyvale)	Cristobal	Mares	North Monterey County Hs
+boys	144	741	Cons. Round 3	1	D	11-9	Daniel	Capote	John H Pitman	Parker	Rollins	Chico
+boys	144	742	Cons. Round 3	1	D	16-10	Arthur	Fernandez	Los Banos	James	Lord	Liberty
+boys	144	743	Cons. Round 3	1	D	13-12	Kaiden	Pena	Watsonville	Donatello	Cativo	Palo Alto Hs
+boys	144	744	Cons. Round 3	1	F	10-0	Murphy	Massey-O`Hanlon	Gilroy	Sean	Hennessy	Capuchino
+boys	144	795	Consolation 1st	1	T	16-1	Arthur	Fernandez	Los Banos	Daniel	Capote	John H Pitman
+boys	144	796	Consolation 1st	1	T	19-3	Murphy	Massey-O`Hanlon	Gilroy	Kaiden	Pena	Watsonville
+boys	144	797	7th Place Match	1	D	6-3	Cristobal	Mares	North Monterey County Hs	Carter	Camilosa	Liberty
+boys	144	819	1st Place Match	0	M	15-4	Leonidas	Marinopoulos	Los Altos	Gabrial	Garcia-Procopio	Half Moon Bay
+boys	144	833	3rd Place Match	1	D	11-4	Carlos	Adragna	Gilroy	JADEN	LUSTRE	Christopher
+boys	144	847	5th Place Match	1	D	9-6	Mateo	Arcadio Delos Santos	Fremont  (Sunnyvale)	Matthew	Lundstrom	Mt. View
+boys	150	45	Champ. Prelim.	0	F	12-1	Petch	Wongkeitaroon	American	David	Jensen	Chico
+boys	150	46	Champ. Prelim.	0	FF	0-0	Gabe	Naim	Santa Teresa	Ryoku	Everett	Archbishop Riordan
+boys	150	47	Champ. Prelim.	0	F	3-0	Donavan	Price	Hollister High School	Leland	Faro	North Monterey County Hs
+boys	150	48	Champ. Prelim.	0	F	0-3	Isaiah	Bautista	Half Moon Bay	Donte	Levexier	El Camino  (South San Francisco)
+boys	150	49	Champ. Prelim.	0	T	15-0	Cruz	Becerra	Vista del Lago	Rohan	Raina	Los Altos
+boys	150	50	Champ. Prelim.	0	F	14-0	Jonathan	Pesqueda	Alisal	Vincent	Sibley	Matilda
+boys	150	199	Champ. Round 1	0	F	6-0	Maximus	Torrez	Gilroy	Jack	Schneider	Menlo-Atherton
+boys	150	200	Champ. Round 1	0	F	6-0	Donavan	Price	Hollister High School	Devesh	Arora	Woodside
+boys	150	201	Champ. Round 1	0	T	15-0	Ethan	Schumacher	Clovis	Joaquin	Angulo	Matilda
+boys	150	202	Champ. Round 1	0	F	5-3	Petch	Wongkeitaroon	American	Reynaldo	Rivas	Pacheco
+boys	150	203	Champ. Round 1	0	F	7-0	Ethan	Lopez	John H Pitman	Jeremiah	Parangan	Archbishop Riordan
+boys	150	204	Champ. Round 1	0	DQ	0-0	Calvin	Li	Mt. View	Sashi	Jani	Homestead
+boys	150	205	Champ. Round 1	0	F	13-2	Cruz	Becerra	Vista del Lago	Brayden	Barnes	St Francis
+boys	150	206	Champ. Round 1	0	M	14-5	Bianco	Chang	Santa Clara Senior	Usher	Melendez	Monterey
+boys	150	207	Champ. Round 1	0	F	6-0	Neo	Sanchez	Rancho San Juan	JOAN	FLORES-LUNA	Christopher
+boys	150	208	Champ. Round 1	0	F	13-2	Lupin	Lee	American	Mikah	Williams	Palo Alto Hs
+boys	150	209	Champ. Round 1	0	D	15-11	Ayden	Osegueda	Capuchino	Noah	Ramirez	Petaluma High Shcool
+boys	150	210	Champ. Round 1	0	T	17-2	Cole	Stevenson	Gunn	Jayden	Escobar	Woodside
+boys	150	211	Champ. Round 1	0	F	17-2	Dominic	Andrini	Junipero Serra	Maximiliano	Higareda-Avila	Buhach Colony
+boys	150	212	Champ. Round 1	0	F	3-0	Isaiah	Bautista	Half Moon Bay	Job	Hernandez Salazar	Carmel
+boys	150	213	Champ. Round 1	0	F	4-6	Michal	Szumalis	King`S Academy	Jonathan	Pesqueda	Alisal
+boys	150	214	Champ. Round 1	0	T	16-0	Michael	Disa Scott	Freedom	Gabe	Naim	Santa Teresa
+boys	150	321	Cons. Prelim.	1	T	17-2	Noah	Ramirez	Petaluma High Shcool	David	Jensen	Chico
+boys	150	322	Cons. Prelim.	1	FF	0-0	Ryoku	Everett	Archbishop Riordan	Sashi	Jani	Homestead
+boys	150	323	Cons. Prelim.	1	F	5-3	Mikah	Williams	Palo Alto Hs	Leland	Faro	North Monterey County Hs
+boys	150	324	Cons. Prelim.	1	T	19-3	Usher	Melendez	Monterey	Donte	Levexier	El Camino  (South San Francisco)
+boys	150	325	Cons. Prelim.	1	F	6-0	JOAN	FLORES-LUNA	Christopher	Rohan	Raina	Los Altos
+boys	150	326	Cons. Prelim.	1	F	10-2	Jack	Schneider	Menlo-Atherton	Vincent	Sibley	Matilda
+boys	150	441	Champ. Round 2	0	F	3-0	Maximus	Torrez	Gilroy	Donavan	Price	Hollister High School
+boys	150	442	Champ. Round 2	0	M	22-10	Ethan	Schumacher	Clovis	Petch	Wongkeitaroon	American
+boys	150	443	Champ. Round 2	0	F	3-0	Ethan	Lopez	John H Pitman	Calvin	Li	Mt. View
+boys	150	444	Champ. Round 2	0	F	6-1	Bianco	Chang	Santa Clara Senior	Cruz	Becerra	Vista del Lago
+boys	150	445	Champ. Round 2	0	F	3-0	Neo	Sanchez	Rancho San Juan	Lupin	Lee	American
+boys	150	446	Champ. Round 2	0	F	9-2	Cole	Stevenson	Gunn	Ayden	Osegueda	Capuchino
+boys	150	447	Champ. Round 2	0	F	4-11	Isaiah	Bautista	Half Moon Bay	Dominic	Andrini	Junipero Serra
+boys	150	448	Champ. Round 2	0	F	10-1	Michael	Disa Scott	Freedom	Michal	Szumalis	King`S Academy
+boys	150	449	Cons. Round 1	1	F	5-4	Jack	Schneider	Menlo-Atherton	Devesh	Arora	Woodside
+boys	150	450	Cons. Round 1	1	F	9-2	Reynaldo	Rivas	Pacheco	Joaquin	Angulo	Matilda
+boys	150	451	Cons. Round 1	1	FF	0-0	Jeremiah	Parangan	Archbishop Riordan	Ryoku	Everett	Archbishop Riordan
+boys	150	452	Cons. Round 1	1	F	9-2	Usher	Melendez	Monterey	Brayden	Barnes	St Francis
+boys	150	453	Cons. Round 1	1	F	3-1	JOAN	FLORES-LUNA	Christopher	Mikah	Williams	Palo Alto Hs
+boys	150	454	Cons. Round 1	1	M	12-0	Noah	Ramirez	Petaluma High Shcool	Jayden	Escobar	Woodside
+boys	150	455	Cons. Round 1	1	T	15-0	Maximiliano	Higareda-Avila	Buhach Colony	Job	Hernandez Salazar	Carmel
+boys	150	456	Cons. Round 1	1	T	17-1	Gabe	Naim	Santa Teresa	Jonathan	Pesqueda	Alisal
+boys	150	613	Quarterfinal	0	M	16-7	Maximus	Torrez	Gilroy	Ethan	Schumacher	Clovis
+boys	150	614	Quarterfinal	0	F	4-5	Ethan	Lopez	John H Pitman	Bianco	Chang	Santa Clara Senior
+boys	150	615	Quarterfinal	0	D	10-7	Cole	Stevenson	Gunn	Neo	Sanchez	Rancho San Juan
+boys	150	616	Quarterfinal	0	F	7-0	Michael	Disa Scott	Freedom	Isaiah	Bautista	Half Moon Bay
+boys	150	617	Cons. Round 2	1	F	6-3	Petch	Wongkeitaroon	American	Donavan	Price	Hollister High School
+boys	150	618	Cons. Round 2	1	D	4-0	Cruz	Becerra	Vista del Lago	Calvin	Li	Mt. View
+boys	150	619	Cons. Round 2	1	F	3-0	Lupin	Lee	American	Ayden	Osegueda	Capuchino
+boys	150	620	Cons. Round 2	1	F	6-1	Dominic	Andrini	Junipero Serra	Michal	Szumalis	King`S Academy
+boys	150	621	Cons. Round 2	1	T	17-0	Reynaldo	Rivas	Pacheco	Jack	Schneider	Menlo-Atherton
+boys	150	622	Cons. Round 2	1	T	18-2	Usher	Melendez	Monterey	Jeremiah	Parangan	Archbishop Riordan
+boys	150	623	Cons. Round 2	1	F	9-3	Noah	Ramirez	Petaluma High Shcool	JOAN	FLORES-LUNA	Christopher
+boys	150	624	Cons. Round 2	1	F	3-0	Gabe	Naim	Santa Teresa	Maximiliano	Higareda-Avila	Buhach Colony
+boys	150	693	Semifinal	0	T	15-0	Maximus	Torrez	Gilroy	Ethan	Lopez	John H Pitman
+boys	150	694	Semifinal	0	D	7-5	Cole	Stevenson	Gunn	Michael	Disa Scott	Freedom
+boys	150	745	Cons. Round 3	1	M	16-5	Ethan	Schumacher	Clovis	Bianco	Chang	Santa Clara Senior
+boys	150	746	Cons. Round 3	1	T	22-7	Neo	Sanchez	Rancho San Juan	Isaiah	Bautista	Half Moon Bay
+boys	150	747	Cons. Round 3	1	F	8-5	Petch	Wongkeitaroon	American	Cruz	Becerra	Vista del Lago
+boys	150	748	Cons. Round 3	1	F	3-0	Dominic	Andrini	Junipero Serra	Lupin	Lee	American
+boys	150	749	Cons. Round 3	1	D	11-5	Reynaldo	Rivas	Pacheco	Usher	Melendez	Monterey
+boys	150	750	Cons. Round 3	1	F	7-4	Gabe	Naim	Santa Teresa	Noah	Ramirez	Petaluma High Shcool
+boys	150	798	Consolation 1st	1	F	18-10	Petch	Wongkeitaroon	American	Dominic	Andrini	Junipero Serra
+boys	150	799	Consolation 1st	1	F	10-1	Reynaldo	Rivas	Pacheco	Gabe	Naim	Santa Teresa
+boys	150	800	7th Place Match	1	F	6-3	Isaiah	Bautista	Half Moon Bay	Bianco	Chang	Santa Clara Senior
+boys	150	820	1st Place Match	0	M	14-2	Maximus	Torrez	Gilroy	Cole	Stevenson	Gunn
+boys	150	834	3rd Place Match	1	T	18-0	Michael	Disa Scott	Freedom	Ethan	Lopez	John H Pitman
+boys	150	848	5th Place Match	1	D	1-0	Ethan	Schumacher	Clovis	Neo	Sanchez	Rancho San Juan
+boys	157	51	Champ. Prelim.	0	F	3-0	Caden	Huerta	Vista del Lago	Julian	Gonzalez	John H Pitman
+boys	157	52	Champ. Prelim.	0	F	3-0	Avid	Garcia	Hollister High School	Hunter	Doss	Menlo-Atherton
+boys	157	53	Champ. Prelim.	0	T	17-0	Alexander	Mazariego	Hillsdale	Brandon	Zeng	Kathleen MacDonald High School
+boys	157	215	Champ. Round 1	0	F	16-2	Michael	Coelho	Los Banos	Avid	Garcia	Hollister High School
+boys	157	216	Champ. Round 1	0	F	3-0	Axel	Yi	Los Gatos	Ivan	Kuznetsov	American
+boys	157	217	Champ. Round 1	0	F	13-7	Caleb	Zukowski	Christopher	Geraldo	Reyes Keo	John F Kennedy -Fremont
+boys	157	218	Champ. Round 1	0	F	3-0	Ian	Keyak	Junipero Serra	Sayed	Hamett	Irvington
+boys	157	219	Champ. Round 1	0	F	9-1	Rowan	Joseph	St Francis	Lucas	Myers	Monterey
+boys	157	220	Champ. Round 1	0	F	19-6	Trescon	Thiele	Orland	Phi	Ly	Gunn
+boys	157	221	Champ. Round 1	0	F	3-0	Caleb	Gratuito	Cosumnes Oaks	Michael	Jeu	King`S Academy
+boys	157	222	Champ. Round 1	0	T	15-0	Skyler	Madsen	Carmel	Reef	Moore	Santa Teresa
+boys	157	223	Champ. Round 1	0	F	11-0	Ayden	Schlotthauer	Clovis	Nathan	Luk	Lowell
+boys	157	224	Champ. Round 1	0	M	13-3	Anthony	Oda	Archbishop Riordan	Caden	Huerta	Vista del Lago
+boys	157	225	Champ. Round 1	0	T	18-2	Madden	Martinez	Clovis	Favio	Valdez	Pacheco
+boys	157	226	Champ. Round 1	0	T	17-1	James	Newton-Busalacchi	El Camino  (South San Francisco)	Merrik	Correa	Bear Creek
+boys	157	227	Champ. Round 1	0	F	15-5	Jaxon	Samonte	John F Kennedy -Fremont	Joseph	Jimenez	Rancho San Juan
+boys	157	228	Champ. Round 1	0	F	3-0	Alexis	Toledo	Los Banos	Andy	Ordonez-Rodriguez	Los Altos
+boys	157	229	Champ. Round 1	0	F	3-1	Carlos	Pongo	Mt. View	Chidubem	Peterside	Cosumnes Oaks
+boys	157	230	Champ. Round 1	0	F	7-0	Connor	Miller	Chico	Alexander	Mazariego	Hillsdale
+boys	157	327	Cons. Prelim.	1	T	18-3	Julian	Gonzalez	John H Pitman	Reef	Moore	Santa Teresa
+boys	157	328	Cons. Prelim.	1	F	15-2	Joseph	Jimenez	Rancho San Juan	Hunter	Doss	Menlo-Atherton
+boys	157	329	Cons. Prelim.	1	D	10-6	Lucas	Myers	Monterey	Brandon	Zeng	Kathleen MacDonald High School
+boys	157	457	Champ. Round 2	0	F	10-1	Michael	Coelho	Los Banos	Axel	Yi	Los Gatos
+boys	157	458	Champ. Round 2	0	F	6-6	Ian	Keyak	Junipero Serra	Caleb	Zukowski	Christopher
+boys	157	459	Champ. Round 2	0	F	3-0	Rowan	Joseph	St Francis	Trescon	Thiele	Orland
+boys	157	460	Champ. Round 2	0	F	3-0	Skyler	Madsen	Carmel	Caleb	Gratuito	Cosumnes Oaks
+boys	157	461	Champ. Round 2	0	F	11-0	Ayden	Schlotthauer	Clovis	Anthony	Oda	Archbishop Riordan
+boys	157	462	Champ. Round 2	0	M	11-2	Madden	Martinez	Clovis	James	Newton-Busalacchi	El Camino  (South San Francisco)
+boys	157	463	Champ. Round 2	0	F	3-9	Jaxon	Samonte	John F Kennedy -Fremont	Alexis	Toledo	Los Banos
+boys	157	464	Champ. Round 2	0	T	17-2	Connor	Miller	Chico	Carlos	Pongo	Mt. View
+boys	157	465	Cons. Round 1	1	M	9-1	Avid	Garcia	Hollister High School	Ivan	Kuznetsov	American
+boys	157	466	Cons. Round 1	1	T	18-0	Geraldo	Reyes Keo	John F Kennedy -Fremont	Sayed	Hamett	Irvington
+boys	157	467	Cons. Round 1	1	F	6-2	Lucas	Myers	Monterey	Phi	Ly	Gunn
+boys	157	468	Cons. Round 1	1	F	6-1	Julian	Gonzalez	John H Pitman	Michael	Jeu	King`S Academy
+boys	157	469	Cons. Round 1	1	F	4-0	Caden	Huerta	Vista del Lago	Nathan	Luk	Lowell
+boys	157	470	Cons. Round 1	1	D	11-4	Merrik	Correa	Bear Creek	Favio	Valdez	Pacheco
+boys	157	471	Cons. Round 1	1	F	12-2	Joseph	Jimenez	Rancho San Juan	Andy	Ordonez-Rodriguez	Los Altos
+boys	157	472	Cons. Round 1	1	M	11-0	Alexander	Mazariego	Hillsdale	Chidubem	Peterside	Cosumnes Oaks
+boys	157	625	Quarterfinal	0	F	3-0	Michael	Coelho	Los Banos	Ian	Keyak	Junipero Serra
+boys	157	626	Quarterfinal	0	D	12-8	Skyler	Madsen	Carmel	Rowan	Joseph	St Francis
+boys	157	627	Quarterfinal	0	D	12-8	Madden	Martinez	Clovis	Ayden	Schlotthauer	Clovis
+boys	157	628	Quarterfinal	0	F	7-0	Connor	Miller	Chico	Jaxon	Samonte	John F Kennedy -Fremont
+boys	157	629	Cons. Round 2	1	T	17-1	Caleb	Zukowski	Christopher	Axel	Yi	Los Gatos
+boys	157	630	Cons. Round 2	1	M	17-8	Caleb	Gratuito	Cosumnes Oaks	Trescon	Thiele	Orland
+boys	157	631	Cons. Round 2	1	F	13-1	James	Newton-Busalacchi	El Camino  (South San Francisco)	Anthony	Oda	Archbishop Riordan
+boys	157	632	Cons. Round 2	1	M	13-5	Alexis	Toledo	Los Banos	Carlos	Pongo	Mt. View
+boys	157	633	Cons. Round 2	1	T	17-0	Geraldo	Reyes Keo	John F Kennedy -Fremont	Avid	Garcia	Hollister High School
+boys	157	634	Cons. Round 2	1	F	7-3	Lucas	Myers	Monterey	Julian	Gonzalez	John H Pitman
+boys	157	635	Cons. Round 2	1	D	9-7	Merrik	Correa	Bear Creek	Caden	Huerta	Vista del Lago
+boys	157	636	Cons. Round 2	1	MF	3-0	Joseph	Jimenez	Rancho San Juan	Alexander	Mazariego	Hillsdale
+boys	157	695	Semifinal	0	F	7-0	Michael	Coelho	Los Banos	Skyler	Madsen	Carmel
+boys	157	696	Semifinal	0	T	17-2	Madden	Martinez	Clovis	Connor	Miller	Chico
+boys	157	751	Cons. Round 3	1	INJ	0-0	Rowan	Joseph	St Francis	Ian	Keyak	Junipero Serra
+boys	157	752	Cons. Round 3	1	T	15-0	Ayden	Schlotthauer	Clovis	Jaxon	Samonte	John F Kennedy -Fremont
+boys	157	753	Cons. Round 3	1	T	23-7	Caleb	Zukowski	Christopher	Caleb	Gratuito	Cosumnes Oaks
+boys	157	754	Cons. Round 3	1	D	6-1	James	Newton-Busalacchi	El Camino  (South San Francisco)	Alexis	Toledo	Los Banos
+boys	157	755	Cons. Round 3	1	T	18-2	Geraldo	Reyes Keo	John F Kennedy -Fremont	Lucas	Myers	Monterey
+boys	157	756	Cons. Round 3	1	F	6-2	Joseph	Jimenez	Rancho San Juan	Merrik	Correa	Bear Creek
+boys	157	801	Consolation 1st	1	D	8-3	James	Newton-Busalacchi	El Camino  (South San Francisco)	Caleb	Zukowski	Christopher
+boys	157	802	Consolation 1st	1	F	6-0	Geraldo	Reyes Keo	John F Kennedy -Fremont	Joseph	Jimenez	Rancho San Juan
+boys	157	803	7th Place Match	1	MF	0-0	Jaxon	Samonte	John F Kennedy -Fremont	Ian	Keyak	Junipero Serra
+boys	157	821	1st Place Match	0	T	17-2	Michael	Coelho	Los Banos	Madden	Martinez	Clovis
+boys	157	835	3rd Place Match	1	F	0-0	Connor	Miller	Chico	Skyler	Madsen	Carmel
+boys	157	849	5th Place Match	1	F	11-1	Ayden	Schlotthauer	Clovis	Rowan	Joseph	St Francis
+boys	165	54	Champ. Prelim.	0	F	3-0	Jaime	Quevedo	Gilroy	Brian	Castellanos	Matilda
+boys	165	55	Champ. Prelim.	0	F	0-0	Daniel	Cormier	Gilroy	Kingston	Danner	Homestead
+boys	165	56	Champ. Prelim.	0	F	0-0	Allen	Jackson	Liberty	Xander	Hsu Doo	Lowell
+boys	165	57	Champ. Prelim.	0	F	0-0	Devin	Zamora	Bear Creek	Tyler	Schaub	Santa Teresa
+boys	165	58	Champ. Prelim.	0	F	0-0	Luke	McKeown	Vista del Lago	Mario	Escalante	Aragon
+boys	165	59	Champ. Prelim.	0	T	21-3	Angel	Barragan Marquez	Watsonville	Jayden	Lim	American
+boys	165	231	Champ. Round 1	0	F	7-0	Stephen	Seymour	Hollister High School	Jaime	Quevedo	Gilroy
+boys	165	232	Champ. Round 1	0	F	3-0	Javier	Perez	Independence	Jayden	Hernandez	Los Banos
+boys	165	233	Champ. Round 1	0	F	9-1	Lucas	Valdez	El Camino  (South San Francisco)	Elijah	Morrow	Orland
+boys	165	234	Champ. Round 1	0	D	6-1	Mike	Jimenez	Rancho San Juan	Kamronbek	Ibatov	Lowell
+boys	165	235	Champ. Round 1	0	F	3-0	Randy	Lopez	Clovis	Jeremiah	Headley	Fremont  (Sunnyvale)
+boys	165	236	Champ. Round 1	0	F	3-0	Donald	Alexander	Junipero Serra	Sebastian	Zegarra	Archbishop Riordan
+boys	165	237	Champ. Round 1	0	T	15-0	Luke	McKeown	Vista del Lago	Ben	Gregory	Chico
+boys	165	238	Champ. Round 1	0	F	3-0	Allen	Jackson	Liberty	Elias	Gonzalez	Kathleen MacDonald High School
+boys	165	239	Champ. Round 1	0	F	3-0	Cooper	Culver	Chico	Hunter	Arndt	Petaluma High Shcool
+boys	165	240	Champ. Round 1	0	F	5-0	Reylond	Pedrano	Alisal	Travis	McCoy	Monterey
+boys	165	241	Champ. Round 1	0	T	18-2	Nathan	Nguyen	John F Kennedy -Fremont	Devin	Zamora	Bear Creek
+boys	165	242	Champ. Round 1	0	T	21-5	Esiyah	Ware	Cosumnes Oaks	London	Brown	San Lorenzo Valley
+boys	165	243	Champ. Round 1	0	T	15-0	Gabriel	Martinez	John F Kennedy -Fremont	Jordan	Santos	Los Altos
+boys	165	244	Champ. Round 1	0	F	14-6	Daniel	Cormier	Gilroy	Daniel	Cassemiro	Capuchino
+boys	165	245	Champ. Round 1	0	T	18-2	Moises	Bautista	Menlo-Atherton	Joseph	Vega	Irvington
+boys	165	246	Champ. Round 1	0	F	13-2	Benjamin	Rosen	Gunn	Angel	Barragan Marquez	Watsonville
+boys	165	330	Cons. Prelim.	1	F	12-0	Travis	McCoy	Monterey	Brian	Castellanos	Matilda
+boys	165	331	Cons. Prelim.	1	T	16-0	Sebastian	Zegarra	Archbishop Riordan	Kingston	Danner	Homestead
+boys	165	332	Cons. Prelim.	1	F	7-0	Xander	Hsu Doo	Lowell	Joseph	Vega	Irvington
+boys	165	333	Cons. Prelim.	1	T	17-1	Elijah	Morrow	Orland	Tyler	Schaub	Santa Teresa
+boys	165	334	Cons. Prelim.	1	M	12-4	Hunter	Arndt	Petaluma High Shcool	Mario	Escalante	Aragon
+boys	165	335	Cons. Prelim.	1	F	0-0	Jayden	Lim	American	Kamronbek	Ibatov	Lowell
+boys	165	473	Champ. Round 2	0	T	16-0	Stephen	Seymour	Hollister High School	Javier	Perez	Independence
+boys	165	474	Champ. Round 2	0	F	3-0	Lucas	Valdez	El Camino  (South San Francisco)	Mike	Jimenez	Rancho San Juan
+boys	165	475	Champ. Round 2	0	F	9-0	Randy	Lopez	Clovis	Donald	Alexander	Junipero Serra
+boys	165	476	Champ. Round 2	0	F	3-0	Luke	McKeown	Vista del Lago	Allen	Jackson	Liberty
+boys	165	477	Champ. Round 2	0	M	12-4	Cooper	Culver	Chico	Reylond	Pedrano	Alisal
+boys	165	478	Champ. Round 2	0	F	3-0	Nathan	Nguyen	John F Kennedy -Fremont	Esiyah	Ware	Cosumnes Oaks
+boys	165	479	Champ. Round 2	0	D	7-1	Gabriel	Martinez	John F Kennedy -Fremont	Daniel	Cormier	Gilroy
+boys	165	480	Champ. Round 2	0	F	3-0	Benjamin	Rosen	Gunn	Moises	Bautista	Menlo-Atherton
+boys	165	481	Cons. Round 1	1	F	12-0	Jaime	Quevedo	Gilroy	Jayden	Hernandez	Los Banos
+boys	165	482	Cons. Round 1	1	F	3-0	Jayden	Lim	American	Elijah	Morrow	Orland
+boys	165	483	Cons. Round 1	1	F	3-0	Sebastian	Zegarra	Archbishop Riordan	Jeremiah	Headley	Fremont  (Sunnyvale)
+boys	165	484	Cons. Round 1	1	F	3-0	Ben	Gregory	Chico	Elias	Gonzalez	Kathleen MacDonald High School
+boys	165	485	Cons. Round 1	1	F	5-4	Hunter	Arndt	Petaluma High Shcool	Travis	McCoy	Monterey
+boys	165	486	Cons. Round 1	1	D	7-3	Devin	Zamora	Bear Creek	London	Brown	San Lorenzo Valley
+boys	165	487	Cons. Round 1	1	F	7-0	Daniel	Cassemiro	Capuchino	Jordan	Santos	Los Altos
+boys	165	488	Cons. Round 1	1	T	15-0	Angel	Barragan Marquez	Watsonville	Xander	Hsu Doo	Lowell
+boys	165	637	Quarterfinal	0	M	10-0	Stephen	Seymour	Hollister High School	Lucas	Valdez	El Camino  (South San Francisco)
+boys	165	638	Quarterfinal	0	D	7-6	Luke	McKeown	Vista del Lago	Randy	Lopez	Clovis
+boys	165	639	Quarterfinal	0	T	16-0	Cooper	Culver	Chico	Nathan	Nguyen	John F Kennedy -Fremont
+boys	165	640	Quarterfinal	0	D	5-2	Benjamin	Rosen	Gunn	Gabriel	Martinez	John F Kennedy -Fremont
+boys	165	641	Cons. Round 2	1	F	1-0	Javier	Perez	Independence	Mike	Jimenez	Rancho San Juan
+boys	165	642	Cons. Round 2	1	D	26-19	Donald	Alexander	Junipero Serra	Allen	Jackson	Liberty
+boys	165	643	Cons. Round 2	1	F	5-7	Reylond	Pedrano	Alisal	Esiyah	Ware	Cosumnes Oaks
+boys	165	644	Cons. Round 2	1	F	4-0	Daniel	Cormier	Gilroy	Moises	Bautista	Menlo-Atherton
+boys	165	645	Cons. Round 2	1	D	7-3	Jayden	Lim	American	Jaime	Quevedo	Gilroy
+boys	165	646	Cons. Round 2	1	F	6-0	Ben	Gregory	Chico	Sebastian	Zegarra	Archbishop Riordan
+boys	165	647	Cons. Round 2	1	INJ	0-0	Devin	Zamora	Bear Creek	Hunter	Arndt	Petaluma High Shcool
+boys	165	648	Cons. Round 2	1	F	7-4	Angel	Barragan Marquez	Watsonville	Daniel	Cassemiro	Capuchino
+boys	165	697	Semifinal	0	M	10-1	Stephen	Seymour	Hollister High School	Luke	McKeown	Vista del Lago
+boys	165	698	Semifinal	0	M	13-5	Benjamin	Rosen	Gunn	Cooper	Culver	Chico
+boys	165	757	Cons. Round 3	1	D	9-5	Lucas	Valdez	El Camino  (South San Francisco)	Randy	Lopez	Clovis
+boys	165	758	Cons. Round 3	1	M	10-0	Gabriel	Martinez	John F Kennedy -Fremont	Nathan	Nguyen	John F Kennedy -Fremont
+boys	165	759	Cons. Round 3	1	M	12-2	Javier	Perez	Independence	Donald	Alexander	Junipero Serra
+boys	165	760	Cons. Round 3	1	D	10-4	Daniel	Cormier	Gilroy	Reylond	Pedrano	Alisal
+boys	165	761	Cons. Round 3	1	F	9-0	Ben	Gregory	Chico	Jayden	Lim	American
+boys	165	762	Cons. Round 3	1	FF	0-0	Devin	Zamora	Bear Creek	Angel	Barragan Marquez	Watsonville
+boys	165	804	Consolation 1st	1	D	12-9	Daniel	Cormier	Gilroy	Javier	Perez	Independence
+boys	165	805	Consolation 1st	1	F	3-0	Ben	Gregory	Chico	Devin	Zamora	Bear Creek
+boys	165	806	7th Place Match	1	M	8-0	Randy	Lopez	Clovis	Nathan	Nguyen	John F Kennedy -Fremont
+boys	165	822	1st Place Match	0	M	10-1	Stephen	Seymour	Hollister High School	Benjamin	Rosen	Gunn
+boys	165	836	3rd Place Match	1	F	16-4	Cooper	Culver	Chico	Luke	McKeown	Vista del Lago
+boys	165	850	5th Place Match	1	D	4-0	Gabriel	Martinez	John F Kennedy -Fremont	Lucas	Valdez	El Camino  (South San Francisco)
+boys	175	60	Champ. Round 1	0	F	9-2	Hunter	Luna	St Francis	Eleftherios	Eliopoulos	Junipero Serra
+boys	175	61	Champ. Round 1	0	F	3-0	Christian	Lee	Santa Teresa	Ayden	Ruy	El Camino  (South San Francisco)
+boys	175	62	Champ. Round 1	0	F	3-0	Isis	Villagrana	Los Banos	Wyatt	Knorr	San Lorenzo Valley
+boys	175	63	Champ. Round 1	0	F	3-0	Rand	Gordon	John F Kennedy -Fremont	Lance	Comello	Carmel
+boys	175	64	Champ. Round 1	0	F	3-0	Michael	Hubbard	Hollister High School	Cyrus	Lynch	John H Pitman
+boys	175	65	Champ. Round 1	0	F	7-0	Luis	Tapia	Alisal	Adan	Gonzalez	North Monterey County Hs
+boys	175	66	Champ. Round 1	0	T	17-2	Ryder	Williams	St Francis	Jake	Farfan	Vista del Lago
+boys	175	67	Champ. Round 1	0	D	11-7	Tyler	Cruz	Capuchino	Charlie	Storelli	Monterey
+boys	175	68	Champ. Round 1	0	F	7-0	James	Cunningham	Mt. View	Landon	Neal	John H Pitman
+boys	175	247	Champ. Round 2	0	F	9-2	Hunter	Luna	St Francis	Christian	Lee	Santa Teresa
+boys	175	248	Cons. Round 1	1	F	4-0	Eleftherios	Eliopoulos	Junipero Serra	Ayden	Ruy	El Camino  (South San Francisco)
+boys	175	249	Champ. Round 2	0	F	11-4	Isis	Villagrana	Los Banos	Mark	Flores-Ortiz	Watsonville
+boys	175	250	Champ. Round 2	0	F	3-0	Rand	Gordon	John F Kennedy -Fremont	Vishnu	Bhat	Lynbrook
+boys	175	251	Champ. Round 2	0	T	17-2	Michael	Hubbard	Hollister High School	Darryn	Espinoza	Matilda
+boys	175	252	Champ. Round 2	0	F	7-0	Luis	Tapia	Alisal	Dante	Jeronimo	Half Moon Bay
+boys	175	253	Champ. Round 2	0	M	15-1	Ryder	Williams	St Francis	Charles	Wilson	Freedom
+boys	175	254	Champ. Round 2	0	T	17-0	Jacob	Boakye-Donkor	Cosumnes Oaks	Tyler	Cruz	Capuchino
+boys	175	255	Champ. Round 2	0	F	9-2	James	Cunningham	Mt. View	Anthony	Cierra	El Camino  (South San Francisco)
+boys	175	489	Quarterfinal	0	F	13-2	Hunter	Luna	St Francis	Isis	Villagrana	Los Banos
+boys	175	490	Cons. Round 2	1	D	11-10	Anthony	Cierra	El Camino  (South San Francisco)	Eleftherios	Eliopoulos	Junipero Serra
+boys	175	491	Cons. Round 2	1	F	14-1	Tyler	Cruz	Capuchino	Wyatt	Knorr	San Lorenzo Valley
+boys	175	492	Quarterfinal	0	M	22-10	Michael	Hubbard	Hollister High School	Rand	Gordon	John F Kennedy -Fremont
+boys	175	493	Cons. Round 2	1	D	9-8	Charles	Wilson	Freedom	Lance	Comello	Carmel
+boys	175	494	Cons. Round 2	1	F	2-3	Cyrus	Lynch	John H Pitman	Dante	Jeronimo	Half Moon Bay
+boys	175	495	Quarterfinal	0	F	6-0	Luis	Tapia	Alisal	Ryder	Williams	St Francis
+boys	175	496	Cons. Round 2	1	M	9-1	Darryn	Espinoza	Matilda	Adan	Gonzalez	North Monterey County Hs
+boys	175	497	Cons. Round 2	1	F	3-0	Jake	Farfan	Vista del Lago	Vishnu	Bhat	Lynbrook
+boys	175	498	Quarterfinal	0	F	3-0	James	Cunningham	Mt. View	Jacob	Boakye-Donkor	Cosumnes Oaks
+boys	175	499	Cons. Round 2	1	F	10-1	Charlie	Storelli	Monterey	Mark	Flores-Ortiz	Watsonville
+boys	175	500	Cons. Round 2	1	F	5-0	Landon	Neal	John H Pitman	Christian	Lee	Santa Teresa
+boys	175	649	Cons. Round 3	1	D	4-2	Isis	Villagrana	Los Banos	Rand	Gordon	John F Kennedy -Fremont
+boys	175	650	Cons. Round 3	1	F	3-0	Ryder	Williams	St Francis	Jacob	Boakye-Donkor	Cosumnes Oaks
+boys	175	651	Cons. Round 3	1	F	8-4	Tyler	Cruz	Capuchino	Anthony	Cierra	El Camino  (South San Francisco)
+boys	175	652	Cons. Round 3	1	F	8-0	Cyrus	Lynch	John H Pitman	Charles	Wilson	Freedom
+boys	175	653	Cons. Round 3	1	F	7-0	Jake	Farfan	Vista del Lago	Darryn	Espinoza	Matilda
+boys	175	654	Cons. Round 3	1	F	3-0	Landon	Neal	John H Pitman	Charlie	Storelli	Monterey
+boys	175	699	Semifinal	0	T	22-5	Hunter	Luna	St Francis	Michael	Hubbard	Hollister High School
+boys	175	700	Semifinal	0	F	6-5	James	Cunningham	Mt. View	Luis	Tapia	Alisal
+boys	175	763	Cons. Round 4	1	MF	0-0	Isis	Villagrana	Los Banos	Luis	Tapia	Alisal
+boys	175	764	Cons. Round 4	1	D	8-4	Michael	Hubbard	Hollister High School	Ryder	Williams	St Francis
+boys	175	765	Cons. Round 4	1	F	7-3	Cyrus	Lynch	John H Pitman	Tyler	Cruz	Capuchino
+boys	175	766	Cons. Round 4	1	M	8-0	Landon	Neal	John H Pitman	Jake	Farfan	Vista del Lago
+boys	175	807	Consolation 1st	1	F	3-0	Landon	Neal	John H Pitman	Cyrus	Lynch	John H Pitman
+boys	175	823	1st Place Match	0	T	19-4	Hunter	Luna	St Francis	James	Cunningham	Mt. View
+boys	175	837	3rd Place Match	1	M	10-2	Michael	Hubbard	Hollister High School	Isis	Villagrana	Los Banos
+boys	175	851	5th Place Match	1	INJ	0-0	Ryder	Williams	St Francis	Luis	Tapia	Alisal
+boys	190	69	Champ. Round 1	0	F	13-2	Jack	Ceja	John H Pitman	Mohamed	Elgierari	Gunn
+boys	190	70	Champ. Round 1	0	F	3-4	Samuel	Flores	Hollister High School	Alexander	Munoz	Woodside
+boys	190	71	Champ. Round 1	0	F	7-4	Dilshan	Gill	Cosumnes Oaks	Aiden	Jeremy Ubungen	Hillsdale
+boys	190	72	Champ. Round 1	0	FF	0-0	Manuel	Ortiz	Irvington	Noah	Plascencia	Santa Teresa
+boys	190	73	Champ. Round 1	0	F	9-0	Guy	Leven	Vista del Lago	Oliver	Wilson	Carmel
+boys	190	74	Champ. Round 1	0	D	8-3	Eli	Fogel	Liberty	Eli	Alas	Junipero Serra
+boys	190	75	Champ. Round 1	0	F	7-0	Oliver	Gomez Marroquin	El Camino  (South San Francisco)	Dylan	Wensloff	Petaluma High Shcool
+boys	190	76	Champ. Round 1	0	F	6-1	Jorge	Miranda Guadarrama	Fremont  (Sunnyvale)	Fredy	Rosales Gomez	Orland
+boys	190	77	Champ. Round 1	0	F	3-0	Alexis	Mendoza	Alisal	Damian	Vega	Los Altos
+boys	190	78	Champ. Round 1	0	F	6-1	Daniel	Garcia	Clovis	Landon	Cronin	Palo Alto Hs
+boys	190	79	Champ. Round 1	0	F	4-4	Joshua	Akmese	Archbishop Riordan	John	Schwab	Aragon
+boys	190	80	Champ. Round 1	0	F	8-1	Anthony	Guzeldere	Chico	Braydon	Schoennauer	Bear Creek
+boys	190	81	Champ. Round 1	0	MF	9-6	Victor	Macedo Garcia	Los Banos	Guillermo	Medina	Matilda
+boys	190	82	Champ. Round 1	0	F	5-0	Evan	Bernales	St Francis	Jaz	Gonzalez	El Camino  (South San Francisco)
+boys	190	83	Champ. Round 1	0	F	7-0	Colby	Thompson	Chico	Fan	Wang	Fremont  (Sunnyvale)
+boys	190	256	Champ. Round 2	0	F	9-2	Jack	Ceja	John H Pitman	Samuel	Flores	Hollister High School
+boys	190	257	Cons. Round 1	1	F	0-0	Alexander	Munoz	Woodside	Mohamed	Elgierari	Gunn
+boys	190	258	Champ. Round 2	0	F	3-0	Dilshan	Gill	Cosumnes Oaks	Manuel	Ortiz	Irvington
+boys	190	259	Cons. Round 1	1	FF	0-0	Aiden	Jeremy Ubungen	Hillsdale	Noah	Plascencia	Santa Teresa
+boys	190	260	Champ. Round 2	0	F	3-1	Guy	Leven	Vista del Lago	Eli	Fogel	Liberty
+boys	190	261	Cons. Round 1	1	F	3-3	Eli	Alas	Junipero Serra	Oliver	Wilson	Carmel
+boys	190	262	Champ. Round 2	0	T	17-1	Jorge	Miranda Guadarrama	Fremont  (Sunnyvale)	Oliver	Gomez Marroquin	El Camino  (South San Francisco)
+boys	190	263	Cons. Round 1	1	T	17-1	Fredy	Rosales Gomez	Orland	Dylan	Wensloff	Petaluma High Shcool
+boys	190	264	Champ. Round 2	0	F	3-0	Alexis	Mendoza	Alisal	Connor	Ahmann	Woodside
+boys	190	265	Champ. Round 2	0	F	5-0	Daniel	Garcia	Clovis	Joshua	Akmese	Archbishop Riordan
+boys	190	266	Cons. Round 1	1	F	6-1	Landon	Cronin	Palo Alto Hs	John	Schwab	Aragon
+boys	190	267	Champ. Round 2	0	D	10-9	Anthony	Guzeldere	Chico	Victor	Macedo Garcia	Los Banos
+boys	190	268	Cons. Round 1	1	FF	0-0	Braydon	Schoennauer	Bear Creek	Guillermo	Medina	Matilda
+boys	190	269	Champ. Round 2	0	F	10-1	Colby	Thompson	Chico	Evan	Bernales	St Francis
+boys	190	270	Cons. Round 1	1	M	16-2	Fan	Wang	Fremont  (Sunnyvale)	Jaz	Gonzalez	El Camino  (South San Francisco)
+boys	190	501	Quarterfinal	0	F	3-0	Jack	Ceja	John H Pitman	Dilshan	Gill	Cosumnes Oaks
+boys	190	502	Cons. Round 2	1	F	9-3	Alexander	Munoz	Woodside	Evan	Bernales	St Francis
+boys	190	503	Cons. Round 2	1	F	7-1	Victor	Macedo Garcia	Los Banos	Aiden	Jeremy Ubungen	Hillsdale
+boys	190	504	Quarterfinal	0	D	7-1	Guy	Leven	Vista del Lago	Jorge	Miranda Guadarrama	Fremont  (Sunnyvale)
+boys	190	505	Cons. Round 2	1	F	3-0	Eli	Alas	Junipero Serra	Joshua	Akmese	Archbishop Riordan
+boys	190	506	Cons. Round 2	1	D	8-4	Fredy	Rosales Gomez	Orland	Connor	Ahmann	Woodside
+boys	190	507	Quarterfinal	0	D	14-12	Alexis	Mendoza	Alisal	Daniel	Garcia	Clovis
+boys	190	508	Cons. Round 2	1	F	3-0	Oliver	Gomez Marroquin	El Camino  (South San Francisco)	Damian	Vega	Los Altos
+boys	190	509	Cons. Round 2	1	F	7-0	Eli	Fogel	Liberty	Landon	Cronin	Palo Alto Hs
+boys	190	510	Quarterfinal	0	T	18-2	Colby	Thompson	Chico	Anthony	Guzeldere	Chico
+boys	190	511	Cons. Round 2	1	F	2-3	Braydon	Schoennauer	Bear Creek	Manuel	Ortiz	Irvington
+boys	190	512	Cons. Round 2	1	D	4-0	Fan	Wang	Fremont  (Sunnyvale)	Samuel	Flores	Hollister High School
+boys	190	655	Cons. Round 3	1	F	4-4	Dilshan	Gill	Cosumnes Oaks	Jorge	Miranda Guadarrama	Fremont  (Sunnyvale)
+boys	190	656	Cons. Round 3	1	F	6-0	Daniel	Garcia	Clovis	Anthony	Guzeldere	Chico
+boys	190	657	Cons. Round 3	1	F	9-1	Victor	Macedo Garcia	Los Banos	Alexander	Munoz	Woodside
+boys	190	658	Cons. Round 3	1	F	3-0	Eli	Alas	Junipero Serra	Fredy	Rosales Gomez	Orland
+boys	190	659	Cons. Round 3	1	F	4-0	Eli	Fogel	Liberty	Oliver	Gomez Marroquin	El Camino  (South San Francisco)
+boys	190	660	Cons. Round 3	1	D	8-5	Fan	Wang	Fremont  (Sunnyvale)	Braydon	Schoennauer	Bear Creek
+boys	190	701	Semifinal	0	F	4-0	Jack	Ceja	John H Pitman	Guy	Leven	Vista del Lago
+boys	190	702	Semifinal	0	F	5-3	Colby	Thompson	Chico	Alexis	Mendoza	Alisal
+boys	190	767	Cons. Round 4	1	MF	3-1	Dilshan	Gill	Cosumnes Oaks	Alexis	Mendoza	Alisal
+boys	190	768	Cons. Round 4	1	F	0-0	Daniel	Garcia	Clovis	Guy	Leven	Vista del Lago
+boys	190	769	Cons. Round 4	1	F	12-10	Eli	Alas	Junipero Serra	Victor	Macedo Garcia	Los Banos
+boys	190	770	Cons. Round 4	1	F	10-1	Eli	Fogel	Liberty	Fan	Wang	Fremont  (Sunnyvale)
+boys	190	808	Consolation 1st	1	F	3-0	Eli	Alas	Junipero Serra	Eli	Fogel	Liberty
+boys	190	824	1st Place Match	0	T	16-0	Jack	Ceja	John H Pitman	Colby	Thompson	Chico
+boys	190	838	3rd Place Match	1	F	3-1	Daniel	Garcia	Clovis	Dilshan	Gill	Cosumnes Oaks
+boys	190	852	5th Place Match	1	INJ	0-0	Guy	Leven	Vista del Lago	Alexis	Mendoza	Alisal
+boys	215	84	Champ. Round 1	0	F	10-4	Benjamin	Zubar	Santa Teresa	Jaedyn	Vang	Buhach Colony
+boys	215	85	Champ. Round 1	0	F	3-0	Victor	Lopez Villatoro	Fremont  (Sunnyvale)	Logan	Nicholson	Clovis
+boys	215	86	Champ. Round 1	0	F	3-0	Bradley	Galang	El Camino  (South San Francisco)	Marcos	Mendoza	North Monterey County Hs
+boys	215	87	Champ. Round 1	0	F	3-0	Oscar	Hernandez	Alisal	Brandon	Chung	Vista del Lago
+boys	215	88	Champ. Round 1	0	D	4-1	Aadhitya	Nagaraj	American	Sebastian	Kwok	Gunn
+boys	215	89	Champ. Round 1	0	F	3-0	Dominik	Ranansky	Carmel	Fernando	Herrera	Kathleen MacDonald High School
+boys	215	90	Champ. Round 1	0	F	11-2	Troy	Roser	Hillsdale	Juan	Hernandez	Bear Creek
+boys	215	91	Champ. Round 1	0	F	6-0	Riley	Scilingo	Santa Clara Senior	Jonathan	Raveh	Homestead
+boys	215	92	Champ. Round 1	0	FF	0-0	Eduardo	Alvarez	Orland	Manuel	Perez	Irvington
+boys	215	93	Champ. Round 1	0	F	6-2	Kennedy	Wang	Cosumnes Oaks	Miguel	Cipirano	Matilda
+boys	215	94	Champ. Round 1	0	F	15-2	Luke	Borelli	Los Banos	Dominic	Melgoza	Pacheco
+boys	215	271	Champ. Round 2	0	F	6-1	Brian	Haran	Gilroy	Benjamin	Zubar	Santa Teresa
+boys	215	272	Champ. Round 2	0	F	5-0	Victor	Lopez Villatoro	Fremont  (Sunnyvale)	Bradley	Galang	El Camino  (South San Francisco)
+boys	215	273	Cons. Round 1	1	F	6-0	Logan	Nicholson	Clovis	Marcos	Medina	North Monterey County Hs
+boys	215	274	Champ. Round 2	0	D	10-4	Oscar	Hernandez	Alisal	David	Gusimat	John H Pitman
+boys	215	275	Champ. Round 2	0	T	17-2	Dominik	Ranansky	Carmel	Aadhitya	Nagaraj	American
+boys	215	276	Cons. Round 1	1	F	3-0	Fernando	Herrera	Kathleen MacDonald High School	Sebastian	Kwok	Gunn
+boys	215	277	Champ. Round 2	0	F	6-0	Troy	Roser	Hillsdale	Kenneth	Palacios	Freedom
+boys	215	278	Champ. Round 2	0	D	9-6	Marcus	Brooks	Fremont  (Sunnyvale)	Riley	Scilingo	Santa Clara Senior
+boys	215	279	Champ. Round 2	0	F	3-0	Eduardo	Alvarez	Orland	Kennedy	Wang	Cosumnes Oaks
+boys	215	280	Cons. Round 1	1	FF	0-0	Miguel	Cipirano	Matilda	Manuel	Perez	Irvington
+boys	215	281	Champ. Round 2	0	F	3-0	Luke	Borelli	Los Banos	Andres	Rios Reyes	Aragon
+boys	215	513	Quarterfinal	0	F	6-1	Brian	Haran	Gilroy	Victor	Lopez Villatoro	Fremont  (Sunnyvale)
+boys	215	514	Cons. Round 2	1	F	11-6	Jaedyn	Vang	Buhach Colony	Andres	Rios Reyes	Aragon
+boys	215	515	Cons. Round 2	1	F	14-6	Logan	Nicholson	Clovis	Kennedy	Wang	Cosumnes Oaks
+boys	215	516	Quarterfinal	0	F	13-7	Oscar	Hernandez	Alisal	Dominik	Ranansky	Carmel
+boys	215	517	Cons. Round 2	1	F	11-0	Riley	Scilingo	Santa Clara Senior	Brandon	Chung	Vista del Lago
+boys	215	518	Cons. Round 2	1	F	5-1	Fernando	Herrera	Kathleen MacDonald High School	Kenneth	Palacios	Freedom
+boys	215	519	Quarterfinal	0	F	3-0	Troy	Roser	Hillsdale	Marcus	Brooks	Fremont  (Sunnyvale)
+boys	215	520	Cons. Round 2	1	F	7-0	Juan	Hernandez	Bear Creek	Aadhitya	Nagaraj	American
+boys	215	521	Cons. Round 2	1	F	14-1	David	Gusimat	John H Pitman	Jonathan	Raveh	Homestead
+boys	215	522	Quarterfinal	0	F	3-0	Luke	Borelli	Los Banos	Eduardo	Alvarez	Orland
+boys	215	523	Cons. Round 2	1	F	3-0	Bradley	Galang	El Camino  (South San Francisco)	Miguel	Cipirano	Matilda
+boys	215	524	Cons. Round 2	1	F	9-3	Benjamin	Zubar	Santa Teresa	Dominic	Melgoza	Pacheco
+boys	215	661	Cons. Round 3	1	F	3-0	Victor	Lopez Villatoro	Fremont  (Sunnyvale)	Dominik	Ranansky	Carmel
+boys	215	662	Cons. Round 3	1	F	7-1	Marcus	Brooks	Fremont  (Sunnyvale)	Eduardo	Alvarez	Orland
+boys	215	663	Cons. Round 3	1	F	3-0	Logan	Nicholson	Clovis	Jaedyn	Vang	Buhach Colony
+boys	215	664	Cons. Round 3	1	F	13-0	Riley	Scilingo	Santa Clara Senior	Fernando	Herrera	Kathleen MacDonald High School
+boys	215	665	Cons. Round 3	1	D	14-11	David	Gusimat	John H Pitman	Juan	Hernandez	Bear Creek
+boys	215	666	Cons. Round 3	1	F	2-5	Bradley	Galang	El Camino  (South San Francisco)	Benjamin	Zubar	Santa Teresa
+boys	215	703	Semifinal	0	F	3-0	Brian	Haran	Gilroy	Oscar	Hernandez	Alisal
+boys	215	704	Semifinal	0	F	3-1	Troy	Roser	Hillsdale	Luke	Borelli	Los Banos
+boys	215	771	Cons. Round 4	1	F	8-3	Luke	Borelli	Los Banos	Victor	Lopez Villatoro	Fremont  (Sunnyvale)
+boys	215	772	Cons. Round 4	1	F	7-0	Marcus	Brooks	Fremont  (Sunnyvale)	Oscar	Hernandez	Alisal
+boys	215	773	Cons. Round 4	1	F	6-0	Riley	Scilingo	Santa Clara Senior	Logan	Nicholson	Clovis
+boys	215	774	Cons. Round 4	1	F	4-1	Bradley	Galang	El Camino  (South San Francisco)	David	Gusimat	John H Pitman
+boys	215	809	Consolation 1st	1	M	12-4	Riley	Scilingo	Santa Clara Senior	Bradley	Galang	El Camino  (South San Francisco)
+boys	215	825	1st Place Match	0	T	21-5	Brian	Haran	Gilroy	Troy	Roser	Hillsdale
+boys	215	839	3rd Place Match	1	F	4-0	Luke	Borelli	Los Banos	Marcus	Brooks	Fremont  (Sunnyvale)
+boys	215	853	5th Place Match	1	F	3-0	Victor	Lopez Villatoro	Fremont  (Sunnyvale)	Oscar	Hernandez	Alisal
+boys	285	95	Champ. Prelim.	0	F	6-1	Leo	San Miguel	Hollister High School	Ray	Carona	John H Pitman
+boys	285	96	Champ. Prelim.	0	F	3-0	Alexander	Noto-Hagan	Carmel	Ayden	Hardin	Monterey
+boys	285	282	Champ. Round 1	0	F	10-1	Andrew	Arroyo	Clovis	Emmanuel	Alvarado Maya	Los Banos
+boys	285	283	Champ. Round 1	0	F	3-0	Vince	Agbalog	Gilroy	Robert	Kocsy	Palo Alto Hs
+boys	285	284	Champ. Round 1	0	F	7-0	Gregory	Guzman	Lynbrook	Tristen	Clark	Los Altos
+boys	285	285	Champ. Round 1	0	F	3-0	Mateo	Jimenez	St Francis	Gabriel	Lanuza	Watsonville
+boys	285	286	Champ. Round 1	0	F	6-1	Davian	Martinez Bejarano	El Camino  (South San Francisco)	Jacob	Duarte	Alisal
+boys	285	287	Champ. Round 1	0	F	3-0	Robert	Fakava Ma	Hillsdale	Jordan	Ferreira	Capuchino
+boys	285	288	Champ. Round 1	0	F	3-0	Leo	San Miguel	Hollister High School	Andrew	Islas	North Monterey County Hs
+boys	285	289	Champ. Round 1	0	F	0-7	Ricky	Gaoteote	St Francis	Caleb	Leahy	Archbishop Mitty
+boys	285	290	Champ. Round 1	0	F	6-0	Gabriel	Attia	San Lorenzo Valley	Jaxon	Denney	Matilda
+boys	285	291	Champ. Round 1	0	F	9-1	Yusuf	Choudhary	Cosumnes Oaks	Rory	Fox	Petaluma High Shcool
+boys	285	292	Champ. Round 1	0	F	9-1	Carlos	Lujan Jr	Kathleen MacDonald High School	John	Duffy Williams	Palo Alto Hs
+boys	285	293	Champ. Round 1	0	D	2-1	Harold	Renick	Chico	Gianluigi	Cuadra-Lopez	El Camino  (South San Francisco)
+boys	285	294	Champ. Round 1	0	F	3-0	Gregory	Varela	Los Gatos	Edward	Beard	Bear Creek
+boys	285	295	Champ. Round 1	0	F	9-0	Alexander	Noto-Hagan	Carmel	Aaron	Salinas	Buhach Colony
+boys	285	296	Champ. Round 1	0	F	7-0	Rodolfo	Reese Moreno III	Los Banos	Carlos	Cristerna Benitez	Aragon
+boys	285	297	Champ. Round 1	0	INJ	18-4	Solomon	Zumbado	Junipero Serra	Todd	Caloiaro	Hollister High School
+boys	285	336	Cons. Prelim.	1	F	3-0	Ray	Carona	John H Pitman	John	Duffy Williams	Palo Alto Hs
+boys	285	337	Cons. Prelim.	1	D	7-5	Ayden	Hardin	Monterey	Tristen	Clark	Los Altos
+boys	285	525	Champ. Round 2	0	F	9-0	Andrew	Arroyo	Clovis	Vince	Agbalog	Gilroy
+boys	285	526	Champ. Round 2	0	F	6-1	Mateo	Jimenez	St Francis	Gregory	Guzman	Lynbrook
+boys	285	527	Champ. Round 2	0	F	3-0	Davian	Martinez Bejarano	El Camino  (South San Francisco)	Robert	Fakava Ma	Hillsdale
+boys	285	528	Champ. Round 2	0	F	6-1	Ricky	Gaoteote	St Francis	Leo	San Miguel	Hollister High School
+boys	285	529	Champ. Round 2	0	F	13-2	Gabriel	Attia	San Lorenzo Valley	Yusuf	Choudhary	Cosumnes Oaks
+boys	285	530	Champ. Round 2	0	F	10-4	Harold	Renick	Chico	Carlos	Lujan Jr	Kathleen MacDonald High School
+boys	285	531	Champ. Round 2	0	D	3-0	Gregory	Varela	Los Gatos	Alexander	Noto-Hagan	Carmel
+boys	285	532	Champ. Round 2	0	F	9-2	Solomon	Zumbado	Junipero Serra	Rodolfo	Reese Moreno III	Los Banos
+boys	285	533	Cons. Round 1	1	F	6-0	Emmanuel	Alvarado Maya	Los Banos	Robert	Kocsy	Palo Alto Hs
+boys	285	534	Cons. Round 1	1	F	6-0	Gabriel	Lanuza	Watsonville	Ayden	Hardin	Monterey
+boys	285	535	Cons. Round 1	1	F	8-0	Jacob	Duarte	Alisal	Jordan	Ferreira	Capuchino
+boys	285	536	Cons. Round 1	1	F	9-7	Andrew	Islas	North Monterey County Hs	Caleb	Leahy	Archbishop Mitty
+boys	285	537	Cons. Round 1	1	F	3-0	Jaxon	Denney	Matilda	Rory	Fox	Petaluma High Shcool
+boys	285	538	Cons. Round 1	1	F	14-2	Gianluigi	Cuadra-Lopez	El Camino  (South San Francisco)	Ray	Carona	John H Pitman
+boys	285	539	Cons. Round 1	1	F	13-2	Aaron	Salinas	Buhach Colony	Edward	Beard	Bear Creek
+boys	285	540	Cons. Round 1	1	F	2-0	Carlos	Cristerna Benitez	Aragon	Todd	Caloiaro	Hollister High School
+boys	285	667	Quarterfinal	0	F	5-0	Andrew	Arroyo	Clovis	Mateo	Jimenez	St Francis
+boys	285	668	Quarterfinal	0	D	4-1	Ricky	Gaoteote	St Francis	Davian	Martinez Bejarano	El Camino  (South San Francisco)
+boys	285	669	Quarterfinal	0	F	3-0	Gabriel	Attia	San Lorenzo Valley	Harold	Renick	Chico
+boys	285	670	Quarterfinal	0	F	6-1	Solomon	Zumbado	Junipero Serra	Gregory	Varela	Los Gatos
+boys	285	671	Cons. Round 2	1	M	15-3	Vince	Agbalog	Gilroy	Gregory	Guzman	Lynbrook
+boys	285	672	Cons. Round 2	1	F	10-1	Leo	San Miguel	Hollister High School	Robert	Fakava Ma	Hillsdale
+boys	285	673	Cons. Round 2	1	M	13-2	Yusuf	Choudhary	Cosumnes Oaks	Carlos	Lujan Jr	Kathleen MacDonald High School
+boys	285	674	Cons. Round 2	1	F	6-0	Alexander	Noto-Hagan	Carmel	Rodolfo	Reese Moreno III	Los Banos
+boys	285	675	Cons. Round 2	1	F	3-0	Emmanuel	Alvarado Maya	Los Banos	Gabriel	Lanuza	Watsonville
+boys	285	676	Cons. Round 2	1	F	4-5	Jacob	Duarte	Alisal	Andrew	Islas	North Monterey County Hs
+boys	285	677	Cons. Round 2	1	M	12-0	Jaxon	Denney	Matilda	Gianluigi	Cuadra-Lopez	El Camino  (South San Francisco)
+boys	285	678	Cons. Round 2	1	F	6-2	Aaron	Salinas	Buhach Colony	Carlos	Cristerna Benitez	Aragon
+boys	285	705	Semifinal	0	F	3-0	Andrew	Arroyo	Clovis	Ricky	Gaoteote	St Francis
+boys	285	706	Semifinal	0	D	7-4	Solomon	Zumbado	Junipero Serra	Gabriel	Attia	San Lorenzo Valley
+boys	285	775	Cons. Round 3	1	D	7-6	Mateo	Jimenez	St Francis	Davian	Martinez Bejarano	El Camino  (South San Francisco)
+boys	285	776	Cons. Round 3	1	D	2-0	Gregory	Varela	Los Gatos	Harold	Renick	Chico
+boys	285	777	Cons. Round 3	1	F	12-2	Vince	Agbalog	Gilroy	Leo	San Miguel	Hollister High School
+boys	285	778	Cons. Round 3	1	F	2-0	Yusuf	Choudhary	Cosumnes Oaks	Alexander	Noto-Hagan	Carmel
+boys	285	779	Cons. Round 3	1	F	6-0	Emmanuel	Alvarado Maya	Los Banos	Jacob	Duarte	Alisal
+boys	285	780	Cons. Round 3	1	F	4-0	Jaxon	Denney	Matilda	Aaron	Salinas	Buhach Colony
+boys	285	810	Consolation 1st	1	F	5-7	Vince	Agbalog	Gilroy	Yusuf	Choudhary	Cosumnes Oaks
+boys	285	811	Consolation 1st	1	F	4-0	Jaxon	Denney	Matilda	Emmanuel	Alvarado Maya	Los Banos
+boys	285	812	7th Place Match	1	F	3-0	Davian	Martinez Bejarano	El Camino  (South San Francisco)	Harold	Renick	Chico
+boys	285	826	1st Place Match	0	M	13-4	Andrew	Arroyo	Clovis	Solomon	Zumbado	Junipero Serra
+boys	285	840	3rd Place Match	1	F	3-2	Gabriel	Attia	San Lorenzo Valley	Ricky	Gaoteote	St Francis
+boys	285	854	5th Place Match	1	D	1-0	Mateo	Jimenez	St Francis	Gregory	Varela	Los Gatos

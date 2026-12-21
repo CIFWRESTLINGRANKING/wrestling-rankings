@@ -1,0 +1,865 @@
+# event: 10th annual R.M. PARKS (Monache High School, Porterville)
+# date: 2026-12-04
+# source: flowrestling event-hub 16453154, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+# note: classes ran 1 lb over (growth allowance); mapped to the standard class
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	F	9-4	Liliana	Jara	FARMERSVILLE	Oaklynn	Dickey	SIERRA PACIFIC
+girls	100	2	Champ. Round 1	0	F	4-0	America	Torres	SUNNYSIDE	Aailyah	Sturdivant	LANCASTER
+girls	100	3	Champ. Round 1	0	F	3-0	Brianna	Salazar-Morales	CENTENNIAL	Aaliyah	Mota	EL DIAMANTE
+girls	100	4	Champ. Round 1	0	F	6-3	Kaitlyn	Arevalo	MISSION OAK	Laliah	Barragan	BIRMINGHAM CHARTER
+girls	100	5	Champ. Round 1	0	F	8-0	Evelyn	Rangel	CENTRAL	Blanca	Antionio-Guzman	MT WHITNEY
+girls	100	6	Champ. Round 1	0	T	18-3	Melanie	Perez	CENTENNIAL	briana	Bugarin	HIGHLAND
+girls	100	7	Champ. Round 1	0	F	3-0	Valeria	Gonzalez	LANCASTER	Kenna	Brooks	CENTENNIAL
+girls	100	8	Champ. Round 1	0	F	6-0	Phoebe	Timm	DEL ORO	Aubrey	Brambila Osornia	STOCKDALE
+girls	100	9	Champ. Round 1	0	F	11-2	Rhiannon	Bentello	FOOTHILL	Jazlyn	Gonzalez	Monache
+girls	100	31	Champ. Round 2	0	F	3-0	Marluna	Hernandez Sandoval	Alisal	Liliana	Jara	FARMERSVILLE
+girls	100	32	Champ. Round 2	0	F	9-1	Shila	Banda	FOOTHILL	Mahkayla	Coronado	RIDGEVIEW
+girls	100	33	Champ. Round 2	0	F	5-0	Ariannie	Lopez	HIGHLAND	America	Torres	SUNNYSIDE
+girls	100	34	Champ. Round 2	0	F	10-0	Elana	Soltero	RIGHETTI	Aaliyah	Jordan Velasco	Chavez collegiate
+girls	100	35	Champ. Round 2	0	F	11-2	Liseth	Beltran	BULLARD	Berina	Hunter	LINCOLN
+girls	100	36	Champ. Round 2	0	F	7-0	Zada	Contreras	SANGER	Brianna	Salazar-Morales	CENTENNIAL
+girls	100	37	Champ. Round 2	0	F	3-0	Kaitlyn	Arevalo	MISSION OAK	Emily	Cendajas	HIGHLAND
+girls	100	38	Champ. Round 2	0	F	3-0	Elizabeth	Guadarrama	GRANITE HILLS	Cailian	Marsola	SOUTH HILLS
+girls	100	39	Champ. Round 2	0	F	3-0	Evelyn	Rangel	CENTRAL	Samantha	Duran	SANGER
+girls	100	40	Champ. Round 2	0	F	7-0	Angelly	Perez	GRANITE HILLS	Delilah	Schmitt	HANFORD
+girls	100	41	Champ. Round 2	0	F	3-0	Isabella	Trejo Dominguez	PACIFICA	Melanie	Perez	CENTENNIAL
+girls	100	42	Champ. Round 2	0	F	3-0	Valeria	Gonzalez	LANCASTER	Maria	Sahagun	REDWOOD
+girls	100	43	Champ. Round 2	0	F	10-0	Phoebe	Timm	DEL ORO	Leilani	Ulyanna Valencia	REEDLEY
+girls	100	44	Champ. Round 2	0	F	11-7	Marissa	Lozano	EL DIAMANTE	Luaren	Carrilllo-Cisnernos	SOUTH HILLS
+girls	100	45	Champ. Round 2	0	F	8-0	Rhiannon	Bentello	FOOTHILL	kaileen	Robles	TULARE UNION
+girls	100	46	Champ. Round 2	0	F	14-9	Rosalee	Varela	ETIWANDA	Alice	Musutsubo	Edison
+girls	100	220	Cons. Round 2	1	M	20-7	Alice	Musutsubo	Edison	Oaklynn	Dickey	SIERRA PACIFIC
+girls	100	221	Cons. Round 2	1	F	3-0	Luaren	Carrilllo-Cisnernos	SOUTH HILLS	Aailyah	Sturdivant	LANCASTER
+girls	100	222	Cons. Round 2	1	F	3-0	Aaliyah	Mota	EL DIAMANTE	Melanie	Perez	CENTENNIAL
+girls	100	223	Cons. Round 2	1	F	10-0	Delilah	Schmitt	HANFORD	Laliah	Barragan	BIRMINGHAM CHARTER
+girls	100	224	Cons. Round 2	1	F	3-0	Blanca	Antionio-Guzman	MT WHITNEY	Cailian	Marsola	SOUTH HILLS
+girls	100	225	Cons. Round 2	1	F	3-1	Brianna	Salazar-Morales	CENTENNIAL	briana	Bugarin	HIGHLAND
+girls	100	226	Cons. Round 2	1	F	3-0	Berina	Hunter	LINCOLN	Kenna	Brooks	CENTENNIAL
+girls	100	227	Cons. Round 2	1	F	3-0	Aubrey	Brambila Osornia	STOCKDALE	Aaliyah	Jordan Velasco	Chavez collegiate
+girls	100	228	Cons. Round 2	1	F	3-0	Jazlyn	Gonzalez	Monache	Mahkayla	Coronado	RIDGEVIEW
+girls	100	250	Champ. Round 3	0	F	5-0	Marluna	Hernandez Sandoval	Alisal	Shila	Banda	FOOTHILL
+girls	100	251	Champ. Round 3	0	F	11-2	Elana	Soltero	RIGHETTI	Ariannie	Lopez	HIGHLAND
+girls	100	252	Champ. Round 3	0	F	6-1	Zada	Contreras	SANGER	Liseth	Beltran	BULLARD
+girls	100	253	Champ. Round 3	0	F	12-0	Elizabeth	Guadarrama	GRANITE HILLS	Kaitlyn	Arevalo	MISSION OAK
+girls	100	254	Champ. Round 3	0	F	6-1	Evelyn	Rangel	CENTRAL	Angelly	Perez	GRANITE HILLS
+girls	100	255	Champ. Round 3	0	F	5-3	Valeria	Gonzalez	LANCASTER	Isabella	Trejo Dominguez	PACIFICA
+girls	100	256	Champ. Round 3	0	M	13-4	Phoebe	Timm	DEL ORO	Marissa	Lozano	EL DIAMANTE
+girls	100	257	Champ. Round 3	0	F	12-21	Rhiannon	Bentello	FOOTHILL	Rosalee	Varela	ETIWANDA
+girls	100	258	Cons. Round 3	1	F	7-0	Alice	Musutsubo	Edison	kaileen	Robles	TULARE UNION
+girls	100	259	Cons. Round 3	1	F	5-4	Leilani	Ulyanna Valencia	REEDLEY	Luaren	Carrilllo-Cisnernos	SOUTH HILLS
+girls	100	260	Cons. Round 3	1	F	6-0	Aaliyah	Mota	EL DIAMANTE	Maria	Sahagun	REDWOOD
+girls	100	261	Cons. Round 3	1	F	8-7	Samantha	Duran	SANGER	Delilah	Schmitt	HANFORD
+girls	100	262	Cons. Round 3	1	F	5-0	Blanca	Antionio-Guzman	MT WHITNEY	Emily	Cendajas	HIGHLAND
+girls	100	263	Cons. Round 3	1	F	8-0	Berina	Hunter	LINCOLN	Brianna	Salazar-Morales	CENTENNIAL
+girls	100	264	Cons. Round 3	1	F	3-0	Aubrey	Brambila Osornia	STOCKDALE	America	Torres	SUNNYSIDE
+girls	100	265	Cons. Round 3	1	F	9-3	Jazlyn	Gonzalez	Monache	Liliana	Jara	FARMERSVILLE
+girls	100	447	Cons. Round 4	1	F	4-8	Liseth	Beltran	BULLARD	Alice	Musutsubo	Edison
+girls	100	448	Cons. Round 4	1	F	3-1	Kaitlyn	Arevalo	MISSION OAK	Leilani	Ulyanna Valencia	REEDLEY
+girls	100	449	Cons. Round 4	1	F	10-8	Aaliyah	Mota	EL DIAMANTE	Shila	Banda	FOOTHILL
+girls	100	450	Cons. Round 4	1	F	3-0	Ariannie	Lopez	HIGHLAND	Samantha	Duran	SANGER
+girls	100	451	Cons. Round 4	1	F	12-6	Blanca	Antionio-Guzman	MT WHITNEY	Marissa	Lozano	EL DIAMANTE
+girls	100	452	Cons. Round 4	1	F	12-1	Rosalee	Varela	ETIWANDA	Berina	Hunter	LINCOLN
+girls	100	453	Cons. Round 4	1	D	13-6	Aubrey	Brambila Osornia	STOCKDALE	Angelly	Perez	GRANITE HILLS
+girls	100	454	Cons. Round 4	1	F	0-10	Jazlyn	Gonzalez	Monache	Isabella	Trejo Dominguez	PACIFICA
+girls	100	551	Quarterfinal	0	F	8-0	Elana	Soltero	RIGHETTI	Marluna	Hernandez Sandoval	Alisal
+girls	100	552	Quarterfinal	0	F	10-0	Zada	Contreras	SANGER	Elizabeth	Guadarrama	GRANITE HILLS
+girls	100	553	Quarterfinal	0	F	4-13	Valeria	Gonzalez	LANCASTER	Evelyn	Rangel	CENTRAL
+girls	100	554	Quarterfinal	0	F	16-2	Rhiannon	Bentello	FOOTHILL	Phoebe	Timm	DEL ORO
+girls	100	555	Cons. Round 5	1	F	2-5	Liseth	Beltran	BULLARD	Kaitlyn	Arevalo	MISSION OAK
+girls	100	556	Cons. Round 5	1	F	3-0	Ariannie	Lopez	HIGHLAND	Aaliyah	Mota	EL DIAMANTE
+girls	100	557	Cons. Round 5	1	F	3-0	Rosalee	Varela	ETIWANDA	Blanca	Antionio-Guzman	MT WHITNEY
+girls	100	558	Cons. Round 5	1	F	6-0	Aubrey	Brambila Osornia	STOCKDALE	Jazlyn	Gonzalez	Monache
+girls	100	663	Cons. Round 6	1	F	4-0	Evelyn	Rangel	CENTRAL	Liseth	Beltran	BULLARD
+girls	100	664	Cons. Round 6	1	F	3-0	Phoebe	Timm	DEL ORO	Ariannie	Lopez	HIGHLAND
+girls	100	665	Cons. Round 6	1	F	6-0	Rosalee	Varela	ETIWANDA	Marluna	Hernandez Sandoval	Alisal
+girls	100	666	Cons. Round 6	1	T	18-0	Aubrey	Brambila Osornia	STOCKDALE	Elizabeth	Guadarrama	GRANITE HILLS
+girls	100	719	Semifinal	0	M	13-3	Elana	Soltero	RIGHETTI	Zada	Contreras	SANGER
+girls	100	720	Semifinal	0	T	21-2	Rhiannon	Bentello	FOOTHILL	Valeria	Gonzalez	LANCASTER
+girls	100	721	Cons. Round 7	1	D	12-9	Phoebe	Timm	DEL ORO	Evelyn	Rangel	CENTRAL
+girls	100	722	Cons. Round 7	1	D	9-7	Aubrey	Brambila Osornia	STOCKDALE	Rosalee	Varela	ETIWANDA
+girls	100	775	Cons. Semi	1	F	12-5	Zada	Contreras	SANGER	Phoebe	Timm	DEL ORO
+girls	100	776	Cons. Semi	1	F	6-2	Aubrey	Brambila Osornia	STOCKDALE	Valeria	Gonzalez	LANCASTER
+girls	100	803	1st Place Match	0	INJ	0-0	Elana	Soltero	RIGHETTI	Rhiannon	Bentello	FOOTHILL
+girls	100	804	3rd Place Match	1	F	5-0	Zada	Contreras	SANGER	Aubrey	Brambila Osornia	STOCKDALE
+girls	100	805	5th Place Match	1	F	5-3	Phoebe	Timm	DEL ORO	Valeria	Gonzalez	LANCASTER
+girls	100	806	7th Place Match	1	F	3-0	Rosalee	Varela	ETIWANDA	Evelyn	Rangel	CENTRAL
+girls	105	47	Champ. Round 2	0	T	16-0	Ellie	Hernandez	REDWOOD	Aileen	Silva	REEDLEY
+girls	105	48	Champ. Round 2	0	F	5-2	Melenee	Perico	LEMOORE	Victoria	Pinedo	FRONTIER
+girls	105	49	Champ. Round 2	0	T	19-3	Myah	Benevidez	Monache	Analiyah	Boonsalat-To	LINCOLN
+girls	105	50	Champ. Round 2	0	F	3-0	Alicia	Hurtado	SUNNYSIDE	Ava	Villa	TULARE UNION
+girls	105	51	Champ. Round 2	0	T	24-8	Mikaela	De Guzman	ORANGE VISTA	Amarise	Pecina	SANGER
+girls	105	52	Champ. Round 2	0	F	3-0	Angel	Ho	Clovis West	Kailyn	Kim	Chavez collegiate
+girls	105	53	Champ. Round 2	0	F	7-0	Rosa	Suarez-Rodriguez	RIGHETTI	Mikayla	Tello	EL DIAMANTE
+girls	105	266	Champ. Round 3	0	T	19-2	Ellie	Hernandez	REDWOOD	Era	Hasani	BIRMINGHAM CHARTER
+girls	105	267	Champ. Round 3	0	F	11-0	Emily	Gallegos	PACIFICA	Melenee	Perico	LEMOORE
+girls	105	268	Champ. Round 3	0	F	7-5	Alina	Espinola	CHOWCHILLA	Julissa	Lara	Chavez collegiate
+girls	105	269	Champ. Round 3	0	F	3-0	Myah	Benevidez	Monache	Daniella	Velasquez	CARUTHERS
+girls	105	270	Champ. Round 3	0	T	19-4	Gabriella	Lemus	CLOVIS	Alicia	Hurtado	SUNNYSIDE
+girls	105	271	Champ. Round 3	0	F	6-1	Mikaela	De Guzman	ORANGE VISTA	Trinity	Morales	Monache
+girls	105	272	Champ. Round 3	0	M	18-8	Kayden	Velasquez	SANGER WEST	Angel	Ho	Clovis West
+girls	105	273	Champ. Round 3	0	F	3-0	Rosa	Suarez-Rodriguez	RIGHETTI	Annalee	Guzman	HANFORD
+girls	105	455	Cons. Round 4	1	F	6-0	Julissa	Lara	Chavez collegiate	Mikayla	Tello	EL DIAMANTE
+girls	105	456	Cons. Round 4	1	F	3-0	Daniella	Velasquez	CARUTHERS	Kailyn	Kim	Chavez collegiate
+girls	105	457	Cons. Round 4	1	F	3-0	Era	Hasani	BIRMINGHAM CHARTER	Amarise	Pecina	SANGER
+girls	105	458	Cons. Round 4	1	M	14-5	Melenee	Perico	LEMOORE	Ava	Villa	TULARE UNION
+girls	105	459	Cons. Round 4	1	F	6-0	Analiyah	Boonsalat-To	LINCOLN	Angel	Ho	Clovis West
+girls	105	460	Cons. Round 4	1	F	0-3	Alicia	Hurtado	SUNNYSIDE	Victoria	Pinedo	FRONTIER
+girls	105	461	Cons. Round 4	1	T	15-0	Trinity	Morales	Monache	Aileen	Silva	REEDLEY
+girls	105	559	Quarterfinal	0	T	16-0	Ellie	Hernandez	REDWOOD	Emily	Gallegos	PACIFICA
+girls	105	560	Quarterfinal	0	F	8-2	Myah	Benevidez	Monache	Alina	Espinola	CHOWCHILLA
+girls	105	561	Quarterfinal	0	F	13-1	Gabriella	Lemus	CLOVIS	Mikaela	De Guzman	ORANGE VISTA
+girls	105	562	Quarterfinal	0	F	3-0	Rosa	Suarez-Rodriguez	RIGHETTI	Kayden	Velasquez	SANGER WEST
+girls	105	563	Cons. Round 5	1	FF	0-0	Julissa	Lara	Chavez collegiate	Daniella	Velasquez	CARUTHERS
+girls	105	564	Cons. Round 5	1	F	3-0	Era	Hasani	BIRMINGHAM CHARTER	Melenee	Perico	LEMOORE
+girls	105	565	Cons. Round 5	1	F	9-1	Analiyah	Boonsalat-To	LINCOLN	Annalee	Guzman	HANFORD
+girls	105	566	Cons. Round 5	1	F	8-3	Trinity	Morales	Monache	Alicia	Hurtado	SUNNYSIDE
+girls	105	667	Cons. Round 6	1	F	8-3	Mikaela	De Guzman	ORANGE VISTA	Julissa	Lara	Chavez collegiate
+girls	105	668	Cons. Round 6	1	F	9-0	Era	Hasani	BIRMINGHAM CHARTER	Kayden	Velasquez	SANGER WEST
+girls	105	669	Cons. Round 6	1	M	15-2	Analiyah	Boonsalat-To	LINCOLN	Emily	Gallegos	PACIFICA
+girls	105	670	Cons. Round 6	1	F	10-6	Trinity	Morales	Monache	Alina	Espinola	CHOWCHILLA
+girls	105	723	Semifinal	0	F	10-4	Myah	Benevidez	Monache	Ellie	Hernandez	REDWOOD
+girls	105	724	Semifinal	0	F	15-4	Gabriella	Lemus	CLOVIS	Rosa	Suarez-Rodriguez	RIGHETTI
+girls	105	725	Cons. Round 7	1	F	3-7	Era	Hasani	BIRMINGHAM CHARTER	Mikaela	De Guzman	ORANGE VISTA
+girls	105	726	Cons. Round 7	1	F	6-6	Analiyah	Boonsalat-To	LINCOLN	Trinity	Morales	Monache
+girls	105	777	Cons. Semi	1	F	5-4	Era	Hasani	BIRMINGHAM CHARTER	Ellie	Hernandez	REDWOOD
+girls	105	778	Cons. Semi	1	M	15-3	Rosa	Suarez-Rodriguez	RIGHETTI	Analiyah	Boonsalat-To	LINCOLN
+girls	105	807	1st Place Match	0	T	16-0	Gabriella	Lemus	CLOVIS	Myah	Benevidez	Monache
+girls	105	808	3rd Place Match	1	F	3-0	Era	Hasani	BIRMINGHAM CHARTER	Rosa	Suarez-Rodriguez	RIGHETTI
+girls	105	809	5th Place Match	1	F	2-0	Ellie	Hernandez	REDWOOD	Analiyah	Boonsalat-To	LINCOLN
+girls	105	810	7th Place Match	1	F	3-0	Mikaela	De Guzman	ORANGE VISTA	Trinity	Morales	Monache
+girls	110	54	Champ. Round 2	0	F	3-0	Leia	Keophilavanh	BULLARD	Makayla	Clark	DEL ORO
+girls	110	55	Champ. Round 2	0	F	3-1	Miranda	Padilla Gutierrez	HIGHLAND	Gemma	Arreola	SANGER
+girls	110	56	Champ. Round 2	0	F	7-0	Natalie	Macias	Chavez collegiate	Kaylee	Lara	FIREBAUGH
+girls	110	57	Champ. Round 2	0	F	3-0	Stella	Marquez	TULARE WESTERN	Eliana	Cantoriano	SUNNYSIDE
+girls	110	58	Champ. Round 2	0	F	3-0	Evangelina	Morales	Monache	Jazmine	Renteria	STOCKDALE
+girls	110	59	Champ. Round 2	0	F	3-0	Elisa	Garcia	HANFORD	Emely	Escobar	BIRMINGHAM CHARTER
+girls	110	60	Champ. Round 2	0	F	3-0	Isabella	Munguia	RIGHETTI	Leslie	Montano	REEDLEY
+girls	110	61	Champ. Round 2	0	F	3-0	Jaylene	Reyes	SANGER	Ximena	Contreras	RIDGEVIEW
+girls	110	62	Champ. Round 2	0	F	2-6	Erabella	Castro	MISSION OAK	Miranda	Lopez	SELMA
+girls	110	63	Champ. Round 2	0	F	10-1	Kathlene	Suarez	SOUTH HILLS	Aliyah	Celio	FOOTHILL
+girls	110	64	Champ. Round 2	0	F	3-0	Andrea	Hernandez	Matilda Torres	Noreen	Noriga	Chavez collegiate
+girls	110	65	Champ. Round 2	0	F	6-0	Jayleen	Quenga	Clovis West	Audra	Respicio	LINCOLN
+girls	110	66	Champ. Round 2	0	F	2-3	Brianna	Hawkins	LEMOORE	Genesis	Mendoza	FRONTIER
+girls	110	67	Champ. Round 2	0	F	7-10	Ximena	Moreno	SANGER	Estrella	Olivera	FARMERSVILLE
+girls	110	68	Champ. Round 2	0	F	7-0	Cielo	Razon	Clovis West	Yocelin	Martinez	PORTERVILLE
+girls	110	69	Champ. Round 2	0	F	14-0	Serineh	Crane	BIRMINGHAM CHARTER	Vianna	Gonzalez	CENTENNIAL
+girls	110	274	Champ. Round 3	0	F	3-0	Miranda	Padilla Gutierrez	HIGHLAND	Leia	Keophilavanh	BULLARD
+girls	110	275	Champ. Round 3	0	F	3-0	Stella	Marquez	TULARE WESTERN	Natalie	Macias	Chavez collegiate
+girls	110	276	Champ. Round 3	0	F	3-0	Evangelina	Morales	Monache	Elisa	Garcia	HANFORD
+girls	110	277	Champ. Round 3	0	D	10-6	Isabella	Munguia	RIGHETTI	Jaylene	Reyes	SANGER
+girls	110	278	Champ. Round 3	0	D	12-7	Erabella	Castro	MISSION OAK	Kathlene	Suarez	SOUTH HILLS
+girls	110	279	Champ. Round 3	0	F	6-1	Jayleen	Quenga	Clovis West	Andrea	Hernandez	Matilda Torres
+girls	110	280	Champ. Round 3	0	F	3-0	Brianna	Hawkins	LEMOORE	Ximena	Moreno	SANGER
+girls	110	281	Champ. Round 3	0	F	6-1	Serineh	Crane	BIRMINGHAM CHARTER	Cielo	Razon	Clovis West
+girls	110	282	Cons. Round 3	1	F	17-3	Vianna	Gonzalez	CENTENNIAL	Yocelin	Martinez	PORTERVILLE
+girls	110	283	Cons. Round 3	1	F	6-0	Genesis	Mendoza	FRONTIER	Estrella	Olivera	FARMERSVILLE
+girls	110	284	Cons. Round 3	1	F	3-0	Audra	Respicio	LINCOLN	Noreen	Noriga	Chavez collegiate
+girls	110	285	Cons. Round 3	1	F	6-1	Miranda	Lopez	SELMA	Aliyah	Celio	FOOTHILL
+girls	110	286	Cons. Round 3	1	F	7-4	Leslie	Montano	REEDLEY	Ximena	Contreras	RIDGEVIEW
+girls	110	287	Cons. Round 3	1	F	10-3	Jazmine	Renteria	STOCKDALE	Emely	Escobar	BIRMINGHAM CHARTER
+girls	110	288	Cons. Round 3	1	F	3-0	Eliana	Cantoriano	SUNNYSIDE	Kaylee	Lara	FIREBAUGH
+girls	110	289	Cons. Round 3	1	F	3-0	Gemma	Arreola	SANGER	Makayla	Clark	DEL ORO
+girls	110	462	Cons. Round 4	1	F	8-3	Vianna	Gonzalez	CENTENNIAL	Elisa	Garcia	HANFORD
+girls	110	463	Cons. Round 4	1	F	7-0	Jaylene	Reyes	SANGER	Genesis	Mendoza	FRONTIER
+girls	110	464	Cons. Round 4	1	F	2-3	Leia	Keophilavanh	BULLARD	Audra	Respicio	LINCOLN
+girls	110	465	Cons. Round 4	1	F	9-0	Miranda	Lopez	SELMA	Natalie	Macias	Chavez collegiate
+girls	110	466	Cons. Round 4	1	F	3-0	Ximena	Moreno	SANGER	Leslie	Montano	REEDLEY
+girls	110	467	Cons. Round 4	1	F	3-0	Cielo	Razon	Clovis West	Jazmine	Renteria	STOCKDALE
+girls	110	468	Cons. Round 4	1	F	3-0	Kathlene	Suarez	SOUTH HILLS	Eliana	Cantoriano	SUNNYSIDE
+girls	110	469	Cons. Round 4	1	F	6-1	Gemma	Arreola	SANGER	Andrea	Hernandez	Matilda Torres
+girls	110	567	Quarterfinal	0	F	3-0	Miranda	Padilla Gutierrez	HIGHLAND	Stella	Marquez	TULARE WESTERN
+girls	110	568	Quarterfinal	0	F	3-0	Evangelina	Morales	Monache	Isabella	Munguia	RIGHETTI
+girls	110	569	Quarterfinal	0	F	5-0	Jayleen	Quenga	Clovis West	Erabella	Castro	MISSION OAK
+girls	110	570	Quarterfinal	0	F	3-0	Serineh	Crane	BIRMINGHAM CHARTER	Brianna	Hawkins	LEMOORE
+girls	110	571	Cons. Round 5	1	F	3-2	Vianna	Gonzalez	CENTENNIAL	Jaylene	Reyes	SANGER
+girls	110	572	Cons. Round 5	1	F	9-2	Leia	Keophilavanh	BULLARD	Miranda	Lopez	SELMA
+girls	110	573	Cons. Round 5	1	F	5-7	Cielo	Razon	Clovis West	Ximena	Moreno	SANGER
+girls	110	574	Cons. Round 5	1	F	3-0	Kathlene	Suarez	SOUTH HILLS	Gemma	Arreola	SANGER
+girls	110	671	Cons. Round 6	1	M	11-3	Erabella	Castro	MISSION OAK	Vianna	Gonzalez	CENTENNIAL
+girls	110	672	Cons. Round 6	1	T	16-0	Leia	Keophilavanh	BULLARD	Brianna	Hawkins	LEMOORE
+girls	110	673	Cons. Round 6	1	F	3-3	Cielo	Razon	Clovis West	Stella	Marquez	TULARE WESTERN
+girls	110	674	Cons. Round 6	1	D	10-4	Isabella	Munguia	RIGHETTI	Kathlene	Suarez	SOUTH HILLS
+girls	110	727	Semifinal	0	F	3-0	Miranda	Padilla Gutierrez	HIGHLAND	Evangelina	Morales	Monache
+girls	110	728	Semifinal	0	D	9-3	Serineh	Crane	BIRMINGHAM CHARTER	Jayleen	Quenga	Clovis West
+girls	110	729	Cons. Round 7	1	D	10-6	Erabella	Castro	MISSION OAK	Leia	Keophilavanh	BULLARD
+girls	110	730	Cons. Round 7	1	F	6-0	Isabella	Munguia	RIGHETTI	Cielo	Razon	Clovis West
+girls	110	779	Cons. Semi	1	D	3-0	Erabella	Castro	MISSION OAK	Evangelina	Morales	Monache
+girls	110	780	Cons. Semi	1	F	5-0	Jayleen	Quenga	Clovis West	Isabella	Munguia	RIGHETTI
+girls	110	811	1st Place Match	0	M	11-0	Serineh	Crane	BIRMINGHAM CHARTER	Miranda	Padilla Gutierrez	HIGHLAND
+girls	110	812	3rd Place Match	1	F	3-0	Jayleen	Quenga	Clovis West	Erabella	Castro	MISSION OAK
+girls	110	813	5th Place Match	1	F	0-0	Evangelina	Morales	Monache	Isabella	Munguia	RIGHETTI
+girls	110	814	7th Place Match	1	D	8-2	Cielo	Razon	Clovis West	Leia	Keophilavanh	BULLARD
+girls	115	70	Champ. Round 2	0	F	13-2	Kimberlynn	Rosario	BAKERSFIELD	Estefanny	Ortiz	FARMERSVILLE
+girls	115	71	Champ. Round 2	0	F	3-0	Charlie	Kuntz	Liberty	Ruby	Diaz	SELMA
+girls	115	72	Champ. Round 2	0	FF	0-0	Eva	Young	DEL ORO	Isabella	Villarreal	BULLARD
+girls	115	73	Champ. Round 2	0	F	3-0	Melrose	Calabitin	Monache	Katelyn	Rios	MISSION OAK
+girls	115	74	Champ. Round 2	0	F	6-0	Bella	Reyes	HIGHLAND	Riley	Berhe	CENTENNIAL
+girls	115	75	Champ. Round 2	0	F	2-3	Delilah	Rodriguez	CARUTHERS	Genesis	Covarrubas	HANFORD
+girls	115	76	Champ. Round 2	0	F	3-0	Lia	Stenger	ETIWANDA	Neveah	Perez	CENTRAL
+girls	115	77	Champ. Round 2	0	T	15-0	Natalie	Ibarra	ORANGE VISTA	Lilian	Ellis	SANGER
+girls	115	78	Champ. Round 2	0	F	8-1	Rio	Rening	REDWOOD	Olivia	Cook	REED
+girls	115	79	Champ. Round 2	0	M	12-3	Brooklyn	Loera	SELMA	Michelle	Ortiz	BIRMINGHAM CHARTER
+girls	115	80	Champ. Round 2	0	F	0-0	Hannah	Cooks	Atascadero	Else	Rodriguez	SIERRA PACIFIC
+girls	115	81	Champ. Round 2	0	F	2-6	Elizabeth	Gomez	CHOWCHILLA	Nahomi	Ventura	SUNNYSIDE
+girls	115	82	Champ. Round 2	0	F	3-0	Alexandria	Munguia	RIGHETTI	Jillian	Morris	MT WHITNEY
+girls	115	83	Champ. Round 2	0	T	16-0	Brooklyne	Sheen	CLOVIS	Kayla	Gamboa	Chavez collegiate
+girls	115	84	Champ. Round 2	0	F	6-1	Aaliyah	Maestas	PACIFICA	Jocelyn	Mercado	FOOTHILL
+girls	115	85	Champ. Round 2	0	F	7-0	Vanessa	Rocha	Alisal	Paloma	Garcia	PORTERVILLE
+girls	115	290	Champ. Round 3	0	F	5-0	Kimberlynn	Rosario	BAKERSFIELD	Charlie	Kuntz	Liberty
+girls	115	291	Champ. Round 3	0	D	10-7	Eva	Young	DEL ORO	Melrose	Calabitin	Monache
+girls	115	292	Champ. Round 3	0	F	3-0	Bella	Reyes	HIGHLAND	Delilah	Rodriguez	CARUTHERS
+girls	115	293	Champ. Round 3	0	F	5-0	Natalie	Ibarra	ORANGE VISTA	Lia	Stenger	ETIWANDA
+girls	115	294	Champ. Round 3	0	F	11-2	Rio	Rening	REDWOOD	Brooklyn	Loera	SELMA
+girls	115	295	Champ. Round 3	0	T	18-2	Elizabeth	Gomez	CHOWCHILLA	Hannah	Cooks	Atascadero
+girls	115	296	Champ. Round 3	0	M	10-1	Alexandria	Munguia	RIGHETTI	Brooklyne	Sheen	CLOVIS
+girls	115	297	Champ. Round 3	0	D	6-3	Vanessa	Rocha	Alisal	Aaliyah	Maestas	PACIFICA
+girls	115	298	Cons. Round 3	1	T	15-0	Jocelyn	Mercado	FOOTHILL	Paloma	Garcia	PORTERVILLE
+girls	115	299	Cons. Round 3	1	F	0-0	Jillian	Morris	MT WHITNEY	Kayla	Gamboa	Chavez collegiate
+girls	115	300	Cons. Round 3	1	F	3-0	Nahomi	Ventura	SUNNYSIDE	Else	Rodriguez	SIERRA PACIFIC
+girls	115	301	Cons. Round 3	1	F	7-3	Michelle	Ortiz	BIRMINGHAM CHARTER	Olivia	Cook	REED
+girls	115	302	Cons. Round 3	1	F	10-0	Lilian	Ellis	SANGER	Neveah	Perez	CENTRAL
+girls	115	303	Cons. Round 3	1	D	9-8	Riley	Berhe	CENTENNIAL	Genesis	Covarrubas	HANFORD
+girls	115	304	Cons. Round 3	1	FF	0-0	Katelyn	Rios	MISSION OAK	Isabella	Villarreal	BULLARD
+girls	115	305	Cons. Round 3	1	F	13-0	Ruby	Diaz	SELMA	Estefanny	Ortiz	FARMERSVILLE
+girls	115	470	Cons. Round 4	1	F	3-0	Jocelyn	Mercado	FOOTHILL	Delilah	Rodriguez	CARUTHERS
+girls	115	471	Cons. Round 4	1	F	3-0	Lia	Stenger	ETIWANDA	Jillian	Morris	MT WHITNEY
+girls	115	472	Cons. Round 4	1	D	9-2	Charlie	Kuntz	Liberty	Nahomi	Ventura	SUNNYSIDE
+girls	115	473	Cons. Round 4	1	F	8-0	Melrose	Calabitin	Monache	Michelle	Ortiz	BIRMINGHAM CHARTER
+girls	115	474	Cons. Round 4	1	D	2-0	Lilian	Ellis	SANGER	Brooklyne	Sheen	CLOVIS
+girls	115	475	Cons. Round 4	1	F	3-0	Aaliyah	Maestas	PACIFICA	Riley	Berhe	CENTENNIAL
+girls	115	476	Cons. Round 4	1	F	10-0	Brooklyn	Loera	SELMA	Katelyn	Rios	MISSION OAK
+girls	115	477	Cons. Round 4	1	F	8-6	Ruby	Diaz	SELMA	Hannah	Cooks	Atascadero
+girls	115	575	Quarterfinal	0	F	3-0	Kimberlynn	Rosario	BAKERSFIELD	Eva	Young	DEL ORO
+girls	115	576	Quarterfinal	0	F	6-0	Bella	Reyes	HIGHLAND	Natalie	Ibarra	ORANGE VISTA
+girls	115	577	Quarterfinal	0	F	13-2	Rio	Rening	REDWOOD	Elizabeth	Gomez	CHOWCHILLA
+girls	115	578	Quarterfinal	0	F	7-5	Alexandria	Munguia	RIGHETTI	Vanessa	Rocha	Alisal
+girls	115	579	Cons. Round 5	1	F	0-3	Lia	Stenger	ETIWANDA	Jocelyn	Mercado	FOOTHILL
+girls	115	580	Cons. Round 5	1	F	1-0	Charlie	Kuntz	Liberty	Melrose	Calabitin	Monache
+girls	115	581	Cons. Round 5	1	F	3-0	Aaliyah	Maestas	PACIFICA	Lilian	Ellis	SANGER
+girls	115	582	Cons. Round 5	1	F	8-9	Brooklyn	Loera	SELMA	Ruby	Diaz	SELMA
+girls	115	675	Cons. Round 6	1	F	3-0	Lia	Stenger	ETIWANDA	Elizabeth	Gomez	CHOWCHILLA
+girls	115	676	Cons. Round 6	1	F	3-3	Charlie	Kuntz	Liberty	Vanessa	Rocha	Alisal
+girls	115	677	Cons. Round 6	1	F	16-1	Aaliyah	Maestas	PACIFICA	Eva	Young	DEL ORO
+girls	115	678	Cons. Round 6	1	F	8-0	Natalie	Ibarra	ORANGE VISTA	Brooklyn	Loera	SELMA
+girls	115	731	Semifinal	0	M	13-1	Bella	Reyes	HIGHLAND	Kimberlynn	Rosario	BAKERSFIELD
+girls	115	732	Semifinal	0	T	17-1	Rio	Rening	REDWOOD	Alexandria	Munguia	RIGHETTI
+girls	115	733	Cons. Round 7	1	F	7-2	Charlie	Kuntz	Liberty	Lia	Stenger	ETIWANDA
+girls	115	734	Cons. Round 7	1	F	5-0	Natalie	Ibarra	ORANGE VISTA	Aaliyah	Maestas	PACIFICA
+girls	115	781	Cons. Semi	1	F	6-3	Kimberlynn	Rosario	BAKERSFIELD	Charlie	Kuntz	Liberty
+girls	115	782	Cons. Semi	1	F	3-7	Natalie	Ibarra	ORANGE VISTA	Alexandria	Munguia	RIGHETTI
+girls	115	815	1st Place Match	0	T	19-3	Rio	Rening	REDWOOD	Bella	Reyes	HIGHLAND
+girls	115	816	3rd Place Match	1	F	7-3	Kimberlynn	Rosario	BAKERSFIELD	Natalie	Ibarra	ORANGE VISTA
+girls	115	817	5th Place Match	1	D	7-0	Alexandria	Munguia	RIGHETTI	Charlie	Kuntz	Liberty
+girls	115	818	7th Place Match	1	F	0-0	Aaliyah	Maestas	PACIFICA	Lia	Stenger	ETIWANDA
+girls	120	86	Champ. Round 2	0	F	2-3	Kamila	Cerna	STOCKDALE	Emily	Gonzales	Chavez collegiate
+girls	120	87	Champ. Round 2	0	F	3-0	Jocelyn	Rivas	CHOWCHILLA	Neriya	Cummings	LEMOORE
+girls	120	88	Champ. Round 2	0	FF	0-0	Gabrielle	Caro	REDWOOD	Everly	Bardonnex	MISSION OAK
+girls	120	89	Champ. Round 2	0	F	2-3	Lindsay	Monroy	BIRMINGHAM CHARTER	Amber	David	EL DIAMANTE
+girls	120	90	Champ. Round 2	0	F	4-0	Briana	Ochoa	Alisal	Kaelyn	West	LANCASTER
+girls	120	91	Champ. Round 2	0	T	20-2	Genesis	Velasco	BIRMINGHAM CHARTER	Stephanie	Rosado	TULARE WESTERN
+girls	120	92	Champ. Round 2	0	F	3-0	Brooklynn	Miller	CENTRAL	Sofia	Cristerna	Monache
+girls	120	93	Champ. Round 2	0	F	9-1	Alexia	Rangel	Palma	Riley	Hernandez	CORCORAN
+girls	120	94	Champ. Round 2	0	F	5-0	Scarlett	Doyle	Liberty	Alina	Aguilera	SELMA
+girls	120	95	Champ. Round 2	0	F	3-0	Jocelyn	Ochoa	REEDLEY	Kylee	Swenson	HIGHLAND
+girls	120	96	Champ. Round 2	0	F	3-0	Melody	Hernandez	PACIFICA	Valerie	Hubbard	Atascadero
+girls	120	97	Champ. Round 2	0	F	9-2	Mia	Hennecke	SANGER WEST	Emma	Abarca	LANCASTER
+girls	120	98	Champ. Round 2	0	F	5-0	Emily	Maya	BULLARD	Josilyn	Losoya	BULLARD
+girls	120	99	Champ. Round 2	0	M	12-4	Makena	Long	DEL ORO	Madison	Munoz	SANGER
+girls	120	100	Champ. Round 2	0	F	3-0	Haylee	Cadena	HIGHLAND	Michelle	Rivas	BIRMINGHAM CHARTER
+girls	120	101	Champ. Round 2	0	F	5-4	Audriana	Rodriguez	ORANGE VISTA	Mick	Martinez	SUNNYSIDE
+girls	120	306	Champ. Round 3	0	F	14-0	Kamila	Cerna	STOCKDALE	Jocelyn	Rivas	CHOWCHILLA
+girls	120	307	Champ. Round 3	0	F	5-0	Gabrielle	Caro	REDWOOD	Lindsay	Monroy	BIRMINGHAM CHARTER
+girls	120	308	Champ. Round 3	0	F	3-0	Briana	Ochoa	Alisal	Genesis	Velasco	BIRMINGHAM CHARTER
+girls	120	309	Champ. Round 3	0	T	18-1	Alexia	Rangel	Palma	Brooklynn	Miller	CENTRAL
+girls	120	310	Champ. Round 3	0	F	5-3	Scarlett	Doyle	Liberty	Jocelyn	Ochoa	REEDLEY
+girls	120	311	Champ. Round 3	0	F	7-0	Mia	Hennecke	SANGER WEST	Melody	Hernandez	PACIFICA
+girls	120	312	Champ. Round 3	0	F	3-5	Emily	Maya	BULLARD	Makena	Long	DEL ORO
+girls	120	313	Champ. Round 3	0	F	3-0	Audriana	Rodriguez	ORANGE VISTA	Haylee	Cadena	HIGHLAND
+girls	120	314	Cons. Round 3	1	F	14-0	Mick	Martinez	SUNNYSIDE	Michelle	Rivas	BIRMINGHAM CHARTER
+girls	120	315	Cons. Round 3	1	F	3-1	Madison	Munoz	SANGER	Josilyn	Losoya	BULLARD
+girls	120	316	Cons. Round 3	1	F	3-0	Emma	Abarca	LANCASTER	Valerie	Hubbard	Atascadero
+girls	120	317	Cons. Round 3	1	F	7-3	Kylee	Swenson	HIGHLAND	Alina	Aguilera	SELMA
+girls	120	318	Cons. Round 3	1	F	10-1	Sofia	Cristerna	Monache	Riley	Hernandez	CORCORAN
+girls	120	319	Cons. Round 3	1	F	5-0	Stephanie	Rosado	TULARE WESTERN	Kaelyn	West	LANCASTER
+girls	120	320	Cons. Round 3	1	F	3-0	Everly	Bardonnex	MISSION OAK	Amber	David	EL DIAMANTE
+girls	120	321	Cons. Round 3	1	F	3-0	Emily	Gonzales	Chavez collegiate	Neriya	Cummings	LEMOORE
+girls	120	478	Cons. Round 4	1	F	2-7	Genesis	Velasco	BIRMINGHAM CHARTER	Mick	Martinez	SUNNYSIDE
+girls	120	479	Cons. Round 4	1	F	7-0	Madison	Munoz	SANGER	Brooklynn	Miller	CENTRAL
+girls	120	480	Cons. Round 4	1	F	7-0	Jocelyn	Rivas	CHOWCHILLA	Emma	Abarca	LANCASTER
+girls	120	481	Cons. Round 4	1	F	5-0	Kylee	Swenson	HIGHLAND	Lindsay	Monroy	BIRMINGHAM CHARTER
+girls	120	482	Cons. Round 4	1	F	3-0	Makena	Long	DEL ORO	Sofia	Cristerna	Monache
+girls	120	483	Cons. Round 4	1	F	0-0	Haylee	Cadena	HIGHLAND	Stephanie	Rosado	TULARE WESTERN
+girls	120	484	Cons. Round 4	1	F	3-0	Jocelyn	Ochoa	REEDLEY	Everly	Bardonnex	MISSION OAK
+girls	120	485	Cons. Round 4	1	F	6-0	Emily	Gonzales	Chavez collegiate	Melody	Hernandez	PACIFICA
+girls	120	583	Quarterfinal	0	F	3-0	Kamila	Cerna	STOCKDALE	Gabrielle	Caro	REDWOOD
+girls	120	584	Quarterfinal	0	D	7-1	Briana	Ochoa	Alisal	Alexia	Rangel	Palma
+girls	120	585	Quarterfinal	0	F	6-1	Scarlett	Doyle	Liberty	Mia	Hennecke	SANGER WEST
+girls	120	586	Quarterfinal	0	F	6-1	Audriana	Rodriguez	ORANGE VISTA	Emily	Maya	BULLARD
+girls	120	587	Cons. Round 5	1	F	5-0	Madison	Munoz	SANGER	Genesis	Velasco	BIRMINGHAM CHARTER
+girls	120	588	Cons. Round 5	1	F	5-3	Jocelyn	Rivas	CHOWCHILLA	Kylee	Swenson	HIGHLAND
+girls	120	589	Cons. Round 5	1	F	3-0	Haylee	Cadena	HIGHLAND	Makena	Long	DEL ORO
+girls	120	590	Cons. Round 5	1	F	7-0	Emily	Gonzales	Chavez collegiate	Jocelyn	Ochoa	REEDLEY
+girls	120	679	Cons. Round 6	1	F	9-0	Mia	Hennecke	SANGER WEST	Madison	Munoz	SANGER
+girls	120	680	Cons. Round 6	1	INJ	0-0	Jocelyn	Rivas	CHOWCHILLA	Emily	Maya	BULLARD
+girls	120	681	Cons. Round 6	1	F	3-0	Gabrielle	Caro	REDWOOD	Haylee	Cadena	HIGHLAND
+girls	120	682	Cons. Round 6	1	F	8-0	Emily	Gonzales	Chavez collegiate	Alexia	Rangel	Palma
+girls	120	735	Semifinal	0	F	4-3	Kamila	Cerna	STOCKDALE	Briana	Ochoa	Alisal
+girls	120	736	Semifinal	0	F	3-0	Audriana	Rodriguez	ORANGE VISTA	Scarlett	Doyle	Liberty
+girls	120	737	Cons. Round 7	1	T	18-1	Mia	Hennecke	SANGER WEST	Jocelyn	Rivas	CHOWCHILLA
+girls	120	738	Cons. Round 7	1	F	3-0	Emily	Gonzales	Chavez collegiate	Gabrielle	Caro	REDWOOD
+girls	120	783	Cons. Semi	1	D	6-1	Mia	Hennecke	SANGER WEST	Briana	Ochoa	Alisal
+girls	120	784	Cons. Semi	1	F	3-0	Scarlett	Doyle	Liberty	Emily	Gonzales	Chavez collegiate
+girls	120	819	1st Place Match	0	F	9-0	Kamila	Cerna	STOCKDALE	Audriana	Rodriguez	ORANGE VISTA
+girls	120	820	3rd Place Match	1	D	8-7	Scarlett	Doyle	Liberty	Mia	Hennecke	SANGER WEST
+girls	120	821	5th Place Match	1	D	11-4	Briana	Ochoa	Alisal	Emily	Gonzales	Chavez collegiate
+girls	120	822	7th Place Match	1	F	10-3	Gabrielle	Caro	REDWOOD	Jocelyn	Rivas	CHOWCHILLA
+girls	125	10	Champ. Round 1	0	F	3-1	Marayla	Lamere	RIGHETTI	Natalina	Ceballos	PORTERVILLE
+girls	125	11	Champ. Round 1	0	F	0-5	Valeria	Munoz	BIRMINGHAM CHARTER	Kiera	Dacko	CENTENNIAL
+girls	125	12	Champ. Round 1	0	F	3-0	Samantha	Pimentel Medina	LANCASTER	Chanel	Sisyan	REEDLEY
+girls	125	13	Champ. Round 1	0	F	3-0	Camila	Amezcua	FARMERSVILLE	Zoey	Anderson	STOCKDALE
+girls	125	14	Champ. Round 1	0	F	6-1	Brooklyn	Weimer	FRONTIER	Jaelyn	Dominguez	SIERRA PACIFIC
+girls	125	15	Champ. Round 1	0	F	6-0	Addison	Moroles	HANFORD	Dayaceli	Guzman	SANGER
+girls	125	16	Champ. Round 1	0	F	11-0	Micaiah	Cortez	Central catholic	Ruby	Martinez	Matilda Torres
+girls	125	17	Champ. Round 1	0	F	14-1	MICAH	NORRIS	REED	Lesly	Pineda	CARUTHERS
+girls	125	102	Champ. Round 2	0	F	5-0	Marayla	Lamere	RIGHETTI	Tori	Estrada	SELMA
+girls	125	103	Champ. Round 2	0	F	4-3	Juliana	De La Rosa	FOOTHILL	Penelope	Dean	Liberty
+girls	125	104	Champ. Round 2	0	FF	0-0	Nathalie	Munoz	BAKERSFIELD	Jazlyn	Pacheco	EL DIAMANTE
+girls	125	105	Champ. Round 2	0	F	5-0	Mirella	Villa	TULARE WESTERN	Valeria	Munoz	BIRMINGHAM CHARTER
+girls	125	106	Champ. Round 2	0	D	7-0	Samantha	Pimentel Medina	LANCASTER	Zoe	Zamora	Clovis West
+girls	125	107	Champ. Round 2	0	F	3-0	Melody	Quezada	SOUTH HILLS	Zoe	Moreno	PACIFICA
+girls	125	108	Champ. Round 2	0	F	3-0	Camila	Amezcua	FARMERSVILLE	Elizabeth	Ibarra	SANGER
+girls	125	109	Champ. Round 2	0	F	6-0	Nahela	Jamaleddin	CORCORAN	Mallory	Bordan	Atascadero
+girls	125	110	Champ. Round 2	0	F	7-0	Brooklyn	Weimer	FRONTIER	Elizabeth	Thao	SUNNYSIDE
+girls	125	111	Champ. Round 2	0	F	3-0	Anahi	Zepeda	SELMA	Sarai	Dominquez	PACIFICA
+girls	125	112	Champ. Round 2	0	F	7-0	Mikayla	Pena	CLOVIS	Addison	Moroles	HANFORD
+girls	125	113	Champ. Round 2	0	D	6-0	Klaryssa	Rodriguez	EL DIAMANTE	Aubrey	Flores	MISSION OAK
+girls	125	114	Champ. Round 2	0	F	3-1	Micaiah	Cortez	Central catholic	Kendall	Franks	LEMOORE
+girls	125	115	Champ. Round 2	0	F	5-0	Isabella	Valdez	SOUTH HILLS	Trinity	Cordray	FOOTHILL
+girls	125	116	Champ. Round 2	0	F	3-1	Sam	Flores	RIGHETTI	Scarlett	Rios	SANGER
+girls	125	117	Champ. Round 2	0	F	3-0	MICAH	NORRIS	REED	Olivia	Toone	CORCORAN
+girls	125	229	Cons. Round 2	1	F	3-0	Olivia	Toone	CORCORAN	Natalina	Ceballos	PORTERVILLE
+girls	125	230	Cons. Round 2	1	F	9-0	Kendall	Franks	LEMOORE	Kiera	Dacko	CENTENNIAL
+girls	125	231	Cons. Round 2	1	F	4-0	Aubrey	Flores	MISSION OAK	Chanel	Sisyan	REEDLEY
+girls	125	232	Cons. Round 2	1	T	15-0	Sarai	Dominquez	PACIFICA	Zoey	Anderson	STOCKDALE
+girls	125	233	Cons. Round 2	1	F	0-0	Mallory	Bordan	Atascadero	Jaelyn	Dominguez	SIERRA PACIFIC
+girls	125	234	Cons. Round 2	1	F	6-0	Zoe	Moreno	PACIFICA	Dayaceli	Guzman	SANGER
+girls	125	235	Cons. Round 2	1	F	0-3	Valeria	Munoz	BIRMINGHAM CHARTER	Ruby	Martinez	Matilda Torres
+girls	125	236	Cons. Round 2	1	F	4-3	Tori	Estrada	SELMA	Lesly	Pineda	CARUTHERS
+girls	125	322	Champ. Round 3	0	F	11-0	Marayla	Lamere	RIGHETTI	Juliana	De La Rosa	FOOTHILL
+girls	125	323	Champ. Round 3	0	F	3-3	Nathalie	Munoz	BAKERSFIELD	Mirella	Villa	TULARE WESTERN
+girls	125	324	Champ. Round 3	0	F	6-0	Samantha	Pimentel Medina	LANCASTER	Melody	Quezada	SOUTH HILLS
+girls	125	325	Champ. Round 3	0	F	3-0	Nahela	Jamaleddin	CORCORAN	Camila	Amezcua	FARMERSVILLE
+girls	125	326	Champ. Round 3	0	F	7-0	Brooklyn	Weimer	FRONTIER	Anahi	Zepeda	SELMA
+girls	125	327	Champ. Round 3	0	F	3-0	Mikayla	Pena	CLOVIS	Klaryssa	Rodriguez	EL DIAMANTE
+girls	125	328	Champ. Round 3	0	F	12-2	Micaiah	Cortez	Central catholic	Isabella	Valdez	SOUTH HILLS
+girls	125	329	Champ. Round 3	0	F	7-0	Sam	Flores	RIGHETTI	MICAH	NORRIS	REED
+girls	125	330	Cons. Round 3	1	F	6-0	Scarlett	Rios	SANGER	Olivia	Toone	CORCORAN
+girls	125	331	Cons. Round 3	1	F	3-0	Kendall	Franks	LEMOORE	Trinity	Cordray	FOOTHILL
+girls	125	332	Cons. Round 3	1	F	3-0	Aubrey	Flores	MISSION OAK	Addison	Moroles	HANFORD
+girls	125	333	Cons. Round 3	1	F	2-6	Elizabeth	Thao	SUNNYSIDE	Sarai	Dominquez	PACIFICA
+girls	125	334	Cons. Round 3	1	F	7-0	Mallory	Bordan	Atascadero	Elizabeth	Ibarra	SANGER
+girls	125	335	Cons. Round 3	1	F	3-0	Zoe	Zamora	Clovis West	Zoe	Moreno	PACIFICA
+girls	125	336	Cons. Round 3	1	FF	0-0	Valeria	Munoz	BIRMINGHAM CHARTER	Jazlyn	Pacheco	EL DIAMANTE
+girls	125	337	Cons. Round 3	1	F	11-2	Penelope	Dean	Liberty	Tori	Estrada	SELMA
+girls	125	486	Cons. Round 4	1	F	9-2	Melody	Quezada	SOUTH HILLS	Scarlett	Rios	SANGER
+girls	125	487	Cons. Round 4	1	F	2-0	Camila	Amezcua	FARMERSVILLE	Kendall	Franks	LEMOORE
+girls	125	488	Cons. Round 4	1	FF	0-0	Aubrey	Flores	MISSION OAK	Juliana	De La Rosa	FOOTHILL
+girls	125	489	Cons. Round 4	1	F	13-10	Elizabeth	Thao	SUNNYSIDE	Mirella	Villa	TULARE WESTERN
+girls	125	490	Cons. Round 4	1	M	11-3	Isabella	Valdez	SOUTH HILLS	Mallory	Bordan	Atascadero
+girls	125	491	Cons. Round 4	1	F	10-0	Zoe	Zamora	Clovis West	MICAH	NORRIS	REED
+girls	125	492	Cons. Round 4	1	F	3-0	Anahi	Zepeda	SELMA	Valeria	Munoz	BIRMINGHAM CHARTER
+girls	125	493	Cons. Round 4	1	F	12-3	Klaryssa	Rodriguez	EL DIAMANTE	Penelope	Dean	Liberty
+girls	125	591	Quarterfinal	0	F	3-0	Marayla	Lamere	RIGHETTI	Nathalie	Munoz	BAKERSFIELD
+girls	125	592	Quarterfinal	0	F	6-0	Samantha	Pimentel Medina	LANCASTER	Nahela	Jamaleddin	CORCORAN
+girls	125	593	Quarterfinal	0	F	7-0	Brooklyn	Weimer	FRONTIER	Mikayla	Pena	CLOVIS
+girls	125	594	Quarterfinal	0	D	5-2	Micaiah	Cortez	Central catholic	Sam	Flores	RIGHETTI
+girls	125	595	Cons. Round 5	1	F	17-5	Melody	Quezada	SOUTH HILLS	Camila	Amezcua	FARMERSVILLE
+girls	125	596	Cons. Round 5	1	F	13-15	Aubrey	Flores	MISSION OAK	Elizabeth	Thao	SUNNYSIDE
+girls	125	597	Cons. Round 5	1	F	3-0	Zoe	Zamora	Clovis West	Isabella	Valdez	SOUTH HILLS
+girls	125	598	Cons. Round 5	1	F	2-0	Klaryssa	Rodriguez	EL DIAMANTE	Anahi	Zepeda	SELMA
+girls	125	683	Cons. Round 6	1	D	9-7	Melody	Quezada	SOUTH HILLS	Mikayla	Pena	CLOVIS
+girls	125	684	Cons. Round 6	1	T	18-2	Sam	Flores	RIGHETTI	Aubrey	Flores	MISSION OAK
+girls	125	685	Cons. Round 6	1	F	6-0	Zoe	Zamora	Clovis West	Nathalie	Munoz	BAKERSFIELD
+girls	125	686	Cons. Round 6	1	F	0-3	Nahela	Jamaleddin	CORCORAN	Klaryssa	Rodriguez	EL DIAMANTE
+girls	125	739	Semifinal	0	M	14-6	Samantha	Pimentel Medina	LANCASTER	Marayla	Lamere	RIGHETTI
+girls	125	740	Semifinal	0	F	3-1	Brooklyn	Weimer	FRONTIER	Micaiah	Cortez	Central catholic
+girls	125	741	Cons. Round 7	1	F	10-2	Sam	Flores	RIGHETTI	Melody	Quezada	SOUTH HILLS
+girls	125	742	Cons. Round 7	1	T	15-0	Zoe	Zamora	Clovis West	Nahela	Jamaleddin	CORCORAN
+girls	125	785	Cons. Semi	1	F	7-5	Sam	Flores	RIGHETTI	Marayla	Lamere	RIGHETTI
+girls	125	786	Cons. Semi	1	F	2-3	Micaiah	Cortez	Central catholic	Zoe	Zamora	Clovis West
+girls	125	823	1st Place Match	0	F	13-3	Brooklyn	Weimer	FRONTIER	Samantha	Pimentel Medina	LANCASTER
+girls	125	824	3rd Place Match	1	D	9-3	Micaiah	Cortez	Central catholic	Sam	Flores	RIGHETTI
+girls	125	825	5th Place Match	1	F	3-0	Zoe	Zamora	Clovis West	Marayla	Lamere	RIGHETTI
+girls	125	826	7th Place Match	1	F	4-2	Melody	Quezada	SOUTH HILLS	Nahela	Jamaleddin	CORCORAN
+girls	130	18	Champ. Round 1	0	F	9-2	Alina	Bardoni	CENTENNIAL	Mia	Malone	SOUTH HILLS
+girls	130	19	Champ. Round 1	0	F	14-1	Ava	Perez	Clovis West	Randee	Bouteiller	REED
+girls	130	20	Champ. Round 1	0	F	0-3	Sammy	Shang	ETIWANDA	Aleena	Johnson	REED
+girls	130	21	Champ. Round 1	0	M	11-0	Arely	Acevedo	BIRMINGHAM CHARTER	Kalyssa	Merritt	CENTENNIAL
+girls	130	22	Champ. Round 1	0	F	3-0	Eneani	Gomez	PACIFICA	Tania	Rodriguez	Alisal
+girls	130	118	Champ. Round 2	0	F	13-1	Alina	Bardoni	CENTENNIAL	Juliana	Garcia	LINCOLN
+girls	130	119	Champ. Round 2	0	F	2-4	Mikaela	Parker	SANGER	Valery	Andrade	PORTERVILLE
+girls	130	120	Champ. Round 2	0	D	9-3	Marissa	Agerton	FRONTIER	Ava	Perez	Clovis West
+girls	130	121	Champ. Round 2	0	F	9-1	Madilyn	Sotelo Sanchez	BAKERSFIELD	Arianna	Arredondo	RIDGEVIEW
+girls	130	122	Champ. Round 2	0	F	3-0	Emily	Lopez	LANCASTER	Dahlia	Benitez	Matilda Torres
+girls	130	123	Champ. Round 2	0	FF	0-0	Sammy	Shang	ETIWANDA	Marissa	Rayos	EL DIAMANTE
+girls	130	124	Champ. Round 2	0	F	3-0	Gabrielle	Payne	MISSION OAK	Leila	Burgess	SANGER
+girls	130	125	Champ. Round 2	0	F	13-2	Kenzie	Herrera	REEDLEY	Adryna	Moroles	HANFORD
+girls	130	126	Champ. Round 2	0	F	3-0	Tabitha	Montez	Central catholic	Khloe	Furlong	SELMA
+girls	130	127	Champ. Round 2	0	F	6-3	Lola	Rodriguez	GARCES MEMORIAL	Daisy	Urbina	LANCASTER
+girls	130	128	Champ. Round 2	0	F	7-0	Olivia	Barrera	CENTRAL	Melody	Ramirez	SUNNYSIDE
+girls	130	129	Champ. Round 2	0	F	0-0	Arely	Acevedo	BIRMINGHAM CHARTER	Jaylene	Rocha	HIGHLAND
+girls	130	130	Champ. Round 2	0	F	3-0	Neveah	Arredondo	SANGER	Arisbeth	Garcia	Lindsay
+girls	130	131	Champ. Round 2	0	F	3-0	Violet	VArgas	FRONTIER	Aaliyah	Alvarez	FARMERSVILLE
+girls	130	132	Champ. Round 2	0	F	7-2	Ava	Gamez	TULARE UNION	Brooklyn	Quintero	SIERRA PACIFIC
+girls	130	133	Champ. Round 2	0	F	3-0	Ximena	Vazquez	DEL ORO	Eneani	Gomez	PACIFICA
+girls	130	237	Cons. Round 2	1	F	3-0	Eneani	Gomez	PACIFICA	Mia	Malone	SOUTH HILLS
+girls	130	238	Cons. Round 2	1	F	7-0	Randee	Bouteiller	REED	Aaliyah	Alvarez	FARMERSVILLE
+girls	130	239	Cons. Round 2	1	F	5-0	Aleena	Johnson	REED	Melody	Ramirez	SUNNYSIDE
+girls	130	240	Cons. Round 2	1	F	3-0	Kalyssa	Merritt	CENTENNIAL	Dahlia	Benitez	Matilda Torres
+girls	130	241	Cons. Round 2	1	F	3-0	Juliana	Garcia	LINCOLN	Tania	Rodriguez	Alisal
+girls	130	338	Champ. Round 3	0	F	13-2	Alina	Bardoni	CENTENNIAL	Mikaela	Parker	SANGER
+girls	130	339	Champ. Round 3	0	D	17-12	Marissa	Agerton	FRONTIER	Madilyn	Sotelo Sanchez	BAKERSFIELD
+girls	130	340	Champ. Round 3	0	F	3-0	Emily	Lopez	LANCASTER	Sammy	Shang	ETIWANDA
+girls	130	341	Champ. Round 3	0	F	3-0	Kenzie	Herrera	REEDLEY	Gabrielle	Payne	MISSION OAK
+girls	130	342	Champ. Round 3	0	F	15-2	Tabitha	Montez	Central catholic	Lola	Rodriguez	GARCES MEMORIAL
+girls	130	343	Champ. Round 3	0	F	5-0	Olivia	Barrera	CENTRAL	Arely	Acevedo	BIRMINGHAM CHARTER
+girls	130	344	Champ. Round 3	0	D	6-0	Neveah	Arredondo	SANGER	Violet	VArgas	FRONTIER
+girls	130	345	Champ. Round 3	0	INJ	0-0	Ximena	Vazquez	DEL ORO	Ava	Gamez	TULARE UNION
+girls	130	346	Cons. Round 3	1	F	3-0	Eneani	Gomez	PACIFICA	Brooklyn	Quintero	SIERRA PACIFIC
+girls	130	347	Cons. Round 3	1	F	3-0	Randee	Bouteiller	REED	Arisbeth	Garcia	Lindsay
+girls	130	348	Cons. Round 3	1	D	6-2	Jaylene	Rocha	HIGHLAND	Aleena	Johnson	REED
+girls	130	349	Cons. Round 3	1	T	19-1	Khloe	Furlong	SELMA	Daisy	Urbina	LANCASTER
+girls	130	350	Cons. Round 3	1	F	7-1	Adryna	Moroles	HANFORD	Leila	Burgess	SANGER
+girls	130	351	Cons. Round 3	1	FF	0-0	Kalyssa	Merritt	CENTENNIAL	Marissa	Rayos	EL DIAMANTE
+girls	130	352	Cons. Round 3	1	T	19-3	Ava	Perez	Clovis West	Arianna	Arredondo	RIDGEVIEW
+girls	130	353	Cons. Round 3	1	F	7-0	Juliana	Garcia	LINCOLN	Valery	Andrade	PORTERVILLE
+girls	130	494	Cons. Round 4	1	F	3-0	Eneani	Gomez	PACIFICA	Sammy	Shang	ETIWANDA
+girls	130	495	Cons. Round 4	1	F	6-1	Gabrielle	Payne	MISSION OAK	Randee	Bouteiller	REED
+girls	130	496	Cons. Round 4	1	F	7-4	Jaylene	Rocha	HIGHLAND	Mikaela	Parker	SANGER
+girls	130	497	Cons. Round 4	1	F	6-0	Khloe	Furlong	SELMA	Madilyn	Sotelo Sanchez	BAKERSFIELD
+girls	130	498	Cons. Round 4	1	F	6-0	Violet	VArgas	FRONTIER	Adryna	Moroles	HANFORD
+girls	130	499	Cons. Round 4	1	INJ	0-0	Kalyssa	Merritt	CENTENNIAL	Ava	Gamez	TULARE UNION
+girls	130	500	Cons. Round 4	1	F	7-0	Ava	Perez	Clovis West	Lola	Rodriguez	GARCES MEMORIAL
+girls	130	501	Cons. Round 4	1	F	5-4	Arely	Acevedo	BIRMINGHAM CHARTER	Juliana	Garcia	LINCOLN
+girls	130	599	Quarterfinal	0	F	10-0	Alina	Bardoni	CENTENNIAL	Marissa	Agerton	FRONTIER
+girls	130	600	Quarterfinal	0	D	7-0	Kenzie	Herrera	REEDLEY	Emily	Lopez	LANCASTER
+girls	130	601	Quarterfinal	0	F	6-0	Tabitha	Montez	Central catholic	Olivia	Barrera	CENTRAL
+girls	130	602	Quarterfinal	0	F	6-1	Ximena	Vazquez	DEL ORO	Neveah	Arredondo	SANGER
+girls	130	603	Cons. Round 5	1	F	14-4	Gabrielle	Payne	MISSION OAK	Eneani	Gomez	PACIFICA
+girls	130	604	Cons. Round 5	1	F	3-0	Khloe	Furlong	SELMA	Jaylene	Rocha	HIGHLAND
+girls	130	605	Cons. Round 5	1	D	9-5	Violet	VArgas	FRONTIER	Kalyssa	Merritt	CENTENNIAL
+girls	130	606	Cons. Round 5	1	D	7-4	Arely	Acevedo	BIRMINGHAM CHARTER	Ava	Perez	Clovis West
+girls	130	687	Cons. Round 6	1	D	6-4	Gabrielle	Payne	MISSION OAK	Olivia	Barrera	CENTRAL
+girls	130	688	Cons. Round 6	1	F	9-3	Khloe	Furlong	SELMA	Neveah	Arredondo	SANGER
+girls	130	689	Cons. Round 6	1	F	9-0	Marissa	Agerton	FRONTIER	Violet	VArgas	FRONTIER
+girls	130	690	Cons. Round 6	1	INJ	0-0	Emily	Lopez	LANCASTER	Arely	Acevedo	BIRMINGHAM CHARTER
+girls	130	743	Semifinal	0	F	3-0	Alina	Bardoni	CENTENNIAL	Kenzie	Herrera	REEDLEY
+girls	130	744	Semifinal	0	D	3-0	Tabitha	Montez	Central catholic	Ximena	Vazquez	DEL ORO
+girls	130	745	Cons. Round 7	1	F	3-0	Khloe	Furlong	SELMA	Gabrielle	Payne	MISSION OAK
+girls	130	746	Cons. Round 7	1	D	5-0	Marissa	Agerton	FRONTIER	Emily	Lopez	LANCASTER
+girls	130	787	Cons. Semi	1	D	6-2	Kenzie	Herrera	REEDLEY	Khloe	Furlong	SELMA
+girls	130	788	Cons. Semi	1	D	2-0	Marissa	Agerton	FRONTIER	Ximena	Vazquez	DEL ORO
+girls	130	827	1st Place Match	0	D	4-1	Alina	Bardoni	CENTENNIAL	Tabitha	Montez	Central catholic
+girls	130	828	3rd Place Match	1	D	3-1	Kenzie	Herrera	REEDLEY	Marissa	Agerton	FRONTIER
+girls	130	829	5th Place Match	1	F	7-4	Khloe	Furlong	SELMA	Ximena	Vazquez	DEL ORO
+girls	130	830	7th Place Match	1	M	13-0	Emily	Lopez	LANCASTER	Gabrielle	Payne	MISSION OAK
+girls	135	23	Champ. Round 1	0	F	3-0	Baileigh	Williams	CENTENNIAL	Leslie	Hernandez	Lindsay
+girls	135	24	Champ. Round 1	0	F	3-0	Sterling	Vasquez	BAKERSFIELD	Eileen	Iribe	MISSION OAK
+girls	135	25	Champ. Round 1	0	F	3-0	Mia	Franciotti	FRONTIER	Taylor	Lee	GARCES MEMORIAL
+girls	135	26	Champ. Round 1	0	F	3-0	Addisyn	Masullo	Atascadero	Kalee	Bartholomew	CENTENNIAL
+girls	135	134	Champ. Round 2	0	F	7-0	Baileigh	Williams	CENTENNIAL	Jahzara	Castillo	SELMA
+girls	135	135	Champ. Round 2	0	F	3-0	Ester	Torres	BIRMINGHAM CHARTER	Alexsandra	Ramos	FARMERSVILLE
+girls	135	136	Champ. Round 2	0	F	7-0	Leona	Martinez	Central catholic	Stephany	Rivera	PASO ROBLES
+girls	135	137	Champ. Round 2	0	F	4-12	Julianna	Dean	REEDLEY	Alysha	Zarate	SANGER
+girls	135	138	Champ. Round 2	0	D	5-1	Benedetta	Weddell	REDWOOD	Aliyah	Alday	STOCKDALE
+girls	135	139	Champ. Round 2	0	F	6-0	Sophia	Harwood	SOUTH HILLS	Alyssa	Gutierrez	SUNNYSIDE
+girls	135	140	Champ. Round 2	0	F	4-3	Scarlett	Renwick	Matilda Torres	Sterling	Vasquez	BAKERSFIELD
+girls	135	141	Champ. Round 2	0	F	5-0	Celeste	Lobos	BIRMINGHAM CHARTER	Farah	Mayo	TULARE UNION
+girls	135	142	Champ. Round 2	0	F	3-0	Mia	Franciotti	FRONTIER	Guadalupe	Bautisa	FOOTHILL
+girls	135	143	Champ. Round 2	0	F	3-0	Jazmin	Fernandez	Matilda Torres	Lillian	Quinones	SIERRA PACIFIC
+girls	135	144	Champ. Round 2	0	F	4-0	Thalia	Rosas	LINCOLN	Destiny	Juarez	SANGER
+girls	135	145	Champ. Round 2	0	F	5-5	Ingrid	Camacho	TULARE WESTERN	Samantha	Lira	Chavez collegiate
+girls	135	146	Champ. Round 2	0	F	3-0	Addisyn	Masullo	Atascadero	Samantha	Monzon	PACIFICA
+girls	135	147	Champ. Round 2	0	F	9-2	Ares	Preciado	Clovis West	Cynthia	Avila	Lindsay
+girls	135	148	Champ. Round 2	0	F	0-3	Jasell	Hernandez	MT WHITNEY	Audrienna	Ayala-Pascual	Edison
+girls	135	149	Champ. Round 2	0	F	7-0	Janali	Gonzalez	HIGHLAND	Cate	Brunton	DEL ORO
+girls	135	242	Cons. Round 2	1	F	3-0	Cate	Brunton	DEL ORO	Leslie	Hernandez	Lindsay
+girls	135	243	Cons. Round 2	1	F	10-0	Eileen	Iribe	MISSION OAK	Lillian	Quinones	SIERRA PACIFIC
+girls	135	244	Cons. Round 2	1	F	9-6	Taylor	Lee	GARCES MEMORIAL	Farah	Mayo	TULARE UNION
+girls	135	245	Cons. Round 2	1	F	2-0	Alysha	Zarate	SANGER	Kalee	Bartholomew	CENTENNIAL
+girls	135	354	Champ. Round 3	0	F	7-0	Baileigh	Williams	CENTENNIAL	Ester	Torres	BIRMINGHAM CHARTER
+girls	135	355	Champ. Round 3	0	F	7-0	Leona	Martinez	Central catholic	Julianna	Dean	REEDLEY
+girls	135	356	Champ. Round 3	0	F	6-1	Sophia	Harwood	SOUTH HILLS	Benedetta	Weddell	REDWOOD
+girls	135	357	Champ. Round 3	0	F	5-0	Scarlett	Renwick	Matilda Torres	Celeste	Lobos	BIRMINGHAM CHARTER
+girls	135	358	Champ. Round 3	0	F	3-0	Jazmin	Fernandez	Matilda Torres	Mia	Franciotti	FRONTIER
+girls	135	359	Champ. Round 3	0	F	5-3	Thalia	Rosas	LINCOLN	Ingrid	Camacho	TULARE WESTERN
+girls	135	360	Champ. Round 3	0	D	8-5	Addisyn	Masullo	Atascadero	Ares	Preciado	Clovis West
+girls	135	361	Champ. Round 3	0	F	7-0	Janali	Gonzalez	HIGHLAND	Jasell	Hernandez	MT WHITNEY
+girls	135	362	Cons. Round 3	1	D	11-7	Cate	Brunton	DEL ORO	Audrienna	Ayala-Pascual	Edison
+girls	135	363	Cons. Round 3	1	F	3-0	Samantha	Monzon	PACIFICA	Cynthia	Avila	Lindsay
+girls	135	364	Cons. Round 3	1	F	3-0	Destiny	Juarez	SANGER	Samantha	Lira	Chavez collegiate
+girls	135	365	Cons. Round 3	1	F	6-0	Eileen	Iribe	MISSION OAK	Guadalupe	Bautisa	FOOTHILL
+girls	135	366	Cons. Round 3	1	T	16-1	Sterling	Vasquez	BAKERSFIELD	Taylor	Lee	GARCES MEMORIAL
+girls	135	367	Cons. Round 3	1	F	3-0	Alyssa	Gutierrez	SUNNYSIDE	Aliyah	Alday	STOCKDALE
+girls	135	368	Cons. Round 3	1	F	0-3	Alysha	Zarate	SANGER	Stephany	Rivera	PASO ROBLES
+girls	135	369	Cons. Round 3	1	F	3-0	Jahzara	Castillo	SELMA	Alexsandra	Ramos	FARMERSVILLE
+girls	135	502	Cons. Round 4	1	M	12-0	Cate	Brunton	DEL ORO	Benedetta	Weddell	REDWOOD
+girls	135	503	Cons. Round 4	1	F	3-0	Celeste	Lobos	BIRMINGHAM CHARTER	Samantha	Monzon	PACIFICA
+girls	135	504	Cons. Round 4	1	F	7-0	Destiny	Juarez	SANGER	Ester	Torres	BIRMINGHAM CHARTER
+girls	135	505	Cons. Round 4	1	F	10-4	Julianna	Dean	REEDLEY	Eileen	Iribe	MISSION OAK
+girls	135	506	Cons. Round 4	1	M	11-0	Ares	Preciado	Clovis West	Sterling	Vasquez	BAKERSFIELD
+girls	135	507	Cons. Round 4	1	F	12-2	Jasell	Hernandez	MT WHITNEY	Alyssa	Gutierrez	SUNNYSIDE
+girls	135	508	Cons. Round 4	1	F	5-0	Mia	Franciotti	FRONTIER	Alysha	Zarate	SANGER
+girls	135	509	Cons. Round 4	1	F	3-0	Ingrid	Camacho	TULARE WESTERN	Jahzara	Castillo	SELMA
+girls	135	607	Quarterfinal	0	F	6-5	Baileigh	Williams	CENTENNIAL	Leona	Martinez	Central catholic
+girls	135	608	Quarterfinal	0	F	3-0	Scarlett	Renwick	Matilda Torres	Sophia	Harwood	SOUTH HILLS
+girls	135	609	Quarterfinal	0	F	7-0	Jazmin	Fernandez	Matilda Torres	Thalia	Rosas	LINCOLN
+girls	135	610	Quarterfinal	0	F	7-3	Janali	Gonzalez	HIGHLAND	Addisyn	Masullo	Atascadero
+girls	135	611	Cons. Round 5	1	F	3-0	Cate	Brunton	DEL ORO	Celeste	Lobos	BIRMINGHAM CHARTER
+girls	135	612	Cons. Round 5	1	F	2-3	Julianna	Dean	REEDLEY	Destiny	Juarez	SANGER
+girls	135	613	Cons. Round 5	1	D	7-4	Ares	Preciado	Clovis West	Jasell	Hernandez	MT WHITNEY
+girls	135	614	Cons. Round 5	1	D	10-6	Ingrid	Camacho	TULARE WESTERN	Mia	Franciotti	FRONTIER
+girls	135	691	Cons. Round 6	1	D	7-2	Cate	Brunton	DEL ORO	Thalia	Rosas	LINCOLN
+girls	135	692	Cons. Round 6	1	F	10-0	Addisyn	Masullo	Atascadero	Julianna	Dean	REEDLEY
+girls	135	693	Cons. Round 6	1	INJ	8-1	Leona	Martinez	Central catholic	Ares	Preciado	Clovis West
+girls	135	694	Cons. Round 6	1	D	6-5	Ingrid	Camacho	TULARE WESTERN	Sophia	Harwood	SOUTH HILLS
+girls	135	747	Semifinal	0	F	15-9	Scarlett	Renwick	Matilda Torres	Baileigh	Williams	CENTENNIAL
+girls	135	748	Semifinal	0	F	10-1	Janali	Gonzalez	HIGHLAND	Jazmin	Fernandez	Matilda Torres
+girls	135	749	Cons. Round 7	1	F	4-3	Addisyn	Masullo	Atascadero	Cate	Brunton	DEL ORO
+girls	135	750	Cons. Round 7	1	F	3-0	Leona	Martinez	Central catholic	Ingrid	Camacho	TULARE WESTERN
+girls	135	789	Cons. Semi	1	F	6-1	Baileigh	Williams	CENTENNIAL	Addisyn	Masullo	Atascadero
+girls	135	790	Cons. Semi	1	F	9-2	Leona	Martinez	Central catholic	Jazmin	Fernandez	Matilda Torres
+girls	135	831	1st Place Match	0	F	9-0	Janali	Gonzalez	HIGHLAND	Scarlett	Renwick	Matilda Torres
+girls	135	832	3rd Place Match	1	D	3-0	Leona	Martinez	Central catholic	Baileigh	Williams	CENTENNIAL
+girls	135	833	5th Place Match	1	F	4-6	Jazmin	Fernandez	Matilda Torres	Addisyn	Masullo	Atascadero
+girls	135	834	7th Place Match	1	M	12-2	Cate	Brunton	DEL ORO	Ingrid	Camacho	TULARE WESTERN
+girls	140	150	Champ. Round 2	0	F	6-7	Italy	Cabrera	FRONTIER	Laura	Camacho	PASO ROBLES
+girls	140	151	Champ. Round 2	0	F	3-0	Alicia	Campa	FIREBAUGH	Mariah	Cruz	SUNNYSIDE
+girls	140	152	Champ. Round 2	0	F	7-0	Gracyn	Valdez	EL DIAMANTE	Isabella	Puentes	FOOTHILL
+girls	140	153	Champ. Round 2	0	F	3-0	Sophia	Guadarrama	Edison	Karen	Vasquez	BIRMINGHAM CHARTER
+girls	140	154	Champ. Round 2	0	F	2-3	Narely	Flores	RIDGEVIEW	Annabelle	Perez	TULARE UNION
+girls	140	155	Champ. Round 2	0	F	7-6	Alizza	Jimenez	Liberty	Camila	Bernaga	SANGER
+girls	140	156	Champ. Round 2	0	F	7-0	Leilani	Valdez	LANCASTER	Kim	Monroy	SELMA
+girls	140	157	Champ. Round 2	0	F	10-0	Evelynn	Thea	LINCOLN	Zaviah	Parker	GRANITE HILLS
+girls	140	158	Champ. Round 2	0	F	3-0	Suzana	Zuniga	HANFORD	Jocelyn	Rivera	SUNNYSIDE
+girls	140	159	Champ. Round 2	0	F	19-8	Taylor	Richardson	SIERRA PACIFIC	Justine	Jaime	Atascadero
+girls	140	160	Champ. Round 2	0	F	8-0	Sophia	Gonzales	DEL ORO	Mayra	Andrade	PORTERVILLE
+girls	140	161	Champ. Round 2	0	F	0-7	Arlene	Moso	MISSION OAK	Evony	Garcia	FARMERSVILLE
+girls	140	162	Champ. Round 2	0	F	10-6	Genesis	Zamora	STRATHMORE	Madilynn	Long	DEL ORO
+girls	140	163	Champ. Round 2	0	F	3-0	Kimberly	Guzman	CENTENNIAL	Genesis	Cruz	SANGER
+girls	140	370	Champ. Round 3	0	F	3-0	AlexAndrea	Corona	Monache	Italy	Cabrera	FRONTIER
+girls	140	371	Champ. Round 3	0	F	7-0	Gracyn	Valdez	EL DIAMANTE	Alicia	Campa	FIREBAUGH
+girls	140	372	Champ. Round 3	0	F	6-0	Sophia	Guadarrama	Edison	Narely	Flores	RIDGEVIEW
+girls	140	373	Champ. Round 3	0	F	3-0	Alizza	Jimenez	Liberty	Leilani	Valdez	LANCASTER
+girls	140	374	Champ. Round 3	0	F	15-1	Evelynn	Thea	LINCOLN	Suzana	Zuniga	HANFORD
+girls	140	375	Champ. Round 3	0	F	5-6	Madeline	Bridgeford	REEDLEY	Taylor	Richardson	SIERRA PACIFIC
+girls	140	376	Champ. Round 3	0	F	3-0	Sophia	Gonzales	DEL ORO	Arlene	Moso	MISSION OAK
+girls	140	377	Champ. Round 3	0	F	3-0	Kimberly	Guzman	CENTENNIAL	Genesis	Zamora	STRATHMORE
+girls	140	378	Cons. Round 3	1	F	3-0	Madilynn	Long	DEL ORO	Genesis	Cruz	SANGER
+girls	140	379	Cons. Round 3	1	F	3-0	Mayra	Andrade	PORTERVILLE	Evony	Garcia	FARMERSVILLE
+girls	140	380	Cons. Round 3	1	F	3-0	Zaviah	Parker	GRANITE HILLS	Jocelyn	Rivera	SUNNYSIDE
+girls	140	381	Cons. Round 3	1	F	0-3	Camila	Bernaga	SANGER	Kim	Monroy	SELMA
+girls	140	382	Cons. Round 3	1	INJ	0-0	Karen	Vasquez	BIRMINGHAM CHARTER	Annabelle	Perez	TULARE UNION
+girls	140	383	Cons. Round 3	1	F	3-0	Isabella	Puentes	FOOTHILL	Mariah	Cruz	SUNNYSIDE
+girls	140	510	Cons. Round 4	1	F	7-8	Narely	Flores	RIDGEVIEW	Madilynn	Long	DEL ORO
+girls	140	511	Cons. Round 4	1	F	4-3	Mayra	Andrade	PORTERVILLE	Leilani	Valdez	LANCASTER
+girls	140	512	Cons. Round 4	1	T	15-0	Italy	Cabrera	FRONTIER	Justine	Jaime	Atascadero
+girls	140	513	Cons. Round 4	1	F	14-9	Alicia	Campa	FIREBAUGH	Zaviah	Parker	GRANITE HILLS
+girls	140	514	Cons. Round 4	1	F	3-0	Camila	Bernaga	SANGER	Arlene	Moso	MISSION OAK
+girls	140	515	Cons. Round 4	1	F	3-0	Genesis	Zamora	STRATHMORE	Karen	Vasquez	BIRMINGHAM CHARTER
+girls	140	516	Cons. Round 4	1	F	3-1	Isabella	Puentes	FOOTHILL	Suzana	Zuniga	HANFORD
+girls	140	517	Cons. Round 4	1	F	11-0	Taylor	Richardson	SIERRA PACIFIC	Laura	Camacho	PASO ROBLES
+girls	140	615	Quarterfinal	0	F	12-5	AlexAndrea	Corona	Monache	Gracyn	Valdez	EL DIAMANTE
+girls	140	616	Quarterfinal	0	F	6-4	Alizza	Jimenez	Liberty	Sophia	Guadarrama	Edison
+girls	140	617	Quarterfinal	0	F	6-0	Evelynn	Thea	LINCOLN	Madeline	Bridgeford	REEDLEY
+girls	140	618	Quarterfinal	0	F	3-0	Kimberly	Guzman	CENTENNIAL	Sophia	Gonzales	DEL ORO
+girls	140	619	Cons. Round 5	1	M	9-1	Mayra	Andrade	PORTERVILLE	Narely	Flores	RIDGEVIEW
+girls	140	620	Cons. Round 5	1	F	2-0	Italy	Cabrera	FRONTIER	Alicia	Campa	FIREBAUGH
+girls	140	621	Cons. Round 5	1	D	2-0	Camila	Bernaga	SANGER	Genesis	Zamora	STRATHMORE
+girls	140	622	Cons. Round 5	1	F	11-0	Taylor	Richardson	SIERRA PACIFIC	Isabella	Puentes	FOOTHILL
+girls	140	695	Cons. Round 6	1	F	7-0	Madeline	Bridgeford	REEDLEY	Mayra	Andrade	PORTERVILLE
+girls	140	696	Cons. Round 6	1	D	9-8	Sophia	Gonzales	DEL ORO	Italy	Cabrera	FRONTIER
+girls	140	697	Cons. Round 6	1	F	6-0	Gracyn	Valdez	EL DIAMANTE	Camila	Bernaga	SANGER
+girls	140	698	Cons. Round 6	1	F	10-11	Taylor	Richardson	SIERRA PACIFIC	Sophia	Guadarrama	Edison
+girls	140	751	Semifinal	0	T	15-0	AlexAndrea	Corona	Monache	Alizza	Jimenez	Liberty
+girls	140	752	Semifinal	0	D	9-3	Evelynn	Thea	LINCOLN	Kimberly	Guzman	CENTENNIAL
+girls	140	753	Cons. Round 7	1	F	3-0	Madeline	Bridgeford	REEDLEY	Sophia	Gonzales	DEL ORO
+girls	140	754	Cons. Round 7	1	F	9-0	Gracyn	Valdez	EL DIAMANTE	Taylor	Richardson	SIERRA PACIFIC
+girls	140	791	Cons. Semi	1	F	2-6	Alizza	Jimenez	Liberty	Madeline	Bridgeford	REEDLEY
+girls	140	792	Cons. Semi	1	F	6-0	Gracyn	Valdez	EL DIAMANTE	Kimberly	Guzman	CENTENNIAL
+girls	140	835	1st Place Match	0	F	3-0	AlexAndrea	Corona	Monache	Evelynn	Thea	LINCOLN
+girls	140	836	3rd Place Match	1	M	10-0	Gracyn	Valdez	EL DIAMANTE	Alizza	Jimenez	Liberty
+girls	140	837	5th Place Match	1	F	14-1	Kimberly	Guzman	CENTENNIAL	Madeline	Bridgeford	REEDLEY
+girls	140	838	7th Place Match	1	F	5-2	Taylor	Richardson	SIERRA PACIFIC	Sophia	Gonzales	DEL ORO
+girls	145	164	Champ. Round 2	0	F	3-0	Dulcy	Martinez	Central catholic	Jaqueline	Alvarenga	FARMERSVILLE
+girls	145	165	Champ. Round 2	0	F	3-0	Daizy	Rodriguez	Alisal	Michelle	Bautista	PASO ROBLES
+girls	145	166	Champ. Round 2	0	F	6-1	Alondra	Vasquez	Chavez collegiate	Jiselle	Tapia	BIRMINGHAM CHARTER
+girls	145	167	Champ. Round 2	0	F	3-0	Genesis	Tapia	PORTERVILLE	Tina	Chavalithumrong	REED
+girls	145	168	Champ. Round 2	0	F	3-0	Seriah	Santibanes	SANGER	Gricelda	Carreon	REDWOOD
+girls	145	169	Champ. Round 2	0	F	10-1	Cerrissa	Castillo	HANFORD	Loralei	Verdugo	LEMOORE
+girls	145	170	Champ. Round 2	0	F	7-0	Brynn	Madden	DEL ORO	Patricia	Arroyo	REEDLEY
+girls	145	384	Champ. Round 3	0	F	13-2	Dulcy	Martinez	Central catholic	Alysa	Albarran	SUNNYSIDE
+girls	145	385	Champ. Round 3	0	F	3-0	Paisley	Blanquette	Liberty	Khloe	Simental	BAKERSFIELD
+girls	145	386	Champ. Round 3	0	F	6-1	Daizy	Rodriguez	Alisal	Jaksyn	Freitas	TULARE UNION
+girls	145	387	Champ. Round 3	0	F	9-6	Aubrey	Yacuta	PORTERVILLE	Alondra	Vasquez	Chavez collegiate
+girls	145	388	Champ. Round 3	0	F	7-0	Lily	Arevalos	LINCOLN	Genesis	Tapia	PORTERVILLE
+girls	145	389	Champ. Round 3	0	F	9-0	Adena	Urrea	CLOVIS	Seriah	Santibanes	SANGER
+girls	145	390	Champ. Round 3	0	F	3-0	Cerrissa	Castillo	HANFORD	Skylar	Anderson	MISSION OAK
+girls	145	391	Champ. Round 3	0	F	3-0	Brynn	Madden	DEL ORO	Allora	Escobar	SUNNYSIDE
+girls	145	518	Cons. Round 4	1	F	9-1	Patricia	Arroyo	REEDLEY	Jaksyn	Freitas	TULARE UNION
+girls	145	519	Cons. Round 4	1	F	9-2	Alondra	Vasquez	Chavez collegiate	Loralei	Verdugo	LEMOORE
+girls	145	520	Cons. Round 4	1	F	6-0	Gricelda	Carreon	REDWOOD	Alysa	Albarran	SUNNYSIDE
+girls	145	521	Cons. Round 4	1	F	5-1	Khloe	Simental	BAKERSFIELD	Tina	Chavalithumrong	REED
+girls	145	522	Cons. Round 4	1	F	0-0	Skylar	Anderson	MISSION OAK	Jiselle	Tapia	BIRMINGHAM CHARTER
+girls	145	523	Cons. Round 4	1	F	3-0	Michelle	Bautista	PASO ROBLES	Allora	Escobar	SUNNYSIDE
+girls	145	524	Cons. Round 4	1	F	5-3	Seriah	Santibanes	SANGER	Jaqueline	Alvarenga	FARMERSVILLE
+girls	145	623	Quarterfinal	0	T	17-1	Dulcy	Martinez	Central catholic	Paisley	Blanquette	Liberty
+girls	145	624	Quarterfinal	0	F	0-0	Daizy	Rodriguez	Alisal	Aubrey	Yacuta	PORTERVILLE
+girls	145	625	Quarterfinal	0	F	3-0	Adena	Urrea	CLOVIS	Lily	Arevalos	LINCOLN
+girls	145	626	Quarterfinal	0	F	3-0	Brynn	Madden	DEL ORO	Cerrissa	Castillo	HANFORD
+girls	145	627	Cons. Round 5	1	F	3-0	Patricia	Arroyo	REEDLEY	Alondra	Vasquez	Chavez collegiate
+girls	145	628	Cons. Round 5	1	F	4-1	Gricelda	Carreon	REDWOOD	Khloe	Simental	BAKERSFIELD
+girls	145	629	Cons. Round 5	1	F	4-3	Skylar	Anderson	MISSION OAK	Michelle	Bautista	PASO ROBLES
+girls	145	630	Cons. Round 5	1	F	8-10	Genesis	Tapia	PORTERVILLE	Seriah	Santibanes	SANGER
+girls	145	699	Cons. Round 6	1	F	3-0	Patricia	Arroyo	REEDLEY	Lily	Arevalos	LINCOLN
+girls	145	700	Cons. Round 6	1	F	5-1	Gricelda	Carreon	REDWOOD	Cerrissa	Castillo	HANFORD
+girls	145	701	Cons. Round 6	1	F	12-1	Paisley	Blanquette	Liberty	Skylar	Anderson	MISSION OAK
+girls	145	702	Cons. Round 6	1	F	3-0	Genesis	Tapia	PORTERVILLE	Aubrey	Yacuta	PORTERVILLE
+girls	145	755	Semifinal	0	F	3-0	Dulcy	Martinez	Central catholic	Daizy	Rodriguez	Alisal
+girls	145	756	Semifinal	0	F	9-0	Brynn	Madden	DEL ORO	Adena	Urrea	CLOVIS
+girls	145	757	Cons. Round 7	1	F	13-2	Patricia	Arroyo	REEDLEY	Gricelda	Carreon	REDWOOD
+girls	145	758	Cons. Round 7	1	F	7-0	Paisley	Blanquette	Liberty	Genesis	Tapia	PORTERVILLE
+girls	145	793	Cons. Semi	1	F	7-0	Patricia	Arroyo	REEDLEY	Daizy	Rodriguez	Alisal
+girls	145	794	Cons. Semi	1	F	2-3	Adena	Urrea	CLOVIS	Paisley	Blanquette	Liberty
+girls	145	839	1st Place Match	0	M	10-1	Dulcy	Martinez	Central catholic	Brynn	Madden	DEL ORO
+girls	145	840	3rd Place Match	1	F	7-0	Adena	Urrea	CLOVIS	Patricia	Arroyo	REEDLEY
+girls	145	841	5th Place Match	1	F	7-0	Paisley	Blanquette	Liberty	Daizy	Rodriguez	Alisal
+girls	145	842	7th Place Match	1	F	0-3	Genesis	Tapia	PORTERVILLE	Gricelda	Carreon	REDWOOD
+girls	155	27	Champ. Round 1	0	F	3-0	Caylee	Coburn	Monache	Xiomara	Garcia	REED
+girls	155	28	Champ. Round 1	0	F	3-0	Ailyn	Becerra	BAKERSFIELD	Keerat	Brar	CENTRAL
+girls	155	171	Champ. Round 2	0	F	13-0	Sophia	Galindez	ORANGE VISTA	Allyana	Reyes	SANGER
+girls	155	172	Champ. Round 2	0	F	5-3	Zayanna	Ray	Alisal	Kathy	Amaya	BIRMINGHAM CHARTER
+girls	155	173	Champ. Round 2	0	F	0-0	Donna	Torres	CORCORAN	Ariana	Lemus	REEDLEY
+girls	155	174	Champ. Round 2	0	F	3-0	Caroline	Gordon	DEL ORO	Makayla	Fuentes	Matilda Torres
+girls	155	175	Champ. Round 2	0	F	3-0	Sulay	Cornejo	RIGHETTI	Jaime	Lockwood	EL DIAMANTE
+girls	155	176	Champ. Round 2	0	F	7-0	Caylee	Coburn	Monache	Sonia	Trujillo	TULARE WESTERN
+girls	155	177	Champ. Round 2	0	F	4-0	Jessina	Salazar	FOOTHILL	Karol	Linares	BIRMINGHAM CHARTER
+girls	155	178	Champ. Round 2	0	F	7-0	Ava	Garcia	LINCOLN	Hazel	Stuck	HIGHLAND
+girls	155	179	Champ. Round 2	0	F	9-2	Farrah	Marquez	BIRMINGHAM CHARTER	Aileen	Ceballos	FARMERSVILLE
+girls	155	180	Champ. Round 2	0	T	16-1	Shalylee	Manuel	Monache	Alondra	Martinez	STRATHMORE
+girls	155	181	Champ. Round 2	0	F	3-0	Sophia	Adame	RIGHETTI	Jayde	Dominguez	CORCORAN
+girls	155	182	Champ. Round 2	0	F	6-0	Joy	Velasquez	Liberty	Gemma	Castillo-Gonzalez	LEMOORE
+girls	155	183	Champ. Round 2	0	D	3-0	Ailyn	Becerra	BAKERSFIELD	Sophia	Nevico	SOUTH HILLS
+girls	155	184	Champ. Round 2	0	F	3-0	Cristina	Lynch	PASO ROBLES	Meredith	Gutierrez	BIRMINGHAM CHARTER
+girls	155	185	Champ. Round 2	0	F	3-0	Lillian	Esparza	EL DIAMANTE	Evelyn	Reyes	PORTERVILLE
+girls	155	186	Champ. Round 2	0	F	3-0	Avery	Naven	FRONTIER	Kimberly	Romero	SANGER
+girls	155	246	Cons. Round 2	1	M	19-10	Jayde	Dominguez	CORCORAN	Xiomara	Garcia	REED
+girls	155	247	Cons. Round 2	1	F	3-0	Makayla	Fuentes	Matilda Torres	Keerat	Brar	CENTRAL
+girls	155	392	Champ. Round 3	0	F	9-0	Sophia	Galindez	ORANGE VISTA	Zayanna	Ray	Alisal
+girls	155	393	Champ. Round 3	0	F	13-0	Caroline	Gordon	DEL ORO	Donna	Torres	CORCORAN
+girls	155	394	Champ. Round 3	0	F	5-0	Sulay	Cornejo	RIGHETTI	Caylee	Coburn	Monache
+girls	155	395	Champ. Round 3	0	F	4-0	Ava	Garcia	LINCOLN	Jessina	Salazar	FOOTHILL
+girls	155	396	Champ. Round 3	0	F	10-6	Farrah	Marquez	BIRMINGHAM CHARTER	Shalylee	Manuel	Monache
+girls	155	397	Champ. Round 3	0	D	3-1	Sophia	Adame	RIGHETTI	Joy	Velasquez	Liberty
+girls	155	398	Champ. Round 3	0	F	3-0	Ailyn	Becerra	BAKERSFIELD	Cristina	Lynch	PASO ROBLES
+girls	155	399	Champ. Round 3	0	F	6-1	Avery	Naven	FRONTIER	Lillian	Esparza	EL DIAMANTE
+girls	155	400	Cons. Round 3	1	F	7-0	Kimberly	Romero	SANGER	Evelyn	Reyes	PORTERVILLE
+girls	155	401	Cons. Round 3	1	F	7-0	Sophia	Nevico	SOUTH HILLS	Meredith	Gutierrez	BIRMINGHAM CHARTER
+girls	155	402	Cons. Round 3	1	F	3-0	Jayde	Dominguez	CORCORAN	Gemma	Castillo-Gonzalez	LEMOORE
+girls	155	403	Cons. Round 3	1	F	6-0	Alondra	Martinez	STRATHMORE	Aileen	Ceballos	FARMERSVILLE
+girls	155	404	Cons. Round 3	1	F	4-3	Karol	Linares	BIRMINGHAM CHARTER	Hazel	Stuck	HIGHLAND
+girls	155	405	Cons. Round 3	1	F	12-1	Jaime	Lockwood	EL DIAMANTE	Sonia	Trujillo	TULARE WESTERN
+girls	155	406	Cons. Round 3	1	F	7-0	Makayla	Fuentes	Matilda Torres	Ariana	Lemus	REEDLEY
+girls	155	407	Cons. Round 3	1	F	3-0	Allyana	Reyes	SANGER	Kathy	Amaya	BIRMINGHAM CHARTER
+girls	155	525	Cons. Round 4	1	F	5-0	Caylee	Coburn	Monache	Kimberly	Romero	SANGER
+girls	155	526	Cons. Round 4	1	F	12-1	Jessina	Salazar	FOOTHILL	Sophia	Nevico	SOUTH HILLS
+girls	155	527	Cons. Round 4	1	F	6-0	Zayanna	Ray	Alisal	Jayde	Dominguez	CORCORAN
+girls	155	528	Cons. Round 4	1	F	3-0	Donna	Torres	CORCORAN	Alondra	Martinez	STRATHMORE
+girls	155	529	Cons. Round 4	1	F	5-2	Karol	Linares	BIRMINGHAM CHARTER	Cristina	Lynch	PASO ROBLES
+girls	155	530	Cons. Round 4	1	F	9-0	Lillian	Esparza	EL DIAMANTE	Jaime	Lockwood	EL DIAMANTE
+girls	155	531	Cons. Round 4	1	F	11-3	Makayla	Fuentes	Matilda Torres	Shalylee	Manuel	Monache
+girls	155	532	Cons. Round 4	1	FF	0-0	Allyana	Reyes	SANGER	Joy	Velasquez	Liberty
+girls	155	631	Quarterfinal	0	F	9-0	Sophia	Galindez	ORANGE VISTA	Caroline	Gordon	DEL ORO
+girls	155	632	Quarterfinal	0	F	3-0	Ava	Garcia	LINCOLN	Sulay	Cornejo	RIGHETTI
+girls	155	633	Quarterfinal	0	F	14-0	Sophia	Adame	RIGHETTI	Farrah	Marquez	BIRMINGHAM CHARTER
+girls	155	634	Quarterfinal	0	F	13-2	Avery	Naven	FRONTIER	Ailyn	Becerra	BAKERSFIELD
+girls	155	635	Cons. Round 5	1	F	14-11	Jessina	Salazar	FOOTHILL	Caylee	Coburn	Monache
+girls	155	636	Cons. Round 5	1	T	16-0	Zayanna	Ray	Alisal	Donna	Torres	CORCORAN
+girls	155	637	Cons. Round 5	1	F	3-0	Lillian	Esparza	EL DIAMANTE	Karol	Linares	BIRMINGHAM CHARTER
+girls	155	638	Cons. Round 5	1	F	3-0	Makayla	Fuentes	Matilda Torres	Allyana	Reyes	SANGER
+girls	155	703	Cons. Round 6	1	F	14-9	Farrah	Marquez	BIRMINGHAM CHARTER	Jessina	Salazar	FOOTHILL
+girls	155	704	Cons. Round 6	1	F	3-0	Ailyn	Becerra	BAKERSFIELD	Zayanna	Ray	Alisal
+girls	155	705	Cons. Round 6	1	F	6-1	Caroline	Gordon	DEL ORO	Lillian	Esparza	EL DIAMANTE
+girls	155	706	Cons. Round 6	1	F	10-1	Sulay	Cornejo	RIGHETTI	Makayla	Fuentes	Matilda Torres
+girls	155	759	Semifinal	0	M	13-2	Sophia	Galindez	ORANGE VISTA	Ava	Garcia	LINCOLN
+girls	155	760	Semifinal	0	M	11-3	Avery	Naven	FRONTIER	Sophia	Adame	RIGHETTI
+girls	155	761	Cons. Round 7	1	F	0-0	Ailyn	Becerra	BAKERSFIELD	Farrah	Marquez	BIRMINGHAM CHARTER
+girls	155	762	Cons. Round 7	1	M	17-4	Sulay	Cornejo	RIGHETTI	Caroline	Gordon	DEL ORO
+girls	155	795	Cons. Semi	1	F	7-0	Ava	Garcia	LINCOLN	Ailyn	Becerra	BAKERSFIELD
+girls	155	796	Cons. Semi	1	D	4-0	Sophia	Adame	RIGHETTI	Sulay	Cornejo	RIGHETTI
+girls	155	843	1st Place Match	0	M	15-3	Sophia	Galindez	ORANGE VISTA	Avery	Naven	FRONTIER
+girls	155	844	3rd Place Match	1	T	18-3	Ava	Garcia	LINCOLN	Sophia	Adame	RIGHETTI
+girls	155	845	5th Place Match	1	F	3-0	Sulay	Cornejo	RIGHETTI	Ailyn	Becerra	BAKERSFIELD
+girls	155	846	7th Place Match	1	F	1-4	Caroline	Gordon	DEL ORO	Farrah	Marquez	BIRMINGHAM CHARTER
+girls	170	29	Champ. Round 1	0	F	11-0	Joselynn	Luna	SELMA	Keira	O`Brien	EL DIAMANTE
+girls	170	30	Champ. Round 1	0	F	3-0	Vanity	Rivers	Edison	Hailey	Montes	Chavez collegiate
+girls	170	187	Champ. Round 2	0	F	3-0	Samya	Bazile	PACIFICA	Sierra	Gutkowski	DEL ORO
+girls	170	188	Champ. Round 2	0	F	3-0	Alina	Maye Higareda	Chavez collegiate	Maylyn	Jacobo	FIREBAUGH
+girls	170	189	Champ. Round 2	0	F	7-1	Emma	Gutiererrez	Lindsay	kimberly	smith	LEMOORE
+girls	170	190	Champ. Round 2	0	F	3-0	Liz	Flores Oliva	REEDLEY	Alina	Barrientez	SANGER
+girls	170	191	Champ. Round 2	0	F	3-0	Isabella	De La Vega	ETIWANDA	Madison	Armijo	FOOTHILL
+girls	170	192	Champ. Round 2	0	F	5-3	Marla	Pineda	PASO ROBLES	Sumay	Vang	SUNNYSIDE
+girls	170	193	Champ. Round 2	0	D	3-1	Angelina	Rodriguez	BAKERSFIELD	Zoe	Delatorre	SIERRA PACIFIC
+girls	170	194	Champ. Round 2	0	F	3-0	Joselynn	Luna	SELMA	Destiny	Torres	CORCORAN
+girls	170	195	Champ. Round 2	0	F	3-0	Tiffany	Bell	ORANGE VISTA	Jillian	Uzzi	Atascadero
+girls	170	196	Champ. Round 2	0	F	7-0	Meng	Xu	Liberty	Mercedes	Amador	FIREBAUGH
+girls	170	197	Champ. Round 2	0	F	3-0	Leilani	Mejia	PASO ROBLES	Destiney	Aldape	FARMERSVILLE
+girls	170	198	Champ. Round 2	0	F	7-4	Vanity	Rivers	Edison	Esabell	Martin	Monache
+girls	170	199	Champ. Round 2	0	F	3-0	Italiby	Ramirez	TULARE WESTERN	Ally	Brown	MISSION OAK
+girls	170	200	Champ. Round 2	0	F	6-1	Nicole	Sanchez	SIERRA PACIFIC	Amaya	Duvall	BIRMINGHAM CHARTER
+girls	170	201	Champ. Round 2	0	F	3-1	Kaydence	Odeh	HIGHLAND	Sophia	Avila	PACIFICA
+girls	170	202	Champ. Round 2	0	F	3-0	Areli	Rodriguez	Alisal	Samantha	Perez	Lindsay
+girls	170	248	Cons. Round 2	1	F	6-0	Keira	O`Brien	EL DIAMANTE	Jillian	Uzzi	Atascadero
+girls	170	249	Cons. Round 2	1	F	3-0	Hailey	Montes	Chavez collegiate	Madison	Armijo	FOOTHILL
+girls	170	408	Champ. Round 3	0	F	3-0	Samya	Bazile	PACIFICA	Alina	Maye Higareda	Chavez collegiate
+girls	170	409	Champ. Round 3	0	F	3-0	Liz	Flores Oliva	REEDLEY	Emma	Gutiererrez	Lindsay
+girls	170	410	Champ. Round 3	0	F	3-0	Isabella	De La Vega	ETIWANDA	Marla	Pineda	PASO ROBLES
+girls	170	411	Champ. Round 3	0	DQ	12-1	Joselynn	Luna	SELMA	Angelina	Rodriguez	BAKERSFIELD
+girls	170	412	Champ. Round 3	0	F	3-0	Tiffany	Bell	ORANGE VISTA	Meng	Xu	Liberty
+girls	170	413	Champ. Round 3	0	F	3-0	Vanity	Rivers	Edison	Leilani	Mejia	PASO ROBLES
+girls	170	414	Champ. Round 3	0	F	8-2	Italiby	Ramirez	TULARE WESTERN	Nicole	Sanchez	SIERRA PACIFIC
+girls	170	415	Champ. Round 3	0	F	3-0	Areli	Rodriguez	Alisal	Kaydence	Odeh	HIGHLAND
+girls	170	416	Cons. Round 3	1	F	7-1	Sophia	Avila	PACIFICA	Samantha	Perez	Lindsay
+girls	170	417	Cons. Round 3	1	F	3-0	Ally	Brown	MISSION OAK	Amaya	Duvall	BIRMINGHAM CHARTER
+girls	170	418	Cons. Round 3	1	F	3-0	Esabell	Martin	Monache	Destiney	Aldape	FARMERSVILLE
+girls	170	419	Cons. Round 3	1	F	6-3	Keira	O`Brien	EL DIAMANTE	Mercedes	Amador	FIREBAUGH
+girls	170	420	Cons. Round 3	1	F	8-0	Zoe	Delatorre	SIERRA PACIFIC	Destiny	Torres	CORCORAN
+girls	170	421	Cons. Round 3	1	F	6-4	Hailey	Montes	Chavez collegiate	Sumay	Vang	SUNNYSIDE
+girls	170	422	Cons. Round 3	1	FF	0-0	Alina	Barrientez	SANGER	kimberly	smith	LEMOORE
+girls	170	423	Cons. Round 3	1	F	3-0	Sierra	Gutkowski	DEL ORO	Maylyn	Jacobo	FIREBAUGH
+girls	170	533	Cons. Round 4	1	F	5-3	Marla	Pineda	PASO ROBLES	Sophia	Avila	PACIFICA
+girls	170	534	Cons. Round 4	1	DQ	0-0	Ally	Brown	MISSION OAK	Angelina	Rodriguez	BAKERSFIELD
+girls	170	535	Cons. Round 4	1	F	3-0	Esabell	Martin	Monache	Alina	Maye Higareda	Chavez collegiate
+girls	170	536	Cons. Round 4	1	F	3-0	Keira	O`Brien	EL DIAMANTE	Emma	Gutiererrez	Lindsay
+girls	170	537	Cons. Round 4	1	F	6-1	Nicole	Sanchez	SIERRA PACIFIC	Zoe	Delatorre	SIERRA PACIFIC
+girls	170	538	Cons. Round 4	1	F	5-3	Kaydence	Odeh	HIGHLAND	Hailey	Montes	Chavez collegiate
+girls	170	539	Cons. Round 4	1	F	3-0	Meng	Xu	Liberty	Alina	Barrientez	SANGER
+girls	170	540	Cons. Round 4	1	F	2-4	Leilani	Mejia	PASO ROBLES	Sierra	Gutkowski	DEL ORO
+girls	170	639	Quarterfinal	0	F	3-0	Samya	Bazile	PACIFICA	Liz	Flores Oliva	REEDLEY
+girls	170	640	Quarterfinal	0	D	8-5	Joselynn	Luna	SELMA	Isabella	De La Vega	ETIWANDA
+girls	170	641	Quarterfinal	0	F	3-0	Tiffany	Bell	ORANGE VISTA	Vanity	Rivers	Edison
+girls	170	642	Quarterfinal	0	F	5-2	Areli	Rodriguez	Alisal	Italiby	Ramirez	TULARE WESTERN
+girls	170	643	Cons. Round 5	1	F	9-0	Ally	Brown	MISSION OAK	Marla	Pineda	PASO ROBLES
+girls	170	644	Cons. Round 5	1	F	9-0	Keira	O`Brien	EL DIAMANTE	Esabell	Martin	Monache
+girls	170	645	Cons. Round 5	1	F	5-0	Nicole	Sanchez	SIERRA PACIFIC	Kaydence	Odeh	HIGHLAND
+girls	170	646	Cons. Round 5	1	F	14-0	Meng	Xu	Liberty	Leilani	Mejia	PASO ROBLES
+girls	170	707	Cons. Round 6	1	F	4-4	Ally	Brown	MISSION OAK	Vanity	Rivers	Edison
+girls	170	708	Cons. Round 6	1	F	3-0	Italiby	Ramirez	TULARE WESTERN	Keira	O`Brien	EL DIAMANTE
+girls	170	709	Cons. Round 6	1	F	2-3	Liz	Flores Oliva	REEDLEY	Nicole	Sanchez	SIERRA PACIFIC
+girls	170	710	Cons. Round 6	1	F	1-0	Isabella	De La Vega	ETIWANDA	Meng	Xu	Liberty
+girls	170	763	Semifinal	0	F	3-0	Samya	Bazile	PACIFICA	Joselynn	Luna	SELMA
+girls	170	764	Semifinal	0	F	0-0	Tiffany	Bell	ORANGE VISTA	Areli	Rodriguez	Alisal
+girls	170	765	Cons. Round 7	1	F	3-0	Italiby	Ramirez	TULARE WESTERN	Ally	Brown	MISSION OAK
+girls	170	766	Cons. Round 7	1	F	3-0	Isabella	De La Vega	ETIWANDA	Liz	Flores Oliva	REEDLEY
+girls	170	797	Cons. Semi	1	F	0-0	Italiby	Ramirez	TULARE WESTERN	Joselynn	Luna	SELMA
+girls	170	798	Cons. Semi	1	F	2-3	Areli	Rodriguez	Alisal	Isabella	De La Vega	ETIWANDA
+girls	170	847	1st Place Match	0	F	3-0	Samya	Bazile	PACIFICA	Tiffany	Bell	ORANGE VISTA
+girls	170	848	3rd Place Match	1	F	10-0	Areli	Rodriguez	Alisal	Italiby	Ramirez	TULARE WESTERN
+girls	170	849	5th Place Match	1	F	6-0	Isabella	De La Vega	ETIWANDA	Joselynn	Luna	SELMA
+girls	170	850	7th Place Match	1	F	8-1	Liz	Flores Oliva	REEDLEY	Ally	Brown	MISSION OAK
+girls	190	203	Champ. Round 2	0	F	13-2	Emily	Carvalho	REDWOOD	Kyla	Bezada	SANGER WEST
+girls	190	204	Champ. Round 2	0	F	3-0	Angelina	Miranda	FRONTIER	Genesis	Esquivel	Chavez collegiate
+girls	190	205	Champ. Round 2	0	D	6-4	Kaitlyn	Lopez	SELMA	Marilyn	Bravo	Alisal
+girls	190	206	Champ. Round 2	0	F	4-3	Ashley	Magdaleno	PACIFICA	Miley	Santos-Banks	REED
+girls	190	207	Champ. Round 2	0	F	5-0	Melanie	Ramirez	BIRMINGHAM CHARTER	Helen	Garcia	Matilda Torres
+girls	190	208	Champ. Round 2	0	INJ	12-2	Aalyah	Rodriguez	ORANGE COVE	Silvia	Gomez	MISSION OAK
+girls	190	209	Champ. Round 2	0	D	5-4	Eliza	Chavez	BAKERSFIELD	Liliana	Maya	SOUTH HILLS
+girls	190	210	Champ. Round 2	0	F	3-0	Sonia	Ibarra	ETIWANDA	Rosa	Ramierz	REEDLEY
+girls	190	211	Champ. Round 2	0	F	3-0	Roselie	Olea	BULLARD	Aritzel	Palomo	FIREBAUGH
+girls	190	212	Champ. Round 2	0	F	3-0	Ava	Rodriguez	SELMA	Viveanna	Vega	HIGHLAND
+girls	190	213	Champ. Round 2	0	F	3-0	Jaylah	Yom	SUNNYSIDE	Esmerelda	Acevedo	CARUTHERS
+girls	190	214	Champ. Round 2	0	F	3-0	Sherlyn	Luna	SOUTH HILLS	Cassie	Carrillo	CORCORAN
+girls	190	215	Champ. Round 2	0	F	3-0	Madison	Boelens	LINCOLN	Fernada	Gonzalez	Chavez collegiate
+girls	190	216	Champ. Round 2	0	F	3-1	Faith	Contreras	LEMOORE	Ester	Meneses	BIRMINGHAM CHARTER
+girls	190	217	Champ. Round 2	0	F	3-0	Adeline	Reece	Central catholic	Sophia	Shafer	EL DIAMANTE
+girls	190	424	Champ. Round 3	0	F	10-1	Emily	Carvalho	REDWOOD	Angelina	Miranda	FRONTIER
+girls	190	425	Champ. Round 3	0	F	8-0	Ashley	Magdaleno	PACIFICA	Kaitlyn	Lopez	SELMA
+girls	190	426	Champ. Round 3	0	F	10-9	Aalyah	Rodriguez	ORANGE COVE	Melanie	Ramirez	BIRMINGHAM CHARTER
+girls	190	427	Champ. Round 3	0	F	3-0	Sonia	Ibarra	ETIWANDA	Eliza	Chavez	BAKERSFIELD
+girls	190	428	Champ. Round 3	0	F	5-1	Roselie	Olea	BULLARD	Katherine	Gordon	DEL ORO
+girls	190	429	Champ. Round 3	0	F	3-0	Jaylah	Yom	SUNNYSIDE	Ava	Rodriguez	SELMA
+girls	190	430	Champ. Round 3	0	F	2-7	Sherlyn	Luna	SOUTH HILLS	Madison	Boelens	LINCOLN
+girls	190	431	Champ. Round 3	0	F	13-0	Adeline	Reece	Central catholic	Faith	Contreras	LEMOORE
+girls	190	432	Cons. Round 3	1	F	3-0	Ester	Meneses	BIRMINGHAM CHARTER	Sophia	Shafer	EL DIAMANTE
+girls	190	433	Cons. Round 3	1	F	7-0	Cassie	Carrillo	CORCORAN	Fernada	Gonzalez	Chavez collegiate
+girls	190	434	Cons. Round 3	1	F	0-0	Viveanna	Vega	HIGHLAND	Esmerelda	Acevedo	CARUTHERS
+girls	190	435	Cons. Round 3	1	F	8-0	Liliana	Maya	SOUTH HILLS	Rosa	Ramierz	REEDLEY
+girls	190	436	Cons. Round 3	1	F	7-3	Helen	Garcia	Matilda Torres	Silvia	Gomez	MISSION OAK
+girls	190	437	Cons. Round 3	1	F	3-0	Miley	Santos-Banks	REED	Marilyn	Bravo	Alisal
+girls	190	438	Cons. Round 3	1	F	3-7	Kyla	Bezada	SANGER WEST	Genesis	Esquivel	Chavez collegiate
+girls	190	541	Cons. Round 4	1	F	6-0	Melanie	Ramirez	BIRMINGHAM CHARTER	Ester	Meneses	BIRMINGHAM CHARTER
+girls	190	542	Cons. Round 4	1	F	3-0	Cassie	Carrillo	CORCORAN	Eliza	Chavez	BAKERSFIELD
+girls	190	543	Cons. Round 4	1	F	3-3	Angelina	Miranda	FRONTIER	Viveanna	Vega	HIGHLAND
+girls	190	544	Cons. Round 4	1	F	11-0	Kaitlyn	Lopez	SELMA	Aritzel	Palomo	FIREBAUGH
+girls	190	545	Cons. Round 4	1	F	6-0	Madison	Boelens	LINCOLN	Liliana	Maya	SOUTH HILLS
+girls	190	546	Cons. Round 4	1	F	7-1	Faith	Contreras	LEMOORE	Helen	Garcia	Matilda Torres
+girls	190	547	Cons. Round 4	1	F	12-4	Katherine	Gordon	DEL ORO	Miley	Santos-Banks	REED
+girls	190	548	Cons. Round 4	1	F	3-0	Ava	Rodriguez	SELMA	Kyla	Bezada	SANGER WEST
+girls	190	647	Quarterfinal	0	F	7-0	Emily	Carvalho	REDWOOD	Ashley	Magdaleno	PACIFICA
+girls	190	648	Quarterfinal	0	F	0-7	Sonia	Ibarra	ETIWANDA	Aalyah	Rodriguez	ORANGE COVE
+girls	190	649	Quarterfinal	0	F	9-0	Roselie	Olea	BULLARD	Jaylah	Yom	SUNNYSIDE
+girls	190	650	Quarterfinal	0	F	0-0	Adeline	Reece	Central catholic	Sherlyn	Luna	SOUTH HILLS
+girls	190	651	Cons. Round 5	1	F	5-0	Melanie	Ramirez	BIRMINGHAM CHARTER	Cassie	Carrillo	CORCORAN
+girls	190	652	Cons. Round 5	1	F	8-0	Angelina	Miranda	FRONTIER	Kaitlyn	Lopez	SELMA
+girls	190	653	Cons. Round 5	1	F	0-3	Faith	Contreras	LEMOORE	Madison	Boelens	LINCOLN
+girls	190	654	Cons. Round 5	1	D	5-1	Katherine	Gordon	DEL ORO	Ava	Rodriguez	SELMA
+girls	190	711	Cons. Round 6	1	F	5-1	Jaylah	Yom	SUNNYSIDE	Melanie	Ramirez	BIRMINGHAM CHARTER
+girls	190	712	Cons. Round 6	1	F	0-0	Sherlyn	Luna	SOUTH HILLS	Angelina	Miranda	FRONTIER
+girls	190	713	Cons. Round 6	1	F	3-0	Ashley	Magdaleno	PACIFICA	Faith	Contreras	LEMOORE
+girls	190	714	Cons. Round 6	1	D	6-5	Katherine	Gordon	DEL ORO	Aalyah	Rodriguez	ORANGE COVE
+girls	190	767	Semifinal	0	F	7-0	Emily	Carvalho	REDWOOD	Sonia	Ibarra	ETIWANDA
+girls	190	768	Semifinal	0	D	10-7	Adeline	Reece	Central catholic	Roselie	Olea	BULLARD
+girls	190	769	Cons. Round 7	1	F	0-3	Jaylah	Yom	SUNNYSIDE	Sherlyn	Luna	SOUTH HILLS
+girls	190	770	Cons. Round 7	1	D	6-3	Katherine	Gordon	DEL ORO	Ashley	Magdaleno	PACIFICA
+girls	190	799	Cons. Semi	1	D	4-0	Sonia	Ibarra	ETIWANDA	Jaylah	Yom	SUNNYSIDE
+girls	190	800	Cons. Semi	1	D	7-2	Roselie	Olea	BULLARD	Katherine	Gordon	DEL ORO
+girls	190	851	1st Place Match	0	F	8-3	Emily	Carvalho	REDWOOD	Adeline	Reece	Central catholic
+girls	190	852	3rd Place Match	1	D	3-0	Sonia	Ibarra	ETIWANDA	Roselie	Olea	BULLARD
+girls	190	853	5th Place Match	1	F	4-2	Jaylah	Yom	SUNNYSIDE	Katherine	Gordon	DEL ORO
+girls	190	854	7th Place Match	1	F	2-3	Ashley	Magdaleno	PACIFICA	Sherlyn	Luna	SOUTH HILLS
+girls	235	218	Champ. Round 2	0	F	3-0	Xristina	Beard	SOUTH HILLS	Brigette	Calvo	SELMA
+girls	235	219	Champ. Round 2	0	F	6-0	Charley	Timms	REED	Roxana	Canedo	RIDGEVIEW
+girls	235	439	Champ. Round 3	0	T	19-3	Gia	Coons	ORANGE VISTA	Celeste	Vasquez	RIDGEVIEW
+girls	235	440	Champ. Round 3	0	F	3-0	Isabele	Biggs	EL DIAMANTE	Valetina	Vega	HIGHLAND
+girls	235	441	Champ. Round 3	0	F	5-0	Xristina	Beard	SOUTH HILLS	Lyssette	Rodriguez	Monache
+girls	235	442	Champ. Round 3	0	F	7-0	Sofia	Escobedo	BIRMINGHAM CHARTER	Evelyn	Murgia	REEDLEY
+girls	235	443	Champ. Round 3	0	F	7-0	Sofia	Ibarra	ETIWANDA	Nevaeh	Baca	PORTERVILLE
+girls	235	444	Champ. Round 3	0	F	1-0	Natalie	Castrejon	SANGER	Alexis	Soto	Lindsay
+girls	235	445	Champ. Round 3	0	F	3-0	Sadie	Lopez	MT WHITNEY	Irene	Wright	SUNNYSIDE
+girls	235	446	Champ. Round 3	0	F	13-2	Charley	Timms	REED	Eliana	Joya	BIRMINGHAM CHARTER
+girls	235	549	Cons. Round 4	1	INJ	0-0	Roxana	Canedo	RIDGEVIEW	Lyssette	Rodriguez	Monache
+girls	235	550	Cons. Round 4	1	F	0-3	Eliana	Joya	BIRMINGHAM CHARTER	Brigette	Calvo	SELMA
+girls	235	655	Quarterfinal	0	F	3-0	Gia	Coons	ORANGE VISTA	Isabele	Biggs	EL DIAMANTE
+girls	235	656	Quarterfinal	0	F	3-0	Xristina	Beard	SOUTH HILLS	Sofia	Escobedo	BIRMINGHAM CHARTER
+girls	235	657	Quarterfinal	0	F	6-0	Sofia	Ibarra	ETIWANDA	Natalie	Castrejon	SANGER
+girls	235	658	Quarterfinal	0	F	4-0	Charley	Timms	REED	Sadie	Lopez	MT WHITNEY
+girls	235	659	Cons. Round 5	1	F	5-0	Roxana	Canedo	RIDGEVIEW	Evelyn	Murgia	REEDLEY
+girls	235	660	Cons. Round 5	1	F	3-0	Celeste	Vasquez	RIDGEVIEW	Valetina	Vega	HIGHLAND
+girls	235	661	Cons. Round 5	1	F	3-0	Irene	Wright	SUNNYSIDE	Eliana	Joya	BIRMINGHAM CHARTER
+girls	235	662	Cons. Round 5	1	F	2-0	Nevaeh	Baca	PORTERVILLE	Alexis	Soto	Lindsay
+girls	235	715	Cons. Round 6	1	F	3-0	Roxana	Canedo	RIDGEVIEW	Natalie	Castrejon	SANGER
+girls	235	716	Cons. Round 6	1	F	10-1	Sadie	Lopez	MT WHITNEY	Celeste	Vasquez	RIDGEVIEW
+girls	235	717	Cons. Round 6	1	D	8-5	Isabele	Biggs	EL DIAMANTE	Irene	Wright	SUNNYSIDE
+girls	235	718	Cons. Round 6	1	F	3-1	Sofia	Escobedo	BIRMINGHAM CHARTER	Nevaeh	Baca	PORTERVILLE
+girls	235	771	Semifinal	0	F	2-0	Gia	Coons	ORANGE VISTA	Xristina	Beard	SOUTH HILLS
+girls	235	772	Semifinal	0	D	7-1	Sofia	Ibarra	ETIWANDA	Charley	Timms	REED
+girls	235	773	Cons. Round 7	1	F	0-0	Sadie	Lopez	MT WHITNEY	Roxana	Canedo	RIDGEVIEW
+girls	235	774	Cons. Round 7	1	F	3-0	Isabele	Biggs	EL DIAMANTE	Sofia	Escobedo	BIRMINGHAM CHARTER
+girls	235	801	Cons. Semi	1	D	2-0	Xristina	Beard	SOUTH HILLS	Sadie	Lopez	MT WHITNEY
+girls	235	802	Cons. Semi	1	F	10-1	Charley	Timms	REED	Isabele	Biggs	EL DIAMANTE
+girls	235	855	1st Place Match	0	D	4-0	Gia	Coons	ORANGE VISTA	Sofia	Ibarra	ETIWANDA
+girls	235	856	3rd Place Match	1	F	3-0	Xristina	Beard	SOUTH HILLS	Charley	Timms	REED
+girls	235	857	5th Place Match	1	F	8-0	Sadie	Lopez	MT WHITNEY	Isabele	Biggs	EL DIAMANTE
+girls	235	858	7th Place Match	1	F	5-0	Roxana	Canedo	RIDGEVIEW	Sofia	Escobedo	BIRMINGHAM CHARTER

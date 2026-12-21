@@ -1,0 +1,182 @@
+# event: Rise of the Queen (Mira Monte High School, Bakersfield)
+# date: 2026-11-14
+# source: flowrestling event-hub 16320291, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	10	Round 1	0	F	10-7	Jennifer	Lopez	Delano	Juliet	Calderon	Mira Monte
+girls	100	11	Round 1	0	F	0-0	Antoinette	Acevedo	Tehachapi	Aliyah	Torres-Ortiz	Madera South
+girls	100	12	Round 1	0	F	7-0	Shilah	Banda	Foothill High (Bakersfield)	Delynn	Ngo	Liberty  (Bakersfield)
+girls	100	48	Round 2	0	F	6-1	Jennifer	Lopez	Delano	Jazlyn	Jimenez	Centennial
+girls	100	49	Round 2	0	F	13-2	Antoinette	Acevedo	Tehachapi	Shilah	Banda	Foothill High (Bakersfield)
+girls	100	50	Round 2	0	F	6-0	Aliyah	Torres-Ortiz	Madera South	Delynn	Ngo	Liberty  (Bakersfield)
+girls	100	79	Round 3	0	F	5-0	Jazlyn	Jimenez	Centennial	Juliet	Calderon	Mira Monte
+girls	100	80	Round 3	0	F	16-7	Antoinette	Acevedo	Tehachapi	Delynn	Ngo	Liberty  (Bakersfield)
+girls	100	81	Round 3	0	M	14-0	Aliyah	Torres-Ortiz	Madera South	Shilah	Banda	Foothill High (Bakersfield)
+girls	100	121	Championship Bracket	0	M	11-3	Aliyah	Torres-Ortiz	Madera South	Jennifer	Lopez	Delano
+girls	100	122	Championship Bracket	0	T	17-1	Antoinette	Acevedo	Tehachapi	Jazlyn	Jimenez	Centennial
+girls	100	123	Consolation Bracket	1	D	6-2	Juliet	Calderon	Mira Monte	Delynn	Ngo	Liberty  (Bakersfield)
+girls	100	169	1st Place Match	0	F	10-0	Antoinette	Acevedo	Tehachapi	Aliyah	Torres-Ortiz	Madera South
+girls	100	170	3rd Place Match	1	F	2-3	Jennifer	Lopez	Delano	Jazlyn	Jimenez	Centennial
+girls	100	171	5th Place Match	1	D	16-13	Juliet	Calderon	Mira Monte	Shilah	Banda	Foothill High (Bakersfield)
+girls	105	13	Round 1	0	F	3-0	Amirrah	Johnson	North	Lacey	Traylor	West (Bakersfield)
+girls	105	14	Round 1	0	F	3-0	Monserrat	Valverde	Madera South	Ximena	Sanchez	West (Bakersfield)
+girls	105	51	Round 2	0	F	7-0	Amirrah	Johnson	North	Kayla	Barron	Delano
+girls	105	52	Round 2	0	F	0-0	Monserrat	Valverde	Madera South	Marley	Haney	Tehachapi
+girls	105	82	Round 3	0	F	6-1	Kayla	Barron	Delano	Lacey	Traylor	West (Bakersfield)
+girls	105	83	Round 3	0	F	9-5	Ximena	Sanchez	West (Bakersfield)	Marley	Haney	Tehachapi
+girls	105	125	Championship Bracket	0	F	3-0	Amirrah	Johnson	North	Ximena	Sanchez	West (Bakersfield)
+girls	105	126	Championship Bracket	0	F	3-0	Monserrat	Valverde	Madera South	Kayla	Barron	Delano
+girls	105	173	1st Place Match	0	F	3-0	Amirrah	Johnson	North	Monserrat	Valverde	Madera South
+girls	105	174	3rd Place Match	1	F	3-0	Kayla	Barron	Delano	Ximena	Sanchez	West (Bakersfield)
+girls	105	175	5th Place Match	1	F	7-0	Lacey	Traylor	West (Bakersfield)	Marley	Haney	Tehachapi
+girls	110	23	Round 1	0	F	15-16	Alyssa	Robles	Liberty  (Bakersfield)	Aylin	Lara	West (Bakersfield)
+girls	110	24	Round 1	0	F	10-5	Valentina	Lopez	Golden Valley  (Bakersfield)	Grace	Cunningham	North
+girls	110	42	Round 2	0	F	7-0	Victoria	Contreas	West (Bakersfield)	Grace	Cunningham	North
+girls	110	43	Round 2	0	F	10-1	Alyssa	Robles	Liberty  (Bakersfield)	Valentina	Lopez	Golden Valley  (Bakersfield)
+girls	110	73	Round 3	0	F	2-8	Valentina	Lopez	Golden Valley  (Bakersfield)	Victoria	Contreas	West (Bakersfield)
+girls	110	74	Round 3	0	F	7-0	Aylin	Lara	West (Bakersfield)	Grace	Cunningham	North
+girls	110	110	Round 4	0	F	11-3	Aylin	Lara	West (Bakersfield)	Victoria	Contreas	West (Bakersfield)
+girls	110	111	Round 4	0	F	3-0	Alyssa	Robles	Liberty  (Bakersfield)	Grace	Cunningham	North
+girls	110	163	Round 5	0	F	3-0	Alyssa	Robles	Liberty  (Bakersfield)	Victoria	Contreas	West (Bakersfield)
+girls	110	164	Round 5	0	D	10-9	Aylin	Lara	West (Bakersfield)	Valentina	Lopez	Golden Valley  (Bakersfield)
+girls	115	1	Round 1	0	F	3-0	Alexis	Ramos	Golden Valley  (Bakersfield)	Jissella	Leyvas	West (Bakersfield)
+girls	115	2	Round 1	0	F	3-0	Rubie	Howard	Tehachapi	Abaigal	Banuelos	Foothill High (Bakersfield)
+girls	115	3	Round 1	0	F	2-6	Emery	Gill	Liberty  (Bakersfield)	Angelina	Avina	Liberty  (Bakersfield)
+girls	115	4	Round 1	0	T	19-3	Lesley	Cervantes	Delano	Allyson	Alvarado	Foothill High (Bakersfield)
+girls	115	34	Round 2	0	F	3-1	Angelina	Avina	Liberty  (Bakersfield)	Emily	Saucedo Ayon	South
+girls	115	35	Round 2	0	F	3-0	Lesley	Cervantes	Delano	Serenity	Sanchez	Ridgeview
+girls	115	61	Round 3	0	F	3-0	Emery	Gill	Liberty  (Bakersfield)	Emily	Saucedo Ayon	South
+girls	115	62	Round 3	0	T	15-0	Allyson	Alvarado	Foothill High (Bakersfield)	Serenity	Sanchez	Ridgeview
+girls	115	94	Quarterfinal	0	F	3-0	Alexis	Ramos	Golden Valley  (Bakersfield)	Abaigal	Banuelos	Foothill High (Bakersfield)
+girls	115	95	Quarterfinal	0	F	6-1	Lesley	Cervantes	Delano	Angelina	Avina	Liberty  (Bakersfield)
+girls	115	96	Quarterfinal	0	F	3-0	Rubie	Howard	Tehachapi	Jissella	Leyvas	West (Bakersfield)
+girls	115	97	Quarterfinal	0	F	3-0	Emery	Gill	Liberty  (Bakersfield)	Allyson	Alvarado	Foothill High (Bakersfield)
+girls	115	147	Semifinal	0	F	10-7	Alexis	Ramos	Golden Valley  (Bakersfield)	Lesley	Cervantes	Delano
+girls	115	148	Semifinal	0	F	11-0	Rubie	Howard	Tehachapi	Emery	Gill	Liberty  (Bakersfield)
+girls	115	149	Cons. Round 1	1	F	3-0	Angelina	Avina	Liberty  (Bakersfield)	Abaigal	Banuelos	Foothill High (Bakersfield)
+girls	115	150	Cons. Round 1	1	D	14-10	Allyson	Alvarado	Foothill High (Bakersfield)	Jissella	Leyvas	West (Bakersfield)
+girls	115	194	Round 6	0	F	3-0	Emily	Saucedo Ayon	South	Serenity	Sanchez	Ridgeview
+girls	115	195	1st Place Match	0	F	3-0	Rubie	Howard	Tehachapi	Alexis	Ramos	Golden Valley  (Bakersfield)
+girls	115	196	3rd Place Match	1	F	8-5	Emery	Gill	Liberty  (Bakersfield)	Lesley	Cervantes	Delano
+girls	115	197	5th Place Match	1	F	3-0	Angelina	Avina	Liberty  (Bakersfield)	Allyson	Alvarado	Foothill High (Bakersfield)
+girls	115	198	7th Place Match	1	FF	0-0	Jissella	Leyvas	West (Bakersfield)	Abaigal	Banuelos	Foothill High (Bakersfield)
+girls	120	25	Round 1	0	F	6-1	Diana	Ramirez-Velasco	Madera South	Mya	Ramirez	Centennial
+girls	120	26	Round 1	0	F	11-8	Sayra	Fuentes	North	Chitvir	Kaur	Liberty  (Bakersfield)
+girls	120	44	Round 2	0	F	8-0	Valeria	Nuno	Mira Monte	Sayra	Fuentes	North
+girls	120	45	Round 2	0	F	4-0	Mya	Ramirez	Centennial	Chitvir	Kaur	Liberty  (Bakersfield)
+girls	120	75	Round 3	0	M	13-5	Chitvir	Kaur	Liberty  (Bakersfield)	Valeria	Nuno	Mira Monte
+girls	120	76	Round 3	0	F	3-0	Diana	Ramirez-Velasco	Madera South	Sayra	Fuentes	North
+girls	120	112	Round 4	0	F	3-0	Diana	Ramirez-Velasco	Madera South	Valeria	Nuno	Mira Monte
+girls	120	113	Round 4	0	F	12-2	Mya	Ramirez	Centennial	Sayra	Fuentes	North
+girls	120	165	Round 5	0	D	8-7	Mya	Ramirez	Centennial	Valeria	Nuno	Mira Monte
+girls	120	166	Round 5	0	F	3-0	Diana	Ramirez-Velasco	Madera South	Chitvir	Kaur	Liberty  (Bakersfield)
+girls	125	5	Round 1	0	F	3-0	Juliana	De La Rosa	Foothill High (Bakersfield)	Daphnya	Fajardo	Mira Monte
+girls	125	6	Round 1	0	F	3-0	April	Ojeda	Delano	Aislin	Perez	Delano
+girls	125	7	Round 1	0	F	5-4	Penelope	Dean	Liberty  (Bakersfield)	Seraphim	Peralta	Madera South
+girls	125	36	Round 2	0	F	2-3	Damaryee	Garcia	Delano	Shylynn	Rodeen	Liberty  (Bakersfield)
+girls	125	37	Round 2	0	F	2-3	Daphnya	Fajardo	Mira Monte	Nahomi	Amaya	Foothill High (Bakersfield)
+girls	125	38	Round 2	0	F	9-0	Sophia	Hodge	Golden Valley  (Bakersfield)	April	Ojeda	Delano
+girls	125	39	Round 2	0	F	3-0	Seraphim	Peralta	Madera South	Trinity	Cordray	Foothill High (Bakersfield)
+girls	125	63	Round 3	0	F	7-0	Juliana	De La Rosa	Foothill High (Bakersfield)	Nahomi	Amaya	Foothill High (Bakersfield)
+girls	125	64	Round 3	0	F	5-0	Sophia	Hodge	Golden Valley  (Bakersfield)	Aislin	Perez	Delano
+girls	125	65	Round 3	0	F	10-0	Penelope	Dean	Liberty  (Bakersfield)	Trinity	Cordray	Foothill High (Bakersfield)
+girls	125	99	Round 4	0	F	9-8	Nahomi	Amaya	Foothill High (Bakersfield)	Trinity	Cordray	Foothill High (Bakersfield)
+girls	125	100	Quarterfinal	0	F	3-0	Daphnya	Fajardo	Mira Monte	Damaryee	Garcia	Delano
+girls	125	101	Quarterfinal	0	F	7-0	Penelope	Dean	Liberty  (Bakersfield)	April	Ojeda	Delano
+girls	125	102	Quarterfinal	0	F	3-0	Juliana	De La Rosa	Foothill High (Bakersfield)	Shylynn	Rodeen	Liberty  (Bakersfield)
+girls	125	103	Quarterfinal	0	F	7-0	Seraphim	Peralta	Madera South	Sophia	Hodge	Golden Valley  (Bakersfield)
+girls	125	152	Round 5	0	F	7-3	Nahomi	Amaya	Foothill High (Bakersfield)	Aislin	Perez	Delano
+girls	125	153	Semifinal	0	D	12-8	Penelope	Dean	Liberty  (Bakersfield)	Daphnya	Fajardo	Mira Monte
+girls	125	154	Semifinal	0	F	3-3	Juliana	De La Rosa	Foothill High (Bakersfield)	Seraphim	Peralta	Madera South
+girls	125	155	Cons. Round 1	1	T	20-4	Damaryee	Garcia	Delano	April	Ojeda	Delano
+girls	125	156	Cons. Round 1	1	F	3-0	Shylynn	Rodeen	Liberty  (Bakersfield)	Sophia	Hodge	Golden Valley  (Bakersfield)
+girls	125	200	Round 6	0	F	4-3	Aislin	Perez	Delano	Trinity	Cordray	Foothill High (Bakersfield)
+girls	125	201	1st Place Match	0	F	12-4	Juliana	De La Rosa	Foothill High (Bakersfield)	Penelope	Dean	Liberty  (Bakersfield)
+girls	125	202	3rd Place Match	1	F	7-0	Seraphim	Peralta	Madera South	Daphnya	Fajardo	Mira Monte
+girls	125	203	5th Place Match	1	F	3-0	Shylynn	Rodeen	Liberty  (Bakersfield)	Damaryee	Garcia	Delano
+girls	125	204	7th Place Match	1	F	7-0	Sophia	Hodge	Golden Valley  (Bakersfield)	April	Ojeda	Delano
+girls	130	27	Round 1	0	F	4-3	Abigayle	Cook	Tehachapi	Sophia	Vera	Liberty  (Bakersfield)
+girls	130	28	Round 1	0	F	13-8	Elaine	Romero	West (Bakersfield)	Dulce	Miranda	Delano
+girls	130	46	Round 2	0	F	6-1	Elaine	Romero	West (Bakersfield)	Maleia	Wedertz	Tehachapi
+girls	130	47	Round 2	0	F	3-1	Sophia	Vera	Liberty  (Bakersfield)	Dulce	Miranda	Delano
+girls	130	77	Round 3	0	F	6-2	Dulce	Miranda	Delano	Maleia	Wedertz	Tehachapi
+girls	130	78	Round 3	0	F	6-3	Abigayle	Cook	Tehachapi	Elaine	Romero	West (Bakersfield)
+girls	130	114	Round 4	0	F	9-0	Abigayle	Cook	Tehachapi	Maleia	Wedertz	Tehachapi
+girls	130	115	Round 4	0	F	7-0	Sophia	Vera	Liberty  (Bakersfield)	Elaine	Romero	West (Bakersfield)
+girls	130	167	Round 5	0	F	6-2	Sophia	Vera	Liberty  (Bakersfield)	Maleia	Wedertz	Tehachapi
+girls	130	168	Round 5	0	F	8-3	Abigayle	Cook	Tehachapi	Dulce	Miranda	Delano
+girls	135	15	Round 1	0	F	11-0	Aundrea	Bernal	North	Itzel	Lopez	Ridgeview
+girls	135	16	Round 1	0	D	7-0	Lily	Marie Smith	North	Arianna	Arredondo	Ridgeview
+girls	135	53	Round 2	0	F	11-0	Melany	Perez	Golden Valley  (Bakersfield)	Aundrea	Bernal	North
+girls	135	54	Round 2	0	F	5-0	Jersey	Mendoza	Foothill High (Bakersfield)	Lily	Marie Smith	North
+girls	135	84	Round 3	0	F	2-0	Melany	Perez	Golden Valley  (Bakersfield)	Itzel	Lopez	Ridgeview
+girls	135	85	Round 3	0	F	3-0	Arianna	Arredondo	Ridgeview	Jersey	Mendoza	Foothill High (Bakersfield)
+girls	135	129	Championship Bracket	0	F	3-0	Jersey	Mendoza	Foothill High (Bakersfield)	Melany	Perez	Golden Valley  (Bakersfield)
+girls	135	130	Championship Bracket	0	F	10-2	Arianna	Arredondo	Ridgeview	Aundrea	Bernal	North
+girls	135	177	1st Place Match	0	F	2-1	Arianna	Arredondo	Ridgeview	Jersey	Mendoza	Foothill High (Bakersfield)
+girls	135	178	3rd Place Match	1	F	2-7	Melany	Perez	Golden Valley  (Bakersfield)	Aundrea	Bernal	North
+girls	135	179	5th Place Match	1	F	3-0	Lily	Marie Smith	North	Itzel	Lopez	Ridgeview
+girls	140	29	Round 1	0	F	3-2	Paola	Hernandez	Ridgeview	Evolet	Vazquez	Foothill High (Bakersfield)
+girls	140	30	Round 1	0	F	3-0	Lillie	McDaniels	North	Layla	Camille Douglass	Ridgeview
+girls	140	68	Round 2	0	F	5-0	Paola	Hernandez	Ridgeview	Layla	Camille Douglass	Ridgeview
+girls	140	69	Round 2	0	F	14-10	Evolet	Vazquez	Foothill High (Bakersfield)	Lillie	McDaniels	North
+girls	140	116	Round 3	0	F	15-6	Paola	Hernandez	Ridgeview	Lillie	McDaniels	North
+girls	140	117	Round 3	0	F	5-0	Evolet	Vazquez	Foothill High (Bakersfield)	Layla	Camille Douglass	Ridgeview
+girls	145	17	Round 1	0	F	9-4	Narely	Flores	Ridgeview	Saydee	Gutierrez	Centennial
+girls	145	18	Round 1	0	F	7-2	Aurelia	Cook	Tehachapi	Saidi	Garcia	Delano
+girls	145	55	Round 2	0	F	8-3	Saydee	Gutierrez	Centennial	Chelsea	Galindo	Tehachapi
+girls	145	56	Round 2	0	F	5-10	Saidi	Garcia	Delano	Camilla	Muniz	Madera South
+girls	145	86	Round 3	0	F	10-0	Narely	Flores	Ridgeview	Chelsea	Galindo	Tehachapi
+girls	145	87	Round 3	0	F	3-0	Aurelia	Cook	Tehachapi	Camilla	Muniz	Madera South
+girls	145	133	Championship Bracket	0	F	3-0	Narely	Flores	Ridgeview	Saidi	Garcia	Delano
+girls	145	134	Championship Bracket	0	F	6-0	Aurelia	Cook	Tehachapi	Saydee	Gutierrez	Centennial
+girls	145	181	1st Place Match	0	F	9-3	Aurelia	Cook	Tehachapi	Narely	Flores	Ridgeview
+girls	145	182	3rd Place Match	1	F	10-10	Saidi	Garcia	Delano	Saydee	Gutierrez	Centennial
+girls	145	183	5th Place Match	1	F	3-0	Camilla	Muniz	Madera South	Chelsea	Galindo	Tehachapi
+girls	155	8	Round 1	0	F	3-0	Ryleigh	Davis	South	Emma	Rodriquez	Centennial
+girls	155	9	Round 1	0	F	3-0	Amaya	Musquez	North	Analia	Gutierrez	Ridgeview
+girls	155	40	Round 2	0	F	7-5	Daniela	Canizalez	West (Bakersfield)	Emma	Rodriquez	Centennial
+girls	155	41	Round 2	0	F	3-0	Joy	Clancy	Tehachapi	Leena	Quezada	Foothill High (Bakersfield)
+girls	155	66	Round 3	0	F	0-3	Ryleigh	Davis	South	Daniela	Canizalez	West (Bakersfield)
+girls	155	67	Round 3	0	F	3-0	Jessenia	Salazar	Foothill High (Bakersfield)	Violet	Sinnock	Liberty  (Bakersfield)
+girls	155	106	Quarterfinal	0	F	11-4	Leena	Quezada	Foothill High (Bakersfield)	Ryleigh	Davis	South
+girls	155	107	Quarterfinal	0	F	3-0	Amaya	Musquez	North	Violet	Sinnock	Liberty  (Bakersfield)
+girls	155	108	Quarterfinal	0	F	3-0	Joy	Clancy	Tehachapi	Daniela	Canizalez	West (Bakersfield)
+girls	155	109	Quarterfinal	0	F	3-0	Jessenia	Salazar	Foothill High (Bakersfield)	Analia	Gutierrez	Ridgeview
+girls	155	159	Semifinal	0	F	7-1	Amaya	Musquez	North	Leena	Quezada	Foothill High (Bakersfield)
+girls	155	160	Semifinal	0	F	13-1	Jessenia	Salazar	Foothill High (Bakersfield)	Joy	Clancy	Tehachapi
+girls	155	161	Cons. Round 1	1	FF	0-0	Ryleigh	Davis	South	Violet	Sinnock	Liberty  (Bakersfield)
+girls	155	162	Cons. Round 1	1	F	6-0	Analia	Gutierrez	Ridgeview	Daniela	Canizalez	West (Bakersfield)
+girls	155	207	1st Place Match	0	F	7-4	Jessenia	Salazar	Foothill High (Bakersfield)	Amaya	Musquez	North
+girls	155	208	3rd Place Match	1	F	3-0	Joy	Clancy	Tehachapi	Leena	Quezada	Foothill High (Bakersfield)
+girls	155	209	5th Place Match	1	F	2-7	Analia	Gutierrez	Ridgeview	Ryleigh	Davis	South
+girls	155	210	7th Place Match	1	FF	0-0	Daniela	Canizalez	West (Bakersfield)	Violet	Sinnock	Liberty  (Bakersfield)
+girls	170	19	Round 1	0	F	3-0	Victoria	Moreno	Tehachapi	Ava	Romero	Ridgeview
+girls	170	20	Round 1	0	F	7-8	Jaslene	Velasquez	Centennial	Jaymee	Patino	Foothill High (Bakersfield)
+girls	170	57	Round 2	0	F	6-0	Kaylem	Llanez-Perez	Madera South	Victoria	Moreno	Tehachapi
+girls	170	58	Round 2	0	D	8-4	Jaymee	Patino	Foothill High (Bakersfield)	Maddison	Rodriguez Lopez	Delano
+girls	170	88	Round 3	0	F	3-0	Kaylem	Llanez-Perez	Madera South	Ava	Romero	Ridgeview
+girls	170	89	Round 3	0	D	8-3	Jaslene	Velasquez	Centennial	Maddison	Rodriguez Lopez	Delano
+girls	170	137	Championship Bracket	0	F	3-0	Kaylem	Llanez-Perez	Madera South	Jaymee	Patino	Foothill High (Bakersfield)
+girls	170	138	Championship Bracket	0	F	4-15	Victoria	Moreno	Tehachapi	Jaslene	Velasquez	Centennial
+girls	170	185	1st Place Match	0	F	7-0	Kaylem	Llanez-Perez	Madera South	Victoria	Moreno	Tehachapi
+girls	170	186	3rd Place Match	1	F	9-3	Jaslene	Velasquez	Centennial	Jaymee	Patino	Foothill High (Bakersfield)
+girls	170	187	5th Place Match	1	F	3-0	Maddison	Rodriguez Lopez	Delano	Ava	Romero	Ridgeview
+girls	190	31	Round 1	0	F	3-0	Natalie	Lopez	Golden Valley  (Bakersfield)	Peyton	Olinger	Centennial
+girls	190	32	Round 1	0	F	12-2	Rosalie	Romero	West (Bakersfield)	Jaylene	Loza	Liberty  (Bakersfield)
+girls	190	70	Round 2	0	F	8-0	Rosalie	Romero	West (Bakersfield)	Peyton	Olinger	Centennial
+girls	190	71	Round 2	0	F	3-0	Natalie	Lopez	Golden Valley  (Bakersfield)	Jaylene	Loza	Liberty  (Bakersfield)
+girls	190	118	Round 3	0	T	15-0	Peyton	Olinger	Centennial	Jaylene	Loza	Liberty  (Bakersfield)
+girls	190	119	Round 3	0	M	8-0	Rosalie	Romero	West (Bakersfield)	Natalie	Lopez	Golden Valley  (Bakersfield)
+girls	235	21	Round 1	0	F	0-3	Regina	Davis	Centennial	Abigail	Johns	North
+girls	235	22	Round 1	0	F	3-0	Layna	Smith	Ridgeview	Nevaeh	Vargas	Centennial
+girls	235	59	Round 2	0	F	7-0	Emmalynn	Coots	Liberty  (Bakersfield)	Regina	Davis	Centennial
+girls	235	60	Round 2	0	F	3-0	Kelsi	Westerby	Tehachapi	Layna	Smith	Ridgeview
+girls	235	90	Round 3	0	F	3-0	Emmalynn	Coots	Liberty  (Bakersfield)	Abigail	Johns	North
+girls	235	91	Round 3	0	F	3-0	Kelsi	Westerby	Tehachapi	Nevaeh	Vargas	Centennial
+girls	235	141	Championship Bracket	0	F	3-1	Layna	Smith	Ridgeview	Emmalynn	Coots	Liberty  (Bakersfield)
+girls	235	142	Championship Bracket	0	F	3-0	Kelsi	Westerby	Tehachapi	Regina	Davis	Centennial
+girls	235	189	1st Place Match	0	F	5-2	Kelsi	Westerby	Tehachapi	Layna	Smith	Ridgeview
+girls	235	190	3rd Place Match	1	F	10-0	Emmalynn	Coots	Liberty  (Bakersfield)	Regina	Davis	Centennial
+girls	235	191	5th Place Match	1	F	6-1	Abigail	Johns	North	Nevaeh	Vargas	Centennial

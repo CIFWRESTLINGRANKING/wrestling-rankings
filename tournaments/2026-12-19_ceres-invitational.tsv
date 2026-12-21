@@ -1,0 +1,428 @@
+# event: 2026 Ceres Invitational (Ceres High School, Ceres)
+# date: 2026-12-19
+# source: flowrestling event-hub 16460442, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	162	Quarterfinal	0	T	16-0	Warren	Chandler	Pitman	Adrian	Torres	Central Valley
+boys	106	163	Quarterfinal	0	D	10-8	Manuel	Gamez	Fred C Beyer	Christopher	Bellacosa	El Capitan  (Merced)
+boys	106	164	Quarterfinal	0	F	9-3	Kincaid	Marin	Patterson	Lionel	VIllanueva	Ceres
+boys	106	165	Quarterfinal	0	F	0-3	Josiah	Ruelas	Denair	Jackson	Yung	Cosumnes Oaks
+boys	106	313	Cons. Round 1	1	T	17-1	Adrian	Torres	Central Valley	Christopher	Bellacosa	El Capitan  (Merced)
+boys	106	314	Cons. Round 1	1	F	14-2	Jackson	Yung	Cosumnes Oaks	Lionel	VIllanueva	Ceres
+boys	106	325	Semifinal	0	T	18-0	Warren	Chandler	Pitman	Manuel	Gamez	Fred C Beyer
+boys	106	326	Semifinal	0	T	22-5	Kincaid	Marin	Patterson	Josiah	Ruelas	Denair
+boys	106	353	Cons. Semi	1	D	11-6	Adrian	Torres	Central Valley	Josiah	Ruelas	Denair
+boys	106	354	Cons. Semi	1	T	16-1	Jackson	Yung	Cosumnes Oaks	Manuel	Gamez	Fred C Beyer
+boys	106	381	5th Place Match	1	D	16-13	Josiah	Ruelas	Denair	Manuel	Gamez	Fred C Beyer
+boys	106	395	3rd Place Match	1	F	3-0	Jackson	Yung	Cosumnes Oaks	Adrian	Torres	Central Valley
+boys	106	409	1st Place Match	0	T	15-0	Warren	Chandler	Pitman	Kincaid	Marin	Patterson
+boys	113	34	Champ. Round 1	0	F	15-2	Christopher	Madero	Central East High School	Reagan	Rice	Venture Academy
+boys	113	35	Champ. Round 1	0	T	21-4	Joshua	Olaes Barraza	Pitman	Aidan	Bickford	Hayward
+boys	113	36	Champ. Round 1	0	F	6-2	Christopher	Alvarez	Bear Creek	Fernando	Rayas	Waterford
+boys	113	37	Champ. Round 1	0	F	10-1	Mason	Muirbrook	Pitman	Jackson	Mitchell	Peter Johansen High
+boys	113	38	Champ. Round 1	0	D	6-0	Brandon	Armenta	El Capitan  (Merced)	Dylan	Yanez	Manteca
+boys	113	39	Champ. Round 1	0	F	12-2	Devin	Acosta	Pitman	Jasiah	Rincon	Central East High School
+boys	113	40	Champ. Round 1	0	F	10-0	Salvador	Diaz	Modesto	James	Roark	Fred C Beyer
+boys	113	166	Quarterfinal	0	F	7-6	Landon	Ormonde	Hilmar	Christopher	Madero	Central East High School
+boys	113	167	Quarterfinal	0	F	3-0	Joshua	Olaes Barraza	Pitman	Christopher	Alvarez	Bear Creek
+boys	113	168	Cons. Round 1	1	D	16-13	Aidan	Bickford	Hayward	Fernando	Rayas	Waterford
+boys	113	169	Quarterfinal	0	F	14-5	Mason	Muirbrook	Pitman	Brandon	Armenta	El Capitan  (Merced)
+boys	113	170	Cons. Round 1	1	F	9-2	Dylan	Yanez	Manteca	Jackson	Mitchell	Peter Johansen High
+boys	113	171	Quarterfinal	0	M	12-3	Salvador	Diaz	Modesto	Devin	Acosta	Pitman
+boys	113	172	Cons. Round 1	1	F	12-2	James	Roark	Fred C Beyer	Jasiah	Rincon	Central East High School
+boys	113	262	Cons. Round 2	1	F	7-0	Devin	Acosta	Pitman	Reagan	Rice	Venture Academy
+boys	113	263	Cons. Round 2	1	F	9-0	Brandon	Armenta	El Capitan  (Merced)	Aidan	Bickford	Hayward
+boys	113	264	Cons. Round 2	1	F	8-3	Dylan	Yanez	Manteca	Christopher	Alvarez	Bear Creek
+boys	113	265	Cons. Round 2	1	F	3-0	Christopher	Madero	Central East High School	James	Roark	Fred C Beyer
+boys	113	315	Cons. Round 3	1	F	3-0	Brandon	Armenta	El Capitan  (Merced)	Devin	Acosta	Pitman
+boys	113	316	Cons. Round 3	1	D	13-7	Christopher	Madero	Central East High School	Dylan	Yanez	Manteca
+boys	113	327	Semifinal	0	F	14-2	Landon	Ormonde	Hilmar	Joshua	Olaes Barraza	Pitman
+boys	113	328	Semifinal	0	D	10-3	Salvador	Diaz	Modesto	Mason	Muirbrook	Pitman
+boys	113	355	Cons. Semi	1	F	6-0	Joshua	Olaes Barraza	Pitman	Brandon	Armenta	El Capitan  (Merced)
+boys	113	356	Cons. Semi	1	M	15-5	Mason	Muirbrook	Pitman	Christopher	Madero	Central East High School
+boys	113	382	5th Place Match	1	F	3-0	Brandon	Armenta	El Capitan  (Merced)	Christopher	Madero	Central East High School
+boys	113	396	3rd Place Match	1	F	3-0	Mason	Muirbrook	Pitman	Joshua	Olaes Barraza	Pitman
+boys	113	410	1st Place Match	0	F	16-2	Landon	Ormonde	Hilmar	Salvador	Diaz	Modesto
+boys	120	41	Champ. Round 1	0	F	9-1	Owen	Barringer	Manteca	Christopher	Aguirre Pozos	Peter Johansen High
+boys	120	42	Champ. Round 1	0	M	20-9	Elias	Miranda	Hoover  (Fresno)	Eugene	Correa	Venture Academy
+boys	120	43	Champ. Round 1	0	F	3-0	Adamir	Jimenez	Ceres	Matiullah	Neyeb Khil	Turlock
+boys	120	44	Champ. Round 1	0	F	7-3	Israel	Garcia	Central Valley	Fernando	Silveria	Peter Johansen High
+boys	120	45	Champ. Round 1	0	F	3-7	Brett	Butler	Hilmar	Andrew	Alcaraz	Hoover  (Fresno)
+boys	120	46	Champ. Round 1	0	F	9-2	Joseph	Contreras	Hayward	Jeribai	Tascoe	Summerville Union
+boys	120	47	Champ. Round 1	0	M	23-9	Adrian	Chhay	Fred C Beyer	Pedro	Arellano	Waterford
+boys	120	173	Quarterfinal	0	T	21-5	Owen	Barringer	Manteca	Adrian	Garcia	El Capitan  (Merced)
+boys	120	174	Quarterfinal	0	F	6-1	Adamir	Jimenez	Ceres	Elias	Miranda	Hoover  (Fresno)
+boys	120	175	Cons. Round 1	1	F	10-0	Eugene	Correa	Venture Academy	Matiullah	Neyeb Khil	Turlock
+boys	120	176	Quarterfinal	0	T	16-0	Israel	Garcia	Central Valley	Brett	Butler	Hilmar
+boys	120	177	Cons. Round 1	1	F	3-0	Andrew	Alcaraz	Hoover  (Fresno)	Fernando	Silveria	Peter Johansen High
+boys	120	178	Quarterfinal	0	F	9-2	Adrian	Chhay	Fred C Beyer	Joseph	Contreras	Hayward
+boys	120	179	Cons. Round 1	1	F	6-2	Jeribai	Tascoe	Summerville Union	Pedro	Arellano	Waterford
+boys	120	266	Cons. Round 2	1	MF	0-0	Joseph	Contreras	Hayward	Christopher	Aguirre Pozos	Peter Johansen High
+boys	120	267	Cons. Round 2	1	D	19-12	Brett	Butler	Hilmar	Eugene	Correa	Venture Academy
+boys	120	268	Cons. Round 2	1	F	10-1	Andrew	Alcaraz	Hoover  (Fresno)	Elias	Miranda	Hoover  (Fresno)
+boys	120	269	Cons. Round 2	1	T	16-0	Adrian	Garcia	El Capitan  (Merced)	Jeribai	Tascoe	Summerville Union
+boys	120	317	Cons. Round 3	1	T	17-0	Joseph	Contreras	Hayward	Brett	Butler	Hilmar
+boys	120	318	Cons. Round 3	1	F	7-6	Adrian	Garcia	El Capitan  (Merced)	Andrew	Alcaraz	Hoover  (Fresno)
+boys	120	329	Semifinal	0	D	13-9	Owen	Barringer	Manteca	Adamir	Jimenez	Ceres
+boys	120	330	Semifinal	0	F	3-0	Israel	Garcia	Central Valley	Adrian	Chhay	Fred C Beyer
+boys	120	357	Cons. Semi	1	F	10-2	Adamir	Jimenez	Ceres	Joseph	Contreras	Hayward
+boys	120	358	Cons. Semi	1	F	7-0	Adrian	Garcia	El Capitan  (Merced)	Adrian	Chhay	Fred C Beyer
+boys	120	383	5th Place Match	1	F	6-0	Adrian	Chhay	Fred C Beyer	Joseph	Contreras	Hayward
+boys	120	397	3rd Place Match	1	D	6-2	Adrian	Garcia	El Capitan  (Merced)	Adamir	Jimenez	Ceres
+boys	120	411	1st Place Match	0	F	3-3	Israel	Garcia	Central Valley	Owen	Barringer	Manteca
+boys	126	48	Champ. Round 1	0	F	15-4	Bryce	Dacoco	Pitman	Leonel	Ochoa	El Capitan  (Merced)
+boys	126	49	Champ. Round 1	0	F	3-0	Vince	Perez	Waterford	Elijah	Harper-Namomo	Modesto
+boys	126	50	Champ. Round 1	0	F	4-3	Evin	Griggs	Hayward	Anthony	Lui	Bear Creek
+boys	126	51	Champ. Round 1	0	D	6-4	Ethan	Rush	Denair	Rene	Cabada	Patterson
+boys	126	52	Champ. Round 1	0	T	16-1	Ezekiel	Zaragoza	El Capitan  (Merced)	Nicolas	Sosa	Central East High School
+boys	126	53	Champ. Round 1	0	F	7-0	jose	jaimes	Ceres	Brian	Hsu	Hayward
+boys	126	54	Champ. Round 1	0	F	3-0	Isiah	Vasquez	Pitman	Alec	Butler	Hilmar
+boys	126	180	Quarterfinal	0	T	18-3	Bryce	Dacoco	Pitman	Vince	Perez	Waterford
+boys	126	181	Cons. Round 1	1	F	3-1	Leonel	Ochoa	El Capitan  (Merced)	Elijah	Harper-Namomo	Modesto
+boys	126	182	Quarterfinal	0	F	3-0	Ethan	Rush	Denair	Evin	Griggs	Hayward
+boys	126	183	Cons. Round 1	1	T	17-1	Rene	Cabada	Patterson	Anthony	Lui	Bear Creek
+boys	126	184	Quarterfinal	0	T	18-0	Ezekiel	Zaragoza	El Capitan  (Merced)	jose	jaimes	Ceres
+boys	126	185	Cons. Round 1	1	F	10-0	Nicolas	Sosa	Central East High School	Brian	Hsu	Hayward
+boys	126	186	Quarterfinal	0	F	12-3	Isiah	Vasquez	Pitman	Francisco	Aguirre Pozos	Peter Johansen High
+boys	126	270	Cons. Round 2	1	MF	0-0	Leonel	Ochoa	El Capitan  (Merced)	Francisco	Aguirre Pozos	Peter Johansen High
+boys	126	271	Cons. Round 2	1	T	16-0	Rene	Cabada	Patterson	jose	jaimes	Ceres
+boys	126	272	Cons. Round 2	1	F	10-0	Nicolas	Sosa	Central East High School	Evin	Griggs	Hayward
+boys	126	273	Cons. Round 2	1	F	3-0	Alec	Butler	Hilmar	Vince	Perez	Waterford
+boys	126	319	Cons. Round 3	1	M	10-1	Rene	Cabada	Patterson	Leonel	Ochoa	El Capitan  (Merced)
+boys	126	320	Cons. Round 3	1	F	3-0	Nicolas	Sosa	Central East High School	Alec	Butler	Hilmar
+boys	126	331	Semifinal	0	T	21-5	Bryce	Dacoco	Pitman	Ethan	Rush	Denair
+boys	126	332	Semifinal	0	M	18-8	Isiah	Vasquez	Pitman	Ezekiel	Zaragoza	El Capitan  (Merced)
+boys	126	359	Cons. Semi	1	F	5-0	Ethan	Rush	Denair	Rene	Cabada	Patterson
+boys	126	360	Cons. Semi	1	T	17-0	Ezekiel	Zaragoza	El Capitan  (Merced)	Nicolas	Sosa	Central East High School
+boys	126	384	5th Place Match	1	F	13-1	Nicolas	Sosa	Central East High School	Rene	Cabada	Patterson
+boys	126	398	3rd Place Match	1	T	15-0	Ezekiel	Zaragoza	El Capitan  (Merced)	Ethan	Rush	Denair
+boys	126	412	1st Place Match	0	FF	0-0	Bryce	Dacoco	Pitman	Isiah	Vasquez	Pitman
+boys	132	1	Champ. Round 1	0	F	11-3	Elliott	Dominguez	Bear Creek	Anthony	Patterson	Patterson
+boys	132	2	Champ. Round 1	0	F	14-3	Nathaniel	Bridgewater	Fred C Beyer	Jayden	Garcia	Mariposa County
+boys	132	3	Champ. Round 1	0	M	21-10	David	De Camp	Cosumnes Oaks	Wilson	Lee	Peter Johansen High
+boys	132	4	Champ. Round 1	0	F	6-1	Evan	Ruiz	Central East High School	Maverick	Brum	Manteca
+boys	132	5	Champ. Round 1	0	F	3-7	Nico	Pena	Buhach Colony	Owen	Lewis	Turlock
+boys	132	6	Champ. Round 1	0	F	6-4	Javy	Gray	Pitman	Matthew	Pelayo	Central East High School
+boys	132	55	Champ. Round 2	0	F	7-0	Breighdon	Swenson	Central Valley	Luca	Jimenez	Central East High School
+boys	132	56	Champ. Round 2	0	F	8-1	Elliott	Dominguez	Bear Creek	Wilmer	Garcia	Buhach Colony
+boys	132	57	Champ. Round 2	0	F	3-3	Jeremiah	Silveira	Summerville Union	Nathaniel	Bridgewater	Fred C Beyer
+boys	132	58	Champ. Round 2	0	M	16-5	Ezekiel	Perez	Fred C Beyer	David	De Camp	Cosumnes Oaks
+boys	132	59	Champ. Round 2	0	T	17-1	Evan	Ruiz	Central East High School	Tyler	Emery	Hilmar
+boys	132	60	Champ. Round 2	0	F	6-1	Luke	Yang	Mcnair	Miguel	Cabrera	Waterford
+boys	132	61	Champ. Round 2	0	F	8-0	Nico	Pena	Buhach Colony	Zane	Anfield	Venture Academy
+boys	132	62	Champ. Round 2	0	F	12-0	Javy	Gray	Pitman	Elijah	Gonzalez	Central Valley
+boys	132	129	Cons. Round 2	1	F	5-0	Anthony	Patterson	Patterson	Zane	Anfield	Venture Academy
+boys	132	130	Cons. Round 2	1	F	5-0	Jayden	Garcia	Mariposa County	Miguel	Cabrera	Waterford
+boys	132	131	Cons. Round 2	1	M	9-0	Wilson	Lee	Peter Johansen High	Tyler	Emery	Hilmar
+boys	132	132	Cons. Round 2	1	F	7-1	David	De Camp	Cosumnes Oaks	Maverick	Brum	Manteca
+boys	132	133	Cons. Round 2	1	F	6-0	Owen	Lewis	Turlock	Wilmer	Garcia	Buhach Colony
+boys	132	134	Cons. Round 2	1	T	19-3	Matthew	Pelayo	Central East High School	Luca	Jimenez	Central East High School
+boys	132	187	Quarterfinal	0	M	14-4	Breighdon	Swenson	Central Valley	Elliott	Dominguez	Bear Creek
+boys	132	188	Quarterfinal	0	F	12-5	Jeremiah	Silveira	Summerville Union	Ezekiel	Perez	Fred C Beyer
+boys	132	189	Quarterfinal	0	T	16-0	Evan	Ruiz	Central East High School	Luke	Yang	Mcnair
+boys	132	190	Quarterfinal	0	T	19-2	Javy	Gray	Pitman	Nico	Pena	Buhach Colony
+boys	132	191	Cons. Round 3	1	F	10-0	Elijah	Gonzalez	Central Valley	Anthony	Patterson	Patterson
+boys	132	192	Cons. Round 3	1	F	6-3	Jayden	Garcia	Mariposa County	Wilson	Lee	Peter Johansen High
+boys	132	193	Cons. Round 3	1	F	10-9	David	De Camp	Cosumnes Oaks	Nathaniel	Bridgewater	Fred C Beyer
+boys	132	194	Cons. Round 3	1	F	6-0	Matthew	Pelayo	Central East High School	Owen	Lewis	Turlock
+boys	132	274	Cons. Round 4	1	F	6-2	Luke	Yang	Mcnair	Elijah	Gonzalez	Central Valley
+boys	132	275	Cons. Round 4	1	F	4-3	Nico	Pena	Buhach Colony	Jayden	Garcia	Mariposa County
+boys	132	276	Cons. Round 4	1	F	6-1	Elliott	Dominguez	Bear Creek	David	De Camp	Cosumnes Oaks
+boys	132	277	Cons. Round 4	1	F	10-8	Matthew	Pelayo	Central East High School	Ezekiel	Perez	Fred C Beyer
+boys	132	333	Semifinal	0	F	8-2	Breighdon	Swenson	Central Valley	Jeremiah	Silveira	Summerville Union
+boys	132	334	Semifinal	0	T	19-3	Javy	Gray	Pitman	Evan	Ruiz	Central East High School
+boys	132	361	Cons. Semi	1	F	2-13	Nico	Pena	Buhach Colony	Luke	Yang	Mcnair
+boys	132	362	Cons. Semi	1	T	19-2	Matthew	Pelayo	Central East High School	Elliott	Dominguez	Bear Creek
+boys	132	385	5th Place Match	1	F	11-9	Matthew	Pelayo	Central East High School	Nico	Pena	Buhach Colony
+boys	132	399	3rd Place Match	1	T	15-0	Evan	Ruiz	Central East High School	Jeremiah	Silveira	Summerville Union
+boys	132	413	1st Place Match	0	D	8-6	Javy	Gray	Pitman	Breighdon	Swenson	Central Valley
+boys	138	7	Champ. Round 1	0	T	18-2	Romi	Cohen	Pitman	Miguel	Pedraza	Central Valley
+boys	138	8	Champ. Round 1	0	F	6-1	Scotty	Emery	Hilmar	Anthony	Varela	Modesto
+boys	138	63	Champ. Round 2	0	F	16-4	Romi	Cohen	Pitman	Lisandro	Barrientos	Cosumnes Oaks
+boys	138	64	Champ. Round 2	0	F	3-0	Damon	Gomez	Ceres	Brandon	Ramos	Hayward
+boys	138	65	Champ. Round 2	0	F	9-1	Sebastian	Regallato	Waterford	Danny	Thomas III	Venture Academy
+boys	138	66	Champ. Round 2	0	F	6-1	Samuel	Rodriguez	Turlock	Simon	Quinonez	Modesto
+boys	138	67	Champ. Round 2	0	T	15-0	Scotty	Emery	Hilmar	Wyatt	Medlen	Big Valley Christian
+boys	138	68	Champ. Round 2	0	F	6-0	Augustine	Munoz	Patterson	Shekie	Jacskon	Bear Creek
+boys	138	69	Champ. Round 2	0	F	3-0	Christopher	Rhode	Manteca	Shahedullab	Nayeb Khil	Turlock
+boys	138	70	Champ. Round 2	0	T	17-2	Augustus	Fouch	Mariposa County	Jose	Munoz	Hayward
+boys	138	135	Cons. Round 2	1	D	5-3	Miguel	Pedraza	Central Valley	Jose	Munoz	Hayward
+boys	138	136	Cons. Round 2	1	F	6-1	Simon	Quinonez	Modesto	Anthony	Varela	Modesto
+boys	138	195	Quarterfinal	0	T	19-4	Romi	Cohen	Pitman	Damon	Gomez	Ceres
+boys	138	196	Quarterfinal	0	F	3-0	Samuel	Rodriguez	Turlock	Sebastian	Regallato	Waterford
+boys	138	197	Quarterfinal	0	M	17-7	Augustine	Munoz	Patterson	Scotty	Emery	Hilmar
+boys	138	198	Quarterfinal	0	M	13-0	Augustus	Fouch	Mariposa County	Christopher	Rhode	Manteca
+boys	138	199	Cons. Round 3	1	F	4-0	Miguel	Pedraza	Central Valley	Shahedullab	Nayeb Khil	Turlock
+boys	138	200	Cons. Round 3	1	F	7-0	Wyatt	Medlen	Big Valley Christian	Shekie	Jacskon	Bear Creek
+boys	138	201	Cons. Round 3	1	F	6-1	Simon	Quinonez	Modesto	Danny	Thomas III	Venture Academy
+boys	138	202	Cons. Round 3	1	F	3-3	Lisandro	Barrientos	Cosumnes Oaks	Brandon	Ramos	Hayward
+boys	138	278	Cons. Round 4	1	D	13-10	Scotty	Emery	Hilmar	Miguel	Pedraza	Central Valley
+boys	138	279	Cons. Round 4	1	F	3-0	Christopher	Rhode	Manteca	Wyatt	Medlen	Big Valley Christian
+boys	138	280	Cons. Round 4	1	F	12-14	Damon	Gomez	Ceres	Simon	Quinonez	Modesto
+boys	138	281	Cons. Round 4	1	M	11-2	Lisandro	Barrientos	Cosumnes Oaks	Sebastian	Regallato	Waterford
+boys	138	335	Semifinal	0	T	19-3	Romi	Cohen	Pitman	Samuel	Rodriguez	Turlock
+boys	138	336	Semifinal	0	F	3-0	Augustus	Fouch	Mariposa County	Augustine	Munoz	Patterson
+boys	138	363	Cons. Semi	1	F	13-4	Scotty	Emery	Hilmar	Christopher	Rhode	Manteca
+boys	138	364	Cons. Semi	1	F	8-2	Damon	Gomez	Ceres	Lisandro	Barrientos	Cosumnes Oaks
+boys	138	386	5th Place Match	1	D	6-1	Damon	Gomez	Ceres	Scotty	Emery	Hilmar
+boys	138	400	3rd Place Match	1	MF	0-0	Augustine	Munoz	Patterson	Samuel	Rodriguez	Turlock
+boys	138	414	1st Place Match	0	T	17-0	Romi	Cohen	Pitman	Augustus	Fouch	Mariposa County
+boys	144	9	Champ. Round 1	0	D	8-3	Mohamad	Abdulrahim	Turlock	Bharat	Dhankher	Manteca
+boys	144	10	Champ. Round 1	0	T	20-4	Apevat	Komthongpane	Waterford	Colton	Alexander	Fred C Beyer
+boys	144	11	Champ. Round 1	0	T	15-0	Michael	Santos	Orestimba	Ahsan	Muhammad	Patterson
+boys	144	12	Champ. Round 1	0	F	3-6	Antonio	Escobar	East Union	Misael	Santos	Modesto
+boys	144	13	Champ. Round 1	0	D	17-15	Alan	Soto	Central Valley	Daniel	Tubera	Ceres
+boys	144	14	Champ. Round 1	0	F	16-3	Hunter	Shepard	Fred C Beyer	Jayden	Goo	Bear Creek
+boys	144	71	Champ. Round 2	0	F	9-3	Joshua	Garcia	Pitman	Mohamad	Abdulrahim	Turlock
+boys	144	72	Champ. Round 2	0	F	7-0	Adam	Xiong	El Capitan  (Merced)	Claud	Garcia	Hayward
+boys	144	73	Champ. Round 2	0	F	8-9	Servando	Rodriguez	Peter Johansen High	Apevat	Komthongpane	Waterford
+boys	144	74	Champ. Round 2	0	F	3-0	Michael	Santos	Orestimba	Maximus	Williams	Buhach Colony
+boys	144	75	Champ. Round 2	0	D	6-1	Antonio	Escobar	East Union	Jamir	John Sangcap	Patterson
+boys	144	76	Champ. Round 2	0	F	12-3	Conner	Houdek	Pitman	Andrew	Alonso	Hoover  (Fresno)
+boys	144	77	Champ. Round 2	0	F	3-0	Alan	Soto	Central Valley	Kalama	Chu	Venture Academy
+boys	144	78	Champ. Round 2	0	F	3-0	Roman	Salcido	East Union	Hunter	Shepard	Fred C Beyer
+boys	144	137	Cons. Round 2	1	M	15-5	Hunter	Shepard	Fred C Beyer	Bharat	Dhankher	Manteca
+boys	144	138	Cons. Round 2	1	M	21-7	Andrew	Alonso	Hoover  (Fresno)	Colton	Alexander	Fred C Beyer
+boys	144	139	Cons. Round 2	1	D	8-6	Jamir	John Sangcap	Patterson	Ahsan	Muhammad	Patterson
+boys	144	140	Cons. Round 2	1	F	11-2	Misael	Santos	Modesto	Maximus	Williams	Buhach Colony
+boys	144	141	Cons. Round 2	1	F	3-0	Daniel	Tubera	Ceres	Claud	Garcia	Hayward
+boys	144	142	Cons. Round 2	1	M	12-2	Mohamad	Abdulrahim	Turlock	Jayden	Goo	Bear Creek
+boys	144	203	Quarterfinal	0	F	16-2	Joshua	Garcia	Pitman	Adam	Xiong	El Capitan  (Merced)
+boys	144	204	Quarterfinal	0	F	2-3	Michael	Santos	Orestimba	Servando	Rodriguez	Peter Johansen High
+boys	144	205	Quarterfinal	0	T	22-4	Conner	Houdek	Pitman	Antonio	Escobar	East Union
+boys	144	206	Quarterfinal	0	F	4-7	Roman	Salcido	East Union	Alan	Soto	Central Valley
+boys	144	207	Cons. Round 3	1	F	3-0	Hunter	Shepard	Fred C Beyer	Kalama	Chu	Venture Academy
+boys	144	208	Cons. Round 3	1	M	13-5	Andrew	Alonso	Hoover  (Fresno)	Jamir	John Sangcap	Patterson
+boys	144	209	Cons. Round 3	1	F	7-0	Apevat	Komthongpane	Waterford	Misael	Santos	Modesto
+boys	144	210	Cons. Round 3	1	D	11-8	Daniel	Tubera	Ceres	Mohamad	Abdulrahim	Turlock
+boys	144	282	Cons. Round 4	1	F	6-6	Antonio	Escobar	East Union	Hunter	Shepard	Fred C Beyer
+boys	144	283	Cons. Round 4	1	F	6-2	Andrew	Alonso	Hoover  (Fresno)	Alan	Soto	Central Valley
+boys	144	284	Cons. Round 4	1	F	3-2	Apevat	Komthongpane	Waterford	Adam	Xiong	El Capitan  (Merced)
+boys	144	285	Cons. Round 4	1	D	8-7	Daniel	Tubera	Ceres	Servando	Rodriguez	Peter Johansen High
+boys	144	337	Semifinal	0	F	20-10	Joshua	Garcia	Pitman	Michael	Santos	Orestimba
+boys	144	338	Semifinal	0	F	6-5	Roman	Salcido	East Union	Conner	Houdek	Pitman
+boys	144	365	Cons. Semi	1	D	3-1	Andrew	Alonso	Hoover  (Fresno)	Antonio	Escobar	East Union
+boys	144	366	Cons. Semi	1	M	12-4	Apevat	Komthongpane	Waterford	Daniel	Tubera	Ceres
+boys	144	387	5th Place Match	1	M	17-6	Andrew	Alonso	Hoover  (Fresno)	Apevat	Komthongpane	Waterford
+boys	144	401	3rd Place Match	1	F	3-0	Michael	Santos	Orestimba	Conner	Houdek	Pitman
+boys	144	415	1st Place Match	0	T	22-4	Joshua	Garcia	Pitman	Roman	Salcido	East Union
+boys	150	15	Champ. Round 1	0	F	3-0	Sergio	Montes	Turlock	Malachi	Gomez	Central East High School
+boys	150	16	Champ. Round 1	0	T	20-3	Ethan	Sereno	Manteca	Luis	Romero	Central Valley
+boys	150	17	Champ. Round 1	0	F	3-0	Paul	Estremera	Fred C Beyer	Jayden	Johnson	Venture Academy
+boys	150	18	Champ. Round 1	0	T	17-1	Tomas	Ramirez	East Union	Blake	Alves	Hilmar
+boys	150	19	Champ. Round 1	0	F	13-0	Trenton	Palmer	Hayward	Illis	Escobar	Bear Creek
+boys	150	20	Champ. Round 1	0	D	15-8	Caleb	Gratuito	Cosumnes Oaks	Logann	Livingston	Summerville Union
+boys	150	79	Champ. Round 2	0	F	14-0	Ethan	Lopez	Pitman	Sergio	Montes	Turlock
+boys	150	80	Champ. Round 2	0	T	18-2	Ethan	Sereno	Manteca	Felix	Cazares	Hoover  (Fresno)
+boys	150	81	Champ. Round 2	0	T	16-1	Dylan	Norton	Patterson	Joseph	Duenas	El Capitan  (Merced)
+boys	150	82	Champ. Round 2	0	D	13-6	Gavin	Herndon	Peter Johansen High	Paul	Estremera	Fred C Beyer
+boys	150	83	Champ. Round 2	0	F	3-0	Tomas	Ramirez	East Union	Edwin	Santos	Central East High School
+boys	150	84	Champ. Round 2	0	F	14-9	Trenton	Palmer	Hayward	Isaiah	Aguilar	Hoover  (Fresno)
+boys	150	85	Champ. Round 2	0	F	3-0	Caleb	Gratuito	Cosumnes Oaks	Spencer	Bisso	Mariposa County
+boys	150	86	Champ. Round 2	0	T	15-0	Phoenix	De La Cruz	Modesto	Irwin	Garcia	Central Valley
+boys	150	143	Cons. Round 2	1	F	5-0	Irwin	Garcia	Central Valley	Malachi	Gomez	Central East High School
+boys	150	144	Cons. Round 2	1	F	12-0	Luis	Romero	Central Valley	Spencer	Bisso	Mariposa County
+boys	150	145	Cons. Round 2	1	F	3-0	Jayden	Johnson	Venture Academy	Edwin	Santos	Central East High School
+boys	150	146	Cons. Round 2	1	F	5-8	Paul	Estremera	Fred C Beyer	Blake	Alves	Hilmar
+boys	150	147	Cons. Round 2	1	F	7-6	Joseph	Duenas	El Capitan  (Merced)	Illis	Escobar	Bear Creek
+boys	150	148	Cons. Round 2	1	M	10-2	Logann	Livingston	Summerville Union	Felix	Cazares	Hoover  (Fresno)
+boys	150	211	Quarterfinal	0	F	3-0	Ethan	Lopez	Pitman	Ethan	Sereno	Manteca
+boys	150	212	Quarterfinal	0	F	6-4	Gavin	Herndon	Peter Johansen High	Dylan	Norton	Patterson
+boys	150	213	Quarterfinal	0	F	3-0	Tomas	Ramirez	East Union	Trenton	Palmer	Hayward
+boys	150	214	Quarterfinal	0	M	18-7	Phoenix	De La Cruz	Modesto	Caleb	Gratuito	Cosumnes Oaks
+boys	150	215	Cons. Round 3	1	F	6-6	Irwin	Garcia	Central Valley	Luis	Romero	Central Valley
+boys	150	216	Cons. Round 3	1	F	5-0	Isaiah	Aguilar	Hoover  (Fresno)	Jayden	Johnson	Venture Academy
+boys	150	217	Cons. Round 3	1	F	16-2	Paul	Estremera	Fred C Beyer	Joseph	Duenas	El Capitan  (Merced)
+boys	150	218	Cons. Round 3	1	D	9-5	Logann	Livingston	Summerville Union	Sergio	Montes	Turlock
+boys	150	286	Cons. Round 4	1	F	10-0	Trenton	Palmer	Hayward	Irwin	Garcia	Central Valley
+boys	150	287	Cons. Round 4	1	F	9-0	Caleb	Gratuito	Cosumnes Oaks	Isaiah	Aguilar	Hoover  (Fresno)
+boys	150	288	Cons. Round 4	1	F	13-2	Ethan	Sereno	Manteca	Paul	Estremera	Fred C Beyer
+boys	150	289	Cons. Round 4	1	F	12-0	Logann	Livingston	Summerville Union	Dylan	Norton	Patterson
+boys	150	339	Semifinal	0	F	14-0	Ethan	Lopez	Pitman	Gavin	Herndon	Peter Johansen High
+boys	150	340	Semifinal	0	F	13-4	Phoenix	De La Cruz	Modesto	Tomas	Ramirez	East Union
+boys	150	367	Cons. Semi	1	D	11-5	Trenton	Palmer	Hayward	Caleb	Gratuito	Cosumnes Oaks
+boys	150	368	Cons. Semi	1	D	6-3	Ethan	Sereno	Manteca	Logann	Livingston	Summerville Union
+boys	150	388	5th Place Match	1	F	8-0	Ethan	Sereno	Manteca	Trenton	Palmer	Hayward
+boys	150	402	3rd Place Match	1	F	4-1	Gavin	Herndon	Peter Johansen High	Tomas	Ramirez	East Union
+boys	150	416	1st Place Match	0	F	3-0	Ethan	Lopez	Pitman	Phoenix	De La Cruz	Modesto
+boys	157	87	Champ. Round 1	0	T	17-2	Esiyah	Ware	Cosumnes Oaks	Merrik	Correa	Bear Creek
+boys	157	88	Champ. Round 1	0	T	19-3	Seth	Hall	Denair	Brandon	O`Leary	Fred C Beyer
+boys	157	89	Champ. Round 1	0	F	3-3	David	Romero	El Capitan  (Merced)	Julian	Gonzalez	Pitman
+boys	157	90	Champ. Round 1	0	F	11-0	Caleb	Palmer	Hayward	Nikolai	Perez	Turlock
+boys	157	91	Champ. Round 1	0	D	10-9	Damian	Martinez	Patterson	Aaron	Saldana	Hoover  (Fresno)
+boys	157	92	Champ. Round 1	0	F	10-1	Samuel	Cromar	El Capitan  (Merced)	Gael	Valdes	Central Valley
+boys	157	93	Champ. Round 1	0	T	21-3	Andrew	Gerber	Waterford	Francisco	Alvarado	Modesto
+boys	157	219	Quarterfinal	0	INJ	0-0	Roman	Alcerreca	Manteca	Esiyah	Ware	Cosumnes Oaks
+boys	157	220	Quarterfinal	0	F	6-1	David	Romero	El Capitan  (Merced)	Seth	Hall	Denair
+boys	157	221	Cons. Round 1	1	F	6-0	Julian	Gonzalez	Pitman	Brandon	O`Leary	Fred C Beyer
+boys	157	222	Quarterfinal	0	T	17-1	Caleb	Palmer	Hayward	Damian	Martinez	Patterson
+boys	157	223	Cons. Round 1	1	M	10-2	Aaron	Saldana	Hoover  (Fresno)	Nikolai	Perez	Turlock
+boys	157	224	Quarterfinal	0	F	12-2	Samuel	Cromar	El Capitan  (Merced)	Andrew	Gerber	Waterford
+boys	157	225	Cons. Round 1	1	F	9-9	Francisco	Alvarado	Modesto	Gael	Valdes	Central Valley
+boys	157	290	Cons. Round 2	1	T	18-3	Andrew	Gerber	Waterford	Merrik	Correa	Bear Creek
+boys	157	291	Cons. Round 2	1	F	3-0	Julian	Gonzalez	Pitman	Damian	Martinez	Patterson
+boys	157	292	Cons. Round 2	1	T	16-0	Seth	Hall	Denair	Aaron	Saldana	Hoover  (Fresno)
+boys	157	293	Cons. Round 2	1	MF	0-0	Francisco	Alvarado	Modesto	Esiyah	Ware	Cosumnes Oaks
+boys	157	321	Cons. Round 3	1	F	3-0	Andrew	Gerber	Waterford	Julian	Gonzalez	Pitman
+boys	157	322	Cons. Round 3	1	M	12-4	Seth	Hall	Denair	Francisco	Alvarado	Modesto
+boys	157	341	Semifinal	0	F	3-0	Roman	Alcerreca	Manteca	David	Romero	El Capitan  (Merced)
+boys	157	342	Semifinal	0	T	19-3	Caleb	Palmer	Hayward	Samuel	Cromar	El Capitan  (Merced)
+boys	157	369	Cons. Semi	1	MF	0-0	Andrew	Gerber	Waterford	David	Romero	El Capitan  (Merced)
+boys	157	370	Cons. Semi	1	F	14-0	Samuel	Cromar	El Capitan  (Merced)	Seth	Hall	Denair
+boys	157	389	5th Place Match	1	MF	0-0	Seth	Hall	Denair	David	Romero	El Capitan  (Merced)
+boys	157	403	3rd Place Match	1	F	3-0	Samuel	Cromar	El Capitan  (Merced)	Andrew	Gerber	Waterford
+boys	157	417	1st Place Match	0	F	8-4	Caleb	Palmer	Hayward	Roman	Alcerreca	Manteca
+boys	165	94	Champ. Round 1	0	F	3-0	Chris	Clements	Summerville Union	Ronald	Rodriguez	Hayward
+boys	165	95	Champ. Round 1	0	F	3-0	Alex	Espinoza	Manteca	Tylor	Statzer	Waterford
+boys	165	96	Champ. Round 1	0	T	17-1	Devin	Zamora	Bear Creek	Anthony	Escobar	Hayward
+boys	165	226	Quarterfinal	0	F	3-0	Santino	Breshears	Central Valley	Chris	Clements	Summerville Union
+boys	165	227	Quarterfinal	0	M	13-4	Noah	Gaxiola	Central East High School	Alex	Espinoza	Manteca
+boys	165	228	Quarterfinal	0	D	9-2	Isaak	Santos	Pitman	Devin	Zamora	Bear Creek
+boys	165	229	Quarterfinal	0	M	14-6	Jacob	Boakye-Donkor	Cosumnes Oaks	Victor	Sarmiento	Denair
+boys	165	294	Cons. Round 2	1	F	7-0	Victor	Sarmiento	Denair	Ronald	Rodriguez	Hayward
+boys	165	295	Cons. Round 2	1	F	3-0	Devin	Zamora	Bear Creek	Tylor	Statzer	Waterford
+boys	165	296	Cons. Round 2	1	F	14-0	Alex	Espinoza	Manteca	Anthony	Escobar	Hayward
+boys	165	323	Cons. Round 3	1	M	15-6	Devin	Zamora	Bear Creek	Victor	Sarmiento	Denair
+boys	165	324	Cons. Round 3	1	D	6-5	Alex	Espinoza	Manteca	Chris	Clements	Summerville Union
+boys	165	343	Semifinal	0	F	5-3	Santino	Breshears	Central Valley	Noah	Gaxiola	Central East High School
+boys	165	344	Semifinal	0	F	7-0	Jacob	Boakye-Donkor	Cosumnes Oaks	Isaak	Santos	Pitman
+boys	165	371	Cons. Semi	1	F	10-3	Noah	Gaxiola	Central East High School	Devin	Zamora	Bear Creek
+boys	165	372	Cons. Semi	1	F	3-1	Alex	Espinoza	Manteca	Isaak	Santos	Pitman
+boys	165	390	5th Place Match	1	M	13-2	Isaak	Santos	Pitman	Devin	Zamora	Bear Creek
+boys	165	404	3rd Place Match	1	F	4-0	Noah	Gaxiola	Central East High School	Alex	Espinoza	Manteca
+boys	165	418	1st Place Match	0	F	14-0	Santino	Breshears	Central Valley	Jacob	Boakye-Donkor	Cosumnes Oaks
+boys	175	21	Champ. Round 1	0	F	6-0	Angelo	Neito	Manteca	Melvin	Syester	Fred C Beyer
+boys	175	97	Champ. Round 2	0	F	11-1	Jack	Heidrich	East Union	Dorian	Gonzalez	Manteca
+boys	175	98	Champ. Round 2	0	F	3-0	Ruben	Hernandez	Peter Johansen High	Mateo	Milano	Hayward
+boys	175	99	Champ. Round 2	0	F	3-0	Ulices	Flores	Denair	Sebastian	Stokes	El Capitan  (Merced)
+boys	175	100	Champ. Round 2	0	D	7-4	Frank	Laney	Venture Academy	Donavin	Decena	Central Valley
+boys	175	101	Champ. Round 2	0	F	15-1	Brayden	Freitas	East Union	Walter	Quiroz	Peter Johansen High
+boys	175	102	Champ. Round 2	0	F	10-2	Cyrus	Lynch	Pitman	Roman	Wilk	Summerville Union
+boys	175	103	Champ. Round 2	0	F	3-0	Riley	Butler	Hilmar	Edward	Mendez	El Capitan  (Merced)
+boys	175	104	Champ. Round 2	0	F	3-0	Ayden	Pease	Patterson	Angelo	Neito	Manteca
+boys	175	149	Cons. Round 2	1	F	3-3	Dorian	Gonzalez	Manteca	Melvin	Syester	Fred C Beyer
+boys	175	230	Quarterfinal	0	T	15-0	Jack	Heidrich	East Union	Ruben	Hernandez	Peter Johansen High
+boys	175	231	Quarterfinal	0	F	5-8	Frank	Laney	Venture Academy	Ulices	Flores	Denair
+boys	175	232	Quarterfinal	0	F	3-0	Cyrus	Lynch	Pitman	Brayden	Freitas	East Union
+boys	175	233	Quarterfinal	0	F	4-0	Ayden	Pease	Patterson	Riley	Butler	Hilmar
+boys	175	234	Cons. Round 3	1	F	6-0	Angelo	Neito	Manteca	Edward	Mendez	El Capitan  (Merced)
+boys	175	235	Cons. Round 3	1	F	3-0	Roman	Wilk	Summerville Union	Walter	Quiroz	Peter Johansen High
+boys	175	236	Cons. Round 3	1	F	2-5	Donavin	Decena	Central Valley	Sebastian	Stokes	El Capitan  (Merced)
+boys	175	237	Cons. Round 3	1	F	11-0	Dorian	Gonzalez	Manteca	Mateo	Milano	Hayward
+boys	175	297	Cons. Round 4	1	F	3-3	Angelo	Neito	Manteca	Brayden	Freitas	East Union
+boys	175	298	Cons. Round 4	1	F	14-2	Riley	Butler	Hilmar	Roman	Wilk	Summerville Union
+boys	175	299	Cons. Round 4	1	M	14-4	Donavin	Decena	Central Valley	Ruben	Hernandez	Peter Johansen High
+boys	175	300	Cons. Round 4	1	F	10-4	Dorian	Gonzalez	Manteca	Ulices	Flores	Denair
+boys	175	345	Semifinal	0	M	20-12	Jack	Heidrich	East Union	Frank	Laney	Venture Academy
+boys	175	346	Semifinal	0	F	14-2	Ayden	Pease	Patterson	Cyrus	Lynch	Pitman
+boys	175	373	Cons. Semi	1	F	7-8	Angelo	Neito	Manteca	Riley	Butler	Hilmar
+boys	175	374	Cons. Semi	1	F	14-1	Donavin	Decena	Central Valley	Dorian	Gonzalez	Manteca
+boys	175	391	5th Place Match	1	M	12-3	Donavin	Decena	Central Valley	Angelo	Neito	Manteca
+boys	175	405	3rd Place Match	1	F	8-14	Cyrus	Lynch	Pitman	Frank	Laney	Venture Academy
+boys	175	419	1st Place Match	0	D	10-5	Ayden	Pease	Patterson	Jack	Heidrich	East Union
+boys	190	22	Champ. Round 1	0	D	6-4	Luke	Mangelos	Big Valley Christian	Eleasaro	Niuatoa	Hayward
+boys	190	23	Champ. Round 1	0	F	10-8	Maximiliano	Camacho	Waterford	Richard	Smith	Manteca
+boys	190	105	Champ. Round 2	0	F	9-2	Jack	Ceja	Pitman	Joel	Castillo	Peter Johansen High
+boys	190	106	Champ. Round 2	0	F	7-0	Daniel	Santana	Orestimba	Allan	Valencia	Ceres
+boys	190	107	Champ. Round 2	0	M	15-4	Luke	Mangelos	Big Valley Christian	Braydon	Schoennauer	Bear Creek
+boys	190	108	Champ. Round 2	0	F	3-0	Dilshan	Gill	Cosumnes Oaks	Charlie	Nebenfuhr	El Capitan  (Merced)
+boys	190	109	Champ. Round 2	0	D	9-4	Julian	Guzman	Big Valley Christian	Caleb	Deis	East Union
+boys	190	110	Champ. Round 2	0	F	9-2	Gerardo	Serrato	Central Valley	Eli	Rosales	Venture Academy
+boys	190	111	Champ. Round 2	0	F	9-0	Isai	Medina	Ceres	Gregory	McHale	Fred C Beyer
+boys	190	112	Champ. Round 2	0	F	10-5	Alejandro	Rendon	Big Valley Christian	Maximiliano	Camacho	Waterford
+boys	190	150	Cons. Round 2	1	F	3-0	Eleasaro	Niuatoa	Hayward	Eli	Rosales	Venture Academy
+boys	190	151	Cons. Round 2	1	F	9-1	Joel	Castillo	Peter Johansen High	Richard	Smith	Manteca
+boys	190	238	Quarterfinal	0	F	6-1	Jack	Ceja	Pitman	Daniel	Santana	Orestimba
+boys	190	239	Quarterfinal	0	F	2-7	Luke	Mangelos	Big Valley Christian	Dilshan	Gill	Cosumnes Oaks
+boys	190	240	Quarterfinal	0	D	4-1	Gerardo	Serrato	Central Valley	Julian	Guzman	Big Valley Christian
+boys	190	241	Quarterfinal	0	F	6-4	Alejandro	Rendon	Big Valley Christian	Isai	Medina	Ceres
+boys	190	242	Cons. Round 3	1	MF	0-0	Gregory	McHale	Fred C Beyer	Maximiliano	Camacho	Waterford
+boys	190	243	Cons. Round 3	1	D	8-7	Caleb	Deis	East Union	Eleasaro	Niuatoa	Hayward
+boys	190	244	Cons. Round 3	1	F	2-7	Braydon	Schoennauer	Bear Creek	Charlie	Nebenfuhr	El Capitan  (Merced)
+boys	190	245	Cons. Round 3	1	F	8-5	Joel	Castillo	Peter Johansen High	Allan	Valencia	Ceres
+boys	190	301	Cons. Round 4	1	M	11-3	Julian	Guzman	Big Valley Christian	Gregory	McHale	Fred C Beyer
+boys	190	302	Cons. Round 4	1	F	3-0	Isai	Medina	Ceres	Caleb	Deis	East Union
+boys	190	303	Cons. Round 4	1	F	0-0	Daniel	Santana	Orestimba	Braydon	Schoennauer	Bear Creek
+boys	190	304	Cons. Round 4	1	F	9-1	Dilshan	Gill	Cosumnes Oaks	Joel	Castillo	Peter Johansen High
+boys	190	347	Semifinal	0	F	13-2	Jack	Ceja	Pitman	Luke	Mangelos	Big Valley Christian
+boys	190	348	Semifinal	0	M	15-2	Alejandro	Rendon	Big Valley Christian	Gerardo	Serrato	Central Valley
+boys	190	375	Cons. Semi	1	F	6-0	Isai	Medina	Ceres	Julian	Guzman	Big Valley Christian
+boys	190	376	Cons. Semi	1	F	9-0	Daniel	Santana	Orestimba	Dilshan	Gill	Cosumnes Oaks
+boys	190	392	5th Place Match	1	F	3-0	Isai	Medina	Ceres	Daniel	Santana	Orestimba
+boys	190	406	3rd Place Match	1	D	7-3	Gerardo	Serrato	Central Valley	Luke	Mangelos	Big Valley Christian
+boys	190	420	1st Place Match	0	F	3-0	Jack	Ceja	Pitman	Alejandro	Rendon	Big Valley Christian
+boys	215	24	Champ. Round 1	0	F	3-0	David	Gusimat	Pitman	Frank	Bentson	El Capitan  (Merced)
+boys	215	25	Champ. Round 1	0	F	4-6	Jared	Zepeda	Central Valley	Juan	Mendoza	Hayward
+boys	215	26	Champ. Round 1	0	M	13-5	Bernardino	Renteria	Central East High School	Victor	Altamirano	Central Valley
+boys	215	27	Champ. Round 1	0	F	3-0	David	Anica Garcia	Patterson	Lucas	Picanco	Big Valley Christian
+boys	215	113	Champ. Round 2	0	F	3-0	David	Gusimat	Pitman	Brenden	Martin	Big Valley Christian
+boys	215	114	Champ. Round 2	0	F	5-6	Moises	Zezatti Calderon	Modesto	Israel	Juarez	Manteca
+boys	215	115	Champ. Round 2	0	F	3-0	Owen	Trujillo	Mariposa County	Steven	Perez	El Capitan  (Merced)
+boys	215	116	Champ. Round 2	0	F	5-4	Jared	Zepeda	Central Valley	Samuel	Uribe	Central East High School
+boys	215	117	Champ. Round 2	0	F	7-5	Raymond	Ramirez	El Capitan  (Merced)	Battenbit	Mahal	Manteca
+boys	215	118	Champ. Round 2	0	F	7-4	Bernardino	Renteria	Central East High School	Jaedyn	Vang	Buhach Colony
+boys	215	119	Champ. Round 2	0	F	7-1	Alan	Gutierrez	Peter Johansen High	Sebastian	Watkins,	Fred C Beyer
+boys	215	120	Champ. Round 2	0	F	8-7	David	Anica Garcia	Patterson	prince	Brown	Bear Creek
+boys	215	152	Cons. Round 2	1	F	5-0	prince	Brown	Bear Creek	Frank	Bentson	El Capitan  (Merced)
+boys	215	153	Cons. Round 2	1	M	9-1	Juan	Mendoza	Hayward	Battenbit	Mahal	Manteca
+boys	215	154	Cons. Round 2	1	F	1-6	Victor	Altamirano	Central Valley	Steven	Perez	El Capitan  (Merced)
+boys	215	155	Cons. Round 2	1	F	5-0	Brenden	Martin	Big Valley Christian	Lucas	Picanco	Big Valley Christian
+boys	215	246	Quarterfinal	0	T	18-3	David	Gusimat	Pitman	Moises	Zezatti Calderon	Modesto
+boys	215	247	Quarterfinal	0	F	10-1	Owen	Trujillo	Mariposa County	Jared	Zepeda	Central Valley
+boys	215	248	Quarterfinal	0	D	8-5	Raymond	Ramirez	El Capitan  (Merced)	Bernardino	Renteria	Central East High School
+boys	215	249	Quarterfinal	0	F	11-1	David	Anica Garcia	Patterson	Alan	Gutierrez	Peter Johansen High
+boys	215	250	Cons. Round 3	1	M	15-2	prince	Brown	Bear Creek	Sebastian	Watkins,	Fred C Beyer
+boys	215	251	Cons. Round 3	1	T	20-4	Juan	Mendoza	Hayward	Jaedyn	Vang	Buhach Colony
+boys	215	252	Cons. Round 3	1	F	6-0	Victor	Altamirano	Central Valley	Samuel	Uribe	Central East High School
+boys	215	253	Cons. Round 3	1	F	3-0	Israel	Juarez	Manteca	Brenden	Martin	Big Valley Christian
+boys	215	305	Cons. Round 4	1	D	5-1	Bernardino	Renteria	Central East High School	prince	Brown	Bear Creek
+boys	215	306	Cons. Round 4	1	F	3-1	Alan	Gutierrez	Peter Johansen High	Juan	Mendoza	Hayward
+boys	215	307	Cons. Round 4	1	DQ	0-0	Moises	Zezatti Calderon	Modesto	Victor	Altamirano	Central Valley
+boys	215	308	Cons. Round 4	1	D	9-3	Israel	Juarez	Manteca	Jared	Zepeda	Central Valley
+boys	215	349	Semifinal	0	D	11-6	Owen	Trujillo	Mariposa County	David	Gusimat	Pitman
+boys	215	350	Semifinal	0	D	6-0	David	Anica Garcia	Patterson	Raymond	Ramirez	El Capitan  (Merced)
+boys	215	377	Cons. Semi	1	F	4-4	Bernardino	Renteria	Central East High School	Alan	Gutierrez	Peter Johansen High
+boys	215	378	Cons. Semi	1	M	11-3	Israel	Juarez	Manteca	Moises	Zezatti Calderon	Modesto
+boys	215	393	5th Place Match	1	D	1-0	Israel	Juarez	Manteca	Bernardino	Renteria	Central East High School
+boys	215	407	3rd Place Match	1	D	4-2	David	Gusimat	Pitman	Raymond	Ramirez	El Capitan  (Merced)
+boys	215	421	1st Place Match	0	D	5-1	David	Anica Garcia	Patterson	Owen	Trujillo	Mariposa County
+boys	285	28	Champ. Round 1	0	F	3-0	Camren	Reason	Peter Johansen High	Max	Banuelos	Turlock
+boys	285	29	Champ. Round 1	0	F	3-0	Adrian	Sconiers	Central East High School	Josiah	Ventura	Hayward
+boys	285	30	Champ. Round 1	0	F	10-1	William	Taito	Hoover  (Fresno)	Serena	Breshears	Central Valley
+boys	285	31	Champ. Round 1	0	F	11-0	Aidan	Franco	Central East High School	Matiaz	Gama	Modesto
+boys	285	32	Champ. Round 1	0	F	0-3	Ernesto	Rodriguez	Peter Johansen High	Daniel	Valle	Hoover  (Fresno)
+boys	285	33	Champ. Round 1	0	F	8-3	Joseph	Pasma	Stone Ridge Christian	Leonel	Ayala	Manteca
+boys	285	121	Champ. Round 2	0	F	9-1	Camren	Reason	Peter Johansen High	Aaron	Salinas	Buhach Colony
+boys	285	122	Champ. Round 2	0	F	3-0	Jeremiah	Drulias	Bear Creek	Adrian	Sconiers	Central East High School
+boys	285	123	Champ. Round 2	0	F	3-0	William	Taito	Hoover  (Fresno)	Isaac	Salinas	Buhach Colony
+boys	285	124	Champ. Round 2	0	F	3-7	Lorenzo	Sereno	Manteca	Juan	Guerrero	Peter Johansen High
+boys	285	125	Champ. Round 2	0	F	7-0	Aidan	Franco	Central East High School	Maddex	Brown	Pitman
+boys	285	126	Champ. Round 2	0	D	8-3	Yusuf	Choudhary	Cosumnes Oaks	Ernesto	Rodriguez	Peter Johansen High
+boys	285	127	Champ. Round 2	0	F	7-2	Eric	Ayala	Hoover  (Fresno)	Pedro	Vasquez	Buhach Colony
+boys	285	128	Champ. Round 2	0	F	1-3	Joseph	Pasma	Stone Ridge Christian	Sergio	Cervantes	Patterson
+boys	285	156	Cons. Round 2	1	F	6-0	Sergio	Cervantes	Patterson	Max	Banuelos	Turlock
+boys	285	157	Cons. Round 2	1	F	3-0	Pedro	Vasquez	Buhach Colony	Josiah	Ventura	Hayward
+boys	285	158	Cons. Round 2	1	D	5-3	Ernesto	Rodriguez	Peter Johansen High	Serena	Breshears	Central Valley
+boys	285	159	Cons. Round 2	1	F	10-0	Juan	Guerrero	Peter Johansen High	Matiaz	Gama	Modesto
+boys	285	160	Cons. Round 2	1	F	8-0	Daniel	Valle	Hoover  (Fresno)	Isaac	Salinas	Buhach Colony
+boys	285	161	Cons. Round 2	1	F	2-3	Leonel	Ayala	Manteca	Aaron	Salinas	Buhach Colony
+boys	285	254	Quarterfinal	0	F	10-5	Camren	Reason	Peter Johansen High	Jeremiah	Drulias	Bear Creek
+boys	285	255	Quarterfinal	0	F	14-14	William	Taito	Hoover  (Fresno)	Lorenzo	Sereno	Manteca
+boys	285	256	Quarterfinal	0	F	3-0	Aidan	Franco	Central East High School	Yusuf	Choudhary	Cosumnes Oaks
+boys	285	257	Quarterfinal	0	F	15-2	Joseph	Pasma	Stone Ridge Christian	Eric	Ayala	Hoover  (Fresno)
+boys	285	258	Cons. Round 3	1	F	6-0	Sergio	Cervantes	Patterson	Pedro	Vasquez	Buhach Colony
+boys	285	259	Cons. Round 3	1	F	5-2	Ernesto	Rodriguez	Peter Johansen High	Maddex	Brown	Pitman
+boys	285	260	Cons. Round 3	1	F	12-1	Daniel	Valle	Hoover  (Fresno)	Juan	Guerrero	Peter Johansen High
+boys	285	261	Cons. Round 3	1	F	0-0	Leonel	Ayala	Manteca	Adrian	Sconiers	Central East High School
+boys	285	309	Cons. Round 4	1	D	4-1	Yusuf	Choudhary	Cosumnes Oaks	Sergio	Cervantes	Patterson
+boys	285	310	Cons. Round 4	1	FF	0-0	Eric	Ayala	Hoover  (Fresno)	Ernesto	Rodriguez	Peter Johansen High
+boys	285	311	Cons. Round 4	1	F	8-3	Daniel	Valle	Hoover  (Fresno)	Jeremiah	Drulias	Bear Creek
+boys	285	312	Cons. Round 4	1	F	5-1	Lorenzo	Sereno	Manteca	Leonel	Ayala	Manteca
+boys	285	351	Semifinal	0	F	11-8	Camren	Reason	Peter Johansen High	William	Taito	Hoover  (Fresno)
+boys	285	352	Semifinal	0	D	7-0	Aidan	Franco	Central East High School	Joseph	Pasma	Stone Ridge Christian
+boys	285	379	Cons. Semi	1	F	3-0	Yusuf	Choudhary	Cosumnes Oaks	Eric	Ayala	Hoover  (Fresno)
+boys	285	380	Cons. Semi	1	F	3-0	Lorenzo	Sereno	Manteca	Daniel	Valle	Hoover  (Fresno)
+boys	285	394	5th Place Match	1	F	3-0	Lorenzo	Sereno	Manteca	Yusuf	Choudhary	Cosumnes Oaks
+boys	285	408	3rd Place Match	1	F	4-3	William	Taito	Hoover  (Fresno)	Joseph	Pasma	Stone Ridge Christian
+boys	285	422	1st Place Match	0	T	20-4	Camren	Reason	Peter Johansen High	Aidan	Franco	Central East High School

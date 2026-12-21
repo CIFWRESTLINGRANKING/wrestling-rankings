@@ -1,0 +1,176 @@
+# event: 2026 - Girls Battle at the Border (Del Norte High School, Crescent City)
+# date: 2026-12-05
+# source: flowrestling event-hub 16382201, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	72	Semifinal	0	F	0-0	Andee	Lewis	Hoopa	Gabriela	Mendoza-Rosales	South Medford (out of state)
+girls	100	73	Semifinal	0	F	0-0	Nola	McNamara	Grants Pass (out of state)	Clover	Zinsmann	Eureka
+girls	100	143	3rd Place Match	1	F	3-0	Gabriela	Mendoza-Rosales	South Medford (out of state)	Clover	Zinsmann	Eureka
+girls	100	159	1st Place Match	0	F	0-0	Nola	McNamara	Grants Pass (out of state)	Andee	Lewis	Hoopa
+girls	105	74	Semifinal	0	F	0-0	Tiffany	Krause	Fortuna	Jayde	German	Grants Pass (out of state)
+girls	105	75	Semifinal	0	F	0-0	Liliana	Shirley	Grants Pass (out of state)	Alivia	Phillips	South Medford (out of state)
+girls	105	144	3rd Place Match	1	F	3-0	Jayde	German	Grants Pass (out of state)	Alivia	Phillips	South Medford (out of state)
+girls	105	160	1st Place Match	0	F	7-0	Tiffany	Krause	Fortuna	Liliana	Shirley	Grants Pass (out of state)
+girls	110	15	Quarterfinal	0	F	0-0	Charlie	Keim	South Medford (out of state)	Katherine	Gonzalez-Martinez	Fortuna
+girls	110	16	Quarterfinal	0	F	0-0	Lilly	Loghry	Grants Pass (out of state)	Marley	Adams	Willits
+girls	110	76	Semifinal	0	F	0-0	Sophia	Punihaole-Figueroa	Willits	Charlie	Keim	South Medford (out of state)
+girls	110	77	Semifinal	0	F	0-0	Lilly	Loghry	Grants Pass (out of state)	Golden	Rule	Brookings (out of state)
+girls	110	124	Cons. Semi	1	F	0-0	Charlie	Keim	South Medford (out of state)	Marley	Adams	Willits
+girls	110	125	Cons. Semi	1	F	0-0	Golden	Rule	Brookings (out of state)	Katherine	Gonzalez-Martinez	Fortuna
+girls	110	145	3rd Place Match	1	F	0-0	Golden	Rule	Brookings (out of state)	Charlie	Keim	South Medford (out of state)
+girls	110	161	1st Place Match	0	F	0-0	Sophia	Punihaole-Figueroa	Willits	Lilly	Loghry	Grants Pass (out of state)
+girls	115	3	Champ. Round 1	0	F	0-0	Gracie	Provencio	South Medford (out of state)	Laynie	James	Grants Pass (out of state)
+girls	115	4	Champ. Round 1	0	F	0-0	Kathia	Mendoza	Willits	Madison	Mitchell	Grants Pass (out of state)
+girls	115	5	Champ. Round 1	0	F	0-0	Taylor	Bell	Arcata	Gemma	Wise	Grants Pass (out of state)
+girls	115	6	Champ. Round 1	0	F	0-0	Natalie	Morales	Grants Pass (out of state)	Cailin	Kelsay	Willits
+girls	115	17	Quarterfinal	0	F	0-0	Serenity	Anderson	Fortuna	Gracie	Provencio	South Medford (out of state)
+girls	115	18	Quarterfinal	0	F	0-0	Kathia	Mendoza	Willits	Skyler	Harris	North Bend (out of state)
+girls	115	19	Quarterfinal	0	F	0-0	Taylor	Bell	Arcata	Arianna	Tinkler	North Bend (out of state)
+girls	115	20	Quarterfinal	0	F	0-0	Anysi	Her	Eureka	Natalie	Morales	Grants Pass (out of state)
+girls	115	46	Cons. Round 2	1	F	0-0	Natalie	Morales	Grants Pass (out of state)	Laynie	James	Grants Pass (out of state)
+girls	115	47	Cons. Round 2	1	F	0-0	Arianna	Tinkler	North Bend (out of state)	Madison	Mitchell	Grants Pass (out of state)
+girls	115	56	Cons. Round 2	1	FF	0-0	Gemma	Wise	Grants Pass (out of state)	Skyler	Harris	North Bend (out of state)
+girls	115	57	Cons. Round 2	1	D	7-4	Cailin	Kelsay	Willits	Gracie	Provencio	South Medford (out of state)
+girls	115	78	Semifinal	0	F	0-0	Serenity	Anderson	Fortuna	Kathia	Mendoza	Willits
+girls	115	79	Semifinal	0	F	0-0	Taylor	Bell	Arcata	Anysi	Her	Eureka
+girls	115	80	Cons. Round 3	1	INJ	3-0	Natalie	Morales	Grants Pass (out of state)	Arianna	Tinkler	North Bend (out of state)
+girls	115	81	Cons. Round 3	1	F	0-0	Gemma	Wise	Grants Pass (out of state)	Cailin	Kelsay	Willits
+girls	115	126	Cons. Semi	1	F	0-0	Natalie	Morales	Grants Pass (out of state)	Kathia	Mendoza	Willits
+girls	115	127	Cons. Semi	1	F	0-0	Gemma	Wise	Grants Pass (out of state)	Anysi	Her	Eureka
+girls	115	146	3rd Place Match	1	F	4-0	Gemma	Wise	Grants Pass (out of state)	Natalie	Morales	Grants Pass (out of state)
+girls	115	162	1st Place Match	0	F	0-0	Taylor	Bell	Arcata	Serenity	Anderson	Fortuna
+girls	120	7	Champ. Round 1	0	F	0-0	TEK-WES	AMES-DOWNS	Del Norte	Sydney	Paul	Eureka
+girls	120	21	Quarterfinal	0	F	0-0	Kelsey	McMahan	South Fork	TEK-WES	AMES-DOWNS	Del Norte
+girls	120	22	Quarterfinal	0	F	0-0	Leila	Newman	Brookings (out of state)	Shannon	McClintock	Grants Pass (out of state)
+girls	120	23	Quarterfinal	0	F	0-0	Darcey	McCovey	Arcata	Song	Reid	Eureka
+girls	120	24	Quarterfinal	0	F	0-0	Zailyn	Martinez	South Medford (out of state)	Lily	Lease	Willits
+girls	120	58	Cons. Round 2	1	FF	0-0	Lily	Lease	Willits	Sydney	Paul	Eureka
+girls	120	82	Semifinal	0	F	0-0	Leila	Newman	Brookings (out of state)	Kelsey	McMahan	South Fork
+girls	120	83	Semifinal	0	F	0-0	Zailyn	Martinez	South Medford (out of state)	Darcey	McCovey	Arcata
+girls	120	84	Cons. Round 3	1	F	0-0	Lily	Lease	Willits	Song	Reid	Eureka
+girls	120	85	Cons. Round 3	1	F	0-0	Shannon	McClintock	Grants Pass (out of state)	TEK-WES	AMES-DOWNS	Del Norte
+girls	120	128	Cons. Semi	1	F	0-0	Kelsey	McMahan	South Fork	Lily	Lease	Willits
+girls	120	129	Cons. Semi	1	F	0-0	Shannon	McClintock	Grants Pass (out of state)	Darcey	McCovey	Arcata
+girls	120	147	3rd Place Match	1	D	12-6	Shannon	McClintock	Grants Pass (out of state)	Kelsey	McMahan	South Fork
+girls	120	163	1st Place Match	0	F	0-0	Leila	Newman	Brookings (out of state)	Zailyn	Martinez	South Medford (out of state)
+girls	125	8	Champ. Round 1	0	M	13-0	Audrie	Sanchez	Grants Pass (out of state)	Jenna	Arachi	Eureka
+girls	125	25	Quarterfinal	0	F	0-0	Audrie	Sanchez	Grants Pass (out of state)	Stormie	Nowlin	Willits
+girls	125	26	Quarterfinal	0	F	0-0	Sophia	Spetzler	Arcata	Kloey	Wilson	South Medford (out of state)
+girls	125	27	Quarterfinal	0	F	0-0	Nadeah	Morgan	Willits	Eden	Arreguin	South Fork
+girls	125	28	Quarterfinal	0	F	0-0	Paxton	Brons	Grants Pass (out of state)	Aryana	McKinnon	Hoopa
+girls	125	59	Cons. Round 2	1	F	0-0	Jenna	Arachi	Eureka	Aryana	McKinnon	Hoopa
+girls	125	86	Semifinal	0	F	0-0	Audrie	Sanchez	Grants Pass (out of state)	Sophia	Spetzler	Arcata
+girls	125	87	Semifinal	0	F	0-0	Paxton	Brons	Grants Pass (out of state)	Nadeah	Morgan	Willits
+girls	125	88	Cons. Round 3	1	F	0-0	Jenna	Arachi	Eureka	Eden	Arreguin	South Fork
+girls	125	89	Cons. Round 3	1	F	0-0	Stormie	Nowlin	Willits	Kloey	Wilson	South Medford (out of state)
+girls	125	130	Cons. Semi	1	F	0-0	Jenna	Arachi	Eureka	Sophia	Spetzler	Arcata
+girls	125	131	Cons. Semi	1	F	0-0	Stormie	Nowlin	Willits	Nadeah	Morgan	Willits
+girls	125	148	3rd Place Match	1	D	7-0	Stormie	Nowlin	Willits	Jenna	Arachi	Eureka
+girls	125	164	1st Place Match	0	M	13-3	Audrie	Sanchez	Grants Pass (out of state)	Paxton	Brons	Grants Pass (out of state)
+girls	130	9	Champ. Round 1	0	F	0-0	Emily	Ferrer Lopez	Willits	LIBERTY	MERRIFIELD	Del Norte
+girls	130	29	Quarterfinal	0	F	0-0	Natasha	Lanza	Fortuna	Emily	Ferrer Lopez	Willits
+girls	130	30	Quarterfinal	0	T	19-4	Jillian	Baglietto	South Medford (out of state)	Meztli	Chinas	Fortuna
+girls	130	31	Quarterfinal	0	F	0-0	ANGEL	TAGGART	Del Norte	Ashten	Moore	Fortuna
+girls	130	32	Quarterfinal	0	F	0-0	Alexandria	Stapleton	Arcata	Lily	Dallas	Grants Pass (out of state)
+girls	130	60	Cons. Round 2	1	F	0-0	Lily	Dallas	Grants Pass (out of state)	LIBERTY	MERRIFIELD	Del Norte
+girls	130	90	Semifinal	0	F	0-0	Natasha	Lanza	Fortuna	Jillian	Baglietto	South Medford (out of state)
+girls	130	91	Semifinal	0	F	0-0	Alexandria	Stapleton	Arcata	ANGEL	TAGGART	Del Norte
+girls	130	92	Cons. Round 3	1	F	0-0	Lily	Dallas	Grants Pass (out of state)	Ashten	Moore	Fortuna
+girls	130	93	Cons. Round 3	1	F	0-0	Meztli	Chinas	Fortuna	Emily	Ferrer Lopez	Willits
+girls	130	132	Cons. Semi	1	F	0-0	Lily	Dallas	Grants Pass (out of state)	Jillian	Baglietto	South Medford (out of state)
+girls	130	133	Cons. Semi	1	F	0-0	ANGEL	TAGGART	Del Norte	Meztli	Chinas	Fortuna
+girls	130	149	3rd Place Match	1	DQ	0-0	Lily	Dallas	Grants Pass (out of state)	ANGEL	TAGGART	Del Norte
+girls	130	165	1st Place Match	0	F	0-0	Alexandria	Stapleton	Arcata	Natasha	Lanza	Fortuna
+girls	135	1	Round 1	0	F	0-0	Jone-deh	Hostler	Hoopa	Tula	Heath	Arcata
+girls	135	2	Round 1	0	F	0-0	Ember	Hetherington	Willits	Gracie	Arredondo	South Medford (out of state)
+girls	135	33	Round 2	0	F	0-0	Ila	Bender	Grants Pass (out of state)	Jone-deh	Hostler	Hoopa
+girls	135	34	Round 2	0	F	0-0	Avery	Ingle	North Bend (out of state)	Bailey	Vue	Eureka
+girls	135	35	Round 2	0	F	0-0	Eva	Meller	Gold Beach (out of state)	Alejandra	Escareno-Villagrana	Eureka
+girls	135	36	Round 2	0	F	0-0	Sophia	Fernandez	Eureka	Emma	Hebert	North Bend (out of state)
+girls	135	37	Round 2	0	D	13-8	India	Croy	Arcata	Stormy	Thomas	Eureka
+girls	135	38	Round 2	0	F	0-0	HAILEY	MELLO	Del Norte	Cori	Balthrop	Willits
+girls	135	39	Round 2	0	F	0-0	BELLE	MARQUEZ-SUAREZ	Del Norte	Natalia	Maniaci	Fortuna
+girls	135	40	Round 2	0	F	0-0	Ember	Hetherington	Willits	AILEEN	CARLSON	Del Norte
+girls	135	61	Cons. Round 1	1	F	0-0	Stormy	Thomas	Eureka	Tula	Heath	Arcata
+girls	135	62	Cons. Round 1	1	F	0-0	Gracie	Arredondo	South Medford (out of state)	Emma	Hebert	North Bend (out of state)
+girls	135	63	Cons. Round 2	1	F	0-0	Stormy	Thomas	Eureka	Cori	Balthrop	Willits
+girls	135	64	Cons. Round 2	1	F	0-0	AILEEN	CARLSON	Del Norte	Natalia	Maniaci	Fortuna
+girls	135	65	Cons. Round 2	1	F	0-0	Jone-deh	Hostler	Hoopa	Bailey	Vue	Eureka
+girls	135	66	Cons. Round 2	1	F	0-0	Gracie	Arredondo	South Medford (out of state)	Alejandra	Escareno-Villagrana	Eureka
+girls	135	110	Quarterfinal	0	F	0-0	Ila	Bender	Grants Pass (out of state)	Avery	Ingle	North Bend (out of state)
+girls	135	111	Quarterfinal	0	F	0-0	Eva	Meller	Gold Beach (out of state)	Sophia	Fernandez	Eureka
+girls	135	112	Quarterfinal	0	F	0-0	India	Croy	Arcata	HAILEY	MELLO	Del Norte
+girls	135	113	Quarterfinal	0	F	0-0	Ember	Hetherington	Willits	BELLE	MARQUEZ-SUAREZ	Del Norte
+girls	135	114	Cons. Round 3	1	M	15-5	Avery	Ingle	North Bend (out of state)	Stormy	Thomas	Eureka
+girls	135	115	Cons. Round 3	1	F	0-0	AILEEN	CARLSON	Del Norte	Sophia	Fernandez	Eureka
+girls	135	116	Cons. Round 3	1	F	0-0	Jone-deh	Hostler	Hoopa	HAILEY	MELLO	Del Norte
+girls	135	117	Cons. Round 3	1	F	7-6	BELLE	MARQUEZ-SUAREZ	Del Norte	Gracie	Arredondo	South Medford (out of state)
+girls	135	118	Semifinal	0	F	0-0	Ila	Bender	Grants Pass (out of state)	Eva	Meller	Gold Beach (out of state)
+girls	135	119	Semifinal	0	F	0-0	Ember	Hetherington	Willits	India	Croy	Arcata
+girls	135	120	Cons. Quarter	1	F	0-0	Avery	Ingle	North Bend (out of state)	AILEEN	CARLSON	Del Norte
+girls	135	121	Cons. Quarter	1	F	3-0	BELLE	MARQUEZ-SUAREZ	Del Norte	Jone-deh	Hostler	Hoopa
+girls	135	122	Cons. Semi	1	F	3-0	Avery	Ingle	North Bend (out of state)	India	Croy	Arcata
+girls	135	123	Cons. Semi	1	MF	0-0	BELLE	MARQUEZ-SUAREZ	Del Norte	Eva	Meller	Gold Beach (out of state)
+girls	135	156	1st Place Match	0	F	0-0	Ila	Bender	Grants Pass (out of state)	Ember	Hetherington	Willits
+girls	135	157	3rd Place Match	1	F	0-0	BELLE	MARQUEZ-SUAREZ	Del Norte	Avery	Ingle	North Bend (out of state)
+girls	140	33	Quarterfinal	0	F	0-0	Faith	Her	Eureka	Danielle-Lynn	Davis	Brookings (out of state)
+girls	140	34	Quarterfinal	0	F	0-0	Brooke	Gulley	Hoopa	Grace	Noxon	North Bend (out of state)
+girls	140	94	Semifinal	0	F	0-0	Faith	Her	Eureka	Cali	Young	Fortuna
+girls	140	95	Semifinal	0	F	0-0	Kara	Carson	Fortuna	Brooke	Gulley	Hoopa
+girls	140	134	Cons. Semi	1	FF	0-0	Grace	Noxon	North Bend (out of state)	Cali	Young	Fortuna
+girls	140	135	Cons. Semi	1	D	11-6	Danielle-Lynn	Davis	Brookings (out of state)	Brooke	Gulley	Hoopa
+girls	140	150	3rd Place Match	1	F	3-0	Danielle-Lynn	Davis	Brookings (out of state)	Grace	Noxon	North Bend (out of state)
+girls	140	166	1st Place Match	0	F	0-0	Kara	Carson	Fortuna	Faith	Her	Eureka
+girls	145	35	Quarterfinal	0	F	0-0	Rubi	Texeira	South Medford (out of state)	Amira	Ameduri	Arcata
+girls	145	36	Quarterfinal	0	F	0-0	Josey	Kimber-Roach	Arcata	Isla	Fuentes	Fortuna
+girls	145	96	Semifinal	0	F	9-1	Allison	Watson	Fortuna	Rubi	Texeira	South Medford (out of state)
+girls	145	97	Semifinal	0	M	15-7	Kaitlyn	Amis	St. Bernards	Josey	Kimber-Roach	Arcata
+girls	145	136	Cons. Semi	1	F	3-0	Rubi	Texeira	South Medford (out of state)	Isla	Fuentes	Fortuna
+girls	145	137	Cons. Semi	1	MF	0-0	Josey	Kimber-Roach	Arcata	Amira	Ameduri	Arcata
+girls	145	151	3rd Place Match	1	FF	0-0	Rubi	Texeira	South Medford (out of state)	Josey	Kimber-Roach	Arcata
+girls	145	167	1st Place Match	0	M	9-0	Kaitlyn	Amis	St. Bernards	Allison	Watson	Fortuna
+girls	155	10	Champ. Round 1	0	F	0-0	Marina	Dodge	South Fork	Lacey	Hamel	Arcata
+girls	155	37	Quarterfinal	0	F	0-0	Payton	Shull	Willits	Marina	Dodge	South Fork
+girls	155	38	Quarterfinal	0	F	0-0	Sonja	Vevoda-Wahlig	Arcata	SCARLETT	SMITH	Del Norte
+girls	155	39	Quarterfinal	0	F	0-0	Melody	Arquelles-Diaz	Arcata	Imerald	Nunez	Willits
+girls	155	40	Quarterfinal	0	F	0-0	Emerald	Askay	Arcata	Natalia	Dimmick	Eureka
+girls	155	67	Cons. Round 2	1	FF	0-0	Natalia	Dimmick	Eureka	Lacey	Hamel	Arcata
+girls	155	98	Semifinal	0	F	0-0	Payton	Shull	Willits	Sonja	Vevoda-Wahlig	Arcata
+girls	155	99	Semifinal	0	F	0-0	Melody	Arquelles-Diaz	Arcata	Emerald	Askay	Arcata
+girls	155	100	Cons. Round 3	1	F	0-0	Natalia	Dimmick	Eureka	Imerald	Nunez	Willits
+girls	155	101	Cons. Round 3	1	M	14-3	SCARLETT	SMITH	Del Norte	Marina	Dodge	South Fork
+girls	155	138	Cons. Semi	1	F	0-0	Sonja	Vevoda-Wahlig	Arcata	Natalia	Dimmick	Eureka
+girls	155	139	Cons. Semi	1	F	0-0	Emerald	Askay	Arcata	SCARLETT	SMITH	Del Norte
+girls	155	152	3rd Place Match	1	F	3-0	Emerald	Askay	Arcata	Sonja	Vevoda-Wahlig	Arcata
+girls	155	168	1st Place Match	0	F	0-0	Melody	Arquelles-Diaz	Arcata	Payton	Shull	Willits
+girls	170	11	Champ. Round 1	0	F	0-0	Macie	Brell	Fortuna	Taylor	Schack	South Medford (out of state)
+girls	170	12	Champ. Round 1	0	F	0-0	Hazel	Mattingly	Arcata	BRYANLEI	ROBINSON	Del Norte
+girls	170	13	Champ. Round 1	0	F	0-0	Nyahmara	Laroi	South Medford (out of state)	Kendra	Mariani	Willits
+girls	170	14	Champ. Round 1	0	FF	0-0	Lorelei	LaSater	Gold Beach (out of state)	Aniyah	Sargent	Mc Kinleyville
+girls	170	41	Quarterfinal	0	F	0-0	Kylee	Secor	Eureka	Macie	Brell	Fortuna
+girls	170	42	Quarterfinal	0	F	0-0	Sophia	Whitman	Willits	Hazel	Mattingly	Arcata
+girls	170	43	Quarterfinal	0	FF	0-0	Nyahmara	Laroi	South Medford (out of state)	Aniyah	Sargent	
+girls	170	44	Quarterfinal	0	F	0-0	Lorelei	LaSater	Gold Beach (out of state)	CORAL	MORIN	Del Norte
+girls	170	68	Cons. Round 2	1	F	0-0	CORAL	MORIN	Del Norte	Taylor	Schack	South Medford (out of state)
+girls	170	69	Cons. Round 2	1	FF	0-0	BRYANLEI	ROBINSON	Del Norte	Aniyah	Sargent	
+girls	170	70	Cons. Round 2	1	F	0-0	Hazel	Mattingly	Arcata	Kendra	Mariani	Willits
+girls	170	71	Cons. Round 2	1	FF	0-0	Macie	Brell	Fortuna	Aniyah	Sargent	Mc Kinleyville
+girls	170	102	Semifinal	0	F	0-0	Kylee	Secor	Eureka	Sophia	Whitman	Willits
+girls	170	103	Semifinal	0	F	0-0	Nyahmara	Laroi	South Medford (out of state)	Lorelei	LaSater	Gold Beach (out of state)
+girls	170	104	Cons. Round 3	1	F	0-0	CORAL	MORIN	Del Norte	BRYANLEI	ROBINSON	Del Norte
+girls	170	105	Cons. Round 3	1	F	0-0	Macie	Brell	Fortuna	Hazel	Mattingly	Arcata
+girls	170	140	Cons. Semi	1	F	3-0	Sophia	Whitman	Willits	CORAL	MORIN	Del Norte
+girls	170	141	Cons. Semi	1	F	0-0	Lorelei	LaSater	Gold Beach (out of state)	Macie	Brell	Fortuna
+girls	170	153	3rd Place Match	1	F	0-0	Lorelei	LaSater	Gold Beach (out of state)	Sophia	Whitman	Willits
+girls	170	169	1st Place Match	0	F	0-0	Nyahmara	Laroi	South Medford (out of state)	Kylee	Secor	Eureka
+girls	190	106	Semifinal	0	F	0-0	Myla	Kirk	Fortuna	BAILEY	NUNEZ	Del Norte
+girls	190	107	Semifinal	0	F	0-0	Ada	Alexander	Eureka	Willow	Dixon-Silvey	Arcata
+girls	190	154	3rd Place Match	1	F	7-2	BAILEY	NUNEZ	Del Norte	Willow	Dixon-Silvey	Arcata
+girls	190	170	1st Place Match	0	F	0-0	Myla	Kirk	Fortuna	Ada	Alexander	Eureka
+girls	235	45	Quarterfinal	0	F	0-0	Elody	Odle	Eureka	Chloey	Thiessen	South Fork
+girls	235	108	Semifinal	0	F	0-0	Mia	Nicasio	South Medford (out of state)	Elody	Odle	Eureka
+girls	235	109	Semifinal	0	F	0-0	Bella	Glenn	Willits	Bella	Knoefler	Arcata
+girls	235	142	Cons. Semi	1	F	0-0	Bella	Knoefler	Arcata	Chloey	Thiessen	South Fork
+girls	235	155	3rd Place Match	1	F	2-3	Bella	Knoefler	Arcata	Elody	Odle	Eureka
+girls	235	171	1st Place Match	0	F	0-0	Mia	Nicasio	South Medford (out of state)	Bella	Glenn	Willits

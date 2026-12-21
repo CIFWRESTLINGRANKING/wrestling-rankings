@@ -1,0 +1,241 @@
+# event: 14th Annual Trojan Wrath (Alisal High School, Salinas)
+# date: 2026-12-19
+# source: flowrestling event-hub 16459336, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	F	3-0	Yazmin	Aviles	Alisal	Maria	Jeronimo Aguilar	Seaside
+girls	100	45	Quarterfinal	0	F	3-0	Xyleen	Bravo	Alisal	Yazmin	Aviles	Alisal
+girls	100	46	Quarterfinal	0	F	13-2	Marluna	Hernandez Sandoval	Alisal	Amy	Martinez	North Monterey County Hs
+girls	100	47	Quarterfinal	0	D	13-10	Amy	Jimenez	North Monterey County Hs	Kelli	Pineda Salazar	Monterey
+girls	100	48	Quarterfinal	0	F	8-6	Peyton	Clark	Pacific Grove	Erandi	Gamon	Alisal
+girls	100	93	Cons. Round 2	1	F	3-0	Erandi	Gamon	Alisal	Maria	Jeronimo Aguilar	Seaside
+girls	100	136	Semifinal	0	M	10-0	Marluna	Hernandez Sandoval	Alisal	Xyleen	Bravo	Alisal
+girls	100	137	Semifinal	0	F	6-1	Peyton	Clark	Pacific Grove	Amy	Jimenez	North Monterey County Hs
+girls	100	138	Cons. Round 3	1	F	3-0	Erandi	Gamon	Alisal	Kelli	Pineda Salazar	Monterey
+girls	100	139	Cons. Round 3	1	F	6-0	Amy	Martinez	North Monterey County Hs	Yazmin	Aviles	Alisal
+girls	100	179	Cons. Semi	1	F	3-0	Xyleen	Bravo	Alisal	Erandi	Gamon	Alisal
+girls	100	180	Cons. Semi	1	F	3-0	Amy	Martinez	North Monterey County Hs	Amy	Jimenez	North Monterey County Hs
+girls	100	209	3rd Place Match	1	M	11-2	Xyleen	Bravo	Alisal	Amy	Martinez	North Monterey County Hs
+girls	100	223	1st Place Match	0	T	18-0	Marluna	Hernandez Sandoval	Alisal	Peyton	Clark	Pacific Grove
+girls	105	2	Champ. Round 1	0	F	3-0	Destiny	Quevedo	Soledad	Keyla	Reyes	Gonzales
+girls	105	3	Champ. Round 1	0	F	5-3	Rylee	Asamoto	Soquel	Evelyn	San Juan-Ortiz	North Salinas
+girls	105	49	Quarterfinal	0	F	3-0	Destiny	Quevedo	Soledad	Araceli	Ortiz-Najera	Alisal
+girls	105	50	Quarterfinal	0	F	6-1	Brooklyn	Powers	Aptos	Danyka	Zamudio	Monterey
+girls	105	51	Quarterfinal	0	F	3-0	Caitlin	Martin	Monterey	Rylee	Asamoto	Soquel
+girls	105	94	Cons. Round 2	1	F	3-0	Rylee	Asamoto	Soquel	Keyla	Reyes	Gonzales
+girls	105	95	Cons. Round 2	1	F	13-0	Evelyn	San Juan-Ortiz	North Salinas	Araceli	Ortiz-Najera	Alisal
+girls	105	140	Semifinal	0	F	3-0	Brooklyn	Powers	Aptos	Destiny	Quevedo	Soledad
+girls	105	141	Semifinal	0	F	1-10	Viridiana	DeJesus	Greenfield High	Caitlin	Martin	Monterey
+girls	105	142	Cons. Round 3	1	M	22-11	Danyka	Zamudio	Monterey	Evelyn	San Juan-Ortiz	North Salinas
+girls	105	181	Cons. Semi	1	T	19-2	Rylee	Asamoto	Soquel	Destiny	Quevedo	Soledad
+girls	105	182	Cons. Semi	1	F	3-0	Caitlin	Martin	Monterey	Danyka	Zamudio	Monterey
+girls	105	210	3rd Place Match	1	T	16-0	Caitlin	Martin	Monterey	Rylee	Asamoto	Soquel
+girls	105	224	1st Place Match	0	F	3-4	Viridiana	DeJesus	Greenfield High	Brooklyn	Powers	Aptos
+girls	110	4	Champ. Round 1	0	F	12-2	Vanessa	Gonzalez Morales	Salinas	Breanna	Flores	Seaside
+girls	110	5	Champ. Round 1	0	F	10-0	Angelique	Lozano	Everett Alvarez	Melanie	Campos	Alisal
+girls	110	52	Quarterfinal	0	F	2-3	Briseyda	Orozco-Matias	Alisal	Vanessa	Gonzalez Morales	Salinas
+girls	110	53	Quarterfinal	0	F	14-16	Diana	Vargas	Alisal	Rosa	Pacheco	King City
+girls	110	54	Quarterfinal	0	F	5-6	Nalani	Mendoza	North Monterey County Hs	Natasha	Lara	Alisal
+girls	110	55	Quarterfinal	0	F	13-1	Angelique	Lozano	Everett Alvarez	Kimberly	Gonzalez	King City
+girls	110	96	Cons. Round 2	1	F	6-11	Kimberly	Gonzalez	King City	Breanna	Flores	Seaside
+girls	110	97	Cons. Round 2	1	F	12-11	Vanessa	Gonzalez Morales	Salinas	Melanie	Campos	Alisal
+girls	110	143	Semifinal	0	F	15-8	Briseyda	Orozco-Matias	Alisal	Diana	Vargas	Alisal
+girls	110	144	Semifinal	0	F	7-0	Angelique	Lozano	Everett Alvarez	Nalani	Mendoza	North Monterey County Hs
+girls	110	145	Cons. Round 3	1	F	3-0	Natasha	Lara	Alisal	Kimberly	Gonzalez	King City
+girls	110	146	Cons. Round 3	1	F	3-0	Vanessa	Gonzalez Morales	Salinas	Rosa	Pacheco	King City
+girls	110	183	Cons. Semi	1	F	13-0	Natasha	Lara	Alisal	Diana	Vargas	Alisal
+girls	110	184	Cons. Semi	1	F	2-3	Nalani	Mendoza	North Monterey County Hs	Vanessa	Gonzalez Morales	Salinas
+girls	110	211	3rd Place Match	1	F	13-0	Nalani	Mendoza	North Monterey County Hs	Natasha	Lara	Alisal
+girls	110	225	1st Place Match	0	F	3-0	Angelique	Lozano	Everett Alvarez	Briseyda	Orozco-Matias	Alisal
+girls	115	6	Champ. Round 1	0	F	3-0	Layla	Contreras	Salinas	Maite	Lopez	King City
+girls	115	7	Champ. Round 1	0	F	3-0	Giuliana	Ordona	Rancho San Juan	Athena	Contreras	North Salinas
+girls	115	8	Champ. Round 1	0	F	3-0	Jazzleen	Placencia	Everett Alvarez	Madison	Weaver	Seaside
+girls	115	56	Quarterfinal	0	F	7-0	Layla	Contreras	Salinas	Evelyn	Quiroz-Marquez	Alisal
+girls	115	57	Quarterfinal	0	T	18-3	Addison	Blanton	North Monterey County Hs	Scarlett	Smith	Monterey
+girls	115	58	Quarterfinal	0	F	3-0	Giuliana	Ordona	Rancho San Juan	Elyssa	Garcia	Alisal
+girls	115	59	Quarterfinal	0	F	2-3	Jazzleen	Placencia	Everett Alvarez	Echo	Colby	Monterey
+girls	115	98	Cons. Round 2	1	D	5-3	Echo	Colby	Monterey	Maite	Lopez	King City
+girls	115	99	Cons. Round 2	1	F	5-3	Athena	Contreras	North Salinas	Scarlett	Smith	Monterey
+girls	115	100	Cons. Round 2	1	F	3-0	Madison	Weaver	Seaside	Evelyn	Quiroz-Marquez	Alisal
+girls	115	147	Semifinal	0	INJ	12-3	Addison	Blanton	North Monterey County Hs	Layla	Contreras	Salinas
+girls	115	148	Semifinal	0	F	3-3	Jazzleen	Placencia	Everett Alvarez	Giuliana	Ordona	Rancho San Juan
+girls	115	149	Cons. Round 3	1	F	5-3	Echo	Colby	Monterey	Elyssa	Garcia	Alisal
+girls	115	150	Cons. Round 3	1	F	11-1	Athena	Contreras	North Salinas	Madison	Weaver	Seaside
+girls	115	185	Cons. Semi	1	MF	0-0	Echo	Colby	Monterey	Layla	Contreras	Salinas
+girls	115	186	Cons. Semi	1	F	6-2	Giuliana	Ordona	Rancho San Juan	Athena	Contreras	North Salinas
+girls	115	212	3rd Place Match	1	F	3-0	Giuliana	Ordona	Rancho San Juan	Echo	Colby	Monterey
+girls	115	226	1st Place Match	0	T	17-2	Addison	Blanton	North Monterey County Hs	Jazzleen	Placencia	Everett Alvarez
+girls	120	33	Champ. Round 1	0	F	3-7	Azucena	Garcia Tlacoxolal	Monterey	Leandra	Guillen	North Monterey County Hs
+girls	120	85	Champ. Round 2	0	F	3-0	Azucena	Garcia Tlacoxolal	Monterey	Evelia	Hernandez-Aispuro	Salinas
+girls	120	86	Champ. Round 2	0	F	3-0	Gladys	Melchor-Ramirez	Alisal	Anabell	Solorzano	Watsonville
+girls	120	87	Champ. Round 2	0	T	19-2	Genesis	Bernal-Meza	Alisal	Hayley	Rodriguez	Seaside
+girls	120	88	Champ. Round 2	0	F	0-0	Jasmin	Gil	Soquel	Danna	Castro-Flores	Pacific Grove
+girls	120	89	Champ. Round 2	0	F	3-0	Alexia	Rangel	Palma	Victoria	Mondragon	North Monterey County Hs
+girls	120	90	Champ. Round 2	0	F	3-0	Alina	Sanchez	Rancho San Juan	Maripaz	Nunez	Alisal
+girls	120	91	Champ. Round 2	0	F	3-0	Elizabeth	Rose Baney	Monterey	Nadia	Banda	Everett Alvarez
+girls	120	92	Champ. Round 2	0	F	3-0	Dani	Garcia	Aptos	Gethsemanie	Perez	Alisal
+girls	120	131	Quarterfinal	0	F	2-3	Gladys	Melchor-Ramirez	Alisal	Azucena	Garcia Tlacoxolal	Monterey
+girls	120	132	Quarterfinal	0	F	3-0	Jasmin	Gil	Soquel	Genesis	Bernal-Meza	Alisal
+girls	120	133	Quarterfinal	0	F	6-0	Alexia	Rangel	Palma	Alina	Sanchez	Rancho San Juan
+girls	120	134	Quarterfinal	0	F	9-2	Elizabeth	Rose Baney	Monterey	Dani	Garcia	Aptos
+girls	120	135	Cons. Round 2	1	INJ	0-0	Leandra	Guillen	North Monterey County Hs	Gethsemanie	Perez	Alisal
+girls	120	171	Semifinal	0	F	1-3	Gladys	Melchor-Ramirez	Alisal	Jasmin	Gil	Soquel
+girls	120	172	Semifinal	0	F	10-1	Alexia	Rangel	Palma	Elizabeth	Rose Baney	Monterey
+girls	120	173	Cons. Round 3	1	F	3-0	Azucena	Garcia Tlacoxolal	Monterey	Genesis	Bernal-Meza	Alisal
+girls	120	174	Cons. Round 3	1	F	3-0	Alina	Sanchez	Rancho San Juan	Dani	Garcia	Aptos
+girls	120	175	Cons. Round 3	1	F	12-1	Leandra	Guillen	North Monterey County Hs	Nadia	Banda	Everett Alvarez
+girls	120	176	Cons. Round 3	1	F	3-0	Maripaz	Nunez	Alisal	Victoria	Mondragon	North Monterey County Hs
+girls	120	177	Cons. Round 3	1	F	3-0	Danna	Castro-Flores	Pacific Grove	Hayley	Rodriguez	Seaside
+girls	120	178	Cons. Round 3	1	T	17-2	Anabell	Solorzano	Watsonville	Evelia	Hernandez-Aispuro	Salinas
+girls	120	205	Cons. Round 4	1	F	3-0	Elizabeth	Rose Baney	Monterey	Azucena	Garcia Tlacoxolal	Monterey
+girls	120	206	Cons. Round 4	1	F	3-0	Alina	Sanchez	Rancho San Juan	Jasmin	Gil	Soquel
+girls	120	207	Cons. Round 4	1	F	10-0	Maripaz	Nunez	Alisal	Leandra	Guillen	North Monterey County Hs
+girls	120	208	Cons. Round 4	1	F	6-1	Anabell	Solorzano	Watsonville	Danna	Castro-Flores	Pacific Grove
+girls	120	213	3rd Place Match	1	INJ	3-0	Alina	Sanchez	Rancho San Juan	Elizabeth	Rose Baney	Monterey
+girls	120	214	Consolation 1st	1	F	9-1	Maripaz	Nunez	Alisal	Anabell	Solorzano	Watsonville
+girls	120	227	1st Place Match	0	F	8-0	Alexia	Rangel	Palma	Gladys	Melchor-Ramirez	Alisal
+girls	125	9	Champ. Round 1	0	F	2-3	Danica	Deguzman	Palma	Maria	Perez	North Monterey County Hs
+girls	125	10	Champ. Round 1	0	F	3-0	Alexa	Vargas	Everett Alvarez	Brisa	Diaz-Ruiz	Soquel
+girls	125	11	Champ. Round 1	0	F	3-0	Sophia	Garcia	King City	Emely	Urias	Alisal
+girls	125	12	Champ. Round 1	0	F	9-1	Samantha	Garcia-Diaz	Everett Alvarez	Yania	Bailon	Seaside
+girls	125	13	Champ. Round 1	0	F	3-0	Katya	Starodub	Oakwood School	Darla	Starr	Rancho San Juan
+girls	125	60	Quarterfinal	0	F	12-9	Arleen	Mejía-Esquivel	North Salinas	Danica	Deguzman	Palma
+girls	125	61	Quarterfinal	0	F	2-3	Sophia	Garcia	King City	Alexa	Vargas	Everett Alvarez
+girls	125	62	Quarterfinal	0	F	9-2	Samantha	Garcia-Diaz	Everett Alvarez	Arely	Manzano	Alisal
+girls	125	63	Quarterfinal	0	F	3-0	Katya	Starodub	Oakwood School	Kia	Stewart	Salinas
+girls	125	64	Cons. Round 1	1	F	3-0	Brisa	Diaz-Ruiz	Soquel	Emely	Urias	Alisal
+girls	125	101	Cons. Round 2	1	F	16-13	Kia	Stewart	Salinas	Maria	Perez	North Monterey County Hs
+girls	125	102	Cons. Round 2	1	F	3-0	Brisa	Diaz-Ruiz	Soquel	Arely	Manzano	Alisal
+girls	125	103	Cons. Round 2	1	F	5-0	Alexa	Vargas	Everett Alvarez	Yania	Bailon	Seaside
+girls	125	104	Cons. Round 2	1	F	0-3	Darla	Starr	Rancho San Juan	Danica	Deguzman	Palma
+girls	125	151	Semifinal	0	F	3-0	Sophia	Garcia	King City	Arleen	Mejía-Esquivel	North Salinas
+girls	125	152	Semifinal	0	F	3-0	Katya	Starodub	Oakwood School	Samantha	Garcia-Diaz	Everett Alvarez
+girls	125	153	Cons. Round 3	1	F	6-1	Brisa	Diaz-Ruiz	Soquel	Kia	Stewart	Salinas
+girls	125	154	Cons. Round 3	1	F	18-11	Alexa	Vargas	Everett Alvarez	Darla	Starr	Rancho San Juan
+girls	125	187	Cons. Semi	1	F	3-11	Brisa	Diaz-Ruiz	Soquel	Arleen	Mejía-Esquivel	North Salinas
+girls	125	188	Cons. Semi	1	F	3-0	Samantha	Garcia-Diaz	Everett Alvarez	Alexa	Vargas	Everett Alvarez
+girls	125	215	3rd Place Match	1	F	7-7	Samantha	Garcia-Diaz	Everett Alvarez	Brisa	Diaz-Ruiz	Soquel
+girls	125	228	1st Place Match	0	F	7-0	Katya	Starodub	Oakwood School	Sophia	Garcia	King City
+girls	130	14	Champ. Round 1	0	F	3-0	Shyrah	Jackson	King City	Alice	Fong	Pacific Grove
+girls	130	15	Champ. Round 1	0	F	6-0	Scarlett	Lasater	Monterey	Alexxa	Garcia	North Monterey County Hs
+girls	130	16	Champ. Round 1	0	F	11-3	Aria	Enosera	Rancho San Juan	Magaly	Zuniga	Alisal
+girls	130	17	Champ. Round 1	0	F	3-0	Ana	Aguirre	Greenfield High	Amaya	Ibarra Castillo	St. Francis SCP
+girls	130	18	Champ. Round 1	0	F	3-0	Tania	Rodriguez	Alisal	Amby	Gordo Ruiz	Aptos
+girls	130	19	Champ. Round 1	0	F	3-0	Destiny	Tinoco-Tena	Alisal	Jenna	Chavira	Monterey
+girls	130	20	Champ. Round 1	0	F	3-0	Khloe	Lemus	Soledad	Leilany	Mendoza	Alisal
+girls	130	65	Quarterfinal	0	F	3-0	Shyrah	Jackson	King City	Matt	Acevedo	Alisal
+girls	130	66	Quarterfinal	0	F	7-0	Scarlett	Lasater	Monterey	Aria	Enosera	Rancho San Juan
+girls	130	67	Quarterfinal	0	F	14-5	Tania	Rodriguez	Alisal	Ana	Aguirre	Greenfield High
+girls	130	68	Quarterfinal	0	F	9-6	Khloe	Lemus	Soledad	Destiny	Tinoco-Tena	Alisal
+girls	130	69	Cons. Round 1	1	F	3-0	Alexxa	Garcia	North Monterey County Hs	Magaly	Zuniga	Alisal
+girls	130	70	Cons. Round 1	1	F	11-3	Amaya	Ibarra Castillo	St. Francis SCP	Amby	Gordo Ruiz	Aptos
+girls	130	71	Cons. Round 1	1	F	5-1	Jenna	Chavira	Monterey	Leilany	Mendoza	Alisal
+girls	130	105	Cons. Round 2	1	M	14-1	Destiny	Tinoco-Tena	Alisal	Alice	Fong	Pacific Grove
+girls	130	106	Cons. Round 2	1	F	6-3	Ana	Aguirre	Greenfield High	Alexxa	Garcia	North Monterey County Hs
+girls	130	107	Cons. Round 2	1	F	9-0	Amaya	Ibarra Castillo	St. Francis SCP	Aria	Enosera	Rancho San Juan
+girls	130	108	Cons. Round 2	1	F	7-0	Matt	Acevedo	Alisal	Jenna	Chavira	Monterey
+girls	130	155	Semifinal	0	F	5-0	Shyrah	Jackson	King City	Scarlett	Lasater	Monterey
+girls	130	156	Semifinal	0	F	9-8	Khloe	Lemus	Soledad	Tania	Rodriguez	Alisal
+girls	130	157	Cons. Round 3	1	F	6-3	Ana	Aguirre	Greenfield High	Destiny	Tinoco-Tena	Alisal
+girls	130	158	Cons. Round 3	1	F	3-0	Matt	Acevedo	Alisal	Amaya	Ibarra Castillo	St. Francis SCP
+girls	130	189	Cons. Semi	1	F	3-0	Scarlett	Lasater	Monterey	Ana	Aguirre	Greenfield High
+girls	130	190	Cons. Semi	1	D	3-2	Matt	Acevedo	Alisal	Tania	Rodriguez	Alisal
+girls	130	216	3rd Place Match	1	F	13-3	Scarlett	Lasater	Monterey	Matt	Acevedo	Alisal
+girls	130	229	1st Place Match	0	F	2-3	Shyrah	Jackson	King City	Khloe	Lemus	Soledad
+girls	135	21	Champ. Round 1	0	F	3-0	Madison	Mercado	Greenfield High	Emily	Hoang Nguyen	Monterey
+girls	135	22	Champ. Round 1	0	F	3-0	Cyndy	Alvarez	North Monterey County Hs	Yoselin	Lopez	Alisal
+girls	135	23	Champ. Round 1	0	F	8-3	Melissa	Iglesias	King City	Haylee	Schreck	Monterey
+girls	135	24	Champ. Round 1	0	F	3-0	Lanah	Garcia-2	North Salinas	Alexia	Everhart	Pacific Grove
+girls	135	72	Quarterfinal	0	F	3-0	Madison	Mercado	Greenfield High	Emily	Ceja	North Monterey County Hs
+girls	135	73	Quarterfinal	0	F	10-11	Charlotte	Garcia	King City	Cyndy	Alvarez	North Monterey County Hs
+girls	135	74	Quarterfinal	0	F	3-0	Melissa	Iglesias	King City	Litzy	Ledesma	Everett Alvarez
+girls	135	75	Quarterfinal	0	F	9-0	Jazmine	Perez	North Monterey County Hs	Lanah	Garcia-2	North Salinas
+girls	135	109	Cons. Round 2	1	F	3-0	Lanah	Garcia-2	North Salinas	Emily	Hoang Nguyen	Monterey
+girls	135	110	Cons. Round 2	1	F	6-0	Yoselin	Lopez	Alisal	Litzy	Ledesma	Everett Alvarez
+girls	135	111	Cons. Round 2	1	F	3-0	Cyndy	Alvarez	North Monterey County Hs	Haylee	Schreck	Monterey
+girls	135	112	Cons. Round 2	1	F	9-1	Emily	Ceja	North Monterey County Hs	Alexia	Everhart	Pacific Grove
+girls	135	159	Semifinal	0	F	3-0	Madison	Mercado	Greenfield High	Charlotte	Garcia	King City
+girls	135	160	Semifinal	0	F	3-0	Jazmine	Perez	North Monterey County Hs	Melissa	Iglesias	King City
+girls	135	161	Cons. Round 3	1	D	11-10	Yoselin	Lopez	Alisal	Lanah	Garcia-2	North Salinas
+girls	135	162	Cons. Round 3	1	F	6-0	Cyndy	Alvarez	North Monterey County Hs	Emily	Ceja	North Monterey County Hs
+girls	135	191	Cons. Semi	1	D	12-5	Charlotte	Garcia	King City	Yoselin	Lopez	Alisal
+girls	135	192	Cons. Semi	1	T	17-1	Cyndy	Alvarez	North Monterey County Hs	Melissa	Iglesias	King City
+girls	135	217	3rd Place Match	1	D	7-3	Cyndy	Alvarez	North Monterey County Hs	Charlotte	Garcia	King City
+girls	135	230	1st Place Match	0	F	7-0	Jazmine	Perez	North Monterey County Hs	Madison	Mercado	Greenfield High
+girls	140	34	Quarterfinal	0	F	8-5	Renee	Barbier	Monterey	Kenia	Palmeno	North Salinas
+girls	140	35	Quarterfinal	0	F	7-0	Emily	Aragon Garcia	Seaside	Yosselyn	Campos	Alisal
+girls	140	36	Quarterfinal	0	F	3-0	Isabel	Morales	Alisal	Samantha	Rivas-Mejia	Seaside
+girls	140	37	Quarterfinal	0	F	9-2	Ivy	Ascencio	Everett Alvarez	Rosemary	Savukinas	Monterey
+girls	140	120	Semifinal	0	F	3-0	Renee	Barbier	Monterey	Emily	Aragon Garcia	Seaside
+girls	140	121	Semifinal	0	F	3-0	Ivy	Ascencio	Everett Alvarez	Isabel	Morales	Alisal
+girls	140	122	Cons. Round 1	1	F	3-0	Kenia	Palmeno	North Salinas	Yosselyn	Campos	Alisal
+girls	140	123	Cons. Round 1	1	F	3-0	Rosemary	Savukinas	Monterey	Samantha	Rivas-Mejia	Seaside
+girls	140	199	Cons. Semi	1	F	3-0	Kenia	Palmeno	North Salinas	Isabel	Morales	Alisal
+girls	140	200	Cons. Semi	1	F	3-0	Rosemary	Savukinas	Monterey	Emily	Aragon Garcia	Seaside
+girls	140	218	3rd Place Match	1	F	3-0	Rosemary	Savukinas	Monterey	Kenia	Palmeno	North Salinas
+girls	140	231	1st Place Match	0	F	13-2	Ivy	Ascencio	Everett Alvarez	Renee	Barbier	Monterey
+girls	145	38	Quarterfinal	0	F	3-0	Kiara	Gomez Insfran	Monterey	Haylee	Mayora	Seaside
+girls	145	39	Quarterfinal	0	F	3-0	Taylor	Brabant	Salinas	Melanie	Velasco Quiroz	Seaside
+girls	145	124	Semifinal	0	T	15-0	Daizy	Rodriguez	Alisal	Kiara	Gomez Insfran	Monterey
+girls	145	125	Semifinal	0	F	6-3	Taylor	Brabant	Salinas	Angelina	Vergel De Dios	Monterey
+girls	145	201	Cons. Semi	1	F	4-6	Angelina	Vergel De Dios	Monterey	Haylee	Mayora	Seaside
+girls	145	202	Cons. Semi	1	F	3-0	Kiara	Gomez Insfran	Monterey	Melanie	Velasco Quiroz	Seaside
+girls	145	219	3rd Place Match	1	F	10-0	Kiara	Gomez Insfran	Monterey	Angelina	Vergel De Dios	Monterey
+girls	145	232	1st Place Match	0	F	15-1	Daizy	Rodriguez	Alisal	Taylor	Brabant	Salinas
+girls	155	25	Champ. Round 1	0	F	8-2	Dafne	Ramirez	Rancho San Juan	Camila	Barboza	Gonzales
+girls	155	26	Champ. Round 1	0	F	2-8	Elizabeth	Lukefahr	Monterey	Madison	Hoffman	Monterey
+girls	155	27	Champ. Round 1	0	F	8-8	Zayanna	Ray	Alisal	Allison	Castro-Flores	Pacific Grove
+girls	155	28	Champ. Round 1	0	F	3-0	Sarah	Ashby	Monterey	Monica	Pineda	King City
+girls	155	29	Champ. Round 1	0	F	3-0	Ximena	Librado	Soledad	Ivana	Gonzalez-Cruz	Alisal
+girls	155	76	Quarterfinal	0	F	3-0	Dafne	Ramirez	Rancho San Juan	Nereida	Celestino	King City
+girls	155	77	Quarterfinal	0	D	6-3	Zayanna	Ray	Alisal	Elizabeth	Lukefahr	Monterey
+girls	155	78	Quarterfinal	0	F	3-0	Sarah	Ashby	Monterey	Aileen	Reyes	Alisal
+girls	155	79	Quarterfinal	0	F	3-0	Ximena	Librado	Soledad	Nyssa	Fagin	Aptos
+girls	155	80	Cons. Round 1	1	F	3-0	Madison	Hoffman	Monterey	Allison	Castro-Flores	Pacific Grove
+girls	155	113	Cons. Round 2	1	F	10-0	Nyssa	Fagin	Aptos	Camila	Barboza	Gonzales
+girls	155	114	Cons. Round 2	1	F	3-0	Madison	Hoffman	Monterey	Aileen	Reyes	Alisal
+girls	155	115	Cons. Round 2	1	F	3-2	Elizabeth	Lukefahr	Monterey	Monica	Pineda	King City
+girls	155	116	Cons. Round 2	1	F	6-0	Nereida	Celestino	King City	Ivana	Gonzalez-Cruz	Alisal
+girls	155	163	Semifinal	0	F	10-0	Zayanna	Ray	Alisal	Dafne	Ramirez	Rancho San Juan
+girls	155	164	Semifinal	0	F	3-0	Sarah	Ashby	Monterey	Ximena	Librado	Soledad
+girls	155	165	Cons. Round 3	1	F	3-0	Madison	Hoffman	Monterey	Nyssa	Fagin	Aptos
+girls	155	166	Cons. Round 3	1	F	2-3	Elizabeth	Lukefahr	Monterey	Nereida	Celestino	King City
+girls	155	193	Cons. Semi	1	F	3-0	Madison	Hoffman	Monterey	Dafne	Ramirez	Rancho San Juan
+girls	155	194	Cons. Semi	1	F	8-1	Ximena	Librado	Soledad	Elizabeth	Lukefahr	Monterey
+girls	155	220	3rd Place Match	1	F	8-4	Madison	Hoffman	Monterey	Ximena	Librado	Soledad
+girls	155	233	1st Place Match	0	F	3-0	Sarah	Ashby	Monterey	Zayanna	Ray	Alisal
+girls	170	30	Champ. Round 1	0	F	3-0	Kiandra	Gonzalez	Aptos	Mia	Campa	Alisal
+girls	170	31	Champ. Round 1	0	F	3-0	Allison	Sauza-Jimenez	North Salinas	Gabriella	Hernandez	Monterey
+girls	170	32	Champ. Round 1	0	F	3-0	Lilly	Dominguez	Alisal	Alexa	Mendoza	North Monterey County Hs
+girls	170	81	Quarterfinal	0	F	3-0	Gisele	James	Seaside	Anarely	Mendoza	North Monterey County Hs
+girls	170	82	Quarterfinal	0	F	9-1	Kiandra	Gonzalez	Aptos	Stephanie	Perez	King City
+girls	170	83	Quarterfinal	0	F	14-2	Allison	Sauza-Jimenez	North Salinas	Makinley	Fischl	Aptos
+girls	170	84	Quarterfinal	0	F	3-0	Yaneth	Sarabia Lopez	Monterey	Lilly	Dominguez	Alisal
+girls	170	117	Cons. Round 2	1	F	6-0	Mia	Campa	Alisal	Makinley	Fischl	Aptos
+girls	170	118	Cons. Round 2	1	F	3-0	Stephanie	Perez	King City	Gabriella	Hernandez	Monterey
+girls	170	119	Cons. Round 2	1	D	6-5	Alexa	Mendoza	North Monterey County Hs	Anarely	Mendoza	North Monterey County Hs
+girls	170	167	Semifinal	0	F	3-0	Gisele	James	Seaside	Kiandra	Gonzalez	Aptos
+girls	170	168	Semifinal	0	F	0-0	Yaneth	Sarabia Lopez	Monterey	Allison	Sauza-Jimenez	North Salinas
+girls	170	169	Cons. Round 3	1	F	3-0	Lilly	Dominguez	Alisal	Mia	Campa	Alisal
+girls	170	170	Cons. Round 3	1	F	8-7	Alexa	Mendoza	North Monterey County Hs	Stephanie	Perez	King City
+girls	170	195	Cons. Semi	1	M	12-3	Kiandra	Gonzalez	Aptos	Lilly	Dominguez	Alisal
+girls	170	196	Cons. Semi	1	D	9-2	Alexa	Mendoza	North Monterey County Hs	Allison	Sauza-Jimenez	North Salinas
+girls	170	221	3rd Place Match	1	F	3-0	Kiandra	Gonzalez	Aptos	Alexa	Mendoza	North Monterey County Hs
+girls	170	234	1st Place Match	0	F	3-0	Yaneth	Sarabia Lopez	Monterey	Gisele	James	Seaside
+girls	190	40	Quarterfinal	0	F	3-0	Karinna	Martinez	Soledad	Mia	Geronimo	Monterey
+girls	190	41	Quarterfinal	0	F	3-0	Hailey	Adair	King City	Gloria	San Juan Ortiz	North Salinas
+girls	190	42	Quarterfinal	0	F	3-0	Yuridia	Chavez-Leon	North Salinas	Gisele	Espiritu	Alisal
+girls	190	126	Semifinal	0	F	3-0	Karinna	Martinez	Soledad	Marilyn	Bravo	Alisal
+girls	190	127	Semifinal	0	F	8-3	Yuridia	Chavez-Leon	North Salinas	Hailey	Adair	King City
+girls	190	128	Cons. Round 1	1	F	7-0	Gisele	Espiritu	Alisal	Gloria	San Juan Ortiz	North Salinas
+girls	190	203	Cons. Semi	1	F	9-0	Hailey	Adair	King City	Mia	Geronimo	Monterey
+girls	190	204	Cons. Semi	1	F	3-0	Marilyn	Bravo	Alisal	Gisele	Espiritu	Alisal
+girls	190	222	3rd Place Match	1	F	3-0	Marilyn	Bravo	Alisal	Hailey	Adair	King City
+girls	190	235	1st Place Match	0	F	3-0	Karinna	Martinez	Soledad	Yuridia	Chavez-Leon	North Salinas
+girls	235	43	Round 1	0	F	3-0	Sofia	Patino	King City	Jasmine	Vargas	Alisal
+girls	235	44	Round 1	0	F	9-3	Cindy	Solorio	Alisal	Rizpah	Monu	Pacific Grove
+girls	235	129	Round 2	0	F	3-0	Jasmine	Vargas	Alisal	Rizpah	Monu	Pacific Grove
+girls	235	130	Round 2	0	F	3-0	Sofia	Patino	King City	Cindy	Solorio	Alisal
+girls	235	197	Round 3	0	F	3-0	Jasmine	Vargas	Alisal	Cindy	Solorio	Alisal
+girls	235	198	Round 3	0	F	3-0	Sofia	Patino	King City	Rizpah	Monu	Pacific Grove

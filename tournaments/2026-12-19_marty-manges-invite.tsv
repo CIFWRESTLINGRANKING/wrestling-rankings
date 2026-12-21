@@ -1,0 +1,396 @@
+# event: The Marty Manges Invite 2026 (Casa Roble Fundamental High School, Orangevale)
+# date: 2026-12-19
+# source: flowrestling event-hub 16423701, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106		1st Place Match	0	D	3-1	Colton	Chan	Vista del Lago	Rodney	Piparo	Golden Sierra
+boys	106		3rd Place Match	1	F	0-5	Yuri	Grafman	Granite Bay	Ismaeil	Walizada	Rosemont
+boys	106		Cons. Round 3	1	F	6-0	Lemar	Mehdawi	Sheldon	Sam	Kugleman	Sutter
+boys	106		Cons. Round 3	1	F	3-0	Morgan	Cruise	Rocklin	Kurt	Evan	Amador
+boys	106		5th Place Match	1	F	2-0	Morgan	Cruise	Rocklin	Lemar	Mehdawi	Sheldon
+boys	106		Cons. Semi	1	F	7-0	Yuri	Grafman	Granite Bay	Lemar	Mehdawi	Sheldon
+boys	106		Cons. Semi	1	F	3-0	Ismaeil	Walizada	Rosemont	Morgan	Cruise	Rocklin
+boys	106		Cons. Round 2	1	F	3-0	Lemar	Mehdawi	Sheldon	Calvin	Stivers	Calaveras
+boys	106		Cons. Round 2	1	F	7-1	Sam	Kugleman	Sutter	Mason	Mora	Sheldon
+boys	106		Cons. Round 2	1	M	9-1	Morgan	Cruise	Rocklin	Nicholas	Garcia	Elk Grove Senior
+boys	106		Cons. Round 2	1	F	3-0	Kurt	Evan	Amador	Ibraheem	Albayati	Casa Roble
+boys	106		Quarterfinal	0	F	3-0	Yuri	Grafman	Granite Bay	Ibraheem	Albayati	Casa Roble
+boys	106		Quarterfinal	0	T	17-1	Colton	Chan	Vista del Lago	Morgan	Cruise	Rocklin
+boys	106		Quarterfinal	0	F	9-0	Rodney	Piparo	Golden Sierra	Sam	Kugleman	Sutter
+boys	106		Quarterfinal	0	F	3-0	Ismaeil	Walizada	Rosemont	Lemar	Mehdawi	Sheldon
+boys	106		Semifinal	0	D	8-1	Colton	Chan	Vista del Lago	Yuri	Grafman	Granite Bay
+boys	106		Semifinal	0	F	12-0	Rodney	Piparo	Golden Sierra	Ismaeil	Walizada	Rosemont
+boys	106		Champ. Round 1	0	F	5-1	Ibraheem	Albayati	Casa Roble	Calvin	Stivers	Calaveras
+boys	106		Champ. Round 1	0	F	8-2	Morgan	Cruise	Rocklin	Mason	Mora	Sheldon
+boys	106		Champ. Round 1	0	F	7-0	Rodney	Piparo	Golden Sierra	Nicholas	Garcia	Elk Grove Senior
+boys	106		Champ. Round 1	0	F	2-0	Ismaeil	Walizada	Rosemont	Kurt	Evan	Amador
+boys	113		1st Place Match	0	F	2-7	Lincoln	Leidecker	Rocklin	Logan	Hoang	Vista del Lago
+boys	113		3rd Place Match	1	D	4-2	Raul	Ramirez legaria	Laguna Creek H S	Aiden	Trunzo	Bella Vista
+boys	113		Cons. Round 3	1	T	15-0	Matthew	Bordenave	Granite Bay	Mobin	Sharifi	Rio Americano
+boys	113		Cons. Round 3	1	F	3-0	Mitchell	Donahoo	Amador	Owen	Baire	Casa Roble
+boys	113		5th Place Match	1	F	1-3	Mitchell	Donahoo	Amador	Matthew	Bordenave	Granite Bay
+boys	113		Cons. Semi	1	T	15-0	Raul	Ramirez legaria	Laguna Creek H S	Matthew	Bordenave	Granite Bay
+boys	113		Cons. Semi	1	D	6-5	Aiden	Trunzo	Bella Vista	Mitchell	Donahoo	Amador
+boys	113		Cons. Round 2	1	F	14-4	Mobin	Sharifi	Rio Americano	Artyom	Gevorkyan	Rosemont
+boys	113		Cons. Round 2	1	FF	0-0	Matthew	Bordenave	Granite Bay	Kingston	Dinh	Monterey Trail
+boys	113		Cons. Round 2	1	F	6-1	Mitchell	Donahoo	Amador	Evan	Nguyen	Sheldon
+boys	113		Cons. Round 2	1	D	6-3	Owen	Baire	Casa Roble	Sebastian	Gonzalez	Davis Senior
+boys	113		Quarterfinal	0	M	16-2	Lincoln	Leidecker	Rocklin	Owen	Baire	Casa Roble
+boys	113		Quarterfinal	0	F	4-3	Raul	Ramirez legaria	Laguna Creek H S	Evan	Nguyen	Sheldon
+boys	113		Quarterfinal	0	T	16-0	Aiden	Trunzo	Bella Vista	Matthew	Bordenave	Granite Bay
+boys	113		Quarterfinal	0	F	6-0	Logan	Hoang	Vista del Lago	Mobin	Sharifi	Rio Americano
+boys	113		Semifinal	0	D	11-4	Lincoln	Leidecker	Rocklin	Raul	Ramirez legaria	Laguna Creek H S
+boys	113		Semifinal	0	M	13-2	Logan	Hoang	Vista del Lago	Aiden	Trunzo	Bella Vista
+boys	113		Champ. Round 1	0	F	3-0	Lincoln	Leidecker	Rocklin	Artyom	Gevorkyan	Rosemont
+boys	113		Champ. Round 1	0	FF	0-0	Raul	Ramirez legaria	Laguna Creek H S	Kingston	Dinh	Monterey Trail
+boys	113		Champ. Round 1	0	M	9-1	Aiden	Trunzo	Bella Vista	Mitchell	Donahoo	Amador
+boys	113		Champ. Round 1	0	F	6-0	Mobin	Sharifi	Rio Americano	Sebastian	Gonzalez	Davis Senior
+boys	120		1st Place Match	0	T	16-1	Vinh	Ta	Elk Grove Senior	Ty	Kelly	Bella Vista
+boys	120		Cons. Round 4	1	F	5-9	David	Hukkanen	Calaveras	Austin	Villasenor	El Dorado HS (Placerville)
+boys	120		Cons. Round 4	1	MF	9-2	Hunter	Cruise	Rocklin	Xavier	Araujo	Mesa Verde
+boys	120		Cons. Round 4	1	F	3-0	Trenton	Vannucci	Paradise	William	Cokinos	Bella Vista
+boys	120		Cons. Round 4	1	M	11-0	Wesley	Case	El Dorado HS (Placerville)	Michael	Castillo	Sheldon
+boys	120		3rd Place Match	1	F	3-0	Trenton	Vannucci	Paradise	Wesley	Case	El Dorado HS (Placerville)
+boys	120		Consolation 1st	1	D	5-0	Hunter	Cruise	Rocklin	David	Hukkanen	Calaveras
+boys	120		5th Place Match	1	M	16-8	William	Cokinos	Bella Vista	Michael	Castillo	Sheldon
+boys	120		Semifinal	0	F	5-2	Vinh	Ta	Elk Grove Senior	Wesley	Case	El Dorado HS (Placerville)
+boys	120		Semifinal	0	D	7-0	Ty	Kelly	Bella Vista	Trenton	Vannucci	Paradise
+boys	120		Quarterfinal	0	M	14-0	Wesley	Case	El Dorado HS (Placerville)	Brandon	Ho	Vista del Lago
+boys	120		Quarterfinal	0	M	14-3	Vinh	Ta	Elk Grove Senior	William	Cokinos	Bella Vista
+boys	120		Quarterfinal	0	M	16-4	Ty	Kelly	Bella Vista	Trevor	Harris	Granite Bay
+boys	120		Quarterfinal	0	D	7-4	Trenton	Vannucci	Paradise	Michael	Castillo	Sheldon
+boys	120		Cons. Round 3	1	F	17-14	David	Hukkanen	Calaveras	Clinton	Wolf	Amador
+boys	120		Cons. Round 3	1	T	15-0	Austin	Villasenor	El Dorado HS (Placerville)	Enrique	Suarez-ojedas	Vista del Lago
+boys	120		Cons. Round 3	1	F	11-8	Xavier	Araujo	Mesa Verde	Noah	Strusinski	Rocklin
+boys	120		Cons. Round 3	1	F	3-4	Hunter	Cruise	Rocklin	Efram	Mcfadyen	Mesa Verde
+boys	120		Cons. Round 3	1	F	5-0	William	Cokinos	Bella Vista	Brandon	Ho	Vista del Lago
+boys	120		Cons. Round 3	1	D	4-4	Michael	Castillo	Sheldon	Trevor	Harris	Granite Bay
+boys	120		Cons. Round 2	1	F	6-0	David	Hukkanen	Calaveras	Roheedullah	Zareen	Rio Americano
+boys	120		Cons. Round 2	1	F	6-1	Efram	Mcfadyen	Mesa Verde	Kingston	Smith	Casa Roble
+boys	120		Champ. Round 2	0	F	3-0	Brandon	Ho	Vista del Lago	Kingston	Smith	Casa Roble
+boys	120		Champ. Round 2	0	D	12-9	Wesley	Case	El Dorado HS (Placerville)	Hunter	Cruise	Rocklin
+boys	120		Champ. Round 2	0	F	17-5	Vinh	Ta	Elk Grove Senior	Xavier	Araujo	Mesa Verde
+boys	120		Champ. Round 2	0	F	2-3	William	Cokinos	Bella Vista	Noah	Strusinski	Rocklin
+boys	120		Champ. Round 2	0	F	4-3	Ty	Kelly	Bella Vista	Austin	Villasenor	El Dorado HS (Placerville)
+boys	120		Champ. Round 2	0	F	11-0	Trevor	Harris	Granite Bay	Enrique	Suarez-ojedas	Vista del Lago
+boys	120		Champ. Round 2	0	F	6-1	Michael	Castillo	Sheldon	Clinton	Wolf	Amador
+boys	120		Champ. Round 2	0	T	17-2	Trenton	Vannucci	Paradise	David	Hukkanen	Calaveras
+boys	120		Champ. Round 1	0	F	19-7	Kingston	Smith	Casa Roble	Roheedullah	Zareen	Rio Americano
+boys	120		Champ. Round 1	0	M	16-7	David	Hukkanen	Calaveras	Efram	Mcfadyen	Mesa Verde
+boys	126		1st Place Match	0	F	2-3	Danny	Longhurst	Amador	Romal	Hussini	Laguna Creek H S
+boys	126		3rd Place Match	1	F	2-9	Owen	Pierce	Granite Bay	Jordan	Gonzalez	Mesa Verde
+boys	126		Cons. Round 3	1	T	17-0	Jordan	Gonzalez	Mesa Verde	Matteo	Vitale	El Dorado HS (Placerville)
+boys	126		Cons. Round 3	1	F	7-3	Belal	Naseri	Del Campo	Noah	Harris	Calaveras
+boys	126		5th Place Match	1	FF	0-0	Belal	Naseri	Del Campo	Chris	Padilla	Rosemont
+boys	126		Cons. Semi	1	INJ	0-0	Jordan	Gonzalez	Mesa Verde	Chris	Padilla	Rosemont
+boys	126		Cons. Semi	1	F	0-3	Owen	Pierce	Granite Bay	Belal	Naseri	Del Campo
+boys	126		Cons. Round 2	1	T	18-2	Jordan	Gonzalez	Mesa Verde	Gabriel	Carbajal	Casa Roble
+boys	126		Cons. Round 2	1	D	9-7	Matteo	Vitale	El Dorado HS (Placerville)	Alexis	Davila	Rocklin
+boys	126		Cons. Round 2	1	T	18-3	Noah	Harris	Calaveras	Alexander	Takei	Davis Senior
+boys	126		Cons. Round 2	1	M	15-6	Belal	Naseri	Del Campo	Colin	Monsen	Elk Grove Senior
+boys	126		Cons. Round 1	1	F	9-1	Jordan	Gonzalez	Mesa Verde	Buniamin	Sedeqy	Sheldon
+boys	126		Cons. Round 1	1	FF	0-0	Matteo	Vitale	El Dorado HS (Placerville)	Max	Canfield	Rio Americano
+boys	126		Cons. Round 1	1	F	9-7	Alexander	Takei	Davis Senior	Brayden	Bess	Paradise
+boys	126		Cons. Round 1	1	F	10-0	Colin	Monsen	Elk Grove Senior	Jacob	Lanchinebre	Vista del Lago
+boys	126		Quarterfinal	0	F	6-1	Chris	Padilla	Rosemont	Belal	Naseri	Del Campo
+boys	126		Quarterfinal	0	F	3-0	Romal	Hussini	Laguna Creek H S	Noah	Harris	Calaveras
+boys	126		Quarterfinal	0	F	4-9	Owen	Pierce	Granite Bay	Alexis	Davila	Rocklin
+boys	126		Quarterfinal	0	F	3-0	Danny	Longhurst	Amador	Gabriel	Carbajal	Casa Roble
+boys	126		Semifinal	0	F	14-2	Romal	Hussini	Laguna Creek H S	Chris	Padilla	Rosemont
+boys	126		Semifinal	0	F	3-0	Danny	Longhurst	Amador	Owen	Pierce	Granite Bay
+boys	126		Champ. Round 1	0	F	8-0	Belal	Naseri	Del Campo	Buniamin	Sedeqy	Sheldon
+boys	126		Champ. Round 1	0	D	9-5	Chris	Padilla	Rosemont	Jordan	Gonzalez	Mesa Verde
+boys	126		Champ. Round 1	0	F	3-0	Noah	Harris	Calaveras	Matteo	Vitale	El Dorado HS (Placerville)
+boys	126		Champ. Round 1	0	T	15-0	Romal	Hussini	Laguna Creek H S	Max	Canfield	Rio Americano
+boys	126		Champ. Round 1	0	F	14-2	Owen	Pierce	Granite Bay	Alexander	Takei	Davis Senior
+boys	126		Champ. Round 1	0	F	8-1	Alexis	Davila	Rocklin	Brayden	Bess	Paradise
+boys	126		Champ. Round 1	0	D	7-0	Gabriel	Carbajal	Casa Roble	Jacob	Lanchinebre	Vista del Lago
+boys	126		Champ. Round 1	0	T	18-2	Danny	Longhurst	Amador	Colin	Monsen	Elk Grove Senior
+boys	132		1st Place Match	0	D	8-1	Syris	Olsen	Amador	Austin	Panicker	Granite Bay
+boys	132		Cons. Round 4	1	F	3-3	Rayver	Obispo	Sheldon	Zaiden	Davis	Vista del Lago
+boys	132		Cons. Round 4	1	F	0-3	Issac	Aguilar	Rocklin	Jace	Robinson	Sutter
+boys	132		Cons. Round 4	1	F	4-4	Eric	Watson	Calaveras	Jordan	Beloberk	Bella Vista
+boys	132		Cons. Round 4	1	F	10-0	Halim	Karimi	Rosemont	Siliman	Amiri	Laguna Creek H S
+boys	132		3rd Place Match	1	F	14-13	Eric	Watson	Calaveras	Halim	Karimi	Rosemont
+boys	132		Consolation 1st	1	T	22-7	Rayver	Obispo	Sheldon	Issac	Aguilar	Rocklin
+boys	132		5th Place Match	1	FF	0-0	Jordan	Beloberk	Bella Vista	Siliman	Amiri	Laguna Creek H S
+boys	132		Semifinal	0	F	11-3	Syris	Olsen	Amador	Halim	Karimi	Rosemont
+boys	132		Semifinal	0	T	15-0	Austin	Panicker	Granite Bay	Eric	Watson	Calaveras
+boys	132		Quarterfinal	0	F	3-0	Halim	Karimi	Rosemont	Levin	Lye	Casa Roble
+boys	132		Quarterfinal	0	M	16-3	Syris	Olsen	Amador	Jordan	Beloberk	Bella Vista
+boys	132		Quarterfinal	0	F	2-7	Austin	Panicker	Granite Bay	Samuel	Hesch	Del Campo
+boys	132		Quarterfinal	0	F	11-4	Eric	Watson	Calaveras	Siliman	Amiri	Laguna Creek H S
+boys	132		Cons. Round 3	1	F	13-2	Zaiden	Davis	Vista del Lago	Maximillian	Boozer	Vista del Lago
+boys	132		Cons. Round 3	1	F	8-0	Rayver	Obispo	Sheldon	Roman	Jimenez-blair	Elk Grove Senior
+boys	132		Cons. Round 3	1	M	13-3	Jace	Robinson	Sutter	Jacob	Pettitt	Calaveras
+boys	132		Cons. Round 3	1	T	16-1	Issac	Aguilar	Rocklin	Amari	Morales	Granite Bay
+boys	132		Cons. Round 3	1	D	15-8	Jordan	Beloberk	Bella Vista	Levin	Lye	Casa Roble
+boys	132		Cons. Round 3	1	F	3-0	Siliman	Amiri	Laguna Creek H S	Samuel	Hesch	Del Campo
+boys	132		Cons. Round 2	1	F	3-0	Maximillian	Boozer	Vista del Lago	Jordan	Gonzalez	Liberty Ranch
+boys	132		Cons. Round 2	1	M	9-1	Rayver	Obispo	Sheldon	Jeffery	Randall	Union Mine
+boys	132		Cons. Round 2	1	F	2-5	Roman	Jimenez-blair	Elk Grove Senior	Eli	Mora	El Dorado HS (Placerville)
+boys	132		Cons. Round 2	1	FF	0-0	Jace	Robinson	Sutter	Mohammad	younus Shams	Rio Americano
+boys	132		Cons. Round 2	1	D	6-3	Jacob	Pettitt	Calaveras	Dat	Ta	Elk Grove Senior
+boys	132		Cons. Round 2	1	F	3-0	Issac	Aguilar	Rocklin	Payton	Smith	Casa Roble
+boys	132		Champ. Round 2	0	F	2-11	Halim	Karimi	Rosemont	Issac	Aguilar	Rocklin
+boys	132		Champ. Round 2	0	F	22-6	Levin	Lye	Casa Roble	Amari	Morales	Granite Bay
+boys	132		Champ. Round 2	0	D	16-10	Jordan	Beloberk	Bella Vista	Jacob	Pettitt	Calaveras
+boys	132		Champ. Round 2	0	F	3-0	Syris	Olsen	Amador	Jace	Robinson	Sutter
+boys	132		Champ. Round 2	0	D	9-5	Samuel	Hesch	Del Campo	Eli	Mora	El Dorado HS (Placerville)
+boys	132		Champ. Round 2	0	M	13-3	Austin	Panicker	Granite Bay	Rayver	Obispo	Sheldon
+boys	132		Champ. Round 2	0	F	6-0	Siliman	Amiri	Laguna Creek H S	Zaiden	Davis	Vista del Lago
+boys	132		Champ. Round 2	0	F	3-0	Eric	Watson	Calaveras	Jordan	Gonzalez	Liberty Ranch
+boys	132		Champ. Round 1	0	F	8-1	Issac	Aguilar	Rocklin	Maximillian	Boozer	Vista del Lago
+boys	132		Champ. Round 1	0	F	5-4	Jordan	Beloberk	Bella Vista	Jeffery	Randall	Union Mine
+boys	132		Champ. Round 1	0	F	8-0	Jace	Robinson	Sutter	Roman	Jimenez-blair	Elk Grove Senior
+boys	132		Champ. Round 1	0	FF	0-0	Eli	Mora	El Dorado HS (Placerville)	Mohammad	younus Shams	Rio Americano
+boys	132		Champ. Round 1	0	D	19-16	Rayver	Obispo	Sheldon	Dat	Ta	Elk Grove Senior
+boys	132		Champ. Round 1	0	M	13-5	Jordan	Gonzalez	Liberty Ranch	Payton	Smith	Casa Roble
+boys	138		1st Place Match	0	D	12-9	Pheonix	Clarke	Sutter	Noah	Montoya	Granite Bay
+boys	138		Cons. Round 4	1	F	8-4	Aiden	Marunde	Vista del Lago	Jaxson	Schooler	Vista del Lago
+boys	138		Cons. Round 4	1	D	15-12	Sulaiman	Nasim	Sheldon	Romeo	Santos	Amador
+boys	138		Cons. Round 4	1	F	5-3	Dominic	Luchico	Laguna Creek H S	Ismael	Ortiz	Monterey Trail
+boys	138		Cons. Round 4	1	D	6-2	Paul	Portugal	Elk Grove Senior	Matthew	Walker	Elk Grove Senior
+boys	138		3rd Place Match	1	M	8-0	Paul	Portugal	Elk Grove Senior	Dominic	Luchico	Laguna Creek H S
+boys	138		Consolation 1st	1	T	26-6	Sulaiman	Nasim	Sheldon	Aiden	Marunde	Vista del Lago
+boys	138		5th Place Match	1	F	2-3	Matthew	Walker	Elk Grove Senior	Ismael	Ortiz	Monterey Trail
+boys	138		Semifinal	0	F	6-1	Noah	Montoya	Granite Bay	Paul	Portugal	Elk Grove Senior
+boys	138		Semifinal	0	F	6-7	Pheonix	Clarke	Sutter	Dominic	Luchico	Laguna Creek H S
+boys	138		Quarterfinal	0	F	7-1	Noah	Montoya	Granite Bay	Spencer	Stockett	Bella Vista
+boys	138		Quarterfinal	0	D	2-0	Paul	Portugal	Elk Grove Senior	Ismael	Ortiz	Monterey Trail
+boys	138		Quarterfinal	0	F	3-6	Dominic	Luchico	Laguna Creek H S	Matthew	Walker	Elk Grove Senior
+boys	138		Quarterfinal	0	T	17-1	Pheonix	Clarke	Sutter	Robert	Miller	Casa Roble
+boys	138		Cons. Round 3	1	F	0-11	Aiden	Marunde	Vista del Lago	Gavin	Emmitt	El Dorado HS (Placerville)
+boys	138		Cons. Round 3	1	D	8-5	Jaxson	Schooler	Vista del Lago	Anson	Garcia	Calaveras
+boys	138		Cons. Round 3	1	F	3-3	Sulaiman	Nasim	Sheldon	Max	Razo	Rosemont
+boys	138		Cons. Round 3	1	F	6-0	Romeo	Santos	Amador	Anthony	`ocho` Wuelfing	Rocklin
+boys	138		Cons. Round 3	1	M	11-1	Ismael	Ortiz	Monterey Trail	Spencer	Stockett	Bella Vista
+boys	138		Cons. Round 3	1	M	16-5	Matthew	Walker	Elk Grove Senior	Robert	Miller	Casa Roble
+boys	138		Cons. Round 2	1	T	15-0	Gavin	Emmitt	El Dorado HS (Placerville)	Morrison	Pinney	Rio Americano
+boys	138		Cons. Round 2	1	F	4-1	Jaxson	Schooler	Vista del Lago	Vitalik	Medvedev	Cordova
+boys	138		Cons. Round 2	1	F	1-6	Anson	Garcia	Calaveras	Jackson	Johnston	Del Campo
+boys	138		Cons. Round 2	1	F	2-3	Max	Razo	Rosemont	Yasir	Eshan	Cordova
+boys	138		Cons. Round 2	1	F	3-3	Sulaiman	Nasim	Sheldon	Gino	Beitpolous	Granite Bay
+boys	138		Cons. Round 2	1	F	10-4	Anthony	`ocho` Wuelfing	Rocklin	Martin	Guan	Sheldon
+boys	138		Champ. Round 2	0	F	7-0	Noah	Montoya	Granite Bay	Anthony	`ocho` Wuelfing	Rocklin
+boys	138		Champ. Round 2	0	F	3-0	Spencer	Stockett	Bella Vista	Romeo	Santos	Amador
+boys	138		Champ. Round 2	0	T	20-5	Ismael	Ortiz	Monterey Trail	Sulaiman	Nasim	Sheldon
+boys	138		Champ. Round 2	0	F	9-4	Paul	Portugal	Elk Grove Senior	Yasir	Eshan	Cordova
+boys	138		Champ. Round 2	0	F	4-0	Dominic	Luchico	Laguna Creek H S	Jackson	Johnston	Del Campo
+boys	138		Champ. Round 2	0	M	14-2	Matthew	Walker	Elk Grove Senior	Vitalik	Medvedev	Cordova
+boys	138		Champ. Round 2	0	F	3-2	Robert	Miller	Casa Roble	Aiden	Marunde	Vista del Lago
+boys	138		Champ. Round 2	0	F	15-1	Pheonix	Clarke	Sutter	Morrison	Pinney	Rio Americano
+boys	138		Champ. Round 1	0	F	8-7	Anthony	`ocho` Wuelfing	Rocklin	Gavin	Emmitt	El Dorado HS (Placerville)
+boys	138		Champ. Round 1	0	F	9-4	Sulaiman	Nasim	Sheldon	Jaxson	Schooler	Vista del Lago
+boys	138		Champ. Round 1	0	F	17-3	Yasir	Eshan	Cordova	Anson	Garcia	Calaveras
+boys	138		Champ. Round 1	0	F	3-0	Dominic	Luchico	Laguna Creek H S	Max	Razo	Rosemont
+boys	138		Champ. Round 1	0	F	7-3	Vitalik	Medvedev	Cordova	Gino	Beitpolous	Granite Bay
+boys	138		Champ. Round 1	0	F	15-10	Morrison	Pinney	Rio Americano	Martin	Guan	Sheldon
+boys	144		1st Place Match	0	F	9-0	Isaac	Quilpa	Granite Bay	Logan	Martin	Calaveras
+boys	144		Cons. Round 4	1	T	19-3	Kellen	De flavio	Cordova	Ej	Impuerto	Granite Bay
+boys	144		Cons. Round 4	1	F	6-0	Jack	Rowe	Liberty Ranch	Brayden	Magpusao	Paradise
+boys	144		Cons. Round 4	1	F	7-0	Noah	Whitechurch	Rocklin	Peter	Stempniak	Del Campo
+boys	144		Cons. Round 4	1	F	3-0	Hayden	Foster	Sutter	Hasani	Brooks	Monterey Trail
+boys	144		3rd Place Match	1	D	10-7	Hayden	Foster	Sutter	Noah	Whitechurch	Rocklin
+boys	144		Consolation 1st	1	D	7-3	Jack	Rowe	Liberty Ranch	Kellen	De flavio	Cordova
+boys	144		5th Place Match	1	D	16-15	Hasani	Brooks	Monterey Trail	Peter	Stempniak	Del Campo
+boys	144		Semifinal	0	F	17-6	Isaac	Quilpa	Granite Bay	Hasani	Brooks	Monterey Trail
+boys	144		Semifinal	0	D	7-0	Logan	Martin	Calaveras	Noah	Whitechurch	Rocklin
+boys	144		Quarterfinal	0	T	16-1	Hasani	Brooks	Monterey Trail	Nolan	Skrzyniarz	Vista del Lago
+boys	144		Quarterfinal	0	F	3-0	Isaac	Quilpa	Granite Bay	Peter	Stempniak	Del Campo
+boys	144		Quarterfinal	0	F	10-5	Noah	Whitechurch	Rocklin	Jadyn	Young	Laguna Creek H S
+boys	144		Quarterfinal	0	T	15-0	Logan	Martin	Calaveras	Hayden	Foster	Sutter
+boys	144		Cons. Round 3	1	F	13-9	Kellen	De flavio	Cordova	Artur	Minasyan	Rosemont
+boys	144		Cons. Round 3	1	M	14-6	Ej	Impuerto	Granite Bay	Jose	Guzman	Sheldon
+boys	144		Cons. Round 3	1	M	13-4	Brayden	Magpusao	Paradise	Thane	Davis	Golden Sierra
+boys	144		Cons. Round 3	1	T	23-5	Jack	Rowe	Liberty Ranch	Kevin	Spaulding	Casa Roble
+boys	144		Cons. Round 3	1	M	13-3	Peter	Stempniak	Del Campo	Nolan	Skrzyniarz	Vista del Lago
+boys	144		Cons. Round 3	1	F	4-4	Hayden	Foster	Sutter	Jadyn	Young	Laguna Creek H S
+boys	144		Cons. Round 2	1	F	20-6	Artur	Minasyan	Rosemont	Jayce	Eller	Golden Sierra
+boys	144		Cons. Round 2	1	M	12-3	Kellen	De flavio	Cordova	Cody	Coleman	Amador
+boys	144		Cons. Round 2	1	F	1-4	Jose	Guzman	Sheldon	Will	Coburn	Davis Senior
+boys	144		Cons. Round 2	1	D	7-6	Ej	Impuerto	Granite Bay	Myles	Fox	Bella Vista
+boys	144		Cons. Round 2	1	F	10-5	Brayden	Magpusao	Paradise	Issac	Galligos	Casa Roble
+boys	144		Cons. Round 2	1	D	6-1	Thane	Davis	Golden Sierra	Luke	Womack	Sutter
+boys	144		Cons. Round 2	1	F	3-0	Kevin	Spaulding	Casa Roble	Jeffrey	Paradiso	Elk Grove Senior
+boys	144		Champ. Round 2	0	F	9-0	Nolan	Skrzyniarz	Vista del Lago	Kevin	Spaulding	Casa Roble
+boys	144		Champ. Round 2	0	F	6-8	Hasani	Brooks	Monterey Trail	Jack	Rowe	Liberty Ranch
+boys	144		Champ. Round 2	0	D	3-0	Peter	Stempniak	Del Campo	Luke	Womack	Sutter
+boys	144		Champ. Round 2	0	F	6-0	Isaac	Quilpa	Granite Bay	Brayden	Magpusao	Paradise
+boys	144		Champ. Round 2	0	F	3-0	Noah	Whitechurch	Rocklin	Ej	Impuerto	Granite Bay
+boys	144		Champ. Round 2	0	F	11-1	Jadyn	Young	Laguna Creek H S	Jose	Guzman	Sheldon
+boys	144		Champ. Round 2	0	F	0-3	Hayden	Foster	Sutter	Kellen	De flavio	Cordova
+boys	144		Champ. Round 2	0	F	4-6	Logan	Martin	Calaveras	Artur	Minasyan	Rosemont
+boys	144		Champ. Round 1	0	F	3-0	Nolan	Skrzyniarz	Vista del Lago	Jayce	Eller	Golden Sierra
+boys	144		Champ. Round 1	0	M	10-0	Jack	Rowe	Liberty Ranch	Cody	Coleman	Amador
+boys	144		Champ. Round 1	0	F	6-4	Luke	Womack	Sutter	Will	Coburn	Davis Senior
+boys	144		Champ. Round 1	0	F	3-0	Brayden	Magpusao	Paradise	Myles	Fox	Bella Vista
+boys	144		Champ. Round 1	0	F	21-9	Ej	Impuerto	Granite Bay	Issac	Galligos	Casa Roble
+boys	144		Champ. Round 1	0	F	3-0	Jadyn	Young	Laguna Creek H S	Thane	Davis	Golden Sierra
+boys	144		Champ. Round 1	0	F	9-1	Artur	Minasyan	Rosemont	Jeffrey	Paradiso	Elk Grove Senior
+boys	150		1st Place Match	0	T	20-5	Declan	Shea	Sutter	Cruz	Becerra	Vista del Lago
+boys	150		3rd Place Match	1	F	2-14	Matteo	Sims	Granite Bay	Brayden	Decarlo	Amador
+boys	150		Cons. Round 3	1	F	0-3	Matteo	Sims	Granite Bay	Angel	Gracia	Laguna Creek H S
+boys	150		Cons. Round 3	1	F	3-0	Brayden	Decarlo	Amador	Michael	Ortiz	Casa Roble
+boys	150		5th Place Match	1	FF	0-0	Everett	Jones	El Dorado HS (Placerville)	Jayden	Pedescleaux	Rosemont
+boys	150		Cons. Semi	1	INJ	0-0	Matteo	Sims	Granite Bay	Jayden	Pedescleaux	Rosemont
+boys	150		Cons. Semi	1	F	10-0	Brayden	Decarlo	Amador	Everett	Jones	El Dorado HS (Placerville)
+boys	150		Cons. Round 2	1	F	5-0	Matteo	Sims	Granite Bay	Jackson	Shirey	Del Campo
+boys	150		Cons. Round 2	1	T	17-2	Angel	Gracia	Laguna Creek H S	Jacob	Pauley	Davis Senior
+boys	150		Cons. Round 2	1	T	16-0	Brayden	Decarlo	Amador	Rawson	Ruggles	Bella Vista
+boys	150		Cons. Round 2	1	F	14-1	Michael	Ortiz	Casa Roble	Adam	Maldonado	Sheldon
+boys	150		Cons. Round 1	1	M	15-4	Jackson	Shirey	Del Campo	Van	Posey	Elk Grove Senior
+boys	150		Cons. Round 1	1	F	8-4	Angel	Gracia	Laguna Creek H S	Stanley	Womack	Sutter
+boys	150		Cons. Round 1	1	F	11-3	Rawson	Ruggles	Bella Vista	Alberto	Diaz	Liberty Ranch
+boys	150		Quarterfinal	0	F	3-0	Cruz	Becerra	Vista del Lago	Michael	Ortiz	Casa Roble
+boys	150		Quarterfinal	0	D	13-10	Jayden	Pedescleaux	Rosemont	Brayden	Decarlo	Amador
+boys	150		Quarterfinal	0	F	9-2	Everett	Jones	El Dorado HS (Placerville)	Jacob	Pauley	Davis Senior
+boys	150		Quarterfinal	0	T	17-0	Declan	Shea	Sutter	Matteo	Sims	Granite Bay
+boys	150		Semifinal	0	D	7-5	Cruz	Becerra	Vista del Lago	Jayden	Pedescleaux	Rosemont
+boys	150		Semifinal	0	F	14-1	Declan	Shea	Sutter	Everett	Jones	El Dorado HS (Placerville)
+boys	150		Champ. Round 1	0	F	1-3	Michael	Ortiz	Casa Roble	Van	Posey	Elk Grove Senior
+boys	150		Champ. Round 1	0	F	5-4	Cruz	Becerra	Vista del Lago	Jackson	Shirey	Del Campo
+boys	150		Champ. Round 1	0	F	3-0	Brayden	Decarlo	Amador	Stanley	Womack	Sutter
+boys	150		Champ. Round 1	0	F	3-0	Jayden	Pedescleaux	Rosemont	Angel	Gracia	Laguna Creek H S
+boys	150		Champ. Round 1	0	F	9-1	Jacob	Pauley	Davis Senior	Alberto	Diaz	Liberty Ranch
+boys	150		Champ. Round 1	0	T	18-3	Everett	Jones	El Dorado HS (Placerville)	Rawson	Ruggles	Bella Vista
+boys	150		Champ. Round 1	0	F	5-4	Matteo	Sims	Granite Bay	Adam	Maldonado	Sheldon
+boys	157		1st Place Match	0	D	6-3	Brady	Mccarthy	Granite Bay	Aiken	Nguyen	Sheldon
+boys	157		3rd Place Match	1	D	7-1	Faisal	Almosuli	Rocklin	Declan	Mccarthy	Davis Senior
+boys	157		Cons. Round 3	1	F	3-0	Roland	Blank	Elk Grove Senior	Riley	Camerena	Rosemont
+boys	157		Cons. Round 3	1	F	10-0	Declan	Mccarthy	Davis Senior	Jose	Guzman iii	Sheldon
+boys	157		5th Place Match	1	F	9-0	Roland	Blank	Elk Grove Senior	Ullubii	Balgishiev	Mesa Verde
+boys	157		Cons. Semi	1	M	10-2	Faisal	Almosuli	Rocklin	Roland	Blank	Elk Grove Senior
+boys	157		Cons. Semi	1	F	6-5	Declan	Mccarthy	Davis Senior	Ullubii	Balgishiev	Mesa Verde
+boys	157		Cons. Round 2	1	D	4-0	Roland	Blank	Elk Grove Senior	Caden	Huerta	Vista del Lago
+boys	157		Cons. Round 2	1	F	7-5	Riley	Camerena	Rosemont	Mario	Divas	Sutter
+boys	157		Cons. Round 2	1	F	10-0	Declan	Mccarthy	Davis Senior	Bradley	Boling	Amador
+boys	157		Cons. Round 2	1	D	8-2	Jose	Guzman iii	Sheldon	Levi	Degmetich	Union Mine
+boys	157		Cons. Round 1	1	F	3-0	Caden	Huerta	Vista del Lago	Ethan	Cerezo avalos	Laguna Creek H S
+boys	157		Cons. Round 1	1	F	10-4	Riley	Camerena	Rosemont	Rehan	Faizi	Del Campo
+boys	157		Cons. Round 1	1	F	0-3	Bradley	Boling	Amador	Jacob	Ramirez martinez	Liberty Ranch
+boys	157		Cons. Round 1	1	F	10-6	Levi	Degmetich	Union Mine	Juan	Vega	Bella Vista
+boys	157		Quarterfinal	0	F	3-0	Brady	Mccarthy	Granite Bay	Jose	Guzman iii	Sheldon
+boys	157		Quarterfinal	0	D	4-1	Faisal	Almosuli	Rocklin	Declan	Mccarthy	Davis Senior
+boys	157		Quarterfinal	0	F	6-1	Ullubii	Balgishiev	Mesa Verde	Mario	Divas	Sutter
+boys	157		Quarterfinal	0	D	8-2	Aiken	Nguyen	Sheldon	Roland	Blank	Elk Grove Senior
+boys	157		Semifinal	0	D	14-7	Brady	Mccarthy	Granite Bay	Faisal	Almosuli	Rocklin
+boys	157		Semifinal	0	F	7-2	Aiken	Nguyen	Sheldon	Ullubii	Balgishiev	Mesa Verde
+boys	157		Champ. Round 1	0	T	19-0	Brady	Mccarthy	Granite Bay	Ethan	Cerezo avalos	Laguna Creek H S
+boys	157		Champ. Round 1	0	D	6-3	Jose	Guzman iii	Sheldon	Caden	Huerta	Vista del Lago
+boys	157		Champ. Round 1	0	F	6-0	Declan	Mccarthy	Davis Senior	Rehan	Faizi	Del Campo
+boys	157		Champ. Round 1	0	F	11-2	Faisal	Almosuli	Rocklin	Riley	Camerena	Rosemont
+boys	157		Champ. Round 1	0	F	3-0	Ullubii	Balgishiev	Mesa Verde	Bradley	Boling	Amador
+boys	157		Champ. Round 1	0	F	10-0	Mario	Divas	Sutter	Jacob	Ramirez martinez	Liberty Ranch
+boys	157		Champ. Round 1	0	F	12-5	Roland	Blank	Elk Grove Senior	Levi	Degmetich	Union Mine
+boys	157		Champ. Round 1	0	F	3-0	Aiken	Nguyen	Sheldon	Juan	Vega	Bella Vista
+boys	165		1st Place Match	0	F	14-10	Luke	Mckeown	Vista del Lago	Amun	Wedderburn	Sheldon
+boys	165		3rd Place Match	1	D	11-8	Isaak	Villasenor	El Dorado HS (Placerville)	Rhett	Baird	Elk Grove Senior
+boys	165		Cons. Round 3	1	F	6-0	Milad	Samadi	Bella Vista	Caleb	Bernard	Casa Roble
+boys	165		Cons. Round 3	1	F	7-2	Daniel	Clark	Amador	Treshaun	Pantalion	Casa Roble
+boys	165		5th Place Match	1	T	17-2	Milad	Samadi	Bella Vista	Daniel	Clark	Amador
+boys	165		Cons. Semi	1	F	7-1	Isaak	Villasenor	El Dorado HS (Placerville)	Milad	Samadi	Bella Vista
+boys	165		Cons. Semi	1	F	2-3	Rhett	Baird	Elk Grove Senior	Daniel	Clark	Amador
+boys	165		Cons. Round 2	1	T	16-1	Milad	Samadi	Bella Vista	Anthony	Moore	Colfax
+boys	165		Cons. Round 2	1	F	3-0	Caleb	Bernard	Casa Roble	Xander	`boone	Rio Americano
+boys	165		Cons. Round 2	1	D	10-3	Daniel	Clark	Amador	Julian	Mccaffrey	Davis Senior
+boys	165		Cons. Round 2	1	D	9-6	Treshaun	Pantalion	Casa Roble	Raymond	Louvier	Sutter
+boys	165		Quarterfinal	0	T	19-2	Isaak	Villasenor	El Dorado HS (Placerville)	Raymond	Louvier	Sutter
+boys	165		Quarterfinal	0	F	7-0	Luke	Mckeown	Vista del Lago	Daniel	Clark	Amador
+boys	165		Quarterfinal	0	F	8-0	Rhett	Baird	Elk Grove Senior	Caleb	Bernard	Casa Roble
+boys	165		Quarterfinal	0	F	3-0	Amun	Wedderburn	Sheldon	Milad	Samadi	Bella Vista
+boys	165		Semifinal	0	F	4-4	Luke	Mckeown	Vista del Lago	Isaak	Villasenor	El Dorado HS (Placerville)
+boys	165		Semifinal	0	D	7-0	Amun	Wedderburn	Sheldon	Rhett	Baird	Elk Grove Senior
+boys	165		Champ. Round 1	0	F	18-5	Raymond	Louvier	Sutter	Anthony	Moore	Colfax
+boys	165		Champ. Round 1	0	F	3-0	Daniel	Clark	Amador	Xander	`boone	Rio Americano
+boys	165		Champ. Round 1	0	F	5-0	Rhett	Baird	Elk Grove Senior	Julian	Mccaffrey	Davis Senior
+boys	165		Champ. Round 1	0	T	22-5	Milad	Samadi	Bella Vista	Treshaun	Pantalion	Casa Roble
+boys	175		1st Place Match	0	F	3-1	Dennis	Warden	El Dorado HS (Placerville)	Ben	Calia	Granite Bay
+boys	175		3rd Place Match	1	F	6-1	Jack	Pitts	Golden Sierra	Guy	Leven	Vista del Lago
+boys	175		Cons. Round 3	1	T	16-1	Jack	Pitts	Golden Sierra	Ronan	Cavlan	Casa Roble
+boys	175		Cons. Round 3	1	F	2-0	Guy	Leven	Vista del Lago	Bryant	Fulton	Davis Senior
+boys	175		5th Place Match	1	FF	0-0	Janaka	Frutos	Paradise	Jorge	Urtado	Del Campo
+boys	175		Cons. Semi	1	F	6-2	Jack	Pitts	Golden Sierra	Janaka	Frutos	Paradise
+boys	175		Cons. Semi	1	D	13-6	Guy	Leven	Vista del Lago	Jorge	Urtado	Del Campo
+boys	175		Cons. Round 2	1	F	2-3	Ronan	Cavlan	Casa Roble	Elijah	Voight	Elk Grove Senior
+boys	175		Cons. Round 2	1	F	2-0	Jack	Pitts	Golden Sierra	Cayden	Fredrick	Amador
+boys	175		Cons. Round 2	1	F	7-8	Guy	Leven	Vista del Lago	Jackson	Cargo	Cordova
+boys	175		Cons. Round 2	1	D	10-7	Bryant	Fulton	Davis Senior	Herschel	Pleasants	Monterey Trail
+boys	175		Cons. Round 1	1	F	10-2	Elijah	Voight	Elk Grove Senior	Jake	Farfan	Vista del Lago
+boys	175		Cons. Round 1	1	F	6-0	Jack	Pitts	Golden Sierra	Hunter	Baker	Colfax
+boys	175		Cons. Round 1	1	F	13-7	Jackson	Cargo	Cordova	James	Wise	Sheldon
+boys	175		Quarterfinal	0	T	16-1	Ben	Calia	Granite Bay	Herschel	Pleasants	Monterey Trail
+boys	175		Quarterfinal	0	F	22-14	Janaka	Frutos	Paradise	Guy	Leven	Vista del Lago
+boys	175		Quarterfinal	0	F	8-10	Jorge	Urtado	Del Campo	Cayden	Fredrick	Amador
+boys	175		Quarterfinal	0	F	3-0	Dennis	Warden	El Dorado HS (Placerville)	Ronan	Cavlan	Casa Roble
+boys	175		Semifinal	0	M	10-0	Ben	Calia	Granite Bay	Janaka	Frutos	Paradise
+boys	175		Semifinal	0	F	11-4	Dennis	Warden	El Dorado HS (Placerville)	Jorge	Urtado	Del Campo
+boys	175		Champ. Round 1	0	F	5-0	Ben	Calia	Granite Bay	Elijah	Voight	Elk Grove Senior
+boys	175		Champ. Round 1	0	F	17-11	Herschel	Pleasants	Monterey Trail	Jake	Farfan	Vista del Lago
+boys	175		Champ. Round 1	0	F	12-2	Guy	Leven	Vista del Lago	Hunter	Baker	Colfax
+boys	175		Champ. Round 1	0	F	3-0	Janaka	Frutos	Paradise	Jack	Pitts	Golden Sierra
+boys	175		Champ. Round 1	0	F	10-8	Jorge	Urtado	Del Campo	Jackson	Cargo	Cordova
+boys	175		Champ. Round 1	0	F	7-0	Cayden	Fredrick	Amador	James	Wise	Sheldon
+boys	175		Champ. Round 1	0	F	6-1	Ronan	Cavlan	Casa Roble	Bryant	Fulton	Davis Senior
+boys	190		1st Place Match	0	F	2-3	Cody	Mccoard	Golden Sierra	Brody	Macdonald	Elk Grove Senior
+boys	190		3rd Place Match	1	F	6-0	Patrick	Rieger	Amador	Henry	Rosendale	Davis Senior
+boys	190		Cons. Round 3	1	D	4-3	Aidan	Hausam	Union Mine	Brandon	Chung	Vista del Lago
+boys	190		Cons. Round 3	1	F	3-2	Logan	Clark	Elk Grove Senior	Wyatt	Halliday	Calaveras
+boys	190		5th Place Match	1	F	3-1	Aidan	Hausam	Union Mine	Logan	Clark	Elk Grove Senior
+boys	190		Cons. Semi	1	M	14-1	Henry	Rosendale	Davis Senior	Aidan	Hausam	Union Mine
+boys	190		Cons. Semi	1	F	3-0	Patrick	Rieger	Amador	Logan	Clark	Elk Grove Senior
+boys	190		Cons. Round 2	1	F	5-5	Brandon	Chung	Vista del Lago	Henley	Gray	Elk Grove Senior
+boys	190		Cons. Round 2	1	F	3-0	Aidan	Hausam	Union Mine	Troy	Higgins	Sutter
+boys	190		Cons. Round 2	1	F	3-0	Logan	Clark	Elk Grove Senior	Michael	Prybyla	Rio Americano
+boys	190		Cons. Round 2	1	FF	0-0	Wyatt	Halliday	Calaveras	Jake	Ehrlich	Granite Bay
+boys	190		Cons. Round 1	1	F	6-0	Aidan	Hausam	Union Mine	Caiden	Armstrong	Sutter
+boys	190		Cons. Round 1	1	F	3-2	Michael	Prybyla	Rio Americano	Andres	Guarderas	Laguna Creek H S
+boys	190		Quarterfinal	0	INJ	0-0	Cody	Mccoard	Golden Sierra	Jake	Ehrlich	Granite Bay
+boys	190		Quarterfinal	0	M	10-2	Henry	Rosendale	Davis Senior	Logan	Clark	Elk Grove Senior
+boys	190		Quarterfinal	0	F	3-0	Brody	Macdonald	Elk Grove Senior	Troy	Higgins	Sutter
+boys	190		Quarterfinal	0	F	3-0	Patrick	Rieger	Amador	Brandon	Chung	Vista del Lago
+boys	190		Semifinal	0	D	4-2	Cody	Mccoard	Golden Sierra	Henry	Rosendale	Davis Senior
+boys	190		Semifinal	0	T	17-2	Brody	Macdonald	Elk Grove Senior	Patrick	Rieger	Amador
+boys	190		Champ. Round 1	0	F	5-2	Jake	Ehrlich	Granite Bay	Henley	Gray	Elk Grove Senior
+boys	190		Champ. Round 1	0	F	3-0	Logan	Clark	Elk Grove Senior	Caiden	Armstrong	Sutter
+boys	190		Champ. Round 1	0	D	6-2	Henry	Rosendale	Davis Senior	Aidan	Hausam	Union Mine
+boys	190		Champ. Round 1	0	F	3-0	Brody	Macdonald	Elk Grove Senior	Michael	Prybyla	Rio Americano
+boys	190		Champ. Round 1	0	F	0-1	Troy	Higgins	Sutter	Andres	Guarderas	Laguna Creek H S
+boys	190		Champ. Round 1	0	F	4-10	Brandon	Chung	Vista del Lago	Wyatt	Halliday	Calaveras
+boys	215		1st Place Match	0	F	4-2	Dominic	Vitale	El Dorado HS (Placerville)	Rene	Delgado	Casa Roble
+boys	215		3rd Place Match	1	F	5-0	Tate	Moriarty	Rocklin	Roman	Baganz	Elk Grove Senior
+boys	215		Cons. Round 3	1	F	2-5	Geovonni	Rios	Monterey Trail	Jonathan	Shumak	Casa Roble
+boys	215		Cons. Round 3	1	F	7-0	Giovanni	Riddick	Del Campo	Artur	Gevorkyan	Rosemont
+boys	215		5th Place Match	1	INJ	0-0	Geovonni	Rios	Monterey Trail	Giovanni	Riddick	Del Campo
+boys	215		Cons. Semi	1	F	3-0	Tate	Moriarty	Rocklin	Geovonni	Rios	Monterey Trail
+boys	215		Cons. Semi	1	F	10-4	Roman	Baganz	Elk Grove Senior	Giovanni	Riddick	Del Campo
+boys	215		Cons. Round 2	1	D	15-13	Geovonni	Rios	Monterey Trail	Brody	Schaiper	Granite Bay
+boys	215		Cons. Round 2	1	F	3-3	Jonathan	Shumak	Casa Roble	Aidyn	Leif	Colfax
+boys	215		Cons. Round 2	1	D	8-5	Giovanni	Riddick	Del Campo	Joseph	Aguirre	Laguna Creek H S
+boys	215		Quarterfinal	0	T	18-1	Tate	Moriarty	Rocklin	Joseph	Aguirre	Laguna Creek H S
+boys	215		Quarterfinal	0	T	18-2	Dominic	Vitale	El Dorado HS (Placerville)	Artur	Gevorkyan	Rosemont
+boys	215		Quarterfinal	0	F	3-0	Roman	Baganz	Elk Grove Senior	Aidyn	Leif	Colfax
+boys	215		Quarterfinal	0	F	3-0	Rene	Delgado	Casa Roble	Geovonni	Rios	Monterey Trail
+boys	215		Semifinal	0	F	11-2	Dominic	Vitale	El Dorado HS (Placerville)	Tate	Moriarty	Rocklin
+boys	215		Semifinal	0	D	7-1	Rene	Delgado	Casa Roble	Roman	Baganz	Elk Grove Senior
+boys	215		Champ. Round 1	0	F	8-4	Joseph	Aguirre	Laguna Creek H S	Brody	Schaiper	Granite Bay
+boys	215		Champ. Round 1	0	F	7-0	Artur	Gevorkyan	Rosemont	Jonathan	Shumak	Casa Roble
+boys	215		Champ. Round 1	0	T	23-7	Geovonni	Rios	Monterey Trail	Giovanni	Riddick	Del Campo
+boys	285		1st Place Match	0	F	9-0	Austin	Girardin	El Dorado HS (Placerville)	Logan	Ingle	Union Mine
+boys	285		3rd Place Match	1	F	7-2	Dean	Dudley	Bella Vista	Aiden	Najera	Monterey Trail
+boys	285		Cons. Round 3	1	D	4-0	Micheal	Cruz	Laguna Creek H S	Mathias	Padilla	Del Campo
+boys	285		Cons. Round 3	1	F	2-0	Dean	Dudley	Bella Vista	Cyrus	Nicol	Amador
+boys	285		5th Place Match	1	F	2-1	Adam	Johnson	Calaveras	Micheal	Cruz	Laguna Creek H S
+boys	285		Cons. Semi	1	F	8-1	Aiden	Najera	Monterey Trail	Micheal	Cruz	Laguna Creek H S
+boys	285		Cons. Semi	1	F	4-0	Dean	Dudley	Bella Vista	Adam	Johnson	Calaveras
+boys	285		Cons. Round 2	1	F	4-0	Mathias	Padilla	Del Campo	Aiden	Herrera	Granite Bay
+boys	285		Cons. Round 2	1	F	6-0	Cyrus	Nicol	Amador	Cooper	Anderson	Casa Roble
+boys	285		Quarterfinal	0	F	3-0	Aiden	Najera	Monterey Trail	Dean	Dudley	Bella Vista
+boys	285		Quarterfinal	0	F	9-2	Logan	Ingle	Union Mine	Cyrus	Nicol	Amador
+boys	285		Quarterfinal	0	D	6-5	Adam	Johnson	Calaveras	Micheal	Cruz	Laguna Creek H S
+boys	285		Quarterfinal	0	F	5-0	Austin	Girardin	El Dorado HS (Placerville)	Mathias	Padilla	Del Campo
+boys	285		Semifinal	0	F	3-0	Logan	Ingle	Union Mine	Aiden	Najera	Monterey Trail
+boys	285		Semifinal	0	F	3-0	Austin	Girardin	El Dorado HS (Placerville)	Adam	Johnson	Calaveras
+boys	285		Champ. Round 1	0	F	3-0	Aiden	Najera	Monterey Trail	Aiden	Herrera	Granite Bay
+boys	285		Champ. Round 1	0	F	3-1	Micheal	Cruz	Laguna Creek H S	Cooper	Anderson	Casa Roble

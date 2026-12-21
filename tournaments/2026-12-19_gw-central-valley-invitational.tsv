@@ -1,0 +1,772 @@
+# event: GW Central Valley Invitational 2026 (Golden West High School, Visalia)
+# date: 2026-12-19
+# source: flowrestling event-hub 16100929, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	36	Champ. Round 1	0	F	10-4	Juliaz	Rios	Hanford HS	Anthony	Ceballos	Golden West High School
+boys	106	37	Champ. Round 1	0	T	21-6	Amaro	Bravo	Liberty Madera	Noah	Hernandez	Tulare Western HS
+boys	106	38	Champ. Round 1	0	M	9-1	Josiah	Mercado	Highland HS	Samuel	Villarreal	Mt. Whitney HS
+boys	106	39	Champ. Round 1	0	M	13-4	Bernardino	Huerta	Corcoran High School	Ethan	Yang	Sunnyside HS
+boys	106	40	Champ. Round 1	0	F	3-0	Alan	Chanita	Mclane HS	Salvador	Alvarado	Redwood High School
+boys	106	210	Quarterfinal	0	F	3-0	Juliaz	Rios	Hanford HS	Amaro	Bravo	Liberty Madera
+boys	106	211	Quarterfinal	0	F	6-1	Matthew	Vinet	Mt. Whitney HS	Jason	Frias	Delano HS
+boys	106	212	Quarterfinal	0	F	9-3	Josiah	Mercado	Highland HS	Bernardino	Huerta	Corcoran High School
+boys	106	213	Quarterfinal	0	M	14-4	Brayden	Sanchez	Highland HS	Alan	Chanita	Mclane HS
+boys	106	214	Cons. Round 1	1	MF	0-0	Anthony	Ceballos	Golden West High School	Noah	Hernandez	Tulare Western HS
+boys	106	215	Cons. Round 1	1	F	3-5	Samuel	Villarreal	Mt. Whitney HS	Ethan	Yang	Sunnyside HS
+boys	106	323	Cons. Round 2	1	F	16-3	Alan	Chanita	Mclane HS	Anthony	Ceballos	Golden West High School
+boys	106	324	Cons. Round 2	1	T	17-0	Samuel	Villarreal	Mt. Whitney HS	Jason	Frias	Delano HS
+boys	106	325	Cons. Round 2	1	F	7-2	Salvador	Alvarado	Redwood High School	Amaro	Bravo	Liberty Madera
+boys	106	471	Semifinal	0	F	2-3	Juliaz	Rios	Hanford HS	Matthew	Vinet	Mt. Whitney HS
+boys	106	472	Semifinal	0	M	12-1	Brayden	Sanchez	Highland HS	Josiah	Mercado	Highland HS
+boys	106	473	Cons. Round 3	1	F	0-0	Alan	Chanita	Mclane HS	Bernardino	Huerta	Corcoran High School
+boys	106	474	Cons. Round 3	1	F	7-1	Salvador	Alvarado	Redwood High School	Samuel	Villarreal	Mt. Whitney HS
+boys	106	581	Cons. Semi	1	F	3-0	Alan	Chanita	Mclane HS	Matthew	Vinet	Mt. Whitney HS
+boys	106	582	Cons. Semi	1	D	4-2	Salvador	Alvarado	Redwood High School	Josiah	Mercado	Highland HS
+boys	106	801	3rd Place Match	1	F	10-2	Alan	Chanita	Mclane HS	Salvador	Alvarado	Redwood High School
+boys	106	802	5th Place Match	1	D	10-8	Matthew	Vinet	Mt. Whitney HS	Josiah	Mercado	Highland HS
+boys	106	900	1st Place Match	0	D	11-5	Brayden	Sanchez	Highland HS	Juliaz	Rios	Hanford HS
+boys	113	41	Champ. Round 1	0	F	7-0	Ryan	Corona	Highland HS	Manny	Bruder	Golden West High School
+boys	113	42	Champ. Round 1	0	D	6-5	Sonny	Lopez	Washington Union HS	Anthony	Nunez	Firebaugh HS
+boys	113	43	Champ. Round 1	0	T	19-2	Hunter	Higgins	Chowchilla HS	Nicolai	Garcia	Tulare Western HS
+boys	113	44	Champ. Round 1	0	D	8-6	David	Espinoza Valdez	Mclane HS	Zackariah	Alvarado	Mt. Whitney HS
+boys	113	45	Champ. Round 1	0	F	14-1	Steven	Garcia	Firebaugh HS	Max	Rodriguez	Dinuba HS
+boys	113	46	Champ. Round 1	0	F	6-0	Damian	Mendoza	East Bakersfield	Isaac	Rodriguez	Bullard High School
+boys	113	47	Champ. Round 1	0	F	8-0	Josiah	Avalos	Highland HS	Jose	Macias	Delano HS
+boys	113	48	Champ. Round 1	0	F	14-0	Kai	Van Natta	Hanford HS	Kevin	Martinez	Santa Maria HS
+boys	113	216	Quarterfinal	0	T	19-4	Sonny	Lopez	Washington Union HS	Ryan	Corona	Highland HS
+boys	113	217	Quarterfinal	0	M	14-6	David	Espinoza Valdez	Mclane HS	Hunter	Higgins	Chowchilla HS
+boys	113	218	Quarterfinal	0	M	11-1	Steven	Garcia	Firebaugh HS	Damian	Mendoza	East Bakersfield
+boys	113	219	Quarterfinal	0	M	12-3	Kai	Van Natta	Hanford HS	Josiah	Avalos	Highland HS
+boys	113	220	Cons. Round 1	1	F	10-1	Anthony	Nunez	Firebaugh HS	Manny	Bruder	Golden West High School
+boys	113	221	Cons. Round 1	1	T	16-1	Zackariah	Alvarado	Mt. Whitney HS	Nicolai	Garcia	Tulare Western HS
+boys	113	222	Cons. Round 1	1	F	6-0	Isaac	Rodriguez	Bullard High School	Max	Rodriguez	Dinuba HS
+boys	113	223	Cons. Round 1	1	F	3-0	Jose	Macias	Delano HS	Kevin	Martinez	Santa Maria HS
+boys	113	326	Cons. Round 2	1	D	9-4	Anthony	Nunez	Firebaugh HS	Josiah	Avalos	Highland HS
+boys	113	327	Cons. Round 2	1	D	10-4	Damian	Mendoza	East Bakersfield	Zackariah	Alvarado	Mt. Whitney HS
+boys	113	328	Cons. Round 2	1	F	9-0	Hunter	Higgins	Chowchilla HS	Isaac	Rodriguez	Bullard High School
+boys	113	329	Cons. Round 2	1	F	3-0	Ryan	Corona	Highland HS	Jose	Macias	Delano HS
+boys	113	475	Semifinal	0	D	6-1	Sonny	Lopez	Washington Union HS	David	Espinoza Valdez	Mclane HS
+boys	113	476	Semifinal	0	F	6-3	Steven	Garcia	Firebaugh HS	Kai	Van Natta	Hanford HS
+boys	113	477	Cons. Round 3	1	D	11-6	Damian	Mendoza	East Bakersfield	Anthony	Nunez	Firebaugh HS
+boys	113	478	Cons. Round 3	1	F	7-0	Ryan	Corona	Highland HS	Hunter	Higgins	Chowchilla HS
+boys	113	583	Cons. Semi	1	D	8-6	Damian	Mendoza	East Bakersfield	David	Espinoza Valdez	Mclane HS
+boys	113	584	Cons. Semi	1	F	5-4	Kai	Van Natta	Hanford HS	Ryan	Corona	Highland HS
+boys	113	807	3rd Place Match	1	M	14-1	Kai	Van Natta	Hanford HS	Damian	Mendoza	East Bakersfield
+boys	113	808	5th Place Match	1	F	3-0	Ryan	Corona	Highland HS	David	Espinoza Valdez	Mclane HS
+boys	113	902	1st Place Match	0	M	15-3	Steven	Garcia	Firebaugh HS	Sonny	Lopez	Washington Union HS
+boys	120	1	Champ. Round 1	0	F	3-0	Tyler	Evans	Liberty Madera	Charles	Linen	Hanford HS
+boys	120	2	Champ. Round 1	0	F	15-2	Roman	Solez	Tulare Western HS	Adonis	Lara	Chavez Collegiate HS
+boys	120	3	Champ. Round 1	0	F	3-1	Halin	Carbaugh	Cabrillo HS	Uriel	Calderon	Dinuba HS
+boys	120	103	Champ. Round 2	0	F	5-0	Reo	Thao	Sunnyside HS	Tyler	Evans	Liberty Madera
+boys	120	104	Champ. Round 2	0	T	18-1	Kevin	Camarillo	Redwood High School	Adrian	Medina	Corcoran High School
+boys	120	105	Champ. Round 2	0	T	18-2	Liam	Howard	Mt. Whitney HS	Roman	Solez	Tulare Western HS
+boys	120	106	Champ. Round 2	0	F	3-0	Aiden	Medina	Firebaugh HS	Halin	Carbaugh	Cabrillo HS
+boys	120	107	Champ. Round 2	0	T	19-4	Isaiah	Reyes	Highland HS	Glamis	Lee	Mclane HS
+boys	120	108	Champ. Round 2	0	F	3-0	Nikolai	Soriano	Dos Palos HS	Mason	Fuentez	Bullard High School
+boys	120	109	Champ. Round 2	0	T	16-0	Adam	Esqueda	Golden West High School	Gavin	Treadaway	El Diamante HS
+boys	120	110	Champ. Round 2	0	F	14-0	Francisco	Alvarado	Highland HS	Kevin	Hernandez	Santa Maria HS
+boys	120	291	Cons. Round 2	1	F	7-0	Kevin	Hernandez	Santa Maria HS	Charles	Linen	Hanford HS
+boys	120	292	Cons. Round 2	1	F	3-0	Mason	Fuentez	Bullard High School	Adonis	Lara	Chavez Collegiate HS
+boys	120	293	Cons. Round 2	1	F	3-1	Glamis	Lee	Mclane HS	Uriel	Calderon	Dinuba HS
+boys	120	367	Quarterfinal	0	D	15-8	Reo	Thao	Sunnyside HS	Kevin	Camarillo	Redwood High School
+boys	120	368	Quarterfinal	0	F	3-0	Liam	Howard	Mt. Whitney HS	Aiden	Medina	Firebaugh HS
+boys	120	369	Quarterfinal	0	F	7-0	Isaiah	Reyes	Highland HS	Nikolai	Soriano	Dos Palos HS
+boys	120	370	Quarterfinal	0	F	5-1	Francisco	Alvarado	Highland HS	Adam	Esqueda	Golden West High School
+boys	120	371	Cons. Round 3	1	D	4-3	Gavin	Treadaway	El Diamante HS	Kevin	Hernandez	Santa Maria HS
+boys	120	372	Cons. Round 3	1	F	0-0	Glamis	Lee	Mclane HS	Mason	Fuentez	Bullard High School
+boys	120	373	Cons. Round 3	1	F	7-4	Roman	Solez	Tulare Western HS	Halin	Carbaugh	Cabrillo HS
+boys	120	374	Cons. Round 3	1	D	10-4	Tyler	Evans	Liberty Madera	Adrian	Medina	Corcoran High School
+boys	120	529	Cons. Round 4	1	T	16-0	Aiden	Medina	Firebaugh HS	Gavin	Treadaway	El Diamante HS
+boys	120	530	Cons. Round 4	1	D	9-8	Kevin	Camarillo	Redwood High School	Glamis	Lee	Mclane HS
+boys	120	531	Cons. Round 4	1	F	3-0	Adam	Esqueda	Golden West High School	Roman	Solez	Tulare Western HS
+boys	120	532	Cons. Round 4	1	T	16-0	Nikolai	Soriano	Dos Palos HS	Tyler	Evans	Liberty Madera
+boys	120	611	Semifinal	0	M	11-2	Reo	Thao	Sunnyside HS	Liam	Howard	Mt. Whitney HS
+boys	120	612	Semifinal	0	D	6-4	Isaiah	Reyes	Highland HS	Francisco	Alvarado	Highland HS
+boys	120	613	Cons. Round 5	1	F	3-0	Aiden	Medina	Firebaugh HS	Kevin	Camarillo	Redwood High School
+boys	120	614	Cons. Round 5	1	F	9-0	Adam	Esqueda	Golden West High School	Nikolai	Soriano	Dos Palos HS
+boys	120	708	Cons. Semi	1	FF	0-0	Aiden	Medina	Firebaugh HS	Francisco	Alvarado	Highland HS
+boys	120	709	Cons. Semi	1	M	15-3	Liam	Howard	Mt. Whitney HS	Adam	Esqueda	Golden West High School
+boys	120	813	3rd Place Match	1	F	9-15	Liam	Howard	Mt. Whitney HS	Aiden	Medina	Firebaugh HS
+boys	120	814	5th Place Match	1	FF	0-0	Adam	Esqueda	Golden West High School	Francisco	Alvarado	Highland HS
+boys	120	904	1st Place Match	0	M	18-7	Isaiah	Reyes	Highland HS	Reo	Thao	Sunnyside HS
+boys	126	4	Champ. Round 1	0	F	7-0	Jared	Smiley	Tulare Western HS	Ethan	Bouma	Bullard High School
+boys	126	111	Champ. Round 2	0	F	3-0	Jordan	Medrano	Chavez Collegiate HS	Marcos	Ramirez	Santa Maria HS
+boys	126	112	Champ. Round 2	0	F	7-14	Jose	Gonzalez	Tulare Union HS	Xavier	Hernandez	Corcoran High School
+boys	126	113	Champ. Round 2	0	F	3-0	Joell	Rivera	Highland HS	Brody	Anderberg	Cabrillo HS
+boys	126	114	Champ. Round 2	0	D	4-3	Jace	Garcia	Hanford HS	Justin	Gutierrez	Golden West High School
+boys	126	115	Champ. Round 2	0	T	16-1	Eli	Ramirez	Dos Palos HS	Jared	Smiley	Tulare Western HS
+boys	126	116	Champ. Round 2	0	D	11-5	Nihaal	Tiwana	El Diamante HS	Aden	Lopez	Delano HS
+boys	126	117	Champ. Round 2	0	F	7-0	Esteban	Bustos	Sunnyside HS	Isaiah	Garcia	Dinuba HS
+boys	126	118	Champ. Round 2	0	F	3-0	Houston	Schneider	Redwood High School	Jonathon	Davis	Firebaugh HS
+boys	126	294	Cons. Round 2	1	F	2-0	Justin	Gutierrez	Golden West High School	Ethan	Bouma	Bullard High School
+boys	126	375	Quarterfinal	0	F	7-0	Jordan	Medrano	Chavez Collegiate HS	Jose	Gonzalez	Tulare Union HS
+boys	126	376	Quarterfinal	0	M	10-1	Joell	Rivera	Highland HS	Jace	Garcia	Hanford HS
+boys	126	377	Quarterfinal	0	F	3-0	Eli	Ramirez	Dos Palos HS	Nihaal	Tiwana	El Diamante HS
+boys	126	378	Quarterfinal	0	F	6-0	Houston	Schneider	Redwood High School	Esteban	Bustos	Sunnyside HS
+boys	126	379	Cons. Round 3	1	D	4-1	Jonathon	Davis	Firebaugh HS	Isaiah	Garcia	Dinuba HS
+boys	126	380	Cons. Round 3	1	F	10-9	Aden	Lopez	Delano HS	Jared	Smiley	Tulare Western HS
+boys	126	381	Cons. Round 3	1	F	7-0	Justin	Gutierrez	Golden West High School	Brody	Anderberg	Cabrillo HS
+boys	126	382	Cons. Round 3	1	T	17-1	Marcos	Ramirez	Santa Maria HS	Xavier	Hernandez	Corcoran High School
+boys	126	533	Cons. Round 4	1	M	12-1	Jace	Garcia	Hanford HS	Jonathon	Davis	Firebaugh HS
+boys	126	534	Cons. Round 4	1	D	14-11	Aden	Lopez	Delano HS	Jose	Gonzalez	Tulare Union HS
+boys	126	535	Cons. Round 4	1	F	2-9	Justin	Gutierrez	Golden West High School	Esteban	Bustos	Sunnyside HS
+boys	126	536	Cons. Round 4	1	F	3-0	Marcos	Ramirez	Santa Maria HS	Nihaal	Tiwana	El Diamante HS
+boys	126	615	Semifinal	0	F	3-0	Jordan	Medrano	Chavez Collegiate HS	Joell	Rivera	Highland HS
+boys	126	616	Semifinal	0	M	10-0	Houston	Schneider	Redwood High School	Eli	Ramirez	Dos Palos HS
+boys	126	617	Cons. Round 5	1	M	9-0	Jace	Garcia	Hanford HS	Aden	Lopez	Delano HS
+boys	126	618	Cons. Round 5	1	F	7-0	Marcos	Ramirez	Santa Maria HS	Justin	Gutierrez	Golden West High School
+boys	126	710	Cons. Semi	1	D	7-0	Eli	Ramirez	Dos Palos HS	Jace	Garcia	Hanford HS
+boys	126	711	Cons. Semi	1	D	4-1	Marcos	Ramirez	Santa Maria HS	Joell	Rivera	Highland HS
+boys	126	819	3rd Place Match	1	D	3-1	Marcos	Ramirez	Santa Maria HS	Eli	Ramirez	Dos Palos HS
+boys	126	820	5th Place Match	1	D	10-5	Joell	Rivera	Highland HS	Jace	Garcia	Hanford HS
+boys	126	906	1st Place Match	0	D	7-1	Houston	Schneider	Redwood High School	Jordan	Medrano	Chavez Collegiate HS
+boys	132	5	Champ. Round 1	0	T	17-1	Gavin	Olivas	Mt. Whitney HS	JJ	Garcia	Selma HS
+boys	132	6	Champ. Round 1	0	FF	0-0	Josiah	Garcia	Firebaugh HS	Tate	Miranda	Liberty Madera
+boys	132	7	Champ. Round 1	0	F	15-6	Daniel	Jimenez	Golden West High School	Kaleb	Kassner	Corcoran High School
+boys	132	8	Champ. Round 1	0	F	6-1	Noah	Rojas	Hanford HS	Daijon	Rios	Selma HS
+boys	132	9	Champ. Round 1	0	FF	0-0	Alexander	Torres	Sunnyside HS	Rudy	Davila	Delano HS
+boys	132	119	Champ. Round 2	0	F	3-0	Jose	Casas	Highland HS	Uriel	Rivera Zayas	Santa Maria HS
+boys	132	120	Champ. Round 2	0	F	3-0	Gavin	Olivas	Mt. Whitney HS	Josiah	Garcia	Firebaugh HS
+boys	132	121	Champ. Round 2	0	F	3-0	Orlando	Meza	Mclane HS	Matthew	Rodriguez	Washington Union HS
+boys	132	122	Champ. Round 2	0	F	12-3	noah	gomez	Dos Palos HS	Daniel	Jimenez	Golden West High School
+boys	132	123	Champ. Round 2	0	F	6-1	Steven	Torres	Chowchilla HS	Rene	Julio	Orosi HS
+boys	132	124	Champ. Round 2	0	D	10-3	Sean	Smiley	Tulare Western HS	Noah	Rojas	Hanford HS
+boys	132	125	Champ. Round 2	0	F	6-0	Max	Flores	Redwood High School	Kane	Diaz	Dinuba HS
+boys	132	126	Champ. Round 2	0	F	9-1	Alexander	Valdez	Delano HS	Alexander	Torres	Sunnyside HS
+boys	132	127	Cons. Round 1	1	F	6-4	Tate	Miranda	Liberty Madera	JJ	Garcia	Selma HS
+boys	132	295	Cons. Round 2	1	F	10-0	Kane	Diaz	Dinuba HS	Tate	Miranda	Liberty Madera
+boys	132	296	Cons. Round 2	1	F	7-6	Rene	Julio	Orosi HS	Kaleb	Kassner	Corcoran High School
+boys	132	297	Cons. Round 2	1	F	6-1	Daijon	Rios	Selma HS	Matthew	Rodriguez	Washington Union HS
+boys	132	298	Cons. Round 2	1	DQ	0-0	Uriel	Rivera Zayas	Santa Maria HS	Rudy	Davila	Delano HS
+boys	132	383	Quarterfinal	0	T	17-1	Jose	Casas	Highland HS	Gavin	Olivas	Mt. Whitney HS
+boys	132	384	Quarterfinal	0	F	7-0	Orlando	Meza	Mclane HS	noah	gomez	Dos Palos HS
+boys	132	385	Quarterfinal	0	F	13-5	Steven	Torres	Chowchilla HS	Sean	Smiley	Tulare Western HS
+boys	132	386	Quarterfinal	0	F	1-3	Alexander	Valdez	Delano HS	Max	Flores	Redwood High School
+boys	132	387	Cons. Round 3	1	F	7-0	Kane	Diaz	Dinuba HS	Alexander	Torres	Sunnyside HS
+boys	132	388	Cons. Round 3	1	F	13-1	Noah	Rojas	Hanford HS	Rene	Julio	Orosi HS
+boys	132	389	Cons. Round 3	1	F	8-3	Daniel	Jimenez	Golden West High School	Daijon	Rios	Selma HS
+boys	132	390	Cons. Round 3	1	F	6-0	Josiah	Garcia	Firebaugh HS	Uriel	Rivera Zayas	Santa Maria HS
+boys	132	537	Cons. Round 4	1	F	3-0	noah	gomez	Dos Palos HS	Kane	Diaz	Dinuba HS
+boys	132	538	Cons. Round 4	1	D	6-0	Gavin	Olivas	Mt. Whitney HS	Noah	Rojas	Hanford HS
+boys	132	539	Cons. Round 4	1	T	17-1	Max	Flores	Redwood High School	Daniel	Jimenez	Golden West High School
+boys	132	540	Cons. Round 4	1	F	6-3	Sean	Smiley	Tulare Western HS	Josiah	Garcia	Firebaugh HS
+boys	132	619	Semifinal	0	MF	8-1	Jose	Casas	Highland HS	Orlando	Meza	Mclane HS
+boys	132	620	Semifinal	0	F	14-7	Steven	Torres	Chowchilla HS	Alexander	Valdez	Delano HS
+boys	132	621	Cons. Round 5	1	D	7-3	Gavin	Olivas	Mt. Whitney HS	noah	gomez	Dos Palos HS
+boys	132	622	Cons. Round 5	1	F	10-2	Sean	Smiley	Tulare Western HS	Max	Flores	Redwood High School
+boys	132	712	Cons. Semi	1	D	9-4	Gavin	Olivas	Mt. Whitney HS	Alexander	Valdez	Delano HS
+boys	132	713	Cons. Semi	1	MF	0-0	Sean	Smiley	Tulare Western HS	Orlando	Meza	Mclane HS
+boys	132	825	3rd Place Match	1	D	4-2	Gavin	Olivas	Mt. Whitney HS	Sean	Smiley	Tulare Western HS
+boys	132	826	5th Place Match	1	FF	0-0	Alexander	Valdez	Delano HS	Orlando	Meza	Mclane HS
+boys	132	908	1st Place Match	0	T	22-7	Jose	Casas	Highland HS	Steven	Torres	Chowchilla HS
+boys	138	10	Champ. Round 1	0	F	3-0	Weston	Hiatt	Liberty Madera	Ayden	Tirado	Golden West High School
+boys	138	11	Champ. Round 1	0	T	22-6	Luciano	Rodriguez	Dinuba HS	Jacob	Garcia	Cabrillo HS
+boys	138	12	Champ. Round 1	0	D	10-5	Alexander	Lazo	Mclane HS	Hunter	Hagan	Selma HS
+boys	138	13	Champ. Round 1	0	FF	0-0	Oliver	Reyes	Sunnyside HS	Leo	Galvez	Washington Union HS
+boys	138	128	Champ. Round 2	0	F	10-0	Logan	Cervantes	Highland HS	Weston	Hiatt	Liberty Madera
+boys	138	129	Champ. Round 2	0	T	17-0	Robert	Maya	Bullard High School	Aiden	Delerio	Dos Palos HS
+boys	138	130	Champ. Round 2	0	F	12-1	Alberto	Silva	Orosi HS	David	Salado-Catarino	El Diamante HS
+boys	138	131	Champ. Round 2	0	F	3-0	Julian	Corrales	Delano HS	Luciano	Rodriguez	Dinuba HS
+boys	138	132	Champ. Round 2	0	F	9-3	Alexander	Lazo	Mclane HS	Oliver	Reyes	Sunnyside HS
+boys	138	133	Champ. Round 2	0	F	3-0	Tristan	Rodriguez	Hanford HS	Agbayani	Candolita	Chavez Collegiate HS
+boys	138	134	Champ. Round 2	0	M	9-1	Gabriel	Lopez	Chowchilla HS	Ian	Negrete	Redwood High School
+boys	138	135	Champ. Round 2	0	FF	0-0	LoGann	Bland	Tulare Western HS	Modesto	Rivas	Mt. Whitney HS
+boys	138	136	Cons. Round 1	1	F	4-0	Hunter	Hagan	Selma HS	Leo	Galvez	Washington Union HS
+boys	138	299	Cons. Round 2	1	FF	0-0	Ayden	Tirado	Golden West High School	Modesto	Rivas	Mt. Whitney HS
+boys	138	300	Cons. Round 2	1	F	3-0	Oliver	Reyes	Sunnyside HS	Jacob	Garcia	Cabrillo HS
+boys	138	301	Cons. Round 2	1	D	16-9	Hunter	Hagan	Selma HS	Luciano	Rodriguez	Dinuba HS
+boys	138	391	Quarterfinal	0	T	17-2	Logan	Cervantes	Highland HS	Robert	Maya	Bullard High School
+boys	138	392	Quarterfinal	0	F	15-5	Alberto	Silva	Orosi HS	Julian	Corrales	Delano HS
+boys	138	393	Quarterfinal	0	F	2-3	Tristan	Rodriguez	Hanford HS	Alexander	Lazo	Mclane HS
+boys	138	394	Quarterfinal	0	T	16-0	Gabriel	Lopez	Chowchilla HS	LoGann	Bland	Tulare Western HS
+boys	138	395	Cons. Round 3	1	F	2-2	Ayden	Tirado	Golden West High School	Ian	Negrete	Redwood High School
+boys	138	396	Cons. Round 3	1	M	13-1	Oliver	Reyes	Sunnyside HS	Agbayani	Candolita	Chavez Collegiate HS
+boys	138	397	Cons. Round 3	1	F	11-1	Hunter	Hagan	Selma HS	David	Salado-Catarino	El Diamante HS
+boys	138	398	Cons. Round 3	1	F	2-0	Weston	Hiatt	Liberty Madera	Aiden	Delerio	Dos Palos HS
+boys	138	541	Cons. Round 4	1	M	13-3	Julian	Corrales	Delano HS	Ayden	Tirado	Golden West High School
+boys	138	542	Cons. Round 4	1	INJ	0-0	Oliver	Reyes	Sunnyside HS	Robert	Maya	Bullard High School
+boys	138	543	Cons. Round 4	1	M	9-0	Hunter	Hagan	Selma HS	LoGann	Bland	Tulare Western HS
+boys	138	544	Cons. Round 4	1	F	10-0	Alexander	Lazo	Mclane HS	Weston	Hiatt	Liberty Madera
+boys	138	623	Semifinal	0	T	17-1	Logan	Cervantes	Highland HS	Alberto	Silva	Orosi HS
+boys	138	624	Semifinal	0	F	3-0	Tristan	Rodriguez	Hanford HS	Gabriel	Lopez	Chowchilla HS
+boys	138	625	Cons. Round 5	1	M	16-7	Julian	Corrales	Delano HS	Oliver	Reyes	Sunnyside HS
+boys	138	626	Cons. Round 5	1	T	17-0	Alexander	Lazo	Mclane HS	Hunter	Hagan	Selma HS
+boys	138	714	Cons. Semi	1	M	14-4	Gabriel	Lopez	Chowchilla HS	Julian	Corrales	Delano HS
+boys	138	715	Cons. Semi	1	F	3-0	Alexander	Lazo	Mclane HS	Alberto	Silva	Orosi HS
+boys	138	831	3rd Place Match	1	FF	0-0	Gabriel	Lopez	Chowchilla HS	Alexander	Lazo	Mclane HS
+boys	138	832	5th Place Match	1	F	9-2	Alberto	Silva	Orosi HS	Julian	Corrales	Delano HS
+boys	138	910	1st Place Match	0	T	23-6	Logan	Cervantes	Highland HS	Tristan	Rodriguez	Hanford HS
+boys	144	49	Champ. Round 1	0	T	17-0	Elijah	Sanchez	Highland HS	Manuel	Martinez Olivera	Santa Maria HS
+boys	144	50	Champ. Round 1	0	F	3-0	Daniel	Resa	Golden West High School	Cooper	Ortega	Liberty Madera
+boys	144	51	Champ. Round 1	0	F	9-2	Caden	Cooper	Cabrillo HS	Joshua	Villareal	Mt. Whitney HS
+boys	144	52	Champ. Round 1	0	D	10-6	Ameer	Mohammed	Tulare Western HS	Brian	Carmona	Dinuba HS
+boys	144	53	Champ. Round 1	0	F	6-0	Victor	Gonzalez	East Bakersfield	Jess	Cendana	Delano HS
+boys	144	54	Champ. Round 1	0	F	3-0	Nathaniel	Gomez	Hanford HS	Bryan	Bustos	Sunnyside HS
+boys	144	55	Champ. Round 1	0	F	12-1	Von	Winters	Redwood High School	Gabriel	Tavarez	El Diamante HS
+boys	144	224	Quarterfinal	0	F	10-0	Elijah	Sanchez	Highland HS	Arath	Huesca	Corcoran High School
+boys	144	225	Quarterfinal	0	D	9-2	Daniel	Resa	Golden West High School	Caden	Cooper	Cabrillo HS
+boys	144	226	Quarterfinal	0	F	5-4	Victor	Gonzalez	East Bakersfield	Ameer	Mohammed	Tulare Western HS
+boys	144	227	Quarterfinal	0	F	12-2	Von	Winters	Redwood High School	Nathaniel	Gomez	Hanford HS
+boys	144	228	Cons. Round 1	1	F	2-3	Joshua	Villareal	Mt. Whitney HS	Cooper	Ortega	Liberty Madera
+boys	144	229	Cons. Round 1	1	M	15-3	Brian	Carmona	Dinuba HS	Jess	Cendana	Delano HS
+boys	144	230	Cons. Round 1	1	F	10-2	Bryan	Bustos	Sunnyside HS	Gabriel	Tavarez	El Diamante HS
+boys	144	330	Cons. Round 2	1	F	6-0	Nathaniel	Gomez	Hanford HS	Manuel	Martinez Olivera	Santa Maria HS
+boys	144	331	Cons. Round 2	1	F	6-0	Ameer	Mohammed	Tulare Western HS	Joshua	Villareal	Mt. Whitney HS
+boys	144	332	Cons. Round 2	1	D	4-2	Brian	Carmona	Dinuba HS	Caden	Cooper	Cabrillo HS
+boys	144	333	Cons. Round 2	1	F	10-0	Bryan	Bustos	Sunnyside HS	Arath	Huesca	Corcoran High School
+boys	144	479	Semifinal	0	D	8-5	Elijah	Sanchez	Highland HS	Daniel	Resa	Golden West High School
+boys	144	480	Semifinal	0	D	11-9	Von	Winters	Redwood High School	Victor	Gonzalez	East Bakersfield
+boys	144	481	Cons. Round 3	1	T	19-3	Ameer	Mohammed	Tulare Western HS	Nathaniel	Gomez	Hanford HS
+boys	144	482	Cons. Round 3	1	F	3-0	Bryan	Bustos	Sunnyside HS	Brian	Carmona	Dinuba HS
+boys	144	585	Cons. Semi	1	D	6-4	Daniel	Resa	Golden West High School	Ameer	Mohammed	Tulare Western HS
+boys	144	586	Cons. Semi	1	T	19-0	Bryan	Bustos	Sunnyside HS	Victor	Gonzalez	East Bakersfield
+boys	144	837	3rd Place Match	1	D	8-4	Bryan	Bustos	Sunnyside HS	Daniel	Resa	Golden West High School
+boys	144	838	5th Place Match	1	D	3-1	Victor	Gonzalez	East Bakersfield	Ameer	Mohammed	Tulare Western HS
+boys	144	912	1st Place Match	0	D	11-4	Von	Winters	Redwood High School	Elijah	Sanchez	Highland HS
+boys	150	14	Champ. Round 1	0	F	7-2	Adrian	Enriquez	Sunnyside HS	Brandon	Contreras	Dinuba HS
+boys	150	137	Champ. Round 2	0	F	8-1	Ozzy	Silveira	Chowchilla HS	Cash	Covington	Liberty Madera
+boys	150	138	Champ. Round 2	0	F	13-2	Ryan	Mawson	East Bakersfield	Brandon	Sanchez	Tulare Union HS
+boys	150	139	Champ. Round 2	0	T	19-3	Ramon	Leon	Redwood High School	Elijah	Howard	Hanford HS
+boys	150	140	Champ. Round 2	0	M	20-7	Naun	Mendez	Firebaugh HS	Adrian	Enriquez	Sunnyside HS
+boys	150	141	Champ. Round 2	0	T	20-5	Noah	B Mendez	Highland HS	Jesus	Zavala	Tulare Western HS
+boys	150	142	Champ. Round 2	0	F	7-0	Daniel	Larios	Golden West High School	Jancarlos	Miguel Silva	Santa Maria HS
+boys	150	143	Champ. Round 2	0	T	19-3	Nate	Galindo	Dos Palos HS	Ivan	Duran	Delano HS
+boys	150	144	Champ. Round 2	0	D	13-11	Andres	Gonzalez	Bullard High School	Nathaniel	Lopez	Mt. Whitney HS
+boys	150	302	Cons. Round 2	1	F	10-1	Brandon	Contreras	Dinuba HS	Jesus	Zavala	Tulare Western HS
+boys	150	399	Quarterfinal	0	T	17-1	Ozzy	Silveira	Chowchilla HS	Ryan	Mawson	East Bakersfield
+boys	150	400	Quarterfinal	0	M	13-5	Ramon	Leon	Redwood High School	Naun	Mendez	Firebaugh HS
+boys	150	401	Quarterfinal	0	F	3-0	Noah	B Mendez	Highland HS	Daniel	Larios	Golden West High School
+boys	150	402	Quarterfinal	0	T	17-2	Nate	Galindo	Dos Palos HS	Andres	Gonzalez	Bullard High School
+boys	150	403	Cons. Round 3	1	F	6-1	Nathaniel	Lopez	Mt. Whitney HS	Ivan	Duran	Delano HS
+boys	150	404	Cons. Round 3	1	F	5-3	Brandon	Contreras	Dinuba HS	Jancarlos	Miguel Silva	Santa Maria HS
+boys	150	405	Cons. Round 3	1	F	6-0	Adrian	Enriquez	Sunnyside HS	Elijah	Howard	Hanford HS
+boys	150	406	Cons. Round 3	1	F	10-3	Cash	Covington	Liberty Madera	Brandon	Sanchez	Tulare Union HS
+boys	150	545	Cons. Round 4	1	D	5-4	Nathaniel	Lopez	Mt. Whitney HS	Naun	Mendez	Firebaugh HS
+boys	150	546	Cons. Round 4	1	D	11-9	Ryan	Mawson	East Bakersfield	Brandon	Contreras	Dinuba HS
+boys	150	547	Cons. Round 4	1	F	12-7	Andres	Gonzalez	Bullard High School	Adrian	Enriquez	Sunnyside HS
+boys	150	548	Cons. Round 4	1	F	6-0	Cash	Covington	Liberty Madera	Daniel	Larios	Golden West High School
+boys	150	627	Semifinal	0	D	12-6	Ramon	Leon	Redwood High School	Ozzy	Silveira	Chowchilla HS
+boys	150	628	Semifinal	0	F	3-0	Nate	Galindo	Dos Palos HS	Noah	B Mendez	Highland HS
+boys	150	629	Cons. Round 5	1	F	5-0	Nathaniel	Lopez	Mt. Whitney HS	Ryan	Mawson	East Bakersfield
+boys	150	630	Cons. Round 5	1	F	3-0	Cash	Covington	Liberty Madera	Andres	Gonzalez	Bullard High School
+boys	150	716	Cons. Semi	1	F	8-5	Nathaniel	Lopez	Mt. Whitney HS	Noah	B Mendez	Highland HS
+boys	150	717	Cons. Semi	1	T	17-2	Ozzy	Silveira	Chowchilla HS	Cash	Covington	Liberty Madera
+boys	150	843	3rd Place Match	1	M	17-5	Ozzy	Silveira	Chowchilla HS	Nathaniel	Lopez	Mt. Whitney HS
+boys	150	844	5th Place Match	1	FF	0-0	Cash	Covington	Liberty Madera	Noah	B Mendez	Highland HS
+boys	150	914	1st Place Match	0	M	10-0	Ramon	Leon	Redwood High School	Nate	Galindo	Dos Palos HS
+boys	157	15	Champ. Round 1	0	F	8-7	Giovanni	Jimenez	Santa Maria HS	Jose	Ledezma	Orosi HS
+boys	157	16	Champ. Round 1	0	FF	0-0	Jason	Gutierrez	Golden West High School	Anthony	Burciaga	Tulare Western HS
+boys	157	145	Champ. Round 2	0	F	5-0	Benjamin	Smith	Highland HS	Xavier	Sambrano	Dinuba HS
+boys	157	146	Champ. Round 2	0	F	3-2	Airec	Corral	El Diamante HS	Adam	Lopez	Delano HS
+boys	157	147	Champ. Round 2	0	F	11-3	Gambit	Lara	Chavez Collegiate HS	Patrick	Mawson	East Bakersfield
+boys	157	148	Champ. Round 2	0	F	3-0	Jackson	Hefflefinger	Redwood High School	Robert	Wise	Washington Union HS
+boys	157	149	Champ. Round 2	0	F	3-0	Vicente	Guardado	Mt. Whitney HS	Giovanni	Jimenez	Santa Maria HS
+boys	157	150	Champ. Round 2	0	F	10-0	Jeremiah	Rosa	Firebaugh HS	Ezekiel	Rico	Bullard High School
+boys	157	151	Champ. Round 2	0	F	3-0	Ezekiel	Hernandez	Hanford HS	Moises	Hernadez	Delano HS
+boys	157	152	Champ. Round 2	0	F	12-6	Matthew	Munoz	Tulare Union HS	Jason	Gutierrez	Golden West High School
+boys	157	303	Cons. Round 2	1	F	3-0	Jose	Ledezma	Orosi HS	Robert	Wise	Washington Union HS
+boys	157	304	Cons. Round 2	1	FF	0-0	Xavier	Sambrano	Dinuba HS	Anthony	Burciaga	Tulare Western HS
+boys	157	407	Quarterfinal	0	T	15-0	Benjamin	Smith	Highland HS	Airec	Corral	El Diamante HS
+boys	157	408	Quarterfinal	0	D	12-7	Jackson	Hefflefinger	Redwood High School	Gambit	Lara	Chavez Collegiate HS
+boys	157	409	Quarterfinal	0	F	5-4	Jeremiah	Rosa	Firebaugh HS	Vicente	Guardado	Mt. Whitney HS
+boys	157	410	Quarterfinal	0	F	12-1	Matthew	Munoz	Tulare Union HS	Ezekiel	Hernandez	Hanford HS
+boys	157	411	Cons. Round 3	1	F	6-0	Jason	Gutierrez	Golden West High School	Moises	Hernadez	Delano HS
+boys	157	412	Cons. Round 3	1	F	3-0	Ezekiel	Rico	Bullard High School	Giovanni	Jimenez	Santa Maria HS
+boys	157	413	Cons. Round 3	1	F	3-0	Patrick	Mawson	East Bakersfield	Jose	Ledezma	Orosi HS
+boys	157	414	Cons. Round 3	1	FF	0-0	Xavier	Sambrano	Dinuba HS	Adam	Lopez	Delano HS
+boys	157	549	Cons. Round 4	1	F	12-2	Jason	Gutierrez	Golden West High School	Gambit	Lara	Chavez Collegiate HS
+boys	157	550	Cons. Round 4	1	F	6-0	Ezekiel	Rico	Bullard High School	Airec	Corral	El Diamante HS
+boys	157	551	Cons. Round 4	1	FF	0-0	Patrick	Mawson	East Bakersfield	Ezekiel	Hernandez	Hanford HS
+boys	157	552	Cons. Round 4	1	F	6-1	Vicente	Guardado	Mt. Whitney HS	Xavier	Sambrano	Dinuba HS
+boys	157	631	Semifinal	0	F	4-3	Benjamin	Smith	Highland HS	Jackson	Hefflefinger	Redwood High School
+boys	157	632	Semifinal	0	F	5-7	Matthew	Munoz	Tulare Union HS	Jeremiah	Rosa	Firebaugh HS
+boys	157	633	Cons. Round 5	1	F	9-2	Ezekiel	Rico	Bullard High School	Jason	Gutierrez	Golden West High School
+boys	157	634	Cons. Round 5	1	D	11-10	Vicente	Guardado	Mt. Whitney HS	Patrick	Mawson	East Bakersfield
+boys	157	718	Cons. Semi	1	F	3-0	Ezekiel	Rico	Bullard High School	Jeremiah	Rosa	Firebaugh HS
+boys	157	719	Cons. Semi	1	F	3-0	Vicente	Guardado	Mt. Whitney HS	Jackson	Hefflefinger	Redwood High School
+boys	157	849	3rd Place Match	1	T	27-10	Ezekiel	Rico	Bullard High School	Vicente	Guardado	Mt. Whitney HS
+boys	157	850	5th Place Match	1	FF	0-0	Jeremiah	Rosa	Firebaugh HS	Jackson	Hefflefinger	Redwood High School
+boys	157	917	1st Place Match	0	F	12-7	Matthew	Munoz	Tulare Union HS	Benjamin	Smith	Highland HS
+boys	165	17	Champ. Round 1	0	F	8-4	Brody	Rose	Golden West High School	Noah	Plueard	Hanford HS
+boys	165	18	Champ. Round 1	0	F	13-4	Jaden	Guzman	Chavez Collegiate HS	Landin	Dominguez	Mt. Whitney HS
+boys	165	19	Champ. Round 1	0	T	17-2	Liam	Womack	Tulare Union HS	Erik	Ostly	Liberty Madera
+boys	165	153	Champ. Round 2	0	F	3-0	Brody	Rose	Golden West High School	Baldomore	Vargas	Corcoran High School
+boys	165	154	Champ. Round 2	0	D	6-3	Ernest	Huerta III	Bullard High School	Antony	Luna	Sunnyside HS
+boys	165	155	Champ. Round 2	0	F	3-0	Jaden	Guzman	Chavez Collegiate HS	Jose	Gonzalez juarez	Dos Palos HS
+boys	165	156	Champ. Round 2	0	M	14-2	Liam	Womack	Tulare Union HS	Johnathan	Gutierrez	East Bakersfield
+boys	165	159	Champ. Round 2	0	D	8-3	Vadhir	Rios	Delano HS	Francisco	Frausto	Dinuba HS
+boys	165	160	Champ. Round 2	0	F	10-6	Gustavo	Aguirre	Tulare Western HS	Valentin	Herrera	Orosi HS
+boys	165	305	Cons. Round 2	1	F	3-0	Noah	Plueard	Hanford HS	Valentin	Herrera	Orosi HS
+boys	165	415	Quarterfinal	0	F	3-0	Brody	Rose	Golden West High School	Ernest	Huerta III	Bullard High School
+boys	165	416	Quarterfinal	0	M	13-1	Liam	Womack	Tulare Union HS	Jaden	Guzman	Chavez Collegiate HS
+boys	165	417	Quarterfinal	0	F	0-0	Logan	Buell	Mt. Whitney HS	Adrian	Hernandez	Highland HS
+boys	165	418	Quarterfinal	0	F	11-3	Gustavo	Aguirre	Tulare Western HS	Vadhir	Rios	Delano HS
+boys	165	419	Cons. Round 3	1	M	15-5	Noah	Plueard	Hanford HS	Francisco	Frausto	Dinuba HS
+boys	165	420	Cons. Round 3	1	F	6-1	Landin	Dominguez	Mt. Whitney HS	Erik	Ostly	Liberty Madera
+boys	165	421	Cons. Round 3	1	F	3-0	Johnathan	Gutierrez	East Bakersfield	Jose	Gonzalez juarez	Dos Palos HS
+boys	165	422	Cons. Round 3	1	F	6-1	Baldomore	Vargas	Corcoran High School	Antony	Luna	Sunnyside HS
+boys	165	553	Cons. Round 4	1	F	0-0	Noah	Plueard	Hanford HS	Jaden	Guzman	Chavez Collegiate HS
+boys	165	554	Cons. Round 4	1	F	3-0	Landin	Dominguez	Mt. Whitney HS	Ernest	Huerta III	Bullard High School
+boys	165	555	Cons. Round 4	1	F	6-1	Johnathan	Gutierrez	East Bakersfield	Vadhir	Rios	Delano HS
+boys	165	556	Cons. Round 4	1	INJ	0-0	Baldomore	Vargas	Corcoran High School	Adrian	Hernandez	Highland HS
+boys	165	635	Semifinal	0	M	18-10	Liam	Womack	Tulare Union HS	Brody	Rose	Golden West High School
+boys	165	636	Semifinal	0	MF	0-0	Logan	Buell	Mt. Whitney HS	Gustavo	Aguirre	Tulare Western HS
+boys	165	637	Cons. Round 5	1	F	2-7	Landin	Dominguez	Mt. Whitney HS	Noah	Plueard	Hanford HS
+boys	165	638	Cons. Round 5	1	F	9-4	Johnathan	Gutierrez	East Bakersfield	Baldomore	Vargas	Corcoran High School
+boys	165	720	Cons. Semi	1	FF	0-0	Landin	Dominguez	Mt. Whitney HS	Gustavo	Aguirre	Tulare Western HS
+boys	165	721	Cons. Semi	1	F	6-0	Brody	Rose	Golden West High School	Johnathan	Gutierrez	East Bakersfield
+boys	165	855	3rd Place Match	1	F	8-2	Brody	Rose	Golden West High School	Landin	Dominguez	Mt. Whitney HS
+boys	165	856	5th Place Match	1	MF	0-0	Johnathan	Gutierrez	East Bakersfield	Gustavo	Aguirre	Tulare Western HS
+boys	165	920	1st Place Match	0	F	8-2	Liam	Womack	Tulare Union HS	Logan	Buell	Mt. Whitney HS
+boys	175	20	Champ. Round 1	0	T	18-3	Paul	Criado	Mclane HS	Aiden	Ruiz	Golden West High School
+boys	175	21	Champ. Round 1	0	F	5-0	Theodore	Sierra	Golden West High School	Damien	Estrada	Orosi HS
+boys	175	22	Champ. Round 1	0	FF	0-0	Benjamin	Pishing	Liberty Madera	Julian	Pedro	Firebaugh HS
+boys	175	23	Champ. Round 1	0	M	21-11	Aldair	Chavez	Tulare Western HS	Isaac	Sandoval	Sunnyside HS
+boys	175	161	Champ. Round 2	0	F	3-0	Nathan	Salazar	Chavez Collegiate HS	Alexis	Barrios	Hanford HS
+boys	175	162	Champ. Round 2	0	F	10-5	Jose	Escobar	Orosi HS	Damian	Hay	Highland HS
+boys	175	163	Champ. Round 2	0	F	9-8	Damien	Lopez	Dos Palos HS	Paul	Criado	Mclane HS
+boys	175	164	Champ. Round 2	0	D	6-2	Theodore	Sierra	Golden West High School	Samuel	Hoehn	Redwood High School
+boys	175	165	Champ. Round 2	0	F	3-2	Andrew	Benavides	Dinuba HS	Benjamin	Pishing	Liberty Madera
+boys	175	166	Champ. Round 2	0	F	2-11	Joshua	Elias	Corcoran High School	Anthony	Perez	Santa Maria HS
+boys	175	167	Champ. Round 2	0	F	10-2	Marcel	Lopez	Mt. Whitney HS	Idrees	Sulieman	Chowchilla HS
+boys	175	168	Champ. Round 2	0	F	12-1	Noah	Soto	Tulare Union HS	Aldair	Chavez	Tulare Western HS
+boys	175	308	Cons. Round 2	1	F	9-2	Aiden	Ruiz	Golden West High School	Anthony	Perez	Santa Maria HS
+boys	175	309	Cons. Round 2	1	F	3-3	Damien	Estrada	Orosi HS	Benjamin	Pishing	Liberty Madera
+boys	175	310	Cons. Round 2	1	FF	0-0	Samuel	Hoehn	Redwood High School	Julian	Pedro	Firebaugh HS
+boys	175	311	Cons. Round 2	1	MF	0-0	Alexis	Barrios	Hanford HS	Isaac	Sandoval	Sunnyside HS
+boys	175	423	Quarterfinal	0	F	3-0	Nathan	Salazar	Chavez Collegiate HS	Jose	Escobar	Orosi HS
+boys	175	424	Quarterfinal	0	F	6-0	Damien	Lopez	Dos Palos HS	Theodore	Sierra	Golden West High School
+boys	175	425	Quarterfinal	0	F	10-4	Andrew	Benavides	Dinuba HS	Joshua	Elias	Corcoran High School
+boys	175	426	Quarterfinal	0	F	3-0	Noah	Soto	Tulare Union HS	Marcel	Lopez	Mt. Whitney HS
+boys	175	427	Cons. Round 3	1	F	14-1	Aldair	Chavez	Tulare Western HS	Idrees	Sulieman	Chowchilla HS
+boys	175	428	Cons. Round 3	1	F	6-3	Aiden	Ruiz	Golden West High School	Damien	Estrada	Orosi HS
+boys	175	429	Cons. Round 3	1	D	9-6	Paul	Criado	Mclane HS	Samuel	Hoehn	Redwood High School
+boys	175	430	Cons. Round 3	1	F	5-0	Damian	Hay	Highland HS	Alexis	Barrios	Hanford HS
+boys	175	557	Cons. Round 4	1	F	3-0	Theodore	Sierra	Golden West High School	Aldair	Chavez	Tulare Western HS
+boys	175	558	Cons. Round 4	1	T	23-3	Aiden	Ruiz	Golden West High School	Jose	Escobar	Orosi HS
+boys	175	559	Cons. Round 4	1	F	2-7	Paul	Criado	Mclane HS	Marcel	Lopez	Mt. Whitney HS
+boys	175	560	Cons. Round 4	1	F	7-11	Damian	Hay	Highland HS	Joshua	Elias	Corcoran High School
+boys	175	639	Semifinal	0	F	13-0	Nathan	Salazar	Chavez Collegiate HS	Damien	Lopez	Dos Palos HS
+boys	175	640	Semifinal	0	F	6-1	Noah	Soto	Tulare Union HS	Andrew	Benavides	Dinuba HS
+boys	175	641	Cons. Round 5	1	D	8-1	Theodore	Sierra	Golden West High School	Aiden	Ruiz	Golden West High School
+boys	175	642	Cons. Round 5	1	T	18-3	Paul	Criado	Mclane HS	Damian	Hay	Highland HS
+boys	175	722	Cons. Semi	1	F	9-8	Theodore	Sierra	Golden West High School	Andrew	Benavides	Dinuba HS
+boys	175	723	Cons. Semi	1	D	15-12	Paul	Criado	Mclane HS	Damien	Lopez	Dos Palos HS
+boys	175	861	3rd Place Match	1	FF	0-0	Theodore	Sierra	Golden West High School	Paul	Criado	Mclane HS
+boys	175	862	5th Place Match	1	F	6-0	Damien	Lopez	Dos Palos HS	Andrew	Benavides	Dinuba HS
+boys	175	921	1st Place Match	0	F	3-0	Noah	Soto	Tulare Union HS	Nathan	Salazar	Chavez Collegiate HS
+boys	190	24	Champ. Round 1	0	F	16-6	Zayden	Alderete	Highland HS	Oscar	Pasillas	Tulare Union HS
+boys	190	25	Champ. Round 1	0	F	3-0	Nicholas	Rendon	Liberty Madera	Jesse	Baker	Chowchilla HS
+boys	190	169	Champ. Round 2	0	D	8-7	Jayden	Castro	Tulare Western HS	Zayden	Alderete	Highland HS
+boys	190	170	Champ. Round 2	0	F	3-0	Jonathan	Serna	Chavez Collegiate HS	Henry	Todd	Hanford HS
+boys	190	171	Champ. Round 2	0	F	6-1	Fernando	Escobedo	Dos Palos HS	Jaime	Camacho	Golden West High School
+boys	190	172	Champ. Round 2	0	F	3-0	David	Chavez	Washington Union HS	Nicholas	Rendon	Liberty Madera
+boys	190	173	Champ. Round 2	0	F	17-3	Logan	Oregon	Redwood High School	Jaevelle	Johnson	Golden West High School
+boys	190	174	Champ. Round 2	0	F	13-16	Andrid	Moreno Sanchez	Firebaugh HS	Lorenzo	Escobedo	East Bakersfield
+boys	190	175	Champ. Round 2	0	F	3-0	Jacoby	Darden	Sunnyside HS	Adrian	Flores	Delano HS
+boys	190	176	Champ. Round 2	0	F	8-8	Ramon	Villagomez	Corcoran High School	Hugo	Martinez	Santa Maria HS
+boys	190	312	Cons. Round 2	1	F	5-3	Hugo	Martinez	Santa Maria HS	Oscar	Pasillas	Tulare Union HS
+boys	190	313	Cons. Round 2	1	F	7-3	Jesse	Baker	Chowchilla HS	Jaevelle	Johnson	Golden West High School
+boys	190	431	Quarterfinal	0	F	6-2	Jayden	Castro	Tulare Western HS	Jonathan	Serna	Chavez Collegiate HS
+boys	190	432	Quarterfinal	0	F	8-6	David	Chavez	Washington Union HS	Fernando	Escobedo	Dos Palos HS
+boys	190	433	Quarterfinal	0	T	22-6	Logan	Oregon	Redwood High School	Andrid	Moreno Sanchez	Firebaugh HS
+boys	190	434	Quarterfinal	0	F	3-0	Ramon	Villagomez	Corcoran High School	Jacoby	Darden	Sunnyside HS
+boys	190	435	Cons. Round 3	1	F	9-0	Hugo	Martinez	Santa Maria HS	Adrian	Flores	Delano HS
+boys	190	436	Cons. Round 3	1	F	3-3	Lorenzo	Escobedo	East Bakersfield	Jesse	Baker	Chowchilla HS
+boys	190	437	Cons. Round 3	1	F	3-0	Nicholas	Rendon	Liberty Madera	Jaime	Camacho	Golden West High School
+boys	190	438	Cons. Round 3	1	F	10-0	Zayden	Alderete	Highland HS	Henry	Todd	Hanford HS
+boys	190	561	Cons. Round 4	1	F	5-2	Hugo	Martinez	Santa Maria HS	Fernando	Escobedo	Dos Palos HS
+boys	190	562	Cons. Round 4	1	F	4-0	Lorenzo	Escobedo	East Bakersfield	Jonathan	Serna	Chavez Collegiate HS
+boys	190	563	Cons. Round 4	1	F	3-0	Nicholas	Rendon	Liberty Madera	Jacoby	Darden	Sunnyside HS
+boys	190	564	Cons. Round 4	1	M	14-5	Andrid	Moreno Sanchez	Firebaugh HS	Zayden	Alderete	Highland HS
+boys	190	643	Semifinal	0	D	5-3	David	Chavez	Washington Union HS	Jayden	Castro	Tulare Western HS
+boys	190	644	Semifinal	0	F	3-0	Logan	Oregon	Redwood High School	Ramon	Villagomez	Corcoran High School
+boys	190	645	Cons. Round 5	1	F	11-8	Lorenzo	Escobedo	East Bakersfield	Hugo	Martinez	Santa Maria HS
+boys	190	646	Cons. Round 5	1	F	9-8	Nicholas	Rendon	Liberty Madera	Andrid	Moreno Sanchez	Firebaugh HS
+boys	190	724	Cons. Semi	1	D	10-7	Lorenzo	Escobedo	East Bakersfield	Ramon	Villagomez	Corcoran High School
+boys	190	725	Cons. Semi	1	F	3-0	Jayden	Castro	Tulare Western HS	Nicholas	Rendon	Liberty Madera
+boys	190	867	3rd Place Match	1	F	4-1	Jayden	Castro	Tulare Western HS	Lorenzo	Escobedo	East Bakersfield
+boys	190	868	5th Place Match	1	F	11-0	Nicholas	Rendon	Liberty Madera	Ramon	Villagomez	Corcoran High School
+boys	190	924	1st Place Match	0	T	17-2	Logan	Oregon	Redwood High School	David	Chavez	Washington Union HS
+boys	215	56	Champ. Round 1	0	F	7-0	Justin	Hurd	Dos Palos HS	Logan	Gomez Hernandez	Chowchilla HS
+boys	215	57	Champ. Round 1	0	F	10-3	Jeremiah	McDaniel	Hanford HS	Bryant	Molina	Corcoran High School
+boys	215	58	Champ. Round 1	0	F	8-4	Nikolai	Balagot	El Diamante HS	Braylen	Goree	Tulare Union HS
+boys	215	59	Champ. Round 1	0	F	6-1	Bentley	Rivas	Mt. Whitney HS	JJ	Moran	Selma HS
+boys	215	60	Champ. Round 1	0	T	15-0	Jordan	Rodriguez	Chavez Collegiate HS	Abel	Zavalza	Washington Union HS
+boys	215	61	Champ. Round 1	0	F	3-0	Djinn	Garcia-Barrimond	Bullard High School	Zavian	Baltazar	Delano HS
+boys	215	62	Champ. Round 1	0	F	11-3	Samuel	Servin	Tulare Western HS	Anthony	Baeza	Firebaugh HS
+boys	215	231	Quarterfinal	0	F	3-0	Justin	Hurd	Dos Palos HS	Jeremiah	McDaniel	Hanford HS
+boys	215	232	Quarterfinal	0	F	5-3	Bentley	Rivas	Mt. Whitney HS	Nikolai	Balagot	El Diamante HS
+boys	215	233	Quarterfinal	0	M	9-1	Jordan	Rodriguez	Chavez Collegiate HS	Mathew	Casillas	Highland HS
+boys	215	234	Quarterfinal	0	F	3-1	Samuel	Servin	Tulare Western HS	Djinn	Garcia-Barrimond	Bullard High School
+boys	215	235	Cons. Round 1	1	F	7-6	Logan	Gomez Hernandez	Chowchilla HS	Bryant	Molina	Corcoran High School
+boys	215	236	Cons. Round 1	1	T	19-3	Braylen	Goree	Tulare Union HS	JJ	Moran	Selma HS
+boys	215	237	Cons. Round 1	1	T	18-3	Anthony	Baeza	Firebaugh HS	Zavian	Baltazar	Delano HS
+boys	215	334	Cons. Round 2	1	F	6-0	Djinn	Garcia-Barrimond	Bullard High School	Logan	Gomez Hernandez	Chowchilla HS
+boys	215	335	Cons. Round 2	1	F	5-3	Mathew	Casillas	Highland HS	Braylen	Goree	Tulare Union HS
+boys	215	336	Cons. Round 2	1	F	1-3	Abel	Zavalza	Washington Union HS	Nikolai	Balagot	El Diamante HS
+boys	215	337	Cons. Round 2	1	F	7-0	Anthony	Baeza	Firebaugh HS	Jeremiah	McDaniel	Hanford HS
+boys	215	483	Semifinal	0	F	3-0	Justin	Hurd	Dos Palos HS	Bentley	Rivas	Mt. Whitney HS
+boys	215	484	Semifinal	0	F	4-0	Samuel	Servin	Tulare Western HS	Jordan	Rodriguez	Chavez Collegiate HS
+boys	215	485	Cons. Round 3	1	D	14-11	Mathew	Casillas	Highland HS	Djinn	Garcia-Barrimond	Bullard High School
+boys	215	486	Cons. Round 3	1	F	3-0	Anthony	Baeza	Firebaugh HS	Abel	Zavalza	Washington Union HS
+boys	215	587	Cons. Semi	1	F	3-0	Bentley	Rivas	Mt. Whitney HS	Mathew	Casillas	Highland HS
+boys	215	588	Cons. Semi	1	F	3-0	Anthony	Baeza	Firebaugh HS	Jordan	Rodriguez	Chavez Collegiate HS
+boys	215	873	3rd Place Match	1	M	8-0	Anthony	Baeza	Firebaugh HS	Bentley	Rivas	Mt. Whitney HS
+boys	215	874	5th Place Match	1	F	7-0	Jordan	Rodriguez	Chavez Collegiate HS	Mathew	Casillas	Highland HS
+boys	215	927	1st Place Match	0	F	7-0	Justin	Hurd	Dos Palos HS	Samuel	Servin	Tulare Western HS
+boys	285	177	Champ. Round 2	0	F	9-2	Vicente	Cardoza	Firebaugh HS	Danny	Ornelas	Bullard High School
+boys	285	178	Champ. Round 2	0	F	11-2	Gabriel	Pena	Golden West High School	Caden	Palapuz	Delano HS
+boys	285	179	Champ. Round 2	0	D	8-6	Logan	Ortega	Orosi HS	Benjamin	Vera	Selma HS
+boys	285	180	Champ. Round 2	0	F	3-0	Xander	Marquez	Hanford HS	Rafael	Sanchez Rivera	Tulare Union HS
+boys	285	181	Champ. Round 2	0	F	5-0	Elijah	Hyder	East Bakersfield	Josiah	Garcia	Chavez Collegiate HS
+boys	285	182	Champ. Round 2	0	F	1-7	Taylor	Holt	Sunnyside HS	Royce	Ramirez	Redwood High School
+boys	285	183	Champ. Round 2	0	F	3-0	Orlando	Esquivel	Dos Palos HS	Jackson	Slayton	Liberty Madera
+boys	285	184	Champ. Round 2	0	F	10-1	Luke	Toone	Corcoran High School	Cade	Mustin	Mt. Whitney HS
+boys	285	439	Quarterfinal	0	F	3-0	Vicente	Cardoza	Firebaugh HS	Gabriel	Pena	Golden West High School
+boys	285	440	Quarterfinal	0	F	2-0	Logan	Ortega	Orosi HS	Xander	Marquez	Hanford HS
+boys	285	441	Quarterfinal	0	F	3-0	Elijah	Hyder	East Bakersfield	Taylor	Holt	Sunnyside HS
+boys	285	442	Quarterfinal	0	F	3-0	Luke	Toone	Corcoran High School	Orlando	Esquivel	Dos Palos HS
+boys	285	443	Cons. Round 3	1	F	3-0	Jackson	Slayton	Liberty Madera	Cade	Mustin	Mt. Whitney HS
+boys	285	444	Cons. Round 3	1	F	3-0	Josiah	Garcia	Chavez Collegiate HS	Royce	Ramirez	Redwood High School
+boys	285	445	Cons. Round 3	1	F	10-0	Benjamin	Vera	Selma HS	Rafael	Sanchez Rivera	Tulare Union HS
+boys	285	446	Cons. Round 3	1	F	4-7	Caden	Palapuz	Delano HS	Danny	Ornelas	Bullard High School
+boys	285	565	Cons. Round 4	1	F	3-0	Xander	Marquez	Hanford HS	Jackson	Slayton	Liberty Madera
+boys	285	566	Cons. Round 4	1	F	3-0	Josiah	Garcia	Chavez Collegiate HS	Gabriel	Pena	Golden West High School
+boys	285	567	Cons. Round 4	1	F	3-0	Benjamin	Vera	Selma HS	Orlando	Esquivel	Dos Palos HS
+boys	285	568	Cons. Round 4	1	F	8-0	Caden	Palapuz	Delano HS	Taylor	Holt	Sunnyside HS
+boys	285	647	Semifinal	0	F	0-3	Vicente	Cardoza	Firebaugh HS	Logan	Ortega	Orosi HS
+boys	285	648	Semifinal	0	F	3-0	Luke	Toone	Corcoran High School	Elijah	Hyder	East Bakersfield
+boys	285	649	Cons. Round 5	1	F	3-0	Josiah	Garcia	Chavez Collegiate HS	Xander	Marquez	Hanford HS
+boys	285	650	Cons. Round 5	1	F	8-3	Benjamin	Vera	Selma HS	Caden	Palapuz	Delano HS
+boys	285	726	Cons. Semi	1	F	3-0	Josiah	Garcia	Chavez Collegiate HS	Elijah	Hyder	East Bakersfield
+boys	285	727	Cons. Semi	1	D	1-0	Logan	Ortega	Orosi HS	Benjamin	Vera	Selma HS
+boys	285	893	3rd Place Match	1	F	3-0	Josiah	Garcia	Chavez Collegiate HS	Logan	Ortega	Orosi HS
+boys	285	894	5th Place Match	1	F	6-0	Elijah	Hyder	East Bakersfield	Benjamin	Vera	Selma HS
+boys	285	929	1st Place Match	0	F	10-1	Vicente	Cardoza	Firebaugh HS	Luke	Toone	Corcoran High School
+girls	100	63	Champ. Round 1	0	T	21-2	Mia	Hernandez	Colony	Violeta	Madrigal	Porterville
+girls	100	64	Champ. Round 1	0	F	3-0	Kaileen	Robles	Tulare Union	Aaliyah	Mota	El Diamante
+girls	100	65	Champ. Round 1	0	F	5-3	Ariel	Moua	Clovis East	Aaliyah	Jordan Velasco	Chavez
+girls	100	66	Champ. Round 1	0	F	3-0	Liseth	Beltran	Bullard	Ximena	Rodriguez	Dos Palos
+girls	100	67	Champ. Round 1	0	F	3-0	Esmarie	Puentes	Santa Maria	Kalani	Maciel	Tulare Western
+girls	100	68	Champ. Round 1	0	F	3-1	Jennifer	Lopez	Delano	Mia	Ramos	Golden West
+girls	100	69	Champ. Round 1	0	F	3-0	Ariannie	Lopez	Highland	Emily	Yang	Sunnyside
+girls	100	70	Champ. Round 1	0	F	11-0	Zada	Contreras	Sanger HS	Delilah	Schmitt	Hanford
+girls	100	238	Quarterfinal	0	F	15-3	Mia	Hernandez	Colony	Kaileen	Robles	Tulare Union
+girls	100	239	Quarterfinal	0	F	6-1	Ariel	Moua	Clovis East	Liseth	Beltran	Bullard
+girls	100	240	Quarterfinal	0	F	3-0	Esmarie	Puentes	Santa Maria	Jennifer	Lopez	Delano
+girls	100	241	Quarterfinal	0	F	7-0	Zada	Contreras	Sanger HS	Ariannie	Lopez	Highland
+girls	100	242	Cons. Round 1	1	F	7-3	Aaliyah	Mota	El Diamante	Violeta	Madrigal	Porterville
+girls	100	243	Cons. Round 1	1	F	3-0	Aaliyah	Jordan Velasco	Chavez	Ximena	Rodriguez	Dos Palos
+girls	100	244	Cons. Round 1	1	D	9-2	Mia	Ramos	Golden West	Kalani	Maciel	Tulare Western
+girls	100	245	Cons. Round 1	1	F	5-0	Delilah	Schmitt	Hanford	Emily	Yang	Sunnyside
+girls	100	338	Cons. Round 2	1	F	8-0	Ariannie	Lopez	Highland	Aaliyah	Mota	El Diamante
+girls	100	339	Cons. Round 2	1	F	9-3	Jennifer	Lopez	Delano	Aaliyah	Jordan Velasco	Chavez
+girls	100	340	Cons. Round 2	1	F	3-0	Liseth	Beltran	Bullard	Mia	Ramos	Golden West
+girls	100	341	Cons. Round 2	1	F	4-3	Kaileen	Robles	Tulare Union	Delilah	Schmitt	Hanford
+girls	100	487	Semifinal	0	F	16-3	Mia	Hernandez	Colony	Ariel	Moua	Clovis East
+girls	100	488	Semifinal	0	D	5-0	Zada	Contreras	Sanger HS	Esmarie	Puentes	Santa Maria
+girls	100	489	Cons. Round 3	1	F	9-3	Ariannie	Lopez	Highland	Jennifer	Lopez	Delano
+girls	100	490	Cons. Round 3	1	T	22-6	Liseth	Beltran	Bullard	Kaileen	Robles	Tulare Union
+girls	100	589	Cons. Semi	1	T	16-1	Ariel	Moua	Clovis East	Ariannie	Lopez	Highland
+girls	100	590	Cons. Semi	1	F	3-0	Esmarie	Puentes	Santa Maria	Liseth	Beltran	Bullard
+girls	100	804	3rd Place Match	1	F	10-0	Esmarie	Puentes	Santa Maria	Ariel	Moua	Clovis East
+girls	100	805	5th Place Match	1	M	10-0	Liseth	Beltran	Bullard	Ariannie	Lopez	Highland
+girls	100	901	1st Place Match	0	T	21-3	Mia	Hernandez	Colony	Zada	Contreras	Sanger HS
+girls	105	71	Champ. Round 1	0	F	12-3	Camila	Robles Alcazar	Colony	Mikayla	Tello	El Diamante
+girls	105	246	Quarterfinal	0	F	11-0	Carlie	Williams	Golden West	Annalee	Guzman	Hanford
+girls	105	247	Quarterfinal	0	F	4-0	Soila	Torres	Santa Maria	Alicia	Hurtado	Sunnyside
+girls	105	248	Quarterfinal	0	F	3-0	ELLIE	HERNANDEZ	Redwood	Ava	Villa	Tulare Union
+girls	105	249	Quarterfinal	0	F	3-0	Camila	Robles Alcazar	Colony	Zoe	Gonzalez	Tulare Western
+girls	105	342	Cons. Round 2	1	D	9-2	Mikayla	Tello	El Diamante	Annalee	Guzman	Hanford
+girls	105	491	Semifinal	0	F	12-1	Carlie	Williams	Golden West	Soila	Torres	Santa Maria
+girls	105	492	Semifinal	0	F	8-0	ELLIE	HERNANDEZ	Redwood	Camila	Robles Alcazar	Colony
+girls	105	493	Cons. Round 3	1	D	14-7	Ava	Villa	Tulare Union	Zoe	Gonzalez	Tulare Western
+girls	105	494	Cons. Round 3	1	F	5-14	Alicia	Hurtado	Sunnyside	Mikayla	Tello	El Diamante
+girls	105	591	Cons. Semi	1	F	0-0	Soila	Torres	Santa Maria	Ava	Villa	Tulare Union
+girls	105	592	Cons. Semi	1	F	3-3	Camila	Robles Alcazar	Colony	Alicia	Hurtado	Sunnyside
+girls	105	810	3rd Place Match	1	F	12-0	Camila	Robles Alcazar	Colony	Soila	Torres	Santa Maria
+girls	105	811	5th Place Match	1	MF	0-0	Ava	Villa	Tulare Union	Alicia	Hurtado	Sunnyside
+girls	105	903	1st Place Match	0	F	10-0	ELLIE	HERNANDEZ	Redwood	Carlie	Williams	Golden West
+girls	110	26	Champ. Round 1	0	F	3-6	Nancy	Salvador	Santa Maria	Stella	Marquez	Tulare Western
+girls	110	27	Champ. Round 1	0	F	3-0	Lesley	Cervantes	Delano	Aaliyah	Manriquez	El Diamante
+girls	110	28	Champ. Round 1	0	F	10-0	Jaylene	Reyes	Sanger HS	Olivia	Pepper	Liberty Madera
+girls	110	29	Champ. Round 1	0	F	3-0	Brenda	Hernandez	Colony	Yocelin	Martinez	Porterville
+girls	110	30	Champ. Round 1	0	F	7-0	Miranda	Lopez	Selma	Natalie	Macias	Chavez
+girls	110	185	Champ. Round 2	0	T	19-4	Kayliegh	Fernandez	Golden West	Nancy	Salvador	Santa Maria
+girls	110	186	Champ. Round 2	0	F	3-1	Jaylene	Reyes	Sanger HS	Lesley	Cervantes	Delano
+girls	110	187	Champ. Round 2	0	F	3-0	Brenda	Hernandez	Colony	Hailey	Cabral	Hilmar
+girls	110	188	Champ. Round 2	0	F	3-0	MIA	CARO	Redwood	Leo	Dine	Mclane
+girls	110	189	Champ. Round 2	0	F	3-0	Kimberlynn	Rosario	Bakersfield	Brooklyn	Loera	Selma
+girls	110	190	Champ. Round 2	0	F	3-0	Genesis	Covarubias	Hanford	Fatima	Goncalaves	Dos Palos
+girls	110	191	Champ. Round 2	0	F	6-0	Elizabeth	Gomez	Chowchilla	Destiny	Morales	Dinuba
+girls	110	192	Champ. Round 2	0	F	2-0	Miranda	Gutierrez Padilla	Highland	Miranda	Lopez	Selma
+girls	110	193	Cons. Round 1	1	INJ	0-0	Aaliyah	Manriquez	El Diamante	Olivia	Pepper	Liberty Madera
+girls	110	314	Cons. Round 2	1	T	18-2	Miranda	Lopez	Selma	Stella	Marquez	Tulare Western
+girls	110	315	Cons. Round 2	1	F	3-0	Destiny	Morales	Dinuba	Aaliyah	Manriquez	El Diamante
+girls	110	316	Cons. Round 2	1	F	7-6	Yocelin	Martinez	Porterville	Fatima	Goncalaves	Dos Palos
+girls	110	317	Cons. Round 2	1	F	10-1	Nancy	Salvador	Santa Maria	Natalie	Macias	Chavez
+girls	110	447	Quarterfinal	0	F	9-2	Kayliegh	Fernandez	Golden West	Jaylene	Reyes	Sanger HS
+girls	110	448	Quarterfinal	0	F	3-2	MIA	CARO	Redwood	Brenda	Hernandez	Colony
+girls	110	449	Quarterfinal	0	F	3-0	Kimberlynn	Rosario	Bakersfield	Genesis	Covarubias	Hanford
+girls	110	450	Quarterfinal	0	F	3-0	Miranda	Gutierrez Padilla	Highland	Elizabeth	Gomez	Chowchilla
+girls	110	451	Cons. Round 3	1	F	8-1	Miranda	Lopez	Selma	Destiny	Morales	Dinuba
+girls	110	452	Cons. Round 3	1	F	3-0	Brooklyn	Loera	Selma	Yocelin	Martinez	Porterville
+girls	110	453	Cons. Round 3	1	F	6-0	Hailey	Cabral	Hilmar	Leo	Dine	Mclane
+girls	110	454	Cons. Round 3	1	F	6-5	Nancy	Salvador	Santa Maria	Lesley	Cervantes	Delano
+girls	110	569	Cons. Round 4	1	F	5-3	Brenda	Hernandez	Colony	Miranda	Lopez	Selma
+girls	110	570	Cons. Round 4	1	F	3-0	Jaylene	Reyes	Sanger HS	Brooklyn	Loera	Selma
+girls	110	571	Cons. Round 4	1	F	10-0	Elizabeth	Gomez	Chowchilla	Hailey	Cabral	Hilmar
+girls	110	572	Cons. Round 4	1	F	9-2	Nancy	Salvador	Santa Maria	Genesis	Covarubias	Hanford
+girls	110	651	Semifinal	0	T	16-1	Kayliegh	Fernandez	Golden West	MIA	CARO	Redwood
+girls	110	652	Semifinal	0	D	3-0	Kimberlynn	Rosario	Bakersfield	Miranda	Gutierrez Padilla	Highland
+girls	110	653	Cons. Round 5	1	F	10-9	Jaylene	Reyes	Sanger HS	Brenda	Hernandez	Colony
+girls	110	654	Cons. Round 5	1	F	3-0	Elizabeth	Gomez	Chowchilla	Nancy	Salvador	Santa Maria
+girls	110	728	Cons. Semi	1	F	3-0	Miranda	Gutierrez Padilla	Highland	Jaylene	Reyes	Sanger HS
+girls	110	729	Cons. Semi	1	D	5-0	MIA	CARO	Redwood	Elizabeth	Gomez	Chowchilla
+girls	110	816	3rd Place Match	1	M	14-4	Miranda	Gutierrez Padilla	Highland	MIA	CARO	Redwood
+girls	110	817	5th Place Match	1	D	12-6	Elizabeth	Gomez	Chowchilla	Jaylene	Reyes	Sanger HS
+girls	110	905	1st Place Match	0	M	16-4	Kayliegh	Fernandez	Golden West	Kimberlynn	Rosario	Bakersfield
+girls	115	72	Champ. Round 1	0	D	7-4	Erandy	Moras	Santa Maria	Stephanie	Cervantes	Delano
+girls	115	73	Champ. Round 1	0	F	11-2	Pershepanie	Ramirez	El Diamante	Josilyn	Losoya	Bullard
+girls	115	74	Champ. Round 1	0	F	3-0	Bella	Reyes	Highland	Chloe	Moua	Clovis East
+girls	115	75	Champ. Round 1	0	F	5-0	Sophia	Azevedo	Hilmar	Emma	Rendon	Liberty Madera
+girls	115	76	Champ. Round 1	0	F	9-2	Erinn	Sepsey	Golden West	Lillian	Ellis	Sanger HS
+girls	115	77	Champ. Round 1	0	F	6-1	Nahomi	Ventura	Sunnyside	Ruby	Diaz	Selma
+girls	115	250	Quarterfinal	0	F	6-0	Pershepanie	Ramirez	El Diamante	Erandy	Moras	Santa Maria
+girls	115	251	Quarterfinal	0	F	10-1	Bella	Reyes	Highland	Emily	Gonzales	Chavez
+girls	115	252	Quarterfinal	0	F	0-8	Erinn	Sepsey	Golden West	Sophia	Azevedo	Hilmar
+girls	115	253	Quarterfinal	0	F	6-1	RIO	RENING	Redwood	Nahomi	Ventura	Sunnyside
+girls	115	254	Cons. Round 1	1	F	7-1	Stephanie	Cervantes	Delano	Josilyn	Losoya	Bullard
+girls	115	255	Cons. Round 1	1	F	3-0	Lillian	Ellis	Sanger HS	Emma	Rendon	Liberty Madera
+girls	115	343	Cons. Round 2	1	D	8-7	Nahomi	Ventura	Sunnyside	Stephanie	Cervantes	Delano
+girls	115	344	Cons. Round 2	1	F	3-0	Chloe	Moua	Clovis East	Sophia	Azevedo	Hilmar
+girls	115	345	Cons. Round 2	1	F	6-0	Emily	Gonzales	Chavez	Lillian	Ellis	Sanger HS
+girls	115	346	Cons. Round 2	1	F	6-0	Erandy	Moras	Santa Maria	Ruby	Diaz	Selma
+girls	115	495	Semifinal	0	F	3-0	Bella	Reyes	Highland	Pershepanie	Ramirez	El Diamante
+girls	115	496	Semifinal	0	F	12-0	RIO	RENING	Redwood	Erinn	Sepsey	Golden West
+girls	115	497	Cons. Round 3	1	F	3-0	Chloe	Moua	Clovis East	Nahomi	Ventura	Sunnyside
+girls	115	498	Cons. Round 3	1	F	6-0	Emily	Gonzales	Chavez	Erandy	Moras	Santa Maria
+girls	115	593	Cons. Semi	1	F	0-6	Pershepanie	Ramirez	El Diamante	Chloe	Moua	Clovis East
+girls	115	594	Cons. Semi	1	D	11-4	Emily	Gonzales	Chavez	Erinn	Sepsey	Golden West
+girls	115	822	3rd Place Match	1	F	6-0	Emily	Gonzales	Chavez	Pershepanie	Ramirez	El Diamante
+girls	115	823	5th Place Match	1	F	5-4	Erinn	Sepsey	Golden West	Chloe	Moua	Clovis East
+girls	115	907	1st Place Match	0	F	9-2	RIO	RENING	Redwood	Bella	Reyes	Highland
+girls	120	31	Champ. Round 1	0	F	3-0	Amber	David	El Diamante	Melanie	Gonzalez-Vizcarra	Chowchilla
+girls	120	32	Champ. Round 1	0	D	16-15	April	Ojeda	Delano	Danna	Delgado	Tulare Western
+girls	120	194	Champ. Round 2	0	F	3-0	GABRIELLE	CARO	Redwood	Amber	David	El Diamante
+girls	120	195	Champ. Round 2	0	F	0-0	Elizabeth	Thao	Sunnyside	Miriam	Herevia	Dinuba
+girls	120	196	Champ. Round 2	0	F	0-0	Alina	Aguilera	Selma	Damaryee	Garcia	Delano
+girls	120	197	Champ. Round 2	0	F	10-1	Emery	German	Dos Palos	Valerie	Gallardo	East Bakersfield
+girls	120	198	Champ. Round 2	0	F	3-0	Genesis	Valdez	Selma	Olivia	Toone	Corcoran
+girls	120	199	Champ. Round 2	0	F	3-0	Madilyn	Sotelo Sanchez	Bakersfield	Emily	Avila	Clovis East
+girls	120	200	Champ. Round 2	0	F	0-0	Diana	Reyes	Santa Maria	Kylie	Swenson	Highland
+girls	120	201	Champ. Round 2	0	F	6-1	Josie	Perez	Golden West	April	Ojeda	Delano
+girls	120	318	Cons. Round 2	1	D	10-7	Melanie	Gonzalez-Vizcarra	Chowchilla	April	Ojeda	Delano
+girls	120	319	Cons. Round 2	1	F	6-0	Amber	David	El Diamante	Danna	Delgado	Tulare Western
+girls	120	455	Quarterfinal	0	F	5-6	Elizabeth	Thao	Sunnyside	GABRIELLE	CARO	Redwood
+girls	120	456	Quarterfinal	0	F	3-0	Emery	German	Dos Palos	Alina	Aguilera	Selma
+girls	120	457	Quarterfinal	0	T	15-0	Genesis	Valdez	Selma	Madilyn	Sotelo Sanchez	Bakersfield
+girls	120	458	Quarterfinal	0	M	11-2	Josie	Perez	Golden West	Diana	Reyes	Santa Maria
+girls	120	459	Cons. Round 3	1	F	3-0	Kylie	Swenson	Highland	Melanie	Gonzalez-Vizcarra	Chowchilla
+girls	120	460	Cons. Round 3	1	F	4-0	Olivia	Toone	Corcoran	Emily	Avila	Clovis East
+girls	120	461	Cons. Round 3	1	F	3-0	Damaryee	Garcia	Delano	Valerie	Gallardo	East Bakersfield
+girls	120	462	Cons. Round 3	1	F	3-0	Miriam	Herevia	Dinuba	Amber	David	El Diamante
+girls	120	573	Cons. Round 4	1	F	9-3	Alina	Aguilera	Selma	Kylie	Swenson	Highland
+girls	120	574	Cons. Round 4	1	F	3-0	GABRIELLE	CARO	Redwood	Olivia	Toone	Corcoran
+girls	120	575	Cons. Round 4	1	F	11-0	Diana	Reyes	Santa Maria	Damaryee	Garcia	Delano
+girls	120	576	Cons. Round 4	1	MF	3-0	Madilyn	Sotelo Sanchez	Bakersfield	Miriam	Herevia	Dinuba
+girls	120	655	Semifinal	0	F	10-14	Elizabeth	Thao	Sunnyside	Emery	German	Dos Palos
+girls	120	656	Semifinal	0	F	4-1	Josie	Perez	Golden West	Genesis	Valdez	Selma
+girls	120	657	Cons. Round 5	1	F	9-3	GABRIELLE	CARO	Redwood	Alina	Aguilera	Selma
+girls	120	658	Cons. Round 5	1	F	3-2	Diana	Reyes	Santa Maria	Madilyn	Sotelo Sanchez	Bakersfield
+girls	120	730	Cons. Semi	1	F	7-0	Genesis	Valdez	Selma	GABRIELLE	CARO	Redwood
+girls	120	731	Cons. Semi	1	F	6-1	Diana	Reyes	Santa Maria	Emery	German	Dos Palos
+girls	120	890	3rd Place Match	1	F	7-9	Diana	Reyes	Santa Maria	Genesis	Valdez	Selma
+girls	120	891	5th Place Match	1	M	11-1	GABRIELLE	CARO	Redwood	Emery	German	Dos Palos
+girls	120	909	1st Place Match	0	T	23-4	Josie	Perez	Golden West	Elizabeth	Thao	Sunnyside
+girls	125	33	Champ. Round 1	0	F	4-3	Guadalupe	Molina	Orosi	Anahi	Zepeda	Selma
+girls	125	34	Champ. Round 1	0	F	4-3	Emzlee	Cabrera	Tulare Union	Aislin	Perez	Delano
+girls	125	35	Champ. Round 1	0	F	3-0	Scarlett	Rios	Sanger HS	McKenna	Duerksen	Golden West
+girls	125	202	Champ. Round 2	0	F	3-0	Nahela	Jamaleddin	Corcoran	Natalie	Ceballos	Porterville
+girls	125	203	Champ. Round 2	0	M	14-5	Guadalupe	Molina	Orosi	Maria	Roman	Santa Maria
+girls	125	204	Champ. Round 2	0	T	22-7	Haylee	Cadena	Highland	Stephanie	Rosado	Tulare Western
+girls	125	205	Champ. Round 2	0	F	6-0	Klaryssa	Rodriguez	El Diamante	Karla	Juarez	East Bakersfield
+girls	125	206	Champ. Round 2	0	F	3-1	Lilly	Plummer	Golden West	Shalya	Suarez	Dinuba
+girls	125	207	Champ. Round 2	0	F	9-2	Emzlee	Cabrera	Tulare Union	Addison	Gonzalez	Hanford
+girls	125	208	Champ. Round 2	0	F	3-0	Karina	Moras	Santa Maria	Sophie	Steele	Dos Palos
+girls	125	209	Champ. Round 2	0	T	19-4	Sapphire	Shafer	Colony	Scarlett	Rios	Sanger HS
+girls	125	320	Cons. Round 2	1	F	6-0	Sophie	Steele	Dos Palos	Anahi	Zepeda	Selma
+girls	125	321	Cons. Round 2	1	F	12-6	Aislin	Perez	Delano	Stephanie	Rosado	Tulare Western
+girls	125	322	Cons. Round 2	1	F	3-2	McKenna	Duerksen	Golden West	Natalie	Ceballos	Porterville
+girls	125	463	Quarterfinal	0	F	3-0	Nahela	Jamaleddin	Corcoran	Guadalupe	Molina	Orosi
+girls	125	464	Quarterfinal	0	F	3-0	Klaryssa	Rodriguez	El Diamante	Haylee	Cadena	Highland
+girls	125	465	Quarterfinal	0	F	13-7	Emzlee	Cabrera	Tulare Union	Lilly	Plummer	Golden West
+girls	125	466	Quarterfinal	0	T	19-4	Sapphire	Shafer	Colony	Karina	Moras	Santa Maria
+girls	125	467	Cons. Round 3	1	F	7-0	Scarlett	Rios	Sanger HS	Sophie	Steele	Dos Palos
+girls	125	468	Cons. Round 3	1	F	4-3	Shalya	Suarez	Dinuba	Addison	Gonzalez	Hanford
+girls	125	469	Cons. Round 3	1	F	3-0	Karla	Juarez	East Bakersfield	Aislin	Perez	Delano
+girls	125	470	Cons. Round 3	1	F	3-0	Maria	Roman	Santa Maria	McKenna	Duerksen	Golden West
+girls	125	577	Cons. Round 4	1	MF	0-0	Scarlett	Rios	Sanger HS	Haylee	Cadena	Highland
+girls	125	578	Cons. Round 4	1	F	10-0	Guadalupe	Molina	Orosi	Shalya	Suarez	Dinuba
+girls	125	579	Cons. Round 4	1	F	5-0	Karina	Moras	Santa Maria	Karla	Juarez	East Bakersfield
+girls	125	580	Cons. Round 4	1	F	6-1	Maria	Roman	Santa Maria	Lilly	Plummer	Golden West
+girls	125	659	Semifinal	0	F	9-0	Klaryssa	Rodriguez	El Diamante	Nahela	Jamaleddin	Corcoran
+girls	125	660	Semifinal	0	T	18-2	Sapphire	Shafer	Colony	Emzlee	Cabrera	Tulare Union
+girls	125	661	Cons. Round 5	1	F	3-6	Guadalupe	Molina	Orosi	Scarlett	Rios	Sanger HS
+girls	125	662	Cons. Round 5	1	F	3-3	Maria	Roman	Santa Maria	Karina	Moras	Santa Maria
+girls	125	732	Cons. Semi	1	F	9-3	Guadalupe	Molina	Orosi	Emzlee	Cabrera	Tulare Union
+girls	125	733	Cons. Semi	1	F	10-0	Maria	Roman	Santa Maria	Nahela	Jamaleddin	Corcoran
+girls	125	834	3rd Place Match	1	F	6-2	Maria	Roman	Santa Maria	Guadalupe	Molina	Orosi
+girls	125	835	5th Place Match	1	F	4-3	Nahela	Jamaleddin	Corcoran	Emzlee	Cabrera	Tulare Union
+girls	125	911	1st Place Match	0	T	20-2	Sapphire	Shafer	Colony	Klaryssa	Rodriguez	El Diamante
+girls	130	79	Champ. Round 1	0	F	7-0	Paige	Wright	Hilmar	Neftali	Rosas	Bakersfield
+girls	130	80	Champ. Round 1	0	F	3-3	Jaylene	Rocha	Highland	America	Garabay	Mclane
+girls	130	81	Champ. Round 1	0	F	3-0	Abril	Beltran	El Diamante	Vanessa	Chavez	Santa Maria
+girls	130	82	Champ. Round 1	0	T	17-2	Nevaeh	Arredondo	Sanger HS	Clara	Zayas	Santa Maria
+girls	130	83	Champ. Round 1	0	F	7-4	Farrah	Mayo	Tulare Union	Linda	Hernandez	Colony
+girls	130	84	Champ. Round 1	0	F	3-0	Adrynah	Moroles	Hanford	Mirella	Villa	Tulare Western
+girls	130	85	Champ. Round 1	0	F	9-1	Khloe	Furlong	Selma	Samantha	Lira	Chavez
+girls	130	256	Quarterfinal	0	F	6-1	Rebekah	Miller	Golden West	Paige	Wright	Hilmar
+girls	130	257	Quarterfinal	0	F	3-0	Jaylene	Rocha	Highland	Abril	Beltran	El Diamante
+girls	130	258	Quarterfinal	0	INJ	3-0	Nevaeh	Arredondo	Sanger HS	Farrah	Mayo	Tulare Union
+girls	130	259	Quarterfinal	0	F	6-1	Khloe	Furlong	Selma	Adrynah	Moroles	Hanford
+girls	130	261	Cons. Round 1	1	F	0-0	Vanessa	Chavez	Santa Maria	America	Garabay	Mclane
+girls	130	262	Cons. Round 1	1	F	3-0	Clara	Zayas	Santa Maria	Linda	Hernandez	Colony
+girls	130	263	Cons. Round 1	1	F	6-0	Samantha	Lira	Chavez	Mirella	Villa	Tulare Western
+girls	130	347	Cons. Round 2	1	F	5-0	Adrynah	Moroles	Hanford	Neftali	Rosas	Bakersfield
+girls	130	348	Cons. Round 2	1	F	7-0	Farrah	Mayo	Tulare Union	Vanessa	Chavez	Santa Maria
+girls	130	349	Cons. Round 2	1	F	3-0	Clara	Zayas	Santa Maria	Abril	Beltran	El Diamante
+girls	130	350	Cons. Round 2	1	F	6-0	Samantha	Lira	Chavez	Paige	Wright	Hilmar
+girls	130	499	Semifinal	0	F	9-2	Rebekah	Miller	Golden West	Jaylene	Rocha	Highland
+girls	130	500	Semifinal	0	D	8-5	Khloe	Furlong	Selma	Nevaeh	Arredondo	Sanger HS
+girls	130	501	Cons. Round 3	1	F	14-18	Adrynah	Moroles	Hanford	Farrah	Mayo	Tulare Union
+girls	130	502	Cons. Round 3	1	M	10-0	Samantha	Lira	Chavez	Clara	Zayas	Santa Maria
+girls	130	595	Cons. Semi	1	F	8-5	Adrynah	Moroles	Hanford	Jaylene	Rocha	Highland
+girls	130	596	Cons. Semi	1	F	8-0	Nevaeh	Arredondo	Sanger HS	Samantha	Lira	Chavez
+girls	130	840	3rd Place Match	1	F	3-0	Nevaeh	Arredondo	Sanger HS	Adrynah	Moroles	Hanford
+girls	130	841	5th Place Match	1	F	7-6	Samantha	Lira	Chavez	Jaylene	Rocha	Highland
+girls	130	913	1st Place Match	0	F	7-2	Khloe	Furlong	Selma	Rebekah	Miller	Golden West
+girls	135	86	Champ. Round 1	0	F	3-0	Alyssa	Gutierrez	Sunnyside	Khloie	Soto	Tulare Union
+girls	135	87	Champ. Round 1	0	F	3-0	BENEDETTA	WEDDELL	Redwood	Heidi	Castillo	Tulare Western
+girls	135	264	Quarterfinal	0	F	6-1	Janali	Gonazalez	Highland	Shaila	Balderas	Santa Maria
+girls	135	265	Quarterfinal	0	F	0-4	Yastalin	Cortez	Santa Maria	Destiny	Juarez	Sanger HS
+girls	135	266	Quarterfinal	0	F	10-1	Alyssa	Gutierrez	Sunnyside	Gabriella	Miller	Golden West
+girls	135	267	Quarterfinal	0	T	18-0	BENEDETTA	WEDDELL	Redwood	Zoe	Acosta	Santa Maria
+girls	135	351	Cons. Round 2	1	F	3-0	Destiny	Juarez	Sanger HS	Khloie	Soto	Tulare Union
+girls	135	352	Cons. Round 2	1	F	1-3	Shaila	Balderas	Santa Maria	Heidi	Castillo	Tulare Western
+girls	135	503	Semifinal	0	F	0-0	Janali	Gonazalez	Highland	Yastalin	Cortez	Santa Maria
+girls	135	504	Semifinal	0	F	4-6	Alyssa	Gutierrez	Sunnyside	BENEDETTA	WEDDELL	Redwood
+girls	135	505	Cons. Round 3	1	D	9-6	Gabriella	Miller	Golden West	Zoe	Acosta	Santa Maria
+girls	135	506	Cons. Round 3	1	F	13-1	Destiny	Juarez	Sanger HS	Shaila	Balderas	Santa Maria
+girls	135	597	Cons. Semi	1	F	16-3	Gabriella	Miller	Golden West	Yastalin	Cortez	Santa Maria
+girls	135	598	Cons. Semi	1	F	6-0	BENEDETTA	WEDDELL	Redwood	Destiny	Juarez	Sanger HS
+girls	135	846	3rd Place Match	1	F	0-3	Gabriella	Miller	Golden West	BENEDETTA	WEDDELL	Redwood
+girls	135	847	5th Place Match	1	F	7-1	Destiny	Juarez	Sanger HS	Yastalin	Cortez	Santa Maria
+girls	135	916	1st Place Match	0	F	6-0	Janali	Gonazalez	Highland	Alyssa	Gutierrez	Sunnyside
+girls	140	88	Champ. Round 1	0	F	9-4	Alondra	Vasquez	Chavez	Kim	Monroy	Selma
+girls	140	89	Champ. Round 1	0	F	3-0	Ingrid	Camacho	Tulare Western	Charlotte	Irwin	Clovis East
+girls	140	90	Champ. Round 1	0	F	0-0	Allora	Escobar	Sunnyside	Jahzarra	Castillo	Selma
+girls	140	268	Quarterfinal	0	F	6-1	Gracyn	Valdez	El Diamante	Alondra	Vasquez	Chavez
+girls	140	269	Quarterfinal	0	F	11-1	Ingrid	Camacho	Tulare Western	Emma	Cabrera	Mclane
+girls	140	270	Quarterfinal	0	F	3-0	Lorena	Gonzalez	Golden West	Suzana	Zuniga	Hanford
+girls	140	271	Quarterfinal	0	F	3-0	Camila	Bernaga	Sanger HS	Allora	Escobar	Sunnyside
+girls	140	353	Cons. Round 2	1	F	3-1	Kim	Monroy	Selma	Allora	Escobar	Sunnyside
+girls	140	354	Cons. Round 2	1	F	4-4	Suzana	Zuniga	Hanford	Charlotte	Irwin	Clovis East
+girls	140	355	Cons. Round 2	1	F	3-0	Alondra	Vasquez	Chavez	Jahzarra	Castillo	Selma
+girls	140	507	Semifinal	0	F	9-1	Gracyn	Valdez	El Diamante	Ingrid	Camacho	Tulare Western
+girls	140	508	Semifinal	0	F	3-0	Camila	Bernaga	Sanger HS	Lorena	Gonzalez	Golden West
+girls	140	509	Cons. Round 3	1	F	9-7	Kim	Monroy	Selma	Suzana	Zuniga	Hanford
+girls	140	510	Cons. Round 3	1	D	12-11	Emma	Cabrera	Mclane	Alondra	Vasquez	Chavez
+girls	140	599	Cons. Semi	1	F	3-0	Ingrid	Camacho	Tulare Western	Kim	Monroy	Selma
+girls	140	600	Cons. Semi	1	F	3-0	Lorena	Gonzalez	Golden West	Emma	Cabrera	Mclane
+girls	140	852	3rd Place Match	1	F	5-8	Lorena	Gonzalez	Golden West	Ingrid	Camacho	Tulare Western
+girls	140	853	5th Place Match	1	F	3-0	Emma	Cabrera	Mclane	Kim	Monroy	Selma
+girls	140	918	1st Place Match	0	F	0-0	Gracyn	Valdez	El Diamante	Camila	Bernaga	Sanger HS
+girls	145	91	Champ. Round 1	0	F	3-0	Seriah	Santibanes	Sanger HS	Khloe	Simental	Bakersfield
+girls	145	92	Champ. Round 1	0	F	3-0	Lillian	Esparza	El Diamante	Alysa	Albarran	Sunnyside
+girls	145	272	Quarterfinal	0	F	3-0	Justine	Perez	Golden West	Donna	Torres	Corcoran
+girls	145	273	Quarterfinal	0	F	3-0	GRICELDA	CARREON	Redwood	Lois	Carmo	Hilmar
+girls	145	274	Quarterfinal	0	F	3-0	Genesis	Tapia	Porterville	Seriah	Santibanes	Sanger HS
+girls	145	275	Quarterfinal	0	F	6-0	Lillian	Esparza	El Diamante	Jazell	Cuellar	Tulare Union
+girls	145	356	Cons. Round 2	1	F	9-2	Khloe	Simental	Bakersfield	Lois	Carmo	Hilmar
+girls	145	357	Cons. Round 2	1	D	8-6	Donna	Torres	Corcoran	Alysa	Albarran	Sunnyside
+girls	145	511	Semifinal	0	F	3-0	Justine	Perez	Golden West	GRICELDA	CARREON	Redwood
+girls	145	512	Semifinal	0	F	3-0	Lillian	Esparza	El Diamante	Genesis	Tapia	Porterville
+girls	145	513	Cons. Round 3	1	F	3-0	Seriah	Santibanes	Sanger HS	Jazell	Cuellar	Tulare Union
+girls	145	514	Cons. Round 3	1	D	9-3	Khloe	Simental	Bakersfield	Donna	Torres	Corcoran
+girls	145	601	Cons. Semi	1	D	7-6	GRICELDA	CARREON	Redwood	Seriah	Santibanes	Sanger HS
+girls	145	602	Cons. Semi	1	F	0-0	Genesis	Tapia	Porterville	Khloe	Simental	Bakersfield
+girls	145	858	3rd Place Match	1	D	10-4	Genesis	Tapia	Porterville	GRICELDA	CARREON	Redwood
+girls	145	859	5th Place Match	1	F	10-0	Seriah	Santibanes	Sanger HS	Khloe	Simental	Bakersfield
+girls	145	921	1st Place Match	0	F	3-0	Justine	Perez	Golden West	Lillian	Esparza	El Diamante
+girls	155	93	Champ. Round 1	0	D	7-0	Jamie	Lockwood	El Diamante	Sonia	Trujillo	Tulare Western
+girls	155	94	Champ. Round 1	0	F	3-0	Joselynn	Luna	Selma	Vaidah	Martinez	Porterville
+girls	155	95	Champ. Round 1	0	F	3-0	Allyana	Reyes	Sanger HS	Hazel	Stuck	Highland
+girls	155	276	Quarterfinal	0	F	13-2	Aurora	Oswald	Colony	Jamie	Lockwood	El Diamante
+girls	155	277	Quarterfinal	0	F	3-0	Ailyn	Becerra	Bakersfield	Jayde	Dominguez	Corcoran
+girls	155	278	Quarterfinal	0	F	6-1	Joselynn	Luna	Selma	Fredicia	Onebunne	Golden West
+girls	155	279	Quarterfinal	0	INJ	0-0	Allyana	Reyes	Sanger HS	Caroline	Jimenez	Dinuba
+girls	155	358	Cons. Round 2	1	FF	0-0	Sonia	Trujillo	Tulare Western	Caroline	Jimenez	Dinuba
+girls	155	359	Cons. Round 2	1	F	4-4	Jayde	Dominguez	Corcoran	Vaidah	Martinez	Porterville
+girls	155	360	Cons. Round 2	1	F	3-0	Jamie	Lockwood	El Diamante	Hazel	Stuck	Highland
+girls	155	515	Semifinal	0	T	19-4	Aurora	Oswald	Colony	Ailyn	Becerra	Bakersfield
+girls	155	516	Semifinal	0	F	7-0	Joselynn	Luna	Selma	Allyana	Reyes	Sanger HS
+girls	155	517	Cons. Round 3	1	F	3-0	Fredicia	Onebunne	Golden West	Sonia	Trujillo	Tulare Western
+girls	155	518	Cons. Round 3	1	D	10-8	Jamie	Lockwood	El Diamante	Jayde	Dominguez	Corcoran
+girls	155	603	Cons. Semi	1	F	7-2	Fredicia	Onebunne	Golden West	Ailyn	Becerra	Bakersfield
+girls	155	604	Cons. Semi	1	F	3-4	Allyana	Reyes	Sanger HS	Jamie	Lockwood	El Diamante
+girls	155	864	3rd Place Match	1	F	3-0	Fredicia	Onebunne	Golden West	Allyana	Reyes	Sanger HS
+girls	155	865	5th Place Match	1	F	5-0	Ailyn	Becerra	Bakersfield	Jamie	Lockwood	El Diamante
+girls	155	922	1st Place Match	0	F	13-2	Aurora	Oswald	Colony	Joselynn	Luna	Selma
+girls	170	96	Champ. Round 1	0	F	7-0	Karla	Cozine	Hilmar	Natalia	Vega Lopez	Sunnyside
+girls	170	97	Champ. Round 1	0	F	3-0	Destiny	Chavez	Golden West	Genesis	Esquivel	Chavez
+girls	170	98	Champ. Round 1	0	F	3-0	Nicole	Melchor	Orosi	Keira	O`Brien	El Diamante
+girls	170	280	Quarterfinal	0	FF	0-0	Italiby	Ramirez	Tulare Western	Angie	Flores	Corcoran
+girls	170	281	Quarterfinal	0	F	6-1	Karla	Cozine	Hilmar	Isabela	Ambriz Jimenez	Bakersfield
+girls	170	282	Quarterfinal	0	FF	0-0	Destiny	Chavez	Golden West	Belinda	Matamoros	Golden West
+girls	170	283	Quarterfinal	0	F	3-0	Nicole	Melchor	Orosi	Destiny	Torres	Corcoran
+girls	170	361	Cons. Round 2	1	F	3-2	Belinda	Matamoros	Golden West	Natalia	Vega Lopez	Sunnyside
+girls	170	362	Cons. Round 2	1	F	7-1	Isabela	Ambriz Jimenez	Bakersfield	Genesis	Esquivel	Chavez
+girls	170	363	Cons. Round 2	1	FF	0-0	Keira	O`Brien	El Diamante	Angie	Flores	Corcoran
+girls	170	519	Semifinal	0	F	3-0	Italiby	Ramirez	Tulare Western	Karla	Cozine	Hilmar
+girls	170	520	Semifinal	0	F	6-1	Destiny	Chavez	Golden West	Nicole	Melchor	Orosi
+girls	170	521	Cons. Round 3	1	F	6-1	Belinda	Matamoros	Golden West	Destiny	Torres	Corcoran
+girls	170	522	Cons. Round 3	1	F	3-0	Keira	O`Brien	El Diamante	Isabela	Ambriz Jimenez	Bakersfield
+girls	170	605	Cons. Semi	1	D	5-0	Belinda	Matamoros	Golden West	Karla	Cozine	Hilmar
+girls	170	606	Cons. Semi	1	F	2-3	Keira	O`Brien	El Diamante	Nicole	Melchor	Orosi
+girls	170	870	3rd Place Match	1	F	8-3	Keira	O`Brien	El Diamante	Belinda	Matamoros	Golden West
+girls	170	871	5th Place Match	1	F	12-3	Nicole	Melchor	Orosi	Karla	Cozine	Hilmar
+girls	170	925	1st Place Match	0	F	5-11	Italiby	Ramirez	Tulare Western	Destiny	Chavez	Golden West
+girls	190	99	Champ. Round 1	0	FF	0-0	Aliz	Navarro	Santa Maria	Sophia	Shafer	El Diamante
+girls	190	100	Champ. Round 1	0	F	3-0	Isabella	Romero	Golden West	Fernanda	Gonzalez	Chavez
+girls	190	101	Champ. Round 1	0	F	4-3	Ava	Rodriguez	Selma	Keiry	Cruz Sanchez	Orosi
+girls	190	102	Champ. Round 1	0	F	1-0	Eliza	Chavez	Bakersfield	Kaitlyn	Lopez	Selma
+girls	190	284	Quarterfinal	0	F	14-1	EMILY	CARVALHO	Redwood	Aliz	Navarro	Santa Maria
+girls	190	285	Quarterfinal	0	F	4-3	Isabella	Romero	Golden West	Ava	Rodriguez	Selma
+girls	190	286	Quarterfinal	0	F	5-2	Arely	Ambriz	Hilmar	Yvonne	Medina	Tulare Western
+girls	190	287	Quarterfinal	0	F	3-0	Roselie	Olea	Bullard	Eliza	Chavez	Bakersfield
+girls	190	288	Cons. Round 1	1	D	7-3	Keiry	Cruz Sanchez	Orosi	Fernanda	Gonzalez	Chavez
+girls	190	364	Cons. Round 2	1	F	0-0	Eliza	Chavez	Bakersfield	Sophia	Shafer	El Diamante
+girls	190	365	Cons. Round 2	1	F	7-0	Yvonne	Medina	Tulare Western	Keiry	Cruz Sanchez	Orosi
+girls	190	366	Cons. Round 2	1	F	6-0	Kaitlyn	Lopez	Selma	Aliz	Navarro	Santa Maria
+girls	190	523	Semifinal	0	F	3-0	EMILY	CARVALHO	Redwood	Isabella	Romero	Golden West
+girls	190	524	Semifinal	0	F	3-0	Roselie	Olea	Bullard	Arely	Ambriz	Hilmar
+girls	190	525	Cons. Round 3	1	D	7-5	Yvonne	Medina	Tulare Western	Eliza	Chavez	Bakersfield
+girls	190	526	Cons. Round 3	1	F	0-0	Ava	Rodriguez	Selma	Kaitlyn	Lopez	Selma
+girls	190	607	Cons. Semi	1	F	3-0	Isabella	Romero	Golden West	Yvonne	Medina	Tulare Western
+girls	190	608	Cons. Semi	1	F	2-4	Arely	Ambriz	Hilmar	Ava	Rodriguez	Selma
+girls	190	876	3rd Place Match	1	T	16-0	Arely	Ambriz	Hilmar	Isabella	Romero	Golden West
+girls	190	877	5th Place Match	1	F	3-0	Ava	Rodriguez	Selma	Yvonne	Medina	Tulare Western
+girls	190	926	1st Place Match	0	F	5-0	EMILY	CARVALHO	Redwood	Roselie	Olea	Bullard
+girls	235	289	Quarterfinal	0	F	3-0	Nevaeh	Baca	Porterville	Valentina	Vega	Highland
+girls	235	290	Quarterfinal	0	F	3-0	Tiffany	Jones	Golden West	Lesly	Beltran	Tulare Western
+girls	235	527	Semifinal	0	F	5-0	Dayanna	Aguayo	Bakersfield	Nevaeh	Baca	Porterville
+girls	235	528	Semifinal	0	F	3-0	Isabele	Biggs	El Diamante	Tiffany	Jones	Golden West
+girls	235	609	Cons. Semi	1	F	6-0	Nevaeh	Baca	Porterville	Lesly	Beltran	Tulare Western
+girls	235	610	Cons. Semi	1	F	3-0	Tiffany	Jones	Golden West	Valentina	Vega	Highland
+girls	235	882	3rd Place Match	1	F	5-0	Nevaeh	Baca	Porterville	Tiffany	Jones	Golden West
+girls	235	883	5th Place Match	1	FF	0-0	Valentina	Vega	Highland	Lesly	Beltran	Tulare Western
+girls	235	928	1st Place Match	0	F	3-0	Dayanna	Aguayo	Bakersfield	Isabele	Biggs	El Diamante

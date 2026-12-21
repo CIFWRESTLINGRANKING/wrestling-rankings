@@ -1,0 +1,459 @@
+# event: 10th Annual Rod Gaines Invitational (Tokay High School, Lodi)
+# date: 2026-12-05
+# source: flowrestling event-hub 16323543, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	F	10-0	Chase	Hernandez	Pioneer  (Woodland)	Richard	Presley	Bear Creek
+boys	106	2	Champ. Round 1	0	F	6-1	Jaxson	Gomez	Hughson	Kyler	Richter	Lodi
+boys	106	69	Quarterfinal	0	F	3-0	Jonathan-Tyler	Morimoto	Sierra  (Manteca)	Chase	Hernandez	Pioneer  (Woodland)
+boys	106	70	Quarterfinal	0	F	3-0	Tytus	Bongcaron	Tokay	Mason	Van Rys	Sonora  (Sonora)
+boys	106	71	Quarterfinal	0	T	17-2	Kai	Phimmasone	Whitney	Noel	Lava	Lathrop
+boys	106	72	Quarterfinal	0	F	6-0	Jacob	Her	Stagg (Amos Alonzo)	Jaxson	Gomez	Hughson
+boys	106	176	Cons. Round 2	1	F	3-0	Jaxson	Gomez	Hughson	Richard	Presley	Bear Creek
+boys	106	177	Cons. Round 2	1	F	3-0	Chase	Hernandez	Pioneer  (Woodland)	Kyler	Richter	Lodi
+boys	106	265	Semifinal	0	F	3-0	Tytus	Bongcaron	Tokay	Jonathan-Tyler	Morimoto	Sierra  (Manteca)
+boys	106	266	Semifinal	0	D	12-7	Kai	Phimmasone	Whitney	Jacob	Her	Stagg (Amos Alonzo)
+boys	106	267	Cons. Round 3	1	D	9-5	Noel	Lava	Lathrop	Jaxson	Gomez	Hughson
+boys	106	268	Cons. Round 3	1	F	14-14	Chase	Hernandez	Pioneer  (Woodland)	Mason	Van Rys	Sonora  (Sonora)
+boys	106	357	Cons. Semi	1	F	3-0	Jonathan-Tyler	Morimoto	Sierra  (Manteca)	Noel	Lava	Lathrop
+boys	106	358	Cons. Semi	1	F	3-0	Jacob	Her	Stagg (Amos Alonzo)	Chase	Hernandez	Pioneer  (Woodland)
+boys	106	403	3rd Place Match	1	F	3-0	Jonathan-Tyler	Morimoto	Sierra  (Manteca)	Jacob	Her	Stagg (Amos Alonzo)
+boys	106	426	5th Place Match	1	F	3-0	Noel	Lava	Lathrop	Chase	Hernandez	Pioneer  (Woodland)
+boys	106	440	1st Place Match	0	F	3-0	Tytus	Bongcaron	Tokay	Kai	Phimmasone	Whitney
+boys	113	3	Champ. Round 1	0	F	6-1	Elham	Hashimi	Livermore	Kaleb	Gomes	Sonora  (Sonora)
+boys	113	4	Champ. Round 1	0	F	7-0	Adrian	Dominguez	Sierra  (Manteca)	Aiden	Pedler	Lodi
+boys	113	5	Champ. Round 1	0	F	8-3	Christopher	Alvarez	Bear Creek	Jesus	Escalera	Chavez  (Stockton)
+boys	113	6	Champ. Round 1	0	F	10-1	Arliss	Kosta	Calaveras	David	Torres	Lathrop
+boys	113	7	Champ. Round 1	0	T	15-0	Matteo	Arriaga	Tokay	Ian	Fimbres	Amador
+boys	113	8	Champ. Round 1	0	T	19-4	Gabriel	McCartney	Whitney	Hilario	Aguirre	Pioneer  (Woodland)
+boys	113	9	Champ. Round 1	0	F	5-0	Ethan	Talisayan	Bear Creek	Mitchell	Donahoo	Amador
+boys	113	10	Champ. Round 1	0	F	3-0	Titus	Khamjoi	St. Mary`s	Jose	Vega	Linden
+boys	113	73	Quarterfinal	0	F	3-0	Elham	Hashimi	Livermore	Adrian	Dominguez	Sierra  (Manteca)
+boys	113	74	Quarterfinal	0	F	3-0	Arliss	Kosta	Calaveras	Christopher	Alvarez	Bear Creek
+boys	113	75	Quarterfinal	0	F	10-2	Matteo	Arriaga	Tokay	Gabriel	McCartney	Whitney
+boys	113	76	Quarterfinal	0	F	13-0	Titus	Khamjoi	St. Mary`s	Ethan	Talisayan	Bear Creek
+boys	113	77	Cons. Round 1	1	F	3-0	Aiden	Pedler	Lodi	Kaleb	Gomes	Sonora  (Sonora)
+boys	113	78	Cons. Round 1	1	F	3-0	David	Torres	Lathrop	Jesus	Escalera	Chavez  (Stockton)
+boys	113	79	Cons. Round 1	1	D	16-11	Hilario	Aguirre	Pioneer  (Woodland)	Ian	Fimbres	Amador
+boys	113	80	Cons. Round 1	1	F	3-0	Mitchell	Donahoo	Amador	Jose	Vega	Linden
+boys	113	178	Cons. Round 2	1	F	3-0	Ethan	Talisayan	Bear Creek	Aiden	Pedler	Lodi
+boys	113	179	Cons. Round 2	1	F	8-2	David	Torres	Lathrop	Gabriel	McCartney	Whitney
+boys	113	180	Cons. Round 2	1	F	9-0	Hilario	Aguirre	Pioneer  (Woodland)	Christopher	Alvarez	Bear Creek
+boys	113	181	Cons. Round 2	1	F	5-3	Adrian	Dominguez	Sierra  (Manteca)	Mitchell	Donahoo	Amador
+boys	113	269	Semifinal	0	F	9-2	Elham	Hashimi	Livermore	Arliss	Kosta	Calaveras
+boys	113	270	Semifinal	0	D	7-4	Matteo	Arriaga	Tokay	Titus	Khamjoi	St. Mary`s
+boys	113	271	Cons. Round 3	1	T	17-0	Ethan	Talisayan	Bear Creek	David	Torres	Lathrop
+boys	113	272	Cons. Round 3	1	F	3-0	Adrian	Dominguez	Sierra  (Manteca)	Hilario	Aguirre	Pioneer  (Woodland)
+boys	113	359	Cons. Semi	1	M	10-1	Ethan	Talisayan	Bear Creek	Arliss	Kosta	Calaveras
+boys	113	360	Cons. Semi	1	F	2-7	Titus	Khamjoi	St. Mary`s	Adrian	Dominguez	Sierra  (Manteca)
+boys	113	404	3rd Place Match	1	F	7-0	Titus	Khamjoi	St. Mary`s	Ethan	Talisayan	Bear Creek
+boys	113	427	5th Place Match	1	MF	6-3	Adrian	Dominguez	Sierra  (Manteca)	Arliss	Kosta	Calaveras
+boys	113	441	1st Place Match	0	M	13-1	Elham	Hashimi	Livermore	Matteo	Arriaga	Tokay
+boys	120	32	Champ. Round 1	0	F	3-0	Max	Miranda	Pioneer  (Woodland)	Gage	Hancock	Franklin  (Stockton)
+boys	120	33	Champ. Round 1	0	F	0-3	David	Hukkanen	Calaveras	Cruz	Noriega	Tokay
+boys	120	34	Champ. Round 1	0	F	2-7	Clinton	Wolf	Amador	Tristan	Weaver	Placer
+boys	120	35	Champ. Round 1	0	F	7-0	Matthew	Slater	Lodi	Tyrus	Boyea	Sonora  (Sonora)
+boys	120	102	Champ. Round 2	0	F	3-0	Cody	Holtberg	St. Mary`s	Max	Miranda	Pioneer  (Woodland)
+boys	120	103	Champ. Round 2	0	F	4-6	Hunter	Brandon	Merrill West	Bryce	Steele	Amador
+boys	120	104	Champ. Round 2	0	F	0-3	Cooper	Bowerman	Hughson	Jacob	Billeci	Lathrop
+boys	120	105	Champ. Round 2	0	F	9-0	Luke	Alexander	Whitney	David	Hukkanen	Calaveras
+boys	120	106	Champ. Round 2	0	F	5-0	Micah	Banderas	Merrill West	Clinton	Wolf	Amador
+boys	120	107	Champ. Round 2	0	F	13-2	Fulton	Stanhope	Hughson	Kingson	Yam	Bear Creek
+boys	120	108	Champ. Round 2	0	T	16-0	Jonah	Rosa	Tokay	Jeribai	Tascoe	Summerville Union
+boys	120	109	Champ. Round 2	0	T	18-1	Joshua	Scrivrner	Armijo	Matthew	Slater	Lodi
+boys	120	194	Quarterfinal	0	F	5-0	Cody	Holtberg	St. Mary`s	Hunter	Brandon	Merrill West
+boys	120	195	Quarterfinal	0	T	17-2	Luke	Alexander	Whitney	Cooper	Bowerman	Hughson
+boys	120	196	Quarterfinal	0	T	17-1	Micah	Banderas	Merrill West	Fulton	Stanhope	Hughson
+boys	120	197	Quarterfinal	0	D	7-4	Joshua	Scrivrner	Armijo	Jonah	Rosa	Tokay
+boys	120	198	Cons. Round 2	1	F	2-7	Gage	Hancock	Franklin  (Stockton)	Matthew	Slater	Lodi
+boys	120	199	Cons. Round 2	1	F	3-0	Clinton	Wolf	Amador	Cruz	Noriega	Tokay
+boys	120	200	Cons. Round 2	1	F	6-10	David	Hukkanen	Calaveras	Tristan	Weaver	Placer
+boys	120	201	Cons. Round 2	1	F	3-0	Max	Miranda	Pioneer  (Woodland)	Tyrus	Boyea	Sonora  (Sonora)
+boys	120	285	Semifinal	0	T	18-3	Cody	Holtberg	St. Mary`s	Luke	Alexander	Whitney
+boys	120	286	Semifinal	0	F	10-5	Micah	Banderas	Merrill West	Joshua	Scrivrner	Armijo
+boys	120	287	Cons. Round 3	1	D	8-2	Cooper	Bowerman	Hughson	Hunter	Brandon	Merrill West
+boys	120	288	Cons. Round 3	1	M	10-2	Fulton	Stanhope	Hughson	Jonah	Rosa	Tokay
+boys	120	289	Cons. Round 3	1	F	9-4	Jeribai	Tascoe	Summerville Union	Gage	Hancock	Franklin  (Stockton)
+boys	120	290	Cons. Round 3	1	D	7-6	Clinton	Wolf	Amador	Kingson	Yam	Bear Creek
+boys	120	291	Cons. Round 3	1	D	17-11	David	Hukkanen	Calaveras	Jacob	Billeci	Lathrop
+boys	120	292	Cons. Round 3	1	M	13-3	Bryce	Steele	Amador	Max	Miranda	Pioneer  (Woodland)
+boys	120	367	Cons. Round 4	1	D	15-8	Joshua	Scrivrner	Armijo	Cooper	Bowerman	Hughson
+boys	120	368	Cons. Round 4	1	T	17-1	Luke	Alexander	Whitney	Fulton	Stanhope	Hughson
+boys	120	369	Cons. Round 4	1	F	3-0	Clinton	Wolf	Amador	Jeribai	Tascoe	Summerville Union
+boys	120	370	Cons. Round 4	1	D	13-10	David	Hukkanen	Calaveras	Bryce	Steele	Amador
+boys	120	405	3rd Place Match	1	T	18-2	Luke	Alexander	Whitney	Joshua	Scrivrner	Armijo
+boys	120	417	Consolation 1st	1	T	21-6	Clinton	Wolf	Amador	David	Hukkanen	Calaveras
+boys	120	428	5th Place Match	1	FF	0-0	Cooper	Bowerman	Hughson	Fulton	Stanhope	Hughson
+boys	120	442	1st Place Match	0	F	4-2	Cody	Holtberg	St. Mary`s	Micah	Banderas	Merrill West
+boys	126	36	Champ. Round 1	0	F	3-0	Seyawash	Rasully	Merrill West	Ezekiel	Edens	Linden
+boys	126	37	Champ. Round 1	0	M	17-3	Tonic	Iv-Seang	Stagg (Amos Alonzo)	Orlando	Gonzalez	Bear Creek
+boys	126	38	Champ. Round 1	0	F	10-0	Adam	Rezeik	Livermore	Gabriel	Agcaoili	Sierra  (Manteca)
+boys	126	39	Champ. Round 1	0	M	15-6	Ian	Escobar-Cancinos	Whitney	Kyle	Lee Jr.	Pioneer  (Woodland)
+boys	126	110	Champ. Round 2	0	F	6-0	Danny	Longhurst	Amador	Seyawash	Rasully	Merrill West
+boys	126	111	Champ. Round 2	0	D	14-7	Alexes	Zapien	River Valley	Nathaniel	Katz	Hughson
+boys	126	112	Champ. Round 2	0	F	3-0	Sam	Pingree	Sonora  (Sonora)	Tonic	Iv-Seang	Stagg (Amos Alonzo)
+boys	126	113	Champ. Round 2	0	M	13-2	Adam	Rezeik	Livermore	angelo	ortega	Valley High
+boys	126	114	Champ. Round 2	0	F	7-0	Jaiden	Palomino	Merrill West	Francisco	Garribay	Franklin  (Stockton)
+boys	126	115	Champ. Round 2	0	F	12-2	Forest	Dull	Whitney	Albert	Brown IV	Placer
+boys	126	116	Champ. Round 2	0	F	3-0	Nathan	Warmerdam	Lodi	Eugene	Correa	Venture Academy
+boys	126	117	Champ. Round 2	0	D	11-5	Roman	Espinoza	Lathrop	Ian	Escobar-Cancinos	Whitney
+boys	126	202	Quarterfinal	0	T	15-0	Danny	Longhurst	Amador	Alexes	Zapien	River Valley
+boys	126	203	Quarterfinal	0	T	17-1	Adam	Rezeik	Livermore	Sam	Pingree	Sonora  (Sonora)
+boys	126	204	Quarterfinal	0	F	3-0	Jaiden	Palomino	Merrill West	Forest	Dull	Whitney
+boys	126	205	Quarterfinal	0	D	4-3	Nathan	Warmerdam	Lodi	Roman	Espinoza	Lathrop
+boys	126	206	Cons. Round 2	1	F	6-1	Ian	Escobar-Cancinos	Whitney	Ezekiel	Edens	Linden
+boys	126	207	Cons. Round 2	1	F	10-1	Albert	Brown IV	Placer	Orlando	Gonzalez	Bear Creek
+boys	126	208	Cons. Round 2	1	F	5-9	Gabriel	Agcaoili	Sierra  (Manteca)	Francisco	Garribay	Franklin  (Stockton)
+boys	126	209	Cons. Round 2	1	F	3-0	Seyawash	Rasully	Merrill West	Kyle	Lee Jr.	Pioneer  (Woodland)
+boys	126	293	Semifinal	0	F	8-4	Adam	Rezeik	Livermore	Danny	Longhurst	Amador
+boys	126	294	Semifinal	0	D	9-2	Nathan	Warmerdam	Lodi	Jaiden	Palomino	Merrill West
+boys	126	295	Cons. Round 3	1	F	3-0	Sam	Pingree	Sonora  (Sonora)	Alexes	Zapien	River Valley
+boys	126	296	Cons. Round 3	1	F	8-0	Forest	Dull	Whitney	Roman	Espinoza	Lathrop
+boys	126	297	Cons. Round 3	1	F	6-1	Ian	Escobar-Cancinos	Whitney	Eugene	Correa	Venture Academy
+boys	126	298	Cons. Round 3	1	F	12-0	Albert	Brown IV	Placer	Gabriel	Agcaoili	Sierra  (Manteca)
+boys	126	299	Cons. Round 3	1	F	9-1	angelo	ortega	Valley High	Tonic	Iv-Seang	Stagg (Amos Alonzo)
+boys	126	300	Cons. Round 3	1	D	10-5	Nathaniel	Katz	Hughson	Seyawash	Rasully	Merrill West
+boys	126	371	Cons. Round 4	1	F	3-0	Jaiden	Palomino	Merrill West	Sam	Pingree	Sonora  (Sonora)
+boys	126	372	Cons. Round 4	1	F	0-0	Forest	Dull	Whitney	Danny	Longhurst	Amador
+boys	126	373	Cons. Round 4	1	D	10-9	Ian	Escobar-Cancinos	Whitney	Albert	Brown IV	Placer
+boys	126	374	Cons. Round 4	1	F	3-0	angelo	ortega	Valley High	Nathaniel	Katz	Hughson
+boys	126	406	3rd Place Match	1	D	11-5	Jaiden	Palomino	Merrill West	Forest	Dull	Whitney
+boys	126	418	Consolation 1st	1	F	12-1	angelo	ortega	Valley High	Ian	Escobar-Cancinos	Whitney
+boys	126	429	5th Place Match	1	F	0-0	Sam	Pingree	Sonora  (Sonora)	Danny	Longhurst	Amador
+boys	126	443	1st Place Match	0	T	16-1	Adam	Rezeik	Livermore	Nathan	Warmerdam	Lodi
+boys	132	40	Champ. Round 1	0	M	14-6	Elliott	Dominguez	Bear Creek	Jorge	Lopez	Lathrop
+boys	132	41	Champ. Round 1	0	T	19-3	Jeremiah	Silveira	Summerville Union	Joseph	Silviera	Lodi
+boys	132	42	Champ. Round 1	0	F	2-6	Romeo	Santos	Amador	Lucas	Burton	Linden
+boys	132	43	Champ. Round 1	0	F	3-5	Aurod	Azabdaftari	Whitney	Trey	Hankins	Placer
+boys	132	44	Champ. Round 1	0	M	21-10	Fernando	Morales V	St. Mary`s	Jacob	Pettitt	Calaveras
+boys	132	118	Champ. Round 2	0	T	17-2	Justin	Giard	Whitney	Alex	Perry	Sierra  (Manteca)
+boys	132	119	Champ. Round 2	0	D	10-6	osvaldo	dominguez	Valley High	Henry	Avila-Villarreal	Tokay
+boys	132	120	Champ. Round 2	0	T	20-2	Syris	Olsen	Amador	Elliott	Dominguez	Bear Creek
+boys	132	121	Champ. Round 2	0	F	2-3	Eric	Watson	Calaveras	Jeremiah	Silveira	Summerville Union
+boys	132	122	Champ. Round 2	0	F	14-0	Dalton	Benicki	Sonora  (Sonora)	Romeo	Santos	Amador
+boys	132	123	Champ. Round 2	0	F	3-0	Vivaan	Ghafourpour	Livermore	Devante	Warfield	Tokay
+boys	132	124	Champ. Round 2	0	F	3-0	Jessie	Garcia	Merrill West	Aurod	Azabdaftari	Whitney
+boys	132	125	Champ. Round 2	0	F	3-0	Dante	Caballero	Stagg (Amos Alonzo)	Fernando	Morales V	St. Mary`s
+boys	132	210	Quarterfinal	0	F	3-1	Justin	Giard	Whitney	osvaldo	dominguez	Valley High
+boys	132	211	Quarterfinal	0	F	12-0	Syris	Olsen	Amador	Eric	Watson	Calaveras
+boys	132	212	Quarterfinal	0	F	3-0	Dalton	Benicki	Sonora  (Sonora)	Vivaan	Ghafourpour	Livermore
+boys	132	213	Quarterfinal	0	F	9-2	Dante	Caballero	Stagg (Amos Alonzo)	Jessie	Garcia	Merrill West
+boys	132	214	Cons. Round 2	1	F	0-0	Jorge	Lopez	Lathrop	Devante	Warfield	Tokay
+boys	132	215	Cons. Round 2	1	F	10-2	Joseph	Silviera	Lodi	Romeo	Santos	Amador
+boys	132	216	Cons. Round 2	1	F	16-0	Lucas	Burton	Linden	Jeremiah	Silveira	Summerville Union
+boys	132	217	Cons. Round 2	1	F	3-0	Trey	Hankins	Placer	Henry	Avila-Villarreal	Tokay
+boys	132	218	Cons. Round 2	1	F	4-3	Jacob	Pettitt	Calaveras	Alex	Perry	Sierra  (Manteca)
+boys	132	301	Semifinal	0	F	0-6	Justin	Giard	Whitney	Syris	Olsen	Amador
+boys	132	302	Semifinal	0	INJ	7-3	Dante	Caballero	Stagg (Amos Alonzo)	Dalton	Benicki	Sonora  (Sonora)
+boys	132	303	Cons. Round 3	1	D	10-7	Eric	Watson	Calaveras	osvaldo	dominguez	Valley High
+boys	132	304	Cons. Round 3	1	F	3-0	Jessie	Garcia	Merrill West	Vivaan	Ghafourpour	Livermore
+boys	132	305	Cons. Round 3	1	T	15-0	Fernando	Morales V	St. Mary`s	Aurod	Azabdaftari	Whitney
+boys	132	306	Cons. Round 3	1	F	3-3	Joseph	Silviera	Lodi	Jorge	Lopez	Lathrop
+boys	132	307	Cons. Round 3	1	F	4-0	Lucas	Burton	Linden	Elliott	Dominguez	Bear Creek
+boys	132	308	Cons. Round 3	1	D	14-13	Jacob	Pettitt	Calaveras	Trey	Hankins	Placer
+boys	132	375	Cons. Round 4	1	MF	0-0	Dalton	Benicki	Sonora  (Sonora)	Eric	Watson	Calaveras
+boys	132	376	Cons. Round 4	1	M	9-1	Syris	Olsen	Amador	Jessie	Garcia	Merrill West
+boys	132	377	Cons. Round 4	1	F	2-0	Fernando	Morales V	St. Mary`s	Joseph	Silviera	Lodi
+boys	132	378	Cons. Round 4	1	INJ	0-0	Jacob	Pettitt	Calaveras	Lucas	Burton	Linden
+boys	132	407	3rd Place Match	1	D	10-3	Dalton	Benicki	Sonora  (Sonora)	Syris	Olsen	Amador
+boys	132	419	Consolation 1st	1	M	9-1	Fernando	Morales V	St. Mary`s	Jacob	Pettitt	Calaveras
+boys	132	430	5th Place Match	1	FF	0-0	Jessie	Garcia	Merrill West	Eric	Watson	Calaveras
+boys	132	444	1st Place Match	0	FF	0-0	Justin	Giard	Whitney	Dante	Caballero	Stagg (Amos Alonzo)
+boys	138	45	Champ. Round 1	0	F	3-0	Carmine	Sanguinetti	Linden	Jayden	Hoang	Weston Ranch
+boys	138	46	Champ. Round 1	0	F	10-1	Alonzo	Aceves	Sierra  (Manteca)	Brandon	Vega	Orestimba
+boys	138	47	Champ. Round 1	0	F	11-1	Robert	Trihn	Lodi	Zander	Dumas	Summerville Union
+boys	138	48	Champ. Round 1	0	D	17-10	Muhammad	Khan	Stagg (Amos Alonzo)	Zentli	Vazquez	Pioneer  (Woodland)
+boys	138	126	Champ. Round 2	0	T	17-1	Luke	Harris	Whitney	Carmine	Sanguinetti	Linden
+boys	138	127	Champ. Round 2	0	F	7-0	Nathan	Potter	Placer	Jake	Valdez	Sonora  (Sonora)
+boys	138	128	Champ. Round 2	0	F	15-1	Elijah	Knopb	Tokay	mohammad	karimi	Valley High
+boys	138	129	Champ. Round 2	0	T	18-0	Noah	Corona	Lathrop	Alonzo	Aceves	Sierra  (Manteca)
+boys	138	130	Champ. Round 2	0	F	11-4	Robert	Trihn	Lodi	Bryan	Juarez	Ygnacio Valley
+boys	138	131	Champ. Round 2	0	F	6-1	Daniel	Romero	Tokay	Shekie	Jacskon	Bear Creek
+boys	138	132	Champ. Round 2	0	D	8-3	Nicholas	Murray	Livermore	Francisco	Hernandez	Merrill West
+boys	138	133	Champ. Round 2	0	F	7-0	Daniel	Monge-Ascencio	Ygnacio Valley	Muhammad	Khan	Stagg (Amos Alonzo)
+boys	138	219	Quarterfinal	0	F	4-0	Luke	Harris	Whitney	Nathan	Potter	Placer
+boys	138	220	Quarterfinal	0	D	9-3	Elijah	Knopb	Tokay	Noah	Corona	Lathrop
+boys	138	221	Quarterfinal	0	F	9-1	Daniel	Romero	Tokay	Robert	Trihn	Lodi
+boys	138	222	Quarterfinal	0	F	6-1	Daniel	Monge-Ascencio	Ygnacio Valley	Nicholas	Murray	Livermore
+boys	138	223	Cons. Round 2	1	F	3-2	Jayden	Hoang	Weston Ranch	Muhammad	Khan	Stagg (Amos Alonzo)
+boys	138	224	Cons. Round 2	1	F	7-3	Bryan	Juarez	Ygnacio Valley	Brandon	Vega	Orestimba
+boys	138	225	Cons. Round 2	1	FF	0-0	Alonzo	Aceves	Sierra  (Manteca)	Zander	Dumas	Summerville Union
+boys	138	226	Cons. Round 2	1	D	14-9	Zentli	Vazquez	Pioneer  (Woodland)	Carmine	Sanguinetti	Linden
+boys	138	309	Semifinal	0	F	11-0	Luke	Harris	Whitney	Elijah	Knopb	Tokay
+boys	138	310	Semifinal	0	F	17-5	Daniel	Monge-Ascencio	Ygnacio Valley	Daniel	Romero	Tokay
+boys	138	311	Cons. Round 3	1	M	12-3	Nathan	Potter	Placer	Noah	Corona	Lathrop
+boys	138	312	Cons. Round 3	1	F	3-1	Robert	Trihn	Lodi	Nicholas	Murray	Livermore
+boys	138	313	Cons. Round 3	1	F	5-9	Francisco	Hernandez	Merrill West	Jayden	Hoang	Weston Ranch
+boys	138	314	Cons. Round 3	1	F	5-0	Bryan	Juarez	Ygnacio Valley	Shekie	Jacskon	Bear Creek
+boys	138	315	Cons. Round 3	1	F	9-4	Alonzo	Aceves	Sierra  (Manteca)	mohammad	karimi	Valley High
+boys	138	316	Cons. Round 3	1	F	3-0	Jake	Valdez	Sonora  (Sonora)	Zentli	Vazquez	Pioneer  (Woodland)
+boys	138	379	Cons. Round 4	1	MF	5-3	Daniel	Romero	Tokay	Nathan	Potter	Placer
+boys	138	380	Cons. Round 4	1	F	16-10	Elijah	Knopb	Tokay	Robert	Trihn	Lodi
+boys	138	381	Cons. Round 4	1	M	14-2	Bryan	Juarez	Ygnacio Valley	Francisco	Hernandez	Merrill West
+boys	138	382	Cons. Round 4	1	F	13-0	Alonzo	Aceves	Sierra  (Manteca)	Jake	Valdez	Sonora  (Sonora)
+boys	138	408	3rd Place Match	1	FF	0-0	Elijah	Knopb	Tokay	Daniel	Romero	Tokay
+boys	138	420	Consolation 1st	1	M	13-0	Bryan	Juarez	Ygnacio Valley	Alonzo	Aceves	Sierra  (Manteca)
+boys	138	431	5th Place Match	1	FF	0-0	Robert	Trihn	Lodi	Nathan	Potter	Placer
+boys	138	445	1st Place Match	0	T	17-2	Luke	Harris	Whitney	Daniel	Monge-Ascencio	Ygnacio Valley
+boys	144	49	Champ. Round 1	0	F	3-0	Michael	Santos	Orestimba	Issac	Ibarra-Chavez	Pioneer  (Woodland)
+boys	144	50	Champ. Round 1	0	F	3-0	Azaan	Khan	Tokay	Samuel	Silva	Lodi
+boys	144	51	Champ. Round 1	0	F	9-3	Colin	Nguyen	Sierra  (Manteca)	Mikel	Campos	Livermore
+boys	144	52	Champ. Round 1	0	F	12-2	Rylyn	Butcherine	Whitney	Jayden	Goo	Bear Creek
+boys	144	53	Champ. Round 1	0	F	7-1	Stylz	Wheeler	Sonora  (Sonora)	Joaquin	Alberto	Linden
+boys	144	54	Champ. Round 1	0	T	17-2	Anthony	Gonzales	Whitney	David	Skaggs	Stagg (Amos Alonzo)
+boys	144	134	Champ. Round 2	0	F	13-0	Logan	Martin	Calaveras	Christian	Sims	Summerville Union
+boys	144	135	Champ. Round 2	0	F	3-0	Michael	Santos	Orestimba	Azaan	Khan	Tokay
+boys	144	136	Champ. Round 2	0	F	5-7	Colin	Nguyen	Sierra  (Manteca)	Fidel	Ontiveros	Merrill West
+boys	144	137	Champ. Round 2	0	F	3-0	Nicholas	Tristan	St. Mary`s	Rylyn	Butcherine	Whitney
+boys	144	138	Champ. Round 2	0	F	10-0	Roman	Salcido	East Union	Eli	Villalobos	Lathrop
+boys	144	139	Champ. Round 2	0	F	16-2	Stylz	Wheeler	Sonora  (Sonora)	mohammad	zyale	Valley High
+boys	144	140	Champ. Round 2	0	F	6-0	Maximo	Guarascio	Sierra  (Manteca)	Brandon	Acosta	Weston Ranch
+boys	144	141	Champ. Round 2	0	D	14-9	Anthony	Gonzales	Whitney	Mason	Zeer	Tokay
+boys	144	142	Cons. Round 1	1	F	3-0	Samuel	Silva	Lodi	Issac	Ibarra-Chavez	Pioneer  (Woodland)
+boys	144	227	Quarterfinal	0	F	1-3	Michael	Santos	Orestimba	Logan	Martin	Calaveras
+boys	144	228	Quarterfinal	0	F	7-0	Nicholas	Tristan	St. Mary`s	Colin	Nguyen	Sierra  (Manteca)
+boys	144	229	Quarterfinal	0	F	7-0	Roman	Salcido	East Union	Stylz	Wheeler	Sonora  (Sonora)
+boys	144	230	Quarterfinal	0	F	13-1	Anthony	Gonzales	Whitney	Maximo	Guarascio	Sierra  (Manteca)
+boys	144	231	Cons. Round 2	1	F	3-0	Samuel	Silva	Lodi	Brandon	Acosta	Weston Ranch
+boys	144	232	Cons. Round 2	1	F	7-0	mohammad	zyale	Valley High	Mikel	Campos	Livermore
+boys	144	233	Cons. Round 2	1	M	17-5	Eli	Villalobos	Lathrop	Jayden	Goo	Bear Creek
+boys	144	234	Cons. Round 2	1	F	3-0	Fidel	Ontiveros	Merrill West	Joaquin	Alberto	Linden
+boys	144	235	Cons. Round 2	1	F	13-9	Christian	Sims	Summerville Union	David	Skaggs	Stagg (Amos Alonzo)
+boys	144	317	Semifinal	0	T	28-10	Nicholas	Tristan	St. Mary`s	Michael	Santos	Orestimba
+boys	144	318	Semifinal	0	F	6-0	Roman	Salcido	East Union	Anthony	Gonzales	Whitney
+boys	144	319	Cons. Round 3	1	F	12-1	Logan	Martin	Calaveras	Colin	Nguyen	Sierra  (Manteca)
+boys	144	320	Cons. Round 3	1	F	8-2	Stylz	Wheeler	Sonora  (Sonora)	Maximo	Guarascio	Sierra  (Manteca)
+boys	144	321	Cons. Round 3	1	T	19-4	Mason	Zeer	Tokay	Samuel	Silva	Lodi
+boys	144	322	Cons. Round 3	1	D	7-2	mohammad	zyale	Valley High	Eli	Villalobos	Lathrop
+boys	144	323	Cons. Round 3	1	M	13-1	Rylyn	Butcherine	Whitney	Fidel	Ontiveros	Merrill West
+boys	144	324	Cons. Round 3	1	F	14-4	Azaan	Khan	Tokay	Christian	Sims	Summerville Union
+boys	144	383	Cons. Round 4	1	M	15-3	Logan	Martin	Calaveras	Anthony	Gonzales	Whitney
+boys	144	384	Cons. Round 4	1	F	3-0	Michael	Santos	Orestimba	Stylz	Wheeler	Sonora  (Sonora)
+boys	144	385	Cons. Round 4	1	T	19-4	Mason	Zeer	Tokay	mohammad	zyale	Valley High
+boys	144	386	Cons. Round 4	1	F	7-1	Azaan	Khan	Tokay	Rylyn	Butcherine	Whitney
+boys	144	409	3rd Place Match	1	T	17-1	Logan	Martin	Calaveras	Michael	Santos	Orestimba
+boys	144	421	Consolation 1st	1	FF	0-0	Mason	Zeer	Tokay	Azaan	Khan	Tokay
+boys	144	432	5th Place Match	1	F	9-2	Anthony	Gonzales	Whitney	Stylz	Wheeler	Sonora  (Sonora)
+boys	144	446	1st Place Match	0	F	13-12	Nicholas	Tristan	St. Mary`s	Roman	Salcido	East Union
+boys	150	11	Champ. Round 1	0	T	16-0	Dane	Oldham	Linden	Anthony	Mughar	Lathrop
+boys	150	12	Champ. Round 1	0	T	15-0	Oliver	Jimenez	Lodi	Illis	Escobar	Bear Creek
+boys	150	13	Champ. Round 1	0	T	17-2	Jackson	Munro Sanchez	Placer	Kamren	Sequeira	Tokay
+boys	150	14	Champ. Round 1	0	D	13-7	Dylan	Lange	Livermore	Jason	Quismondo	Tokay
+boys	150	15	Champ. Round 1	0	F	7-0	Brayden	Decarlo	Amador	Elias	Gutierrez	Franklin  (Stockton)
+boys	150	16	Champ. Round 1	0	F	3-0	Logann	Livingston	Summerville Union	Adam	Oreito	Weston Ranch
+boys	150	81	Quarterfinal	0	D	6-0	Dane	Oldham	Linden	Tomas	Ramirez	East Union
+boys	150	82	Quarterfinal	0	F	17-11	Oliver	Jimenez	Lodi	Jackson	Munro Sanchez	Placer
+boys	150	83	Quarterfinal	0	T	17-0	Brayden	Decarlo	Amador	Dylan	Lange	Livermore
+boys	150	84	Quarterfinal	0	F	3-0	Logann	Livingston	Summerville Union	Jayden	Johnson	Venture Academy
+boys	150	85	Cons. Round 1	1	T	19-3	Kamren	Sequeira	Tokay	Illis	Escobar	Bear Creek
+boys	150	86	Cons. Round 1	1	F	6-0	Jason	Quismondo	Tokay	Elias	Gutierrez	Franklin  (Stockton)
+boys	150	182	Cons. Round 2	1	F	3-10	Anthony	Mughar	Lathrop	Jayden	Johnson	Venture Academy
+boys	150	183	Cons. Round 2	1	D	7-6	Kamren	Sequeira	Tokay	Dylan	Lange	Livermore
+boys	150	184	Cons. Round 2	1	D	12-6	Jackson	Munro Sanchez	Placer	Jason	Quismondo	Tokay
+boys	150	185	Cons. Round 2	1	F	3-0	Tomas	Ramirez	East Union	Adam	Oreito	Weston Ranch
+boys	150	273	Semifinal	0	F	6-11	Oliver	Jimenez	Lodi	Dane	Oldham	Linden
+boys	150	274	Semifinal	0	F	11-0	Brayden	Decarlo	Amador	Logann	Livingston	Summerville Union
+boys	150	275	Cons. Round 3	1	D	6-2	Kamren	Sequeira	Tokay	Anthony	Mughar	Lathrop
+boys	150	276	Cons. Round 3	1	T	18-2	Tomas	Ramirez	East Union	Jackson	Munro Sanchez	Placer
+boys	150	361	Cons. Semi	1	D	4-1	Dane	Oldham	Linden	Kamren	Sequeira	Tokay
+boys	150	362	Cons. Semi	1	F	8-8	Logann	Livingston	Summerville Union	Tomas	Ramirez	East Union
+boys	150	410	3rd Place Match	1	F	6-1	Logann	Livingston	Summerville Union	Dane	Oldham	Linden
+boys	150	433	5th Place Match	1	F	3-0	Tomas	Ramirez	East Union	Kamren	Sequeira	Tokay
+boys	150	447	1st Place Match	0	F	3-0	Brayden	Decarlo	Amador	Oliver	Jimenez	Lodi
+boys	157	17	Champ. Round 1	0	F	10-2	Caden	Bowerman	Hughson	Matthew	Sprague	Summerville Union
+boys	157	18	Champ. Round 1	0	F	7-0	Eric	Elola	Livermore	Valentino	Lopez	Pioneer  (Woodland)
+boys	157	19	Champ. Round 1	0	F	9-0	Daniel	Young	Whitney	Christopher	Thomas	Stagg (Amos Alonzo)
+boys	157	20	Champ. Round 1	0	F	10-0	Joaquin	Yepez	Lodi	Luis	Talamantes	Tokay
+boys	157	21	Champ. Round 1	0	F	3-0	Maddex	Stipe	St. Mary`s	Aiden	Elizondo	Lathrop
+boys	157	22	Champ. Round 1	0	F	11-0	Riley	Nilsen	Placer	Rolando	Soto	Linden
+boys	157	23	Champ. Round 1	0	F	3-0	abobaker	shagiwal	Valley High	Julian	Flores	Stagg (Amos Alonzo)
+boys	157	24	Champ. Round 1	0	F	11-2	Joshua	Rodriguez	Merrill West	Gustavo	Sandoval	Tokay
+boys	157	87	Quarterfinal	0	M	14-5	Caden	Bowerman	Hughson	Eric	Elola	Livermore
+boys	157	88	Quarterfinal	0	F	5-2	Joaquin	Yepez	Lodi	Daniel	Young	Whitney
+boys	157	89	Quarterfinal	0	F	8-4	Riley	Nilsen	Placer	Maddex	Stipe	St. Mary`s
+boys	157	90	Quarterfinal	0	F	3-0	Joshua	Rodriguez	Merrill West	abobaker	shagiwal	Valley High
+boys	157	91	Cons. Round 1	1	F	3-3	Valentino	Lopez	Pioneer  (Woodland)	Matthew	Sprague	Summerville Union
+boys	157	92	Cons. Round 1	1	M	13-5	Luis	Talamantes	Tokay	Christopher	Thomas	Stagg (Amos Alonzo)
+boys	157	93	Cons. Round 1	1	F	9-1	Aiden	Elizondo	Lathrop	Rolando	Soto	Linden
+boys	157	94	Cons. Round 1	1	F	10-0	Julian	Flores	Stagg (Amos Alonzo)	Gustavo	Sandoval	Tokay
+boys	157	186	Cons. Round 2	1	F	0-0	Valentino	Lopez	Pioneer  (Woodland)	abobaker	shagiwal	Valley High
+boys	157	187	Cons. Round 2	1	F	8-1	Maddex	Stipe	St. Mary`s	Luis	Talamantes	Tokay
+boys	157	188	Cons. Round 2	1	F	7-0	Daniel	Young	Whitney	Aiden	Elizondo	Lathrop
+boys	157	189	Cons. Round 2	1	T	18-2	Eric	Elola	Livermore	Julian	Flores	Stagg (Amos Alonzo)
+boys	157	277	Semifinal	0	D	10-6	Caden	Bowerman	Hughson	Joaquin	Yepez	Lodi
+boys	157	278	Semifinal	0	F	7-2	Riley	Nilsen	Placer	Joshua	Rodriguez	Merrill West
+boys	157	279	Cons. Round 3	1	F	14-0	Maddex	Stipe	St. Mary`s	Valentino	Lopez	Pioneer  (Woodland)
+boys	157	280	Cons. Round 3	1	F	3-0	Daniel	Young	Whitney	Eric	Elola	Livermore
+boys	157	363	Cons. Semi	1	F	9-3	Joaquin	Yepez	Lodi	Maddex	Stipe	St. Mary`s
+boys	157	364	Cons. Semi	1	M	17-3	Joshua	Rodriguez	Merrill West	Daniel	Young	Whitney
+boys	157	411	3rd Place Match	1	D	7-5	Joshua	Rodriguez	Merrill West	Joaquin	Yepez	Lodi
+boys	157	434	5th Place Match	1	F	3-0	Daniel	Young	Whitney	Maddex	Stipe	St. Mary`s
+boys	157	448	1st Place Match	0	M	17-5	Riley	Nilsen	Placer	Caden	Bowerman	Hughson
+boys	165	55	Champ. Round 1	0	F	10-5	Christian	Delgadillo	Lodi	Sean	Christison	Pioneer  (Woodland)
+boys	165	143	Champ. Round 2	0	F	3-0	Theodore	Young	Whitney	Christian	Delgadillo	Lodi
+boys	165	144	Champ. Round 2	0	F	3-6	Donovan	Coatney	Tokay	Merrik	Correa	Bear Creek
+boys	165	145	Champ. Round 2	0	F	3-0	Jose	Arroyo	Merrill West	Keith	Moises	Chavez  (Stockton)
+boys	165	146	Champ. Round 2	0	D	8-7	arshan	hemet	Valley High	Isaac	Ramirez	Hughson
+boys	165	147	Champ. Round 2	0	F	3-3	Pablo	Regalado	Armijo	Adrian	Alvarez	Sierra  (Manteca)
+boys	165	148	Champ. Round 2	0	F	3-0	Ayian	Khan	Stagg (Amos Alonzo)	Manuel	Flores	Merrill West
+boys	165	149	Champ. Round 2	0	F	3-0	Jayden	Butikofer	Livermore	Chris	Clements	Summerville Union
+boys	165	150	Champ. Round 2	0	F	9-0	Riley	Arias	Calaveras	Daniel	Hiltner	St. Mary`s
+boys	165	236	Quarterfinal	0	F	3-0	Theodore	Young	Whitney	Donovan	Coatney	Tokay
+boys	165	237	Quarterfinal	0	F	6-3	arshan	hemet	Valley High	Jose	Arroyo	Merrill West
+boys	165	238	Quarterfinal	0	M	16-6	Ayian	Khan	Stagg (Amos Alonzo)	Pablo	Regalado	Armijo
+boys	165	239	Quarterfinal	0	F	5-4	Jayden	Butikofer	Livermore	Riley	Arias	Calaveras
+boys	165	240	Cons. Round 2	1	D	4-3	Sean	Christison	Pioneer  (Woodland)	Daniel	Hiltner	St. Mary`s
+boys	165	325	Semifinal	0	F	3-0	Theodore	Young	Whitney	arshan	hemet	Valley High
+boys	165	326	Semifinal	0	F	0-0	Jayden	Butikofer	Livermore	Ayian	Khan	Stagg (Amos Alonzo)
+boys	165	327	Cons. Round 3	1	D	12-7	Donovan	Coatney	Tokay	Jose	Arroyo	Merrill West
+boys	165	328	Cons. Round 3	1	F	3-0	Riley	Arias	Calaveras	Pablo	Regalado	Armijo
+boys	165	329	Cons. Round 3	1	F	1-0	Sean	Christison	Pioneer  (Woodland)	Chris	Clements	Summerville Union
+boys	165	330	Cons. Round 3	1	F	3-0	Adrian	Alvarez	Sierra  (Manteca)	Manuel	Flores	Merrill West
+boys	165	331	Cons. Round 3	1	F	3-0	Isaac	Ramirez	Hughson	Keith	Moises	Chavez  (Stockton)
+boys	165	332	Cons. Round 3	1	F	23-11	Christian	Delgadillo	Lodi	Merrik	Correa	Bear Creek
+boys	165	387	Cons. Round 4	1	F	3-0	Ayian	Khan	Stagg (Amos Alonzo)	Donovan	Coatney	Tokay
+boys	165	388	Cons. Round 4	1	D	12-10	Riley	Arias	Calaveras	arshan	hemet	Valley High
+boys	165	389	Cons. Round 4	1	M	13-4	Adrian	Alvarez	Sierra  (Manteca)	Sean	Christison	Pioneer  (Woodland)
+boys	165	390	Cons. Round 4	1	F	21-14	Isaac	Ramirez	Hughson	Christian	Delgadillo	Lodi
+boys	165	412	3rd Place Match	1	F	3-0	Riley	Arias	Calaveras	Ayian	Khan	Stagg (Amos Alonzo)
+boys	165	422	Consolation 1st	1	M	9-1	Isaac	Ramirez	Hughson	Adrian	Alvarez	Sierra  (Manteca)
+boys	165	435	5th Place Match	1	F	6-0	arshan	hemet	Valley High	Donovan	Coatney	Tokay
+boys	165	449	1st Place Match	0	D	8-5	Jayden	Butikofer	Livermore	Theodore	Young	Whitney
+boys	175	56	Champ. Round 1	0	F	6-1	David	Brackett	Hughson	Max	Veaco	St. Mary`s
+boys	175	57	Champ. Round 1	0	D	9-5	Devin	Zamora	Bear Creek	Jabez	Lim	Whitney
+boys	175	58	Champ. Round 1	0	T	18-2	Josue	Padilla	Stagg (Amos Alonzo)	Cesar	Gonzalez	Lodi
+boys	175	59	Champ. Round 1	0	D	13-10	Victor	Nieto	Weston Ranch	Izzac	Tapia	Chavez  (Stockton)
+boys	175	151	Champ. Round 2	0	M	14-0	Julian	Napoles	Tokay	David	Brackett	Hughson
+boys	175	152	Champ. Round 2	0	F	3-0	Kaiden	Stobaugh	Sonora  (Sonora)	Devin	Zamora	Bear Creek
+boys	175	153	Champ. Round 2	0	F	6-4	Jack	Heidrich	East Union	Daniel	Clark	Amador
+boys	175	154	Champ. Round 2	0	F	3-0	Josue	Padilla	Stagg (Amos Alonzo)	Brayden	Freitas	East Union
+boys	175	155	Champ. Round 2	0	D	10-3	Jaden	Fuentes	Lathrop	Victor	Nieto	Weston Ranch
+boys	175	156	Champ. Round 2	0	T	20-3	rahimmulah	shinwari	Valley High	Roman	Wilk	Summerville Union
+boys	175	157	Champ. Round 2	0	F	3-0	Cayden	Fredrick	Amador	Dani	Nunez	Ygnacio Valley
+boys	175	158	Champ. Round 2	0	D	4-3	Bryce	Butcherine	Whitney	Jacob	Cortes	Linden
+boys	175	241	Quarterfinal	0	F	7-3	Julian	Napoles	Tokay	Kaiden	Stobaugh	Sonora  (Sonora)
+boys	175	242	Quarterfinal	0	D	8-4	Josue	Padilla	Stagg (Amos Alonzo)	Jack	Heidrich	East Union
+boys	175	243	Quarterfinal	0	F	9-7	Jaden	Fuentes	Lathrop	rahimmulah	shinwari	Valley High
+boys	175	244	Quarterfinal	0	F	3-0	Cayden	Fredrick	Amador	Bryce	Butcherine	Whitney
+boys	175	245	Cons. Round 2	1	F	0-0	Jacob	Cortes	Linden	Max	Veaco	St. Mary`s
+boys	175	246	Cons. Round 2	1	M	13-4	Dani	Nunez	Ygnacio Valley	Jabez	Lim	Whitney
+boys	175	247	Cons. Round 2	1	F	6-0	Cesar	Gonzalez	Lodi	Victor	Nieto	Weston Ranch
+boys	175	248	Cons. Round 2	1	D	8-5	Izzac	Tapia	Chavez  (Stockton)	Brayden	Freitas	East Union
+boys	175	333	Semifinal	0	D	2-1	Julian	Napoles	Tokay	Josue	Padilla	Stagg (Amos Alonzo)
+boys	175	334	Semifinal	0	F	5-9	Jaden	Fuentes	Lathrop	Cayden	Fredrick	Amador
+boys	175	335	Cons. Round 3	1	F	8-3	Jack	Heidrich	East Union	Kaiden	Stobaugh	Sonora  (Sonora)
+boys	175	336	Cons. Round 3	1	F	7-0	Bryce	Butcherine	Whitney	rahimmulah	shinwari	Valley High
+boys	175	337	Cons. Round 3	1	D	10-7	Dani	Nunez	Ygnacio Valley	Jacob	Cortes	Linden
+boys	175	338	Cons. Round 3	1	F	10-1	Cesar	Gonzalez	Lodi	Roman	Wilk	Summerville Union
+boys	175	339	Cons. Round 3	1	F	17-3	Izzac	Tapia	Chavez  (Stockton)	Daniel	Clark	Amador
+boys	175	340	Cons. Round 3	1	D	12-5	David	Brackett	Hughson	Devin	Zamora	Bear Creek
+boys	175	391	Cons. Round 4	1	F	2-3	Jack	Heidrich	East Union	Cayden	Fredrick	Amador
+boys	175	392	Cons. Round 4	1	D	7-1	Josue	Padilla	Stagg (Amos Alonzo)	Bryce	Butcherine	Whitney
+boys	175	393	Cons. Round 4	1	F	23-9	Cesar	Gonzalez	Lodi	Dani	Nunez	Ygnacio Valley
+boys	175	394	Cons. Round 4	1	D	14-8	Izzac	Tapia	Chavez  (Stockton)	David	Brackett	Hughson
+boys	175	413	3rd Place Match	1	D	15-14	Josue	Padilla	Stagg (Amos Alonzo)	Jack	Heidrich	East Union
+boys	175	423	Consolation 1st	1	F	8-2	Cesar	Gonzalez	Lodi	Izzac	Tapia	Chavez  (Stockton)
+boys	175	436	5th Place Match	1	F	10-9	Cayden	Fredrick	Amador	Bryce	Butcherine	Whitney
+boys	175	450	1st Place Match	0	D	7-5	Julian	Napoles	Tokay	Jaden	Fuentes	Lathrop
+boys	190	60	Champ. Round 1	0	F	9-14	Israel	Salinas	Chavez  (Stockton)	Dominick	Garcia	East Union
+boys	190	61	Champ. Round 1	0	D	17-11	Frank	Laney	Venture Academy	Braydon	Schoennauer	Bear Creek
+boys	190	62	Champ. Round 1	0	F	8-3	Jesus	Mancha	Franklin  (Stockton)	Asher	Lo	Tokay
+boys	190	63	Champ. Round 1	0	F	13-2	Daniel	Santana	Orestimba	Gavin	Ash	Pioneer  (Woodland)
+boys	190	64	Champ. Round 1	0	F	13-3	Juan	Hernandez	Bear Creek	Fernando	Gonzalez	Linden
+boys	190	65	Champ. Round 1	0	F	6-1	Michael	Velasquez	Merrill West	Caleb	Deis	East Union
+boys	190	66	Champ. Round 1	0	F	5-0	Tucker	Crim	Hughson	Angel	Martinez	Livermore
+boys	190	159	Champ. Round 2	0	F	3-0	Ryder	Dewan	Whitney	Israel	Salinas	Chavez  (Stockton)
+boys	190	160	Champ. Round 2	0	F	3-0	najibullah	maidanwal	Valley High	jorge	cabada	Valley High
+boys	190	161	Champ. Round 2	0	F	10-0	Jesus	Mancha	Franklin  (Stockton)	Frank	Laney	Venture Academy
+boys	190	162	Champ. Round 2	0	F	9-4	Daniel	Santana	Orestimba	Michael	Rivera	Lathrop
+boys	190	163	Champ. Round 2	0	F	5-7	Nicholas	Godina	Lodi	Juan	Hernandez	Bear Creek
+boys	190	164	Champ. Round 2	0	D	9-5	Nico	Katz	Hughson	Douglas	Tipton	Sierra  (Manteca)
+boys	190	165	Champ. Round 2	0	D	14-9	Michael	Velasquez	Merrill West	Grayson	Spaid	Placer
+boys	190	166	Champ. Round 2	0	F	3-0	Payton	Kittrell	River Valley	Tucker	Crim	Hughson
+boys	190	167	Cons. Round 1	1	F	15-3	Asher	Lo	Tokay	Braydon	Schoennauer	Bear Creek
+boys	190	249	Quarterfinal	0	F	7-3	Ryder	Dewan	Whitney	najibullah	maidanwal	Valley High
+boys	190	250	Quarterfinal	0	F	7-1	Jesus	Mancha	Franklin  (Stockton)	Daniel	Santana	Orestimba
+boys	190	251	Quarterfinal	0	D	4-0	Nicholas	Godina	Lodi	Nico	Katz	Hughson
+boys	190	252	Quarterfinal	0	T	18-2	Payton	Kittrell	River Valley	Michael	Velasquez	Merrill West
+boys	190	253	Cons. Round 2	1	F	5-6	Tucker	Crim	Hughson	Dominick	Garcia	East Union
+boys	190	254	Cons. Round 2	1	F	2-6	Asher	Lo	Tokay	Douglas	Tipton	Sierra  (Manteca)
+boys	190	255	Cons. Round 2	1	T	19-2	Juan	Hernandez	Bear Creek	Gavin	Ash	Pioneer  (Woodland)
+boys	190	256	Cons. Round 2	1	F	10-0	Michael	Rivera	Lathrop	Fernando	Gonzalez	Linden
+boys	190	257	Cons. Round 2	1	M	11-2	jorge	cabada	Valley High	Caleb	Deis	East Union
+boys	190	258	Cons. Round 2	1	F	5-1	Israel	Salinas	Chavez  (Stockton)	Angel	Martinez	Livermore
+boys	190	341	Semifinal	0	F	8-2	Ryder	Dewan	Whitney	Jesus	Mancha	Franklin  (Stockton)
+boys	190	342	Semifinal	0	M	10-2	Payton	Kittrell	River Valley	Nicholas	Godina	Lodi
+boys	190	343	Cons. Round 3	1	F	4-3	najibullah	maidanwal	Valley High	Daniel	Santana	Orestimba
+boys	190	344	Cons. Round 3	1	D	4-2	Nico	Katz	Hughson	Michael	Velasquez	Merrill West
+boys	190	345	Cons. Round 3	1	D	9-3	Tucker	Crim	Hughson	Grayson	Spaid	Placer
+boys	190	346	Cons. Round 3	1	F	16-3	Asher	Lo	Tokay	Juan	Hernandez	Bear Creek
+boys	190	347	Cons. Round 3	1	F	5-4	Frank	Laney	Venture Academy	Michael	Rivera	Lathrop
+boys	190	348	Cons. Round 3	1	F	4-3	jorge	cabada	Valley High	Israel	Salinas	Chavez  (Stockton)
+boys	190	395	Cons. Round 4	1	D	11-5	Nicholas	Godina	Lodi	najibullah	maidanwal	Valley High
+boys	190	396	Cons. Round 4	1	F	3-1	Jesus	Mancha	Franklin  (Stockton)	Nico	Katz	Hughson
+boys	190	397	Cons. Round 4	1	F	9-4	Asher	Lo	Tokay	Tucker	Crim	Hughson
+boys	190	398	Cons. Round 4	1	F	10-5	jorge	cabada	Valley High	Frank	Laney	Venture Academy
+boys	190	414	3rd Place Match	1	D	3-2	Jesus	Mancha	Franklin  (Stockton)	Nicholas	Godina	Lodi
+boys	190	424	Consolation 1st	1	F	10-1	Asher	Lo	Tokay	jorge	cabada	Valley High
+boys	190	437	5th Place Match	1	F	6-10	najibullah	maidanwal	Valley High	Nico	Katz	Hughson
+boys	190	451	1st Place Match	0	M	8-0	Ryder	Dewan	Whitney	Payton	Kittrell	River Valley
+boys	215	25	Champ. Round 1	0	F	3-0	Akkash	Hari	Lathrop	Eli	Rosales	Venture Academy
+boys	215	26	Champ. Round 1	0	F	7-8	Mason	Boeger	Whitney	Ernesto	Arreguin	Orestimba
+boys	215	27	Champ. Round 1	0	F	3-0	Dominick	Trujillo	Tokay	Miguel	Cazares	Franklin  (Stockton)
+boys	215	28	Champ. Round 1	0	F	12-1	David	Lomeli	Franklin  (Stockton)	Nathan	Estrada	Livermore
+boys	215	29	Champ. Round 1	0	F	7-0	Elijah	Camacho	Merrill West	Mateo	Romero	Bear Creek
+boys	215	30	Champ. Round 1	0	F	6-1	xavier	ortega	Valley High	Anthony	Lopez	Tokay
+boys	215	31	Champ. Round 1	0	F	5-0	Patrick	Rieger	Amador	Brendan	Olson	Lodi
+boys	215	95	Quarterfinal	0	F	3-0	Robert	Hawthorne	Linden	Akkash	Hari	Lathrop
+boys	215	96	Quarterfinal	0	F	2-3	Mason	Boeger	Whitney	Dominick	Trujillo	Tokay
+boys	215	97	Quarterfinal	0	F	4-0	David	Lomeli	Franklin  (Stockton)	Elijah	Camacho	Merrill West
+boys	215	98	Quarterfinal	0	F	6-0	Patrick	Rieger	Amador	xavier	ortega	Valley High
+boys	215	99	Cons. Round 1	1	F	11-0	Ernesto	Arreguin	Orestimba	Miguel	Cazares	Franklin  (Stockton)
+boys	215	100	Cons. Round 1	1	F	12-1	Nathan	Estrada	Livermore	Mateo	Romero	Bear Creek
+boys	215	101	Cons. Round 1	1	F	4-0	Anthony	Lopez	Tokay	Brendan	Olson	Lodi
+boys	215	190	Cons. Round 2	1	F	3-0	xavier	ortega	Valley High	Eli	Rosales	Venture Academy
+boys	215	191	Cons. Round 2	1	F	2-0	Elijah	Camacho	Merrill West	Ernesto	Arreguin	Orestimba
+boys	215	192	Cons. Round 2	1	F	16-2	Dominick	Trujillo	Tokay	Nathan	Estrada	Livermore
+boys	215	193	Cons. Round 2	1	M	12-2	Anthony	Lopez	Tokay	Akkash	Hari	Lathrop
+boys	215	281	Semifinal	0	F	7-0	Robert	Hawthorne	Linden	Mason	Boeger	Whitney
+boys	215	282	Semifinal	0	F	3-0	Patrick	Rieger	Amador	David	Lomeli	Franklin  (Stockton)
+boys	215	283	Cons. Round 3	1	F	4-0	Elijah	Camacho	Merrill West	xavier	ortega	Valley High
+boys	215	284	Cons. Round 3	1	FF	0-0	Dominick	Trujillo	Tokay	Anthony	Lopez	Tokay
+boys	215	365	Cons. Semi	1	F	3-0	Mason	Boeger	Whitney	Elijah	Camacho	Merrill West
+boys	215	366	Cons. Semi	1	M	13-2	David	Lomeli	Franklin  (Stockton)	Dominick	Trujillo	Tokay
+boys	215	415	3rd Place Match	1	T	16-1	David	Lomeli	Franklin  (Stockton)	Mason	Boeger	Whitney
+boys	215	438	5th Place Match	1	F	3-3	Dominick	Trujillo	Tokay	Elijah	Camacho	Merrill West
+boys	215	452	1st Place Match	0	F	13-4	Patrick	Rieger	Amador	Robert	Hawthorne	Linden
+boys	285	67	Champ. Round 1	0	F	3-0	Giuseppe	Della Nina	St. Mary`s	Juandiego	Abrica	Franklin  (Stockton)
+boys	285	68	Champ. Round 1	0	F	3-0	Fernando	Parga	Lodi	Adam	Hernandez	Pioneer  (Woodland)
+boys	285	168	Champ. Round 2	0	F	11-0	Ivan	Tapia	Merrill West	Giuseppe	Della Nina	St. Mary`s
+boys	285	169	Champ. Round 2	0	M	10-2	Josiah	Brechtel	Lathrop	Jeremiah	Drulias	Bear Creek
+boys	285	170	Champ. Round 2	0	F	5-3	Nael	Sotello	Linden	Muhammad	Rashid	Tokay
+boys	285	171	Champ. Round 2	0	F	3-0	Jonathan	McBride	Calaveras	Trustin	Bradshaw	Weston Ranch
+boys	285	172	Champ. Round 2	0	F	3-0	Derek	Young	River Valley	Adam	Johnson	Calaveras
+boys	285	173	Champ. Round 2	0	D	7-5	jose	sarabia	Valley High	Carlos	Rodriguez	Armijo
+boys	285	174	Champ. Round 2	0	F	3-0	Ignacio	Lopez	Chavez  (Stockton)	Clark	Newton	Livermore
+boys	285	175	Champ. Round 2	0	F	3-0	Jacob	Soares	Sierra  (Manteca)	Fernando	Parga	Lodi
+boys	285	259	Quarterfinal	0	F	3-0	Ivan	Tapia	Merrill West	Josiah	Brechtel	Lathrop
+boys	285	260	Quarterfinal	0	M	9-1	Jonathan	McBride	Calaveras	Nael	Sotello	Linden
+boys	285	261	Quarterfinal	0	F	3-0	Derek	Young	River Valley	jose	sarabia	Valley High
+boys	285	262	Quarterfinal	0	F	3-0	Jacob	Soares	Sierra  (Manteca)	Ignacio	Lopez	Chavez  (Stockton)
+boys	285	263	Cons. Round 2	1	F	7-2	Fernando	Parga	Lodi	Juandiego	Abrica	Franklin  (Stockton)
+boys	285	264	Cons. Round 2	1	F	3-0	Giuseppe	Della Nina	St. Mary`s	Adam	Hernandez	Pioneer  (Woodland)
+boys	285	349	Semifinal	0	F	3-0	Ivan	Tapia	Merrill West	Jonathan	McBride	Calaveras
+boys	285	350	Semifinal	0	F	18-10	Jacob	Soares	Sierra  (Manteca)	Derek	Young	River Valley
+boys	285	351	Cons. Round 3	1	F	6-1	Josiah	Brechtel	Lathrop	Nael	Sotello	Linden
+boys	285	352	Cons. Round 3	1	M	12-1	jose	sarabia	Valley High	Ignacio	Lopez	Chavez  (Stockton)
+boys	285	353	Cons. Round 3	1	F	0-3	Clark	Newton	Livermore	Fernando	Parga	Lodi
+boys	285	354	Cons. Round 3	1	F	2-1	Adam	Johnson	Calaveras	Carlos	Rodriguez	Armijo
+boys	285	355	Cons. Round 3	1	F	7-0	Muhammad	Rashid	Tokay	Trustin	Bradshaw	Weston Ranch
+boys	285	356	Cons. Round 3	1	D	8-6	Giuseppe	Della Nina	St. Mary`s	Jeremiah	Drulias	Bear Creek
+boys	285	399	Cons. Round 4	1	F	3-3	Derek	Young	River Valley	Josiah	Brechtel	Lathrop
+boys	285	400	Cons. Round 4	1	F	6-1	Jonathan	McBride	Calaveras	jose	sarabia	Valley High
+boys	285	401	Cons. Round 4	1	D	6-0	Adam	Johnson	Calaveras	Clark	Newton	Livermore
+boys	285	402	Cons. Round 4	1	F	3-0	Giuseppe	Della Nina	St. Mary`s	Muhammad	Rashid	Tokay
+boys	285	416	3rd Place Match	1	F	2-3	Derek	Young	River Valley	Jonathan	McBride	Calaveras
+boys	285	425	Consolation 1st	1	F	10-6	Giuseppe	Della Nina	St. Mary`s	Adam	Johnson	Calaveras
+boys	285	439	5th Place Match	1	M	10-2	Josiah	Brechtel	Lathrop	jose	sarabia	Valley High
+boys	285	453	1st Place Match	0	M	12-1	Ivan	Tapia	Merrill West	Jacob	Soares	Sierra  (Manteca)
