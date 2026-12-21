@@ -1,0 +1,494 @@
+# event: 2026 Jim Lanterman Classic (Vintage High School, Napa)
+# date: 2026-12-05
+# source: flowrestling event-hub 16140663, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	168	Quarterfinal	0	F	3-0	Carter	Pearce	San Marin	Easton	Simms	Justin-Siena
+boys	106	169	Quarterfinal	0	F	19-15	Thomas	Pesch	St. Helena	Kai	Ward	Kelseyville
+boys	106	170	Quarterfinal	0	F	3-0	Gianni	Interdonato	Concord	Ryan	Perez	Fort Bragg
+boys	106	294	Semifinal	0	F	10-1	Emery	Lewallen	Spanish Springs	Carter	Pearce	San Marin
+boys	106	295	Semifinal	0	F	12-3	Gianni	Interdonato	Concord	Thomas	Pesch	St. Helena
+boys	106	296	Cons. Round 3	1	D	19-6	Kai	Ward	Kelseyville	Ryan	Perez	Fort Bragg
+boys	106	389	Cons. Semi	1	F	3-0	Carter	Pearce	San Marin	Kai	Ward	Kelseyville
+boys	106	390	Cons. Semi	1	T	22-4	Thomas	Pesch	St. Helena	Easton	Simms	Justin-Siena
+boys	106	447	1st Place Match	0	F	3-0	Emery	Lewallen	Spanish Springs	Gianni	Interdonato	Concord
+boys	106	448	3rd Place Match	1	F	10-5	Carter	Pearce	San Marin	Thomas	Pesch	St. Helena
+boys	106	449	5th Place Match	1	F	10-1	Kai	Ward	Kelseyville	Easton	Simms	Justin-Siena
+boys	113	1	Champ. Round 1	0	F	5-3	Kai	Gonsalves	San Ramon Valley	Max	Avila	Alameda
+boys	113	2	Champ. Round 1	0	F	0-0	Greg	Ward	Spanish Springs	Canon	Young	Northgate
+boys	113	171	Quarterfinal	0	F	3-0	Logun	Whittle	Kelseyville	Kai	Gonsalves	San Ramon Valley
+boys	113	172	Quarterfinal	0	F	7-2	Troy	Dalton	Montgomery	Vasili	Lolonis	Kelseyville
+boys	113	173	Quarterfinal	0	F	17-10	Braden	Arriola	Alhambra	Izeah	Ely	Kelseyville
+boys	113	174	Quarterfinal	0	F	3-10	Greg	Ward	Spanish Springs	Rian	Anonuevo	Justin-Siena
+boys	113	284	Cons. Round 2	1	F	7-9	Rian	Anonuevo	Justin-Siena	Max	Avila	Alameda
+boys	113	285	Cons. Round 2	1	F	3-0	Canon	Young	Northgate	Kai	Gonsalves	San Ramon Valley
+boys	113	297	Semifinal	0	F	9-2	Logun	Whittle	Kelseyville	Troy	Dalton	Montgomery
+boys	113	298	Semifinal	0	F	16-0	Greg	Ward	Spanish Springs	Braden	Arriola	Alhambra
+boys	113	299	Cons. Round 3	1	F	3-0	Rian	Anonuevo	Justin-Siena	Izeah	Ely	Kelseyville
+boys	113	300	Cons. Round 3	1	F	4-3	Canon	Young	Northgate	Vasili	Lolonis	Kelseyville
+boys	113	391	Cons. Semi	1	F	8-0	Rian	Anonuevo	Justin-Siena	Troy	Dalton	Montgomery
+boys	113	392	Cons. Semi	1	F	3-0	Braden	Arriola	Alhambra	Canon	Young	Northgate
+boys	113	450	1st Place Match	0	F	3-0	Logun	Whittle	Kelseyville	Greg	Ward	Spanish Springs
+boys	113	451	3rd Place Match	1	M	16-8	Rian	Anonuevo	Justin-Siena	Braden	Arriola	Alhambra
+boys	113	452	5th Place Match	1	F	0-5	Troy	Dalton	Montgomery	Canon	Young	Northgate
+boys	120	3	Champ. Round 1	0	F	11-15	Nathan	Nickolas Ebli	Rodriguez	Darius	Sapiandante	American Canyon
+boys	120	4	Champ. Round 1	0	F	9-8	Anzo	Shih	San Marin	Logan	Case	Lower Lake
+boys	120	5	Champ. Round 1	0	F	0-0	Sawyer	Evans	Spanish Springs	Adrian	Carmona	Alhambra
+boys	120	6	Champ. Round 1	0	T	17-2	Ezra	Valenzuela	Berkeley	Ryder	Whiteeagle	Lower Lake
+boys	120	7	Champ. Round 1	0	F	7-1	Edahi	Torres	Napa	Logan	Rippey	Justin-Siena
+boys	120	8	Champ. Round 1	0	F	13-9	David	Moreno	American Canyon	Thomas	Sumerlin	Concord
+boys	120	175	Quarterfinal	0	F	2-9	Nathan	Nickolas Ebli	Rodriguez	Westly	Cruz	St Pats St Vincent
+boys	120	176	Quarterfinal	0	F	7-0	Sawyer	Evans	Spanish Springs	Anzo	Shih	San Marin
+boys	120	177	Quarterfinal	0	T	20-4	Ezra	Valenzuela	Berkeley	Edahi	Torres	Napa
+boys	120	178	Quarterfinal	0	T	16-1	Colton	Doan	Encinal	David	Moreno	American Canyon
+boys	120	179	Cons. Round 1	1	T	18-1	Adrian	Carmona	Alhambra	Logan	Case	Lower Lake
+boys	120	180	Cons. Round 1	1	F	12-2	Ryder	Whiteeagle	Lower Lake	Logan	Rippey	Justin-Siena
+boys	120	286	Cons. Round 2	1	F	9-11	David	Moreno	American Canyon	Darius	Sapiandante	American Canyon
+boys	120	287	Cons. Round 2	1	F	3-0	Adrian	Carmona	Alhambra	Edahi	Torres	Napa
+boys	120	288	Cons. Round 2	1	F	17-8	Ryder	Whiteeagle	Lower Lake	Anzo	Shih	San Marin
+boys	120	289	Cons. Round 2	1	F	3-0	Thomas	Sumerlin	Concord	Westly	Cruz	St Pats St Vincent
+boys	120	301	Semifinal	0	D	15-10	Sawyer	Evans	Spanish Springs	Nathan	Nickolas Ebli	Rodriguez
+boys	120	302	Semifinal	0	F	10-1	Colton	Doan	Encinal	Ezra	Valenzuela	Berkeley
+boys	120	303	Cons. Round 3	1	D	17-15	David	Moreno	American Canyon	Adrian	Carmona	Alhambra
+boys	120	304	Cons. Round 3	1	T	22-6	Thomas	Sumerlin	Concord	Ryder	Whiteeagle	Lower Lake
+boys	120	393	Cons. Semi	1	F	3-6	David	Moreno	American Canyon	Nathan	Nickolas Ebli	Rodriguez
+boys	120	394	Cons. Semi	1	M	17-3	Ezra	Valenzuela	Berkeley	Thomas	Sumerlin	Concord
+boys	120	453	1st Place Match	0	T	18-3	Colton	Doan	Encinal	Sawyer	Evans	Spanish Springs
+boys	120	454	3rd Place Match	1	F	28-15	Ezra	Valenzuela	Berkeley	David	Moreno	American Canyon
+boys	120	455	5th Place Match	1	D	15-13	Thomas	Sumerlin	Concord	Nathan	Nickolas Ebli	Rodriguez
+boys	126	9	Champ. Round 1	0	F	10-1	Atsuhiro	Tonaka	Analy	Ronin	Fields	Kelseyville
+boys	126	10	Champ. Round 1	0	F	3-0	Kole	Crafton	Spanish Springs	Tyagin	Desai	Miramonte
+boys	126	11	Champ. Round 1	0	T	18-1	Lorenzo	Doria-Snyder	Rodriguez	Deegan	Sinan	Napa
+boys	126	12	Champ. Round 1	0	D	14-7	Amir	Fendel	Berkeley	Duke	Zak	Alhambra
+boys	126	13	Champ. Round 1	0	F	14-4	Aidan	Gibson	Vintage	Caleb	Eckalbar	Northgate
+boys	126	14	Champ. Round 1	0	F	2-3	Marcus	Dalander	Alameda	Peter	Christos	Analy
+boys	126	181	Quarterfinal	0	F	9-0	Matthew	Demonteverde	Mt. Diablo	Atsuhiro	Tonaka	Analy
+boys	126	182	Quarterfinal	0	T	16-0	Kole	Crafton	Spanish Springs	Lorenzo	Doria-Snyder	Rodriguez
+boys	126	183	Quarterfinal	0	F	7-7	Aidan	Gibson	Vintage	Amir	Fendel	Berkeley
+boys	126	184	Quarterfinal	0	D	12-6	Marcus	Dalander	Alameda	Gavin	Dooley	Upper Lake
+boys	126	185	Cons. Round 1	1	F	8-4	Deegan	Sinan	Napa	Tyagin	Desai	Miramonte
+boys	126	186	Cons. Round 1	1	F	9-0	Caleb	Eckalbar	Northgate	Duke	Zak	Alhambra
+boys	126	290	Cons. Round 2	1	F	7-0	Gavin	Dooley	Upper Lake	Ronin	Fields	Kelseyville
+boys	126	291	Cons. Round 2	1	F	6-6	Deegan	Sinan	Napa	Amir	Fendel	Berkeley
+boys	126	292	Cons. Round 2	1	M	10-0	Lorenzo	Doria-Snyder	Rodriguez	Caleb	Eckalbar	Northgate
+boys	126	293	Cons. Round 2	1	F	11-0	Peter	Christos	Analy	Atsuhiro	Tonaka	Analy
+boys	126	305	Semifinal	0	F	7-0	Kole	Crafton	Spanish Springs	Matthew	Demonteverde	Mt. Diablo
+boys	126	306	Semifinal	0	D	9-7	Aidan	Gibson	Vintage	Marcus	Dalander	Alameda
+boys	126	307	Cons. Round 3	1	F	9-6	Gavin	Dooley	Upper Lake	Deegan	Sinan	Napa
+boys	126	308	Cons. Round 3	1	D	9-3	Lorenzo	Doria-Snyder	Rodriguez	Peter	Christos	Analy
+boys	126	395	Cons. Semi	1	F	3-0	Matthew	Demonteverde	Mt. Diablo	Gavin	Dooley	Upper Lake
+boys	126	396	Cons. Semi	1	F	3-0	Marcus	Dalander	Alameda	Lorenzo	Doria-Snyder	Rodriguez
+boys	126	456	1st Place Match	0	T	16-0	Kole	Crafton	Spanish Springs	Aidan	Gibson	Vintage
+boys	126	457	3rd Place Match	1	D	5-3	Matthew	Demonteverde	Mt. Diablo	Marcus	Dalander	Alameda
+boys	126	458	5th Place Match	1	FF	0-0	Lorenzo	Doria-Snyder	Rodriguez	Gavin	Dooley	Upper Lake
+boys	132	15	Champ. Round 1	0	F	3-0	Justus	Go	American Canyon	Julian	Villegas	Justin-Siena
+boys	132	16	Champ. Round 1	0	T	22-6	Jesse	Gusman	Northgate	Mason	McGrath	San Ramon Valley
+boys	132	17	Champ. Round 1	0	F	3-0	Jaxen	Garcia	Encinal	Fabricio	Palafox	Napa
+boys	132	18	Champ. Round 1	0	F	21-7	Ivan	Perale	Lower Lake	Rowen	Lagourge	Analy
+boys	132	19	Champ. Round 1	0	F	4-4	Dominic	Greco	San Marin	Cash	Carpenter	Fort Bragg
+boys	132	20	Champ. Round 1	0	F	11-0	Ethan	Leiz	Rodriguez	Huesito	Chi-Malagon	Fort Bragg
+boys	132	21	Champ. Round 1	0	F	13-2	Noah	Gutierrez	Rancho Cotate	Aiden	Okeson	Alameda
+boys	132	22	Champ. Round 1	0	F	3-0	Maddox	Grilli	San Ramon Valley	Frank	Rohrs	Justin-Siena
+boys	132	23	Champ. Round 1	0	F	6-0	Rainer	Gabenkort	Archie Williams	Jacob	Maiden	Justin-Siena
+boys	132	24	Champ. Round 1	0	F	21-11	Cyrus	Vasseghi	San Marin	Joshua	Phillips	Berkeley
+boys	132	25	Champ. Round 1	0	F	9-2	Tony	Howland	Kelseyville	Giovanni	Loeza	Upper Lake
+boys	132	80	Champ. Round 2	0	F	7-0	Mason	Kendall	Spanish Springs	Justus	Go	American Canyon
+boys	132	81	Champ. Round 2	0	F	7-0	Jaxen	Garcia	Encinal	Jesse	Gusman	Northgate
+boys	132	82	Champ. Round 2	0	F	2-6	Ivan	Perale	Lower Lake	Ryder	Simms	Justin-Siena
+boys	132	83	Champ. Round 2	0	F	3-0	Dominic	Greco	San Marin	Oliver	Lally	Terra Linda
+boys	132	84	Champ. Round 2	0	F	22-6	Almas	Shirzad	Mt. Diablo	Ethan	Leiz	Rodriguez
+boys	132	85	Champ. Round 2	0	T	17-1	Noah	Gutierrez	Rancho Cotate	Maddox	Grilli	San Ramon Valley
+boys	132	86	Champ. Round 2	0	T	15-0	Rainer	Gabenkort	Archie Williams	Cyrus	Vasseghi	San Marin
+boys	132	87	Champ. Round 2	0	T	15-0	Haris	Nurakhunov	Northgate	Tony	Howland	Kelseyville
+boys	132	88	Cons. Round 1	1	F	11-6	Mason	McGrath	San Ramon Valley	Fabricio	Palafox	Napa
+boys	132	89	Cons. Round 1	1	F	14-0	Aiden	Okeson	Alameda	Frank	Rohrs	Justin-Siena
+boys	132	90	Cons. Round 1	1	F	10-10	Joshua	Phillips	Berkeley	Jacob	Maiden	Justin-Siena
+boys	132	187	Quarterfinal	0	F	3-0	Mason	Kendall	Spanish Springs	Jaxen	Garcia	Encinal
+boys	132	188	Quarterfinal	0	F	3-0	Ivan	Perale	Lower Lake	Dominic	Greco	San Marin
+boys	132	189	Quarterfinal	0	D	9-3	Almas	Shirzad	Mt. Diablo	Noah	Gutierrez	Rancho Cotate
+boys	132	190	Quarterfinal	0	F	7-0	Haris	Nurakhunov	Northgate	Rainer	Gabenkort	Archie Williams
+boys	132	191	Cons. Round 2	1	T	21-5	Tony	Howland	Kelseyville	Julian	Villegas	Justin-Siena
+boys	132	192	Cons. Round 2	1	F	0-0	Mason	McGrath	San Ramon Valley	Cyrus	Vasseghi	San Marin
+boys	132	193	Cons. Round 2	1	F	5-0	Maddox	Grilli	San Ramon Valley	Rowen	Lagourge	Analy
+boys	132	194	Cons. Round 2	1	F	3-3	Cash	Carpenter	Fort Bragg	Ethan	Leiz	Rodriguez
+boys	132	195	Cons. Round 2	1	D	11-8	Oliver	Lally	Terra Linda	Huesito	Chi-Malagon	Fort Bragg
+boys	132	196	Cons. Round 2	1	T	18-1	Ryder	Simms	Justin-Siena	Aiden	Okeson	Alameda
+boys	132	197	Cons. Round 2	1	T	15-0	Jesse	Gusman	Northgate	Joshua	Phillips	Berkeley
+boys	132	198	Cons. Round 2	1	F	3-0	Justus	Go	American Canyon	Giovanni	Loeza	Upper Lake
+boys	132	309	Semifinal	0	F	0-3	Mason	Kendall	Spanish Springs	Ivan	Perale	Lower Lake
+boys	132	310	Semifinal	0	F	3-0	Haris	Nurakhunov	Northgate	Almas	Shirzad	Mt. Diablo
+boys	132	311	Cons. Round 3	1	F	3-0	Jaxen	Garcia	Encinal	Dominic	Greco	San Marin
+boys	132	312	Cons. Round 3	1	M	14-4	Noah	Gutierrez	Rancho Cotate	Rainer	Gabenkort	Archie Williams
+boys	132	313	Cons. Round 3	1	F	4-0	Mason	McGrath	San Ramon Valley	Tony	Howland	Kelseyville
+boys	132	314	Cons. Round 3	1	F	3-0	Maddox	Grilli	San Ramon Valley	Cash	Carpenter	Fort Bragg
+boys	132	315	Cons. Round 3	1	F	6-3	Ryder	Simms	Justin-Siena	Oliver	Lally	Terra Linda
+boys	132	316	Cons. Round 3	1	F	7-3	Justus	Go	American Canyon	Jesse	Gusman	Northgate
+boys	132	397	Cons. Round 4	1	D	10-5	Almas	Shirzad	Mt. Diablo	Jaxen	Garcia	Encinal
+boys	132	398	Cons. Round 4	1	T	19-1	Noah	Gutierrez	Rancho Cotate	Ivan	Perale	Lower Lake
+boys	132	399	Cons. Round 4	1	M	8-0	Mason	McGrath	San Ramon Valley	Maddox	Grilli	San Ramon Valley
+boys	132	400	Cons. Round 4	1	M	14-1	Justus	Go	American Canyon	Ryder	Simms	Justin-Siena
+boys	132	437	Consolation 1st	1	T	16-1	Justus	Go	American Canyon	Mason	McGrath	San Ramon Valley
+boys	132	459	1st Place Match	0	F	7-4	Mason	Kendall	Spanish Springs	Haris	Nurakhunov	Northgate
+boys	132	460	3rd Place Match	1	D	12-5	Almas	Shirzad	Mt. Diablo	Noah	Gutierrez	Rancho Cotate
+boys	132	461	5th Place Match	1	D	17-13	Jaxen	Garcia	Encinal	Ivan	Perale	Lower Lake
+boys	138	26	Champ. Round 1	0	T	19-4	Mason	Ozuna	Pittsburg	Brody	Cox	Spanish Springs
+boys	138	27	Champ. Round 1	0	F	3-0	Caleb	Weightman	Vintage	Arlo	Valencia-McGuire	Justin-Siena
+boys	138	28	Champ. Round 1	0	M	11-2	Calvin	Hofstetter	Sonoma	Dawit	Kidane	Alameda
+boys	138	29	Champ. Round 1	0	F	15-1	Logan	Tracy	Spanish Springs	Phoenix	Green	Analy
+boys	138	30	Champ. Round 1	0	F	6-0	Max	Waller	St. Helena	Oliver	Likar	San Ramon Valley
+boys	138	91	Champ. Round 2	0	D	11-4	Mason	Ozuna	Pittsburg	Jose	Mendoza	Napa
+boys	138	92	Champ. Round 2	0	T	18-2	Shaun	Dondoy	Rodriguez	Fredrick	Kurzhals	Analy
+boys	138	93	Champ. Round 2	0	F	6-1	Caleb	Weightman	Vintage	Gabriel	Mercier	Alhambra
+boys	138	94	Champ. Round 2	0	F	3-0	Shane	McGrath	San Ramon Valley	Calvin	Hofstetter	Sonoma
+boys	138	95	Champ. Round 2	0	T	17-1	Logan	Tracy	Spanish Springs	Preston	Carter	American Canyon
+boys	138	96	Champ. Round 2	0	M	20-9	Jose	Llamas	Napa	Jordan	Bermudez	Vintage
+boys	138	97	Champ. Round 2	0	F	18-1	Isaac	Nykodym	Miramonte	Liam	Thornton	Kelseyville
+boys	138	98	Champ. Round 2	0	F	3-0	Kadin	Puccetti	Rancho Cotate	Max	Waller	St. Helena
+boys	138	199	Quarterfinal	0	F	8-1	Mason	Ozuna	Pittsburg	Shaun	Dondoy	Rodriguez
+boys	138	200	Quarterfinal	0	F	7-0	Shane	McGrath	San Ramon Valley	Caleb	Weightman	Vintage
+boys	138	201	Quarterfinal	0	F	16-0	Logan	Tracy	Spanish Springs	Jose	Llamas	Napa
+boys	138	202	Quarterfinal	0	T	17-0	Kadin	Puccetti	Rancho Cotate	Isaac	Nykodym	Miramonte
+boys	138	203	Cons. Round 2	1	F	6-0	Brody	Cox	Spanish Springs	Max	Waller	St. Helena
+boys	138	204	Cons. Round 2	1	F	13-6	Jordan	Bermudez	Vintage	Arlo	Valencia-McGuire	Justin-Siena
+boys	138	205	Cons. Round 2	1	F	8-0	Preston	Carter	American Canyon	Dawit	Kidane	Alameda
+boys	138	206	Cons. Round 2	1	F	3-0	Phoenix	Green	Analy	Calvin	Hofstetter	Sonoma
+boys	138	207	Cons. Round 2	1	F	5-3	Jose	Mendoza	Napa	Oliver	Likar	San Ramon Valley
+boys	138	317	Semifinal	0	F	12-1	Mason	Ozuna	Pittsburg	Shane	McGrath	San Ramon Valley
+boys	138	318	Semifinal	0	F	7-3	Logan	Tracy	Spanish Springs	Kadin	Puccetti	Rancho Cotate
+boys	138	319	Cons. Round 3	1	F	12-3	Caleb	Weightman	Vintage	Shaun	Dondoy	Rodriguez
+boys	138	320	Cons. Round 3	1	D	10-7	Isaac	Nykodym	Miramonte	Jose	Llamas	Napa
+boys	138	321	Cons. Round 3	1	F	3-0	Brody	Cox	Spanish Springs	Liam	Thornton	Kelseyville
+boys	138	322	Cons. Round 3	1	F	5-3	Preston	Carter	American Canyon	Jordan	Bermudez	Vintage
+boys	138	323	Cons. Round 3	1	F	3-0	Phoenix	Green	Analy	Gabriel	Mercier	Alhambra
+boys	138	324	Cons. Round 3	1	T	17-1	Jose	Mendoza	Napa	Fredrick	Kurzhals	Analy
+boys	138	401	Cons. Round 4	1	F	13-1	Kadin	Puccetti	Rancho Cotate	Caleb	Weightman	Vintage
+boys	138	402	Cons. Round 4	1	F	6-0	Shane	McGrath	San Ramon Valley	Isaac	Nykodym	Miramonte
+boys	138	403	Cons. Round 4	1	F	12-6	Brody	Cox	Spanish Springs	Preston	Carter	American Canyon
+boys	138	404	Cons. Round 4	1	F	11-5	Jose	Mendoza	Napa	Phoenix	Green	Analy
+boys	138	438	Consolation 1st	1	D	14-8	Jose	Mendoza	Napa	Brody	Cox	Spanish Springs
+boys	138	462	1st Place Match	0	F	3-0	Mason	Ozuna	Pittsburg	Logan	Tracy	Spanish Springs
+boys	138	463	3rd Place Match	1	T	17-1	Shane	McGrath	San Ramon Valley	Kadin	Puccetti	Rancho Cotate
+boys	138	464	5th Place Match	1	F	12-6	Isaac	Nykodym	Miramonte	Caleb	Weightman	Vintage
+boys	144	31	Champ. Round 1	0	D	9-5	Maxton	Meyer	Alameda	Noah	Galamay	Pittsburg
+boys	144	32	Champ. Round 1	0	F	9-0	Aidan	Gaviola	Rodriguez	Joshua	Wilson	Santa Rosa
+boys	144	33	Champ. Round 1	0	F	6-0	AJ	Paz	Analy	Adin	Griffen	Lower Lake
+boys	144	34	Champ. Round 1	0	F	3-0	Gavin	Dalton	Montgomery	Ari	Stein	Terra Linda
+boys	144	35	Champ. Round 1	0	F	7-0	William	Valladolid	Northgate	Jacob	del Castillo	Justin-Siena
+boys	144	36	Champ. Round 1	0	F	3-0	Blake	Gritten	Encinal	Keagen	McGrath	Kelseyville
+boys	144	37	Champ. Round 1	0	F	3-0	Jalani	Hameed-Bolden	Jesse Bethel	Elijah	Patterson	Kelseyville
+boys	144	38	Champ. Round 1	0	F	18-4	William	Wilgus	San Ramon Valley	Landon	Page	Acalanes
+boys	144	39	Champ. Round 1	0	F	5-2	Taylor	Farmer	Vintage	Lucien	Jambois	St. Helena
+boys	144	40	Champ. Round 1	0	F	6-1	Raidan	Going	Spanish Springs	Luke	Lagourge	Analy
+boys	144	41	Champ. Round 1	0	T	17-2	Max	Snow	Berkeley	Jayden	Sayles	American Canyon
+boys	144	42	Champ. Round 1	0	F	3-0	Fabian	Castaneda	Northgate	Jay	Pikerainen-Klein	Archie Williams
+boys	144	99	Champ. Round 2	0	F	3-0	Makiah	Villa	Spanish Springs	Maxton	Meyer	Alameda
+boys	144	100	Champ. Round 2	0	F	15-2	Aidan	Gaviola	Rodriguez	AJ	Paz	Analy
+boys	144	101	Champ. Round 2	0	F	7-0	Gavin	Dalton	Montgomery	William	Valladolid	Northgate
+boys	144	102	Champ. Round 2	0	F	11-1	Damian	Lanuza	Napa	Blake	Gritten	Encinal
+boys	144	103	Champ. Round 2	0	D	10-8	Jalani	Hameed-Bolden	Jesse Bethel	Mauricio	Garcia	Mt. Diablo
+boys	144	104	Champ. Round 2	0	T	19-3	William	Wilgus	San Ramon Valley	Taylor	Farmer	Vintage
+boys	144	105	Champ. Round 2	0	F	17-2	Max	Snow	Berkeley	Raidan	Going	Spanish Springs
+boys	144	106	Champ. Round 2	0	F	0-7	Fabian	Castaneda	Northgate	Maxwell	Wroblewski	Sonoma
+boys	144	107	Cons. Round 1	1	T	21-6	Joshua	Wilson	Santa Rosa	Adin	Griffen	Lower Lake
+boys	144	108	Cons. Round 1	1	T	17-1	Ari	Stein	Terra Linda	Jacob	del Castillo	Justin-Siena
+boys	144	109	Cons. Round 1	1	F	10-1	Landon	Page	Acalanes	Lucien	Jambois	St. Helena
+boys	144	110	Cons. Round 1	1	F	3-0	Jayden	Sayles	American Canyon	Luke	Lagourge	Analy
+boys	144	208	Quarterfinal	0	F	14-2	Makiah	Villa	Spanish Springs	Aidan	Gaviola	Rodriguez
+boys	144	209	Quarterfinal	0	M	14-0	Gavin	Dalton	Montgomery	Damian	Lanuza	Napa
+boys	144	210	Quarterfinal	0	F	0-3	William	Wilgus	San Ramon Valley	Jalani	Hameed-Bolden	Jesse Bethel
+boys	144	211	Quarterfinal	0	F	17-1	Max	Snow	Berkeley	Fabian	Castaneda	Northgate
+boys	144	212	Cons. Round 2	1	F	0-0	Maxwell	Wroblewski	Sonoma	Noah	Galamay	Pittsburg
+boys	144	213	Cons. Round 2	1	F	8-2	Raidan	Going	Spanish Springs	Joshua	Wilson	Santa Rosa
+boys	144	214	Cons. Round 2	1	D	13-10	Ari	Stein	Terra Linda	Taylor	Farmer	Vintage
+boys	144	215	Cons. Round 2	1	INJ	0-0	Keagen	McGrath	Kelseyville	Mauricio	Garcia	Mt. Diablo
+boys	144	216	Cons. Round 2	1	F	0-0	Blake	Gritten	Encinal	Elijah	Patterson	Kelseyville
+boys	144	217	Cons. Round 2	1	F	7-9	William	Valladolid	Northgate	Landon	Page	Acalanes
+boys	144	218	Cons. Round 2	1	F	9-4	Jayden	Sayles	American Canyon	AJ	Paz	Analy
+boys	144	219	Cons. Round 2	1	F	7-0	Maxton	Meyer	Alameda	Jay	Pikerainen-Klein	Archie Williams
+boys	144	325	Semifinal	0	F	7-0	Makiah	Villa	Spanish Springs	Gavin	Dalton	Montgomery
+boys	144	326	Semifinal	0	D	10-4	Max	Snow	Berkeley	William	Wilgus	San Ramon Valley
+boys	144	327	Cons. Round 3	1	F	3-0	Damian	Lanuza	Napa	Aidan	Gaviola	Rodriguez
+boys	144	328	Cons. Round 3	1	F	3-0	Jalani	Hameed-Bolden	Jesse Bethel	Fabian	Castaneda	Northgate
+boys	144	329	Cons. Round 3	1	F	6-0	Maxwell	Wroblewski	Sonoma	Raidan	Going	Spanish Springs
+boys	144	330	Cons. Round 3	1	F	15-1	Ari	Stein	Terra Linda	Keagen	McGrath	Kelseyville
+boys	144	331	Cons. Round 3	1	F	2-0	Blake	Gritten	Encinal	William	Valladolid	Northgate
+boys	144	332	Cons. Round 3	1	T	20-2	Jayden	Sayles	American Canyon	Maxton	Meyer	Alameda
+boys	144	405	Cons. Round 4	1	F	12-2	William	Wilgus	San Ramon Valley	Damian	Lanuza	Napa
+boys	144	406	Cons. Round 4	1	F	8-4	Gavin	Dalton	Montgomery	Jalani	Hameed-Bolden	Jesse Bethel
+boys	144	407	Cons. Round 4	1	F	9-1	Maxwell	Wroblewski	Sonoma	Ari	Stein	Terra Linda
+boys	144	408	Cons. Round 4	1	F	10-8	Jayden	Sayles	American Canyon	Blake	Gritten	Encinal
+boys	144	439	Consolation 1st	1	T	15-0	Maxwell	Wroblewski	Sonoma	Jayden	Sayles	American Canyon
+boys	144	465	1st Place Match	0	M	12-3	Makiah	Villa	Spanish Springs	Max	Snow	Berkeley
+boys	144	466	3rd Place Match	1	F	5-5	Gavin	Dalton	Montgomery	William	Wilgus	San Ramon Valley
+boys	144	467	5th Place Match	1	F	8-2	Damian	Lanuza	Napa	Jalani	Hameed-Bolden	Jesse Bethel
+boys	150	43	Champ. Round 1	0	F	17-0	Dakota	Vatalaro	Healdsburg	Antonio	Peloquin	Concord
+boys	150	44	Champ. Round 1	0	F	19-2	Xavier	Spratt	Rancho Cotate	Rex	Ruport	Encinal
+boys	150	45	Champ. Round 1	0	F	5-6	Kai	Probst	Terra Linda	Landyn	Wheeler	Pittsburg
+boys	150	46	Champ. Round 1	0	M	13-3	Nicolas	Solis Bonfiglio	Sonoma	Ramon	Ruiz	Analy
+boys	150	47	Champ. Round 1	0	F	12-3	Leonidas	Dawson	Concord	Clayton	Lederer	Rodriguez
+boys	150	48	Champ. Round 1	0	F	3-0	Giovanni	Ledesma	Rodriguez	Domingo	Martinelli	Analy
+boys	150	49	Champ. Round 1	0	F	11-1	Henry	Roberson Gonzales	Napa	Grant	Felicich	Fort Bragg
+boys	150	50	Champ. Round 1	0	M	11-3	Luke	Haynie	San Ramon Valley	Joseph	Educy	Archie Williams
+boys	150	51	Champ. Round 1	0	F	4-3	Jonathan	Seymour	Concord	Fernando	Calvillo	Kelseyville
+boys	150	111	Champ. Round 2	0	T	15-0	Brody	Boscovich	Spanish Springs	Dakota	Vatalaro	Healdsburg
+boys	150	112	Champ. Round 2	0	F	3-0	Xavier	Spratt	Rancho Cotate	Kai	Probst	Terra Linda
+boys	150	113	Champ. Round 2	0	F	3-0	Alan	Mendieta	Vintage	Nicolas	Solis Bonfiglio	Sonoma
+boys	150	114	Champ. Round 2	0	F	11-8	Leonidas	Dawson	Concord	Isaac	Cruz	Napa
+boys	150	115	Champ. Round 2	0	F	3-0	Jon	Leamer	Vintage	Giovanni	Ledesma	Rodriguez
+boys	150	116	Champ. Round 2	0	F	7-6	Sebastian	McLean	San Marin	Henry	Roberson Gonzales	Napa
+boys	150	117	Champ. Round 2	0	T	21-4	Luke	Haynie	San Ramon Valley	Isaiah	Gonzalez	Alameda
+boys	150	118	Champ. Round 2	0	T	17-1	Wallace	Hardin	St. Helena	Jonathan	Seymour	Concord
+boys	150	119	Cons. Round 1	1	F	3-0	Landyn	Wheeler	Pittsburg	Rex	Ruport	Encinal
+boys	150	220	Quarterfinal	0	F	3-0	Brody	Boscovich	Spanish Springs	Xavier	Spratt	Rancho Cotate
+boys	150	221	Quarterfinal	0	F	8-7	Leonidas	Dawson	Concord	Alan	Mendieta	Vintage
+boys	150	222	Quarterfinal	0	F	3-0	Jon	Leamer	Vintage	Sebastian	McLean	San Marin
+boys	150	223	Quarterfinal	0	F	7-0	Wallace	Hardin	St. Helena	Luke	Haynie	San Ramon Valley
+boys	150	224	Cons. Round 2	1	F	7-0	Antonio	Peloquin	Concord	Jonathan	Seymour	Concord
+boys	150	225	Cons. Round 2	1	T	19-4	Isaiah	Gonzalez	Alameda	Landyn	Wheeler	Pittsburg
+boys	150	226	Cons. Round 2	1	F	5-1	Henry	Roberson Gonzales	Napa	Ramon	Ruiz	Analy
+boys	150	227	Cons. Round 2	1	F	7-0	Giovanni	Ledesma	Rodriguez	Clayton	Lederer	Rodriguez
+boys	150	228	Cons. Round 2	1	F	10-0	Isaac	Cruz	Napa	Domingo	Martinelli	Analy
+boys	150	229	Cons. Round 2	1	D	6-2	Nicolas	Solis Bonfiglio	Sonoma	Grant	Felicich	Fort Bragg
+boys	150	230	Cons. Round 2	1	F	7-5	Kai	Probst	Terra Linda	Joseph	Educy	Archie Williams
+boys	150	231	Cons. Round 2	1	F	3-0	Dakota	Vatalaro	Healdsburg	Fernando	Calvillo	Kelseyville
+boys	150	333	Semifinal	0	M	17-6	Brody	Boscovich	Spanish Springs	Leonidas	Dawson	Concord
+boys	150	334	Semifinal	0	D	7-5	Wallace	Hardin	St. Helena	Jon	Leamer	Vintage
+boys	150	335	Cons. Round 3	1	F	6-1	Xavier	Spratt	Rancho Cotate	Alan	Mendieta	Vintage
+boys	150	336	Cons. Round 3	1	M	16-5	Luke	Haynie	San Ramon Valley	Sebastian	McLean	San Marin
+boys	150	337	Cons. Round 3	1	F	19-7	Antonio	Peloquin	Concord	Isaiah	Gonzalez	Alameda
+boys	150	338	Cons. Round 3	1	D	8-2	Giovanni	Ledesma	Rodriguez	Henry	Roberson Gonzales	Napa
+boys	150	339	Cons. Round 3	1	F	14-1	Isaac	Cruz	Napa	Nicolas	Solis Bonfiglio	Sonoma
+boys	150	340	Cons. Round 3	1	F	3-3	Kai	Probst	Terra Linda	Dakota	Vatalaro	Healdsburg
+boys	150	409	Cons. Round 4	1	INJ	0-0	Jon	Leamer	Vintage	Xavier	Spratt	Rancho Cotate
+boys	150	410	Cons. Round 4	1	F	7-4	Leonidas	Dawson	Concord	Luke	Haynie	San Ramon Valley
+boys	150	411	Cons. Round 4	1	D	5-4	Antonio	Peloquin	Concord	Giovanni	Ledesma	Rodriguez
+boys	150	412	Cons. Round 4	1	T	19-3	Isaac	Cruz	Napa	Kai	Probst	Terra Linda
+boys	150	440	Consolation 1st	1	D	16-10	Isaac	Cruz	Napa	Antonio	Peloquin	Concord
+boys	150	468	1st Place Match	0	F	11-6	Wallace	Hardin	St. Helena	Brody	Boscovich	Spanish Springs
+boys	150	469	3rd Place Match	1	F	13-0	Jon	Leamer	Vintage	Leonidas	Dawson	Concord
+boys	150	470	5th Place Match	1	INJ	0-0	Luke	Haynie	San Ramon Valley	Xavier	Spratt	Rancho Cotate
+boys	157	52	Champ. Round 1	0	F	11-5	Leo	Chen	Acalanes	Lucas	Boke	Upper Lake
+boys	157	53	Champ. Round 1	0	T	20-4	Ethan	Lim	American Canyon	Rahmanullah	Mulakhil	Alameda
+boys	157	54	Champ. Round 1	0	F	7-0	Rio	Johnson	San Rafael	kylan	sommer	Terra Linda
+boys	157	55	Champ. Round 1	0	T	22-5	William	Lyon	Santa Rosa	Declan	Foy	Miramonte
+boys	157	56	Champ. Round 1	0	F	5-0	Cesar	Llamas	Napa	Max	Hoggan	Analy
+boys	157	120	Champ. Round 2	0	F	3-0	Alexander	Escobar	Concord	Leo	Chen	Acalanes
+boys	157	121	Champ. Round 2	0	F	10-12	Justin	Beucler	Alhambra	Isaac	Kiptum	Archie Williams
+boys	157	122	Champ. Round 2	0	T	19-1	Keanu	Kahue	Jesse Bethel	Ethan	Lim	American Canyon
+boys	157	123	Champ. Round 2	0	F	3-0	Rio	Johnson	San Rafael	Kellen	Grinnell	Vintage
+boys	157	124	Champ. Round 2	0	F	3-0	Chase	Vatalaro	Healdsburg	William	Lyon	Santa Rosa
+boys	157	125	Champ. Round 2	0	F	3-0	Hamish	Johnson	Vintage	Carlos	Ayuzo Alfaro	American Canyon
+boys	157	126	Champ. Round 2	0	F	7-1	Cashton	Cervantes	Rodriguez	Gustavo	Espinoza	Northgate
+boys	157	127	Champ. Round 2	0	D	8-3	Fabian	Rivas	Spanish Springs	Cesar	Llamas	Napa
+boys	157	232	Quarterfinal	0	F	3-0	Alexander	Escobar	Concord	Justin	Beucler	Alhambra
+boys	157	233	Quarterfinal	0	F	2-3	Keanu	Kahue	Jesse Bethel	Rio	Johnson	San Rafael
+boys	157	234	Quarterfinal	0	M	13-3	Hamish	Johnson	Vintage	Chase	Vatalaro	Healdsburg
+boys	157	235	Quarterfinal	0	F	14-0	Fabian	Rivas	Spanish Springs	Cashton	Cervantes	Rodriguez
+boys	157	236	Cons. Round 2	1	F	3-0	Cesar	Llamas	Napa	Lucas	Boke	Upper Lake
+boys	157	237	Cons. Round 2	1	F	5-5	Rahmanullah	Mulakhil	Alameda	Carlos	Ayuzo Alfaro	American Canyon
+boys	157	238	Cons. Round 2	1	F	9-3	William	Lyon	Santa Rosa	kylan	sommer	Terra Linda
+boys	157	239	Cons. Round 2	1	T	15-0	Declan	Foy	Miramonte	Kellen	Grinnell	Vintage
+boys	157	240	Cons. Round 2	1	F	5-2	Leo	Chen	Acalanes	Max	Hoggan	Analy
+boys	157	341	Semifinal	0	F	5-0	Alexander	Escobar	Concord	Keanu	Kahue	Jesse Bethel
+boys	157	342	Semifinal	0	F	13-0	Fabian	Rivas	Spanish Springs	Hamish	Johnson	Vintage
+boys	157	343	Cons. Round 3	1	INJ	0-0	Justin	Beucler	Alhambra	Rio	Johnson	San Rafael
+boys	157	344	Cons. Round 3	1	F	10-7	Cashton	Cervantes	Rodriguez	Chase	Vatalaro	Healdsburg
+boys	157	345	Cons. Round 3	1	INJ	4-4	Cesar	Llamas	Napa	Gustavo	Espinoza	Northgate
+boys	157	346	Cons. Round 3	1	F	3-0	William	Lyon	Santa Rosa	Rahmanullah	Mulakhil	Alameda
+boys	157	347	Cons. Round 3	1	D	14-7	Ethan	Lim	American Canyon	Declan	Foy	Miramonte
+boys	157	348	Cons. Round 3	1	F	3-0	Leo	Chen	Acalanes	Isaac	Kiptum	Archie Williams
+boys	157	413	Cons. Round 4	1	D	11-4	Hamish	Johnson	Vintage	Justin	Beucler	Alhambra
+boys	157	414	Cons. Round 4	1	F	9-8	Keanu	Kahue	Jesse Bethel	Cashton	Cervantes	Rodriguez
+boys	157	415	Cons. Round 4	1	F	4-3	Cesar	Llamas	Napa	William	Lyon	Santa Rosa
+boys	157	416	Cons. Round 4	1	F	7-0	Ethan	Lim	American Canyon	Leo	Chen	Acalanes
+boys	157	441	Consolation 1st	1	F	10-1	Cesar	Llamas	Napa	Ethan	Lim	American Canyon
+boys	157	471	1st Place Match	0	T	20-2	Alexander	Escobar	Concord	Fabian	Rivas	Spanish Springs
+boys	157	472	3rd Place Match	1	F	8-0	Keanu	Kahue	Jesse Bethel	Hamish	Johnson	Vintage
+boys	157	473	5th Place Match	1	F	6-0	Cashton	Cervantes	Rodriguez	Justin	Beucler	Alhambra
+boys	165	57	Champ. Round 1	0	F	3-0	Grayson	Wentworth	Northgate	Nico	Nelepovitz	Fort Bragg
+boys	165	58	Champ. Round 1	0	F	3-1	Lincoln	Medeiros	Encinal	Siegfried	Von Hessert	St. Helena
+boys	165	59	Champ. Round 1	0	F	3-0	Jack	Postel	Analy	Yohaan	Manek	Justin-Siena
+boys	165	60	Champ. Round 1	0	T	15-0	Nathan	Dean	Rodriguez	Logan	Garthwaite	Santa Rosa
+boys	165	61	Champ. Round 1	0	F	3-0	Kaden	Chau	Alameda	JanCarlos	Lopez	Fort Bragg
+boys	165	62	Champ. Round 1	0	F	12-3	Richie	Sunga	American Canyon	Chase	Crebs	Justin-Siena
+boys	165	63	Champ. Round 1	0	F	10-1	Clayton	Garcia	Pittsburg	Lincoln	Pelm	Analy
+boys	165	128	Champ. Round 2	0	F	0-3	Grayson	Wentworth	Northgate	Hayden	Brown	Kelseyville
+boys	165	129	Champ. Round 2	0	F	3-0	Lincoln	Medeiros	Encinal	Glenn	Rose	Berean Christian
+boys	165	130	Champ. Round 2	0	F	3-0	Jack	Postel	Analy	Quinn	Vallotton	Healdsburg
+boys	165	131	Champ. Round 2	0	F	3-6	Nathan	Dean	Rodriguez	Noah	Soto	St Pats St Vincent
+boys	165	132	Champ. Round 2	0	F	17-12	Brian	Barbosa	Piner	Kaden	Chau	Alameda
+boys	165	133	Champ. Round 2	0	F	3-0	Sahib	Sharma	Spanish Springs	Kevin	Braga	Berean Christian
+boys	165	134	Champ. Round 2	0	F	6-1	Rocco	Caputi	Chesterton Academy of St. Serra	Richie	Sunga	American Canyon
+boys	165	135	Champ. Round 2	0	F	10-1	Angel	Guzman Rodriguez	Concord	Clayton	Garcia	Pittsburg
+boys	165	241	Quarterfinal	0	F	7-0	Grayson	Wentworth	Northgate	Lincoln	Medeiros	Encinal
+boys	165	242	Quarterfinal	0	F	3-0	Jack	Postel	Analy	Nathan	Dean	Rodriguez
+boys	165	243	Quarterfinal	0	F	14-3	Sahib	Sharma	Spanish Springs	Brian	Barbosa	Piner
+boys	165	244	Quarterfinal	0	F	7-0	Rocco	Caputi	Chesterton Academy of St. Serra	Angel	Guzman Rodriguez	Concord
+boys	165	245	Cons. Round 2	1	F	13-0	Clayton	Garcia	Pittsburg	Nico	Nelepovitz	Fort Bragg
+boys	165	246	Cons. Round 2	1	F	3-0	Richie	Sunga	American Canyon	Siegfried	Von Hessert	St. Helena
+boys	165	247	Cons. Round 2	1	F	8-0	Kevin	Braga	Berean Christian	Yohaan	Manek	Justin-Siena
+boys	165	248	Cons. Round 2	1	FF	0-0	Kaden	Chau	Alameda	Logan	Garthwaite	Santa Rosa
+boys	165	249	Cons. Round 2	1	F	3-0	Noah	Soto	St Pats St Vincent	JanCarlos	Lopez	Fort Bragg
+boys	165	250	Cons. Round 2	1	M	14-6	Glenn	Rose	Berean Christian	Chase	Crebs	Justin-Siena
+boys	165	251	Cons. Round 2	1	F	3-0	Hayden	Brown	Kelseyville	Lincoln	Pelm	Analy
+boys	165	349	Semifinal	0	F	16-0	Jack	Postel	Analy	Grayson	Wentworth	Northgate
+boys	165	350	Semifinal	0	F	3-0	Rocco	Caputi	Chesterton Academy of St. Serra	Sahib	Sharma	Spanish Springs
+boys	165	351	Cons. Round 3	1	F	3-0	Lincoln	Medeiros	Encinal	Nathan	Dean	Rodriguez
+boys	165	352	Cons. Round 3	1	INJ	0-0	Angel	Guzman Rodriguez	Concord	Brian	Barbosa	Piner
+boys	165	353	Cons. Round 3	1	T	19-4	Clayton	Garcia	Pittsburg	Richie	Sunga	American Canyon
+boys	165	354	Cons. Round 3	1	F	5-3	Kaden	Chau	Alameda	Kevin	Braga	Berean Christian
+boys	165	355	Cons. Round 3	1	D	11-10	Noah	Soto	St Pats St Vincent	Quinn	Vallotton	Healdsburg
+boys	165	356	Cons. Round 3	1	F	3-0	Hayden	Brown	Kelseyville	Glenn	Rose	Berean Christian
+boys	165	417	Cons. Round 4	1	T	18-2	Sahib	Sharma	Spanish Springs	Lincoln	Medeiros	Encinal
+boys	165	418	Cons. Round 4	1	INJ	0-0	Angel	Guzman Rodriguez	Concord	Grayson	Wentworth	Northgate
+boys	165	419	Cons. Round 4	1	T	15-0	Clayton	Garcia	Pittsburg	Kaden	Chau	Alameda
+boys	165	420	Cons. Round 4	1	F	7-0	Hayden	Brown	Kelseyville	Noah	Soto	St Pats St Vincent
+boys	165	442	Consolation 1st	1	T	15-0	Hayden	Brown	Kelseyville	Clayton	Garcia	Pittsburg
+boys	165	474	1st Place Match	0	T	15-0	Rocco	Caputi	Chesterton Academy of St. Serra	Jack	Postel	Analy
+boys	165	475	3rd Place Match	1	D	7-6	Angel	Guzman Rodriguez	Concord	Sahib	Sharma	Spanish Springs
+boys	165	476	5th Place Match	1	INJ	0-0	Lincoln	Medeiros	Encinal	Grayson	Wentworth	Northgate
+boys	175	64	Champ. Round 1	0	D	6-5	Evan	Hackett	Alameda	Viggo	Anderson	St. Helena
+boys	175	65	Champ. Round 1	0	T	17-0	Geoff	White	Miramonte	Francisco	Ledesma	Rodriguez
+boys	175	66	Champ. Round 1	0	F	5-7	Michael	Vincent	San Marin	Giovanni	Mitchell	Analy
+boys	175	67	Champ. Round 1	0	F	11-3	Jay	Deol	American Canyon	Liam	St. John	Acalanes
+boys	175	68	Champ. Round 1	0	D	8-7	Nicolas	Arnold	San Marin	Ismael	Collado Medina	Lower Lake
+boys	175	136	Champ. Round 2	0	F	3-0	Isaiah	Seufale	Jesse Bethel	Evan	Hackett	Alameda
+boys	175	137	Champ. Round 2	0	F	15-2	Owen	Andre	Northgate	Jayden	Fabisch	Kelseyville
+boys	175	138	Champ. Round 2	0	F	3-0	Geoff	White	Miramonte	Andres	Suarez Soto	Piner
+boys	175	139	Champ. Round 2	0	F	11-0	Jack	Bailey	Alhambra	Michael	Vincent	San Marin
+boys	175	140	Champ. Round 2	0	F	14-3	Myles	Ramos	St Pats St Vincent	Jay	Deol	American Canyon
+boys	175	141	Champ. Round 2	0	F	5-2	Gavon	Smiley	Spanish Springs	Tysin	Costella	Vintage
+boys	175	142	Champ. Round 2	0	F	6-1	Jake	Berg	Analy	Theodore	Gebheim	Fort Bragg
+boys	175	143	Champ. Round 2	0	D	17-14	Maxim	Nabokov	Northgate	Nicolas	Arnold	San Marin
+boys	175	252	Quarterfinal	0	F	12-0	Isaiah	Seufale	Jesse Bethel	Owen	Andre	Northgate
+boys	175	253	Quarterfinal	0	F	3-0	Geoff	White	Miramonte	Jack	Bailey	Alhambra
+boys	175	254	Quarterfinal	0	F	9-1	Myles	Ramos	St Pats St Vincent	Gavon	Smiley	Spanish Springs
+boys	175	255	Quarterfinal	0	F	21-6	Maxim	Nabokov	Northgate	Jake	Berg	Analy
+boys	175	256	Cons. Round 2	1	F	5-0	Nicolas	Arnold	San Marin	Viggo	Anderson	St. Helena
+boys	175	257	Cons. Round 2	1	F	10-3	Tysin	Costella	Vintage	Francisco	Ledesma	Rodriguez
+boys	175	258	Cons. Round 2	1	F	6-1	Jay	Deol	American Canyon	Giovanni	Mitchell	Analy
+boys	175	259	Cons. Round 2	1	F	11-2	Liam	St. John	Acalanes	Michael	Vincent	San Marin
+boys	175	260	Cons. Round 2	1	D	5-4	Ismael	Collado Medina	Lower Lake	Evan	Hackett	Alameda
+boys	175	357	Semifinal	0	F	2-6	Geoff	White	Miramonte	Isaiah	Seufale	Jesse Bethel
+boys	175	358	Semifinal	0	F	10-6	Myles	Ramos	St Pats St Vincent	Maxim	Nabokov	Northgate
+boys	175	359	Cons. Round 3	1	F	4-0	Owen	Andre	Northgate	Jack	Bailey	Alhambra
+boys	175	360	Cons. Round 3	1	F	7-2	Gavon	Smiley	Spanish Springs	Jake	Berg	Analy
+boys	175	361	Cons. Round 3	1	F	6-0	Nicolas	Arnold	San Marin	Theodore	Gebheim	Fort Bragg
+boys	175	362	Cons. Round 3	1	D	13-10	Jay	Deol	American Canyon	Tysin	Costella	Vintage
+boys	175	363	Cons. Round 3	1	F	5-0	Andres	Suarez Soto	Piner	Liam	St. John	Acalanes
+boys	175	364	Cons. Round 3	1	F	2-0	Ismael	Collado Medina	Lower Lake	Jayden	Fabisch	Kelseyville
+boys	175	421	Cons. Round 4	1	D	6-3	Maxim	Nabokov	Northgate	Owen	Andre	Northgate
+boys	175	422	Cons. Round 4	1	F	6-2	Isaiah	Seufale	Jesse Bethel	Gavon	Smiley	Spanish Springs
+boys	175	423	Cons. Round 4	1	D	10-5	Jay	Deol	American Canyon	Nicolas	Arnold	San Marin
+boys	175	424	Cons. Round 4	1	D	12-6	Andres	Suarez Soto	Piner	Ismael	Collado Medina	Lower Lake
+boys	175	443	Consolation 1st	1	M	12-3	Jay	Deol	American Canyon	Andres	Suarez Soto	Piner
+boys	175	477	1st Place Match	0	F	2-7	Myles	Ramos	St Pats St Vincent	Geoff	White	Miramonte
+boys	175	478	3rd Place Match	1	M	13-1	Isaiah	Seufale	Jesse Bethel	Maxim	Nabokov	Northgate
+boys	175	479	5th Place Match	1	F	3-0	Gavon	Smiley	Spanish Springs	Owen	Andre	Northgate
+boys	190	69	Champ. Round 1	0	F	6-1	Ethan	Pacas	Jesse Bethel	Duncan	Kinsey	Acalanes
+boys	190	70	Champ. Round 1	0	F	8-5	Vsevolod	Chuiko	Alameda	Jose	Martinez	American Canyon
+boys	190	71	Champ. Round 1	0	F	13-2	Gabrial	Escareno	Justin-Siena	Daniel	Batiz-Blanco	San Ramon Valley
+boys	190	144	Champ. Round 2	0	F	10-6	Ethan	Pacas	Jesse Bethel	Andrew	Souza	Kelseyville
+boys	190	145	Champ. Round 2	0	T	17-0	Stuart	Preston	Rodriguez	Joseph	Tronso	Lower Lake
+boys	190	146	Champ. Round 2	0	T	15-0	Kiran	Toy	Archie Williams	Donald	Cifuentes	Terra Linda
+boys	190	147	Champ. Round 2	0	F	15-3	Jacob	Walker	Piner	Luis	Escobar	Vintage
+boys	190	148	Champ. Round 2	0	F	3-0	Nikolai	Bruce	San Rafael	Vsevolod	Chuiko	Alameda
+boys	190	149	Champ. Round 2	0	F	3-0	Ozwald	Medina	Montgomery	Roman	Chicatti	Vintage
+boys	190	150	Champ. Round 2	0	F	3-0	Ryan	Crane	Acalanes	Gilly	Swid	Analy
+boys	190	151	Champ. Round 2	0	F	3-0	Christian	Haro	Concord	Gabrial	Escareno	Justin-Siena
+boys	190	261	Quarterfinal	0	F	12-6	Stuart	Preston	Rodriguez	Ethan	Pacas	Jesse Bethel
+boys	190	262	Quarterfinal	0	F	3-0	Jacob	Walker	Piner	Kiran	Toy	Archie Williams
+boys	190	263	Quarterfinal	0	F	4-3	Ozwald	Medina	Montgomery	Nikolai	Bruce	San Rafael
+boys	190	264	Quarterfinal	0	F	5-4	Ryan	Crane	Acalanes	Christian	Haro	Concord
+boys	190	265	Cons. Round 2	1	F	7-0	Gabrial	Escareno	Justin-Siena	Duncan	Kinsey	Acalanes
+boys	190	266	Cons. Round 2	1	F	15-7	Jose	Martinez	American Canyon	Luis	Escobar	Vintage
+boys	190	267	Cons. Round 2	1	F	3-1	Andrew	Souza	Kelseyville	Daniel	Batiz-Blanco	San Ramon Valley
+boys	190	365	Semifinal	0	F	10-3	Jacob	Walker	Piner	Stuart	Preston	Rodriguez
+boys	190	366	Semifinal	0	T	18-0	Ozwald	Medina	Montgomery	Ryan	Crane	Acalanes
+boys	190	367	Cons. Round 3	1	T	17-1	Kiran	Toy	Archie Williams	Ethan	Pacas	Jesse Bethel
+boys	190	368	Cons. Round 3	1	F	14-0	Christian	Haro	Concord	Nikolai	Bruce	San Rafael
+boys	190	369	Cons. Round 3	1	F	5-0	Gabrial	Escareno	Justin-Siena	Gilly	Swid	Analy
+boys	190	370	Cons. Round 3	1	F	5-7	Roman	Chicatti	Vintage	Vsevolod	Chuiko	Alameda
+boys	190	371	Cons. Round 3	1	F	6-0	Donald	Cifuentes	Terra Linda	Jose	Martinez	American Canyon
+boys	190	372	Cons. Round 3	1	F	13-10	Joseph	Tronso	Lower Lake	Andrew	Souza	Kelseyville
+boys	190	425	Cons. Round 4	1	T	17-1	Kiran	Toy	Archie Williams	Ryan	Crane	Acalanes
+boys	190	426	Cons. Round 4	1	F	3-7	Stuart	Preston	Rodriguez	Christian	Haro	Concord
+boys	190	427	Cons. Round 4	1	T	22-4	Gabrial	Escareno	Justin-Siena	Roman	Chicatti	Vintage
+boys	190	428	Cons. Round 4	1	T	19-4	Joseph	Tronso	Lower Lake	Donald	Cifuentes	Terra Linda
+boys	190	444	Consolation 1st	1	D	16-9	Joseph	Tronso	Lower Lake	Gabrial	Escareno	Justin-Siena
+boys	190	480	1st Place Match	0	D	8-6	Jacob	Walker	Piner	Ozwald	Medina	Montgomery
+boys	190	481	3rd Place Match	1	F	4-3	Stuart	Preston	Rodriguez	Kiran	Toy	Archie Williams
+boys	190	482	5th Place Match	1	INJ	0-0	Christian	Haro	Concord	Ryan	Crane	Acalanes
+boys	215	72	Champ. Round 1	0	F	3-0	Filiberto	Perez	Kelseyville	Noah	Crotzer	Fort Bragg
+boys	215	73	Champ. Round 1	0	F	3-0	Jackson	Roach	Montgomery	Gabriel	Klein	Analy
+boys	215	74	Champ. Round 1	0	F	6-3	Elijah	Zaidifard	San Ramon Valley	Keelan	Willis	Fort Bragg
+boys	215	75	Champ. Round 1	0	F	9-3	Martice	Lohner	Santa Rosa	Juan	Navarro	Napa
+boys	215	76	Champ. Round 1	0	F	5-0	Alonso	Sanchez Bliss	Concord	Travis	McCutcheon	Upper Lake
+boys	215	77	Champ. Round 1	0	F	2-3	Julian	Romero	Sonoma	Westin	Madsen	Kelseyville
+boys	215	152	Champ. Round 2	0	T	15-0	Andrew	Corea	Spanish Springs	Filiberto	Perez	Kelseyville
+boys	215	153	Champ. Round 2	0	F	4-3	Oscar	Noriega	Upper Lake	Luis	Mejia	Sonoma
+boys	215	154	Champ. Round 2	0	F	1-0	Jackson	Roach	Montgomery	Isaac	Ibarra	American Canyon
+boys	215	155	Champ. Round 2	0	M	12-3	Elijah	Zaidifard	San Ramon Valley	Emanuel	Hutton	Piner
+boys	215	156	Champ. Round 2	0	F	3-0	Fabian	Ortiz	Healdsburg	Martice	Lohner	Santa Rosa
+boys	215	157	Champ. Round 2	0	F	3-0	Alonso	Sanchez Bliss	Concord	Henry	Abundes	St. Helena
+boys	215	158	Champ. Round 2	0	F	3-0	Sebastian	Melendez	Montgomery	Alejandro	Cervantes	Fort Bragg
+boys	215	159	Champ. Round 2	0	F	3-0	Landon	Pearce	San Marin	Julian	Romero	Sonoma
+boys	215	268	Quarterfinal	0	F	3-0	Andrew	Corea	Spanish Springs	Oscar	Noriega	Upper Lake
+boys	215	269	Quarterfinal	0	M	10-1	Jackson	Roach	Montgomery	Elijah	Zaidifard	San Ramon Valley
+boys	215	270	Quarterfinal	0	F	14-4	Alonso	Sanchez Bliss	Concord	Fabian	Ortiz	Healdsburg
+boys	215	271	Quarterfinal	0	F	18-2	Landon	Pearce	San Marin	Sebastian	Melendez	Montgomery
+boys	215	272	Cons. Round 2	1	F	13-2	Noah	Crotzer	Fort Bragg	Julian	Romero	Sonoma
+boys	215	273	Cons. Round 2	1	F	9-0	Henry	Abundes	St. Helena	Gabriel	Klein	Analy
+boys	215	274	Cons. Round 2	1	F	5-7	Martice	Lohner	Santa Rosa	Keelan	Willis	Fort Bragg
+boys	215	275	Cons. Round 2	1	F	11-0	Emanuel	Hutton	Piner	Juan	Navarro	Napa
+boys	215	276	Cons. Round 2	1	F	3-0	Travis	McCutcheon	Upper Lake	Isaac	Ibarra	American Canyon
+boys	215	277	Cons. Round 2	1	F	3-0	Filiberto	Perez	Kelseyville	Westin	Madsen	Kelseyville
+boys	215	373	Semifinal	0	F	13-1	Andrew	Corea	Spanish Springs	Jackson	Roach	Montgomery
+boys	215	374	Semifinal	0	F	3-0	Landon	Pearce	San Marin	Alonso	Sanchez Bliss	Concord
+boys	215	375	Cons. Round 3	1	F	9-1	Elijah	Zaidifard	San Ramon Valley	Oscar	Noriega	Upper Lake
+boys	215	376	Cons. Round 3	1	F	3-0	Fabian	Ortiz	Healdsburg	Sebastian	Melendez	Montgomery
+boys	215	377	Cons. Round 3	1	T	20-5	Noah	Crotzer	Fort Bragg	Alejandro	Cervantes	Fort Bragg
+boys	215	378	Cons. Round 3	1	F	7-0	Henry	Abundes	St. Helena	Martice	Lohner	Santa Rosa
+boys	215	379	Cons. Round 3	1	F	4-3	Emanuel	Hutton	Piner	Travis	McCutcheon	Upper Lake
+boys	215	380	Cons. Round 3	1	F	5-3	Luis	Mejia	Sonoma	Filiberto	Perez	Kelseyville
+boys	215	429	Cons. Round 4	1	F	5-0	Elijah	Zaidifard	San Ramon Valley	Alonso	Sanchez Bliss	Concord
+boys	215	430	Cons. Round 4	1	F	3-0	Jackson	Roach	Montgomery	Fabian	Ortiz	Healdsburg
+boys	215	431	Cons. Round 4	1	F	3-0	Henry	Abundes	St. Helena	Noah	Crotzer	Fort Bragg
+boys	215	432	Cons. Round 4	1	D	4-2	Emanuel	Hutton	Piner	Luis	Mejia	Sonoma
+boys	215	445	Consolation 1st	1	M	13-1	Henry	Abundes	St. Helena	Emanuel	Hutton	Piner
+boys	215	483	1st Place Match	0	F	3-0	Andrew	Corea	Spanish Springs	Landon	Pearce	San Marin
+boys	215	484	3rd Place Match	1	D	10-5	Jackson	Roach	Montgomery	Elijah	Zaidifard	San Ramon Valley
+boys	215	485	5th Place Match	1	INJ	0-0	Fabian	Ortiz	Healdsburg	Alonso	Sanchez Bliss	Concord
+boys	285	78	Champ. Round 1	0	F	7-2	Anthony	Britton-Dalson	Fort Bragg	Callum	Donaldson	American Canyon
+boys	285	79	Champ. Round 1	0	F	3-0	Joshua	Hagle	Analy	Subhan	Zarif	Encinal
+boys	285	160	Champ. Round 2	0	F	3-0	Elijah	Gustavson	Spanish Springs	Anthony	Britton-Dalson	Fort Bragg
+boys	285	161	Champ. Round 2	0	F	4-0	Miro	Salvado	San Marin	Aaron	Onate	Lower Lake
+boys	285	162	Champ. Round 2	0	F	3-0	Legend	Ledesma	Piner	Lucas	Anderson	Kelseyville
+boys	285	163	Champ. Round 2	0	F	7-0	Dean	Tahsler	Napa	Noah	Burgess	San Ramon Valley
+boys	285	164	Champ. Round 2	0	F	5-0	John	Carr	Kelseyville	Cruz	Chavez	Napa
+boys	285	165	Champ. Round 2	0	F	19-12	Callon	Lopez	Rancho Cotate	David	Coronado	San Marin
+boys	285	166	Champ. Round 2	0	F	3-0	Joseph	Harriman	Montgomery	Alexsis	Castellanos	Lower Lake
+boys	285	167	Champ. Round 2	0	F	3-0	Nicholas	Aken	American Canyon	Joshua	Hagle	Analy
+boys	285	278	Quarterfinal	0	F	3-0	Elijah	Gustavson	Spanish Springs	Miro	Salvado	San Marin
+boys	285	279	Quarterfinal	0	F	3-6	Dean	Tahsler	Napa	Legend	Ledesma	Piner
+boys	285	280	Quarterfinal	0	F	12-7	Callon	Lopez	Rancho Cotate	John	Carr	Kelseyville
+boys	285	281	Quarterfinal	0	D	4-0	Joseph	Harriman	Montgomery	Nicholas	Aken	American Canyon
+boys	285	282	Cons. Round 2	1	D	4-1	Callum	Donaldson	American Canyon	Joshua	Hagle	Analy
+boys	285	283	Cons. Round 2	1	F	3-0	Anthony	Britton-Dalson	Fort Bragg	Subhan	Zarif	Encinal
+boys	285	381	Semifinal	0	F	17-12	Elijah	Gustavson	Spanish Springs	Dean	Tahsler	Napa
+boys	285	382	Semifinal	0	F	14-2	Joseph	Harriman	Montgomery	Callon	Lopez	Rancho Cotate
+boys	285	383	Cons. Round 3	1	F	9-1	Legend	Ledesma	Piner	Miro	Salvado	San Marin
+boys	285	384	Cons. Round 3	1	F	5-0	Nicholas	Aken	American Canyon	John	Carr	Kelseyville
+boys	285	385	Cons. Round 3	1	F	3-0	Callum	Donaldson	American Canyon	Alexsis	Castellanos	Lower Lake
+boys	285	386	Cons. Round 3	1	F	5-0	David	Coronado	San Marin	Cruz	Chavez	Napa
+boys	285	387	Cons. Round 3	1	F	2-3	Noah	Burgess	San Ramon Valley	Lucas	Anderson	Kelseyville
+boys	285	388	Cons. Round 3	1	F	11-0	Anthony	Britton-Dalson	Fort Bragg	Aaron	Onate	Lower Lake
+boys	285	433	Cons. Round 4	1	F	3-0	Callon	Lopez	Rancho Cotate	Legend	Ledesma	Piner
+boys	285	434	Cons. Round 4	1	D	1-0	Nicholas	Aken	American Canyon	Dean	Tahsler	Napa
+boys	285	435	Cons. Round 4	1	F	10-9	Callum	Donaldson	American Canyon	David	Coronado	San Marin
+boys	285	436	Cons. Round 4	1	F	3-1	Anthony	Britton-Dalson	Fort Bragg	Noah	Burgess	San Ramon Valley
+boys	285	446	Consolation 1st	1	F	3-0	Anthony	Britton-Dalson	Fort Bragg	Callum	Donaldson	American Canyon
+boys	285	486	1st Place Match	0	F	0-0	Joseph	Harriman	Montgomery	Elijah	Gustavson	Spanish Springs
+boys	285	487	3rd Place Match	1	D	7-3	Callon	Lopez	Rancho Cotate	Nicholas	Aken	American Canyon
+boys	285	488	5th Place Match	1	F	7-0	Dean	Tahsler	Napa	Legend	Ledesma	Piner

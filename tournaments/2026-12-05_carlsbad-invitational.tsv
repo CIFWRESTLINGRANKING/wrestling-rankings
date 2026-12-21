@@ -1,0 +1,302 @@
+# event: 2026 Carlsbad Invitational (Carlsbad High School, Carlsbad)
+# date: 2026-12-05
+# source: flowrestling event-hub 16486886, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	7	Champ. Round 1	0	MF	5-0	Judsen	Rios	Mission Vista	Blake	Shinar	Cathedral Catholic
+boys	106	77	Quarterfinal	0	F	8-1	Layne	Sleight	Steele Canyon	Ami	Stein	Canyon Crest Academy
+boys	106	78	Quarterfinal	0	M	13-5	Damian	Ocampo	Helix	Payton	Ng	Scripps Ranch
+boys	106	79	Quarterfinal	0	T	17-1	Adan	Cervantes	Orange Glen	Judsen	Rios	Mission Vista
+boys	106	80	Quarterfinal	0	F	3-0	Paxton	Gardner	Torrey Pines	Landen	Brown	Mission Hills
+boys	106	149	Cons. Round 2	1	MF	0-0	Payton	Ng	Scripps Ranch	Blake	Shinar	Cathedral Catholic
+boys	106	186	Semifinal	0	F	5-3	Layne	Sleight	Steele Canyon	Damian	Ocampo	Helix
+boys	106	187	Semifinal	0	F	3-0	Paxton	Gardner	Torrey Pines	Adan	Cervantes	Orange Glen
+boys	106	188	Cons. Round 3	1	M	14-0	Landen	Brown	Mission Hills	Judsen	Rios	Mission Vista
+boys	106	189	Cons. Round 3	1	M	19-6	Payton	Ng	Scripps Ranch	Ami	Stein	Canyon Crest Academy
+boys	106	235	Cons. Semi	1	F	3-0	Damian	Ocampo	Helix	Landen	Brown	Mission Hills
+boys	106	236	Cons. Semi	1	F	11-1	Payton	Ng	Scripps Ranch	Adan	Cervantes	Orange Glen
+boys	106	266	1st Place Match	0	F	3-6	Paxton	Gardner	Torrey Pines	Layne	Sleight	Steele Canyon
+boys	106	267	3rd Place Match	1	D	8-4	Damian	Ocampo	Helix	Payton	Ng	Scripps Ranch
+boys	106	268	5th Place Match	1	T	15-0	Landen	Brown	Mission Hills	Adan	Cervantes	Orange Glen
+boys	113	70	Quarterfinal	0	D	14-7	Liam	Murphy	Scripps Ranch	Adrien	Newman	Steele Canyon
+boys	113	141	Semifinal	0	F	3-0	Domenic	Ruggiero	Del Norte	Nick	Sindici	Cathedral Catholic
+boys	113	142	Semifinal	0	D	7-2	Ilai	Friedman	Torrey Pines	Liam	Murphy	Scripps Ranch
+boys	113	230	Cons. Semi	1	F	9-13	Adrien	Newman	Steele Canyon	Nick	Sindici	Cathedral Catholic
+boys	113	257	1st Place Match	0	F	6-0	Domenic	Ruggiero	Del Norte	Ilai	Friedman	Torrey Pines
+boys	113	258	3rd Place Match	1	T	15-0	Liam	Murphy	Scripps Ranch	Adrien	Newman	Steele Canyon
+boys	120	8	Champ. Round 1	0	F	3-0	Jahaliel	Perez	Rancho Buena Vista	Cruz	Ayala	Helix
+boys	120	9	Champ. Round 1	0	F	10-7	Rylan	Kirby	Rancho Buena Vista	Finn	Loughery	Carlsbad
+boys	120	81	Quarterfinal	0	F	7-0	Jonathan	Huynh	Scripps Ranch	Benjamin	Fronczak	Carlsbad
+boys	120	82	Quarterfinal	0	M	12-4	Jahaliel	Perez	Rancho Buena Vista	Jack	Johnson	Cathedral Catholic
+boys	120	83	Quarterfinal	0	F	3-2	Phillip	Balmenti	Del Norte	Rylan	Kirby	Rancho Buena Vista
+boys	120	84	Quarterfinal	0	T	17-0	Xavier	Tsujimoto	Sage Creek	Billie	Brown	Mission Hills
+boys	120	150	Cons. Round 2	1	F	10-0	Cruz	Ayala	Helix	Rylan	Kirby	Rancho Buena Vista
+boys	120	151	Cons. Round 2	1	T	20-4	Jack	Johnson	Cathedral Catholic	Finn	Loughery	Carlsbad
+boys	120	190	Semifinal	0	D	9-4	Jahaliel	Perez	Rancho Buena Vista	Jonathan	Huynh	Scripps Ranch
+boys	120	191	Semifinal	0	F	7-0	Xavier	Tsujimoto	Sage Creek	Phillip	Balmenti	Del Norte
+boys	120	192	Cons. Round 3	1	F	5-0	Cruz	Ayala	Helix	Billie	Brown	Mission Hills
+boys	120	193	Cons. Round 3	1	T	21-6	Jack	Johnson	Cathedral Catholic	Benjamin	Fronczak	Carlsbad
+boys	120	237	Cons. Semi	1	F	5-0	Jonathan	Huynh	Scripps Ranch	Cruz	Ayala	Helix
+boys	120	238	Cons. Semi	1	F	5-3	Jack	Johnson	Cathedral Catholic	Phillip	Balmenti	Del Norte
+boys	120	269	1st Place Match	0	F	3-3	Jahaliel	Perez	Rancho Buena Vista	Xavier	Tsujimoto	Sage Creek
+boys	120	270	3rd Place Match	1	F	3-0	Jonathan	Huynh	Scripps Ranch	Jack	Johnson	Cathedral Catholic
+boys	120	271	5th Place Match	1	F	3-0	Cruz	Ayala	Helix	Phillip	Balmenti	Del Norte
+boys	126	10	Champ. Round 1	0	T	26-11	Ryan	Sicat	Torrey Pines	Vincent	R Johnson	Mission Vista
+boys	126	11	Champ. Round 1	0	F	16-3	Ian	Combs	Del Norte	Inrome	Jiamanukoonkit	Canyon Crest Academy
+boys	126	85	Quarterfinal	0	F	9-0	Ryan	Sicat	Torrey Pines	Drew	Cahill	Helix
+boys	126	86	Quarterfinal	0	F	13-2	Diego	Gonzalez Suarez	Rancho Buena Vista	Axton	Davis	El Camino
+boys	126	87	Quarterfinal	0	F	3-0	Gave	Bacsal	Steele Canyon	Sebastian	Ashbaugh	Cathedral Catholic
+boys	126	88	Quarterfinal	0	F	3-0	Ian	Combs	Del Norte	Chris	Escutia	Mission Hills
+boys	126	152	Cons. Round 2	1	M	12-3	Chris	Escutia	Mission Hills	Vincent	R Johnson	Mission Vista
+boys	126	153	Cons. Round 2	1	T	19-0	Drew	Cahill	Helix	Inrome	Jiamanukoonkit	Canyon Crest Academy
+boys	126	194	Semifinal	0	F	3-0	Diego	Gonzalez Suarez	Rancho Buena Vista	Ryan	Sicat	Torrey Pines
+boys	126	195	Semifinal	0	F	3-0	Gave	Bacsal	Steele Canyon	Ian	Combs	Del Norte
+boys	126	196	Cons. Round 3	1	FF	0-0	Chris	Escutia	Mission Hills	Sebastian	Ashbaugh	Cathedral Catholic
+boys	126	197	Cons. Round 3	1	F	3-0	Axton	Davis	El Camino	Drew	Cahill	Helix
+boys	126	239	Cons. Semi	1	M	11-2	Chris	Escutia	Mission Hills	Ryan	Sicat	Torrey Pines
+boys	126	240	Cons. Semi	1	F	3-0	Ian	Combs	Del Norte	Axton	Davis	El Camino
+boys	126	272	1st Place Match	0	F	16-3	Diego	Gonzalez Suarez	Rancho Buena Vista	Gave	Bacsal	Steele Canyon
+boys	126	273	3rd Place Match	1	F	8-3	Chris	Escutia	Mission Hills	Ian	Combs	Del Norte
+boys	126	274	5th Place Match	1	F	15-0	Ryan	Sicat	Torrey Pines	Axton	Davis	El Camino
+boys	132	12	Champ. Round 1	0	D	9-5	Dylan	Naylor	Scripps Ranch	Victor	Romero	Steele Canyon
+boys	132	13	Champ. Round 1	0	D	10-4	Dominic	Glorioso	Helix	Logan	McMaster	El Camino
+boys	132	14	Champ. Round 1	0	M	9-1	Gabriel	Mahdi	Sage Creek	Julian	Gomez	Army/Navy Academy
+boys	132	15	Champ. Round 1	0	F	5-2	Michael	Mayorga	Cathedral Catholic	Gibson	Rincon	Point Loma
+boys	132	16	Champ. Round 1	0	F	5-0	Cole	Ard	Vista	Asher	Auer	Westview
+boys	132	89	Quarterfinal	0	T	18-3	Dylan	Naylor	Scripps Ranch	Dominic	Glorioso	Helix
+boys	132	90	Quarterfinal	0	F	3-0	Gabriel	Mahdi	Sage Creek	Alexander	Brown	Mission Hills
+boys	132	91	Quarterfinal	0	F	14-1	Adrian	Hernandez	Mission Hills	Michael	Mayorga	Cathedral Catholic
+boys	132	92	Quarterfinal	0	M	14-4	Cole	Ard	Vista	Jaden	Pritting	Mission Vista
+boys	132	93	Cons. Round 1	1	F	10-0	Victor	Romero	Steele Canyon	Logan	McMaster	El Camino
+boys	132	154	Cons. Round 2	1	F	4-0	Jaden	Pritting	Mission Vista	Victor	Romero	Steele Canyon
+boys	132	155	Cons. Round 2	1	F	3-1	Julian	Gomez	Army/Navy Academy	Michael	Mayorga	Cathedral Catholic
+boys	132	156	Cons. Round 2	1	D	12-11	Gibson	Rincon	Point Loma	Alexander	Brown	Mission Hills
+boys	132	157	Cons. Round 2	1	F	0-0	Dominic	Glorioso	Helix	Asher	Auer	Westview
+boys	132	198	Semifinal	0	T	17-2	Dylan	Naylor	Scripps Ranch	Gabriel	Mahdi	Sage Creek
+boys	132	199	Semifinal	0	F	3-0	Cole	Ard	Vista	Adrian	Hernandez	Mission Hills
+boys	132	200	Cons. Round 3	1	F	13-1	Jaden	Pritting	Mission Vista	Julian	Gomez	Army/Navy Academy
+boys	132	201	Cons. Round 3	1	F	3-0	Dominic	Glorioso	Helix	Gibson	Rincon	Point Loma
+boys	132	241	Cons. Semi	1	MF	0-0	Jaden	Pritting	Mission Vista	Gabriel	Mahdi	Sage Creek
+boys	132	242	Cons. Semi	1	D	9-3	Dominic	Glorioso	Helix	Adrian	Hernandez	Mission Hills
+boys	132	275	1st Place Match	0	F	3-0	Cole	Ard	Vista	Dylan	Naylor	Scripps Ranch
+boys	132	276	3rd Place Match	1	F	4-3	Jaden	Pritting	Mission Vista	Dominic	Glorioso	Helix
+boys	132	277	5th Place Match	1	MF	0-0	Adrian	Hernandez	Mission Hills	Gabriel	Mahdi	Sage Creek
+boys	138	1	Champ. Prelim.	0	F	7-0	Rikuto	Takahashi	Carlsbad	Anthony	Nguyen	Westview
+boys	138	2	Champ. Prelim.	0	F	3-0	Breckin	Moyer	Del Norte	Jack	Egen	Army/Navy Academy
+boys	138	3	Champ. Prelim.	0	D	14-11	Mustafa	Fatimy	Del Norte	Quentin	Finley	Helix
+boys	138	4	Champ. Prelim.	0	F	6-5	Fierro	Sammy	El Camino	Robert	Bernal	Rancho Buena Vista
+boys	138	5	Champ. Prelim.	0	F	7-1	Dominique	Moore	Mission Vista	Breno	Villela	Scripps Ranch
+boys	138	17	Champ. Round 1	0	T	15-0	Christian	Ripa	Mission Vista	Rikuto	Takahashi	Carlsbad
+boys	138	18	Champ. Round 1	0	F	15-1	Kaan	Misirlioglu	Cathedral Catholic	Hunter	Hogan	Canyon Crest Academy
+boys	138	19	Champ. Round 1	0	F	6-1	Mark	Azhocar	Steele Canyon	Dominique	Moore	Mission Vista
+boys	138	20	Champ. Round 1	0	F	13-3	Paxton	Faltico	Point Loma	Fierro	Sammy	El Camino
+boys	138	21	Champ. Round 1	0	F	3-0	Daniel	Erfani	Steele Canyon	Mustafa	Fatimy	Del Norte
+boys	138	22	Champ. Round 1	0	F	8-11	Ace	Navarro	Vista	Anthony	Kipfer	Rancho Buena Vista
+boys	138	23	Champ. Round 1	0	T	20-5	Sean	Ernst	Carlsbad	Khalil	Pama	Helix
+boys	138	24	Champ. Round 1	0	F	3-0	Christopher	Ryan	Point Loma	Breckin	Moyer	Del Norte
+boys	138	64	Cons. Prelim.	1	F	3-0	Breckin	Moyer	Del Norte	Anthony	Nguyen	Westview
+boys	138	65	Cons. Prelim.	1	F	15-3	Rikuto	Takahashi	Carlsbad	Jack	Egen	Army/Navy Academy
+boys	138	66	Cons. Prelim.	1	F	13-9	Quentin	Finley	Helix	Fierro	Sammy	El Camino
+boys	138	67	Cons. Prelim.	1	T	18-2	Mustafa	Fatimy	Del Norte	Robert	Bernal	Rancho Buena Vista
+boys	138	68	Cons. Prelim.	1	INJ	0-10	Breno	Villela	Scripps Ranch	Anthony	Kipfer	Rancho Buena Vista
+boys	138	94	Quarterfinal	0	F	13-1	Christian	Ripa	Mission Vista	Kaan	Misirlioglu	Cathedral Catholic
+boys	138	95	Quarterfinal	0	D	13-6	Paxton	Faltico	Point Loma	Mark	Azhocar	Steele Canyon
+boys	138	96	Quarterfinal	0	M	12-2	Daniel	Erfani	Steele Canyon	Ace	Navarro	Vista
+boys	138	97	Quarterfinal	0	M	15-1	Christopher	Ryan	Point Loma	Sean	Ernst	Carlsbad
+boys	138	98	Cons. Round 1	1	T	16-1	Rikuto	Takahashi	Carlsbad	Hunter	Hogan	Canyon Crest Academy
+boys	138	99	Cons. Round 1	1	F	3-0	Dominique	Moore	Mission Vista	Quentin	Finley	Helix
+boys	138	100	Cons. Round 1	1	F	7-0	Mustafa	Fatimy	Del Norte	Breno	Villela	Scripps Ranch
+boys	138	101	Cons. Round 1	1	F	3-0	Breckin	Moyer	Del Norte	Khalil	Pama	Helix
+boys	138	158	Cons. Round 2	1	D	11-6	Rikuto	Takahashi	Carlsbad	Sean	Ernst	Carlsbad
+boys	138	159	Cons. Round 2	1	D	9-4	Ace	Navarro	Vista	Dominique	Moore	Mission Vista
+boys	138	160	Cons. Round 2	1	D	9-5	Mustafa	Fatimy	Del Norte	Mark	Azhocar	Steele Canyon
+boys	138	161	Cons. Round 2	1	D	9-3	Breckin	Moyer	Del Norte	Kaan	Misirlioglu	Cathedral Catholic
+boys	138	202	Semifinal	0	F	6-0	Christian	Ripa	Mission Vista	Paxton	Faltico	Point Loma
+boys	138	203	Semifinal	0	M	16-3	Daniel	Erfani	Steele Canyon	Christopher	Ryan	Point Loma
+boys	138	204	Cons. Round 3	1	F	6-2	Ace	Navarro	Vista	Rikuto	Takahashi	Carlsbad
+boys	138	205	Cons. Round 3	1	F	3-0	Breckin	Moyer	Del Norte	Mustafa	Fatimy	Del Norte
+boys	138	243	Cons. Semi	1	D	11-4	Ace	Navarro	Vista	Paxton	Faltico	Point Loma
+boys	138	244	Cons. Semi	1	T	20-4	Christopher	Ryan	Point Loma	Breckin	Moyer	Del Norte
+boys	138	278	1st Place Match	0	T	15-0	Christian	Ripa	Mission Vista	Daniel	Erfani	Steele Canyon
+boys	138	279	3rd Place Match	1	D	9-4	Ace	Navarro	Vista	Christopher	Ryan	Point Loma
+boys	144	25	Champ. Round 1	0	F	9-0	Eric	Han	Torrey Pines	Mason	Meathe	Cathedral Catholic
+boys	144	26	Champ. Round 1	0	F	3-0	Landon	Johnson	Carlsbad	Gautam	Veeravalli	Westview
+boys	144	27	Champ. Round 1	0	F	3-0	Carter	Hebert	Del Norte	Oscar	Ramerirez	Point Loma
+boys	144	28	Champ. Round 1	0	M	10-0	Mujtaba	Chaudhary	El Camino	Owen	McHenry	Steele Canyon
+boys	144	29	Champ. Round 1	0	F	14-7	Kris	Williams	Point Loma	Ian	Campbell	Canyon Crest Academy
+boys	144	30	Champ. Round 1	0	F	14-0	David	Villeda	Orange Glen	German	Maximus Gutierrez	Mission Hills
+boys	144	31	Champ. Round 1	0	T	21-3	Charles	Collins	Carlsbad	Francisco	Ortiz	Helix
+boys	144	32	Champ. Round 1	0	F	10-1	Evan	Penabella	Del Norte	Parsa	Milan	Scripps Ranch
+boys	144	102	Quarterfinal	0	T	15-0	Eric	Han	Torrey Pines	Landon	Johnson	Carlsbad
+boys	144	103	Quarterfinal	0	M	14-5	Mujtaba	Chaudhary	El Camino	Carter	Hebert	Del Norte
+boys	144	104	Quarterfinal	0	F	3-0	David	Villeda	Orange Glen	Kris	Williams	Point Loma
+boys	144	105	Quarterfinal	0	F	11-4	Charles	Collins	Carlsbad	Evan	Penabella	Del Norte
+boys	144	106	Cons. Round 1	1	F	3-0	Gautam	Veeravalli	Westview	Mason	Meathe	Cathedral Catholic
+boys	144	107	Cons. Round 1	1	D	5-3	Oscar	Ramerirez	Point Loma	Owen	McHenry	Steele Canyon
+boys	144	108	Cons. Round 1	1	D	8-5	German	Maximus Gutierrez	Mission Hills	Ian	Campbell	Canyon Crest Academy
+boys	144	109	Cons. Round 1	1	T	22-4	Francisco	Ortiz	Helix	Parsa	Milan	Scripps Ranch
+boys	144	162	Cons. Round 2	1	T	18-0	Evan	Penabella	Del Norte	Gautam	Veeravalli	Westview
+boys	144	163	Cons. Round 2	1	M	10-1	Kris	Williams	Point Loma	Oscar	Ramerirez	Point Loma
+boys	144	164	Cons. Round 2	1	D	9-2	German	Maximus Gutierrez	Mission Hills	Carter	Hebert	Del Norte
+boys	144	165	Cons. Round 2	1	F	3-0	Francisco	Ortiz	Helix	Landon	Johnson	Carlsbad
+boys	144	206	Semifinal	0	D	11-4	Mujtaba	Chaudhary	El Camino	Eric	Han	Torrey Pines
+boys	144	207	Semifinal	0	M	17-7	Charles	Collins	Carlsbad	David	Villeda	Orange Glen
+boys	144	208	Cons. Round 3	1	F	3-0	Evan	Penabella	Del Norte	Kris	Williams	Point Loma
+boys	144	209	Cons. Round 3	1	D	6-5	German	Maximus Gutierrez	Mission Hills	Francisco	Ortiz	Helix
+boys	144	245	Cons. Semi	1	M	14-4	Evan	Penabella	Del Norte	Eric	Han	Torrey Pines
+boys	144	246	Cons. Semi	1	T	16-0	David	Villeda	Orange Glen	German	Maximus Gutierrez	Mission Hills
+boys	144	281	1st Place Match	0	T	15-0	Charles	Collins	Carlsbad	Mujtaba	Chaudhary	El Camino
+boys	144	282	3rd Place Match	1	F	3-0	David	Villeda	Orange Glen	Evan	Penabella	Del Norte
+boys	144	283	5th Place Match	1	D	7-3	Eric	Han	Torrey Pines	German	Maximus Gutierrez	Mission Hills
+boys	150	33	Champ. Round 1	0	F	12-4	Roman	Zelenka	Carlsbad	Sebastian	Sanchez	El Camino
+boys	150	34	Champ. Round 1	0	M	12-3	Rodney	Hadrian	Cathedral Catholic	Shayan	Khashayar	Westview
+boys	150	35	Champ. Round 1	0	F	14-1	Ethan	Thoresen	Mission Vista	Jaemin	Jang	Torrey Pines
+boys	150	36	Champ. Round 1	0	T	19-2	Marcus	Busse	Del Norte	Benjamin	James	Sage Creek
+boys	150	37	Champ. Round 1	0	D	7-4	Zachery	Tran	Torrey Pines	Liam	Dodds	Point Loma
+boys	150	38	Champ. Round 1	0	F	3-0	Beck	Winkler	Steele Canyon	Sayed	Sadat	Del Norte
+boys	150	39	Champ. Round 1	0	F	5-9	Cooper	Thompson	Scripps Ranch	Alberto	Ramirez	Rancho Buena Vista
+boys	150	40	Champ. Round 1	0	T	19-1	Kaden	Bedsole	Helix	Nathaniel	Ikizyah	Canyon Crest Academy
+boys	150	110	Quarterfinal	0	T	20-4	Roman	Zelenka	Carlsbad	Rodney	Hadrian	Cathedral Catholic
+boys	150	111	Quarterfinal	0	F	4-3	Ethan	Thoresen	Mission Vista	Marcus	Busse	Del Norte
+boys	150	112	Quarterfinal	0	M	12-2	Beck	Winkler	Steele Canyon	Zachery	Tran	Torrey Pines
+boys	150	113	Quarterfinal	0	T	17-2	Kaden	Bedsole	Helix	Cooper	Thompson	Scripps Ranch
+boys	150	114	Cons. Round 1	1	D	2-1	Shayan	Khashayar	Westview	Sebastian	Sanchez	El Camino
+boys	150	115	Cons. Round 1	1	D	9-7	Jaemin	Jang	Torrey Pines	Benjamin	James	Sage Creek
+boys	150	116	Cons. Round 1	1	FF	0-0	Liam	Dodds	Point Loma	Sayed	Sadat	Del Norte
+boys	150	117	Cons. Round 1	1	D	7-6	Nathaniel	Ikizyah	Canyon Crest Academy	Alberto	Ramirez	Rancho Buena Vista
+boys	150	166	Cons. Round 2	1	M	12-2	Shayan	Khashayar	Westview	Cooper	Thompson	Scripps Ranch
+boys	150	167	Cons. Round 2	1	T	17-2	Jaemin	Jang	Torrey Pines	Zachery	Tran	Torrey Pines
+boys	150	168	Cons. Round 2	1	D	9-3	Marcus	Busse	Del Norte	Liam	Dodds	Point Loma
+boys	150	169	Cons. Round 2	1	D	17-13	Rodney	Hadrian	Cathedral Catholic	Nathaniel	Ikizyah	Canyon Crest Academy
+boys	150	210	Semifinal	0	T	17-1	Roman	Zelenka	Carlsbad	Ethan	Thoresen	Mission Vista
+boys	150	211	Semifinal	0	D	17-10	Kaden	Bedsole	Helix	Beck	Winkler	Steele Canyon
+boys	150	212	Cons. Round 3	1	T	15-0	Jaemin	Jang	Torrey Pines	Shayan	Khashayar	Westview
+boys	150	213	Cons. Round 3	1	F	6-0	Marcus	Busse	Del Norte	Rodney	Hadrian	Cathedral Catholic
+boys	150	247	Cons. Semi	1	MF	0-0	Jaemin	Jang	Torrey Pines	Ethan	Thoresen	Mission Vista
+boys	150	248	Cons. Semi	1	F	6-0	Marcus	Busse	Del Norte	Beck	Winkler	Steele Canyon
+boys	150	284	1st Place Match	0	T	19-4	Roman	Zelenka	Carlsbad	Kaden	Bedsole	Helix
+boys	150	285	3rd Place Match	1	T	17-1	Marcus	Busse	Del Norte	Jaemin	Jang	Torrey Pines
+boys	150	286	5th Place Match	1	MF	0-0	Beck	Winkler	Steele Canyon	Ethan	Thoresen	Mission Vista
+boys	157	41	Champ. Round 1	0	F	3-0	David	Correa	High Tech High North County	Luca	Bernal	Point Loma
+boys	157	42	Champ. Round 1	0	F	3-0	Landen	Mitchell	Army/Navy Academy	Blake	Nere	Carlsbad
+boys	157	43	Champ. Round 1	0	F	13-1	John	Krage	Helix	Nicholas	Miiller	Del Norte
+boys	157	44	Champ. Round 1	0	F	14-8	Marvin	Gutierrez Dominguez	Rancho Buena Vista	Ekim	Engin	Scripps Ranch
+boys	157	45	Champ. Round 1	0	F	12-3	Landon	Nelms	Carlsbad	Michael	Glozman	Canyon Crest Academy
+boys	157	118	Quarterfinal	0	F	12-3	David	Correa	High Tech High North County	Chase	Carlson	Mission Hills
+boys	157	119	Quarterfinal	0	F	3-0	Landen	Mitchell	Army/Navy Academy	John	Krage	Helix
+boys	157	120	Quarterfinal	0	F	7-0	Salvador	Sanchez	El Camino	Marvin	Gutierrez Dominguez	Rancho Buena Vista
+boys	157	121	Quarterfinal	0	T	19-3	Landon	Nelms	Carlsbad	John	J. Vitulli	Mission Vista
+boys	157	122	Cons. Round 1	1	MF	0-0	Nicholas	Miiller	Del Norte	Blake	Nere	Carlsbad
+boys	157	170	Cons. Round 2	1	F	3-5	John	J. Vitulli	Mission Vista	Luca	Bernal	Point Loma
+boys	157	171	Cons. Round 2	1	D	9-4	Marvin	Gutierrez Dominguez	Rancho Buena Vista	Nicholas	Miiller	Del Norte
+boys	157	172	Cons. Round 2	1	F	2-0	John	Krage	Helix	Ekim	Engin	Scripps Ranch
+boys	157	173	Cons. Round 2	1	F	5-2	Chase	Carlson	Mission Hills	Michael	Glozman	Canyon Crest Academy
+boys	157	214	Semifinal	0	D	14-9	David	Correa	High Tech High North County	Landen	Mitchell	Army/Navy Academy
+boys	157	215	Semifinal	0	F	9-1	Landon	Nelms	Carlsbad	Salvador	Sanchez	El Camino
+boys	157	216	Cons. Round 3	1	D	12-5	Marvin	Gutierrez Dominguez	Rancho Buena Vista	John	J. Vitulli	Mission Vista
+boys	157	217	Cons. Round 3	1	F	12-0	John	Krage	Helix	Chase	Carlson	Mission Hills
+boys	157	249	Cons. Semi	1	F	14-3	Landen	Mitchell	Army/Navy Academy	Marvin	Gutierrez Dominguez	Rancho Buena Vista
+boys	157	250	Cons. Semi	1	F	9-6	John	Krage	Helix	Salvador	Sanchez	El Camino
+boys	157	287	1st Place Match	0	T	16-0	Landon	Nelms	Carlsbad	David	Correa	High Tech High North County
+boys	157	288	3rd Place Match	1	D	13-7	Landen	Mitchell	Army/Navy Academy	John	Krage	Helix
+boys	157	289	5th Place Match	1	F	3-3	Salvador	Sanchez	El Camino	Marvin	Gutierrez Dominguez	Rancho Buena Vista
+boys	165	46	Champ. Round 1	0	T	17-1	Ayers	Reich	Cathedral Catholic	Alejandro	Torrero	Scripps Ranch
+boys	165	47	Champ. Round 1	0	MF	3-0	Raul	Marillo	Steele Canyon	Jovan	Anguiano	Mission Hills
+boys	165	48	Champ. Round 1	0	F	3-0	Wolf	Rodriguez	Helix	Damian	Alvarez	Orange Glen
+boys	165	49	Champ. Round 1	0	F	7-0	Joseph	Iredell	Carlsbad	Henry	Allen	Rancho Buena Vista
+boys	165	50	Champ. Round 1	0	F	7-2	Omar	Ambriss	Scripps Ranch	Henry	Sailor	High Tech High North County
+boys	165	51	Champ. Round 1	0	T	18-2	Ivan	Nevarez	Steele Canyon	Yandel	Garcia	El Camino
+boys	165	123	Quarterfinal	0	F	3-0	Ayers	Reich	Cathedral Catholic	Ethan	Wilson	High Tech High North County
+boys	165	124	Quarterfinal	0	F	10-0	Wolf	Rodriguez	Helix	Raul	Marillo	Steele Canyon
+boys	165	125	Quarterfinal	0	F	3-0	Joseph	Iredell	Carlsbad	Omar	Ambriss	Scripps Ranch
+boys	165	126	Quarterfinal	0	D	11-10	Ivan	Nevarez	Steele Canyon	Dorian	Luna	Mission Hills
+boys	165	127	Cons. Round 1	1	MF	0-0	Damian	Alvarez	Orange Glen	Jovan	Anguiano	Mission Hills
+boys	165	128	Cons. Round 1	1	F	13-3	Henry	Allen	Rancho Buena Vista	Henry	Sailor	High Tech High North County
+boys	165	174	Cons. Round 2	1	F	10-10	Dorian	Luna	Mission Hills	Alejandro	Torrero	Scripps Ranch
+boys	165	175	Cons. Round 2	1	F	7-6	Omar	Ambriss	Scripps Ranch	Damian	Alvarez	Orange Glen
+boys	165	176	Cons. Round 2	1	F	16-3	Henry	Allen	Rancho Buena Vista	Raul	Marillo	Steele Canyon
+boys	165	177	Cons. Round 2	1	M	16-3	Yandel	Garcia	El Camino	Ethan	Wilson	High Tech High North County
+boys	165	218	Semifinal	0	F	10-3	Ayers	Reich	Cathedral Catholic	Wolf	Rodriguez	Helix
+boys	165	219	Semifinal	0	M	14-5	Joseph	Iredell	Carlsbad	Ivan	Nevarez	Steele Canyon
+boys	165	220	Cons. Round 3	1	F	9-1	Dorian	Luna	Mission Hills	Omar	Ambriss	Scripps Ranch
+boys	165	221	Cons. Round 3	1	M	13-2	Henry	Allen	Rancho Buena Vista	Yandel	Garcia	El Camino
+boys	165	251	Cons. Semi	1	T	17-2	Dorian	Luna	Mission Hills	Wolf	Rodriguez	Helix
+boys	165	252	Cons. Semi	1	M	11-3	Ivan	Nevarez	Steele Canyon	Henry	Allen	Rancho Buena Vista
+boys	165	290	1st Place Match	0	F	13-2	Ayers	Reich	Cathedral Catholic	Joseph	Iredell	Carlsbad
+boys	165	291	3rd Place Match	1	F	6-1	Dorian	Luna	Mission Hills	Ivan	Nevarez	Steele Canyon
+boys	165	292	5th Place Match	1	F	3-0	Wolf	Rodriguez	Helix	Henry	Allen	Rancho Buena Vista
+boys	175	6	Champ. Prelim.	0	T	17-2	Mariano	Rodriguez	El Camino	Gabriel	Linhares	Scripps Ranch
+boys	175	52	Champ. Round 1	0	F	3-0	Isaiah	Boelk	Helix	Mariano	Rodriguez	El Camino
+boys	175	53	Champ. Round 1	0	F	8-3	Jacob	Muus	Cathedral Catholic	Julian	Hernandez Vargas	Orange Glen
+boys	175	54	Champ. Round 1	0	M	10-0	Feodor	Rubtsov	Torrey Pines	Alexander	Delgado	Mission Hills
+boys	175	55	Champ. Round 1	0	F	5-8	Eduard	Shirakuni	Westview	Crosby	Lane	Del Norte
+boys	175	56	Champ. Round 1	0	F	7-6	Luis	Medina	Steele Canyon	Xavier	Jackson	Helix
+boys	175	57	Champ. Round 1	0	T	18-0	Bradley	Weis	Carlsbad	Evan	Anderson	Point Loma
+boys	175	58	Champ. Round 1	0	F	7-0	Isaiah	Richardson	Rancho Buena Vista	Daniel	Mariscal Hernandez	Orange Glen
+boys	175	59	Champ. Round 1	0	INJ	6-1	Mark	Robolloso	Mission Vista	Elijah	Ra	Torrey Pines
+boys	175	69	Cons. Prelim.	1	FF	0-0	Gabriel	Linhares	Scripps Ranch	Elijah	Ra	Torrey Pines
+boys	175	129	Quarterfinal	0	T	16-0	Isaiah	Boelk	Helix	Jacob	Muus	Cathedral Catholic
+boys	175	130	Quarterfinal	0	F	3-0	Eduard	Shirakuni	Westview	Feodor	Rubtsov	Torrey Pines
+boys	175	131	Quarterfinal	0	D	14-10	Bradley	Weis	Carlsbad	Luis	Medina	Steele Canyon
+boys	175	132	Quarterfinal	0	T	18-3	Mark	Robolloso	Mission Vista	Isaiah	Richardson	Rancho Buena Vista
+boys	175	133	Cons. Round 1	1	M	14-1	Julian	Hernandez Vargas	Orange Glen	Mariano	Rodriguez	El Camino
+boys	175	134	Cons. Round 1	1	T	20-4	Crosby	Lane	Del Norte	Alexander	Delgado	Mission Hills
+boys	175	135	Cons. Round 1	1	M	16-4	Xavier	Jackson	Helix	Evan	Anderson	Point Loma
+boys	175	136	Cons. Round 1	1	F	14-0	Gabriel	Linhares	Scripps Ranch	Daniel	Mariscal Hernandez	Orange Glen
+boys	175	178	Cons. Round 2	1	D	10-3	Isaiah	Richardson	Rancho Buena Vista	Julian	Hernandez Vargas	Orange Glen
+boys	175	179	Cons. Round 2	1	FF	0-0	Crosby	Lane	Del Norte	Luis	Medina	Steele Canyon
+boys	175	180	Cons. Round 2	1	D	11-8	Xavier	Jackson	Helix	Feodor	Rubtsov	Torrey Pines
+boys	175	181	Cons. Round 2	1	F	2-0	Jacob	Muus	Cathedral Catholic	Gabriel	Linhares	Scripps Ranch
+boys	175	222	Semifinal	0	F	8-4	Isaiah	Boelk	Helix	Eduard	Shirakuni	Westview
+boys	175	223	Semifinal	0	T	18-3	Mark	Robolloso	Mission Vista	Bradley	Weis	Carlsbad
+boys	175	224	Cons. Round 3	1	F	13-0	Crosby	Lane	Del Norte	Isaiah	Richardson	Rancho Buena Vista
+boys	175	225	Cons. Round 3	1	D	14-7	Xavier	Jackson	Helix	Jacob	Muus	Cathedral Catholic
+boys	175	253	Cons. Semi	1	F	3-0	Eduard	Shirakuni	Westview	Crosby	Lane	Del Norte
+boys	175	254	Cons. Semi	1	T	17-1	Bradley	Weis	Carlsbad	Xavier	Jackson	Helix
+boys	175	293	1st Place Match	0	F	3-0	Isaiah	Boelk	Helix	Mark	Robolloso	Mission Vista
+boys	175	294	3rd Place Match	1	F	3-0	Eduard	Shirakuni	Westview	Bradley	Weis	Carlsbad
+boys	175	295	5th Place Match	1	D	6-2	Crosby	Lane	Del Norte	Xavier	Jackson	Helix
+boys	190	60	Champ. Round 1	0	F	0-0	Ethan	Rose	Army/Navy Academy	Joe	Carranza	Carlsbad
+boys	190	61	Champ. Round 1	0	F	3-1	Biagio	Moreno	Cathedral Catholic	Daniel	Medel	Vista
+boys	190	62	Champ. Round 1	0	T	17-2	Olukolade	Gbadebo	Mission Vista	Joshua	Banuelos	Steele Canyon
+boys	190	63	Champ. Round 1	0	F	3-0	Joshua	Alcala	El Camino	Ethan	Baggerly	Scripps Ranch
+boys	190	137	Quarterfinal	0	T	18-1	Chance	McGinley-Kase	Point Loma	Ethan	Rose	Army/Navy Academy
+boys	190	138	Quarterfinal	0	F	7-3	Oliver	Light	Scripps Ranch	Biagio	Moreno	Cathedral Catholic
+boys	190	139	Quarterfinal	0	M	20-8	Olukolade	Gbadebo	Mission Vista	Seungwoo	Kim	Westview
+boys	190	140	Quarterfinal	0	F	10-1	Joshua	Alcala	El Camino	Mateo	Agdeppa	Del Norte
+boys	190	182	Cons. Round 2	1	F	3-0	Mateo	Agdeppa	Del Norte	Joe	Carranza	Carlsbad
+boys	190	183	Cons. Round 2	1	F	10-6	Seungwoo	Kim	Westview	Daniel	Medel	Vista
+boys	190	184	Cons. Round 2	1	F	14-0	Biagio	Moreno	Cathedral Catholic	Joshua	Banuelos	Steele Canyon
+boys	190	185	Cons. Round 2	1	M	15-4	Ethan	Baggerly	Scripps Ranch	Ethan	Rose	Army/Navy Academy
+boys	190	226	Semifinal	0	F	6-6	Oliver	Light	Scripps Ranch	Chance	McGinley-Kase	Point Loma
+boys	190	227	Semifinal	0	F	3-0	Joshua	Alcala	El Camino	Olukolade	Gbadebo	Mission Vista
+boys	190	228	Cons. Round 3	1	F	8-8	Seungwoo	Kim	Westview	Mateo	Agdeppa	Del Norte
+boys	190	229	Cons. Round 3	1	D	11-7	Biagio	Moreno	Cathedral Catholic	Ethan	Baggerly	Scripps Ranch
+boys	190	255	Cons. Semi	1	F	21-19	Seungwoo	Kim	Westview	Chance	McGinley-Kase	Point Loma
+boys	190	256	Cons. Semi	1	D	11-10	Olukolade	Gbadebo	Mission Vista	Biagio	Moreno	Cathedral Catholic
+boys	190	296	1st Place Match	0	F	5-6	Joshua	Alcala	El Camino	Oliver	Light	Scripps Ranch
+boys	190	297	3rd Place Match	1	F	3-0	Olukolade	Gbadebo	Mission Vista	Seungwoo	Kim	Westview
+boys	190	298	5th Place Match	1	D	10-8	Chance	McGinley-Kase	Point Loma	Biagio	Moreno	Cathedral Catholic
+boys	215	71	Quarterfinal	0	F	7-0	Jj	Martinez	Helix	Ari	Barda	Scripps Ranch
+boys	215	72	Quarterfinal	0	F	3-0	Michael	Cortina	Mission Hills	Colton	Van Nooijen	Steele Canyon
+boys	215	73	Quarterfinal	0	F	5-10	Wesley	Bodensteiner	Sage Creek	Diego	Abellar	Orange Glen
+boys	215	143	Semifinal	0	F	3-0	Jj	Martinez	Helix	Josue	Cobos Hidalgo	Mission Vista
+boys	215	144	Semifinal	0	F	1-6	Wesley	Bodensteiner	Sage Creek	Michael	Cortina	Mission Hills
+boys	215	145	Cons. Round 1	1	F	5-0	Diego	Abellar	Orange Glen	Colton	Van Nooijen	Steele Canyon
+boys	215	231	Cons. Semi	1	F	10-0	Michael	Cortina	Mission Hills	Ari	Barda	Scripps Ranch
+boys	215	232	Cons. Semi	1	T	15-0	Diego	Abellar	Orange Glen	Josue	Cobos Hidalgo	Mission Vista
+boys	215	260	1st Place Match	0	F	7-2	Jj	Martinez	Helix	Wesley	Bodensteiner	Sage Creek
+boys	215	261	3rd Place Match	1	D	7-2	Michael	Cortina	Mission Hills	Diego	Abellar	Orange Glen
+boys	215	262	5th Place Match	1	F	9-3	Josue	Cobos Hidalgo	Mission Vista	Ari	Barda	Scripps Ranch
+boys	285	74	Quarterfinal	0	MF	0-0	Benjamin	Miranda	Helix	Cameron	Dawson	El Camino
+boys	285	75	Quarterfinal	0	F	3-7	Jordan	Jara	Vista	Citi	Bongo	Torrey Pines
+boys	285	76	Quarterfinal	0	F	3-1	Saith	Romero	Steele Canyon	Roberto	Nunez	Orange Glen
+boys	285	146	Semifinal	0	F	6-0	Benjamin	Miranda	Helix	Jordan	Jara	Vista
+boys	285	147	Semifinal	0	F	3-7	Carter	Bentzen	Carlsbad	Saith	Romero	Steele Canyon
+boys	285	148	Cons. Round 1	1	MF	0-0	Citi	Bongo	Torrey Pines	Cameron	Dawson	El Camino
+boys	285	233	Cons. Semi	1	M	9-0	Citi	Bongo	Torrey Pines	Saith	Romero	Steele Canyon
+boys	285	234	Cons. Semi	1	F	4-3	Jordan	Jara	Vista	Roberto	Nunez	Orange Glen
+boys	285	263	1st Place Match	0	F	3-0	Benjamin	Miranda	Helix	Carter	Bentzen	Carlsbad
+boys	285	264	3rd Place Match	1	D	4-1	Citi	Bongo	Torrey Pines	Jordan	Jara	Vista
+boys	285	265	5th Place Match	1	F	3-0	Saith	Romero	Steele Canyon	Roberto	Nunez	Orange Glen

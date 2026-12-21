@@ -1,0 +1,79 @@
+# event: 2026 Bear Trap Invitational (Riverbank High School, Riverbank)
+# date: 2026-11-21
+# source: flowrestling event-hub 16400648, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	98	Semifinal	0	F	3-1	Manuel	Gamez	Fred C Beyer	Everett	Dunn	Mariposa County
+boys	106	99	Semifinal	0	F	8-2	Kyler	Richter	Lodi	Deegan	Garlick	Mariposa County
+boys	106	158	3rd Place Match	1	F	8-2	Everett	Dunn	Mariposa County	Deegan	Garlick	Mariposa County
+boys	106	173	1st Place Match	0	T	15-0	Manuel	Gamez	Fred C Beyer	Kyler	Richter	Lodi
+boys	120	13	Quarterfinal	0	F	6-0	Daniel	Leaver-Collins	Mariposa County	Jonathan	Moreno	Fred C Beyer
+boys	120	14	Quarterfinal	0	INJ	6-10	Christopher	Aguirre Pozos	Peter Johansen High	Michael	King	Central Valley  (Ceres)
+boys	120	15	Quarterfinal	0	F	8-0	Israel	Garcia	Central Valley  (Ceres)	Bryce	Steele	Amador
+boys	120	102	Semifinal	0	T	21-4	Christopher	Aguirre Pozos	Peter Johansen High	Daniel	Leaver-Collins	Mariposa County
+boys	120	103	Semifinal	0	F	7-0	Israel	Garcia	Central Valley  (Ceres)	Zayden	Land	Mariposa County
+boys	120	135	Cons. Semi	1	F	14-0	Zayden	Land	Mariposa County	Jonathan	Moreno	Fred C Beyer
+boys	120	136	Cons. Semi	1	D	4-3	Bryce	Steele	Amador	Daniel	Leaver-Collins	Mariposa County
+boys	120	160	3rd Place Match	1	F	11-7	Bryce	Steele	Amador	Zayden	Land	Mariposa County
+boys	120	175	1st Place Match	0	T	15-0	Israel	Garcia	Central Valley  (Ceres)	Christopher	Aguirre Pozos	Peter Johansen High
+boys	126	16	Quarterfinal	0	F	3-0	Christopher	Billon	Fred C Beyer	Jacob	Lonien	Summerville Union
+boys	126	104	Semifinal	0	F	8-2	Nathan	Warmerdam	Lodi	Jeribai	Tascoe	Summerville Union
+boys	126	105	Semifinal	0	F	5-0	Izriel	Hardy	Central Valley  (Ceres)	Christopher	Billon	Fred C Beyer
+boys	126	137	Cons. Semi	1	F	3-0	Jeribai	Tascoe	Summerville Union	Jacob	Lonien	Summerville Union
+boys	126	161	3rd Place Match	1	D	9-2	Christopher	Billon	Fred C Beyer	Jeribai	Tascoe	Summerville Union
+boys	126	176	1st Place Match	0	F	3-0	Nathan	Warmerdam	Lodi	Izriel	Hardy	Central Valley  (Ceres)
+boys	157	17	Quarterfinal	0	F	9-0	Matthew	Sprague	Summerville Union	David	Baker	Big Valley Christian
+boys	157	18	Quarterfinal	0	F	6-0	Jaidyn	Bassard	Enochs	Harlen	Dunn	Mariposa County
+boys	157	114	Semifinal	0	F	3-0	Matthew	Sprague	Summerville Union	Izaiahz	Flores	Peter Johansen High
+boys	157	115	Semifinal	0	F	3-0	Joaquin	Yepez	Lodi	Jaidyn	Bassard	Enochs
+boys	157	146	Cons. Semi	1	F	5-3	Jaidyn	Bassard	Enochs	David	Baker	Big Valley Christian
+boys	157	147	Cons. Semi	1	D	19-14	Izaiahz	Flores	Peter Johansen High	Harlen	Dunn	Mariposa County
+boys	157	166	3rd Place Match	1	F	3-0	Jaidyn	Bassard	Enochs	Izaiahz	Flores	Peter Johansen High
+boys	157	181	1st Place Match	0	F	3-0	Joaquin	Yepez	Lodi	Matthew	Sprague	Summerville Union
+boys	165	116	Semifinal	0	T	17-1	Mason	Shaw	Enochs	Christian	Delgadillo	Lodi
+boys	165	182	1st Place Match	0	D	9-4	Santino	Breshears	Central Valley  (Ceres)	Mason	Shaw	Enochs
+boys	215	19	Quarterfinal	0	F	6-2	Daniel	Ibarra	Enochs	Lucas	Picanco	Big Valley Christian
+boys	215	20	Quarterfinal	0	F	3-0	Victor	Altamirano	Central Valley  (Ceres)	Logan	Roggasch	Summerville Union
+boys	215	21	Quarterfinal	0	F	6-1	Alan	Gutierrez	Peter Johansen High	Alexis	Estrada	Riverbank
+boys	215	22	Quarterfinal	0	F	9-0	Owen	Trujillo	Mariposa County	Jared	Zepeda	Central Valley  (Ceres)
+boys	215	121	Semifinal	0	F	23-9	Daniel	Ibarra	Enochs	Victor	Altamirano	Central Valley  (Ceres)
+boys	215	122	Semifinal	0	F	3-0	Owen	Trujillo	Mariposa County	Alan	Gutierrez	Peter Johansen High
+boys	215	152	Cons. Semi	1	F	6-0	Alan	Gutierrez	Peter Johansen High	Lucas	Picanco	Big Valley Christian
+boys	215	153	Cons. Semi	1	D	13-9	Victor	Altamirano	Central Valley  (Ceres)	Jared	Zepeda	Central Valley  (Ceres)
+boys	215	169	3rd Place Match	1	M	14-2	Alan	Gutierrez	Peter Johansen High	Victor	Altamirano	Central Valley  (Ceres)
+boys	215	185	1st Place Match	0	F	3-3	Daniel	Ibarra	Enochs	Owen	Trujillo	Mariposa County
+boys	285	23	Quarterfinal	0	F	6-1	Gabriel	Sandoval	Riverbank	Mark	Ry	Lodi
+boys	285	24	Quarterfinal	0	F	7-0	Enrique	Zavala	Central Valley  (Ceres)	Dayton	Carbajal	Summerville Union
+boys	285	25	Quarterfinal	0	F	7-0	Camren	Reason	Peter Johansen High	Bryce	Bailey	Summerville Union
+boys	285	123	Semifinal	0	F	3-0	Gabriel	Sandoval	Riverbank	Enrique	Zavala	Central Valley  (Ceres)
+boys	285	124	Semifinal	0	M	22-12	Camren	Reason	Peter Johansen High	Joseph	Pasma	Stone Ridge Christian
+boys	285	154	Cons. Semi	1	F	5-0	Joseph	Pasma	Stone Ridge Christian	Dayton	Carbajal	Summerville Union
+boys	285	155	Cons. Semi	1	F	3-0	Enrique	Zavala	Central Valley  (Ceres)	Bryce	Bailey	Summerville Union
+boys	285	170	3rd Place Match	1	F	7-6	Joseph	Pasma	Stone Ridge Christian	Enrique	Zavala	Central Valley  (Ceres)
+boys	285	186	1st Place Match	0	F	4-7	Camren	Reason	Peter Johansen High	Gabriel	Sandoval	Riverbank
+girls	100	30	Round 1	0	F	3-0	Alexandria	Corral	Enochs	Sloan	Fields	Enochs
+girls	100	68	Round 2	0	F	5-0	Alexandria	Corral	Enochs	Sloan	Fields	Enochs
+girls	125	11	Quarterfinal	0	F	3-0	Antoinette	Wilkerson	Riverbank	Alison	Abrego-Ayala	Enochs
+girls	125	12	Quarterfinal	0	F	3-0	Maryn	Fluharty	Mariposa County	Payton	Gumbish	Enochs
+girls	125	94	Semifinal	0	F	6-5	Antoinette	Wilkerson	Riverbank	Heidi	Grossen	Summerville Union
+girls	125	95	Semifinal	0	T	18-3	Maryn	Fluharty	Mariposa County	Terry	Sonal	Enochs
+girls	125	131	Cons. Semi	1	D	10-9	Terry	Sonal	Enochs	Alison	Abrego-Ayala	Enochs
+girls	125	132	Cons. Semi	1	F	3-0	Heidi	Grossen	Summerville Union	Payton	Gumbish	Enochs
+girls	125	156	3rd Place Match	1	F	3-0	Heidi	Grossen	Summerville Union	Terry	Sonal	Enochs
+girls	125	171	1st Place Match	0	M	19-10	Antoinette	Wilkerson	Riverbank	Maryn	Fluharty	Mariposa County
+girls	130	96	Semifinal	0	F	5-0	Evalyn	Lobaugh	Mariposa County	Hazel	Hughes	Riverbank
+girls	130	97	Semifinal	0	F	7-2	Kaylee	Chagoya	Riverbank	Aralyn	Hernandez	Summerville Union
+girls	130	157	3rd Place Match	1	F	3-0	Hazel	Hughes	Riverbank	Aralyn	Hernandez	Summerville Union
+girls	130	172	1st Place Match	0	F	10-0	Evalyn	Lobaugh	Mariposa County	Kaylee	Chagoya	Riverbank
+girls	135	27	Round 1	0	F	8-5	Ally	Trujillo	Mariposa County	Elsie	Tilton	Mariposa County
+girls	135	65	Round 2	0	F	3-0	Rilynn	Ortegon	Fred C Beyer	Ally	Trujillo	Mariposa County
+girls	135	128	Round 3	0	F	3-0	Rilynn	Ortegon	Fred C Beyer	Elsie	Tilton	Mariposa County
+girls	140	31	Round 1	0	F	3-0	Nevaeh	Alanis	Enochs	Aubree	Robertson	Mariposa County
+girls	140	69	Round 2	0	F	3-7	Nevaeh	Alanis	Enochs	Aubree	Robertson	Mariposa County
+girls	155	28	Round 1	0	F	3-0	Isabella	Lloyd	Enochs	Andrea	Hernandez Chavez	Fred C Beyer
+girls	155	66	Round 2	0	F	3-0	Makaylee	Irwin	Summerville Union	Andrea	Hernandez Chavez	Fred C Beyer
+girls	155	129	Round 3	0	F	3-0	Isabella	Lloyd	Enochs	Makaylee	Irwin	Summerville Union
+girls	170	29	Round 1	0	F	3-0	D`Aricka	Johnson	Mariposa County	Anaveah	Rangel	Riverbank
+girls	170	67	Round 2	0	F	21-15	D`Aricka	Johnson	Mariposa County	Melina	Macias	Fred C Beyer
+girls	170	130	Round 3	0	F	3-0	Melina	Macias	Fred C Beyer	Anaveah	Rangel	Riverbank

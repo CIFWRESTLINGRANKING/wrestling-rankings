@@ -1,0 +1,1229 @@
+# event: Coyote Classic 2026 (East Bakersfield High School, Bakersfield)
+# date: 2026-12-11
+# source: flowrestling event-hub 16140662, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	16	Champ. Round 1	0	F	8-2	Ethan	Villanueva	Summit Charter HS	Hector	Hernandez	RFK Delano
+boys	106	17	Champ. Round 1	0	T	21-3	Michael	Cisneros	Arvin HS	Aaron	Alvarez	McFarland HS
+boys	106	18	Champ. Round 1	0	D	8-6	Elijah	Ramirez	Ridgeview HS	Jason	Ardon	Highland HS
+boys	106	19	Champ. Round 1	0	F	3-0	Jason	Frias	Delano HS	Eduardo	Flores	Foothill
+boys	106	20	Champ. Round 1	0	F	16-2	Josiah	Mercado	Highland HS	Jacob	Dr Guzman	San Luis Obispo HS
+boys	106	258	Champ. Round 2	0	F	3-0	Ethan	Villanueva	Summit Charter HS	Joseph	Niavez	Centennial HS
+boys	106	259	Champ. Round 2	0	F	3-0	Abel	Crawford	Wasco HS	Andre	Cordova	Tehachapi HS
+boys	106	260	Champ. Round 2	0	F	2-0	Michael	Cisneros	Arvin HS	Adrian	Urbina	Wasco HS
+boys	106	261	Champ. Round 2	0	F	3-0	Modesto	Ornelas	Foothill	Elijah	Ramirez	Ridgeview HS
+boys	106	262	Champ. Round 2	0	F	7-0	Jason	Frias	Delano HS	Alvis	xayaraj	Ridgeview HS
+boys	106	263	Champ. Round 2	0	F	5-0	Daniel	Mandajano	McFarland HS	Joshua	Estrada	Mira Monte HS
+boys	106	264	Champ. Round 2	0	D	9-3	Teegan	Glasmeier	Atascadero HS	Zander	Hernandez	Liberty HS
+boys	106	265	Champ. Round 2	0	D	12-11	maximilliano	Garcia	Wasco HS	Josiah	Mercado	Highland HS
+boys	106	485	Cons. Round 2	1	F	3-9	Josiah	Mercado	Highland HS	Hector	Hernandez	RFK Delano
+boys	106	486	Cons. Round 2	1	F	3-0	Aaron	Alvarez	McFarland HS	Joshua	Estrada	Mira Monte HS
+boys	106	487	Cons. Round 2	1	F	7-0	Jason	Ardon	Highland HS	Alvis	xayaraj	Ridgeview HS
+boys	106	488	Cons. Round 2	1	F	3-2	Elijah	Ramirez	Ridgeview HS	Eduardo	Flores	Foothill
+boys	106	489	Cons. Round 2	1	D	10-8	Joseph	Niavez	Centennial HS	Jacob	Dr Guzman	San Luis Obispo HS
+boys	106	654	Quarterfinal	0	F	0-3	Ethan	Villanueva	Summit Charter HS	Abel	Crawford	Wasco HS
+boys	106	655	Quarterfinal	0	D	4-1	Michael	Cisneros	Arvin HS	Modesto	Ornelas	Foothill
+boys	106	656	Quarterfinal	0	F	3-0	Jason	Frias	Delano HS	Daniel	Mandajano	McFarland HS
+boys	106	657	Quarterfinal	0	F	9-0	maximilliano	Garcia	Wasco HS	Teegan	Glasmeier	Atascadero HS
+boys	106	658	Cons. Round 3	1	D	5-4	Josiah	Mercado	Highland HS	Zander	Hernandez	Liberty HS
+boys	106	659	Cons. Round 3	1	F	2-6	Aaron	Alvarez	McFarland HS	Jason	Ardon	Highland HS
+boys	106	660	Cons. Round 3	1	F	7-0	Adrian	Urbina	Wasco HS	Elijah	Ramirez	Ridgeview HS
+boys	106	661	Cons. Round 3	1	D	11-4	Joseph	Niavez	Centennial HS	Andre	Cordova	Tehachapi HS
+boys	106	1033	Cons. Round 4	1	FF	0-0	Josiah	Mercado	Highland HS	Modesto	Ornelas	Foothill
+boys	106	1034	Cons. Round 4	1	M	8-0	Abel	Crawford	Wasco HS	Aaron	Alvarez	McFarland HS
+boys	106	1035	Cons. Round 4	1	T	16-0	Teegan	Glasmeier	Atascadero HS	Adrian	Urbina	Wasco HS
+boys	106	1036	Cons. Round 4	1	T	15-0	Joseph	Niavez	Centennial HS	Daniel	Mandajano	McFarland HS
+boys	106	1073	Semifinal	0	T	17-0	Ethan	Villanueva	Summit Charter HS	Michael	Cisneros	Arvin HS
+boys	106	1074	Semifinal	0	T	19-2	maximilliano	Garcia	Wasco HS	Jason	Frias	Delano HS
+boys	106	1088	Cons. Round 5	1	M	10-2	Josiah	Mercado	Highland HS	Abel	Crawford	Wasco HS
+boys	106	1089	Cons. Round 5	1	F	3-0	Teegan	Glasmeier	Atascadero HS	Joseph	Niavez	Centennial HS
+boys	106	1129	Cons. Semi	1	F	14-0	Josiah	Mercado	Highland HS	Jason	Frias	Delano HS
+boys	106	1130	Cons. Semi	1	F	9-0	Michael	Cisneros	Arvin HS	Teegan	Glasmeier	Atascadero HS
+boys	106	1173	1st Place Match	0	F	3-0	Ethan	Villanueva	Summit Charter HS	maximilliano	Garcia	Wasco HS
+boys	106	1174	3rd Place Match	1	D	6-2	Josiah	Mercado	Highland HS	Michael	Cisneros	Arvin HS
+boys	106	1175	5th Place Match	1	INJ	0-0	Jason	Frias	Delano HS	Teegan	Glasmeier	Atascadero HS
+boys	113	21	Champ. Round 1	0	T	16-1	Adrian	Vera	North HS	Anthony	Santos	Farmersville HS
+boys	113	22	Champ. Round 1	0	F	3-0	Jonas	Suarez	Selma HS	Jaxson	Abarquez	Independence HS
+boys	113	266	Champ. Round 2	0	F	12-3	Adrian	Vera	North HS	Brian	Diaz	Delano HS
+boys	113	267	Champ. Round 2	0	F	5-0	Sterling	Jones	Independence HS	Kevin	Martinez	Santa Maria HS
+boys	113	268	Champ. Round 2	0	M	18-6	Damian	Mendoza	East Bakersfield HS	Lucas	Loew	San Luis Obispo HS
+boys	113	269	Champ. Round 2	0	F	3-0	Angel	Ramos	Farmersville HS	Kellyray	Artiaga	Del Oro HS
+boys	113	270	Champ. Round 2	0	D	10-8	Jonathan	Arizpe	East Bakersfield HS	Gavin	Renteria	Liberty HS
+boys	113	271	Champ. Round 2	0	F	1-11	Oscar	Campbell	Centennial HS	Elijah	Cruz	Woodlake HS
+boys	113	272	Champ. Round 2	0	T	16-1	Jonas	Suarez	Selma HS	Juvenal	Montemayor	RFK Delano
+boys	113	490	Cons. Round 2	1	F	3-0	Anthony	Santos	Farmersville HS	Juvenal	Montemayor	RFK Delano
+boys	113	491	Cons. Round 2	1	F	6-3	Jaxson	Abarquez	Independence HS	Brian	Diaz	Delano HS
+boys	113	662	Quarterfinal	0	INJ	1-10	Aiden	Benitez	Wasco HS	Adrian	Vera	North HS
+boys	113	663	Quarterfinal	0	D	15-12	Damian	Mendoza	East Bakersfield HS	Sterling	Jones	Independence HS
+boys	113	664	Quarterfinal	0	F	5-0	Angel	Ramos	Farmersville HS	Jonathan	Arizpe	East Bakersfield HS
+boys	113	665	Quarterfinal	0	F	11-1	Jonas	Suarez	Selma HS	Oscar	Campbell	Centennial HS
+boys	113	666	Cons. Round 3	1	F	9-2	Elijah	Cruz	Woodlake HS	Anthony	Santos	Farmersville HS
+boys	113	667	Cons. Round 3	1	F	6-3	Kellyray	Artiaga	Del Oro HS	Gavin	Renteria	Liberty HS
+boys	113	668	Cons. Round 3	1	F	3-0	Lucas	Loew	San Luis Obispo HS	Kevin	Martinez	Santa Maria HS
+boys	113	1037	Cons. Round 4	1	D	12-9	Elijah	Cruz	Woodlake HS	Sterling	Jones	Independence HS
+boys	113	1038	Cons. Round 4	1	INJ	0-0	Kellyray	Artiaga	Del Oro HS	Adrian	Vera	North HS
+boys	113	1039	Cons. Round 4	1	F	7-8	Lucas	Loew	San Luis Obispo HS	Oscar	Campbell	Centennial HS
+boys	113	1040	Cons. Round 4	1	D	18-12	Jonathan	Arizpe	East Bakersfield HS	Jaxson	Abarquez	Independence HS
+boys	113	1077	Semifinal	0	F	6-0	Damian	Mendoza	East Bakersfield HS	Aiden	Benitez	Wasco HS
+boys	113	1078	Semifinal	0	F	7-3	Jonas	Suarez	Selma HS	Angel	Ramos	Farmersville HS
+boys	113	1090	Cons. Round 5	1	F	4-0	Kellyray	Artiaga	Del Oro HS	Elijah	Cruz	Woodlake HS
+boys	113	1091	Cons. Round 5	1	F	11-0	Lucas	Loew	San Luis Obispo HS	Jonathan	Arizpe	East Bakersfield HS
+boys	113	1131	Cons. Semi	1	D	9-4	Angel	Ramos	Farmersville HS	Kellyray	Artiaga	Del Oro HS
+boys	113	1132	Cons. Semi	1	T	17-1	Lucas	Loew	San Luis Obispo HS	Aiden	Benitez	Wasco HS
+boys	113	1176	1st Place Match	0	T	17-1	Jonas	Suarez	Selma HS	Damian	Mendoza	East Bakersfield HS
+boys	113	1177	3rd Place Match	1	T	18-0	Lucas	Loew	San Luis Obispo HS	Angel	Ramos	Farmersville HS
+boys	113	1178	5th Place Match	1	F	1-3	Kellyray	Artiaga	Del Oro HS	Aiden	Benitez	Wasco HS
+boys	120	23	Champ. Round 1	0	F	10-0	Sergio	Guadarrama	Granite Hills HS	Alex	Medina	RFK Delano
+boys	120	24	Champ. Round 1	0	F	9-0	Dade	Gibson	Frontier HS	Andrew	Young	Kern Valley HS
+boys	120	25	Champ. Round 1	0	F	6-0	Dylan	Limon	St. Josephs HS	Fernando	Machuca	Arvin HS
+boys	120	26	Champ. Round 1	0	F	7-0	Niko	Garcia	South HS	Julian	Rosales	Mira Monte HS
+boys	120	27	Champ. Round 1	0	F	3-0	Mason	Gonzalez	East Bakersfield HS	Jesus	Arredondo	Santa Maria HS
+boys	120	28	Champ. Round 1	0	T	18-0	Jack	Bankston	Centennial HS	Nathan	Bernal	RFK Delano
+boys	120	29	Champ. Round 1	0	F	3-0	Issac	Arana-Casillas	Liberty HS	Gunner	Hickman	Tehachapi HS
+boys	120	30	Champ. Round 1	0	T	18-1	Tyce	Day	St. Josephs HS	Marvin	Constanza Hernandez	Mendota HS
+boys	120	31	Champ. Round 1	0	F	8-3	Jose	Macias	Delano HS	Eric	Gonzalez	RFK Delano
+boys	120	32	Champ. Round 1	0	F	12-6	Dominick	Morales	East Bakersfield HS	Ethan	Hernandez	Highland HS
+boys	120	33	Champ. Round 1	0	F	16-2	Caden	Lopez	Woodlake HS	Jaxon	Chapman	Kern Valley HS
+boys	120	273	Champ. Round 2	0	M	10-2	Sergio	Guadarrama	Granite Hills HS	Josiah	Avalos	Highland HS
+boys	120	274	Champ. Round 2	0	T	26-11	Adam	Rubio	Del Oro HS	Dade	Gibson	Frontier HS
+boys	120	275	Champ. Round 2	0	D	7-1	Niko	Garcia	South HS	Dylan	Limon	St. Josephs HS
+boys	120	276	Champ. Round 2	0	F	6-3	Jack	Bankston	Centennial HS	Chanakon	Chanchat	Highland HS
+boys	120	277	Champ. Round 2	0	F	9-1	Tyce	Day	St. Josephs HS	Issac	Arana-Casillas	Liberty HS
+boys	120	278	Champ. Round 2	0	T	16-1	Dominick	Morales	East Bakersfield HS	Jose	Macias	Delano HS
+boys	120	279	Champ. Round 2	0	T	15-0	Caden	Lopez	Woodlake HS	Yahir	Gil	Arvin HS
+boys	120	280	Cons. Round 1	1	F	14-15	Julian	Rosales	Mira Monte HS	Fernando	Machuca	Arvin HS
+boys	120	281	Cons. Round 1	1	F	3-0	Marvin	Constanza Hernandez	Mendota HS	Gunner	Hickman	Tehachapi HS
+boys	120	282	Cons. Round 1	1	M	10-0	Ethan	Hernandez	Highland HS	Eric	Gonzalez	RFK Delano
+boys	120	492	Cons. Round 2	1	D	16-13	Yahir	Gil	Arvin HS	Alex	Medina	RFK Delano
+boys	120	493	Cons. Round 2	1	F	3-0	Jose	Macias	Delano HS	Andrew	Young	Kern Valley HS
+boys	120	494	Cons. Round 2	1	T	17-2	Issac	Arana-Casillas	Liberty HS	Julian	Rosales	Mira Monte HS
+boys	120	495	Cons. Round 2	1	F	6-0	Chanakon	Chanchat	Highland HS	Jesus	Arredondo	Santa Maria HS
+boys	120	496	Cons. Round 2	1	F	11-3	Dylan	Limon	St. Josephs HS	Marvin	Constanza Hernandez	Mendota HS
+boys	120	497	Cons. Round 2	1	M	12-3	Ethan	Hernandez	Highland HS	Dade	Gibson	Frontier HS
+boys	120	498	Cons. Round 2	1	F	3-0	Josiah	Avalos	Highland HS	Jaxon	Chapman	Kern Valley HS
+boys	120	669	Quarterfinal	0	F	14-0	Sergio	Guadarrama	Granite Hills HS	Adam	Rubio	Del Oro HS
+boys	120	670	Quarterfinal	0	D	7-1	Mason	Gonzalez	East Bakersfield HS	Niko	Garcia	South HS
+boys	120	671	Quarterfinal	0	F	9-6	Jack	Bankston	Centennial HS	Tyce	Day	St. Josephs HS
+boys	120	672	Quarterfinal	0	F	3-0	Caden	Lopez	Woodlake HS	Dominick	Morales	East Bakersfield HS
+boys	120	673	Cons. Round 3	1	FF	0-0	Jose	Macias	Delano HS	Yahir	Gil	Arvin HS
+boys	120	674	Cons. Round 3	1	F	12-1	Chanakon	Chanchat	Highland HS	Issac	Arana-Casillas	Liberty HS
+boys	120	675	Cons. Round 3	1	F	9-0	Dylan	Limon	St. Josephs HS	Nathan	Bernal	RFK Delano
+boys	120	676	Cons. Round 3	1	D	6-1	Ethan	Hernandez	Highland HS	Josiah	Avalos	Highland HS
+boys	120	1041	Cons. Round 4	1	D	5-0	Niko	Garcia	South HS	Jose	Macias	Delano HS
+boys	120	1042	Cons. Round 4	1	D	4-0	Chanakon	Chanchat	Highland HS	Adam	Rubio	Del Oro HS
+boys	120	1043	Cons. Round 4	1	T	15-0	Dominick	Morales	East Bakersfield HS	Dylan	Limon	St. Josephs HS
+boys	120	1044	Cons. Round 4	1	D	4-1	Ethan	Hernandez	Highland HS	Tyce	Day	St. Josephs HS
+boys	120	1081	Semifinal	0	D	11-7	Mason	Gonzalez	East Bakersfield HS	Sergio	Guadarrama	Granite Hills HS
+boys	120	1082	Semifinal	0	M	10-2	Jack	Bankston	Centennial HS	Caden	Lopez	Woodlake HS
+boys	120	1091	Cons. Round 5	1	D	7-5	Ethan	Hernandez	Highland HS	Dominick	Morales	East Bakersfield HS
+boys	120	1092	Cons. Round 5	1	M	9-1	Niko	Garcia	South HS	Chanakon	Chanchat	Highland HS
+boys	120	1133	Cons. Semi	1	D	7-5	Caden	Lopez	Woodlake HS	Niko	Garcia	South HS
+boys	120	1134	Cons. Semi	1	INJ	0-0	Ethan	Hernandez	Highland HS	Sergio	Guadarrama	Granite Hills HS
+boys	120	1179	1st Place Match	0	INJ	0-0	Jack	Bankston	Centennial HS	Mason	Gonzalez	East Bakersfield HS
+boys	120	1180	3rd Place Match	1	D	5-0	Caden	Lopez	Woodlake HS	Ethan	Hernandez	Highland HS
+boys	120	1181	5th Place Match	1	INJ	0-0	Niko	Garcia	South HS	Sergio	Guadarrama	Granite Hills HS
+boys	126	34	Champ. Round 1	0	T	17-2	Adan	Board	Garces HS	Thomas	Matthews	Tehachapi HS
+boys	126	35	Champ. Round 1	0	T	16-1	Steven	Marquez III	Arvin HS	Josiah	Martinez	Farmersville HS
+boys	126	36	Champ. Round 1	0	F	3-0	maynor	melendez	Mendota HS	Aleczander	Galarza	Mira Monte HS
+boys	126	37	Champ. Round 1	0	T	18-1	Joell	Rivera	Highland HS	Julian	Salmeron	Mira Monte HS
+boys	126	38	Champ. Round 1	0	F	7-1	Jeffrey	Juangco	Frontier HS	Drake	Bojorquez	Centennial HS
+boys	126	39	Champ. Round 1	0	F	13-9	Jonathan	Ruiz	McFarland HS	Julius	Robles	Strathmore HS
+boys	126	40	Champ. Round 1	0	T	18-0	Andrew	Sandoval	Woodlake HS	Stephan	Daniel	West HS
+boys	126	41	Champ. Round 1	0	F	14-1	Alex	Ortiz	Selma HS	Richard	Garcia	Wasco HS
+boys	126	42	Champ. Round 1	0	F	3-0	Allan	Cassaday	Strathmore HS	Abel	Padilla	Ridgeview HS
+boys	126	43	Champ. Round 1	0	M	13-3	Emir	Barajas	Woodlake HS	Damyan	Peralta	Shafter HS
+boys	126	44	Champ. Round 1	0	FF	0-0	Kyler	Sanchez	Bakersfield Christian	Agustin	Fernandez DiGiacomo	Frontier HS
+boys	126	45	Champ. Round 1	0	D	10-4	Owen	Schneider	Tehachapi HS	Jorge	Carillo	Arvin HS
+boys	126	46	Champ. Round 1	0	F	10-1	Carlos	Garcia-Torres	Tehachapi HS	Jacob	Anchondo	Mira Monte HS
+boys	126	47	Champ. Round 1	0	F	7-0	Sergio	Valencia	Farmersville HS	Brandon	Aparicio Ortega	Highland HS
+boys	126	283	Champ. Round 2	0	F	15-2	Adan	Board	Garces HS	Zaiden	Martinez	Ridgeview HS
+boys	126	284	Champ. Round 2	0	D	9-5	maynor	melendez	Mendota HS	Steven	Marquez III	Arvin HS
+boys	126	285	Champ. Round 2	0	D	12-8	Jeffrey	Juangco	Frontier HS	Joell	Rivera	Highland HS
+boys	126	286	Champ. Round 2	0	T	16-0	Andrew	Sandoval	Woodlake HS	Jonathan	Ruiz	McFarland HS
+boys	126	287	Champ. Round 2	0	T	20-0	Alex	Ortiz	Selma HS	Allan	Cassaday	Strathmore HS
+boys	126	288	Champ. Round 2	0	F	7-0	Emir	Barajas	Woodlake HS	Kyler	Sanchez	Bakersfield Christian
+boys	126	289	Champ. Round 2	0	T	15-0	Owen	Schneider	Tehachapi HS	Marc	Guerrero	Summit Charter HS
+boys	126	290	Champ. Round 2	0	F	3-0	Sergio	Valencia	Farmersville HS	Carlos	Garcia-Torres	Tehachapi HS
+boys	126	291	Cons. Round 1	1	F	3-0	Josiah	Martinez	Farmersville HS	Aleczander	Galarza	Mira Monte HS
+boys	126	292	Cons. Round 1	1	F	3-0	Drake	Bojorquez	Centennial HS	Julian	Salmeron	Mira Monte HS
+boys	126	293	Cons. Round 1	1	F	3-0	Stephan	Daniel	West HS	Julius	Robles	Strathmore HS
+boys	126	294	Cons. Round 1	1	T	21-5	Abel	Padilla	Ridgeview HS	Richard	Garcia	Wasco HS
+boys	126	295	Cons. Round 1	1	FF	0-0	Damyan	Peralta	Shafter HS	Agustin	Fernandez DiGiacomo	Frontier HS
+boys	126	296	Cons. Round 1	1	F	7-0	Brandon	Aparicio Ortega	Highland HS	Jacob	Anchondo	Mira Monte HS
+boys	126	499	Cons. Round 2	1	M	17-4	Carlos	Garcia-Torres	Tehachapi HS	Thomas	Matthews	Tehachapi HS
+boys	126	500	Cons. Round 2	1	F	6-3	Marc	Guerrero	Summit Charter HS	Josiah	Martinez	Farmersville HS
+boys	126	501	Cons. Round 2	1	F	4-3	Drake	Bojorquez	Centennial HS	Kyler	Sanchez	Bakersfield Christian
+boys	126	502	Cons. Round 2	1	F	4-0	Allan	Cassaday	Strathmore HS	Stephan	Daniel	West HS
+boys	126	503	Cons. Round 2	1	D	15-9	Abel	Padilla	Ridgeview HS	Jonathan	Ruiz	McFarland HS
+boys	126	504	Cons. Round 2	1	M	16-3	Joell	Rivera	Highland HS	Damyan	Peralta	Shafter HS
+boys	126	505	Cons. Round 2	1	F	12-10	Jorge	Carillo	Arvin HS	Steven	Marquez III	Arvin HS
+boys	126	506	Cons. Round 2	1	F	8-6	Brandon	Aparicio Ortega	Highland HS	Zaiden	Martinez	Ridgeview HS
+boys	126	677	Quarterfinal	0	F	13-0	Adan	Board	Garces HS	maynor	melendez	Mendota HS
+boys	126	678	Quarterfinal	0	D	5-0	Andrew	Sandoval	Woodlake HS	Jeffrey	Juangco	Frontier HS
+boys	126	679	Quarterfinal	0	F	13-2	Alex	Ortiz	Selma HS	Emir	Barajas	Woodlake HS
+boys	126	680	Quarterfinal	0	T	15-0	Sergio	Valencia	Farmersville HS	Owen	Schneider	Tehachapi HS
+boys	126	681	Cons. Round 3	1	D	10-7	Carlos	Garcia-Torres	Tehachapi HS	Marc	Guerrero	Summit Charter HS
+boys	126	682	Cons. Round 3	1	F	7-1	Drake	Bojorquez	Centennial HS	Allan	Cassaday	Strathmore HS
+boys	126	683	Cons. Round 3	1	F	9-0	Joell	Rivera	Highland HS	Abel	Padilla	Ridgeview HS
+boys	126	684	Cons. Round 3	1	F	10-10	Brandon	Aparicio Ortega	Highland HS	Jorge	Carillo	Arvin HS
+boys	126	1045	Cons. Round 4	1	F	9-1	Jeffrey	Juangco	Frontier HS	Carlos	Garcia-Torres	Tehachapi HS
+boys	126	1046	Cons. Round 4	1	F	14-2	maynor	melendez	Mendota HS	Drake	Bojorquez	Centennial HS
+boys	126	1047	Cons. Round 4	1	F	3-0	Owen	Schneider	Tehachapi HS	Joell	Rivera	Highland HS
+boys	126	1048	Cons. Round 4	1	T	18-0	Emir	Barajas	Woodlake HS	Brandon	Aparicio Ortega	Highland HS
+boys	126	1085	Semifinal	0	D	16-12	Andrew	Sandoval	Woodlake HS	Adan	Board	Garces HS
+boys	126	1086	Semifinal	0	M	14-3	Sergio	Valencia	Farmersville HS	Alex	Ortiz	Selma HS
+boys	126	1087	Cons. Round 5	1	D	10-3	Jeffrey	Juangco	Frontier HS	maynor	melendez	Mendota HS
+boys	126	1088	Cons. Round 5	1	F	7-7	Emir	Barajas	Woodlake HS	Owen	Schneider	Tehachapi HS
+boys	126	1135	Cons. Semi	1	F	3-0	Alex	Ortiz	Selma HS	Jeffrey	Juangco	Frontier HS
+boys	126	1136	Cons. Semi	1	F	6-0	Adan	Board	Garces HS	Emir	Barajas	Woodlake HS
+boys	126	1182	1st Place Match	0	F	9-0	Sergio	Valencia	Farmersville HS	Andrew	Sandoval	Woodlake HS
+boys	126	1183	3rd Place Match	1	T	24-4	Adan	Board	Garces HS	Alex	Ortiz	Selma HS
+boys	126	1184	5th Place Match	1	D	14-9	Jeffrey	Juangco	Frontier HS	Emir	Barajas	Woodlake HS
+boys	132	48	Champ. Round 1	0	T	15-0	Caleb	Cisneros	Selma HS	Leonardo	Camacho	Foothill
+boys	132	49	Champ. Round 1	0	F	3-0	Rudy	Davila	Delano HS	Joseph	Perez	Tehachapi HS
+boys	132	50	Champ. Round 1	0	F	3-0	jose	garcia	Mendota HS	Saleh	Alawdi	Liberty HS
+boys	132	51	Champ. Round 1	0	F	9-1	Marco	Ramirez	Santa Maria HS	Devyn	Bernal	Mira Monte HS
+boys	132	52	Champ. Round 1	0	F	9-3	Ryan	Cantu	RFK Delano	Jeremy	Lopez Rivera	South HS
+boys	132	53	Champ. Round 1	0	F	13-1	Arnoldo	Valle	Strathmore HS	Anthony	Gonzalez	Highland HS
+boys	132	54	Champ. Round 1	0	F	10-1	Luke	Farias	St. Josephs HS	Joseph	Bosco	Farmersville HS
+boys	132	55	Champ. Round 1	0	F	3-0	Andre	Crawford	Wasco HS	Chase	Nyznyk	San Luis Obispo HS
+boys	132	56	Champ. Round 1	0	F	3-0	Kaiden	Artiaga	Del Oro HS	Aden	Lopez	Delano HS
+boys	132	57	Champ. Round 1	0	F	14-0	Fernando	Flores	Bakersfield HS	Mike	Delos Santos	RFK Delano
+boys	132	58	Champ. Round 1	0	F	2-3	Ronald	Venters	Liberty HS	Julian	Sida	Shafter HS
+boys	132	59	Champ. Round 1	0	T	17-1	Francisco	Beltran	Independence HS	Agustin	Lopez-Martinez	Strathmore HS
+boys	132	297	Champ. Round 2	0	F	9-0	jose	garcia	Mendota HS	Rudy	Davila	Delano HS
+boys	132	298	Champ. Round 2	0	T	18-2	Marco	Ramirez	Santa Maria HS	Ryan	Cantu	RFK Delano
+boys	132	299	Champ. Round 2	0	D	7-2	Arnoldo	Valle	Strathmore HS	Frankie	Vargas	Wasco HS
+boys	132	300	Champ. Round 2	0	D	12-5	Luke	Farias	St. Josephs HS	Mario	Nevarez	Centennial HS
+boys	132	301	Champ. Round 2	0	T	18-2	Andre	Crawford	Wasco HS	Kaiden	Artiaga	Del Oro HS
+boys	132	302	Champ. Round 2	0	F	13-14	Ronald	Venters	Liberty HS	Fernando	Flores	Bakersfield HS
+boys	132	303	Champ. Round 2	0	F	11-0	Francisco	Beltran	Independence HS	Emanuel	Ibarra	East Bakersfield HS
+boys	132	304	Cons. Round 1	1	F	7-4	Joseph	Perez	Tehachapi HS	Saleh	Alawdi	Liberty HS
+boys	132	305	Cons. Round 1	1	F	13-1	Devyn	Bernal	Mira Monte HS	Jeremy	Lopez Rivera	South HS
+boys	132	306	Cons. Round 1	1	F	6-6	Aden	Lopez	Delano HS	Chase	Nyznyk	San Luis Obispo HS
+boys	132	307	Cons. Round 1	1	F	3-0	Julian	Sida	Shafter HS	Mike	Delos Santos	RFK Delano
+boys	132	507	Cons. Round 2	1	F	3-0	Leonardo	Camacho	Foothill	Emanuel	Ibarra	East Bakersfield HS
+boys	132	508	Cons. Round 2	1	T	22-5	Fernando	Flores	Bakersfield HS	Joseph	Perez	Tehachapi HS
+boys	132	509	Cons. Round 2	1	F	5-9	Kaiden	Artiaga	Del Oro HS	Devyn	Bernal	Mira Monte HS
+boys	132	510	Cons. Round 2	1	F	6-0	Mario	Nevarez	Centennial HS	Anthony	Gonzalez	Highland HS
+boys	132	511	Cons. Round 2	1	M	14-2	Frankie	Vargas	Wasco HS	Joseph	Bosco	Farmersville HS
+boys	132	512	Cons. Round 2	1	F	6-2	Ryan	Cantu	RFK Delano	Aden	Lopez	Delano HS
+boys	132	513	Cons. Round 2	1	F	11-4	Julian	Sida	Shafter HS	Rudy	Davila	Delano HS
+boys	132	685	Quarterfinal	0	F	5-0	Caleb	Cisneros	Selma HS	jose	garcia	Mendota HS
+boys	132	686	Quarterfinal	0	T	18-1	Marco	Ramirez	Santa Maria HS	Arnoldo	Valle	Strathmore HS
+boys	132	687	Quarterfinal	0	M	12-1	Andre	Crawford	Wasco HS	Luke	Farias	St. Josephs HS
+boys	132	688	Quarterfinal	0	INJ	0-0	Francisco	Beltran	Independence HS	Ronald	Venters	Liberty HS
+boys	132	689	Cons. Round 3	1	F	3-0	Fernando	Flores	Bakersfield HS	Leonardo	Camacho	Foothill
+boys	132	690	Cons. Round 3	1	D	6-1	Mario	Nevarez	Centennial HS	Kaiden	Artiaga	Del Oro HS
+boys	132	691	Cons. Round 3	1	D	5-4	Ryan	Cantu	RFK Delano	Frankie	Vargas	Wasco HS
+boys	132	692	Cons. Round 3	1	T	19-4	Julian	Sida	Shafter HS	Agustin	Lopez-Martinez	Strathmore HS
+boys	132	1049	Cons. Round 4	1	INJ	0-0	Fernando	Flores	Bakersfield HS	Arnoldo	Valle	Strathmore HS
+boys	132	1050	Cons. Round 4	1	FF	0-0	Mario	Nevarez	Centennial HS	jose	garcia	Mendota HS
+boys	132	1051	Cons. Round 4	1	FF	0-0	Ryan	Cantu	RFK Delano	Ronald	Venters	Liberty HS
+boys	132	1052	Cons. Round 4	1	FF	0-0	Luke	Farias	St. Josephs HS	Julian	Sida	Shafter HS
+boys	132	1089	Semifinal	0	FF	0-0	Caleb	Cisneros	Selma HS	Marco	Ramirez	Santa Maria HS
+boys	132	1090	Semifinal	0	F	6-3	Andre	Crawford	Wasco HS	Francisco	Beltran	Independence HS
+boys	132	1091	Cons. Round 5	1	F	3-0	Fernando	Flores	Bakersfield HS	Mario	Nevarez	Centennial HS
+boys	132	1092	Cons. Round 5	1	F	6-0	Luke	Farias	St. Josephs HS	Ryan	Cantu	RFK Delano
+boys	132	1137	Cons. Semi	1	T	19-3	Francisco	Beltran	Independence HS	Fernando	Flores	Bakersfield HS
+boys	132	1138	Cons. Semi	1	FF	0-0	Luke	Farias	St. Josephs HS	Marco	Ramirez	Santa Maria HS
+boys	132	1185	1st Place Match	0	F	17-3	Caleb	Cisneros	Selma HS	Andre	Crawford	Wasco HS
+boys	132	1186	3rd Place Match	1	F	12-7	Francisco	Beltran	Independence HS	Luke	Farias	St. Josephs HS
+boys	132	1187	5th Place Match	1	FF	0-0	Fernando	Flores	Bakersfield HS	Marco	Ramirez	Santa Maria HS
+boys	138	1	Champ. Round 1	0	F	3-0	Manuel	Gutierrez	Selma HS	Ricardo	Olmos	Strathmore HS
+boys	138	2	Champ. Round 1	0	FF	0-0	Daniel	Soto	East Bakersfield HS	Brody	Kennedy	Bakersfield HS
+boys	138	3	Champ. Round 1	0	F	6-1	Benjamin	Flores	McFarland HS	Mason	Palomino	Foothill
+boys	138	4	Champ. Round 1	0	F	3-0	Timothy	Wawock	Bakersfield HS	Yavin	McNew	Atascadero HS
+boys	138	204	Champ. Round 2	0	F	12-1	Alexis	Tapia	Arvin HS	Marcos	Lopez	Independence HS
+boys	138	205	Champ. Round 2	0	F	3-0	Moses	Ibarra	Summit Charter HS	Ismael	Trujillo	Mira Monte HS
+boys	138	206	Champ. Round 2	0	M	16-2	Levi	Waymire	Frontier HS	Tytan	Denton	North HS
+boys	138	207	Champ. Round 2	0	T	17-0	Matthew	Gonzalez	Wasco HS	Taylor	Fitzsimmons	Liberty HS
+boys	138	208	Champ. Round 2	0	D	6-0	Nathan	Madrigal	Ridgeview HS	Tobey	Beebe	Tehachapi HS
+boys	138	209	Champ. Round 2	0	F	12-8	Daniel	Soto	East Bakersfield HS	Alexander	Avendano	Santa Maria HS
+boys	138	210	Champ. Round 2	0	F	6-1	Benjamin	Flores	McFarland HS	James	Rust	Independence HS
+boys	138	211	Champ. Round 2	0	FF	0-0	Cruz	Sanchez	Centennial HS	Wyatt	Wahl	Bakersfield Christian
+boys	138	212	Champ. Round 2	0	F	7-0	Jose	Garcia Hidalgo	Mendota HS	Eric	Futrell	East Bakersfield HS
+boys	138	213	Champ. Round 2	0	D	7-4	Ayden	Barker	Liberty HS	Reuben	Hernandez	St. Josephs HS
+boys	138	214	Champ. Round 2	0	F	2-1	Alexander	Valdez	Delano HS	Jonathan	Quezada	Shafter HS
+boys	138	215	Champ. Round 2	0	F	3-0	Adrian	Ruiz	Ridgeview HS	Ivan	Zavala	Mira Monte HS
+boys	138	216	Champ. Round 2	0	F	3-0	Timothy	Wawock	Bakersfield HS	Ricardo	Reyes	Mendota HS
+boys	138	443	Cons. Round 2	1	F	3-0	Ricardo	Olmos	Strathmore HS	Ricardo	Reyes	Mendota HS
+boys	138	444	Cons. Round 2	1	F	7-0	Alexander	Avendano	Santa Maria HS	Mason	Palomino	Foothill
+boys	138	597	Champ. Round 3	0	F	9-2	Manuel	Gutierrez	Selma HS	Alexis	Tapia	Arvin HS
+boys	138	598	Champ. Round 3	0	F	3-0	Moses	Ibarra	Summit Charter HS	Carlos	Lora	Foothill
+boys	138	599	Champ. Round 3	0	F	2-3	Levi	Waymire	Frontier HS	Matthew	Gonzalez	Wasco HS
+boys	138	600	Champ. Round 3	0	F	3-0	Daniel	Soto	East Bakersfield HS	Nathan	Madrigal	Ridgeview HS
+boys	138	601	Champ. Round 3	0	F	3-0	Benjamin	Flores	McFarland HS	Uriel	Rivera	Santa Maria HS
+boys	138	602	Champ. Round 3	0	F	3-0	Jose	Garcia Hidalgo	Mendota HS	Cruz	Sanchez	Centennial HS
+boys	138	603	Champ. Round 3	0	T	18-3	Ayden	Barker	Liberty HS	Alexander	Valdez	Delano HS
+boys	138	604	Champ. Round 3	0	F	10-1	Timothy	Wawock	Bakersfield HS	Adrian	Ruiz	Ridgeview HS
+boys	138	605	Cons. Round 3	1	F	3-0	Ricardo	Olmos	Strathmore HS	Ivan	Zavala	Mira Monte HS
+boys	138	606	Cons. Round 3	1	M	13-4	Reuben	Hernandez	St. Josephs HS	Jonathan	Quezada	Shafter HS
+boys	138	607	Cons. Round 3	1	FF	0-0	Eric	Futrell	East Bakersfield HS	Wyatt	Wahl	Bakersfield Christian
+boys	138	608	Cons. Round 3	1	F	3-0	Alexander	Avendano	Santa Maria HS	Tobey	Beebe	Tehachapi HS
+boys	138	609	Cons. Round 3	1	F	7-11	Taylor	Fitzsimmons	Liberty HS	Tytan	Denton	North HS
+boys	138	610	Cons. Round 3	1	F	4-0	Yavin	McNew	Atascadero HS	Marcos	Lopez	Independence HS
+boys	138	860	Cons. Round 4	1	M	13-2	Matthew	Gonzalez	Wasco HS	Ricardo	Olmos	Strathmore HS
+boys	138	861	Cons. Round 4	1	F	7-0	Reuben	Hernandez	St. Josephs HS	Nathan	Madrigal	Ridgeview HS
+boys	138	862	Cons. Round 4	1	F	11-0	Alexis	Tapia	Arvin HS	Eric	Futrell	East Bakersfield HS
+boys	138	863	Cons. Round 4	1	M	10-0	James	Rust	Independence HS	Carlos	Lora	Foothill
+boys	138	864	Cons. Round 4	1	INJ	3-12	Alexander	Valdez	Delano HS	Alexander	Avendano	Santa Maria HS
+boys	138	865	Cons. Round 4	1	F	3-0	Adrian	Ruiz	Ridgeview HS	Taylor	Fitzsimmons	Liberty HS
+boys	138	866	Cons. Round 4	1	F	10-10	Uriel	Rivera	Santa Maria HS	Ismael	Trujillo	Mira Monte HS
+boys	138	867	Cons. Round 4	1	F	3-3	Yavin	McNew	Atascadero HS	Cruz	Sanchez	Centennial HS
+boys	138	1001	Quarterfinal	0	F	3-0	Manuel	Gutierrez	Selma HS	Moses	Ibarra	Summit Charter HS
+boys	138	1002	Quarterfinal	0	F	4-3	Levi	Waymire	Frontier HS	Daniel	Soto	East Bakersfield HS
+boys	138	1003	Quarterfinal	0	FF	0-0	Benjamin	Flores	McFarland HS	Jose	Garcia Hidalgo	Mendota HS
+boys	138	1004	Quarterfinal	0	T	19-3	Timothy	Wawock	Bakersfield HS	Ayden	Barker	Liberty HS
+boys	138	1005	Cons. Round 5	1	F	3-0	Reuben	Hernandez	St. Josephs HS	Matthew	Gonzalez	Wasco HS
+boys	138	1006	Cons. Round 5	1	T	17-1	Alexis	Tapia	Arvin HS	James	Rust	Independence HS
+boys	138	1007	Cons. Round 5	1	F	5-7	Adrian	Ruiz	Ridgeview HS	Alexander	Valdez	Delano HS
+boys	138	1008	Cons. Round 5	1	FF	0-0	Yavin	McNew	Atascadero HS	Uriel	Rivera	Santa Maria HS
+boys	138	1093	Semifinal	0	F	6-2	Benjamin	Flores	McFarland HS	Timothy	Wawock	Bakersfield HS
+boys	138	1093	Semifinal	0	F	7-0	Manuel	Gutierrez	Selma HS	Levi	Waymire	Frontier HS
+boys	138	1113	Cons. Round 6	1	FF	0-0	Reuben	Hernandez	St. Josephs HS	Jose	Garcia Hidalgo	Mendota HS
+boys	138	1114	Cons. Round 6	1	F	0-0	Ayden	Barker	Liberty HS	Alexis	Tapia	Arvin HS
+boys	138	1115	Cons. Round 6	1	F	0-1	Moses	Ibarra	Summit Charter HS	Adrian	Ruiz	Ridgeview HS
+boys	138	1116	Cons. Round 6	1	F	0-0	Daniel	Soto	East Bakersfield HS	Yavin	McNew	Atascadero HS
+boys	138	1151	Cons. Round 7	1	M	10-2	Reuben	Hernandez	St. Josephs HS	Ayden	Barker	Liberty HS
+boys	138	1152	Cons. Round 7	1	F	3-0	Daniel	Soto	East Bakersfield HS	Moses	Ibarra	Summit Charter HS
+boys	138	1165	Cons. Semi	1	F	12-3	Levi	Waymire	Frontier HS	Reuben	Hernandez	St. Josephs HS
+boys	138	1166	Cons. Semi	1	F	10-1	Daniel	Soto	East Bakersfield HS	Timothy	Wawock	Bakersfield HS
+boys	138	1203	1st Place Match	0	F	6-1	Manuel	Gutierrez	Selma HS	Benjamin	Flores	McFarland HS
+boys	138	1204	3rd Place Match	1	D	17-13	Levi	Waymire	Frontier HS	Daniel	Soto	East Bakersfield HS
+boys	138	1205	5th Place Match	1	F	7-0	Timothy	Wawock	Bakersfield HS	Reuben	Hernandez	St. Josephs HS
+boys	144	5	Champ. Round 1	0	T	21-5	Al	Romero	Summit Charter HS	Frank	Gonzales	Frontier HS
+boys	144	6	Champ. Round 1	0	T	18-2	Sebastien	Muralles	Independence HS	Diego	Esquivel	Farmersville HS
+boys	144	7	Champ. Round 1	0	D	20-18	Naithan	Valencia	Farmersville HS	Myles	Halphin	North HS
+boys	144	8	Champ. Round 1	0	F	3-0	Raiden	Hackett	Atascadero HS	David	Soto	Wasco HS
+boys	144	217	Champ. Round 2	0	T	20-3	Al	Romero	Summit Charter HS	Tristan	Cambell	Wasco HS
+boys	144	218	Champ. Round 2	0	F	6-0	Juan	Cerpas	St. Josephs HS	Hector	Ibarra	Strathmore HS
+boys	144	219	Champ. Round 2	0	F	3-0	Noel	Al-Hamidi	Mira Monte HS	Christopher	Ontiveros	McFarland HS
+boys	144	220	Champ. Round 2	0	D	7-5	Jaylen	De La Cueva	RFK Delano	Nathan	Sanchez	Garces HS
+boys	144	221	Champ. Round 2	0	M	19-5	Victor	Gonzalez	East Bakersfield HS	Elijah	Buentello	Liberty HS
+boys	144	222	Champ. Round 2	0	F	9-1	Noah	Flores	Selma HS	Damian	Sanchez	Woodlake HS
+boys	144	223	Champ. Round 2	0	F	3-0	Gage	Jensen	Frontier HS	Michael	Cardenas	Mira Monte HS
+boys	144	224	Champ. Round 2	0	F	3-0	Sebastien	Muralles	Independence HS	Alexander	Estrada	Foothill
+boys	144	225	Champ. Round 2	0	F	3-0	Naithan	Valencia	Farmersville HS	Ian	Wroldsen	San Luis Obispo HS
+boys	144	226	Champ. Round 2	0	FF	0-0	Brody	Spears	Ridgeview HS	Colin	Keaveney	Bakersfield Christian
+boys	144	227	Champ. Round 2	0	F	11-4	Julian	Corrales	Delano HS	Juan	Chavez	McFarland HS
+boys	144	228	Champ. Round 2	0	F	4-3	Juan	Rubalcado	Highland HS	Aidan	Anchondo	Mira Monte HS
+boys	144	229	Champ. Round 2	0	T	23-3	Ivan	Ortiz	Centennial HS	Dorian	Valenzuela	South HS
+boys	144	230	Champ. Round 2	0	F	6-1	jovani	alfaro-otero	Mendota HS	Joseph	Alvarado	Strathmore HS
+boys	144	231	Champ. Round 2	0	F	3-0	Joel	Hernandez	Mira Monte HS	Ozzy	DeLaRosa	Independence HS
+boys	144	232	Champ. Round 2	0	F	9-0	Raiden	Hackett	Atascadero HS	Brayden	Elizalde	Frontier HS
+boys	144	445	Cons. Round 2	1	F	6-0	Frank	Gonzales	Frontier HS	Brayden	Elizalde	Frontier HS
+boys	144	446	Cons. Round 2	1	M	11-3	Diego	Esquivel	Farmersville HS	Ian	Wroldsen	San Luis Obispo HS
+boys	144	447	Cons. Round 2	1	F	3-0	Myles	Halphin	North HS	Alexander	Estrada	Foothill
+boys	144	448	Cons. Round 2	1	F	3-0	David	Soto	Wasco HS	Tristan	Cambell	Wasco HS
+boys	144	611	Champ. Round 3	0	F	3-0	Al	Romero	Summit Charter HS	Juan	Cerpas	St. Josephs HS
+boys	144	612	Champ. Round 3	0	F	3-0	Jaylen	De La Cueva	RFK Delano	Noel	Al-Hamidi	Mira Monte HS
+boys	144	613	Champ. Round 3	0	M	18-5	Noah	Flores	Selma HS	Victor	Gonzalez	East Bakersfield HS
+boys	144	614	Champ. Round 3	0	M	14-5	Gage	Jensen	Frontier HS	Sebastien	Muralles	Independence HS
+boys	144	615	Champ. Round 3	0	F	3-0	Naithan	Valencia	Farmersville HS	Brody	Spears	Ridgeview HS
+boys	144	616	Champ. Round 3	0	F	3-0	Julian	Corrales	Delano HS	Juan	Rubalcado	Highland HS
+boys	144	617	Champ. Round 3	0	T	21-4	Ivan	Ortiz	Centennial HS	jovani	alfaro-otero	Mendota HS
+boys	144	618	Champ. Round 3	0	F	9-0	Raiden	Hackett	Atascadero HS	Joel	Hernandez	Mira Monte HS
+boys	144	619	Cons. Round 3	1	D	10-5	Frank	Gonzales	Frontier HS	Ozzy	DeLaRosa	Independence HS
+boys	144	620	Cons. Round 3	1	F	10-1	Dorian	Valenzuela	South HS	Joseph	Alvarado	Strathmore HS
+boys	144	621	Cons. Round 3	1	F	3-12	Juan	Chavez	McFarland HS	Aidan	Anchondo	Mira Monte HS
+boys	144	622	Cons. Round 3	1	FF	0-0	Diego	Esquivel	Farmersville HS	Colin	Keaveney	Bakersfield Christian
+boys	144	623	Cons. Round 3	1	F	11-0	Myles	Halphin	North HS	Michael	Cardenas	Mira Monte HS
+boys	144	624	Cons. Round 3	1	M	11-2	Damian	Sanchez	Woodlake HS	Elijah	Buentello	Liberty HS
+boys	144	625	Cons. Round 3	1	T	16-1	Nathan	Sanchez	Garces HS	Christopher	Ontiveros	McFarland HS
+boys	144	626	Cons. Round 3	1	F	7-4	David	Soto	Wasco HS	Hector	Ibarra	Strathmore HS
+boys	144	868	Cons. Round 4	1	D	7-0	Frank	Gonzales	Frontier HS	Victor	Gonzalez	East Bakersfield HS
+boys	144	869	Cons. Round 4	1	F	0-0	Sebastien	Muralles	Independence HS	Dorian	Valenzuela	South HS
+boys	144	870	Cons. Round 4	1	M	11-0	Juan	Cerpas	St. Josephs HS	Juan	Chavez	McFarland HS
+boys	144	871	Cons. Round 4	1	F	8-7	Diego	Esquivel	Farmersville HS	Noel	Al-Hamidi	Mira Monte HS
+boys	144	872	Cons. Round 4	1	D	7-5	jovani	alfaro-otero	Mendota HS	Myles	Halphin	North HS
+boys	144	873	Cons. Round 4	1	F	3-3	Damian	Sanchez	Woodlake HS	Joel	Hernandez	Mira Monte HS
+boys	144	874	Cons. Round 4	1	F	5-3	Brody	Spears	Ridgeview HS	Nathan	Sanchez	Garces HS
+boys	144	875	Cons. Round 4	1	F	2-6	David	Soto	Wasco HS	Juan	Rubalcado	Highland HS
+boys	144	1009	Quarterfinal	0	T	19-3	Al	Romero	Summit Charter HS	Jaylen	De La Cueva	RFK Delano
+boys	144	1010	Quarterfinal	0	D	7-0	Gage	Jensen	Frontier HS	Noah	Flores	Selma HS
+boys	144	1011	Quarterfinal	0	F	3-0	Naithan	Valencia	Farmersville HS	Julian	Corrales	Delano HS
+boys	144	1012	Quarterfinal	0	F	5-0	Raiden	Hackett	Atascadero HS	Ivan	Ortiz	Centennial HS
+boys	144	1013	Cons. Round 5	1	F	5-3	Frank	Gonzales	Frontier HS	Sebastien	Muralles	Independence HS
+boys	144	1014	Cons. Round 5	1	M	12-0	Juan	Cerpas	St. Josephs HS	Diego	Esquivel	Farmersville HS
+boys	144	1015	Cons. Round 5	1	D	7-2	jovani	alfaro-otero	Mendota HS	Damian	Sanchez	Woodlake HS
+boys	144	1016	Cons. Round 5	1	F	6-1	Brody	Spears	Ridgeview HS	David	Soto	Wasco HS
+boys	144	1095	Semifinal	0	F	6-0	Raiden	Hackett	Atascadero HS	Naithan	Valencia	Farmersville HS
+boys	144	1095	Semifinal	0	F	3-3	Al	Romero	Summit Charter HS	Gage	Jensen	Frontier HS
+boys	144	1117	Cons. Round 6	1	F	14-0	Frank	Gonzales	Frontier HS	Julian	Corrales	Delano HS
+boys	144	1118	Cons. Round 6	1	F	9-0	Ivan	Ortiz	Centennial HS	Juan	Cerpas	St. Josephs HS
+boys	144	1119	Cons. Round 6	1	F	6-0	Jaylen	De La Cueva	RFK Delano	jovani	alfaro-otero	Mendota HS
+boys	144	1120	Cons. Round 6	1	T	16-1	Noah	Flores	Selma HS	Brody	Spears	Ridgeview HS
+boys	144	1155	Cons. Round 7	1	F	7-0	Frank	Gonzales	Frontier HS	Ivan	Ortiz	Centennial HS
+boys	144	1156	Cons. Round 7	1	M	14-4	Noah	Flores	Selma HS	Jaylen	De La Cueva	RFK Delano
+boys	144	1167	Cons. Semi	1	D	6-0	Gage	Jensen	Frontier HS	Frank	Gonzales	Frontier HS
+boys	144	1168	Cons. Semi	1	D	8-6	Naithan	Valencia	Farmersville HS	Noah	Flores	Selma HS
+boys	144	1206	1st Place Match	0	D	7-6	Al	Romero	Summit Charter HS	Raiden	Hackett	Atascadero HS
+boys	144	1207	3rd Place Match	1	F	4-0	Gage	Jensen	Frontier HS	Naithan	Valencia	Farmersville HS
+boys	144	1208	5th Place Match	1	F	5-0	Frank	Gonzales	Frontier HS	Noah	Flores	Selma HS
+boys	150	60	Champ. Round 1	0	F	3-0	Josiah	Luna	Summit Charter HS	Manuel	Martinez	Santa Maria HS
+boys	150	61	Champ. Round 1	0	F	15-9	Levon	Scott	Golden Valley HS	Eduardo	Mendez	Delano HS
+boys	150	62	Champ. Round 1	0	F	13-1	Ryan	Longshore	Frontier HS	Andrew	Silva	Foothill
+boys	150	63	Champ. Round 1	0	D	8-3	Cain	Sanchez	Highland HS	Ryan	Mawson	East Bakersfield HS
+boys	150	64	Champ. Round 1	0	F	3-0	Mar	Jhon Watkins	Bakersfield Christian	Antonio	Tapia	Mira Monte HS
+boys	150	65	Champ. Round 1	0	F	3-0	Jacob	Ceballos	Shafter HS	Christian	Martinez	McFarland HS
+boys	150	66	Champ. Round 1	0	F	3-0	Adrian	Mendoza	Arvin HS	Jerred	Davidson	Ridgeview HS
+boys	150	67	Champ. Round 1	0	F	10-0	Julian	Ayon	Centennial HS	Marcus	Carizalez	Farmersville HS
+boys	150	68	Champ. Round 1	0	F	4-3	Adam	Perez	East Bakersfield HS	Alexander	Perez	Wasco HS
+boys	150	69	Champ. Round 1	0	F	3-0	Cillian	Baker	Garces HS	Talyn	Pierce	Kern Valley HS
+boys	150	70	Champ. Round 1	0	D	10-6	Daniel	Eisenzimmer	Tehachapi HS	Caleb	Cooper	Atascadero HS
+boys	150	71	Champ. Round 1	0	F	5-0	Diego	Guzman	Woodlake HS	Mohamed	Alsufyani	Highland HS
+boys	150	308	Champ. Round 2	0	T	19-1	Josiah	Luna	Summit Charter HS	Jonathan	Hernandez	Liberty HS
+boys	150	309	Champ. Round 2	0	T	17-0	Ryan	Longshore	Frontier HS	Levon	Scott	Golden Valley HS
+boys	150	310	Champ. Round 2	0	F	12-0	Cain	Sanchez	Highland HS	Mar	Jhon Watkins	Bakersfield Christian
+boys	150	311	Champ. Round 2	0	M	10-1	Jacob	Ceballos	Shafter HS	Adrian	Mendoza	Arvin HS
+boys	150	312	Champ. Round 2	0	F	3-0	Adam	Alvarez	Selma HS	Noah	Medina	Highland HS
+boys	150	313	Champ. Round 2	0	F	12-1	Julian	Ayon	Centennial HS	Adam	Perez	East Bakersfield HS
+boys	150	314	Champ. Round 2	0	T	15-0	Daniel	Eisenzimmer	Tehachapi HS	Cillian	Baker	Garces HS
+boys	150	315	Champ. Round 2	0	D	8-7	Diego	Guzman	Woodlake HS	Jess	Cendana	Delano HS
+boys	150	316	Cons. Round 1	1	F	8-5	Eduardo	Mendez	Delano HS	Andrew	Silva	Foothill
+boys	150	317	Cons. Round 1	1	F	11-0	Ryan	Mawson	East Bakersfield HS	Antonio	Tapia	Mira Monte HS
+boys	150	318	Cons. Round 1	1	F	3-0	Jerred	Davidson	Ridgeview HS	Christian	Martinez	McFarland HS
+boys	150	319	Cons. Round 1	1	F	14-2	Alexander	Perez	Wasco HS	Marcus	Carizalez	Farmersville HS
+boys	150	320	Cons. Round 1	1	F	7-0	Caleb	Cooper	Atascadero HS	Talyn	Pierce	Kern Valley HS
+boys	150	514	Cons. Round 2	1	F	3-0	Jess	Cendana	Delano HS	Manuel	Martinez	Santa Maria HS
+boys	150	515	Cons. Round 2	1	F	6-0	Cillian	Baker	Garces HS	Eduardo	Mendez	Delano HS
+boys	150	516	Cons. Round 2	1	D	3-1	Ryan	Mawson	East Bakersfield HS	Adam	Perez	East Bakersfield HS
+boys	150	517	Cons. Round 2	1	F	4-3	Noah	Medina	Highland HS	Jerred	Davidson	Ridgeview HS
+boys	150	518	Cons. Round 2	1	F	2-6	Mar	Jhon Watkins	Bakersfield Christian	Alexander	Perez	Wasco HS
+boys	150	519	Cons. Round 2	1	T	19-3	Caleb	Cooper	Atascadero HS	Levon	Scott	Golden Valley HS
+boys	150	520	Cons. Round 2	1	F	5-5	Jonathan	Hernandez	Liberty HS	Mohamed	Alsufyani	Highland HS
+boys	150	693	Quarterfinal	0	D	7-3	Ryan	Longshore	Frontier HS	Josiah	Luna	Summit Charter HS
+boys	150	694	Quarterfinal	0	F	10-3	Jacob	Ceballos	Shafter HS	Cain	Sanchez	Highland HS
+boys	150	695	Quarterfinal	0	D	3-1	Julian	Ayon	Centennial HS	Adam	Alvarez	Selma HS
+boys	150	696	Quarterfinal	0	F	7-8	Daniel	Eisenzimmer	Tehachapi HS	Diego	Guzman	Woodlake HS
+boys	150	697	Cons. Round 3	1	M	14-3	Jess	Cendana	Delano HS	Cillian	Baker	Garces HS
+boys	150	698	Cons. Round 3	1	F	9-0	Ryan	Mawson	East Bakersfield HS	Noah	Medina	Highland HS
+boys	150	699	Cons. Round 3	1	F	3-1	Adrian	Mendoza	Arvin HS	Mar	Jhon Watkins	Bakersfield Christian
+boys	150	700	Cons. Round 3	1	M	14-0	Caleb	Cooper	Atascadero HS	Jonathan	Hernandez	Liberty HS
+boys	150	1053	Cons. Round 4	1	D	8-5	Cain	Sanchez	Highland HS	Jess	Cendana	Delano HS
+boys	150	1054	Cons. Round 4	1	T	19-2	Josiah	Luna	Summit Charter HS	Ryan	Mawson	East Bakersfield HS
+boys	150	1055	Cons. Round 4	1	D	1-0	Diego	Guzman	Woodlake HS	Adrian	Mendoza	Arvin HS
+boys	150	1056	Cons. Round 4	1	D	10-4	Adam	Alvarez	Selma HS	Caleb	Cooper	Atascadero HS
+boys	150	1096	Cons. Round 5	1	D	4-3	Diego	Guzman	Woodlake HS	Adam	Alvarez	Selma HS
+boys	150	1097	Cons. Round 5	1	T	16-0	Josiah	Luna	Summit Charter HS	Cain	Sanchez	Highland HS
+boys	150	1098	Semifinal	0	M	14-2	Julian	Ayon	Centennial HS	Daniel	Eisenzimmer	Tehachapi HS
+boys	150	1099	Semifinal	0	F	3-0	Ryan	Longshore	Frontier HS	Jacob	Ceballos	Shafter HS
+boys	150	1139	Cons. Semi	1	INJ	11-11	Josiah	Luna	Summit Charter HS	Daniel	Eisenzimmer	Tehachapi HS
+boys	150	1140	Cons. Semi	1	F	10-0	Jacob	Ceballos	Shafter HS	Diego	Guzman	Woodlake HS
+boys	150	1188	1st Place Match	0	F	9-0	Ryan	Longshore	Frontier HS	Julian	Ayon	Centennial HS
+boys	150	1189	3rd Place Match	1	F	6-1	Josiah	Luna	Summit Charter HS	Jacob	Ceballos	Shafter HS
+boys	150	1190	5th Place Match	1	INJ	0-0	Diego	Guzman	Woodlake HS	Daniel	Eisenzimmer	Tehachapi HS
+boys	157	9	Champ. Round 1	0	T	19-3	Julian	Gonzalez	Shafter HS	Alonzo	Alvarado	Strathmore HS
+boys	157	233	Champ. Round 2	0	F	3-0	Max	Baughman	Kern Valley HS	Gabriel	Pablo	Santa Maria HS
+boys	157	234	Champ. Round 2	0	F	8-0	Jewed	Oliver	Independence HS	Ivan	Duran	Delano HS
+boys	157	235	Champ. Round 2	0	F	3-0	Patrick	Mawson	East Bakersfield HS	Joshua	Caravallo	RFK Delano
+boys	157	236	Champ. Round 2	0	F	6-0	Alexander	Welling	Centennial HS	Angel	Navarrete	Wasco HS
+boys	157	237	Champ. Round 2	0	F	3-0	Kobe	Powell	South HS	Sammy	McMullen	Summit Charter HS
+boys	157	238	Champ. Round 2	0	D	10-7	Josiah	Platas	Selma HS	Diego	Garcia	Ridgeview HS
+boys	157	239	Champ. Round 2	0	F	5-5	Christopher	Gomez	Liberty HS	Jacob	Masingale	San Luis Obispo HS
+boys	157	240	Champ. Round 2	0	F	5-0	Tony	Cabrera	Frontier HS	Jameson	Larson	Atascadero HS
+boys	157	241	Champ. Round 2	0	T	15-0	Derek	Lopez	RFK Delano	Fher	Roman	Kern Valley HS
+boys	157	242	Champ. Round 2	0	F	12-3	Adam	Lopez	Delano HS	Cayden	Zamora	Farmersville HS
+boys	157	243	Champ. Round 2	0	F	5-0	Sunny	Ramirez	Centennial HS	Ryan	Hodson	St. Josephs HS
+boys	157	449	Cons. Round 2	1	F	3-0	Ryan	Hodson	St. Josephs HS	Alonzo	Alvarado	Strathmore HS
+boys	157	627	Champ. Round 3	0	F	12-3	Julian	Gonzalez	Shafter HS	Arturo	Alvarez	Mira Monte HS
+boys	157	628	Champ. Round 3	0	F	3-0	Max	Baughman	Kern Valley HS	Jewed	Oliver	Independence HS
+boys	157	629	Champ. Round 3	0	D	12-11	Noah	Juarez	Golden Valley HS	Patrick	Mawson	East Bakersfield HS
+boys	157	630	Champ. Round 3	0	F	8-4	Alexander	Welling	Centennial HS	Kobe	Powell	South HS
+boys	157	631	Champ. Round 3	0	T	16-1	Josiah	Platas	Selma HS	Christopher	Gomez	Liberty HS
+boys	157	632	Champ. Round 3	0	F	6-0	Tony	Cabrera	Frontier HS	Phillip	Holland	East Bakersfield HS
+boys	157	633	Champ. Round 3	0	T	22-4	Derek	Lopez	RFK Delano	Adam	Lopez	Delano HS
+boys	157	634	Champ. Round 3	0	F	2-1	Premier	Johnson	Mira Monte HS	Sunny	Ramirez	Centennial HS
+boys	157	635	Cons. Round 3	1	F	7-0	Cayden	Zamora	Farmersville HS	Fher	Roman	Kern Valley HS
+boys	157	636	Cons. Round 3	1	T	18-0	Jacob	Masingale	San Luis Obispo HS	Diego	Garcia	Ridgeview HS
+boys	157	637	Cons. Round 3	1	F	11-9	Sammy	McMullen	Summit Charter HS	Angel	Navarrete	Wasco HS
+boys	157	638	Cons. Round 3	1	F	14-13	Ivan	Duran	Delano HS	Gabriel	Pablo	Santa Maria HS
+boys	157	876	Cons. Round 4	1	F	6-6	Ryan	Hodson	St. Josephs HS	Patrick	Mawson	East Bakersfield HS
+boys	157	877	Cons. Round 4	1	T	21-1	Kobe	Powell	South HS	Cayden	Zamora	Farmersville HS
+boys	157	878	Cons. Round 4	1	F	3-0	Jameson	Larson	Atascadero HS	Arturo	Alvarez	Mira Monte HS
+boys	157	879	Cons. Round 4	1	F	12-6	Jacob	Masingale	San Luis Obispo HS	Jewed	Oliver	Independence HS
+boys	157	880	Cons. Round 4	1	F	3-0	Sammy	McMullen	Summit Charter HS	Adam	Lopez	Delano HS
+boys	157	881	Cons. Round 4	1	T	16-0	Sunny	Ramirez	Centennial HS	Joshua	Caravallo	RFK Delano
+boys	157	882	Cons. Round 4	1	FF	0-0	Christopher	Gomez	Liberty HS	Ivan	Duran	Delano HS
+boys	157	1017	Quarterfinal	0	F	3-0	Julian	Gonzalez	Shafter HS	Max	Baughman	Kern Valley HS
+boys	157	1018	Quarterfinal	0	D	9-3	Alexander	Welling	Centennial HS	Noah	Juarez	Golden Valley HS
+boys	157	1019	Quarterfinal	0	D	4-3	Josiah	Platas	Selma HS	Tony	Cabrera	Frontier HS
+boys	157	1020	Quarterfinal	0	D	8-1	Premier	Johnson	Mira Monte HS	Derek	Lopez	RFK Delano
+boys	157	1021	Cons. Round 5	1	T	15-0	Kobe	Powell	South HS	Ryan	Hodson	St. Josephs HS
+boys	157	1022	Cons. Round 5	1	FF	0-0	Jameson	Larson	Atascadero HS	Jacob	Masingale	San Luis Obispo HS
+boys	157	1023	Cons. Round 5	1	F	8-6	Sunny	Ramirez	Centennial HS	Sammy	McMullen	Summit Charter HS
+boys	157	1024	Cons. Round 5	1	F	6-0	Christopher	Gomez	Liberty HS	Phillip	Holland	East Bakersfield HS
+boys	157	1099	Semifinal	0	F	10-1	Julian	Gonzalez	Shafter HS	Alexander	Welling	Centennial HS
+boys	157	1099	Semifinal	0	M	13-3	Josiah	Platas	Selma HS	Premier	Johnson	Mira Monte HS
+boys	157	1121	Cons. Round 6	1	D	9-4	Kobe	Powell	South HS	Tony	Cabrera	Frontier HS
+boys	157	1122	Cons. Round 6	1	F	12-1	Derek	Lopez	RFK Delano	Jameson	Larson	Atascadero HS
+boys	157	1123	Cons. Round 6	1	F	9-4	Sunny	Ramirez	Centennial HS	Max	Baughman	Kern Valley HS
+boys	157	1124	Cons. Round 6	1	D	8-2	Christopher	Gomez	Liberty HS	Noah	Juarez	Golden Valley HS
+boys	157	1159	Cons. Round 7	1	F	4-3	Kobe	Powell	South HS	Derek	Lopez	RFK Delano
+boys	157	1160	Cons. Round 7	1	F	5-2	Sunny	Ramirez	Centennial HS	Christopher	Gomez	Liberty HS
+boys	157	1169	Cons. Semi	1	D	9-2	Kobe	Powell	South HS	Alexander	Welling	Centennial HS
+boys	157	1170	Cons. Semi	1	T	19-2	Sunny	Ramirez	Centennial HS	Premier	Johnson	Mira Monte HS
+boys	157	1209	1st Place Match	0	F	13-2	Julian	Gonzalez	Shafter HS	Josiah	Platas	Selma HS
+boys	157	1210	3rd Place Match	1	M	12-2	Sunny	Ramirez	Centennial HS	Kobe	Powell	South HS
+boys	157	1211	5th Place Match	1	FF	0-0	Alexander	Welling	Centennial HS	Premier	Johnson	Mira Monte HS
+boys	165	10	Champ. Round 1	0	F	6-0	Carter	Hochman	Atascadero HS	James	Jones	Ridgeview HS
+boys	165	11	Champ. Round 1	0	T	15-0	Donald	Caton	Centennial HS	Joseph	Zorrilla	West HS
+boys	165	12	Champ. Round 1	0	M	19-9	Andres	Horta Acosta	Bakersfield HS	Hunter	Thompson	Summit Charter HS
+boys	165	13	Champ. Round 1	0	F	14-0	Alexander	Beltran	Independence HS	Adan	Aldana	Woodlake HS
+boys	165	14	Champ. Round 1	0	F	7-0	Daniel	Davila	Del Oro HS	Anibol	Ramirez	McFarland HS
+boys	165	15	Champ. Round 1	0	F	3-0	Isaac	Ramirez	Independence HS	Colt	Bernard	Centennial HS
+boys	165	244	Champ. Round 2	0	F	10-1	Carter	Hochman	Atascadero HS	Emanuel	Hernandez	Mira Monte HS
+boys	165	245	Champ. Round 2	0	F	3-0	Luke	Valker	Frontier HS	Braylon	Goodin	Strathmore HS
+boys	165	246	Champ. Round 2	0	T	15-0	Eric	Lopez	Wasco HS	Juan	Zacarias	McFarland HS
+boys	165	247	Champ. Round 2	0	F	7-0	Blake	Schafer	San Luis Obispo HS	Alexander	SantaMaria	Mira Monte HS
+boys	165	248	Champ. Round 2	0	D	8-2	Charles	Holland	East Bakersfield HS	Siarn	Yosef Dano	Liberty HS
+boys	165	249	Champ. Round 2	0	F	10-3	Andres	Horta Acosta	Bakersfield HS	Jiovanni	Reyes	South HS
+boys	165	250	Champ. Round 2	0	F	15-1	Alexander	Beltran	Independence HS	Jeremiah	Furlow	East Bakersfield HS
+boys	165	251	Champ. Round 2	0	F	3-0	David	Cook	Tehachapi HS	Moises	Hernadez	Delano HS
+boys	165	252	Champ. Round 2	0	F	12-1	Dominic	Jensen	Frontier HS	Raymond	Snowdon	Bakersfield HS
+boys	165	253	Champ. Round 2	0	F	3-0	Daniel	Davila	Del Oro HS	Zachary	Zamora	Mira Monte HS
+boys	165	254	Champ. Round 2	0	F	4-3	Joshua	Rincon	Wasco HS	Victor	Garcia	Santa Maria HS
+boys	165	255	Champ. Round 2	0	F	7-0	Jace	Harris	Frontier HS	Adrian	Hernandez	Highland HS
+boys	165	256	Champ. Round 2	0	T	17-2	audilio	valencia	Mendota HS	Darius	Robinson	North HS
+boys	165	257	Champ. Round 2	0	F	3-0	Isaac	Ramirez	Independence HS	Cruz	Gonzalez	Shafter HS
+boys	165	450	Cons. Round 2	1	F	3-1	Cruz	Gonzalez	Shafter HS	James	Jones	Ridgeview HS
+boys	165	451	Cons. Round 2	1	F	3-0	Zachary	Zamora	Mira Monte HS	Joseph	Zorrilla	West HS
+boys	165	452	Cons. Round 2	1	M	17-6	Hunter	Thompson	Summit Charter HS	Jeremiah	Furlow	East Bakersfield HS
+boys	165	453	Cons. Round 2	1	F	10-0	Adan	Aldana	Woodlake HS	Jiovanni	Reyes	South HS
+boys	165	454	Cons. Round 2	1	D	7-1	Colt	Bernard	Centennial HS	Emanuel	Hernandez	Mira Monte HS
+boys	165	639	Champ. Round 3	0	F	6-1	Luke	Valker	Frontier HS	Carter	Hochman	Atascadero HS
+boys	165	640	Champ. Round 3	0	D	8-3	David	Jimenez	Del Oro HS	Eric	Lopez	Wasco HS
+boys	165	641	Champ. Round 3	0	F	7-0	Blake	Schafer	San Luis Obispo HS	Donald	Caton	Centennial HS
+boys	165	642	Champ. Round 3	0	F	11-1	Andres	Horta Acosta	Bakersfield HS	Charles	Holland	East Bakersfield HS
+boys	165	643	Champ. Round 3	0	D	1-0	David	Cook	Tehachapi HS	Alexander	Beltran	Independence HS
+boys	165	644	Champ. Round 3	0	T	21-6	Dominic	Jensen	Frontier HS	Daniel	Davila	Del Oro HS
+boys	165	645	Champ. Round 3	0	F	3-0	Jace	Harris	Frontier HS	Joshua	Rincon	Wasco HS
+boys	165	646	Champ. Round 3	0	F	3-0	audilio	valencia	Mendota HS	Isaac	Ramirez	Independence HS
+boys	165	647	Cons. Round 3	1	F	10-0	Cruz	Gonzalez	Shafter HS	Darius	Robinson	North HS
+boys	165	648	Cons. Round 3	1	F	3-0	Adrian	Hernandez	Highland HS	Victor	Garcia	Santa Maria HS
+boys	165	649	Cons. Round 3	1	T	17-2	Raymond	Snowdon	Bakersfield HS	Zachary	Zamora	Mira Monte HS
+boys	165	650	Cons. Round 3	1	F	8-1	Hunter	Thompson	Summit Charter HS	Moises	Hernadez	Delano HS
+boys	165	651	Cons. Round 3	1	F	3-1	Adan	Aldana	Woodlake HS	Siarn	Yosef Dano	Liberty HS
+boys	165	652	Cons. Round 3	1	F	5-6	Anibol	Ramirez	McFarland HS	Alexander	SantaMaria	Mira Monte HS
+boys	165	653	Cons. Round 3	1	F	1-0	Colt	Bernard	Centennial HS	Braylon	Goodin	Strathmore HS
+boys	165	883	Cons. Round 4	1	F	7-0	Cruz	Gonzalez	Shafter HS	Donald	Caton	Centennial HS
+boys	165	884	Cons. Round 4	1	F	9-2	Charles	Holland	East Bakersfield HS	Adrian	Hernandez	Highland HS
+boys	165	885	Cons. Round 4	1	F	3-0	Carter	Hochman	Atascadero HS	Raymond	Snowdon	Bakersfield HS
+boys	165	886	Cons. Round 4	1	F	7-11	Hunter	Thompson	Summit Charter HS	Eric	Lopez	Wasco HS
+boys	165	887	Cons. Round 4	1	F	3-0	Adan	Aldana	Woodlake HS	Joshua	Rincon	Wasco HS
+boys	165	888	Cons. Round 4	1	FF	0-0	Anibol	Ramirez	McFarland HS	Isaac	Ramirez	Independence HS
+boys	165	889	Cons. Round 4	1	T	18-0	Alexander	Beltran	Independence HS	Juan	Zacarias	McFarland HS
+boys	165	890	Cons. Round 4	1	M	19-5	Colt	Bernard	Centennial HS	Daniel	Davila	Del Oro HS
+boys	165	1025	Quarterfinal	0	M	11-0	Luke	Valker	Frontier HS	David	Jimenez	Del Oro HS
+boys	165	1026	Quarterfinal	0	T	19-3	Blake	Schafer	San Luis Obispo HS	Andres	Horta Acosta	Bakersfield HS
+boys	165	1027	Quarterfinal	0	T	18-3	Dominic	Jensen	Frontier HS	David	Cook	Tehachapi HS
+boys	165	1028	Quarterfinal	0	T	17-2	audilio	valencia	Mendota HS	Jace	Harris	Frontier HS
+boys	165	1029	Cons. Round 5	1	M	11-1	Cruz	Gonzalez	Shafter HS	Charles	Holland	East Bakersfield HS
+boys	165	1030	Cons. Round 5	1	F	3-0	Carter	Hochman	Atascadero HS	Hunter	Thompson	Summit Charter HS
+boys	165	1031	Cons. Round 5	1	FF	0-0	Adan	Aldana	Woodlake HS	Anibol	Ramirez	McFarland HS
+boys	165	1032	Cons. Round 5	1	D	7-1	Colt	Bernard	Centennial HS	Alexander	Beltran	Independence HS
+boys	165	1099	Semifinal	0	M	16-2	Blake	Schafer	San Luis Obispo HS	Luke	Valker	Frontier HS
+boys	165	1125	Cons. Round 6	1	D	1-0	David	Cook	Tehachapi HS	Cruz	Gonzalez	Shafter HS
+boys	165	1126	Cons. Round 6	1	F	6-0	Carter	Hochman	Atascadero HS	Jace	Harris	Frontier HS
+boys	165	1127	Cons. Round 6	1	F	7-9	Adan	Aldana	Woodlake HS	David	Jimenez	Del Oro HS
+boys	165	1128	Cons. Round 6	1	D	8-3	Andres	Horta Acosta	Bakersfield HS	Colt	Bernard	Centennial HS
+boys	165	1162	Semifinal	0	FF	0-0	Dominic	Jensen	Frontier HS	audilio	valencia	Mendota HS
+boys	165	1163	Cons. Round 7	1	F	3-1	Carter	Hochman	Atascadero HS	David	Cook	Tehachapi HS
+boys	165	1164	Cons. Round 7	1	D	10-4	Andres	Horta Acosta	Bakersfield HS	Adan	Aldana	Woodlake HS
+boys	165	1171	Cons. Semi	1	F	6-0	Luke	Valker	Frontier HS	Carter	Hochman	Atascadero HS
+boys	165	1172	Cons. Semi	1	FF	0-0	Andres	Horta Acosta	Bakersfield HS	audilio	valencia	Mendota HS
+boys	165	1212	1st Place Match	0	D	12-9	Dominic	Jensen	Frontier HS	Blake	Schafer	San Luis Obispo HS
+boys	165	1213	3rd Place Match	1	D	8-2	Luke	Valker	Frontier HS	Andres	Horta Acosta	Bakersfield HS
+boys	165	1214	5th Place Match	1	FF	0-0	Carter	Hochman	Atascadero HS	audilio	valencia	Mendota HS
+boys	175	72	Champ. Round 1	0	F	3-0	Curtis	Rhoads	Centennial HS	Tony	Gonzales	Woodlake HS
+boys	175	73	Champ. Round 1	0	F	3-0	Jarett	Duke	Bakersfield HS	Julian	Larios	Mira Monte HS
+boys	175	74	Champ. Round 1	0	F	7-0	William	Borgsmiller	San Luis Obispo HS	Maverick	Ingles	Atascadero HS
+boys	175	75	Champ. Round 1	0	T	18-0	Johnathan	Gutierrez	East Bakersfield HS	Aialasia	Pele	Mira Monte HS
+boys	175	76	Champ. Round 1	0	F	0-3	Damian	Alvarado	Foothill	Benjamin	Waymire	Frontier HS
+boys	175	321	Champ. Round 2	0	F	3-0	Curtis	Rhoads	Centennial HS	Joel	Donoho	Kern Valley HS
+boys	175	322	Champ. Round 2	0	F	3-0	Anthony	Perez	Santa Maria HS	Josiah	Sabalza	Mira Monte HS
+boys	175	323	Champ. Round 2	0	F	3-0	Hector	Sanchez	Arvin HS	Martin	Flores	North HS
+boys	175	324	Champ. Round 2	0	F	12-5	William	Borgsmiller	San Luis Obispo HS	Romeo	Hernandez	Shafter HS
+boys	175	325	Champ. Round 2	0	T	18-2	Perez	Peter	McFarland HS	Johnathan	Gutierrez	East Bakersfield HS
+boys	175	326	Champ. Round 2	0	D	11-6	Nathen	Franco	Independence HS	Abram	Moran	South HS
+boys	175	521	Cons. Round 2	1	F	9-0	Romeo	Hernandez	Shafter HS	Julian	Larios	Mira Monte HS
+boys	175	522	Cons. Round 2	1	FF	0-0	Martin	Flores	North HS	Aialasia	Pele	Mira Monte HS
+boys	175	523	Cons. Round 2	1	INJ	0-0	Benjamin	Waymire	Frontier HS	Joel	Donoho	Kern Valley HS
+boys	175	701	Quarterfinal	0	F	3-0	Curtis	Rhoads	Centennial HS	Anthony	Perez	Santa Maria HS
+boys	175	702	Quarterfinal	0	F	5-4	Jarett	Duke	Bakersfield HS	Hector	Sanchez	Arvin HS
+boys	175	703	Quarterfinal	0	F	8-0	William	Borgsmiller	San Luis Obispo HS	Perez	Peter	McFarland HS
+boys	175	704	Quarterfinal	0	F	11-3	Damian	Alvarado	Foothill	Nathen	Franco	Independence HS
+boys	175	705	Cons. Round 3	1	INJ	0-0	Tony	Gonzales	Woodlake HS	Abram	Moran	South HS
+boys	175	706	Cons. Round 3	1	M	14-3	Romeo	Hernandez	Shafter HS	Johnathan	Gutierrez	East Bakersfield HS
+boys	175	707	Cons. Round 3	1	F	13-0	Maverick	Ingles	Atascadero HS	Martin	Flores	North HS
+boys	175	708	Cons. Round 3	1	F	5-2	Benjamin	Waymire	Frontier HS	Josiah	Sabalza	Mira Monte HS
+boys	175	1058	Cons. Round 4	1	FF	0-0	Romeo	Hernandez	Shafter HS	Anthony	Perez	Santa Maria HS
+boys	175	1059	Cons. Round 4	1	F	5-1	Nathen	Franco	Independence HS	Maverick	Ingles	Atascadero HS
+boys	175	1060	Cons. Round 4	1	F	3-1	Perez	Peter	McFarland HS	Benjamin	Waymire	Frontier HS
+boys	175	1100	Cons. Round 5	1	INJ	10-5	Nathen	Franco	Independence HS	Perez	Peter	McFarland HS
+boys	175	1100	Semifinal	0	F	3-0	Jarett	Duke	Bakersfield HS	Curtis	Rhoads	Centennial HS
+boys	175	1101	Cons. Round 5	1	FF	0-0	Romeo	Hernandez	Shafter HS	Forfeit		
+boys	175	1101	Semifinal	0	F	14-9	William	Borgsmiller	San Luis Obispo HS	Damian	Alvarado	Foothill
+boys	175	1141	Cons. Semi	1	F	24-10	Damian	Alvarado	Foothill	Romeo	Hernandez	Shafter HS
+boys	175	1142	Cons. Semi	1	F	6-0	Curtis	Rhoads	Centennial HS	Nathen	Franco	Independence HS
+boys	175	1191	1st Place Match	0	F	10-0	William	Borgsmiller	San Luis Obispo HS	Jarett	Duke	Bakersfield HS
+boys	175	1192	3rd Place Match	1	T	24-6	Curtis	Rhoads	Centennial HS	Damian	Alvarado	Foothill
+boys	175	1193	5th Place Match	1	M	13-5	Nathen	Franco	Independence HS	Romeo	Hernandez	Shafter HS
+boys	190	77	Champ. Round 1	0	F	3-0	Uryjah	Ochoa	Independence HS	Damian	Lopez	Arvin HS
+boys	190	78	Champ. Round 1	0	F	4-3	Martin	Nogueda	Ridgeview HS	Brandon	Rosas	Mira Monte HS
+boys	190	79	Champ. Round 1	0	FF	0-0	Thomas	Pacheco	Kern Valley HS	Jaden	Ayala	Foothill
+boys	190	80	Champ. Round 1	0	F	10-2	Jeffrey	Bowers	Centennial HS	Hugo	Martinez	Santa Maria HS
+boys	190	81	Champ. Round 1	0	F	3-0	issac	cortez	Mendota HS	Adrian	Flores	Delano HS
+boys	190	82	Champ. Round 1	0	F	3-0	Daniel	Ponce	Foothill	Julian	Moreno	South HS
+boys	190	83	Champ. Round 1	0	T	20-4	justice	davis	North HS	Carlos	Hernandez	Strathmore HS
+boys	190	84	Champ. Round 1	0	F	5-4	Isaais	Zavala	Summit Charter HS	Zayden	Alderete	Highland HS
+boys	190	85	Champ. Round 1	0	F	7-0	Aiden	Garcia	Farmersville HS	Abeyht	Partida	Foothill
+boys	190	86	Champ. Round 1	0	F	3-0	David	Brambila-Osornia	Independence HS	Antonio	Roman	Kern Valley HS
+boys	190	87	Champ. Round 1	0	M	9-1	Steven	Argueta	Mira Monte HS	Ignacio	Gonzalez	RFK Delano
+boys	190	327	Champ. Round 2	0	F	3-0	Uryjah	Ochoa	Independence HS	Freddy	Rojas	Summit Charter HS
+boys	190	328	Champ. Round 2	0	F	3-0	Thomas	Pacheco	Kern Valley HS	Martin	Nogueda	Ridgeview HS
+boys	190	329	Champ. Round 2	0	F	12-0	issac	cortez	Mendota HS	Jeffrey	Bowers	Centennial HS
+boys	190	330	Champ. Round 2	0	F	4-2	Daniel	Ponce	Foothill	Lucas	Mord	Liberty HS
+boys	190	331	Champ. Round 2	0	F	0-0	Isaais	Zavala	Summit Charter HS	justice	davis	North HS
+boys	190	332	Champ. Round 2	0	F	5-2	Martin	Camarena	Golden Valley HS	Aiden	Garcia	Farmersville HS
+boys	190	333	Champ. Round 2	0	F	3-8	David	Brambila-Osornia	Independence HS	Jackson	Robinson	Tehachapi HS
+boys	190	334	Champ. Round 2	0	F	5-0	Steven	Argueta	Mira Monte HS	Humberto	Villanueva	Santa Maria HS
+boys	190	335	Cons. Round 1	1	FF	0-0	Brandon	Rosas	Mira Monte HS	Jaden	Ayala	Foothill
+boys	190	336	Cons. Round 1	1	T	18-1	Hugo	Martinez	Santa Maria HS	Adrian	Flores	Delano HS
+boys	190	337	Cons. Round 1	1	D	11-10	Zayden	Alderete	Highland HS	Carlos	Hernandez	Strathmore HS
+boys	190	524	Cons. Round 2	1	F	13-5	Damian	Lopez	Arvin HS	Humberto	Villanueva	Santa Maria HS
+boys	190	525	Cons. Round 2	1	F	3-0	Jackson	Robinson	Tehachapi HS	Brandon	Rosas	Mira Monte HS
+boys	190	526	Cons. Round 2	1	F	2-10	Aiden	Garcia	Farmersville HS	Hugo	Martinez	Santa Maria HS
+boys	190	527	Cons. Round 2	1	F	10-1	justice	davis	North HS	Julian	Moreno	South HS
+boys	190	528	Cons. Round 2	1	F	3-4	Lucas	Mord	Liberty HS	Zayden	Alderete	Highland HS
+boys	190	529	Cons. Round 2	1	F	7-1	Jeffrey	Bowers	Centennial HS	Abeyht	Partida	Foothill
+boys	190	530	Cons. Round 2	1	F	3-0	Antonio	Roman	Kern Valley HS	Martin	Nogueda	Ridgeview HS
+boys	190	531	Cons. Round 2	1	FF	0-0	Freddy	Rojas	Summit Charter HS	Ignacio	Gonzalez	RFK Delano
+boys	190	709	Quarterfinal	0	F	6-0	Uryjah	Ochoa	Independence HS	Thomas	Pacheco	Kern Valley HS
+boys	190	710	Quarterfinal	0	F	10-3	Daniel	Ponce	Foothill	issac	cortez	Mendota HS
+boys	190	711	Quarterfinal	0	F	2-11	Isaais	Zavala	Summit Charter HS	Martin	Camarena	Golden Valley HS
+boys	190	712	Quarterfinal	0	F	14-1	David	Brambila-Osornia	Independence HS	Steven	Argueta	Mira Monte HS
+boys	190	713	Cons. Round 3	1	F	0-0	Jackson	Robinson	Tehachapi HS	Damian	Lopez	Arvin HS
+boys	190	714	Cons. Round 3	1	D	9-2	justice	davis	North HS	Aiden	Garcia	Farmersville HS
+boys	190	715	Cons. Round 3	1	F	8-2	Jeffrey	Bowers	Centennial HS	Lucas	Mord	Liberty HS
+boys	190	716	Cons. Round 3	1	F	3-0	Freddy	Rojas	Summit Charter HS	Antonio	Roman	Kern Valley HS
+boys	190	1061	Cons. Round 4	1	F	6-0	Jackson	Robinson	Tehachapi HS	issac	cortez	Mendota HS
+boys	190	1062	Cons. Round 4	1	D	6-3	Thomas	Pacheco	Kern Valley HS	justice	davis	North HS
+boys	190	1063	Cons. Round 4	1	F	11-0	Jeffrey	Bowers	Centennial HS	Steven	Argueta	Mira Monte HS
+boys	190	1064	Cons. Round 4	1	F	5-1	Martin	Camarena	Golden Valley HS	Freddy	Rojas	Summit Charter HS
+boys	190	1101	Semifinal	0	F	3-0	Uryjah	Ochoa	Independence HS	Daniel	Ponce	Foothill
+boys	190	1102	Semifinal	0	F	11-12	David	Brambila-Osornia	Independence HS	Isaais	Zavala	Summit Charter HS
+boys	190	1103	Cons. Round 5	1	F	7-5	Thomas	Pacheco	Kern Valley HS	Jackson	Robinson	Tehachapi HS
+boys	190	1104	Cons. Round 5	1	T	19-4	Jeffrey	Bowers	Centennial HS	Martin	Camarena	Golden Valley HS
+boys	190	1143	Cons. Semi	1	D	2-0	Thomas	Pacheco	Kern Valley HS	Isaais	Zavala	Summit Charter HS
+boys	190	1144	Cons. Semi	1	M	17-9	Daniel	Ponce	Foothill	Jeffrey	Bowers	Centennial HS
+boys	190	1194	1st Place Match	0	F	7-0	Uryjah	Ochoa	Independence HS	David	Brambila-Osornia	Independence HS
+boys	190	1195	3rd Place Match	1	F	0-0	Daniel	Ponce	Foothill	Thomas	Pacheco	Kern Valley HS
+boys	190	1196	5th Place Match	1	INJ	8-2	Jeffrey	Bowers	Centennial HS	Isaais	Zavala	Summit Charter HS
+boys	215	88	Champ. Round 1	0	M	14-4	colt	Ocampo	Bakersfield Christian	Isaak	Pelayo	North HS
+boys	215	89	Champ. Round 1	0	F	3-0	Francisco	Elias	Woodlake HS	JJ	Moran	Selma HS
+boys	215	90	Champ. Round 1	0	T	17-1	Carlos	Rodriguez	Mendota HS	Roman	Arias	Highland HS
+boys	215	91	Champ. Round 1	0	F	6-1	Charles	Jacobs	San Luis Obispo HS	Michael	Porter	Kern Valley HS
+boys	215	92	Champ. Round 1	0	F	17-16	Zavian	Baltazar	Delano HS	Adrian	Zavala	McFarland HS
+boys	215	93	Champ. Round 1	0	F	8-7	Mitchell	Landvogt	San Luis Obispo HS	Brandon	Bonner	South HS
+boys	215	94	Champ. Round 1	0	F	3-0	Gunner	Pommerville	St. Josephs HS	Yunior	Santiago	McFarland HS
+boys	215	95	Champ. Round 1	0	FF	0-0	Vincent	Akdag	Atascadero HS	Liam	Owens	Strathmore HS
+boys	215	96	Champ. Round 1	0	F	4-1	Beau	Castillo	Woodlake HS	Gavin	Colbert	West HS
+boys	215	338	Champ. Round 2	0	F	3-0	colt	Ocampo	Bakersfield Christian	Xander	Campbell	Liberty HS
+boys	215	339	Champ. Round 2	0	F	6-1	Carlos	Rodriguez	Mendota HS	Francisco	Elias	Woodlake HS
+boys	215	340	Champ. Round 2	0	INJ	0-0	Daniel	Lopez	Wasco HS	Charles	Jacobs	San Luis Obispo HS
+boys	215	341	Champ. Round 2	0	F	3-0	Javier	Jimenez	Ridgeview HS	Zavian	Baltazar	Delano HS
+boys	215	342	Champ. Round 2	0	F	3-0	Cyrus	Rutherford	Kern Valley HS	Angel	Tapia	Farmersville HS
+boys	215	343	Champ. Round 2	0	D	13-10	Mitchell	Landvogt	San Luis Obispo HS	Lorenzo	Escobedo	East Bakersfield HS
+boys	215	344	Champ. Round 2	0	F	0-0	Vincent	Akdag	Atascadero HS	Gunner	Pommerville	St. Josephs HS
+boys	215	345	Champ. Round 2	0	F	3-4	Beau	Castillo	Woodlake HS	Silas	Anderson	Tehachapi HS
+boys	215	346	Cons. Round 1	1	F	7-0	Roman	Arias	Highland HS	JJ	Moran	Selma HS
+boys	215	347	Cons. Round 1	1	F	3-0	Liam	Owens	Strathmore HS	Yunior	Santiago	McFarland HS
+boys	215	532	Cons. Round 2	1	D	6-3	Silas	Anderson	Tehachapi HS	Isaak	Pelayo	North HS
+boys	215	533	Cons. Round 2	1	F	9-6	Gunner	Pommerville	St. Josephs HS	Roman	Arias	Highland HS
+boys	215	534	Cons. Round 2	1	D	10-9	Lorenzo	Escobedo	East Bakersfield HS	Michael	Porter	Kern Valley HS
+boys	215	535	Cons. Round 2	1	F	3-0	Angel	Tapia	Farmersville HS	Adrian	Zavala	McFarland HS
+boys	215	536	Cons. Round 2	1	INJ	0-0	Brandon	Bonner	South HS	Charles	Jacobs	San Luis Obispo HS
+boys	215	537	Cons. Round 2	1	F	9-0	Francisco	Elias	Woodlake HS	Liam	Owens	Strathmore HS
+boys	215	538	Cons. Round 2	1	F	3-0	Gavin	Colbert	West HS	Xander	Campbell	Liberty HS
+boys	215	717	Quarterfinal	0	D	9-2	Carlos	Rodriguez	Mendota HS	colt	Ocampo	Bakersfield Christian
+boys	215	718	Quarterfinal	0	D	9-8	Daniel	Lopez	Wasco HS	Javier	Jimenez	Ridgeview HS
+boys	215	719	Quarterfinal	0	M	11-1	Mitchell	Landvogt	San Luis Obispo HS	Cyrus	Rutherford	Kern Valley HS
+boys	215	720	Quarterfinal	0	D	5-3	Beau	Castillo	Woodlake HS	Vincent	Akdag	Atascadero HS
+boys	215	721	Cons. Round 3	1	F	2-3	Gunner	Pommerville	St. Josephs HS	Silas	Anderson	Tehachapi HS
+boys	215	722	Cons. Round 3	1	F	0-4	Angel	Tapia	Farmersville HS	Lorenzo	Escobedo	East Bakersfield HS
+boys	215	723	Cons. Round 3	1	F	9-4	Brandon	Bonner	South HS	Zavian	Baltazar	Delano HS
+boys	215	724	Cons. Round 3	1	F	3-0	Gavin	Colbert	West HS	Francisco	Elias	Woodlake HS
+boys	215	1065	Cons. Round 4	1	D	6-2	Javier	Jimenez	Ridgeview HS	Gunner	Pommerville	St. Josephs HS
+boys	215	1066	Cons. Round 4	1	F	7-0	colt	Ocampo	Bakersfield Christian	Angel	Tapia	Farmersville HS
+boys	215	1067	Cons. Round 4	1	INJ	0-0	Brandon	Bonner	South HS	Vincent	Akdag	Atascadero HS
+boys	215	1068	Cons. Round 4	1	F	5-0	Gavin	Colbert	West HS	Cyrus	Rutherford	Kern Valley HS
+boys	215	1105	Semifinal	0	D	6-3	Carlos	Rodriguez	Mendota HS	Daniel	Lopez	Wasco HS
+boys	215	1106	Semifinal	0	D	2-1	Beau	Castillo	Woodlake HS	Mitchell	Landvogt	San Luis Obispo HS
+boys	215	1107	Cons. Round 5	1	F	7-0	colt	Ocampo	Bakersfield Christian	Javier	Jimenez	Ridgeview HS
+boys	215	1108	Cons. Round 5	1	F	3-0	Gavin	Colbert	West HS	Brandon	Bonner	South HS
+boys	215	1145	Cons. Semi	1	M	9-0	colt	Ocampo	Bakersfield Christian	Mitchell	Landvogt	San Luis Obispo HS
+boys	215	1146	Cons. Semi	1	F	10-0	Gavin	Colbert	West HS	Daniel	Lopez	Wasco HS
+boys	215	1197	1st Place Match	0	D	2-1	Carlos	Rodriguez	Mendota HS	Beau	Castillo	Woodlake HS
+boys	215	1198	3rd Place Match	1	T	19-2	colt	Ocampo	Bakersfield Christian	Gavin	Colbert	West HS
+boys	215	1199	5th Place Match	1	D	4-3	Daniel	Lopez	Wasco HS	Mitchell	Landvogt	San Luis Obispo HS
+boys	285	97	Champ. Round 1	0	F	3-0	Warren	Oetting	North HS	Adam	Lopez	Mira Monte HS
+boys	285	98	Champ. Round 1	0	D	5-1	Anthony	Licon	Bakersfield HS	Angel	Vargas	Shafter HS
+boys	285	99	Champ. Round 1	0	T	18-2	Kayne	Valles	South HS	Miguel	Diaz	McFarland HS
+boys	285	100	Champ. Round 1	0	F	7-0	Elijah	Hyder	East Bakersfield HS	Hunter	Terrell	Tehachapi HS
+boys	285	101	Champ. Round 1	0	F	8-0	Gabriel	Bermudez	Granite Hills HS	Abraham	Romo	Arvin HS
+boys	285	102	Champ. Round 1	0	F	7-0	Michael	Springstead	Liberty HS	Kingston	Zavala	San Luis Obispo HS
+boys	285	103	Champ. Round 1	0	F	3-0	Michael	Roque	Selma HS	Fernando	Guerra	Mira Monte HS
+boys	285	104	Champ. Round 1	0	F	10-1	Josue	Rincon	Woodlake HS	Robert	Wadsworth	East Bakersfield HS
+boys	285	105	Champ. Round 1	0	F	6-3	Alonzo	Bizzaro	Granite Hills HS	Benjamin	Vera	Selma HS
+boys	285	106	Champ. Round 1	0	F	3-7	Jesus	Jimenez	South HS	Benton	Shatto	Liberty HS
+boys	285	107	Champ. Round 1	0	D	10-6	Aaron	Saldana	Del Oro HS	Angel	Martinez	Mira Monte HS
+boys	285	108	Champ. Round 1	0	M	11-0	Augustine	Reyna	Selma HS	Bryan	Espinoza	Strathmore HS
+boys	285	109	Champ. Round 1	0	T	15-0	Mason	Netnerton	Bakersfield HS	Elijah	Rivera	Delano HS
+boys	285	110	Champ. Round 1	0	D	6-1	Xavier	Moland	Garces HS	Joziah	Keys	Independence HS
+boys	285	348	Champ. Round 2	0	F	3-0	Warren	Oetting	North HS	Nick	Cerechino	Atascadero HS
+boys	285	349	Champ. Round 2	0	D	4-2	Anthony	Licon	Bakersfield HS	Kayne	Valles	South HS
+boys	285	350	Champ. Round 2	0	F	3-0	Elijah	Hyder	East Bakersfield HS	Gabriel	Bermudez	Granite Hills HS
+boys	285	351	Champ. Round 2	0	F	9-1	Michael	Roque	Selma HS	Michael	Springstead	Liberty HS
+boys	285	352	Champ. Round 2	0	D	11-5	Josue	Rincon	Woodlake HS	Alonzo	Bizzaro	Granite Hills HS
+boys	285	353	Champ. Round 2	0	F	10-0	Aaron	Saldana	Del Oro HS	Jesus	Jimenez	South HS
+boys	285	354	Champ. Round 2	0	M	8-0	Mason	Netnerton	Bakersfield HS	Augustine	Reyna	Selma HS
+boys	285	355	Champ. Round 2	0	M	13-5	Domimic	Reyes	Farmersville HS	Xavier	Moland	Garces HS
+boys	285	356	Cons. Round 1	1	F	7-0	Angel	Vargas	Shafter HS	Miguel	Diaz	McFarland HS
+boys	285	357	Cons. Round 1	1	D	8-4	Hunter	Terrell	Tehachapi HS	Abraham	Romo	Arvin HS
+boys	285	358	Cons. Round 1	1	F	10-0	Kingston	Zavala	San Luis Obispo HS	Fernando	Guerra	Mira Monte HS
+boys	285	359	Cons. Round 1	1	F	6-2	Robert	Wadsworth	East Bakersfield HS	Benjamin	Vera	Selma HS
+boys	285	360	Cons. Round 1	1	F	0-0	Angel	Martinez	Mira Monte HS	Benton	Shatto	Liberty HS
+boys	285	361	Cons. Round 1	1	F	10-2	Bryan	Espinoza	Strathmore HS	Elijah	Rivera	Delano HS
+boys	285	539	Cons. Round 2	1	F	3-0	Xavier	Moland	Garces HS	Adam	Lopez	Mira Monte HS
+boys	285	540	Cons. Round 2	1	F	1-0	Angel	Vargas	Shafter HS	Augustine	Reyna	Selma HS
+boys	285	541	Cons. Round 2	1	INJ	0-0	Hunter	Terrell	Tehachapi HS	Jesus	Jimenez	South HS
+boys	285	542	Cons. Round 2	1	D	7-1	Alonzo	Bizzaro	Granite Hills HS	Kingston	Zavala	San Luis Obispo HS
+boys	285	543	Cons. Round 2	1	F	7-3	Michael	Springstead	Liberty HS	Robert	Wadsworth	East Bakersfield HS
+boys	285	544	Cons. Round 2	1	F	9-2	Gabriel	Bermudez	Granite Hills HS	Angel	Martinez	Mira Monte HS
+boys	285	545	Cons. Round 2	1	F	11-6	Kayne	Valles	South HS	Bryan	Espinoza	Strathmore HS
+boys	285	546	Cons. Round 2	1	F	2-6	Nick	Cerechino	Atascadero HS	Joziah	Keys	Independence HS
+boys	285	725	Quarterfinal	0	D	5-1	Anthony	Licon	Bakersfield HS	Warren	Oetting	North HS
+boys	285	726	Quarterfinal	0	F	9-1	Michael	Roque	Selma HS	Elijah	Hyder	East Bakersfield HS
+boys	285	727	Quarterfinal	0	FF	0-0	Josue	Rincon	Woodlake HS	Aaron	Saldana	Del Oro HS
+boys	285	728	Quarterfinal	0	M	19-8	Mason	Netnerton	Bakersfield HS	Domimic	Reyes	Farmersville HS
+boys	285	729	Cons. Round 3	1	F	2-0	Angel	Vargas	Shafter HS	Xavier	Moland	Garces HS
+boys	285	730	Cons. Round 3	1	D	4-2	Alonzo	Bizzaro	Granite Hills HS	Hunter	Terrell	Tehachapi HS
+boys	285	731	Cons. Round 3	1	F	4-0	Gabriel	Bermudez	Granite Hills HS	Michael	Springstead	Liberty HS
+boys	285	732	Cons. Round 3	1	F	9-1	Kayne	Valles	South HS	Nick	Cerechino	Atascadero HS
+boys	285	1069	Cons. Round 4	1	F	4-2	Elijah	Hyder	East Bakersfield HS	Angel	Vargas	Shafter HS
+boys	285	1070	Cons. Round 4	1	D	4-1	Warren	Oetting	North HS	Alonzo	Bizzaro	Granite Hills HS
+boys	285	1071	Cons. Round 4	1	F	6-1	Gabriel	Bermudez	Granite Hills HS	Domimic	Reyes	Farmersville HS
+boys	285	1072	Cons. Round 4	1	FF	0-0	Kayne	Valles	South HS	Aaron	Saldana	Del Oro HS
+boys	285	1109	Semifinal	0	F	10-0	Anthony	Licon	Bakersfield HS	Michael	Roque	Selma HS
+boys	285	1110	Semifinal	0	D	4-3	Mason	Netnerton	Bakersfield HS	Josue	Rincon	Woodlake HS
+boys	285	1111	Cons. Round 5	1	F	4-0	Warren	Oetting	North HS	Elijah	Hyder	East Bakersfield HS
+boys	285	1112	Cons. Round 5	1	D	3-0	Kayne	Valles	South HS	Gabriel	Bermudez	Granite Hills HS
+boys	285	1147	Cons. Semi	1	D	1-0	Warren	Oetting	North HS	Josue	Rincon	Woodlake HS
+boys	285	1148	Cons. Semi	1	F	3-0	Kayne	Valles	South HS	Michael	Roque	Selma HS
+boys	285	1200	1st Place Match	0	D	5-1	Anthony	Licon	Bakersfield HS	Mason	Netnerton	Bakersfield HS
+boys	285	1201	3rd Place Match	1	D	3-2	Warren	Oetting	North HS	Kayne	Valles	South HS
+boys	285	1202	5th Place Match	1	D	7-1	Michael	Roque	Selma HS	Josue	Rincon	Woodlake HS
+girls	100	111	Champ. Round 1	0	F	4-0	Jazlyn	Jimenez	Centenneial	Lillian	Whitehead	Kern Valley
+girls	100	112	Champ. Round 1	0	F	3-0	Scarlett	Arismendez	Frontier	Emily	Cendejas	Highland
+girls	100	113	Champ. Round 1	0	F	4-15	Jennifer	Lopez	Delano	Antoinette	Acevedo	Tehachapi
+girls	100	114	Champ. Round 1	0	M	18-6	Ariannie	Lopez	Highland	Celeste	Hicks	Del Oro
+girls	100	362	Champ. Round 2	0	F	6-1	Flora	Urue	Woodlake	Emily	Portillo	East
+girls	100	363	Champ. Round 2	0	F	2-3	Jazlyn	Jimenez	Centenneial	Delynn	Ngo	Liberty
+girls	100	364	Champ. Round 2	0	F	7-1	Shilah	Banda	Foothill	April	Carillo	Shafter HS
+girls	100	365	Champ. Round 2	0	F	3-0	Bella	Webb	Independence	Maddison	White	Tehachapi
+girls	100	366	Champ. Round 2	0	T	19-2	Elizabeth	Guadarrama	Granite	Scarlett	Arismendez	Frontier
+girls	100	367	Champ. Round 2	0	F	6-1	Jennifer	Lopez	Delano	Liliana	Jara	Farmersville
+girls	100	368	Champ. Round 2	0	F	14-1	Ariannie	Lopez	Highland	Briana	Bugarin	Highland
+girls	100	369	Champ. Round 2	0	F	4-0	Amirrah	Johnson	North	Charlotte	Baughman	Kern Valley
+girls	100	547	Cons. Round 2	1	F	3-0	Briana	Bugarin	Highland	Lillian	Whitehead	Kern Valley
+girls	100	548	Cons. Round 2	1	F	6-2	Emily	Cendejas	Highland	Maddison	White	Tehachapi
+girls	100	549	Cons. Round 2	1	F	13-0	Antoinette	Acevedo	Tehachapi	April	Carillo	Shafter HS
+girls	100	550	Cons. Round 2	1	F	3-0	Celeste	Hicks	Del Oro	Delynn	Ngo	Liberty
+girls	100	733	Quarterfinal	0	F	10-0	Flora	Urue	Woodlake	Jazlyn	Jimenez	Centenneial
+girls	100	734	Quarterfinal	0	F	3-0	Shilah	Banda	Foothill	Bella	Webb	Independence
+girls	100	735	Quarterfinal	0	F	4-7	Jennifer	Lopez	Delano	Elizabeth	Guadarrama	Granite
+girls	100	736	Quarterfinal	0	F	6-1	Ariannie	Lopez	Highland	Amirrah	Johnson	North
+girls	100	737	Cons. Round 3	1	F	9-6	Briana	Bugarin	Highland	Charlotte	Baughman	Kern Valley
+girls	100	738	Cons. Round 3	1	F	3-0	Scarlett	Arismendez	Frontier	Liliana	Jara	Farmersville
+girls	100	739	Cons. Round 3	1	F	3-0	Antoinette	Acevedo	Tehachapi	Emily	Cendejas	Highland
+girls	100	740	Cons. Round 3	1	F	5-0	Celeste	Hicks	Del Oro	Emily	Portillo	East
+girls	100	816	Cons. Round 4	1	DQ	5-14	Bella	Webb	Independence	Briana	Bugarin	Highland
+girls	100	817	Cons. Round 4	1	F	3-4	Scarlett	Arismendez	Frontier	Jazlyn	Jimenez	Centenneial
+girls	100	819	Cons. Round 4	1	F	0-3	Antoinette	Acevedo	Tehachapi	Amirrah	Johnson	North
+girls	100	820	Cons. Round 4	1	D	13-12	Elizabeth	Guadarrama	Granite	Celeste	Hicks	Del Oro
+girls	100	853	Semifinal	0	F	6-0	Flora	Urue	Woodlake	Shilah	Banda	Foothill
+girls	100	854	Semifinal	0	F	5-4	Jennifer	Lopez	Delano	Ariannie	Lopez	Highland
+girls	100	871	Cons. Round 5	1	F	6-0	Scarlett	Arismendez	Frontier	Bella	Webb	Independence
+girls	100	872	Cons. Round 5	1	F	11-3	Antoinette	Acevedo	Tehachapi	Elizabeth	Guadarrama	Granite
+girls	100	890	1st Place Match	0	F	8-2	Flora	Urue	Woodlake	Jennifer	Lopez	Delano
+girls	100	900	Cons. Semi	1	F	12-3	Ariannie	Lopez	Highland	Scarlett	Arismendez	Frontier
+girls	100	901	Cons. Semi	1	F	11-1	Antoinette	Acevedo	Tehachapi	Shilah	Banda	Foothill
+girls	100	956	5th Place Match	1	FF	0-0	Shilah	Banda	Foothill	Scarlett	Arismendez	Frontier
+girls	105	115	Champ. Round 1	0	F	5-9	Iris	Hicks	Del Oro	Victoria	Pinedo	Frontier
+girls	105	116	Champ. Round 1	0	F	7-0	Milagros	Hernandez-Villegas	Mendota	Juliet	Calderon	Mira Monte
+girls	105	117	Champ. Round 1	0	F	3-0	Serena	Gomez	East	Leilah	D Garcia	McFarland
+girls	105	118	Champ. Round 1	0	F	3-0	Isela	Duenas	San Luis Obispo HS	Yarely	Morales	Shafter HS
+girls	105	119	Champ. Round 1	0	F	3-0	Kayla	Gau	San Luis Obispo HS	Maria	Ortiz	Farmersville
+girls	105	120	Champ. Round 1	0	F	3-0	Jocelyn	Lacsina	RFK Delano	Angely	Hernandez	Mendota
+girls	105	121	Champ. Round 1	0	F	6-4	Alyssa	Robles	Liberty	Olivia	Ruelas	Shafter HS
+girls	105	370	Champ. Round 2	0	F	3-0	Emiri	Sarabia	SLO	Iris	Hicks	Del Oro
+girls	105	371	Champ. Round 2	0	F	6-10	Serenity	Schmeisser	Kern Valley	Alejandra	Jimenez	Woodlake
+girls	105	372	Champ. Round 2	0	F	2-7	Milagros	Hernandez-Villegas	Mendota	Natalia	Santana	Mira Monte
+girls	105	373	Champ. Round 2	0	F	0-0	Kayla	Barron	Delano	Serena	Gomez	East
+girls	105	374	Champ. Round 2	0	F	3-0	Katherine	Alejandres	Independence	Isela	Duenas	SLO
+girls	105	375	Champ. Round 2	0	F	0-7	Dana	Vargas	East	Kayla	Gau	SLO
+girls	105	376	Champ. Round 2	0	F	3-0	Jocelyn	Lacsina	RFK	Alleigh	Depierro	Centenneial
+girls	105	377	Champ. Round 2	0	F	15-0	Addison	Renshaw	North	Alyssa	Robles	Liberty
+girls	105	551	Cons. Round 2	1	F	7-8	Alyssa	Robles	Liberty	Victoria	Pinedo	Frontier
+girls	105	552	Cons. Round 2	1	F	4-12	Juliet	Calderon	Mira Monte	Kayla	Gau	SLO
+girls	105	553	Cons. Round 2	1	F	3-0	Isela	Duenas	SLO	Leilah	D Garcia	McFarland
+girls	105	554	Cons. Round 2	1	MF	0-0	Yarely	Morales	Shafter HS	Serena	Gomez	East
+girls	105	555	Cons. Round 2	1	F	3-0	Natalia	Santana	Mira Monte	Maria	Ortiz	Farmersville
+girls	105	556	Cons. Round 2	1	F	3-0	Angely	Hernandez	Mendota	Alejandra	Jimenez	Woodlake
+girls	105	557	Cons. Round 2	1	F	1-0	Iris	Hicks	Del Oro	Olivia	Ruelas	Shafter HS
+girls	105	741	Quarterfinal	0	F	3-0	Emiri	Sarabia	SLO	Serenity	Schmeisser	Kern Valley
+girls	105	742	Quarterfinal	0	F	2-3	Milagros	Hernandez-Villegas	Mendota	Kayla	Barron	Delano
+girls	105	743	Quarterfinal	0	F	3-0	Katherine	Alejandres	Independence	Dana	Vargas	East
+girls	105	744	Quarterfinal	0	F	3-0	Addison	Renshaw	North	Jocelyn	Lacsina	RFK
+girls	105	745	Cons. Round 3	1	F	7-0	Alyssa	Robles	Liberty	Alleigh	Depierro	Centenneial
+girls	105	746	Cons. Round 3	1	D	15-9	Juliet	Calderon	Mira Monte	Isela	Duenas	SLO
+girls	105	747	Cons. Round 3	1	F	3-0	Natalia	Santana	Mira Monte	Yarely	Morales	Shafter HS
+girls	105	748	Cons. Round 3	1	F	4-3	Iris	Hicks	Del Oro	Angely	Hernandez	Mendota
+girls	105	821	Cons. Round 4	1	F	16-2	Kayla	Barron	Delano	Alyssa	Robles	Liberty
+girls	105	822	Cons. Round 4	1	FF	0-0	Juliet	Calderon	Mira Monte	Serenity	Schmeisser	Kern Valley
+girls	105	823	Cons. Round 4	1	F	3-0	Natalia	Santana	Mira Monte	Jocelyn	Lacsina	RFK
+girls	105	824	Cons. Round 4	1	F	2-6	Iris	Hicks	Del Oro	Dana	Vargas	East
+girls	105	855	Semifinal	0	F	3-0	Emiri	Sarabia	SLO	Milagros	Hernandez-Villegas	Mendota
+girls	105	856	Semifinal	0	T	20-1	Addison	Renshaw	North	Katherine	Alejandres	Independence
+girls	105	875	Cons. Round 5	1	M	10-0	Kayla	Barron	Delano	Juliet	Calderon	Mira Monte
+girls	105	876	Cons. Round 5	1	F	5-3	Iris	Hicks	Del Oro	Natalia	Santana	Mira Monte
+girls	105	894	Cons. Semi	1	F	10-4	Katherine	Alejandres	Independence	Kayla	Barron	Delano
+girls	105	895	Cons. Semi	1	F	4-3	Iris	Hicks	Del Oro	Milagros	Hernandez-Villegas	Mendota
+girls	105	910	1st Place Match	0	F	3-1	Emiri	Sarabia	SLO	Addison	Renshaw	North
+girls	105	937	3rd Place Match	1	FF	0-0	Katherine	Alejandres	Independence	Iris	Hicks	Del Oro
+girls	105	938	5th Place Match	1	INJ	0-0	Milagros	Hernandez-Villegas	Mendota	Kayla	Barron	Delano
+girls	110	122	Champ. Round 1	0	F	3-0	Kirsten	Hernandez	Highland	Applabella	Baker-Paine	Kern Valley
+girls	110	123	Champ. Round 1	0	F	3-0	Yesenia	Navarro	East	Xain	Lopez	Shafter HS
+girls	110	124	Champ. Round 1	0	F	8-5	Brooklyn	Loera	Selma HS	Allison	Leung	McFarland
+girls	110	125	Champ. Round 1	0	F	4-5	Genesis	Mendoza	Frontier	Alexandra	Guzman	Woodlake
+girls	110	126	Champ. Round 1	0	F	3-0	Bella	Mancha	Delano	Serenity	Sanchez	Ridgeview
+girls	110	127	Champ. Round 1	0	F	6-3	Angelina	Avina	Liberty	Genevieve	Medina	Wasco
+girls	110	128	Champ. Round 1	0	F	3-0	Estrella	Olivera	Farmersville	Aaliyah	Augilar	Highland
+girls	110	129	Champ. Round 1	0	F	3-0	Ximena	Contreras	Ridgeview	Melissa	Mora	Mira Monte
+girls	110	130	Champ. Round 1	0	F	9-6	Marcella	Valdez	Del Oro	Karla	Bonilla	Mendota
+girls	110	378	Champ. Round 2	0	F	3-0	Barbara	Velazquez	Woodlake	Kirsten	Hernandez	Highland
+girls	110	379	Champ. Round 2	0	F	15-3	Yesenia	Navarro	East	Brooklyn	Loera	Selma
+girls	110	380	Champ. Round 2	0	F	10-2	Lesley	Cervantes	Delano	Genesis	Mendoza	Frontier
+girls	110	381	Champ. Round 2	0	F	7-1	Belladonna	Schmiedeke	Tehachapi	Bella	Mancha	Delano
+girls	110	382	Champ. Round 2	0	F	3-0	Destanie	Aguilar	Independence	Angelina	Avina	Liberty
+girls	110	383	Champ. Round 2	0	F	3-0	Natalia	Martinez	Bakerfield Christian	Estrella	Olivera	Farmersville
+girls	110	384	Champ. Round 2	0	F	3-0	Marcella	Valdez	Del Oro	Ximena	Contreras	Ridgeview
+girls	110	385	Champ. Round 2	0	F	9-2	Kimberlynn	Rosario	Bakersfield HS	Dani	Martin	East
+girls	110	386	Cons. Round 1	1	F	3-0	Allison	Leung	McFarland	Xain	Lopez	Shafter HS
+girls	110	387	Cons. Round 1	1	F	3-0	Karla	Bonilla	Mendota	Melissa	Mora	Mira Monte
+girls	110	558	Cons. Round 2	1	F	0-0	Applabella	Baker-Paine	Kern Valley	Dani	Martin	East
+girls	110	559	Cons. Round 2	1	F	3-0	Allison	Leung	McFarland	Ximena	Contreras	Ridgeview
+girls	110	560	Cons. Round 2	1	F	10-3	Alexandra	Guzman	Woodlake	Estrella	Olivera	Farmersville
+girls	110	561	Cons. Round 2	1	F	3-0	Angelina	Avina	Liberty	Serenity	Sanchez	Ridgeview
+girls	110	562	Cons. Round 2	1	F	2-3	Genevieve	Medina	Wasco	Bella	Mancha	Delano
+girls	110	563	Cons. Round 2	1	F	3-0	Genesis	Mendoza	Frontier	Aaliyah	Augilar	Highland
+girls	110	564	Cons. Round 2	1	F	6-4	Karla	Bonilla	Mendota	Brooklyn	Loera	Selma
+girls	110	749	Quarterfinal	0	F	10-0	Barbara	Velazquez	Woodlake	Yesenia	Navarro	East
+girls	110	750	Quarterfinal	0	F	8-2	Lesley	Cervantes	Delano	Belladonna	Schmiedeke	Tehachapi
+girls	110	751	Quarterfinal	0	F	9-2	Natalia	Martinez	Bakerfield Christian	Destanie	Aguilar	Independence
+girls	110	752	Quarterfinal	0	F	7-0	Kimberlynn	Rosario	Bakersfield HS	Marcella	Valdez	Del Oro
+girls	110	753	Cons. Round 3	1	F	3-0	Allison	Leung	McFarland	Applabella	Baker-Paine	Kern Valley
+girls	110	754	Cons. Round 3	1	F	8-4	Alexandra	Guzman	Woodlake	Angelina	Avina	Liberty
+girls	110	755	Cons. Round 3	1	F	3-0	Genesis	Mendoza	Frontier	Genevieve	Medina	Wasco
+girls	110	756	Cons. Round 3	1	F	2-6	Karla	Bonilla	Mendota	Kirsten	Hernandez	Highland
+girls	110	825	Cons. Round 4	1	F	3-0	Allison	Leung	McFarland	Belladonna	Schmiedeke	Tehachapi
+girls	110	826	Cons. Round 4	1	F	0-0	Yesenia	Navarro	East	Alexandra	Guzman	Woodlake
+girls	110	827	Cons. Round 4	1	F	8-18	Genesis	Mendoza	Frontier	Marcella	Valdez	Del Oro
+girls	110	828	Cons. Round 4	1	F	2-0	Destanie	Aguilar	Independence	Karla	Bonilla	Mendota
+girls	110	857	Semifinal	0	F	0-0	Barbara	Velazquez	Woodlake	Lesley	Cervantes	Delano
+girls	110	858	Semifinal	0	F	6-3	Kimberlynn	Rosario	Bakersfield HS	Natalia	Martinez	Bakerfield Christian
+girls	110	877	Cons. Round 5	1	T	24-7	Yesenia	Navarro	East	Allison	Leung	McFarland
+girls	110	878	Cons. Round 5	1	F	1-3	Destanie	Aguilar	Independence	Genesis	Mendoza	Frontier
+girls	110	913	1st Place Match	0	F	3-0	Kimberlynn	Rosario	Bakersfield HS	Barbara	Velazquez	Woodlake
+girls	110	937	Cons. Semi	1	F	10-0	Natalia	Martinez	Bakerfield Christian	Yesenia	Navarro	East
+girls	110	938	Cons. Semi	1	INJ	7-6	Destanie	Aguilar	Independence	Lesley	Cervantes	Delano
+girls	110	952	3rd Place Match	1	FF	0-0	Natalia	Martinez	Bakerfield Christian	Destanie	Aguilar	Independence
+girls	115	131	Champ. Round 1	0	F	3-0	Charlie	Kuntz	Liberty	Adilene	Urbina	Wasco
+girls	115	132	Champ. Round 1	0	F	3-0	Melanie	Ramirez	East	Estefanny	Ortiz	Farmersville
+girls	115	133	Champ. Round 1	0	F	4-6	Eydi	Marcia	RFK Delano	Juliana	Lopez	Woodlake
+girls	115	134	Champ. Round 1	0	F	3-0	Alexis	Ornelas	Independence	Anali	Calderon	RFK Delano
+girls	115	135	Champ. Round 1	0	F	7-0	Janelle	Valencia	Woodlake	Bella	Ruelas	Shafter HS
+girls	115	136	Champ. Round 1	0	F	5-4	Kiera	Hayes	Kern Valley	Kaylee	Castro	Mendota
+girls	115	137	Champ. Round 1	0	F	10-3	Ruby	Diaz	Selma HS	Zepeda	Addalee	Bakersfield HS
+girls	115	138	Champ. Round 1	0	F	7-0	Emery	Gill	Liberty	Natalie	Campos	East
+girls	115	139	Champ. Round 1	0	F	3-0	Maria	Jose Calderon	Frontier	Valeria	Nuno	Mira Monte
+girls	115	140	Champ. Round 1	0	F	17-4	Eve-Va	Sarabia	San Luis Obispo HS	Cristal	Torres	Shafter HS
+girls	115	388	Champ. Round 2	0	F	3-0	Charlie	Kuntz	Liberty	Melanie	Ramirez	East
+girls	115	389	Champ. Round 2	0	F	5-1	EMILY	SAUCEDO AYON	South	Belen	Noemi Villanueva Torres	North
+girls	115	390	Champ. Round 2	0	F	5-0	Eydi	Marcia	RFK	TERESA	OROZCO	South
+girls	115	391	Champ. Round 2	0	F	3-0	Alexis	Ornelas	Independence	Jizelle	Foley	Woodlake
+girls	115	392	Champ. Round 2	0	F	3-0	Janelle	Valencia	Woodlake	Kiera	Hayes	Kern Valley
+girls	115	393	Champ. Round 2	0	F	22-15	Ruby	Diaz	Selma	Elizabeth	Parks	Tehachapi
+girls	115	394	Champ. Round 2	0	F	3-0	Emery	Gill	Liberty	Valerie	Hubbard	Atascadero
+girls	115	395	Champ. Round 2	0	F	6-0	Eve-Va	Sarabia	SLO	Maria	Jose Calderon	Frontier
+girls	115	396	Cons. Round 1	1	F	6-0	Adilene	Urbina	Wasco	Estefanny	Ortiz	Farmersville
+girls	115	397	Cons. Round 1	1	F	6-5	Bella	Ruelas	Shafter HS	Kaylee	Castro	Mendota
+girls	115	398	Cons. Round 1	1	F	6-0	Valeria	Nuno	Mira Monte	Cristal	Torres	Shafter HS
+girls	115	565	Cons. Round 2	1	F	4-0	Maria	Jose Calderon	Frontier	Adilene	Urbina	Wasco
+girls	115	566	Cons. Round 2	1	F	7-0	Juliana	Lopez	Woodlake	Elizabeth	Parks	Tehachapi
+girls	115	567	Cons. Round 2	1	T	17-0	Kiera	Hayes	Kern Valley	Anali	Calderon	RFK
+girls	115	568	Cons. Round 2	1	F	4-0	Jizelle	Foley	Woodlake	Bella	Ruelas	Shafter HS
+girls	115	569	Cons. Round 2	1	T	17-0	Zepeda	Addalee	Bakersfield HS	TERESA	OROZCO	South
+girls	115	570	Cons. Round 2	1	M	17-9	Natalie	Campos	East	Belen	Noemi Villanueva Torres	North
+girls	115	571	Cons. Round 2	1	INJ	0-0	Valeria	Nuno	Mira Monte	Melanie	Ramirez	East
+girls	115	757	Quarterfinal	0	F	3-0	Charlie	Kuntz	Liberty	EMILY	SAUCEDO AYON	South
+girls	115	758	Quarterfinal	0	F	6-0	Alexis	Ornelas	Independence	Eydi	Marcia	RFK
+girls	115	759	Quarterfinal	0	F	3-0	Janelle	Valencia	Woodlake	Ruby	Diaz	Selma
+girls	115	760	Quarterfinal	0	F	3-1	Eve-Va	Sarabia	SLO	Emery	Gill	Liberty
+girls	115	761	Cons. Round 3	1	F	3-0	Maria	Jose Calderon	Frontier	Valerie	Hubbard	Atascadero
+girls	115	762	Cons. Round 3	1	F	9-3	Juliana	Lopez	Woodlake	Kiera	Hayes	Kern Valley
+girls	115	763	Cons. Round 3	1	F	7-0	Jizelle	Foley	Woodlake	Zepeda	Addalee	Bakersfield HS
+girls	115	764	Cons. Round 3	1	F	8-0	Valeria	Nuno	Mira Monte	Natalie	Campos	East
+girls	115	829	Cons. Round 4	1	FF	0-0	Maria	Jose Calderon	Frontier	Eydi	Marcia	RFK
+girls	115	832	Cons. Round 4	1	F	5-15	Valeria	Nuno	Mira Monte	Ruby	Diaz	Selma
+girls	115	840	Cons. Round 4	1	D	13-8	Juliana	Lopez	Woodlake	EMILY	SAUCEDO AYON	South
+girls	115	841	Cons. Round 4	1	F	0-0	Emery	Gill	Liberty	Jizelle	Foley	Woodlake
+girls	115	859	Semifinal	0	F	3-0	Charlie	Kuntz	Liberty	Alexis	Ornelas	Independence
+girls	115	860	Semifinal	0	F	4-0	Eve-Va	Sarabia	SLO	Janelle	Valencia	Woodlake
+girls	115	879	Cons. Round 5	1	F	3-0	Maria	Jose Calderon	Frontier	Juliana	Lopez	Woodlake
+girls	115	880	Cons. Round 5	1	F	3-0	Emery	Gill	Liberty	Valeria	Nuno	Mira Monte
+girls	115	898	Cons. Semi	1	F	3-0	Janelle	Valencia	Woodlake	Maria	Jose Calderon	Frontier
+girls	115	899	Cons. Semi	1	F	7-0	Emery	Gill	Liberty	Alexis	Ornelas	Independence
+girls	115	916	1st Place Match	0	F	3-0	Eve-Va	Sarabia	SLO	Charlie	Kuntz	Liberty
+girls	115	938	3rd Place Match	1	F	3-0	Janelle	Valencia	Woodlake	Emery	Gill	Liberty
+girls	115	939	5th Place Match	1	FF	0-0	Alexis	Ornelas	Independence	Maria	Jose Calderon	Frontier
+girls	120	141	Champ. Round 1	0	F	3-1	Alina	Aguilera	Selma HS	Jaqueline	Corrales	McFarland
+girls	120	142	Champ. Round 1	0	F	8-7	Mya	Ramirez	Centenneial	Lauren	Olivera	Mira Monte
+girls	120	143	Champ. Round 1	0	T	21-3	Hannah	Cooks	Atascadero	STEPHANIE	GUERRERO	South
+girls	120	144	Champ. Round 1	0	F	12-1	Marie	Chambers	Kern Valley	Picasso	Love	Bakersfield HS
+girls	120	145	Champ. Round 1	0	F	5-2	Sirena	Pilola	San Luis Obispo HS	Jasmine	Camacho	San Luis Obispo HS
+girls	120	146	Champ. Round 1	0	F	8-2	Yesnia	Lainez	Mendota	Camila	Soto	Independence
+girls	120	147	Champ. Round 1	0	F	13-3	ALIANA	RAMOS	South	Jocelyn	Alarcon	Strathmore HS
+girls	120	148	Champ. Round 1	0	F	3-0	Haylee	Cadena	Highland	Jessabell	Gonzalez	Shafter HS
+girls	120	149	Champ. Round 1	0	F	3-0	Daphnya	Fajardo	Mira Monte	Abigail	Lopez	Highland
+girls	120	150	Champ. Round 1	0	F	0-0	Ava	Ahadi	Centenneial	Appalonyia	Aquilina	Liberty
+girls	120	399	Champ. Round 2	0	F	7-0	Scarlett	Doyle	Liberty	Alina	Aguilera	Selma
+girls	120	400	Champ. Round 2	0	F	3-0	Madilyn	Sotelo	Bakersfield HS	Mya	Ramirez	Centenneial
+girls	120	401	Champ. Round 2	0	F	10-1	Genesis	Valdez	Selma	Hannah	Cooks	Atascadero
+girls	120	402	Champ. Round 2	0	F	9-2	Marie	Chambers	Kern Valley	Sirena	Pilola	SLO
+girls	120	403	Champ. Round 2	0	F	3-0	Yesnia	Lainez	Mendota	Princess	Vargas	Woodlake HS
+girls	120	404	Champ. Round 2	0	F	3-0	Haylee	Cadena	Highland	ALIANA	RAMOS	South
+girls	120	405	Champ. Round 2	0	F	3-0	Daphnya	Fajardo	Mira Monte	Ava	Ahadi	Centenneial
+girls	120	406	Champ. Round 2	0	F	3-0	Kylee	Swenson	Highland	Anahi	Calderon	RFK
+girls	120	407	Cons. Round 1	1	M	18-5	Jasmine	Camacho	SLO	Picasso	Love	Bakersfield HS
+girls	120	408	Cons. Round 1	1	F	8-7	Jessabell	Gonzalez	Shafter HS	Jocelyn	Alarcon	Strathmore
+girls	120	409	Cons. Round 1	1	M	15-7	Abigail	Lopez	Highland	Appalonyia	Aquilina	Liberty
+girls	120	572	Cons. Round 2	1	F	3-3	Anahi	Calderon	RFK	Jaqueline	Corrales	McFarland
+girls	120	573	Cons. Round 2	1	FF	0-0	Ava	Ahadi	Centenneial	Lauren	Olivera	Mira Monte
+girls	120	574	Cons. Round 2	1	INJ	0-0	STEPHANIE	GUERRERO	South	ALIANA	RAMOS	South
+girls	120	575	Cons. Round 2	1	F	3-0	Jasmine	Camacho	SLO	Princess	Vargas	Woodlake HS
+girls	120	576	Cons. Round 2	1	F	9-0	Sirena	Pilola	SLO	Camila	Soto	Independence
+girls	120	577	Cons. Round 2	1	F	6-0	Hannah	Cooks	Atascadero	Jessabell	Gonzalez	Shafter HS
+girls	120	578	Cons. Round 2	1	F	4-4	Abigail	Lopez	Highland	Mya	Ramirez	Centenneial
+girls	120	765	Quarterfinal	0	F	10-1	Scarlett	Doyle	Liberty	Madilyn	Sotelo	Bakersfield HS
+girls	120	766	Quarterfinal	0	F	3-0	Genesis	Valdez	Selma	Marie	Chambers	Kern Valley
+girls	120	767	Quarterfinal	0	FF	0-0	Haylee	Cadena	Highland	Yesnia	Lainez	Mendota
+girls	120	768	Quarterfinal	0	F	3-0	Daphnya	Fajardo	Mira Monte	Kylee	Swenson	Highland
+girls	120	769	Cons. Round 3	1	F	2-7	Anahi	Calderon	RFK	Ava	Ahadi	Centenneial
+girls	120	770	Cons. Round 3	1	F	8-5	STEPHANIE	GUERRERO	South	Jasmine	Camacho	SLO
+girls	120	771	Cons. Round 3	1	F	3-0	Sirena	Pilola	SLO	Hannah	Cooks	Atascadero
+girls	120	772	Cons. Round 3	1	F	3-0	Alina	Aguilera	Selma	Abigail	Lopez	Highland
+girls	120	833	Cons. Round 4	1	F	3-0	Marie	Chambers	Kern Valley	Anahi	Calderon	RFK
+girls	120	834	Cons. Round 4	1	F	3-0	Madilyn	Sotelo	Bakersfield HS	STEPHANIE	GUERRERO	South
+girls	120	835	Cons. Round 4	1	F	11-9	Kylee	Swenson	Highland	Sirena	Pilola	SLO
+girls	120	836	Cons. Round 4	1	FF	0-0	Alina	Aguilera	Selma	Yesnia	Lainez	Mendota
+girls	120	861	Semifinal	0	F	3-0	Scarlett	Doyle	Liberty	Genesis	Valdez	Selma
+girls	120	862	Semifinal	0	F	10-1	Daphnya	Fajardo	Mira Monte	Haylee	Cadena	Highland
+girls	120	881	Cons. Round 5	1	F	3-0	Madilyn	Sotelo	Bakersfield HS	Marie	Chambers	Kern Valley
+girls	120	882	Cons. Round 5	1	F	3-0	Alina	Aguilera	Selma	Kylee	Swenson	Highland
+girls	120	900	Cons. Semi	1	F	3-0	Madilyn	Sotelo	Bakersfield HS	Haylee	Cadena	Highland
+girls	120	901	Cons. Semi	1	F	9-1	Genesis	Valdez	Selma	Alina	Aguilera	Selma
+girls	120	919	1st Place Match	0	F	3-0	Scarlett	Doyle	Liberty	Daphnya	Fajardo	Mira Monte
+girls	120	940	3rd Place Match	1	F	9-0	Genesis	Valdez	Selma	Madilyn	Sotelo	Bakersfield HS
+girls	125	151	Champ. Round 1	0	F	6-3	Isabelle	Smith	Bakerfield Christian	Vanessa	Anaya	Farmersville
+girls	125	152	Champ. Round 1	0	F	9-11	Grace	Nevarez-Tapia	Centenneial	Valerie	Gallardo	East
+girls	125	153	Champ. Round 1	0	F	3-0	Yaretzi	Garcia	Wasco	Itezl	Lopez	Ridgeview
+girls	125	154	Champ. Round 1	0	F	6-0	Penelope	Dean	Liberty	Aislin	Perez	Delano
+girls	125	155	Champ. Round 1	0	D	10-9	Maryjane	Nava	RFK Delano	Nathalie	Munoz	Bakersfield HS
+girls	125	156	Champ. Round 1	0	F	3-0	Trinity	Cordray	Foothill	Sam	Davidson	Kern Valley
+girls	125	410	Champ. Round 2	0	F	3-0	Savannah	Walker	Tehachapi	Isabelle	Smith	Bakerfield Christian
+girls	125	411	Champ. Round 2	0	F	3-2	Violet	Vargas	Frontier	Flores	Martinez Valeria	Bakersfield HS
+girls	125	412	Champ. Round 2	0	F	4-9	Laney	Ortiz Lopez	Centenneial	MAKAYLA	CELIO	South
+girls	125	413	Champ. Round 2	0	F	4-7	Elizabeth	Bagby	Independence	Grace	Nevarez-Tapia	Centenneial
+girls	125	414	Champ. Round 2	0	F	3-0	Mallory	Bordan	Atascadero	Maria	Canales	Mendota
+girls	125	415	Champ. Round 2	0	F	3-0	Penelope	Dean	Liberty	Yaretzi	Garcia	Wasco
+girls	125	416	Champ. Round 2	0	F	6-1	Maryjane	Nava	RFK	Delilah	Carmargo	Liberty
+girls	125	417	Champ. Round 2	0	F	5-0	Camila	Amezcua	Farmersville	Trinity	Cordray	Foothill
+girls	125	418	Cons. Round 1	1	F	7-0	Aislin	Perez	Delano	Itezl	Lopez	Ridgeview
+girls	125	579	Cons. Round 2	1	F	9-0	Trinity	Cordray	Foothill	Vanessa	Anaya	Farmersville
+girls	125	580	Cons. Round 2	1	F	7-0	Maria	Canales	Mendota	Valerie	Gallardo	East
+girls	125	581	Cons. Round 2	1	F	3-0	MAKAYLA	CELIO	South	Aislin	Perez	Delano
+girls	125	582	Cons. Round 2	1	D	9-4	Nathalie	Munoz	Bakersfield HS	Flores	Martinez Valeria	Bakersfield HS
+girls	125	583	Cons. Round 2	1	F	9-3	Isabelle	Smith	Bakerfield Christian	Sam	Davidson	Kern Valley
+girls	125	773	Quarterfinal	0	F	3-0	Violet	Vargas	Frontier	Savannah	Walker	Tehachapi
+girls	125	774	Quarterfinal	0	D	15-13	Elizabeth	Bagby	Independence	Laney	Ortiz Lopez	Centenneial
+girls	125	775	Quarterfinal	0	F	3-0	Mallory	Bordan	Atascadero	Penelope	Dean	Liberty
+girls	125	776	Quarterfinal	0	F	4-6	Camila	Amezcua	Farmersville	Maryjane	Nava	RFK
+girls	125	777	Cons. Round 3	1	F	7-0	Delilah	Carmargo	Liberty	Trinity	Cordray	Foothill
+girls	125	778	Cons. Round 3	1	F	3-0	Maria	Canales	Mendota	Yaretzi	Garcia	Wasco
+girls	125	779	Cons. Round 3	1	F	2-5	MAKAYLA	CELIO	South	Grace	Nevarez-Tapia	Centenneial
+girls	125	780	Cons. Round 3	1	F	7-7	Nathalie	Munoz	Bakersfield HS	Isabelle	Smith	Bakerfield Christian
+girls	125	837	Cons. Round 4	1	F	2-3	Delilah	Carmargo	Liberty	Laney	Ortiz Lopez	Centenneial
+girls	125	838	Cons. Round 4	1	F	6-0	Savannah	Walker	Tehachapi	Maria	Canales	Mendota
+girls	125	839	Cons. Round 4	1	F	2-11	Maryjane	Nava	RFK	MAKAYLA	CELIO	South
+girls	125	840	Cons. Round 4	1	F	6-0	Penelope	Dean	Liberty	Nathalie	Munoz	Bakersfield HS
+girls	125	863	Semifinal	0	F	3-0	Violet	Vargas	Frontier	Elizabeth	Bagby	Independence
+girls	125	864	Semifinal	0	F	12-4	Mallory	Bordan	Atascadero	Camila	Amezcua	Farmersville
+girls	125	883	Cons. Round 5	1	F	3-0	Savannah	Walker	Tehachapi	Delilah	Carmargo	Liberty
+girls	125	884	Cons. Round 5	1	FF	0-0	Penelope	Dean	Liberty	Maryjane	Nava	RFK
+girls	125	902	Cons. Semi	1	F	3-0	Savannah	Walker	Tehachapi	Camila	Amezcua	Farmersville
+girls	125	903	Cons. Semi	1	F	3-0	Penelope	Dean	Liberty	Elizabeth	Bagby	Independence
+girls	125	922	1st Place Match	0	F	3-0	Violet	Vargas	Frontier	Mallory	Bordan	Atascadero
+girls	125	938	3rd Place Match	1	D	23-19	Savannah	Walker	Tehachapi	Penelope	Dean	Liberty
+girls	125	939	5th Place Match	1	F	6-1	Camila	Amezcua	Farmersville	Elizabeth	Bagby	Independence
+girls	130	157	Champ. Round 1	0	F	2-6	Aundrey	Bernal	North HS	Zamantha	Diaz Ramos	San Luis Obispo HS
+girls	130	158	Champ. Round 1	0	F	3-0	Estefania	Zuniga	Ridgeview	Brooke	Bentley	Frontier
+girls	130	159	Champ. Round 1	0	F	2-7	Rosas	Neftali	Bakersfield HS	Zoey	James	Highland
+girls	130	160	Champ. Round 1	0	F	3-0	Daiscrister	Paz	Mira Monte	Jordyn	Floyd	Woodlake
+girls	130	161	Champ. Round 1	0	F	3-0	Natalie	Lora Diaz	Mendota	Abigayle	Cook	Tehachapi
+girls	130	419	Champ. Round 2	0	F	3-0	Khloe	Furlong	Selma	Jordynn	Cleveland	Kern Valley
+girls	130	420	Champ. Round 2	0	F	3-0	Jaylene	Rocha	Highland	Aundrey	Bernal	North
+girls	130	421	Champ. Round 2	0	F	3-1	Lily	Smith	North	Estefania	Zuniga	Ridgeview
+girls	130	422	Champ. Round 2	0	F	0-0	Elaina	Romero	West	Lola	Rodriguez	Garces
+girls	130	423	Champ. Round 2	0	F	16-3	Mila	Melgoza	Liberty	Rosas	Neftali	Bakersfield HS
+girls	130	424	Champ. Round 2	0	F	2-3	Daiscrister	Paz	Mira Monte	Natalie	Lora Diaz	Mendota
+girls	130	425	Champ. Round 2	0	F	3-3	Karla	Juarez	East	Shylynn	Rodeen	Liberty
+girls	130	426	Champ. Round 2	0	F	3-1	Kaylee	Cerda	Centenneial	Aaliyah	Alvarez	Farmersville
+girls	130	427	Cons. Round 1	1	F	3-0	Abigayle	Cook	Tehachapi	Jordyn	Floyd	Woodlake
+girls	130	584	Cons. Round 2	1	F	3-0	Shylynn	Rodeen	Liberty	Zamantha	Diaz Ramos	SLO
+girls	130	585	Cons. Round 2	1	F	3-0	Natalie	Lora Diaz	Mendota	Brooke	Bentley	Frontier
+girls	130	586	Cons. Round 2	1	F	10-0	Lola	Rodriguez	Garces	Zoey	James	Highland
+girls	130	587	Cons. Round 2	1	F	3-0	Abigayle	Cook	Tehachapi	Estefania	Zuniga	Ridgeview
+girls	130	781	Quarterfinal	0	F	3-0	Khloe	Furlong	Selma	Jaylene	Rocha	Highland
+girls	130	782	Quarterfinal	0	F	7-0	Elaina	Romero	West	Lily	Smith	North
+girls	130	783	Quarterfinal	0	F	2-9	Mila	Melgoza	Liberty	Daiscrister	Paz	Mira Monte
+girls	130	784	Quarterfinal	0	F	7-0	Kaylee	Cerda	Centenneial	Karla	Juarez	East
+girls	130	785	Cons. Round 3	1	F	0-0	Shylynn	Rodeen	Liberty	Aaliyah	Alvarez	Farmersville
+girls	130	786	Cons. Round 3	1	F	3-0	Natalie	Lora Diaz	Mendota	Rosas	Neftali	Bakersfield HS
+girls	130	787	Cons. Round 3	1	F	2-7	Abigayle	Cook	Tehachapi	Lola	Rodriguez	Garces
+girls	130	788	Cons. Round 3	1	F	3-0	Aundrey	Bernal	North	Jordynn	Cleveland	Kern Valley
+girls	130	841	Cons. Round 4	1	F	10-0	Shylynn	Rodeen	Liberty	Lily	Smith	North
+girls	130	842	Cons. Round 4	1	F	6-3	Natalie	Lora Diaz	Mendota	Jaylene	Rocha	Highland
+girls	130	843	Cons. Round 4	1	F	5-0	Abigayle	Cook	Tehachapi	Karla	Juarez	East
+girls	130	844	Cons. Round 4	1	F	3-0	Daiscrister	Paz	Mira Monte	Aundrey	Bernal	North
+girls	130	865	Semifinal	0	F	3-0	Khloe	Furlong	Selma	Elaina	Romero	West
+girls	130	866	Semifinal	0	F	9-5	Kaylee	Cerda	Centenneial	Mila	Melgoza	Liberty
+girls	130	885	Cons. Round 5	1	F	11-1	Natalie	Lora Diaz	Mendota	Shylynn	Rodeen	Liberty
+girls	130	886	Cons. Round 5	1	F	3-3	Abigayle	Cook	Tehachapi	Daiscrister	Paz	Mira Monte
+girls	130	925	1st Place Match	0	F	3-0	Khloe	Furlong	Selma	Kaylee	Cerda	Centenneial
+girls	130	940	3rd Place Match	1	F	6-0	Mila	Melgoza	Liberty	Elaina	Romero	West
+girls	135	174	Champ. Round 1	0	FF	0-0	Addisyn	Masullo	Atascadero	Sterling	Vasquez	Bakersfield HS
+girls	135	175	Champ. Round 1	0	F	3-0	Kindle	Birdwell	Strathmore HS	Cecilia	Gonzalez	Woodlake HS
+girls	135	176	Champ. Round 1	0	F	0-0	Taylor	Lee	Garces	Sophia	Gutierrez	Shafter HS
+girls	135	177	Champ. Round 1	0	F	7-0	Jacquelyn	Demacabalin	RFK Delano	Violeta	Abarca	Shafter HS
+girls	135	178	Champ. Round 1	0	T	16-1	Mia	Hernandez-Gonzalez	Mendota	Guadalupe	Bautista	Foothill
+girls	135	179	Champ. Round 1	0	F	3-0	Leonnie	Martinez	Selma	Brianna	Alvarez	Foothill
+girls	135	180	Champ. Round 1	0	F	8-0	Olivia	Watts	Liberty	Evelyn	Huess	Independence
+girls	135	455	Quarterfinal	0	F	5-0	Addisyn	Masullo	Atascadero	Kindle	Birdwell	Strathmore
+girls	135	456	Quarterfinal	0	F	0-0	Taylor	Lee	Garces	Samantha	Gonzalez	McFarland
+girls	135	457	Quarterfinal	0	F	3-0	Jacquelyn	Demacabalin	RFK	Mia	Hernandez-Gonzalez	Mendota
+girls	135	458	Quarterfinal	0	F	3-0	Olivia	Watts	Liberty	Leonnie	Martinez	Selma
+girls	135	459	Cons. Round 1	1	F	3-0	Sterling	Vasquez	Bakersfield HS	Cecilia	Gonzalez	Woodlake HS
+girls	135	460	Cons. Round 1	1	F	10-9	Guadalupe	Bautista	Foothill	Violeta	Abarca	Shafter HS
+girls	135	461	Cons. Round 1	1	F	6-3	Evelyn	Huess	Independence	Brianna	Alvarez	Foothill
+girls	135	789	Semifinal	0	F	14-0	Addisyn	Masullo	Atascadero	Taylor	Lee	Garces
+girls	135	790	Semifinal	0	F	2-4	Jacquelyn	Demacabalin	RFK	Olivia	Watts	Liberty
+girls	135	791	Cons. Round 3	1	D	4-3	Sterling	Vasquez	Bakersfield HS	Mia	Hernandez-Gonzalez	Mendota
+girls	135	792	Cons. Round 3	1	F	5-2	Evelyn	Huess	Independence	Guadalupe	Bautista	Foothill
+girls	135	816	Cons. Semi	1	FF	0-0	Evelyn	Huess	Independence	Olivia	Watts	Liberty
+girls	135	825	Cons. Semi	1	D	5-2	Sterling	Vasquez	Bakersfield HS	Taylor	Lee	Garces
+girls	135	825	Cons. Round 2	1	F	3-0	Sterling	Vasquez	Bakersfield HS	Leonnie	Martinez	Selma
+girls	135	826	Cons. Round 2	1	F	6-0	Mia	Hernandez-Gonzalez	Mendota	Sophia	Gutierrez	Shafter HS
+girls	135	827	Cons. Round 2	1	F	8-6	Guadalupe	Bautista	Foothill	Samantha	Gonzalez	McFarland
+girls	135	828	Cons. Round 2	1	F	6-5	Evelyn	Huess	Independence	Kindle	Birdwell	Strathmore
+girls	135	845	1st Place Match	0	F	7-3	Jacquelyn	Demacabalin	RFK	Addisyn	Masullo	Atascadero
+girls	135	846	3rd Place Match	1	F	0-0	Sterling	Vasquez	Bakersfield HS	Evelyn	Huess	Independence
+girls	135	847	5th Place Match	1	FF	0-0	Taylor	Lee	Garces	Olivia	Watts	Liberty
+girls	140	162	Champ. Round 1	0	F	14-0	Elizabeth	Coates	Tehachapi	Amy	Kirk	Rosamond HS
+girls	140	163	Champ. Round 1	0	F	3-0	Saydee	Gutierrez	Centenneial	Karah	Rodriguez	Highland
+girls	140	164	Champ. Round 1	0	F	3-0	Evony	Garcia	Farmersville	Carolina	Hernandez	Shafter HS
+girls	140	165	Champ. Round 1	0	F	5-0	Karla	Garcia	Granite	Evangeline	Estrada	Independence
+girls	140	166	Champ. Round 1	0	F	3-0	Layla	Douglass	Ridgeview	Fernanda	Vale	Shafter HS
+girls	140	167	Champ. Round 1	0	F	3-0	Justine	Jaime	Atascadero	Aurelia	Cook	Tehachapi
+girls	140	168	Champ. Round 1	0	F	12-1	Italy	Cabrera	Frontier	ANALI	CARDENAS	South
+girls	140	428	Champ. Round 2	0	F	7-0	Kisha	Magana	Mira Monte	Saydee	Gutierrez	Centenneial
+girls	140	429	Champ. Round 2	0	F	3-0	Genesis	Zamora	Strathmore	Karla	Garcia	Granite
+girls	140	430	Champ. Round 2	0	F	3-0	Ayda	Caudillo	Independence	Kimberly	Monroy	Selma
+girls	140	431	Champ. Round 2	0	F	3-0	Layla	Douglass	Ridgeview	Amy	Kirk	Rosamond HS
+girls	140	432	Champ. Round 2	0	F	3-0	Justine	Jaime	Atascadero	Paola	Hernandez	Ridgeview
+girls	140	433	Champ. Round 2	0	D	8-5	Alizza	Jimenez	Liberty	Italy	Cabrera	Frontier
+girls	140	588	Cons. Round 2	1	FF	0-0	Italy	Cabrera	Frontier	Amy	Kirk	Rosamond HS
+girls	140	589	Cons. Round 2	1	F	10-0	Paola	Hernandez	Ridgeview	Karah	Rodriguez	Highland
+girls	140	590	Cons. Round 2	1	FF	0-0	Carolina	Hernandez	Shafter HS	Amy	Kirk	Rosamond HS
+girls	140	591	Cons. Round 2	1	F	5-2	Kimberly	Monroy	Selma	Evangeline	Estrada	Independence
+girls	140	592	Cons. Round 2	1	INJ	0-0	Aurelia	Cook	Tehachapi	Saydee	Gutierrez	Centenneial
+girls	140	793	Quarterfinal	0	F	9-0	Elizabeth	Coates	Tehachapi	Kisha	Magana	Mira Monte
+girls	140	794	Quarterfinal	0	F	5-0	Genesis	Zamora	Strathmore	Evony	Garcia	Farmersville
+girls	140	795	Quarterfinal	0	F	7-0	Ayda	Caudillo	Independence	Layla	Douglass	Ridgeview
+girls	140	796	Quarterfinal	0	F	5-3	Alizza	Jimenez	Liberty	Justine	Jaime	Atascadero
+girls	140	797	Cons. Round 3	1	F	3-0	Italy	Cabrera	Frontier	Paola	Hernandez	Ridgeview
+girls	140	798	Cons. Round 3	1	F	3-7	Kimberly	Monroy	Selma	Carolina	Hernandez	Shafter HS
+girls	140	799	Cons. Round 3	1	F	3-0	Karla	Garcia	Granite	Fernanda	Vale	Shafter HS
+girls	140	800	Cons. Round 3	1	F	9-4	Aurelia	Cook	Tehachapi	ANALI	CARDENAS	South
+girls	140	845	Cons. Round 4	1	F	3-0	Italy	Cabrera	Frontier	Evony	Garcia	Farmersville
+girls	140	846	Cons. Round 4	1	F	0-3	Kimberly	Monroy	Selma	Kisha	Magana	Mira Monte
+girls	140	847	Cons. Round 4	1	F	3-0	Justine	Jaime	Atascadero	Karla	Garcia	Granite
+girls	140	855	Cons. Round 4	1	F	3-0	Aurelia	Cook	Tehachapi	Layla	Douglass	Ridgeview
+girls	140	867	Semifinal	0	INJ	0-0	Elizabeth	Coates	Tehachapi	Genesis	Zamora	Strathmore
+girls	140	868	Semifinal	0	F	1-3	Alizza	Jimenez	Liberty HS	Ayda	Caudillo	Independence
+girls	140	887	Cons. Round 5	1	F	9-0	Italy	Cabrera	Frontier	Kimberly	Monroy	Selma
+girls	140	888	Cons. Round 5	1	F	7-0	Justine	Jaime	Atascadero	Aurelia	Cook	Tehachapi
+girls	140	906	Cons. Semi	1	M	9-0	Ayda	Caudillo	Independence	Italy	Cabrera	Frontier
+girls	140	907	Cons. Semi	1	INJ	0-0	Justine	Jaime	Atascadero	Genesis	Zamora	Strathmore
+girls	140	928	1st Place Match	0	T	20-3	Elizabeth	Coates	Tehachapi	Alizza	Jimenez	Liberty
+girls	140	947	5th Place Match	1	FF	0-0	Genesis	Zamora	Strathmore	Italy	Cabrera	Frontier
+girls	145	181	Champ. Round 1	0	F	3-0	Paisley	Blanquette	Liberty HS	Aryanna	Armendariz	North HS
+girls	145	182	Champ. Round 1	0	F	3-1	Zaviah	Parker	Granite	Maria	Diaz	East
+girls	145	183	Champ. Round 1	0	T	15-0	Princess	Amezcua	Tehachapi	Audrey	Terell	Frontier
+girls	145	184	Champ. Round 1	0	F	3-0	Areli	Mendoza	Independence	Valerie	Morales-Magallanes	Ridgeview
+girls	145	462	Quarterfinal	0	F	7-0	Paisley	Blanquette	Liberty HS	Daniella	Canizlalez	West
+girls	145	463	Quarterfinal	0	F	2-3	Zaviah	Parker	Granite	Leena	Quezada	Foothill
+girls	145	464	Quarterfinal	0	T	15-0	Princess	Amezcua	Tehachapi	Makayla	Hernandez	Woodlake HS
+girls	145	465	Quarterfinal	0	F	3-0	Areli	Mendoza	Independence	Haretxy	Huante Beltran	Highland
+girls	145	801	Semifinal	0	F	6-0	Paisley	Blanquette	Liberty HS	Zaviah	Parker	Granite
+girls	145	802	Semifinal	0	F	3-0	Princess	Amezcua	Tehachapi	Areli	Mendoza	Independence
+girls	145	803	Cons. Round 3	1	F	11-3	Aryanna	Armendariz	North	Makayla	Hernandez	Woodlake HS
+girls	145	804	Cons. Round 3	1	F	2-11	Daniella	Canizlalez	West	Leena	Quezada	Foothill
+girls	145	815	Cons. Semi	1	F	3-0	Zaviah	Parker	Granite	Aryanna	Armendariz	North
+girls	145	820	Cons. Semi	1	F	2-3	Daniella	Canizlalez	West	Areli	Mendoza	Independence
+girls	145	829	Cons. Round 2	1	F	3-0	Aryanna	Armendariz	North	Haretxy	Huante Beltran	Highland
+girls	145	830	Cons. Round 2	1	F	6-3	Makayla	Hernandez	Woodlake HS	Maria	Diaz	East
+girls	145	831	Cons. Round 2	1	F	12-1	Leena	Quezada	Foothill	Audrey	Terell	Frontier
+girls	145	832	Cons. Round 2	1	F	3-1	Daniella	Canizlalez	West	Valerie	Morales-Magallanes	Ridgeview
+girls	145	848	1st Place Match	0	F	6-1	Princess	Amezcua	Tehachapi	Paisley	Blanquette	Liberty HS
+girls	145	849	3rd Place Match	1	F	0-0	Zaviah	Parker	Granite	Daniella	Canizlalez	West
+girls	145	850	5th Place Match	1	F	0-0	Areli	Mendoza	Independence	Aryanna	Armendariz	North
+girls	155	169	Champ. Round 1	0	F	3-3	Ailyn	Becerra	Bakersfield HS	Cesia	Gomez	Mendota
+girls	155	170	Champ. Round 1	0	F	2-3	Nazeli	Cameron	Frontier	Leah	C Garcia	McFarland
+girls	155	171	Champ. Round 1	0	F	0-0	Aileen	Ceballos	Farmersville	Hailey	Duran	RFK Delano
+girls	155	172	Champ. Round 1	0	F	2-7	Fernanda	Salazar	Liberty HS	Emma	Rodriguez	Centenneial
+girls	155	173	Champ. Round 1	0	F	5-0	Hazel	Stuck	Highland	Vianney	Trejo	Mendota
+girls	155	434	Champ. Round 2	0	F	3-0	Joselynn	Luna	Selma	Ailyn	Becerra	Bakersfield HS
+girls	155	435	Champ. Round 2	0	F	4-3	RYLEIGH	DAVIS	South	Zoe	Perfect	Kern Valley
+girls	155	436	Champ. Round 2	0	F	0-3	Jessenia	Salazar	Foothill	Kendall	Calton	Frontier
+girls	155	437	Champ. Round 2	0	F	3-0	Joy	Clancy	Tehachapi	Nazeli	Cameron	Frontier
+girls	155	438	Champ. Round 2	0	F	0-0	Isabella	Rodriguez	Independence	Yvette	Perez	Shafter HS
+girls	155	439	Champ. Round 2	0	F	3-0	Fernanda	Salazar	Liberty HS	Aileen	Ceballos	Farmersville
+girls	155	440	Champ. Round 2	0	F	3-0	Violet	Sinnock	Liberty HS	Hazel	Stuck	Highland
+girls	155	441	Champ. Round 2	0	F	15-1	Alandra	Martinez	Strathmore	Dabrowski	Lenie	Bakersfield HS
+girls	155	442	Cons. Round 1	1	F	7-2	Emma	Rodriguez	Centenneial	Hailey	Duran	RFK
+girls	155	593	Cons. Round 2	1	F	5-0	Dabrowski	Lenie	Bakersfield HS	Cesia	Gomez	Mendota
+girls	155	594	Cons. Round 2	1	F	3-3	Yvette	Perez	Shafter HS	Leah	C Garcia	McFarland
+girls	155	595	Cons. Round 2	1	F	3-0	Emma	Rodriguez	Centenneial	Kendall	Calton	Frontier
+girls	155	596	Cons. Round 2	1	F	3-1	Vianney	Trejo	Mendota	Zoe	Perfect	Kern Valley
+girls	155	805	Quarterfinal	0	F	3-0	Joselynn	Luna	Selma	RYLEIGH	DAVIS	South
+girls	155	806	Quarterfinal	0	F	3-0	Jessenia	Salazar	Foothill	Joy	Clancy	Tehachapi
+girls	155	807	Quarterfinal	0	F	3-1	Isabella	Rodriguez	Independence	Fernanda	Salazar	Liberty HS
+girls	155	808	Quarterfinal	0	F	0-0	Alandra	Martinez	Strathmore	Violet	Sinnock	Liberty HS
+girls	155	809	Cons. Round 3	1	F	6-10	Dabrowski	Lenie	Bakersfield HS	Hazel	Stuck	Highland
+girls	155	810	Cons. Round 3	1	F	1-4	Aileen	Ceballos	Farmersville	Yvette	Perez	Shafter HS
+girls	155	811	Cons. Round 3	1	F	0-1	Emma	Rodriguez	Centenneial	Nazeli	Cameron	Frontier
+girls	155	812	Cons. Round 3	1	F	0-0	Ailyn	Becerra	Bakersfield HS	Vianney	Trejo	Mendota
+girls	155	849	Cons. Round 4	1	F	3-0	Joy	Clancy	Tehachapi	Dabrowski	Lenie	Bakersfield HS
+girls	155	850	Cons. Round 4	1	F	5-1	RYLEIGH	DAVIS	South	Aileen	Ceballos	Farmersville
+girls	155	851	Cons. Round 4	1	F	3-0	Violet	Sinnock	Liberty HS	Emma	Rodriguez	Centenneial
+girls	155	852	Cons. Round 4	1	F	0-0	Ailyn	Becerra	Bakersfield HS	Fernanda	Salazar	Liberty HS
+girls	155	869	Semifinal	0	F	5-6	Joselynn	Luna	Selma	Jessenia	Salazar	Foothill
+girls	155	870	Semifinal	0	F	2-7	Alandra	Martinez	Strathmore	Isabella	Rodriguez	Independence
+girls	155	888	Cons. Round 5	1	F	0-3	Joy	Clancy	Tehachapi	RYLEIGH	DAVIS	South
+girls	155	889	Cons. Round 5	1	F	2-0	Violet	Sinnock	Liberty HS	Ailyn	Becerra	Bakersfield HS
+girls	155	908	Cons. Semi	1	F	4-0	Joy	Clancy	Tehachapi	Isabella	Rodriguez	Independence
+girls	155	909	Cons. Semi	1	F	0-0	Jessenia	Salazar	Foothill	Violet	Sinnock	Liberty HS
+girls	155	931	1st Place Match	0	F	3-0	Joselynn	Luna	Selma	Alandra	Martinez	Strathmore
+girls	155	948	3rd Place Match	1	INJ	12-3	Jessenia	Salazar	Foothill	Joy	Clancy	Tehachapi
+girls	155	949	5th Place Match	1	F	3-0	Violet	Sinnock	Liberty HS	Isabella	Rodriguez	Independence
+girls	170	185	Champ. Round 1	0	F	3-0	Harmony	Sefo	Independence	Daisy	Vasquez	McFarland
+girls	170	186	Champ. Round 1	0	F	3-1	Rosalie	Romero	West HS	Jaslene	Velasquez	Centenneial
+girls	170	187	Champ. Round 1	0	F	2-3	Jillian	Uzzi	Atascadero	Kylee	Martinez	Highland
+girls	170	188	Champ. Round 1	0	F	0-4	Ryan	Sellers	Kern Valley	Lilana	Quinane	Highland
+girls	170	189	Champ. Round 1	0	F	0-0	Tallie	Dollan	Liberty HS	Ambriz	Jimenez Isabella	Bakersfield HS
+girls	170	466	Quarterfinal	0	F	3-0	Harmony	Sefo	Independence	Destiney	Aldape	Farmersville
+girls	170	467	Quarterfinal	0	F	3-2	Rosalie	Romero	West	Jamiyah	Flores	Highland
+girls	170	468	Quarterfinal	0	F	3-0	Jillian	Uzzi	Atascadero	Kayla	Aguilar Sanchez	Independence
+girls	170	469	Quarterfinal	0	F	5-0	Tallie	Dollan	Liberty HS	Ryan	Sellers	Kern Valley
+girls	170	470	Cons. Round 1	1	F	3-0	Ambriz	Jimenez Isabella	Bakersfield HS	Lilana	Quinane	Highland
+girls	170	813	Semifinal	0	M	16-3	Harmony	Sefo	Independence	Rosalie	Romero	West
+girls	170	814	Semifinal	0	F	6-0	Tallie	Dollan	Liberty HS	Jillian	Uzzi	Atascadero
+girls	170	815	Cons. Round 3	1	F	6-0	Jaslene	Velasquez	Centenneial	Daisy	Vasquez	McFarland
+girls	170	816	Cons. Round 3	1	F	10-0	Ambriz	Jimenez Isabella	Bakersfield HS	Jamiyah	Flores	Highland
+girls	170	833	Cons. Round 2	1	INJ	0-0	Daisy	Vasquez	McFarland	Ryan	Sellers	Kern Valley
+girls	170	834	Cons. Round 2	1	F	2-0	Jaslene	Velasquez	Centenneial	Kayla	Aguilar Sanchez	Independence
+girls	170	835	Cons. Semi	1	F	3-0	Ambriz	Jimenez Isabella	Bakersfield HS	Jillian	Uzzi	Atascadero
+girls	170	835	Cons. Round 2	1	F	7-5	Jamiyah	Flores	Highland	Kylee	Martinez	Highland
+girls	170	836	Cons. Round 2	1	F	5-0	Ambriz	Jimenez Isabella	Bakersfield HS	Destiney	Aldape	Farmersville
+girls	170	842	Cons. Semi	1	F	9-1	Rosalie	Romero	West	Jaslene	Velasquez	Centenneial
+girls	170	851	1st Place Match	0	F	3-0	Harmony	Sefo	Independence	Tallie	Dollan	Liberty HS
+girls	170	852	3rd Place Match	1	F	6-0	Ambriz	Jimenez Isabella	Bakersfield HS	Rosalie	Romero	West
+girls	170	853	5th Place Match	1	F	0-0	Jillian	Uzzi	Atascadero	Jaslene	Velasquez	Centenneial
+girls	190	190	Champ. Round 1	0	F	3-0	Angelina	Miranda	Frontier	Elana	Resendez	Wasco
+girls	190	191	Champ. Round 1	0	F	4-9	Eliza	Chavez	Bakersfield HS	Peyton	Olinger	Centenneial
+girls	190	192	Champ. Round 1	0	F	3-0	Yuli	Munoz	Centenneial	Zoey	Smith	Shafter HS
+girls	190	193	Champ. Round 1	0	F	0-0	Viveanna	Vega	Highland	Records	Eva	Bakersfield HS
+girls	190	194	Champ. Round 1	0	F	3-0	Abigail	Johns	North HS	Jaylene	Loza	Liberty HS
+girls	190	195	Champ. Round 1	0	F	6-1	Emily	Ramirez	Independence	Dayna	Pineda	RFK Delano
+girls	190	196	Champ. Round 1	0	F	0-0	Leanne	Zavala	Mendota	Kaitlyn	Lopez	Selma HS
+girls	190	471	Quarterfinal	0	F	10-0	Angelina	Miranda	Frontier	Regina	Davis	Centenneial
+girls	190	472	Quarterfinal	0	D	1-0	Yuli	Munoz	Centenneial	Eliza	Chavez	Bakersfield HS
+girls	190	473	Quarterfinal	0	F	3-0	Viveanna	Vega	Highland	Abigail	Johns	North
+girls	190	474	Quarterfinal	0	F	3-0	Leanne	Zavala	Mendota	Emily	Ramirez	Independence
+girls	190	475	Cons. Round 1	1	F	9-0	Peyton	Olinger	Centenneial	Zoey	Smith	Shafter HS
+girls	190	476	Cons. Round 1	1	F	4-0	Jaylene	Loza	Liberty HS	Records	Eva	Bakersfield HS
+girls	190	477	Cons. Round 1	1	FF	0-0	Dayna	Pineda	RFK	Kaitlyn	Lopez	Selma
+girls	190	817	Semifinal	0	F	3-0	Yuli	Munoz	Centenneial	Angelina	Miranda	Frontier
+girls	190	818	Semifinal	0	F	3-0	Leanne	Zavala	Mendota	Viveanna	Vega	Highland
+girls	190	819	Cons. Round 3	1	T	17-0	Abigail	Johns	North	Emily	Ramirez	Independence
+girls	190	820	Cons. Round 3	1	D	4-2	Eliza	Chavez	Bakersfield HS	Regina	Davis	Centenneial
+girls	190	836	Cons. Semi	1	F	9-0	Angelina	Miranda	Frontier	Abigail	Johns	North
+girls	190	837	Cons. Round 2	1	F	3-0	Emily	Ramirez	Independence	Elana	Resendez	Wasco
+girls	190	838	Cons. Round 2	1	F	7-0	Abigail	Johns	North	Peyton	Olinger	Centenneial
+girls	190	839	Cons. Round 2	1	F	0-0	Eliza	Chavez	Bakersfield HS	Jaylene	Loza	Liberty HS
+girls	190	840	Cons. Round 2	1	F	6-1	Regina	Davis	Centenneial	Dayna	Pineda	RFK
+girls	190	845	Cons. Semi	1	F	2-0	Viveanna	Vega	Highland	Eliza	Chavez	Bakersfield HS
+girls	190	854	1st Place Match	0	F	2-3	Leanne	Zavala	Mendota	Yuli	Munoz	Centenneial
+girls	190	855	3rd Place Match	1	F	0-3	Angelina	Miranda	Frontier	Viveanna	Vega	Highland
+girls	190	856	5th Place Match	1	F	7-0	Eliza	Chavez	Bakersfield HS	Abigail	Johns	North
+girls	235	197	Champ. Round 1	0	F	3-0	Anny	Loden	Atascadero	Valentina	Vega	Highland
+girls	235	198	Champ. Round 1	0	F	7-0	Aguayo	Dayanna	Bakersfield HS	Celeste	Vasquez	Ridgeview
+girls	235	199	Champ. Round 1	0	F	3-0	Kelsi	Westerby	Tehachapi	Brigette	Calvo	Selma HS
+girls	235	200	Champ. Round 1	0	F	7-0	Brylyn	Bell	North HS	Reese	Shaddy	Independence
+girls	235	201	Champ. Round 1	0	F	3-0	Annabell	Sanchez	Centenneial	Adilene	Flores	Frontier
+girls	235	202	Champ. Round 1	0	F	3-0	Roxana	Canedo	Ridgeview	Isabel	Gonzales	Kern Valley
+girls	235	203	Champ. Round 1	0	F	0-0	Stacy	Ramirez	Independence	Jazmin	Beltran	Shafter HS
+girls	235	478	Quarterfinal	0	F	2-3	Emma	Coots	Liberty HS	Anny	Loden	Atascadero
+girls	235	479	Quarterfinal	0	F	5-0	Aguayo	Dayanna	Bakersfield HS	Kelsi	Westerby	Tehachapi
+girls	235	480	Quarterfinal	0	F	3-0	Brylyn	Bell	North	Annabell	Sanchez	Centenneial
+girls	235	481	Quarterfinal	0	F	3-0	Roxana	Canedo	Ridgeview	Stacy	Ramirez	Independence
+girls	235	482	Cons. Round 1	1	F	3-0	Celeste	Vasquez	Ridgeview	Brigette	Calvo	Selma
+girls	235	483	Cons. Round 1	1	F	4-4	Reese	Shaddy	Independence	Adilene	Flores	Frontier
+girls	235	484	Cons. Round 1	1	F	5-0	Jazmin	Beltran	Shafter HS	Isabel	Gonzales	Kern Valley
+girls	235	821	Semifinal	0	F	3-0	Aguayo	Dayanna	Bakersfield HS	Emma	Coots	Liberty HS
+girls	235	822	Semifinal	0	F	6-2	Roxana	Canedo	Ridgeview	Brylyn	Bell	North
+girls	235	823	Cons. Round 3	1	F	10-0	Celeste	Vasquez	Ridgeview	Stacy	Ramirez	Independence
+girls	235	824	Cons. Round 3	1	F	3-0	Kelsi	Westerby	Tehachapi	Anny	Loden	Atascadero
+girls	235	841	Cons. Round 2	1	F	3-0	Stacy	Ramirez	Independence	Valentina	Vega	Highland
+girls	235	842	Cons. Round 2	1	F	10-0	Celeste	Vasquez	Ridgeview	Annabell	Sanchez	Centenneial
+girls	235	843	Cons. Round 2	1	F	3-0	Kelsi	Westerby	Tehachapi	Reese	Shaddy	Independence
+girls	235	844	Cons. Round 2	1	F	3-0	Anny	Loden	Atascadero	Jazmin	Beltran	Shafter HS
+girls	235	845	Cons. Semi	1	F	3-0	Emma	Coots	Liberty HS	Celeste	Vasquez	Ridgeview
+girls	235	846	Cons. Semi	1	M	14-2	Brylyn	Bell	North	Kelsi	Westerby	Tehachapi
+girls	235	857	1st Place Match	0	F	3-0	Aguayo	Dayanna	Bakersfield HS	Roxana	Canedo	Ridgeview
+girls	235	858	3rd Place Match	1	F	12-1	Brylyn	Bell	North	Emma	Coots	Liberty HS
+girls	235	859	5th Place Match	1	F	0-0	Kelsi	Westerby	Tehachapi	Celeste	Vasquez	Ridgeview

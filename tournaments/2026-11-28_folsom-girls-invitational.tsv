@@ -1,0 +1,240 @@
+# event: 2026 Folsom HS Girls Invitational (Folsom High School‎, Folsom)
+# date: 2026-11-28
+# source: flowrestling event-hub 16326226, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	133	Round 1	0	F	3-0	Isabela	Fernandez	Elk Grove Senior	Syrenna	Martinez	Mcqueen
+girls	100	134	Round 1	0	F	6-3	Maliah	Escajeda	Mcqueen	Velah	Costello	Carson
+girls	100	193	Round 2	0	F	13-2	Pia	Hill	Folsom	Velah	Costello	Carson
+girls	100	194	Round 2	0	F	3-0	Isabela	Fernandez	Elk Grove Senior	Maliah	Escajeda	Mcqueen
+girls	100	271	Round 3	0	F	9-2	Pia	Hill	Folsom	Maliah	Escajeda	Mcqueen
+girls	100	272	Round 3	0	M	14-3	Syrenna	Martinez	Mcqueen	Velah	Costello	Carson
+girls	100	305	Round 4	0	F	6-1	Pia	Hill	Folsom	Syrenna	Martinez	Mcqueen
+girls	100	306	Round 4	0	F	3-0	Isabela	Fernandez	Elk Grove Senior	Velah	Costello	Carson
+girls	100	307	Round 5	0	M	18-4	Pia	Hill	Folsom	Isabela	Fernandez	Elk Grove Senior
+girls	100	308	Round 5	0	F	7-1	Maliah	Escajeda	Mcqueen	Syrenna	Martinez	Mcqueen
+girls	105	145	Quarterfinal	0	F	4-3	Valerie	Baeza	Elk Grove Senior	Wednesday	Padillia	Salinas
+girls	105	146	Quarterfinal	0	F	0-7	McKenzie	Eischen	Del Campo	Jalissa	Lopez	Folsom
+girls	105	230	Semifinal	0	F	3-0	Bronwynn	Garrett	Fernley	Valerie	Baeza	Elk Grove Senior
+girls	105	231	Semifinal	0	FF	0-0	Emily	Martinez	John H Pitman	McKenzie	Eischen	Del Campo
+girls	105	277	Cons. Semi	1	F	2-0	Jalissa	Lopez	Folsom	Valerie	Baeza	Elk Grove Senior
+girls	105	278	Cons. Semi	1	FF	0-0	Wednesday	Padillia	Salinas	McKenzie	Eischen	Del Campo
+girls	105	309	1st Place Match	0	T	17-2	Bronwynn	Garrett	Fernley	Emily	Martinez	John H Pitman
+girls	105	310	3rd Place Match	1	F	3-0	Jalissa	Lopez	Folsom	Wednesday	Padillia	Salinas
+girls	110	102	Champ. Round 1	0	F	3-0	Mariah	Gutierrez	Carson	Vanessa	Ramos	Biggs
+girls	110	103	Champ. Round 1	0	FF	0-0	ricci	ailes	Carson	Forfeit		Mcqueen
+girls	110	147	Quarterfinal	0	T	28-12	Mariah	Gutierrez	Carson	Kaiya	Longo	Davis Senior
+girls	110	148	Quarterfinal	0	F	7-4	Clara	De Oliveira Rosa	Woodcreek	Amelhia	Arpilleda	Armijo
+girls	110	149	Quarterfinal	0	T	16-0	Leona	Deleon	John H Pitman	Leah	Rodriguez	Roseville
+girls	110	150	Quarterfinal	0	F	3-0	ricci	ailes	Carson	Isabella	Fisher	Biggs
+girls	110	194	Cons. Round 2	1	F	11-1	Isabella	Fisher	Biggs	Vanessa	Ramos	Biggs
+girls	110	195	Cons. Round 2	1	FF	0-0	Kaiya	Longo	Davis Senior	Forfeit		Mcqueen
+girls	110	232	Semifinal	0	F	7-0	Clara	De Oliveira Rosa	Woodcreek	Mariah	Gutierrez	Carson
+girls	110	233	Semifinal	0	T	21-5	Leona	Deleon	John H Pitman	ricci	ailes	Carson
+girls	110	234	Cons. Round 3	1	F	5-2	Leah	Rodriguez	Roseville	Isabella	Fisher	Biggs
+girls	110	235	Cons. Round 3	1	F	19-13	Amelhia	Arpilleda	Armijo	Kaiya	Longo	Davis Senior
+girls	110	279	Cons. Semi	1	F	5-5	Leah	Rodriguez	Roseville	Mariah	Gutierrez	Carson
+girls	110	280	Cons. Semi	1	F	19-5	ricci	ailes	Carson	Amelhia	Arpilleda	Armijo
+girls	110	311	1st Place Match	0	F	3-0	Clara	De Oliveira Rosa	Woodcreek	Leona	Deleon	John H Pitman
+girls	110	312	3rd Place Match	1	T	16-0	ricci	ailes	Carson	Leah	Rodriguez	Roseville
+girls	115	103	Champ. Round 1	0	F	3-0	Maliyah	Sheeks	Mcqueen	Anali	Cano	El Dorado HS (Placerville)
+girls	115	104	Champ. Round 1	0	F	0-3	Isabella	Saldivar	Elk Grove Senior	Dayana	Nikrah	West Campus
+girls	115	151	Quarterfinal	0	F	9-2	Lily	Dizon	John H Pitman	Maliyah	Sheeks	Mcqueen
+girls	115	152	Quarterfinal	0	F	3-0	Camila	Remigio Garcia	Armijo	Lily	Phyapakdy	Hiram Johnson
+girls	115	153	Quarterfinal	0	F	3-0	Faith	Mhondo	Fernley	Abigail	Ortiz Meza	Napa
+girls	115	154	Quarterfinal	0	F	3-0	Makynlee	Cova	Wheatland High School	Isabella	Saldivar	Elk Grove Senior
+girls	115	196	Cons. Round 2	1	T	15-0	Isabella	Saldivar	Elk Grove Senior	Anali	Cano	El Dorado HS (Placerville)
+girls	115	197	Cons. Round 2	1	F	3-0	Maliyah	Sheeks	Mcqueen	Dayana	Nikrah	West Campus
+girls	115	236	Semifinal	0	F	13-4	Lily	Dizon	John H Pitman	Camila	Remigio Garcia	Armijo
+girls	115	237	Semifinal	0	F	7-0	Makynlee	Cova	Wheatland High School	Faith	Mhondo	Fernley
+girls	115	238	Cons. Round 3	1	F	11-0	Abigail	Ortiz Meza	Napa	Isabella	Saldivar	Elk Grove Senior
+girls	115	239	Cons. Round 3	1	D	7-4	Maliyah	Sheeks	Mcqueen	Lily	Phyapakdy	Hiram Johnson
+girls	115	281	Cons. Semi	1	F	10-0	Camila	Remigio Garcia	Armijo	Abigail	Ortiz Meza	Napa
+girls	115	282	Cons. Semi	1	F	2-12	Maliyah	Sheeks	Mcqueen	Faith	Mhondo	Fernley
+girls	115	313	1st Place Match	0	D	9-5	Lily	Dizon	John H Pitman	Makynlee	Cova	Wheatland High School
+girls	115	314	3rd Place Match	1	D	13-6	Camila	Remigio Garcia	Armijo	Maliyah	Sheeks	Mcqueen
+girls	120	106	Champ. Round 1	0	F	10-0	Madeline	Moralez	Elk Grove Senior	Anna	Berchanskaya	Rocklin
+girls	120	107	Champ. Round 1	0	F	3-0	Blessing	Mhondo	Fernley	Calli	Kahan	Ripon
+girls	120	108	Champ. Round 1	0	F	7-0	Kitty	Coca	Roseville	Kimber	Wright	Mcqueen
+girls	120	109	Champ. Round 1	0	T	20-3	Ahrieeyah	Blackwell	Woodcreek	Anabelle	Leija	Carson
+girls	120	110	Champ. Round 1	0	F	3-0	Savina	Villa	Elk Grove Senior	Olivia	McCurdy	Carson
+girls	120	111	Champ. Round 1	0	F	17-1	Isabella	Serrano	John H Pitman	Sophia	VanZandt	Nevada Union
+girls	120	155	Quarterfinal	0	F	16-2	Patricia	Bray	John H Pitman	Madeline	Moralez	Elk Grove Senior
+girls	120	156	Quarterfinal	0	F	5-3	Blessing	Mhondo	Fernley	Evelyn	Jones	El Dorado HS (Placerville)
+girls	120	157	Quarterfinal	0	M	8-0	Kitty	Coca	Roseville	Ahrieeyah	Blackwell	Woodcreek
+girls	120	158	Quarterfinal	0	M	14-1	Isabella	Serrano	John H Pitman	Savina	Villa	Elk Grove Senior
+girls	120	159	Cons. Round 1	1	F	3-0	Kimber	Wright	Mcqueen	Anabelle	Leija	Carson
+girls	120	160	Cons. Round 1	1	F	6-2	Sophia	VanZandt	Nevada Union	Olivia	McCurdy	Carson
+girls	120	198	Cons. Round 2	1	T	24-8	Savina	Villa	Elk Grove Senior	Anna	Berchanskaya	Rocklin
+girls	120	199	Cons. Round 2	1	F	3-0	Ahrieeyah	Blackwell	Woodcreek	Calli	Kahan	Ripon
+girls	120	200	Cons. Round 2	1	F	15-2	Evelyn	Jones	El Dorado HS (Placerville)	Kimber	Wright	Mcqueen
+girls	120	201	Cons. Round 2	1	F	3-0	Madeline	Moralez	Elk Grove Senior	Sophia	VanZandt	Nevada Union
+girls	120	240	Semifinal	0	F	15-2	Patricia	Bray	John H Pitman	Blessing	Mhondo	Fernley
+girls	120	241	Semifinal	0	D	3-0	Kitty	Coca	Roseville	Isabella	Serrano	John H Pitman
+girls	120	242	Cons. Round 3	1	D	15-12	Savina	Villa	Elk Grove Senior	Ahrieeyah	Blackwell	Woodcreek
+girls	120	243	Cons. Round 3	1	D	3-2	Madeline	Moralez	Elk Grove Senior	Evelyn	Jones	El Dorado HS (Placerville)
+girls	120	283	Cons. Semi	1	F	11-13	Savina	Villa	Elk Grove Senior	Blessing	Mhondo	Fernley
+girls	120	284	Cons. Semi	1	T	16-1	Isabella	Serrano	John H Pitman	Madeline	Moralez	Elk Grove Senior
+girls	120	315	1st Place Match	0	D	4-1	Patricia	Bray	John H Pitman	Kitty	Coca	Roseville
+girls	120	316	3rd Place Match	1	D	7-1	Isabella	Serrano	John H Pitman	Savina	Villa	Elk Grove Senior
+girls	125	112	Champ. Round 1	0	F	3-0	Han	Son	Hiram Johnson	Auburn	Jones	Carson
+girls	125	162	Quarterfinal	0	F	6-1	Sophia	Dacoco	John H Pitman	Han	Son	Hiram Johnson
+girls	125	163	Quarterfinal	0	F	3-0	Kaileia	Marie McFarland	Folsom	Karisma	Dowdell	Mcqueen
+girls	125	164	Quarterfinal	0	F	8-1	MICAH	NORRIS	Reed	Fiona	Aronson	Mcqueen
+girls	125	165	Quarterfinal	0	F	7-0	Amberley	Clifton	Salinas	Magabi	Tale-Tzapinol	Oakmont
+girls	125	202	Cons. Round 2	1	F	3-0	Auburn	Jones	Carson	Magabi	Tale-Tzapinol	Oakmont
+girls	125	244	Semifinal	0	F	3-0	Sophia	Dacoco	John H Pitman	Kaileia	Marie McFarland	Folsom
+girls	125	245	Semifinal	0	F	11-5	Amberley	Clifton	Salinas	MICAH	NORRIS	Reed
+girls	125	246	Cons. Round 3	1	F	10-0	Fiona	Aronson	Mcqueen	Auburn	Jones	Carson
+girls	125	247	Cons. Round 3	1	F	6-0	Karisma	Dowdell	Mcqueen	Han	Son	Hiram Johnson
+girls	125	285	Cons. Semi	1	F	3-0	Kaileia	Marie McFarland	Folsom	Fiona	Aronson	Mcqueen
+girls	125	286	Cons. Semi	1	F	4-3	MICAH	NORRIS	Reed	Karisma	Dowdell	Mcqueen
+girls	125	317	1st Place Match	0	F	12-2	Sophia	Dacoco	John H Pitman	Amberley	Clifton	Salinas
+girls	125	318	3rd Place Match	1	F	10-0	Kaileia	Marie McFarland	Folsom	MICAH	NORRIS	Reed
+girls	130	113	Champ. Round 1	0	F	9-0	Annika	Scott	Folsom	Randee	Bouteiller	Reed
+girls	130	114	Champ. Round 1	0	F	3-0	Leila	Avalos	John H Pitman	Adalynn	Deputy	Mcqueen
+girls	130	166	Quarterfinal	0	F	7-0	Annika	Scott	Folsom	Gishel	Gumba	Armijo
+girls	130	167	Quarterfinal	0	F	11-2	Audrey	Greco	Del Campo	Sophia	Torres	Mcqueen
+girls	130	168	Quarterfinal	0	F	12-7	Praiya	Yurachart	Del Campo	Isabelle	Perroud	Davis Senior
+girls	130	169	Quarterfinal	0	F	7-0	Leila	Avalos	John H Pitman	Maycee	Brenner	El Dorado HS (Placerville)
+girls	130	203	Cons. Round 2	1	F	13-1	Randee	Bouteiller	Reed	Maycee	Brenner	El Dorado HS (Placerville)
+girls	130	204	Cons. Round 2	1	F	9-1	Adalynn	Deputy	Mcqueen	Gishel	Gumba	Armijo
+girls	130	248	Semifinal	0	F	10-1	Annika	Scott	Folsom	Audrey	Greco	Del Campo
+girls	130	249	Semifinal	0	F	3-0	Leila	Avalos	John H Pitman	Praiya	Yurachart	Del Campo
+girls	130	250	Cons. Round 3	1	F	10-1	Randee	Bouteiller	Reed	Isabelle	Perroud	Davis Senior
+girls	130	251	Cons. Round 3	1	F	6-0	Adalynn	Deputy	Mcqueen	Sophia	Torres	Mcqueen
+girls	130	287	Cons. Semi	1	F	17-19	Randee	Bouteiller	Reed	Audrey	Greco	Del Campo
+girls	130	288	Cons. Semi	1	F	3-0	Adalynn	Deputy	Mcqueen	Praiya	Yurachart	Del Campo
+girls	130	319	1st Place Match	0	F	3-0	Annika	Scott	Folsom	Leila	Avalos	John H Pitman
+girls	130	320	3rd Place Match	1	F	3-0	Randee	Bouteiller	Reed	Adalynn	Deputy	Mcqueen
+girls	135	101	Champ. Round 1	0	F	2-3	Riya	Pearson	Ripon	Jasenia	Avila	Carson
+girls	135	137	Champ. Round 2	0	F	7-0	Iliyana	Nava	Salinas	Riya	Pearson	Ripon
+girls	135	138	Champ. Round 2	0	D	13-10	Jetty	Wilkison	El Dorado HS (Placerville)	Lola	Blankinship	Davis Senior
+girls	135	139	Champ. Round 2	0	F	6-7	Alexa	Leon Zambrano	Napa	Ramatoulaye	James	Nevada Union
+girls	135	140	Champ. Round 2	0	F	3-0	Kara	Lowe	Inderkum	Aleena	Johnson	Reed
+girls	135	141	Champ. Round 2	0	F	2-3	Leni	Garcia	Folsom	Peyton	Sale	Woodcreek
+girls	135	142	Champ. Round 2	0	F	3-0	Amy	Drahotuski	Rocklin	Amaya	Williams	Armijo
+girls	135	143	Champ. Round 2	0	F	2-5	Kinsley	Sandoval	Mcqueen	Kathya	Garcia	Davis Senior
+girls	135	144	Champ. Round 2	0	F	3-0	Ailey	Gray	John H Pitman	Babette	Crutti	Ponderosa
+girls	135	192	Cons. Round 2	1	F	3-0	Babette	Crutti	Ponderosa	Jasenia	Avila	Carson
+girls	135	222	Quarterfinal	0	F	5-0	Iliyana	Nava	Salinas	Jetty	Wilkison	El Dorado HS (Placerville)
+girls	135	223	Quarterfinal	0	F	9-0	Kara	Lowe	Inderkum	Alexa	Leon Zambrano	Napa
+girls	135	224	Quarterfinal	0	F	3-0	Leni	Garcia	Folsom	Amy	Drahotuski	Rocklin
+girls	135	225	Quarterfinal	0	T	26-10	Ailey	Gray	John H Pitman	Kinsley	Sandoval	Mcqueen
+girls	135	226	Cons. Round 3	1	F	3-0	Kathya	Garcia	Davis Senior	Babette	Crutti	Ponderosa
+girls	135	227	Cons. Round 3	1	FF	0-0	Amaya	Williams	Armijo	Peyton	Sale	Woodcreek
+girls	135	228	Cons. Round 3	1	FF	0-0	Aleena	Johnson	Reed	Ramatoulaye	James	Nevada Union
+girls	135	229	Cons. Round 3	1	F	6-0	Riya	Pearson	Ripon	Lola	Blankinship	Davis Senior
+girls	135	273	Cons. Round 4	1	F	9-3	Kathya	Garcia	Davis Senior	Alexa	Leon Zambrano	Napa
+girls	135	274	Cons. Round 4	1	F	8-10	Jetty	Wilkison	El Dorado HS (Placerville)	Amaya	Williams	Armijo
+girls	135	275	Cons. Round 4	1	T	17-0	Aleena	Johnson	Reed	Kinsley	Sandoval	Mcqueen
+girls	135	276	Cons. Round 4	1	F	7-0	Amy	Drahotuski	Rocklin	Riya	Pearson	Ripon
+girls	135	301	Semifinal	0	M	10-2	Kara	Lowe	Inderkum	Iliyana	Nava	Salinas
+girls	135	302	Semifinal	0	F	7-0	Leni	Garcia	Folsom	Ailey	Gray	John H Pitman
+girls	135	303	Cons. Round 5	1	F	8-0	Kathya	Garcia	Davis Senior	Jetty	Wilkison	El Dorado HS (Placerville)
+girls	135	304	Cons. Round 5	1	F	6-0	Aleena	Johnson	Reed	Amy	Drahotuski	Rocklin
+girls	135	331	Cons. Semi	1	F	3-0	Ailey	Gray	John H Pitman	Kathya	Garcia	Davis Senior
+girls	135	332	Cons. Semi	1	F	6-0	Iliyana	Nava	Salinas	Aleena	Johnson	Reed
+girls	135	333	1st Place Match	0	T	18-3	Leni	Garcia	Folsom	Kara	Lowe	Inderkum
+girls	135	334	3rd Place Match	1	D	9-7	Ailey	Gray	John H Pitman	Iliyana	Nava	Salinas
+girls	140	135	Round 1	0	F	3-0	Jessica	Sanchez	West Campus	Charlotte	Mitchell	Carson
+girls	140	136	Round 1	0	F	7-0	Izzy	Green	Nevada Union	Jannelle	Simi	Napa
+girls	140	220	Round 2	0	F	3-0	Jessica	Sanchez	West Campus	Jannelle	Simi	Napa
+girls	140	221	Round 2	0	F	3-0	Izzy	Green	Nevada Union	Charlotte	Mitchell	Carson
+girls	140	299	Round 3	0	F	3-0	Jessica	Sanchez	West Campus	Izzy	Green	Nevada Union
+girls	140	300	Round 3	0	F	3-0	Jannelle	Simi	Napa	Charlotte	Mitchell	Carson
+girls	145	115	Champ. Round 1	0	F	18-13	Chloe	McPeak	Reed	Gabby	Hernandez	Ripon
+girls	145	116	Champ. Round 1	0	F	6-1	Mia	Nett	Oakmont	Sophia	Sphar	Del Campo
+girls	145	117	Champ. Round 1	0	F	3-0	Allegra	Kelley	Inderkum	Mia	McConnell	West Campus
+girls	145	118	Champ. Round 1	0	F	9-0	Brandy	Jenkins	Roseville	Izabelle	Hendon	Woodcreek
+girls	145	119	Champ. Round 1	0	F	6-7	Kiera	Bouche	Ripon	Lauren	Oerding	Davis Senior
+girls	145	170	Quarterfinal	0	F	12-3	Alexis	Rivas Ayala	John H Pitman	Chloe	McPeak	Reed
+girls	145	171	Quarterfinal	0	F	6-0	Allegra	Kelley	Inderkum	Mia	Nett	Oakmont
+girls	145	172	Quarterfinal	0	F	7-0	Brandy	Jenkins	Roseville	Carolina	Vera	Hiram Johnson
+girls	145	173	Quarterfinal	0	F	6-1	Kaitlyn	De La Torre-Jackson	Mcqueen	Kiera	Bouche	Ripon
+girls	145	174	Cons. Round 1	1	F	0-0	Mia	McConnell	West Campus	Sophia	Sphar	Del Campo
+girls	145	205	Cons. Round 2	1	F	7-0	Gabby	Hernandez	Ripon	Kiera	Bouche	Ripon
+girls	145	206	Cons. Round 2	1	F	12-3	Mia	McConnell	West Campus	Carolina	Vera	Hiram Johnson
+girls	145	207	Cons. Round 2	1	F	2-7	Mia	Nett	Oakmont	Izabelle	Hendon	Woodcreek
+girls	145	208	Cons. Round 2	1	F	3-0	Chloe	McPeak	Reed	Lauren	Oerding	Davis Senior
+girls	145	252	Semifinal	0	F	13-1	Alexis	Rivas Ayala	John H Pitman	Allegra	Kelley	Inderkum
+girls	145	253	Semifinal	0	F	5-3	Brandy	Jenkins	Roseville	Kaitlyn	De La Torre-Jackson	Mcqueen
+girls	145	254	Cons. Round 3	1	F	9-6	Mia	McConnell	West Campus	Gabby	Hernandez	Ripon
+girls	145	255	Cons. Round 3	1	F	1-7	Chloe	McPeak	Reed	Mia	Nett	Oakmont
+girls	145	289	Cons. Semi	1	T	19-4	Allegra	Kelley	Inderkum	Mia	McConnell	West Campus
+girls	145	290	Cons. Semi	1	F	5-0	Kaitlyn	De La Torre-Jackson	Mcqueen	Chloe	McPeak	Reed
+girls	145	321	1st Place Match	0	F	5-8	Alexis	Rivas Ayala	John H Pitman	Brandy	Jenkins	Roseville
+girls	145	322	3rd Place Match	1	F	7-0	Kaitlyn	De La Torre-Jackson	Mcqueen	Allegra	Kelley	Inderkum
+girls	155	120	Champ. Round 1	0	F	3-0	Kayley	Hernandez	Ripon	Xiomara	Garcia	Reed
+girls	155	121	Champ. Round 1	0	F	11-3	Raiden	Maddox	Nevada Union	Madisson	Espinoza	Napa
+girls	155	122	Champ. Round 1	0	F	3-0	Natalia	Hurtado-Bejarano	Del Campo	Emilynne	Mason	Nevada Union
+girls	155	123	Champ. Round 1	0	F	3-0	Avary	Sepulveda	Woodcreek	Adeline	Jenisck	Carson
+girls	155	175	Quarterfinal	0	F	6-0	Helena	Rodriguez	Granite Bay	Kayley	Hernandez	Ripon
+girls	155	176	Quarterfinal	0	F	7-0	Mila	Thompson	Folsom	Raiden	Maddox	Nevada Union
+girls	155	177	Quarterfinal	0	F	3-0	Katherine	Gott	Salinas	Natalia	Hurtado-Bejarano	Del Campo
+girls	155	178	Quarterfinal	0	F	6-4	Julissa	Contreras	John H Pitman	Avary	Sepulveda	Woodcreek
+girls	155	209	Cons. Round 2	1	F	3-0	Xiomara	Garcia	Reed	Avary	Sepulveda	Woodcreek
+girls	155	210	Cons. Round 2	1	F	7-3	Natalia	Hurtado-Bejarano	Del Campo	Madisson	Espinoza	Napa
+girls	155	211	Cons. Round 2	1	F	3-0	Raiden	Maddox	Nevada Union	Emilynne	Mason	Nevada Union
+girls	155	212	Cons. Round 2	1	F	4-0	Kayley	Hernandez	Ripon	Adeline	Jenisck	Carson
+girls	155	256	Semifinal	0	F	3-0	Helena	Rodriguez	Granite Bay	Mila	Thompson	Folsom
+girls	155	257	Semifinal	0	F	12-0	Katherine	Gott	Salinas	Julissa	Contreras	John H Pitman
+girls	155	258	Cons. Round 3	1	F	5-10	Natalia	Hurtado-Bejarano	Del Campo	Xiomara	Garcia	Reed
+girls	155	259	Cons. Round 3	1	F	5-0	Kayley	Hernandez	Ripon	Raiden	Maddox	Nevada Union
+girls	155	291	Cons. Semi	1	F	7-0	Mila	Thompson	Folsom	Natalia	Hurtado-Bejarano	Del Campo
+girls	155	292	Cons. Semi	1	F	5-0	Kayley	Hernandez	Ripon	Julissa	Contreras	John H Pitman
+girls	155	323	1st Place Match	0	D	9-7	Katherine	Gott	Salinas	Helena	Rodriguez	Granite Bay
+girls	155	324	3rd Place Match	1	F	8-0	Kayley	Hernandez	Ripon	Mila	Thompson	Folsom
+girls	170	124	Champ. Round 1	0	F	7-0	Vanessa	Arroyo	Armijo	Yuriko	Luke	Hiram Johnson
+girls	170	125	Champ. Round 1	0	F	3-0	Evelette	Giomi	Rocklin	Talleah	Dahalquist-Ruffen	Davis Senior
+girls	170	126	Champ. Round 1	0	F	3-0	Ingrid	Duarte-Bueno	Biggs	Leila	Orlando	Woodcreek
+girls	170	127	Champ. Round 1	0	F	2-3	Catherine	Bland	Oakmont	Chidera	Mmagu	Folsom
+girls	170	128	Champ. Round 1	0	F	3-1	Sophia	Duarte	Elk Grove Senior	Kaila	Fanene	Mcqueen
+girls	170	129	Champ. Round 1	0	F	2-3	Peyton	Benson	Fernley	Crystal	Nelson	Hiram Johnson
+girls	170	179	Quarterfinal	0	F	9-2	Lily	Hopkins	Carson	Vanessa	Arroyo	Armijo
+girls	170	180	Quarterfinal	0	F	3-0	Evelette	Giomi	Rocklin	Ingrid	Duarte-Bueno	Biggs
+girls	170	181	Quarterfinal	0	F	4-0	Catherine	Bland	Oakmont	Sophia	Duarte	Elk Grove Senior
+girls	170	182	Quarterfinal	0	F	3-0	Arismel	Acosta	Salinas	Peyton	Benson	Fernley
+girls	170	183	Cons. Round 1	1	F	3-0	Leila	Orlando	Woodcreek	Talleah	Dahalquist-Ruffen	Davis Senior
+girls	170	184	Cons. Round 1	1	F	13-0	Chidera	Mmagu	Folsom	Kaila	Fanene	Mcqueen
+girls	170	213	Cons. Round 2	1	F	3-0	Peyton	Benson	Fernley	Yuriko	Luke	Hiram Johnson
+girls	170	214	Cons. Round 2	1	F	11-0	Leila	Orlando	Woodcreek	Sophia	Duarte	Elk Grove Senior
+girls	170	215	Cons. Round 2	1	F	11-7	Chidera	Mmagu	Folsom	Ingrid	Duarte-Bueno	Biggs
+girls	170	216	Cons. Round 2	1	F	5-0	Vanessa	Arroyo	Armijo	Crystal	Nelson	Hiram Johnson
+girls	170	260	Semifinal	0	M	9-1	Lily	Hopkins	Carson	Evelette	Giomi	Rocklin
+girls	170	261	Semifinal	0	MF	3-3	Catherine	Bland	Oakmont	Arismel	Acosta	Salinas
+girls	170	262	Cons. Round 3	1	F	9-4	Peyton	Benson	Fernley	Leila	Orlando	Woodcreek
+girls	170	263	Cons. Round 3	1	F	9-2	Chidera	Mmagu	Folsom	Vanessa	Arroyo	Armijo
+girls	170	293	Cons. Semi	1	F	3-0	Evelette	Giomi	Rocklin	Peyton	Benson	Fernley
+girls	170	294	Cons. Semi	1	FF	0-0	Chidera	Mmagu	Folsom	Arismel	Acosta	Salinas
+girls	170	325	1st Place Match	0	F	10-2	Lily	Hopkins	Carson	Catherine	Bland	Oakmont
+girls	170	326	3rd Place Match	1	F	2-0	Evelette	Giomi	Rocklin	Chidera	Mmagu	Folsom
+girls	190	130	Champ. Round 1	0	F	5-2	Miley	Santos-Banks	Reed	PILAR	HARDGRAVE	Mcqueen
+girls	190	131	Champ. Round 1	0	F	3-0	Lucy	Gregg	Rocklin	Aryana	Munts	Hiram Johnson
+girls	190	132	Champ. Round 1	0	F	5-3	Sophia	Perez	Ponderosa	Kelcie	Smith	Ripon
+girls	190	185	Quarterfinal	0	F	3-0	Kaylee	Landis	Mcqueen	Miley	Santos-Banks	Reed
+girls	190	186	Quarterfinal	0	F	3-0	Roxxanne	Quintero	Inderkum	Stephanie	Hernandez Cortez	Napa
+girls	190	187	Quarterfinal	0	F	3-0	Hollister	Bridges	Del Campo	Lucy	Gregg	Rocklin
+girls	190	188	Quarterfinal	0	F	3-0	Faith	Paulman	Fernley	Sophia	Perez	Ponderosa
+girls	190	217	Cons. Round 2	1	F	3-0	Sophia	Perez	Ponderosa	PILAR	HARDGRAVE	Mcqueen
+girls	190	218	Cons. Round 2	1	F	3-0	Stephanie	Hernandez Cortez	Napa	Aryana	Munts	Hiram Johnson
+girls	190	219	Cons. Round 2	1	F	3-0	Kelcie	Smith	Ripon	Miley	Santos-Banks	Reed
+girls	190	264	Semifinal	0	F	16-2	Kaylee	Landis	Mcqueen	Roxxanne	Quintero	Inderkum
+girls	190	265	Semifinal	0	F	9-10	Hollister	Bridges	Del Campo	Faith	Paulman	Fernley
+girls	190	266	Cons. Round 3	1	F	9-0	Sophia	Perez	Ponderosa	Lucy	Gregg	Rocklin
+girls	190	267	Cons. Round 3	1	F	3-0	Kelcie	Smith	Ripon	Stephanie	Hernandez Cortez	Napa
+girls	190	295	Cons. Semi	1	F	3-0	Sophia	Perez	Ponderosa	Roxxanne	Quintero	Inderkum
+girls	190	296	Cons. Semi	1	F	0-0	Faith	Paulman	Fernley	Kelcie	Smith	Ripon
+girls	190	327	1st Place Match	0	F	0-0	Hollister	Bridges	Del Campo	Kaylee	Landis	Mcqueen
+girls	190	328	3rd Place Match	1	F	7-0	Faith	Paulman	Fernley	Sophia	Perez	Ponderosa
+girls	235	189	Quarterfinal	0	F	3-0	Audrey	DeCarli	Salinas	Morganne	Neher	Fernley
+girls	235	190	Quarterfinal	0	F	3-0	Nathalia	Magallon	John H Pitman	April	Rodriguez	El Dorado HS (Placerville)
+girls	235	191	Quarterfinal	0	F	3-0	Nancy	Hernandez	Hiram Johnson	Amaya	Diaz	Mcqueen
+girls	235	268	Semifinal	0	F	12-2	Charley	Timms	Reed	Audrey	DeCarli	Salinas
+girls	235	269	Semifinal	0	F	3-0	Nancy	Hernandez	Hiram Johnson	Nathalia	Magallon	John H Pitman
+girls	235	270	Cons. Round 3	1	F	7-0	Amaya	Diaz	Mcqueen	April	Rodriguez	El Dorado HS (Placerville)
+girls	235	297	Cons. Semi	1	F	3-0	Audrey	DeCarli	Salinas	Amaya	Diaz	Mcqueen
+girls	235	298	Cons. Semi	1	F	7-0	Nathalia	Magallon	John H Pitman	Morganne	Neher	Fernley
+girls	235	329	1st Place Match	0	F	3-5	Charley	Timms	Reed	Nancy	Hernandez	Hiram Johnson
+girls	235	330	3rd Place Match	1	F	3-0	Nathalia	Magallon	John H Pitman	Audrey	DeCarli	Salinas

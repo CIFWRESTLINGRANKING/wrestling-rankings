@@ -1,0 +1,505 @@
+# event: Doc Petersen (Glenn County Fair, Orland)
+# date: 2026-12-05
+# source: flowrestling event-hub 16244818, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	13	Champ. Round 1	0	F	3-0	Daniel	Taylor	Foothill	Jace	Granger	Petaluma
+boys	106	14	Champ. Round 1	0	F	3-0	Jonah	Bjorgan	Anderson	Brendan	Brown	Petaluma
+boys	106	130	Quarterfinal	0	D	18-11	Daniel	Taylor	Foothill	Andres	Yebra	Middletown
+boys	106	131	Quarterfinal	0	F	10-4	Hayden	Boise	Willows	Robert	Schepps	Enterprise
+boys	106	132	Quarterfinal	0	F	3-0	Hank	Hawes	Red Bluff	Ryder	Neville	Las Plumas
+boys	106	133	Quarterfinal	0	F	7-0	Luis	Ramos	Shasta Charter Academy	Jonah	Bjorgan	Anderson
+boys	106	256	Cons. Round 2	1	D	13-9	Jonah	Bjorgan	Anderson	Jace	Granger	Petaluma
+boys	106	257	Cons. Round 2	1	T	19-4	Andres	Yebra	Middletown	Brendan	Brown	Petaluma
+boys	106	335	Semifinal	0	F	0-0	Daniel	Taylor	Foothill	Hayden	Boise	Willows
+boys	106	336	Semifinal	0	F	15-5	Luis	Ramos	Shasta Charter Academy	Hank	Hawes	Red Bluff
+boys	106	337	Cons. Round 3	1	F	3-0	Jonah	Bjorgan	Anderson	Ryder	Neville	Las Plumas
+boys	106	338	Cons. Round 3	1	F	15-2	Andres	Yebra	Middletown	Robert	Schepps	Enterprise
+boys	106	431	Cons. Semi	1	D	16-9	Hayden	Boise	Willows	Jonah	Bjorgan	Anderson
+boys	106	432	Cons. Semi	1	F	3-0	Andres	Yebra	Middletown	Hank	Hawes	Red Bluff
+boys	106	495	1st Place Match	0	F	15-1	Daniel	Taylor	Foothill	Luis	Ramos	Shasta Charter Academy
+boys	106	496	3rd Place Match	1	F	9-1	Andres	Yebra	Middletown	Hayden	Boise	Willows
+boys	106	497	5th Place Match	1	F	3-0	Jonah	Bjorgan	Anderson	Hank	Hawes	Red Bluff
+boys	113	15	Champ. Round 1	0	F	8-1	Andy	Ocampos	Petaluma	Carlos	Mojica	Gridley
+boys	113	134	Quarterfinal	0	T	17-1	Andy	Ocampos	Petaluma	Anthony	Knott	Foothill
+boys	113	135	Quarterfinal	0	F	6-0	Isaac	Lee	Chico	Adrian	Bateson	HUG (out of state)
+boys	113	136	Quarterfinal	0	T	17-1	Nathan	Owens	West Park	Declan	Vatcher	Chico
+boys	113	137	Quarterfinal	0	F	3-0	Kalel	Anderson	Petaluma	Luke	Jones	Evergreen Institution of Excellence
+boys	113	258	Cons. Round 2	1	D	6-2	Luke	Jones	Evergreen Institution of Excellence	Carlos	Mojica	Gridley
+boys	113	339	Semifinal	0	D	3-1	Andy	Ocampos	Petaluma	Isaac	Lee	Chico
+boys	113	340	Semifinal	0	F	12-0	Nathan	Owens	West Park	Kalel	Anderson	Petaluma
+boys	113	341	Cons. Round 3	1	F	6-0	Declan	Vatcher	Chico	Luke	Jones	Evergreen Institution of Excellence
+boys	113	342	Cons. Round 3	1	T	15-0	Anthony	Knott	Foothill	Adrian	Bateson	HUG (out of state)
+boys	113	433	Cons. Semi	1	F	8-0	Isaac	Lee	Chico	Declan	Vatcher	Chico
+boys	113	434	Cons. Semi	1	F	3-0	Kalel	Anderson	Petaluma	Anthony	Knott	Foothill
+boys	113	498	1st Place Match	0	T	16-0	Nathan	Owens	West Park	Andy	Ocampos	Petaluma
+boys	113	499	3rd Place Match	1	T	19-1	Isaac	Lee	Chico	Kalel	Anderson	Petaluma
+boys	113	500	5th Place Match	1	F	8-0	Declan	Vatcher	Chico	Anthony	Knott	Foothill
+boys	120	16	Champ. Round 1	0	T	16-1	Vladislav	Akopian	West Park	Sawyer	Clark	Foothill
+boys	120	17	Champ. Round 1	0	M	19-7	Xavier	Yebra	Middletown	Liam	Reddam	Chico
+boys	120	18	Champ. Round 1	0	F	15-2	Mason	Dillon	Pleasant Valley	Andrew	Reyes	Biggs
+boys	120	19	Champ. Round 1	0	F	3-0	Ryan	Muehlbauer	Chico	Anthony	Rocha	Enterprise
+boys	120	20	Champ. Round 1	0	F	11-7	Jacoby	Stringer	Red Bluff	Joshua	Gallardo	West Park
+boys	120	138	Quarterfinal	0	F	13-2	brodie	henderson	Orland	Vladislav	Akopian	West Park
+boys	120	139	Quarterfinal	0	F	7-2	Xavier	Yebra	Middletown	Mason	Dillon	Pleasant Valley
+boys	120	140	Quarterfinal	0	F	9-1	Kaden	Owens	Foothill	Ryan	Muehlbauer	Chico
+boys	120	141	Quarterfinal	0	F	14-0	Cooper	Colgate	Evergreen Institution of Excellence	Jacoby	Stringer	Red Bluff
+boys	120	142	Cons. Round 1	1	F	9-0	Liam	Reddam	Chico	Andrew	Reyes	Biggs
+boys	120	259	Cons. Round 2	1	M	14-1	Jacoby	Stringer	Red Bluff	Sawyer	Clark	Foothill
+boys	120	260	Cons. Round 2	1	D	6-4	Liam	Reddam	Chico	Ryan	Muehlbauer	Chico
+boys	120	261	Cons. Round 2	1	F	3-0	Mason	Dillon	Pleasant Valley	Anthony	Rocha	Enterprise
+boys	120	262	Cons. Round 2	1	F	6-2	Vladislav	Akopian	West Park	Joshua	Gallardo	West Park
+boys	120	343	Semifinal	0	F	11-0	brodie	henderson	Orland	Xavier	Yebra	Middletown
+boys	120	344	Semifinal	0	D	10-6	Kaden	Owens	Foothill	Cooper	Colgate	Evergreen Institution of Excellence
+boys	120	345	Cons. Round 3	1	F	14-1	Liam	Reddam	Chico	Jacoby	Stringer	Red Bluff
+boys	120	346	Cons. Round 3	1	F	3-3	Vladislav	Akopian	West Park	Mason	Dillon	Pleasant Valley
+boys	120	435	Cons. Semi	1	F	13-0	Xavier	Yebra	Middletown	Liam	Reddam	Chico
+boys	120	436	Cons. Semi	1	F	3-0	Cooper	Colgate	Evergreen Institution of Excellence	Vladislav	Akopian	West Park
+boys	120	501	1st Place Match	0	F	5-0	brodie	henderson	Orland	Kaden	Owens	Foothill
+boys	120	502	3rd Place Match	1	T	17-0	Cooper	Colgate	Evergreen Institution of Excellence	Xavier	Yebra	Middletown
+boys	120	503	5th Place Match	1	FF	0-0	Vladislav	Akopian	West Park	Liam	Reddam	Chico
+boys	126	21	Champ. Round 1	0	F	3-0	Jacob	Bowman	Hope	Brandon	Bernabe Verdin	HUG (out of state)
+boys	126	22	Champ. Round 1	0	F	3-0	Isaac	Wallace	Foothill	Nraug	Tshaj-Lij Vue	Enterprise
+boys	126	23	Champ. Round 1	0	T	20-5	Camm	Colgate	Evergreen Institution of Excellence	Thomas	Miller	Orland
+boys	126	24	Champ. Round 1	0	F	6-4	Gerardo	Rodriguez	Middletown	Jesus	Montalvo	Orland
+boys	126	25	Champ. Round 1	0	INJ	0-0	Christian	Porcayo	Gridley	Ashton	Harrington	Foothill
+boys	126	26	Champ. Round 1	0	F	9-2	Jack	Archer	Petaluma	Larry	Hollars	Las Plumas
+boys	126	27	Champ. Round 1	0	F	5-0	BRAYDEN	LIPSCOMB	West Valley	Carter	Fuller	Biggs
+boys	126	143	Quarterfinal	0	T	18-0	Jacob	Bowman	Hope	Wesley	Smith	Red Bluff
+boys	126	144	Quarterfinal	0	F	13-2	Camm	Colgate	Evergreen Institution of Excellence	Isaac	Wallace	Foothill
+boys	126	145	Quarterfinal	0	F	9-3	Gerardo	Rodriguez	Middletown	Christian	Porcayo	Gridley
+boys	126	146	Quarterfinal	0	F	3-0	BRAYDEN	LIPSCOMB	West Valley	Jack	Archer	Petaluma
+boys	126	147	Cons. Round 1	1	F	7-0	Thomas	Miller	Orland	Nraug	Tshaj-Lij Vue	Enterprise
+boys	126	148	Cons. Round 1	1	INJ	0-0	Jesus	Montalvo	Orland	Ashton	Harrington	Foothill
+boys	126	149	Cons. Round 1	1	D	20-15	Larry	Hollars	Las Plumas	Carter	Fuller	Biggs
+boys	126	263	Cons. Round 2	1	F	3-0	Brandon	Bernabe Verdin	HUG (out of state)	Jack	Archer	Petaluma
+boys	126	264	Cons. Round 2	1	M	16-5	Thomas	Miller	Orland	Christian	Porcayo	Gridley
+boys	126	265	Cons. Round 2	1	F	9-1	Isaac	Wallace	Foothill	Jesus	Montalvo	Orland
+boys	126	266	Cons. Round 2	1	MF	4-1	Wesley	Smith	Red Bluff	Larry	Hollars	Las Plumas
+boys	126	347	Semifinal	0	F	3-0	Camm	Colgate	Evergreen Institution of Excellence	Jacob	Bowman	Hope
+boys	126	348	Semifinal	0	D	6-3	Gerardo	Rodriguez	Middletown	BRAYDEN	LIPSCOMB	West Valley
+boys	126	349	Cons. Round 3	1	F	3-0	Thomas	Miller	Orland	Brandon	Bernabe Verdin	HUG (out of state)
+boys	126	350	Cons. Round 3	1	F	10-2	Isaac	Wallace	Foothill	Wesley	Smith	Red Bluff
+boys	126	437	Cons. Semi	1	M	10-2	Jacob	Bowman	Hope	Thomas	Miller	Orland
+boys	126	438	Cons. Semi	1	D	15-10	BRAYDEN	LIPSCOMB	West Valley	Isaac	Wallace	Foothill
+boys	126	504	1st Place Match	0	T	19-3	Camm	Colgate	Evergreen Institution of Excellence	Gerardo	Rodriguez	Middletown
+boys	126	505	3rd Place Match	1	F	3-0	BRAYDEN	LIPSCOMB	West Valley	Jacob	Bowman	Hope
+boys	126	506	5th Place Match	1	F	6-0	Isaac	Wallace	Foothill	Thomas	Miller	Orland
+boys	132	28	Champ. Round 1	0	T	17-2	Mason	Nibert	Foothill	Darren	Helberg	Anderson
+boys	132	29	Champ. Round 1	0	F	13-4	Jamison	Glavin	West Park	ALEJANDRO	HAZELTON	Pleasant Valley
+boys	132	30	Champ. Round 1	0	F	3-0	Aiden	Beal	Etna	Osvaldo	Robles-Tovar	Enterprise
+boys	132	31	Champ. Round 1	0	F	6-1	Ezekiel	Rangel	Chico	Evan	Jackson	Willows
+boys	132	150	Quarterfinal	0	F	10-1	Kamdyn	Emmons	Hope	Mason	Nibert	Foothill
+boys	132	151	Quarterfinal	0	T	15-0	Jamison	Glavin	West Park	CASH	RODRIGUEZ	Enterprise
+boys	132	152	Quarterfinal	0	T	16-0	Aiden	Beal	Etna	Max	Duran	Las Plumas
+boys	132	153	Quarterfinal	0	F	13-3	AUSTIN	DOMKE	West Valley	Ezekiel	Rangel	Chico
+boys	132	267	Cons. Round 2	1	F	11-1	Ezekiel	Rangel	Chico	Darren	Helberg	Anderson
+boys	132	268	Cons. Round 2	1	T	18-0	ALEJANDRO	HAZELTON	Pleasant Valley	Max	Duran	Las Plumas
+boys	132	269	Cons. Round 2	1	F	7-2	CASH	RODRIGUEZ	Enterprise	Osvaldo	Robles-Tovar	Enterprise
+boys	132	270	Cons. Round 2	1	M	17-5	Mason	Nibert	Foothill	Evan	Jackson	Willows
+boys	132	351	Semifinal	0	F	14-8	Jamison	Glavin	West Park	Kamdyn	Emmons	Hope
+boys	132	352	Semifinal	0	T	18-0	AUSTIN	DOMKE	West Valley	Aiden	Beal	Etna
+boys	132	353	Cons. Round 3	1	F	4-0	Ezekiel	Rangel	Chico	ALEJANDRO	HAZELTON	Pleasant Valley
+boys	132	354	Cons. Round 3	1	T	21-4	Mason	Nibert	Foothill	CASH	RODRIGUEZ	Enterprise
+boys	132	439	Cons. Semi	1	F	3-0	Kamdyn	Emmons	Hope	Ezekiel	Rangel	Chico
+boys	132	440	Cons. Semi	1	M	17-9	Mason	Nibert	Foothill	Aiden	Beal	Etna
+boys	132	507	1st Place Match	0	F	3-0	Jamison	Glavin	West Park	AUSTIN	DOMKE	West Valley
+boys	132	508	3rd Place Match	1	T	16-0	Kamdyn	Emmons	Hope	Mason	Nibert	Foothill
+boys	132	509	5th Place Match	1	F	9-2	Ezekiel	Rangel	Chico	Aiden	Beal	Etna
+boys	138	32	Champ. Round 1	0	T	18-1	Gabriel	Perez-Wayman	Chico	Austin	Sommer	Lassen
+boys	138	33	Champ. Round 1	0	T	15-0	Seraf	Brown	Shasta Charter Academy	Cade	Christy	Willows
+boys	138	34	Champ. Round 1	0	D	10-9	Kane	Garcia	HUG (out of state)	Kyle	Ranjbar	Petaluma
+boys	138	35	Champ. Round 1	0	F	12-8	Brody	Howard	Petaluma	VAN	SMITH	Las Plumas
+boys	138	36	Champ. Round 1	0	F	7-0	Reyez	Hernandez	Foothill	Tu	Nguyen	Chico
+boys	138	37	Champ. Round 1	0	F	3-0	Chad	Murphy	Chico	GAVIN	GALLARDO	West Valley
+boys	138	154	Quarterfinal	0	T	22-5	Gabriel	Perez-Wayman	Chico	Conner	Dixon	Red Bluff
+boys	138	155	Quarterfinal	0	F	11-0	Seraf	Brown	Shasta Charter Academy	Kane	Garcia	HUG (out of state)
+boys	138	156	Quarterfinal	0	T	18-0	Reyez	Hernandez	Foothill	Brody	Howard	Petaluma
+boys	138	157	Quarterfinal	0	T	20-3	Chad	Murphy	Chico	Beau	Palmer	Pleasant Valley
+boys	138	158	Cons. Round 1	1	F	3-0	Cade	Christy	Willows	Kyle	Ranjbar	Petaluma
+boys	138	159	Cons. Round 1	1	F	9-5	Tu	Nguyen	Chico	VAN	SMITH	Las Plumas
+boys	138	271	Cons. Round 2	1	F	6-0	Beau	Palmer	Pleasant Valley	Austin	Sommer	Lassen
+boys	138	272	Cons. Round 2	1	F	5-11	Brody	Howard	Petaluma	Cade	Christy	Willows
+boys	138	273	Cons. Round 2	1	D	12-9	Kane	Garcia	HUG (out of state)	Tu	Nguyen	Chico
+boys	138	274	Cons. Round 2	1	F	0-0	GAVIN	GALLARDO	West Valley	Conner	Dixon	Red Bluff
+boys	138	355	Semifinal	0	F	3-0	Seraf	Brown	Shasta Charter Academy	Gabriel	Perez-Wayman	Chico
+boys	138	356	Semifinal	0	F	15-1	Chad	Murphy	Chico	Reyez	Hernandez	Foothill
+boys	138	357	Cons. Round 3	1	MF	6-0	Beau	Palmer	Pleasant Valley	Brody	Howard	Petaluma
+boys	138	358	Cons. Round 3	1	D	10-3	GAVIN	GALLARDO	West Valley	Kane	Garcia	HUG (out of state)
+boys	138	441	Cons. Semi	1	F	3-0	Gabriel	Perez-Wayman	Chico	Beau	Palmer	Pleasant Valley
+boys	138	442	Cons. Semi	1	F	7-4	GAVIN	GALLARDO	West Valley	Reyez	Hernandez	Foothill
+boys	138	510	1st Place Match	0	F	3-0	Seraf	Brown	Shasta Charter Academy	Chad	Murphy	Chico
+boys	138	511	3rd Place Match	1	T	18-2	Gabriel	Perez-Wayman	Chico	GAVIN	GALLARDO	West Valley
+boys	138	512	5th Place Match	1	F	8-14	Beau	Palmer	Pleasant Valley	Reyez	Hernandez	Foothill
+boys	144		1st Place Match	0	M	13-5	Parker	Rollins	Chico	Jackson	McHenry	Chico
+boys	144		3rd Place Match	1	F	10-0	Rylyn	Nugent	Anderson	BRYCE	MCCARLEY	West Valley
+boys	144		5th Place Match	1	F	1-6	Kyler	Coates	Redding Christian	Kayden	Sandoval	Willows
+boys	144		Cons. Semi	1	F	2-3	BRYCE	MCCARLEY	West Valley	Kayden	Sandoval	Willows
+boys	144		Cons. Semi	1	F	11-2	Rylyn	Nugent	Anderson	Kyler	Coates	Redding Christian
+boys	144		Cons. Round 2	1	M	14-3	BRYCE	MCCARLEY	West Valley	ELIJAH	CRETE	Durham
+boys	144		Cons. Round 2	1	F	4-3	Hector	Alcantara	Petaluma	Brandon	Brooks-Delangis	HUG (out of state)
+boys	144		Cons. Round 2	1	F	3-0	Gannon	Burch	HUG (out of state)	Daniel	Hays	Lassen
+boys	144		Cons. Round 2	1	F	2-3	Kyler	Coates	Redding Christian	Mason	Nelson	Pleasant Valley
+boys	144		Semifinal	0	F	6-0	Jackson	McHenry	Chico	Kayden	Sandoval	Willows
+boys	144		Semifinal	0	F	3-0	Parker	Rollins	Chico	Rylyn	Nugent	Anderson
+boys	144		Cons. Round 3	1	T	16-0	BRYCE	MCCARLEY	West Valley	Hector	Alcantara	Petaluma
+boys	144		Cons. Round 3	1	F	3-0	Kyler	Coates	Redding Christian	Gannon	Burch	HUG (out of state)
+boys	144		Quarterfinal	0	F	9-4	Jackson	McHenry	Chico	Kyler	Coates	Redding Christian
+boys	144		Quarterfinal	0	F	4-3	Kayden	Sandoval	Willows	Gannon	Burch	HUG (out of state)
+boys	144		Quarterfinal	0	F	6-1	Rylyn	Nugent	Anderson	Brandon	Brooks-Delangis	HUG (out of state)
+boys	144		Quarterfinal	0	F	1-0	Parker	Rollins	Chico	BRYCE	MCCARLEY	West Valley
+boys	144		Champ. Round 1	0	D	20-17	Jackson	McHenry	Chico	ELIJAH	CRETE	Durham
+boys	144		Champ. Round 1	0	F	3-0	Kayden	Sandoval	Willows	Hector	Alcantara	Petaluma
+boys	144		Champ. Round 1	0	F	3-0	Rylyn	Nugent	Anderson	Daniel	Hays	Lassen
+boys	144		Champ. Round 1	0	T	17-0	Parker	Rollins	Chico	Mason	Nelson	Pleasant Valley
+boys	150		1st Place Match	0	T	19-3	LANDON	SALINDONG	Durham	Thomas	Paul	Foothill
+boys	150		3rd Place Match	1	T	16-1	Rylan	Houck	Chico	Dominic	Campos	Pleasant Valley
+boys	150		5th Place Match	1	FF	0-0	Jose	Guillen	Gridley	AARON	BALDWIN	West Valley
+boys	150		Cons. Semi	1	M	12-3	Rylan	Houck	Chico	Jose	Guillen	Gridley
+boys	150		Cons. Semi	1	F	0-7	Dominic	Campos	Pleasant Valley	AARON	BALDWIN	West Valley
+boys	150		Cons. Round 2	1	F	9-1	Noah	Ramirez	Petaluma	Angel	Garcia Morales	Orland
+boys	150		Cons. Round 2	1	F	8-1	AARON	BALDWIN	West Valley	Uriah	Horner	West Park
+boys	150		Cons. Round 2	1	F	13-1	Austin	Chavers	Foothill	David	Jensen	Chico
+boys	150		Semifinal	0	D	11-6	Thomas	Paul	Foothill	Jose	Guillen	Gridley
+boys	150		Semifinal	0	T	20-3	LANDON	SALINDONG	Durham	Dominic	Campos	Pleasant Valley
+boys	150		Cons. Round 1	1	F	7-0	Angel	Garcia Morales	Orland	Jaidyn	Vineyard	Enterprise
+boys	150		Cons. Round 1	1	FF	0-0	AARON	BALDWIN	West Valley	Mason	Moreno	Red Bluff
+boys	150		Cons. Round 3	1	T	18-0	Rylan	Houck	Chico	Noah	Ramirez	Petaluma
+boys	150		Cons. Round 3	1	INJ	0-3	AARON	BALDWIN	West Valley	Austin	Chavers	Foothill
+boys	150		Quarterfinal	0	T	17-0	Jose	Guillen	Gridley	David	Jensen	Chico
+boys	150		Quarterfinal	0	T	17-1	Thomas	Paul	Foothill	Uriah	Horner	West Park
+boys	150		Quarterfinal	0	D	9-8	Dominic	Campos	Pleasant Valley	Noah	Ramirez	Petaluma
+boys	150		Quarterfinal	0	T	21-6	LANDON	SALINDONG	Durham	Rylan	Houck	Chico
+boys	150		Champ. Round 1	0	T	18-0	Uriah	Horner	West Park	Jaidyn	Vineyard	Enterprise
+boys	150		Champ. Round 1	0	T	18-3	Thomas	Paul	Foothill	Angel	Garcia Morales	Orland
+boys	150		Champ. Round 1	0	T	18-1	Noah	Ramirez	Petaluma	AARON	BALDWIN	West Valley
+boys	150		Champ. Round 1	0	F	7-5	Dominic	Campos	Pleasant Valley	Mason	Moreno	Red Bluff
+boys	150		Champ. Round 1	0	T	17-2	Rylan	Houck	Chico	Austin	Chavers	Foothill
+boys	157	1	Champ. Round 1	0	D	11-4	Jacob	Holland	Etna	Adain	Quinton	Enterprise
+boys	157	2	Champ. Round 1	0	F	10-2	William	Nunn	Chico	Ayden	Bann	UPrep
+boys	157	3	Champ. Round 1	0	F	12-1	Trescon	Thiele	Orland	Qaden	Sanchez	Willows
+boys	157	4	Champ. Round 1	0	D	3-0	Tomas	Guzman	Orland	Andrew	Villapando	Enterprise
+boys	157	5	Champ. Round 1	0	F	3-0	Blake	Hansen	Etna	Jason	Zarate	Petaluma
+boys	157	114	Champ. Round 2	0	MF	0-0	Zack	Overmyer	West Park	Jacob	Holland	Etna
+boys	157	115	Champ. Round 2	0	F	14-3	Hunter	Gregory	West Park	GAGE	HORN	Durham
+boys	157	116	Champ. Round 2	0	F	7-0	Chrey	Herl	Pleasant Valley	William	Nunn	Chico
+boys	157	117	Champ. Round 2	0	T	18-1	Logan	Hansen	Gridley	Trescon	Thiele	Orland
+boys	157	118	Champ. Round 2	0	F	7-0	WYATT	SEABOLT	West Valley	Tomas	Guzman	Orland
+boys	157	119	Champ. Round 2	0	F	12-3	CISCO	RODRIGUEZ	Enterprise	Peyton	Guenther	Willows
+boys	157	120	Champ. Round 2	0	F	3-0	Mateo	Herrera	Foothill	Luke	Mace	Middletown
+boys	157	121	Champ. Round 2	0	F	13-2	Connor	Miller	Chico	Blake	Hansen	Etna
+boys	157	228	Cons. Round 2	1	F	15-3	Blake	Hansen	Etna	Adain	Quinton	Enterprise
+boys	157	229	Cons. Round 2	1	F	9-0	Peyton	Guenther	Willows	Ayden	Bann	UPrep
+boys	157	230	Cons. Round 2	1	T	16-1	Tomas	Guzman	Orland	Qaden	Sanchez	Willows
+boys	157	231	Cons. Round 2	1	F	7-1	Trescon	Thiele	Orland	Andrew	Villapando	Enterprise
+boys	157	232	Cons. Round 2	1	MF	0-0	Jason	Zarate	Petaluma	Jacob	Holland	Etna
+boys	157	319	Quarterfinal	0	F	15-3	Zack	Overmyer	West Park	Hunter	Gregory	West Park
+boys	157	320	Quarterfinal	0	F	3-0	Logan	Hansen	Gridley	Chrey	Herl	Pleasant Valley
+boys	157	321	Quarterfinal	0	F	7-2	CISCO	RODRIGUEZ	Enterprise	WYATT	SEABOLT	West Valley
+boys	157	322	Quarterfinal	0	T	18-1	Connor	Miller	Chico	Mateo	Herrera	Foothill
+boys	157	323	Cons. Round 3	1	F	3-0	Luke	Mace	Middletown	Blake	Hansen	Etna
+boys	157	324	Cons. Round 3	1	F	12-2	Peyton	Guenther	Willows	Tomas	Guzman	Orland
+boys	157	325	Cons. Round 3	1	D	11-4	Trescon	Thiele	Orland	William	Nunn	Chico
+boys	157	326	Cons. Round 3	1	F	10-1	GAGE	HORN	Durham	Jason	Zarate	Petaluma
+boys	157	423	Cons. Round 4	1	F	2-0	Chrey	Herl	Pleasant Valley	Luke	Mace	Middletown
+boys	157	424	Cons. Round 4	1	T	18-3	Peyton	Guenther	Willows	Hunter	Gregory	West Park
+boys	157	425	Cons. Round 4	1	F	0-1	Mateo	Herrera	Foothill	Trescon	Thiele	Orland
+boys	157	426	Cons. Round 4	1	F	7-0	WYATT	SEABOLT	West Valley	GAGE	HORN	Durham
+boys	157	469	Semifinal	0	T	15-0	Logan	Hansen	Gridley	Zack	Overmyer	West Park
+boys	157	470	Semifinal	0	T	15-0	Connor	Miller	Chico	CISCO	RODRIGUEZ	Enterprise
+boys	157	471	Cons. Round 5	1	T	16-0	Chrey	Herl	Pleasant Valley	Peyton	Guenther	Willows
+boys	157	472	Cons. Round 5	1	D	7-3	WYATT	SEABOLT	West Valley	Mateo	Herrera	Foothill
+boys	157	552	Cons. Semi	1	D	7-3	Chrey	Herl	Pleasant Valley	CISCO	RODRIGUEZ	Enterprise
+boys	157	553	Cons. Semi	1	F	12-7	Zack	Overmyer	West Park	WYATT	SEABOLT	West Valley
+boys	157	556	1st Place Match	0	F	3-0	Connor	Miller	Chico	Logan	Hansen	Gridley
+boys	157	557	3rd Place Match	1	M	10-0	Chrey	Herl	Pleasant Valley	Zack	Overmyer	West Park
+boys	157	558	5th Place Match	1	MF	0-0	CISCO	RODRIGUEZ	Enterprise	WYATT	SEABOLT	West Valley
+boys	165	47	Champ. Round 1	0	F	7-0	Ben	Gregory	Chico	Cade	Dugo	Willows
+boys	165	48	Champ. Round 1	0	F	3-0	Elijah	Bonnifet	Gridley	Guillermo	Estrada	Enterprise
+boys	165	49	Champ. Round 1	0	F	3-0	Hunter	Arndt	Petaluma	Jimmy	Bill	Shasta Charter Academy
+boys	165	50	Champ. Round 1	0	F	13-2	Ryan	Herring	Live Oak	Johnny	Delgado	Gridley
+boys	165	51	Champ. Round 1	0	F	5-3	Cruz	Raymond	Chico	Aiden	Forbes	Willows
+boys	165	52	Champ. Round 1	0	F	10-0	Tyce	Cunningham	Anderson	Aidan	Lenarcic	Chico
+boys	165	53	Champ. Round 1	0	F	3-0	Kal-el	Pugh	West Park	Damian	Scott	Biggs
+boys	165	170	Quarterfinal	0	T	17-1	Cooper	Culver	Chico	Ben	Gregory	Chico
+boys	165	171	Quarterfinal	0	F	5-9	Hunter	Arndt	Petaluma	Elijah	Bonnifet	Gridley
+boys	165	172	Quarterfinal	0	F	3-0	Ryan	Herring	Live Oak	Cruz	Raymond	Chico
+boys	165	173	Quarterfinal	0	F	9-3	Kal-el	Pugh	West Park	Tyce	Cunningham	Anderson
+boys	165	174	Cons. Round 1	1	T	17-1	Jimmy	Bill	Shasta Charter Academy	Guillermo	Estrada	Enterprise
+boys	165	175	Cons. Round 1	1	F	12-3	Johnny	Delgado	Gridley	Aiden	Forbes	Willows
+boys	165	176	Cons. Round 1	1	T	17-2	Aidan	Lenarcic	Chico	Damian	Scott	Biggs
+boys	165	282	Cons. Round 2	1	F	0-7	Cade	Dugo	Willows	Tyce	Cunningham	Anderson
+boys	165	283	Cons. Round 2	1	F	3-0	Cruz	Raymond	Chico	Jimmy	Bill	Shasta Charter Academy
+boys	165	284	Cons. Round 2	1	T	16-1	Johnny	Delgado	Gridley	Elijah	Bonnifet	Gridley
+boys	165	285	Cons. Round 2	1	F	10-0	Ben	Gregory	Chico	Aidan	Lenarcic	Chico
+boys	165	367	Semifinal	0	F	3-0	Cooper	Culver	Chico	Hunter	Arndt	Petaluma
+boys	165	368	Semifinal	0	F	3-0	Ryan	Herring	Live Oak	Kal-el	Pugh	West Park
+boys	165	369	Cons. Round 3	1	F	6-0	Cruz	Raymond	Chico	Cade	Dugo	Willows
+boys	165	370	Cons. Round 3	1	D	4-3	Ben	Gregory	Chico	Johnny	Delgado	Gridley
+boys	165	447	Cons. Semi	1	M	13-4	Hunter	Arndt	Petaluma	Cruz	Raymond	Chico
+boys	165	448	Cons. Semi	1	D	7-3	Kal-el	Pugh	West Park	Ben	Gregory	Chico
+boys	165	519	1st Place Match	0	D	15-9	Cooper	Culver	Chico	Ryan	Herring	Live Oak
+boys	165	520	3rd Place Match	1	D	7-1	Kal-el	Pugh	West Park	Hunter	Arndt	Petaluma
+boys	165	521	5th Place Match	1	F	3-0	Ben	Gregory	Chico	Cruz	Raymond	Chico
+boys	175	54	Champ. Round 1	0	F	3-0	Vincent	Maumoynier	Lassen	Zechariah	Johnson	HUG (out of state)
+boys	175	55	Champ. Round 1	0	F	3-0	Collin	Garman	Willows	Abel	Reyes	HUG (out of state)
+boys	175	56	Champ. Round 1	0	F	3-0	Tyson	Parker	Pleasant Valley	Josue	Gutierrez	Middletown
+boys	175	57	Champ. Round 1	0	F	12-2	Noeah	Merrill	Foothill	Noah	Byous	Petaluma
+boys	175	58	Champ. Round 1	0	F	6-1	Theran	Isbell	Etna	Diego	Escobar	HUG (out of state)
+boys	175	59	Champ. Round 1	0	D	8-5	JACK	DAVIS	Pleasant Valley	John	Burros	Enterprise
+boys	175	177	Quarterfinal	0	D	8-4	Griffin	Bevans	West Park	Vincent	Maumoynier	Lassen
+boys	175	178	Quarterfinal	0	F	4-5	Collin	Garman	Willows	Tyson	Parker	Pleasant Valley
+boys	175	179	Quarterfinal	0	T	21-5	Noeah	Merrill	Foothill	Theran	Isbell	Etna
+boys	175	180	Quarterfinal	0	T	16-1	DRAKE	MELLO	Durham	JACK	DAVIS	Pleasant Valley
+boys	175	181	Cons. Round 1	1	F	10-0	Josue	Gutierrez	Middletown	Abel	Reyes	HUG (out of state)
+boys	175	182	Cons. Round 1	1	F	5-3	Diego	Escobar	HUG (out of state)	Noah	Byous	Petaluma
+boys	175	286	Cons. Round 2	1	F	3-0	JACK	DAVIS	Pleasant Valley	Zechariah	Johnson	HUG (out of state)
+boys	175	287	Cons. Round 2	1	D	12-5	Theran	Isbell	Etna	Josue	Gutierrez	Middletown
+boys	175	288	Cons. Round 2	1	F	8-4	Tyson	Parker	Pleasant Valley	Diego	Escobar	HUG (out of state)
+boys	175	289	Cons. Round 2	1	F	10-1	Vincent	Maumoynier	Lassen	John	Burros	Enterprise
+boys	175	371	Semifinal	0	F	6-0	Griffin	Bevans	West Park	Collin	Garman	Willows
+boys	175	372	Semifinal	0	M	12-2	DRAKE	MELLO	Durham	Noeah	Merrill	Foothill
+boys	175	373	Cons. Round 3	1	F	3-0	JACK	DAVIS	Pleasant Valley	Theran	Isbell	Etna
+boys	175	374	Cons. Round 3	1	FF	0-0	Vincent	Maumoynier	Lassen	Tyson	Parker	Pleasant Valley
+boys	175	449	Cons. Semi	1	F	4-4	Collin	Garman	Willows	JACK	DAVIS	Pleasant Valley
+boys	175	450	Cons. Semi	1	M	17-3	Noeah	Merrill	Foothill	Vincent	Maumoynier	Lassen
+boys	175	522	1st Place Match	0	M	11-3	DRAKE	MELLO	Durham	Griffin	Bevans	West Park
+boys	175	523	3rd Place Match	1	T	20-2	Noeah	Merrill	Foothill	Collin	Garman	Willows
+boys	175	524	5th Place Match	1	F	10-0	Vincent	Maumoynier	Lassen	JACK	DAVIS	Pleasant Valley
+boys	190	6	Champ. Round 1	0	F	14-9	Cairo	Raymond	Chico	Callen	Middleton	UPrep
+boys	190	7	Champ. Round 1	0	F	2-3	Tyler	Galamay	Middletown	Anthony	Xiong	Willows
+boys	190	8	Champ. Round 1	0	F	7-0	Calvin	Disterheft	Lassen	Dylan	Wensloff	Petaluma
+boys	190	9	Champ. Round 1	0	D	18-11	Anthony	Guzeldere	Chico	Mason	Chappell	Petaluma
+boys	190	10	Champ. Round 1	0	F	3-0	Fredy	Rosales Gomez	Orland	Austin	Guenther	Willows
+boys	190	11	Champ. Round 1	0	T	16-1	Noe	Figueroa-Alvarado	Chico	Sam	Wood-Varela	Anderson
+boys	190	12	Champ. Round 1	0	F	9-0	Colin	Coscolluela	West Park	Marshall	Palmer	Pleasant Valley
+boys	190	122	Champ. Round 2	0	D	20-15	Dario	Renteria-Quezada	Willows	Cairo	Raymond	Chico
+boys	190	123	Champ. Round 2	0	T	16-0	Devin	Lauer	West Park	Colton	Barnes	Anderson
+boys	190	124	Champ. Round 2	0	F	8-1	Tyler	Galamay	Middletown	Tristin	Middleton	Red Bluff
+boys	190	125	Champ. Round 2	0	F	7-0	Colby	Thompson	Chico	Calvin	Disterheft	Lassen
+boys	190	126	Champ. Round 2	0	F	7-0	Austin	Curl	Red Bluff	Anthony	Guzeldere	Chico
+boys	190	127	Champ. Round 2	0	F	3-0	ASA	COX	Durham	Fredy	Rosales Gomez	Orland
+boys	190	128	Champ. Round 2	0	F	12-5	Chepane	Smith	Lassen	Noe	Figueroa-Alvarado	Chico
+boys	190	129	Champ. Round 2	0	D	7-5	Colin	Coscolluela	West Park	BILLY	SMITH	West Valley
+boys	190	233	Cons. Round 2	1	MF	0-0	BILLY	SMITH	West Valley	Callen	Middleton	UPrep
+boys	190	234	Cons. Round 2	1	F	5-2	Anthony	Xiong	Willows	Fredy	Rosales Gomez	Orland
+boys	190	235	Cons. Round 2	1	F	3-0	Anthony	Guzeldere	Chico	Dylan	Wensloff	Petaluma
+boys	190	236	Cons. Round 2	1	F	6-0	Mason	Chappell	Petaluma	Calvin	Disterheft	Lassen
+boys	190	237	Cons. Round 2	1	F	3-0	Tristin	Middleton	Red Bluff	Austin	Guenther	Willows
+boys	190	238	Cons. Round 2	1	D	8-7	Colton	Barnes	Anderson	Sam	Wood-Varela	Anderson
+boys	190	239	Cons. Round 2	1	MF	0-0	Cairo	Raymond	Chico	Marshall	Palmer	Pleasant Valley
+boys	190	327	Quarterfinal	0	F	13-2	Dario	Renteria-Quezada	Willows	Devin	Lauer	West Park
+boys	190	328	Quarterfinal	0	F	3-0	Colby	Thompson	Chico	Tyler	Galamay	Middletown
+boys	190	329	Quarterfinal	0	F	3-0	Austin	Curl	Red Bluff	ASA	COX	Durham
+boys	190	330	Quarterfinal	0	F	10-1	Colin	Coscolluela	West Park	Chepane	Smith	Lassen
+boys	190	331	Cons. Round 3	1	F	3-1	BILLY	SMITH	West Valley	Noe	Figueroa-Alvarado	Chico
+boys	190	332	Cons. Round 3	1	F	6-4	Anthony	Guzeldere	Chico	Anthony	Xiong	Willows
+boys	190	333	Cons. Round 3	1	F	8-13	Mason	Chappell	Petaluma	Tristin	Middleton	Red Bluff
+boys	190	334	Cons. Round 3	1	F	3-0	Cairo	Raymond	Chico	Colton	Barnes	Anderson
+boys	190	427	Cons. Round 4	1	F	10-0	BILLY	SMITH	West Valley	Tyler	Galamay	Middletown
+boys	190	428	Cons. Round 4	1	T	15-0	Devin	Lauer	West Park	Anthony	Guzeldere	Chico
+boys	190	429	Cons. Round 4	1	F	8-4	Mason	Chappell	Petaluma	Chepane	Smith	Lassen
+boys	190	430	Cons. Round 4	1	F	4-8	Cairo	Raymond	Chico	ASA	COX	Durham
+boys	190	473	Semifinal	0	M	13-2	Colby	Thompson	Chico	Dario	Renteria-Quezada	Willows
+boys	190	474	Semifinal	0	F	7-4	Austin	Curl	Red Bluff	Colin	Coscolluela	West Park
+boys	190	475	Cons. Round 5	1	D	13-7	Devin	Lauer	West Park	BILLY	SMITH	West Valley
+boys	190	476	Cons. Round 5	1	F	4-3	Cairo	Raymond	Chico	Mason	Chappell	Petaluma
+boys	190	554	Cons. Semi	1	D	4-3	Devin	Lauer	West Park	Colin	Coscolluela	West Park
+boys	190	555	Cons. Semi	1	T	23-3	Dario	Renteria-Quezada	Willows	Cairo	Raymond	Chico
+boys	190	559	1st Place Match	0	F	8-6	Colby	Thompson	Chico	Austin	Curl	Red Bluff
+boys	190	560	3rd Place Match	1	T	16-0	Dario	Renteria-Quezada	Willows	Devin	Lauer	West Park
+boys	190	561	5th Place Match	1	FF	0-0	Colin	Coscolluela	West Park	Cairo	Raymond	Chico
+boys	215	60	Champ. Round 1	0	F	3-0	Anthony	Mercado Galvez	Willows	Hunter	Rohrbach	Enterprise
+boys	215	61	Champ. Round 1	0	F	2-3	Jeremy	Ramirez	Gridley	Daniel	Schermer	Anderson
+boys	215	62	Champ. Round 1	0	F	3-0	Johnny	Farinha	West Park	Isai	Maldonado	HUG (out of state)
+boys	215	63	Champ. Round 1	0	M	15-4	Alan	Gonzalez	Orland	Makai	Matsuoka	Enterprise
+boys	215	64	Champ. Round 1	0	F	15-4	Titan	Hills	Anderson	Jason	Moss	Enterprise
+boys	215	183	Quarterfinal	0	F	6-0	AJ	Eden	Red Bluff	Anthony	Mercado Galvez	Willows
+boys	215	184	Quarterfinal	0	F	10-5	Johnny	Farinha	West Park	Jeremy	Ramirez	Gridley
+boys	215	185	Quarterfinal	0	F	10-1	CAYDEN	MALLINGER	Pleasant Valley	Alan	Gonzalez	Orland
+boys	215	186	Quarterfinal	0	F	13-1	Titan	Hills	Anderson	ERINE	SIMMONS	West Valley
+boys	215	187	Cons. Round 1	1	F	3-0	Daniel	Schermer	Anderson	Isai	Maldonado	HUG (out of state)
+boys	215	290	Cons. Round 2	1	F	3-0	ERINE	SIMMONS	West Valley	Hunter	Rohrbach	Enterprise
+boys	215	291	Cons. Round 2	1	F	0-1	Daniel	Schermer	Anderson	Alan	Gonzalez	Orland
+boys	215	292	Cons. Round 2	1	F	3-0	Jeremy	Ramirez	Gridley	Makai	Matsuoka	Enterprise
+boys	215	293	Cons. Round 2	1	F	7-0	Anthony	Mercado Galvez	Willows	Jason	Moss	Enterprise
+boys	215	375	Semifinal	0	F	3-0	AJ	Eden	Red Bluff	Johnny	Farinha	West Park
+boys	215	376	Semifinal	0	F	3-0	CAYDEN	MALLINGER	Pleasant Valley	Titan	Hills	Anderson
+boys	215	377	Cons. Round 3	1	INJ	4-0	Daniel	Schermer	Anderson	ERINE	SIMMONS	West Valley
+boys	215	378	Cons. Round 3	1	F	3-0	Jeremy	Ramirez	Gridley	Anthony	Mercado Galvez	Willows
+boys	215	451	Cons. Semi	1	D	6-4	Daniel	Schermer	Anderson	Johnny	Farinha	West Park
+boys	215	452	Cons. Semi	1	F	2-3	Titan	Hills	Anderson	Jeremy	Ramirez	Gridley
+boys	215	525	1st Place Match	0	F	11-12	AJ	Eden	Red Bluff	CAYDEN	MALLINGER	Pleasant Valley
+boys	215	526	3rd Place Match	1	F	3-3	Daniel	Schermer	Anderson	Titan	Hills	Anderson
+boys	215	527	5th Place Match	1	F	3-0	Jeremy	Ramirez	Gridley	Johnny	Farinha	West Park
+boys	285	65	Champ. Round 1	0	F	3-0	Dominic	Taylor	Foothill	Joseph	Rodriguez	Shasta Charter Academy
+boys	285	66	Champ. Round 1	0	F	3-0	Merrill	Pruett	Orland	Rory	fox	Petaluma
+boys	285	67	Champ. Round 1	0	F	2-3	Carson	Alvarez	Enterprise	Chase	Peets	Anderson
+boys	285	188	Quarterfinal	0	D	12-10	Miguel	Avina	Gridley	Dominic	Taylor	Foothill
+boys	285	189	Quarterfinal	0	F	8-1	James	Gosnell	Enterprise	Pedro	Alonzo	Willows
+boys	285	190	Quarterfinal	0	F	3-0	Diego	Salazar	West Park	Merrill	Pruett	Orland
+boys	285	191	Quarterfinal	0	F	6-1	Carson	Alvarez	Enterprise	Hunter	Middleton	Red Bluff
+boys	285	294	Cons. Round 2	1	F	3-0	Hunter	Middleton	Red Bluff	Joseph	Rodriguez	Shasta Charter Academy
+boys	285	295	Cons. Round 2	1	F	12-2	Pedro	Alonzo	Willows	Rory	fox	Petaluma
+boys	285	296	Cons. Round 2	1	F	8-2	Dominic	Taylor	Foothill	Chase	Peets	Anderson
+boys	285	379	Semifinal	0	F	10-1	Miguel	Avina	Gridley	James	Gosnell	Enterprise
+boys	285	380	Semifinal	0	F	5-10	Carson	Alvarez	Enterprise	Diego	Salazar	West Park
+boys	285	381	Cons. Round 3	1	F	0-3	Hunter	Middleton	Red Bluff	Merrill	Pruett	Orland
+boys	285	382	Cons. Round 3	1	F	3-0	Dominic	Taylor	Foothill	Pedro	Alonzo	Willows
+boys	285	453	Cons. Semi	1	F	3-0	Hunter	Middleton	Red Bluff	James	Gosnell	Enterprise
+boys	285	454	Cons. Semi	1	F	2-0	Dominic	Taylor	Foothill	Diego	Salazar	West Park
+boys	285	528	1st Place Match	0	F	16-5	Miguel	Avina	Gridley	Carson	Alvarez	Enterprise
+boys	285	529	3rd Place Match	1	F	3-0	Dominic	Taylor	Foothill	Hunter	Middleton	Red Bluff
+boys	285	530	5th Place Match	1	F	5-0	Diego	Salazar	West Park	James	Gosnell	Enterprise
+girls	110	68	Champ. Round 1	0	F	5-1	Nehara	Chandler	Enterprise	Tadem	Poteete	Lassen
+girls	110	69	Champ. Round 1	0	T	15-0	Isabella	Fisher	Biggs	Kristal	Chica	Live Oak
+girls	110	70	Champ. Round 1	0	F	9-9	Millie	Kelly	West Park	Peyton	Harrington	Foothill
+girls	110	71	Champ. Round 1	0	T	20-4	Kilai	Snodgrass	Evergreen Institution of Excellence	COURTNEY	MAYS	Las Plumas
+girls	110	72	Champ. Round 1	0	F	15-4	Maddie	Christensen	Lassen	Vanessa	Ramos	Biggs
+girls	110	192	Quarterfinal	0	F	14-2	Kate	Early	Etna	Nehara	Chandler	Enterprise
+girls	110	193	Quarterfinal	0	T	16-0	Millie	Kelly	West Park	Isabella	Fisher	Biggs
+girls	110	194	Quarterfinal	0	F	9-2	Kilai	Snodgrass	Evergreen Institution of Excellence	Jahniya	Gibbs	Live Oak
+girls	110	195	Quarterfinal	0	F	6-7	Maddy	Gray	Orland	Maddie	Christensen	Lassen
+girls	110	196	Cons. Round 1	1	F	3-0	Peyton	Harrington	Foothill	Kristal	Chica	Live Oak
+girls	110	297	Cons. Round 2	1	T	17-1	Maddie	Christensen	Lassen	Tadem	Poteete	Lassen
+girls	110	298	Cons. Round 2	1	F	3-0	Peyton	Harrington	Foothill	Jahniya	Gibbs	Live Oak
+girls	110	299	Cons. Round 2	1	M	12-4	Isabella	Fisher	Biggs	COURTNEY	MAYS	Las Plumas
+girls	110	300	Cons. Round 2	1	F	3-0	Nehara	Chandler	Enterprise	Vanessa	Ramos	Biggs
+girls	110	383	Semifinal	0	D	9-3	Kate	Early	Etna	Millie	Kelly	West Park
+girls	110	384	Semifinal	0	F	9-5	Kilai	Snodgrass	Evergreen Institution of Excellence	Maddy	Gray	Orland
+girls	110	385	Cons. Round 3	1	F	4-9	Maddie	Christensen	Lassen	Peyton	Harrington	Foothill
+girls	110	386	Cons. Round 3	1	F	3-0	Nehara	Chandler	Enterprise	Isabella	Fisher	Biggs
+girls	110	455	Cons. Semi	1	F	3-0	Maddie	Christensen	Lassen	Millie	Kelly	West Park
+girls	110	456	Cons. Semi	1	F	3-0	Maddy	Gray	Orland	Nehara	Chandler	Enterprise
+girls	110	531	1st Place Match	0	F	2-4	Kilai	Snodgrass	Evergreen Institution of Excellence	Kate	Early	Etna
+girls	110	532	3rd Place Match	1	F	5-9	Maddy	Gray	Orland	Maddie	Christensen	Lassen
+girls	110	533	5th Place Match	1	T	19-1	Millie	Kelly	West Park	Nehara	Chandler	Enterprise
+girls	115	73	Champ. Round 1	0	F	2-0	BROOKLYNN	TIBBETTS	Durham	Lydia	White	Red Bluff
+girls	115	74	Champ. Round 1	0	F	4-7	Alivia	Plexico	Petaluma	Natacha	Ramirez	HUG (out of state)
+girls	115	75	Champ. Round 1	0	F	3-0	Nasreen	Rallhan	West Park	Melody	Barlow	UPrep
+girls	115	76	Champ. Round 1	0	F	6-0	Courtney	Graham	Red Bluff	Alexa	Houser	Chico
+girls	115	77	Champ. Round 1	0	T	18-1	BLAKE	ARELLANO	West Valley	Brooklyn	Garbin	Pleasant Valley
+girls	115	197	Quarterfinal	0	M	13-0	Aisha	Khan	Live Oak	BROOKLYNN	TIBBETTS	Durham
+girls	115	198	Quarterfinal	0	D	10-9	Nasreen	Rallhan	West Park	Alivia	Plexico	Petaluma
+girls	115	199	Quarterfinal	0	F	3-0	Courtney	Graham	Red Bluff	Adriana	De La Cerda	Live Oak
+girls	115	200	Quarterfinal	0	DQ	0-0	McKenzie	Brais	West Park	BLAKE	ARELLANO	West Valley
+girls	115	201	Cons. Round 1	1	F	3-0	Natacha	Ramirez	HUG (out of state)	Melody	Barlow	UPrep
+girls	115	301	Cons. Round 2	1	F	8-1	BLAKE	ARELLANO	West Valley	Lydia	White	Red Bluff
+girls	115	302	Cons. Round 2	1	F	3-0	Natacha	Ramirez	HUG (out of state)	Adriana	De La Cerda	Live Oak
+girls	115	303	Cons. Round 2	1	F	6-0	Alivia	Plexico	Petaluma	Alexa	Houser	Chico
+girls	115	304	Cons. Round 2	1	F	14-1	BROOKLYNN	TIBBETTS	Durham	Brooklyn	Garbin	Pleasant Valley
+girls	115	387	Semifinal	0	D	5-3	Aisha	Khan	Live Oak	Nasreen	Rallhan	West Park
+girls	115	388	Semifinal	0	F	11-2	McKenzie	Brais	West Park	Courtney	Graham	Red Bluff
+girls	115	389	Cons. Round 3	1	F	0-0	BLAKE	ARELLANO	West Valley	Natacha	Ramirez	HUG (out of state)
+girls	115	390	Cons. Round 3	1	F	0-0	Alivia	Plexico	Petaluma	BROOKLYNN	TIBBETTS	Durham
+girls	115	457	Cons. Semi	1	F	3-0	BLAKE	ARELLANO	West Valley	Nasreen	Rallhan	West Park
+girls	115	458	Cons. Semi	1	F	6-2	Alivia	Plexico	Petaluma	Courtney	Graham	Red Bluff
+girls	115	534	1st Place Match	0	D	8-2	McKenzie	Brais	West Park	Aisha	Khan	Live Oak
+girls	115	535	3rd Place Match	1	T	15-0	BLAKE	ARELLANO	West Valley	Alivia	Plexico	Petaluma
+girls	115	536	5th Place Match	1	F	4-7	Nasreen	Rallhan	West Park	Courtney	Graham	Red Bluff
+girls	120	78	Champ. Round 1	0	F	3-0	Riley	Guerrero	Orland	Daisy	Cappalonga	Foothill
+girls	120	79	Champ. Round 1	0	F	11-2	Taylor	Brewer	Foothill	Regan	Troberg	Red Bluff
+girls	120	80	Champ. Round 1	0	T	18-3	Malayna	Fradet	West Park	Meadow	Ernest	Pleasant Valley
+girls	120	81	Champ. Round 1	0	F	10-0	Corina	Mader	Live Oak	Cassidy	Newman	Petaluma
+girls	120	82	Champ. Round 1	0	F	2-3	SERENITY	ROULLETT	Las Plumas	Larina	Fradet	West Park
+girls	120	83	Champ. Round 1	0	T	15-0	Sadie	Vargas	HUG (out of state)	Athena	Trapp	Foothill
+girls	120	202	Quarterfinal	0	F	11-2	LILAH	CARDOZA	Durham	Riley	Guerrero	Orland
+girls	120	203	Quarterfinal	0	F	3-0	Taylor	Brewer	Foothill	Malayna	Fradet	West Park
+girls	120	204	Quarterfinal	0	F	3-0	Corina	Mader	Live Oak	SERENITY	ROULLETT	Las Plumas
+girls	120	205	Quarterfinal	0	F	13-5	Sadie	Vargas	HUG (out of state)	Brooke	Wongraat	Chico
+girls	120	206	Cons. Round 1	1	F	8-3	Regan	Troberg	Red Bluff	Meadow	Ernest	Pleasant Valley
+girls	120	207	Cons. Round 1	1	F	13-3	Larina	Fradet	West Park	Cassidy	Newman	Petaluma
+girls	120	305	Cons. Round 2	1	F	3-0	Brooke	Wongraat	Chico	Daisy	Cappalonga	Foothill
+girls	120	306	Cons. Round 2	1	F	3-0	Regan	Troberg	Red Bluff	SERENITY	ROULLETT	Las Plumas
+girls	120	307	Cons. Round 2	1	F	3-0	Malayna	Fradet	West Park	Larina	Fradet	West Park
+girls	120	308	Cons. Round 2	1	F	3-4	Athena	Trapp	Foothill	Riley	Guerrero	Orland
+girls	120	391	Semifinal	0	INJ	5-3	LILAH	CARDOZA	Durham	Taylor	Brewer	Foothill
+girls	120	392	Semifinal	0	F	0-0	Sadie	Vargas	HUG (out of state)	Corina	Mader	Live Oak
+girls	120	393	Cons. Round 3	1	F	9-0	Brooke	Wongraat	Chico	Regan	Troberg	Red Bluff
+girls	120	394	Cons. Round 3	1	F	15-1	Malayna	Fradet	West Park	Athena	Trapp	Foothill
+girls	120	459	Cons. Semi	1	INJ	0-0	Brooke	Wongraat	Chico	Taylor	Brewer	Foothill
+girls	120	460	Cons. Semi	1	T	17-1	Malayna	Fradet	West Park	Corina	Mader	Live Oak
+girls	120	537	1st Place Match	0	F	0-3	LILAH	CARDOZA	Durham	Sadie	Vargas	HUG (out of state)
+girls	120	538	3rd Place Match	1	F	6-1	Brooke	Wongraat	Chico	Malayna	Fradet	West Park
+girls	120	539	5th Place Match	1	MF	0-0	Corina	Mader	Live Oak	Taylor	Brewer	Foothill
+girls	125	84	Champ. Round 1	0	INJ	0-0	Trinity	Muller	Foothill	JenaLee	Starkey	Anderson
+girls	125	85	Champ. Round 1	0	F	3-0	Giana	Martinez	Red Bluff	Chloe	Develey	Chico
+girls	125	86	Champ. Round 1	0	F	0-9	Chloe	Warner	Pleasant Valley	MICAH	ABSHIER	Durham
+girls	125	87	Champ. Round 1	0	F	3-4	Kihley	Bennet	Pleasant Valley	Alexxis	Cordova	Lassen
+girls	125	88	Champ. Round 1	0	F	16-3	Vanessa	Arismendez	Chico	Zoey	Lion	Red Bluff
+girls	125	89	Champ. Round 1	0	T	16-0	Emily	Le-Jimerson	West Park	Arabelle	Starr	Etna
+girls	125	90	Champ. Round 1	0	F	7-0	Madison	Bailey	Red Bluff	Jazmine	Mack-Rodriguez	Pleasant Valley
+girls	125	208	Quarterfinal	0	F	3-0	Giuliana	Friend	West Park	Trinity	Muller	Foothill
+girls	125	209	Quarterfinal	0	F	3-0	Chloe	Warner	Pleasant Valley	Giana	Martinez	Red Bluff
+girls	125	210	Quarterfinal	0	F	5-0	Kihley	Bennet	Pleasant Valley	Vanessa	Arismendez	Chico
+girls	125	211	Quarterfinal	0	F	3-7	Madison	Bailey	Red Bluff	Emily	Le-Jimerson	West Park
+girls	125	212	Cons. Round 1	1	F	3-0	MICAH	ABSHIER	Durham	Chloe	Develey	Chico
+girls	125	213	Cons. Round 1	1	MF	0-0	Zoey	Lion	Red Bluff	Alexxis	Cordova	Lassen
+girls	125	214	Cons. Round 1	1	F	3-0	Arabelle	Starr	Etna	Jazmine	Mack-Rodriguez	Pleasant Valley
+girls	125	309	Cons. Round 2	1	FF	0-0	Emily	Le-Jimerson	West Park	JenaLee	Starkey	Anderson
+girls	125	310	Cons. Round 2	1	F	7-0	MICAH	ABSHIER	Durham	Vanessa	Arismendez	Chico
+girls	125	311	Cons. Round 2	1	F	6-0	Giana	Martinez	Red Bluff	Zoey	Lion	Red Bluff
+girls	125	312	Cons. Round 2	1	F	16-6	Arabelle	Starr	Etna	Trinity	Muller	Foothill
+girls	125	395	Semifinal	0	F	4-6	Chloe	Warner	Pleasant Valley	Giuliana	Friend	West Park
+girls	125	396	Semifinal	0	F	1-7	Madison	Bailey	Red Bluff	Kihley	Bennet	Pleasant Valley
+girls	125	397	Cons. Round 3	1	F	10-0	MICAH	ABSHIER	Durham	Emily	Le-Jimerson	West Park
+girls	125	398	Cons. Round 3	1	M	10-0	Giana	Martinez	Red Bluff	Arabelle	Starr	Etna
+girls	125	461	Cons. Semi	1	F	13-0	MICAH	ABSHIER	Durham	Giuliana	Friend	West Park
+girls	125	462	Cons. Semi	1	F	0-0	Giana	Martinez	Red Bluff	Kihley	Bennet	Pleasant Valley
+girls	125	540	1st Place Match	0	F	7-0	Chloe	Warner	Pleasant Valley	Madison	Bailey	Red Bluff
+girls	125	541	3rd Place Match	1	D	2-0	MICAH	ABSHIER	Durham	Giana	Martinez	Red Bluff
+girls	125	542	5th Place Match	1	FF	0-0	Kihley	Bennet	Pleasant Valley	Giuliana	Friend	West Park
+girls	140	91	Champ. Round 1	0	INJ	0-0	Abra	Ayala	Pleasant Valley	Charlotte	Brock	Chico
+girls	140	215	Quarterfinal	0	F	4-0	Kylie	Wilcox	Red Bluff	Abra	Ayala	Pleasant Valley
+girls	140	216	Quarterfinal	0	F	7-0	Amelia	Pigott	Foothill	MADYSON	CORNELL	West Valley
+girls	140	217	Quarterfinal	0	F	3-0	Isabelle	Ochoa	West Park	Vivian	Renner	Durham
+girls	140	218	Quarterfinal	0	F	3-0	SCARLETT	ARELLANO	West Valley	Paige	Wellersdick	Chico
+girls	140	313	Cons. Round 2	1	FF	0-0	Paige	Wellersdick	Chico	Charlotte	Brock	Chico
+girls	140	399	Semifinal	0	F	4-5	Kylie	Wilcox	Red Bluff	Amelia	Pigott	Foothill
+girls	140	400	Semifinal	0	F	3-0	SCARLETT	ARELLANO	West Valley	Isabelle	Ochoa	West Park
+girls	140	401	Cons. Round 3	1	F	5-0	Paige	Wellersdick	Chico	Vivian	Renner	Durham
+girls	140	402	Cons. Round 3	1	F	3-3	Abra	Ayala	Pleasant Valley	MADYSON	CORNELL	West Valley
+girls	140	463	Cons. Semi	1	T	18-0	Amelia	Pigott	Foothill	Paige	Wellersdick	Chico
+girls	140	464	Cons. Semi	1	F	13-1	Isabelle	Ochoa	West Park	Abra	Ayala	Pleasant Valley
+girls	140	543	1st Place Match	0	F	6-1	SCARLETT	ARELLANO	West Valley	Kylie	Wilcox	Red Bluff
+girls	140	544	3rd Place Match	1	F	6-0	Amelia	Pigott	Foothill	Isabelle	Ochoa	West Park
+girls	140	545	5th Place Match	1	FF	0-0	Paige	Wellersdick	Chico	Abra	Ayala	Pleasant Valley
+girls	145	92	Champ. Round 1	0	D	10-6	Addie	Hall	Chico	Juliet	Perez	Orland
+girls	145	93	Champ. Round 1	0	F	9-5	Georgia	Emerson	Middletown	Delanie	Cloyd	Gridley
+girls	145	94	Champ. Round 1	0	F	12-7	Ailize	Saavedra	Pierce	Brooke	Campbell	Pleasant Valley
+girls	145	95	Champ. Round 1	0	F	3-0	Rebecca	Orth	Willows	Haylie	Damewood	Enterprise
+girls	145	96	Champ. Round 1	0	F	3-0	Erica	Thao	Chico	Analeah	Potter	Lassen
+girls	145	219	Quarterfinal	0	F	6-0	Oliviah	Jurado	Live Oak	Addie	Hall	Chico
+girls	145	220	Quarterfinal	0	F	16-7	Ailize	Saavedra	Pierce	Georgia	Emerson	Middletown
+girls	145	221	Quarterfinal	0	F	7-0	Emelia	Jones	Anderson	Rebecca	Orth	Willows
+girls	145	222	Quarterfinal	0	T	16-1	Samone	Sandoval	Chico	Erica	Thao	Chico
+girls	145	223	Cons. Round 1	1	F	18-6	Delanie	Cloyd	Gridley	Brooke	Campbell	Pleasant Valley
+girls	145	314	Cons. Round 2	1	M	13-0	Erica	Thao	Chico	Juliet	Perez	Orland
+girls	145	315	Cons. Round 2	1	F	9-2	Delanie	Cloyd	Gridley	Rebecca	Orth	Willows
+girls	145	316	Cons. Round 2	1	F	3-0	Georgia	Emerson	Middletown	Haylie	Damewood	Enterprise
+girls	145	317	Cons. Round 2	1	F	3-0	Addie	Hall	Chico	Analeah	Potter	Lassen
+girls	145	403	Semifinal	0	F	7-0	Ailize	Saavedra	Pierce	Oliviah	Jurado	Live Oak
+girls	145	404	Semifinal	0	F	8-0	Samone	Sandoval	Chico	Emelia	Jones	Anderson
+girls	145	405	Cons. Round 3	1	M	21-9	Delanie	Cloyd	Gridley	Erica	Thao	Chico
+girls	145	406	Cons. Round 3	1	F	7-0	Georgia	Emerson	Middletown	Addie	Hall	Chico
+girls	145	465	Cons. Semi	1	D	8-4	Delanie	Cloyd	Gridley	Oliviah	Jurado	Live Oak
+girls	145	466	Cons. Semi	1	F	10-2	Georgia	Emerson	Middletown	Emelia	Jones	Anderson
+girls	145	546	1st Place Match	0	F	3-0	Samone	Sandoval	Chico	Ailize	Saavedra	Pierce
+girls	145	547	3rd Place Match	1	F	2-6	Georgia	Emerson	Middletown	Delanie	Cloyd	Gridley
+girls	145	548	5th Place Match	1	F	8-0	Emelia	Jones	Anderson	Oliviah	Jurado	Live Oak
+girls	170	97	Champ. Round 1	0	F	8-7	Ingrid	Duarte	Biggs	Emmi	Phipps	Chico
+girls	170	224	Quarterfinal	0	F	9-2	KENDALL	SCHMID	Durham	Ingrid	Duarte	Biggs
+girls	170	225	Quarterfinal	0	F	5-6	Shelby	Martin	Etna	Pam	Vernon	Pierce
+girls	170	226	Quarterfinal	0	F	3-0	JERSEY	HUYNH	Enterprise	Nataiya	O`Connell	Anderson
+girls	170	227	Quarterfinal	0	F	3-0	Grace	Szmurlo	Pierce	Eleonor	Reanor	Durham
+girls	170	318	Cons. Round 2	1	F	7-2	Emmi	Phipps	Chico	Eleonor	Reanor	Durham
+girls	170	407	Semifinal	0	F	3-0	KENDALL	SCHMID	Durham	Shelby	Martin	Etna
+girls	170	408	Semifinal	0	F	3-6	JERSEY	HUYNH	Enterprise	Grace	Szmurlo	Pierce
+girls	170	409	Cons. Round 3	1	F	6-3	Emmi	Phipps	Chico	Nataiya	O`Connell	Anderson
+girls	170	410	Cons. Round 3	1	D	12-11	Ingrid	Duarte	Biggs	Pam	Vernon	Pierce
+girls	170	467	Cons. Semi	1	F	3-0	Shelby	Martin	Etna	Emmi	Phipps	Chico
+girls	170	468	Cons. Semi	1	T	23-7	Grace	Szmurlo	Pierce	Ingrid	Duarte	Biggs
+girls	170	549	1st Place Match	0	M	11-0	KENDALL	SCHMID	Durham	JERSEY	HUYNH	Enterprise
+girls	170	550	3rd Place Match	1	F	5-3	Grace	Szmurlo	Pierce	Shelby	Martin	Etna
+girls	170	551	5th Place Match	1	F	10-4	Ingrid	Duarte	Biggs	Emmi	Phipps	Chico

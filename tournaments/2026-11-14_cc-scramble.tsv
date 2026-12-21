@@ -1,0 +1,138 @@
+# event: 2026 CC Scramble (Central Catholic High School, Modesto)
+# date: 2026-11-14
+# source: flowrestling event-hub 16354478, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	113	14	Round 1	0	T	20-2	Leonidas	Agtarap	Central Catholic	Dillan	Sampson	Will C. Wood
+boys	113	15	Round 1	0	M	18-9	Antonio	Hurtado	Golden Valley (Merced)	Raul	Trejo	Golden Valley (Merced)
+boys	113	119	Round 2	0	F	9-2	Antonio	Hurtado	Golden Valley (Merced)	Francisco	Lopez	Will C. Wood
+boys	113	120	Round 2	0	T	18-3	Raul	Trejo	Golden Valley (Merced)	Dillan	Sampson	Will C. Wood
+boys	113	194	Round 3	0	F	10-1	Raul	Trejo	Golden Valley (Merced)	Francisco	Lopez	Will C. Wood
+boys	113	195	Round 3	0	M	23-11	Leonidas	Agtarap	Central Catholic	Antonio	Hurtado	Golden Valley (Merced)
+boys	113	268	Round 4	0	F	10-1	Leonidas	Agtarap	Central Catholic	Francisco	Lopez	Will C. Wood
+boys	113	269	Round 4	0	F	10-2	Antonio	Hurtado	Golden Valley (Merced)	Dillan	Sampson	Will C. Wood
+boys	113	365	Round 5	0	M	13-5	Francisco	Lopez	Will C. Wood	Dillan	Sampson	Will C. Wood
+boys	113	366	Round 5	0	T	17-0	Leonidas	Agtarap	Central Catholic	Raul	Trejo	Golden Valley (Merced)
+boys	120	55	Round 1	0	F	6-3	Noah	Espinoza	Central Catholic	Gabriel	Huizar	Mountain House
+boys	120	56	Round 1	0	F	3-0	Giovanni	Martinez	Franklin (Elk Grove)	Alexis	Yanez Rios	Golden Valley (Merced)
+boys	120	183	Round 2	0	T	19-3	Noah	Espinoza	Central Catholic	Giovanni	Martinez	Franklin (Elk Grove)
+boys	120	184	Round 2	0	F	3-0	Gabriel	Huizar	Mountain House	Alexis	Yanez Rios	Golden Valley (Merced)
+boys	120	321	Round 3	0	T	20-3	Noah	Espinoza	Central Catholic	Alexis	Yanez Rios	Golden Valley (Merced)
+boys	120	322	Round 3	0	F	2-3	Gabriel	Huizar	Mountain House	Giovanni	Martinez	Franklin (Elk Grove)
+boys	126	82	Round 1	0	F	8-3	Alexander	Figueiredo	Central Catholic	Liam	Fagan	Golden Valley (Merced)
+boys	126	161	Round 2	0	F	6-0	Alexander	Figueiredo	Central Catholic	Austin	Leach	Will C. Wood
+boys	126	297	Round 3	0	T	15-0	Liam	Fagan	Golden Valley (Merced)	Austin	Leach	Will C. Wood
+boys	138	16	Round 1	0	F	12-0	Nathan	Solano	Franklin (Elk Grove)	Joel	Lacsina	Mountain House
+boys	138	17	Round 1	0	D	4-2	Masir	Said	Franklin (Elk Grove)	Maximo	Pulido	Golden Valley (Merced)
+boys	138	121	Round 2	0	F	11-2	Masir	Said	Franklin (Elk Grove)	Jan	Pierre Dela Cruz	Central Catholic
+boys	138	122	Round 2	0	F	10-0	Maximo	Pulido	Golden Valley (Merced)	Joel	Lacsina	Mountain House
+boys	138	196	Round 3	0	F	13-1	Maximo	Pulido	Golden Valley (Merced)	Jan	Pierre Dela Cruz	Central Catholic
+boys	138	197	Round 3	0	FF	0-0	Masir	Said	Franklin (Elk Grove)	Nathan	Solano	Franklin (Elk Grove)
+boys	138	270	Round 4	0	FF	0-0	Jan	Pierre Dela Cruz	Central Catholic	Nathan	Solano	Franklin (Elk Grove)
+boys	138	271	Round 4	0	MF	0-0	Masir	Said	Franklin (Elk Grove)	Joel	Lacsina	Mountain House
+boys	138	367	Round 5	0	FF	0-0	Jan	Pierre Dela Cruz	Central Catholic	Joel	Lacsina	Mountain House
+boys	138	368	Round 5	0	FF	0-0	Maximo	Pulido	Golden Valley (Merced)	Nathan	Solano	Franklin (Elk Grove)
+boys	144	18	Round 1	0	F	4-3	Ryan	Reed	Golden Valley (Merced)	Tristen	Boylan	Will C. Wood
+boys	144	19	Round 1	0	F	10-0	Matthew	Ramirez	Golden Valley (Merced)	Avery	Yoeun-Mon	Modesto
+boys	144	123	Round 2	0	F	10-0	Matthew	Ramirez	Golden Valley (Merced)	Joseph	Byers	Mountain House
+boys	144	124	Round 2	0	F	3-0	Tristen	Boylan	Will C. Wood	Avery	Yoeun-Mon	Modesto
+boys	144	198	Round 3	0	F	7-4	Joseph	Byers	Mountain House	Avery	Yoeun-Mon	Modesto
+boys	144	199	Round 3	0	T	15-0	Matthew	Ramirez	Golden Valley (Merced)	Ryan	Reed	Golden Valley (Merced)
+boys	144	272	Round 4	0	F	3-0	Ryan	Reed	Golden Valley (Merced)	Joseph	Byers	Mountain House
+boys	144	273	Round 4	0	F	6-3	Matthew	Ramirez	Golden Valley (Merced)	Tristen	Boylan	Will C. Wood
+boys	144	369	Round 5	0	F	3-0	Tristen	Boylan	Will C. Wood	Joseph	Byers	Mountain House
+boys	144	370	Round 5	0	T	20-0	Ryan	Reed	Golden Valley (Merced)	Avery	Yoeun-Mon	Modesto
+boys	150	20	Round 1	0	F	3-0	Angel	Nguyen	Central Catholic	Gavin	Herndon	Peter Johansen High
+boys	150	21	Round 1	0	M	9-1	Tyson	Nguyen	Mountain House	Benjamin	Bennett	Golden Valley (Merced)
+boys	150	125	Round 2	0	F	15-3	Jonah	`Helo` Blackwell	Central Catholic	Benjamin	Bennett	Golden Valley (Merced)
+boys	150	126	Round 2	0	F	13-2	Angel	Nguyen	Central Catholic	Tyson	Nguyen	Mountain House
+boys	150	200	Round 3	0	F	16-3	Jonah	`Helo` Blackwell	Central Catholic	Tyson	Nguyen	Mountain House
+boys	150	201	Round 3	0	D	8-4	Benjamin	Bennett	Golden Valley (Merced)	Gavin	Herndon	Peter Johansen High
+boys	150	274	Round 4	0	T	20-4	Jonah	`Helo` Blackwell	Central Catholic	Gavin	Herndon	Peter Johansen High
+boys	150	275	Round 4	0	F	3-0	Angel	Nguyen	Central Catholic	Benjamin	Bennett	Golden Valley (Merced)
+boys	150	371	Round 5	0	F	0-0	Jonah	`Helo` Blackwell	Central Catholic	Angel	Nguyen	Central Catholic
+boys	150	372	Round 5	0	F	3-0	Tyson	Nguyen	Mountain House	Gavin	Herndon	Peter Johansen High
+boys	157	83	Round 1	0	F	14-3	Sean	Griffin	Central Catholic	Sergio	Guerrero	Golden Valley (Merced)
+boys	157	162	Round 2	0	F	9-2	Sean	Griffin	Central Catholic	Francisco	Alvarado	Modesto
+boys	157	298	Round 3	0	INJ	0-0	Sergio	Guerrero	Golden Valley (Merced)	Francisco	Alvarado	Modesto
+boys	165	38	Quarterfinal	0	M	12-2	Nathan	Harryman	Franklin (Elk Grove)	Emmanuel	Trevino	Golden Valley (Merced)
+boys	165	39	Quarterfinal	0	F	3-0	Christian	Sotelo	Golden Valley (Merced)	Kallen	Richey	Will C. Wood
+boys	165	143	Semifinal	0	INJ	0-0	Nathan	Harryman	Franklin (Elk Grove)	Aadit	Shrestha	Franklin (Elk Grove)
+boys	165	144	Semifinal	0	F	3-0	James	Harryman	Franklin (Elk Grove)	Christian	Sotelo	Golden Valley (Merced)
+boys	165	244	Cons. Semi	1	F	3-0	Emmanuel	Trevino	Golden Valley (Merced)	Christian	Sotelo	Golden Valley (Merced)
+boys	165	245	Cons. Semi	1	INJ	0-0	Kallen	Richey	Will C. Wood	Aadit	Shrestha	Franklin (Elk Grove)
+boys	165	349	1st Place Match	0	FF	0-0	James	Harryman	Franklin (Elk Grove)	Nathan	Harryman	Franklin (Elk Grove)
+boys	165	350	3rd Place Match	1	F	2-2	Emmanuel	Trevino	Golden Valley (Merced)	Kallen	Richey	Will C. Wood
+boys	175	84	Round 1	0	D	7-0	Ethan	Gold	Will C. Wood	Christopher	Bautista-Bautista	Golden Valley (Merced)
+boys	175	163	Round 2	0	F	5-0	Ethan	Gold	Will C. Wood	Dylan	Wray	Mountain House
+boys	175	299	Round 3	0	F	9-3	Christopher	Bautista-Bautista	Golden Valley (Merced)	Dylan	Wray	Mountain House
+boys	285	22	Round 1	0	F	3-0	Joseph	Pasma	Stoneridge Christian	Griffin	Dunn	Mountain House
+boys	285	23	Round 1	0	F	9-1	Cameron	Reason	Peter Johansen High	Javiaun	Ross	Franklin (Elk Grove)
+boys	285	127	Round 2	0	F	16-3	Eli	Swartz	Central Catholic	Javiaun	Ross	Franklin (Elk Grove)
+boys	285	128	Round 2	0	F	10-5	Cameron	Reason	Peter Johansen High	Joseph	Pasma	Stoneridge Christian
+boys	285	202	Round 3	0	T	23-7	Eli	Swartz	Central Catholic	Cameron	Reason	Peter Johansen High
+boys	285	203	Round 3	0	D	9-3	Griffin	Dunn	Mountain House	Javiaun	Ross	Franklin (Elk Grove)
+boys	285	276	Round 4	0	F	3-0	Eli	Swartz	Central Catholic	Griffin	Dunn	Mountain House
+boys	285	277	Round 4	0	F	6-1	Joseph	Pasma	Stoneridge Christian	Javiaun	Ross	Franklin (Elk Grove)
+boys	285	373	Round 5	0	T	22-5	Eli	Swartz	Central Catholic	Joseph	Pasma	Stoneridge Christian
+boys	285	374	Round 5	0	F	6-1	Cameron	Reason	Peter Johansen High	Griffin	Dunn	Mountain House
+girls	105	63	Round 1	0	F	7-0	Jadyn	Thomason	Peter Johansen High	Sadie	Powell	Will C. Wood
+girls	105	64	Round 1	0	T	18-2	Gia	Machado Delapena	Will C. Wood	Natalia	Nunez	Golden Valley (Merced)
+girls	105	222	Round 2	0	F	0-3	Natalia	Nunez	Golden Valley (Merced)	Sadie	Powell	Will C. Wood
+girls	105	223	Round 2	0	F	2-10	Gia	Machado Delapena	Will C. Wood	Jadyn	Thomason	Peter Johansen High
+girls	105	331	Round 3	0	F	9-0	Gia	Machado Delapena	Will C. Wood	Sadie	Powell	Will C. Wood
+girls	105	332	Round 3	0	F	14-0	Natalia	Nunez	Golden Valley (Merced)	Jadyn	Thomason	Peter Johansen High
+girls	110	65	Round 1	0	F	5-0	Arriana	Jaime	Mountain House	Melanie	Montalvo	Golden Valley (Merced)
+girls	110	66	Round 1	0	D	7-0	Aaliyah	Kemplin	Modesto	Avaya	Hernandez	Franklin (Elk Grove)
+girls	110	224	Round 2	0	M	20-10	Aaliyah	Kemplin	Modesto	Melanie	Montalvo	Golden Valley (Merced)
+girls	110	225	Round 2	0	F	7-0	Avaya	Hernandez	Franklin (Elk Grove)	Arriana	Jaime	Mountain House
+girls	110	333	Round 3	0	F	6-0	Avaya	Hernandez	Franklin (Elk Grove)	Melanie	Montalvo	Golden Valley (Merced)
+girls	110	334	Round 3	0	F	7-0	Aaliyah	Kemplin	Modesto	Arriana	Jaime	Mountain House
+girls	115	67	Round 1	0	F	7-0	Bailey	Franco	Will C. Wood	Sophia	Bodnar	Mountain House
+girls	115	68	Round 1	0	F	7-0	Jaslene	Rodriguez-Patino	Franklin (Elk Grove)	Valeria	Prado	Golden Valley (Merced)
+girls	115	226	Round 2	0	F	7-0	Jaslene	Rodriguez-Patino	Franklin (Elk Grove)	Sophia	Bodnar	Mountain House
+girls	115	227	Round 2	0	F	7-0	Bailey	Franco	Will C. Wood	Valeria	Prado	Golden Valley (Merced)
+girls	115	335	Round 3	0	F	6-10	Sophia	Bodnar	Mountain House	Valeria	Prado	Golden Valley (Merced)
+girls	115	336	Round 3	0	F	3-2	Jaslene	Rodriguez-Patino	Franklin (Elk Grove)	Bailey	Franco	Will C. Wood
+girls	120	88	Round 1	0	F	6-1	Dahlia	Lucero	Peter Johansen High	Raizel	Sahni	Mountain House
+girls	120	167	Round 2	0	D	12-6	Dahlia	Lucero	Peter Johansen High	Emily	Gonzalez	Golden Valley (Merced)
+girls	120	303	Round 3	0	F	3-6	Emily	Gonzalez	Golden Valley (Merced)	Raizel	Sahni	Mountain House
+girls	125	69	Round 1	0	F	3-0	Arielle	Mcgrew	Franklin (Elk Grove)	Milah	Prado	Peter Johansen High
+girls	125	70	Round 1	0	F	7-1	Micaiah	Cortez	Central Catholic	Faith	Raji	Will C. Wood
+girls	125	228	Round 2	0	F	3-0	Micaiah	Cortez	Central Catholic	Arielle	Mcgrew	Franklin (Elk Grove)
+girls	125	229	Round 2	0	F	3-0	Faith	Raji	Will C. Wood	Milah	Prado	Peter Johansen High
+girls	125	337	Round 3	0	INJ	0-5	Arielle	Mcgrew	Franklin (Elk Grove)	Faith	Raji	Will C. Wood
+girls	125	338	Round 3	0	F	9-3	Micaiah	Cortez	Central Catholic	Milah	Prado	Peter Johansen High
+girls	130	30	Round 1	0	F	3-0	Amaya	Glotch	Will C. Wood	Parnika	Pitta	Mountain House
+girls	130	31	Round 1	0	T	17-1	Kayla	Hernandez	Peter Johansen High	Madison	McCullough	Golden Valley (Merced)
+girls	130	135	Round 2	0	F	16-3	Tabitha	Montez	Central Catholic	Madison	McCullough	Golden Valley (Merced)
+girls	130	136	Round 2	0	F	3-0	Amaya	Glotch	Will C. Wood	Kayla	Hernandez	Peter Johansen High
+girls	130	210	Round 3	0	F	11-2	Tabitha	Montez	Central Catholic	Kayla	Hernandez	Peter Johansen High
+girls	130	211	Round 3	0	F	8-0	Madison	McCullough	Golden Valley (Merced)	Parnika	Pitta	Mountain House
+girls	130	284	Round 4	0	F	9-2	Tabitha	Montez	Central Catholic	Parnika	Pitta	Mountain House
+girls	130	285	Round 4	0	D	5-3	Amaya	Glotch	Will C. Wood	Madison	McCullough	Golden Valley (Merced)
+girls	130	381	Round 5	0	F	6-1	Tabitha	Montez	Central Catholic	Amaya	Glotch	Will C. Wood
+girls	130	382	Round 5	0	F	9-0	Kayla	Hernandez	Peter Johansen High	Parnika	Pitta	Mountain House
+girls	140	19	Quarterfinal	0	F	3-0	Ritvika	Pala	Mountain House	Kennedi	Neal	Will C. Wood
+girls	140	20	Quarterfinal	0	F	5-3	Nya	Jackson	Will C. Wood	Miley	Kemplin	Modesto
+girls	140	21	Quarterfinal	0	F	6-0	Nehemiah	Lewis	Will C. Wood	Gabriella	Morales	Mountain House
+girls	140	45	Semifinal	0	F	7-0	Sarai	Cortez	Central Catholic	Ritvika	Pala	Mountain House
+girls	140	46	Semifinal	0	F	6-5	Nya	Jackson	Will C. Wood	Nehemiah	Lewis	Will C. Wood
+girls	140	71	Cons. Semi	1	F	3-1	Nehemiah	Lewis	Will C. Wood	Kennedi	Neal	Will C. Wood
+girls	140	72	Cons. Semi	1	F	9-5	Miley	Kemplin	Modesto	Ritvika	Pala	Mountain House
+girls	140	96	1st Place Match	0	F	13-2	Sarai	Cortez	Central Catholic	Nya	Jackson	Will C. Wood
+girls	140	97	3rd Place Match	1	F	2-5	Nehemiah	Lewis	Will C. Wood	Miley	Kemplin	Modesto
+girls	155	1	Quarterfinal	0	F	10-7	Hannah	Hernandez	Peter Johansen High	Andrea	Martinez	Will C. Wood
+girls	155	2	Quarterfinal	0	FF	0-0	Christina	Vang	Golden Valley (Merced)	Cash	Jackson	Will C. Wood
+girls	155	3	Quarterfinal	0	F	3-0	Dulcy	Martinez	Central Catholic	Vanessa	Carrasco	Golden Valley (Merced)
+girls	155	4	Quarterfinal	0	FF	0-0	Abbi	English-Reed	Will C. Wood	Amelia	Newell	Mountain House
+girls	155	5	Semifinal	0	F	6-3	Christina	Vang	Golden Valley (Merced)	Hannah	Hernandez	Peter Johansen High
+girls	155	6	Semifinal	0	F	3-0	Dulcy	Martinez	Central Catholic	Abbi	English-Reed	Will C. Wood
+girls	155	9	Cons. Semi	1	F	3-0	Abbi	English-Reed	Will C. Wood	Cash	Jackson	Will C. Wood
+girls	155	10	Cons. Semi	1	F	5-0	Hannah	Hernandez	Peter Johansen High	Vanessa	Carrasco	Golden Valley (Merced)
+girls	155	11	1st Place Match	0	F	3-0	Dulcy	Martinez	Central Catholic	Christina	Vang	Golden Valley (Merced)
+girls	155	12	3rd Place Match	1	T	18-2	Abbi	English-Reed	Will C. Wood	Hannah	Hernandez	Peter Johansen High
+girls	170	89	Round 1	0	F	6-0	Yurhelly	Burgos	Golden Valley (Merced)	Riley	Arechiga	Mountain House
+girls	170	168	Round 2	0	F	3-0	Yurhelly	Burgos	Golden Valley (Merced)	Shamika	Kirtane	Mountain House
+girls	170	304	Round 3	0	F	5-1	Riley	Arechiga	Mountain House	Shamika	Kirtane	Mountain House

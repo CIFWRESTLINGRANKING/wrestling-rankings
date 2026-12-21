@@ -1,0 +1,376 @@
+# event: 2026 Ceres Supergirl Showdown (Ceres High School, Ceres)
+# date: 2026-12-05
+# source: flowrestling event-hub 16460290, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	23	Champ. Round 1	0	F	3-0	Maliah	Escajeda	Mcqueen	Angelique	Quijano	Denair
+girls	100	24	Champ. Round 1	0	T	23-3	Emma	Martinez	Madera South	Jaylyn	Lopez	Delhi
+girls	100	25	Champ. Round 1	0	F	11-0	Aubrey	Clark	Grace M Davis	Breanne	Skinner Howard	Oakdale
+girls	100	26	Champ. Round 1	0	F	3-0	Monserrat	Valverde	Madera South	Chalina	Seibold	Central Valley  (Ceres)
+girls	100	125	Quarterfinal	0	F	5-0	Maliah	Escajeda	Mcqueen	Alexandria	Corral	Enochs
+girls	100	126	Quarterfinal	0	F	9-3	Emma	Martinez	Madera South	Avril	Gaona	Ceres
+girls	100	127	Quarterfinal	0	F	3-0	Aubrey	Clark	Grace M Davis	Valentina	Tellez	Pacheco
+girls	100	128	Quarterfinal	0	F	3-0	Sophia	Plascencia	Turlock	Monserrat	Valverde	Madera South
+girls	100	213	Cons. Round 2	1	F	6-1	Monserrat	Valverde	Madera South	Angelique	Quijano	Denair
+girls	100	214	Cons. Round 2	1	T	17-1	Valentina	Tellez	Pacheco	Jaylyn	Lopez	Delhi
+girls	100	215	Cons. Round 2	1	T	20-4	Avril	Gaona	Ceres	Breanne	Skinner Howard	Oakdale
+girls	100	216	Cons. Round 2	1	F	3-0	Alexandria	Corral	Enochs	Chalina	Seibold	Central Valley  (Ceres)
+girls	100	261	Cons. Round 3	1	D	9-2	Valentina	Tellez	Pacheco	Monserrat	Valverde	Madera South
+girls	100	262	Cons. Round 3	1	F	4-0	Avril	Gaona	Ceres	Alexandria	Corral	Enochs
+girls	100	275	Semifinal	0	F	7-0	Emma	Martinez	Madera South	Maliah	Escajeda	Mcqueen
+girls	100	276	Semifinal	0	M	16-4	Aubrey	Clark	Grace M Davis	Sophia	Plascencia	Turlock
+girls	100	303	Cons. Semi	1	F	8-1	Maliah	Escajeda	Mcqueen	Valentina	Tellez	Pacheco
+girls	100	304	Cons. Semi	1	F	7-0	Sophia	Plascencia	Turlock	Avril	Gaona	Ceres
+girls	100	331	5th Place Match	1	F	3-0	Avril	Gaona	Ceres	Valentina	Tellez	Pacheco
+girls	100	345	3rd Place Match	1	F	11-10	Maliah	Escajeda	Mcqueen	Sophia	Plascencia	Turlock
+girls	100	359	1st Place Match	0	F	5-1	Emma	Martinez	Madera South	Aubrey	Clark	Grace M Davis
+girls	105	27	Champ. Round 1	0	F	7-1	Tranpreet	Kaur	Livingston	Xitlala	Barajas	Edison Senior
+girls	105	28	Champ. Round 1	0	F	3-0	Juliessa	Aguilar Medina	Central Valley  (Ceres)	Andrea	Suttice	Pacheco
+girls	105	29	Champ. Round 1	0	F	7-0	Yaretxzi	Delgado	Modesto	Nataly	Guillen	Delhi
+girls	105	30	Champ. Round 1	0	F	7-0	Adelin	Rodriguez	Thomas Downey	Aritzhay	Mares	Central Valley  (Ceres)
+girls	105	31	Champ. Round 1	0	F	6-1	Joselyn	Alvarez Cazares	Modesto	Olivia	Majtenyi	Grace M Davis
+girls	105	32	Champ. Round 1	0	F	4-3	Jadyn	Thomason	Peter Johansen High	Carmen	Franco	Turlock
+girls	105	33	Champ. Round 1	0	F	3-0	Syrenna	Martinez	Mcqueen	Giuliana	Marron	Central Valley  (Ceres)
+girls	105	129	Quarterfinal	0	F	10-1	Tranpreet	Kaur	Livingston	Juliessa	Aguilar Medina	Central Valley  (Ceres)
+girls	105	130	Quarterfinal	0	D	10-3	Yaretxzi	Delgado	Modesto	Adelin	Rodriguez	Thomas Downey
+girls	105	131	Quarterfinal	0	F	16-2	Jadyn	Thomason	Peter Johansen High	Joselyn	Alvarez Cazares	Modesto
+girls	105	132	Quarterfinal	0	F	11-0	Syrenna	Martinez	Mcqueen	Zoey	Vrioni	Denair
+girls	105	133	Cons. Round 1	1	F	3-0	Xitlala	Barajas	Edison Senior	Andrea	Suttice	Pacheco
+girls	105	134	Cons. Round 1	1	D	23-22	Aritzhay	Mares	Central Valley  (Ceres)	Nataly	Guillen	Delhi
+girls	105	135	Cons. Round 1	1	F	3-1	Carmen	Franco	Turlock	Olivia	Majtenyi	Grace M Davis
+girls	105	217	Cons. Round 2	1	MF	0-0	Xitlala	Barajas	Edison Senior	Zoey	Vrioni	Denair
+girls	105	218	Cons. Round 2	1	F	7-2	Joselyn	Alvarez Cazares	Modesto	Aritzhay	Mares	Central Valley  (Ceres)
+girls	105	219	Cons. Round 2	1	F	2-3	Carmen	Franco	Turlock	Adelin	Rodriguez	Thomas Downey
+girls	105	220	Cons. Round 2	1	F	10-1	Giuliana	Marron	Central Valley  (Ceres)	Juliessa	Aguilar Medina	Central Valley  (Ceres)
+girls	105	263	Cons. Round 3	1	M	14-2	Joselyn	Alvarez Cazares	Modesto	Xitlala	Barajas	Edison Senior
+girls	105	264	Cons. Round 3	1	F	9-0	Carmen	Franco	Turlock	Giuliana	Marron	Central Valley  (Ceres)
+girls	105	277	Semifinal	0	F	7-0	Tranpreet	Kaur	Livingston	Yaretxzi	Delgado	Modesto
+girls	105	278	Semifinal	0	D	6-1	Syrenna	Martinez	Mcqueen	Jadyn	Thomason	Peter Johansen High
+girls	105	305	Cons. Semi	1	F	11-0	Joselyn	Alvarez Cazares	Modesto	Yaretxzi	Delgado	Modesto
+girls	105	306	Cons. Semi	1	F	3-0	Jadyn	Thomason	Peter Johansen High	Carmen	Franco	Turlock
+girls	105	332	5th Place Match	1	F	2-10	Carmen	Franco	Turlock	Yaretxzi	Delgado	Modesto
+girls	105	346	3rd Place Match	1	F	11-6	Jadyn	Thomason	Peter Johansen High	Joselyn	Alvarez Cazares	Modesto
+girls	105	360	1st Place Match	0	F	5-0	Syrenna	Martinez	Mcqueen	Tranpreet	Kaur	Livingston
+girls	110	1	Champ. Round 1	0	D	14-12	Valeria	Garcia Morales	Central Valley  (Ceres)	Tania	Cabrera	Delhi
+girls	110	34	Champ. Round 2	0	F	3-0	Aaliyah	Jordan	Livingston	Lailanny	Cortes	Central Valley  (Ceres)
+girls	110	35	Champ. Round 2	0	F	7-13	Annalise	Rivera	Thomas Downey	Kamila	Olivares	Delhi
+girls	110	36	Champ. Round 2	0	F	6-0	Regina	Loria	Turlock	Valeria	Garcia Morales	Central Valley  (Ceres)
+girls	110	37	Champ. Round 2	0	F	6-0	Maliyah	Sheeks	Mcqueen	Bianca	Felix	Modesto
+girls	110	38	Champ. Round 2	0	F	8-0	Aaliyah	Kemplin	Modesto	Bailey	Miranda	Golden Valley (Merced)
+girls	110	39	Champ. Round 2	0	F	9-0	Robin	Cook	Turlock	Janelle	Heras	Central Valley  (Ceres)
+girls	110	40	Champ. Round 2	0	F	7-0	Victoria	Cribbet	Hughson	Alessandra	Servin	Pacheco
+girls	110	41	Champ. Round 2	0	F	6-6	Lilly	Smith Sullivan	Delhi	Itzel	Davila Barajas	Peter Johansen High
+girls	110	103	Cons. Round 2	1	F	10-12	Tania	Cabrera	Delhi	Janelle	Heras	Central Valley  (Ceres)
+girls	110	136	Quarterfinal	0	F	8-1	Aaliyah	Jordan	Livingston	Annalise	Rivera	Thomas Downey
+girls	110	137	Quarterfinal	0	T	19-4	Maliyah	Sheeks	Mcqueen	Regina	Loria	Turlock
+girls	110	138	Quarterfinal	0	F	10-0	Aaliyah	Kemplin	Modesto	Robin	Cook	Turlock
+girls	110	139	Quarterfinal	0	F	3-0	Lilly	Smith Sullivan	Delhi	Victoria	Cribbet	Hughson
+girls	110	140	Cons. Round 3	1	F	7-0	Itzel	Davila Barajas	Peter Johansen High	Alessandra	Servin	Pacheco
+girls	110	141	Cons. Round 3	1	F	13-18	Tania	Cabrera	Delhi	Bailey	Miranda	Golden Valley (Merced)
+girls	110	142	Cons. Round 3	1	F	9-4	Valeria	Garcia Morales	Central Valley  (Ceres)	Bianca	Felix	Modesto
+girls	110	143	Cons. Round 3	1	F	9-0	Kamila	Olivares	Delhi	Lailanny	Cortes	Central Valley  (Ceres)
+girls	110	221	Cons. Round 4	1	F	7-0	Itzel	Davila Barajas	Peter Johansen High	Robin	Cook	Turlock
+girls	110	222	Cons. Round 4	1	F	7-4	Victoria	Cribbet	Hughson	Tania	Cabrera	Delhi
+girls	110	223	Cons. Round 4	1	F	4-12	Valeria	Garcia Morales	Central Valley  (Ceres)	Annalise	Rivera	Thomas Downey
+girls	110	224	Cons. Round 4	1	F	3-0	Regina	Loria	Turlock	Kamila	Olivares	Delhi
+girls	110	279	Semifinal	0	F	6-1	Aaliyah	Jordan	Livingston	Maliyah	Sheeks	Mcqueen
+girls	110	280	Semifinal	0	F	5-3	Aaliyah	Kemplin	Modesto	Lilly	Smith Sullivan	Delhi
+girls	110	307	Cons. Semi	1	MF	3-0	Itzel	Davila Barajas	Peter Johansen High	Victoria	Cribbet	Hughson
+girls	110	308	Cons. Semi	1	F	11-4	Regina	Loria	Turlock	Valeria	Garcia Morales	Central Valley  (Ceres)
+girls	110	333	5th Place Match	1	F	10-2	Itzel	Davila Barajas	Peter Johansen High	Regina	Loria	Turlock
+girls	110	347	3rd Place Match	1	F	7-0	Maliyah	Sheeks	Mcqueen	Lilly	Smith Sullivan	Delhi
+girls	110	361	1st Place Match	0	F	3-0	Aaliyah	Jordan	Livingston	Aaliyah	Kemplin	Modesto
+girls	115	2	Champ. Round 1	0	F	3-0	Averie	Claire	Lodi	Dayanari	Llamas	Central Valley  (Ceres)
+girls	115	3	Champ. Round 1	0	F	3-0	Olivia	Duran	Modesto	Kimber	Wright	Mcqueen
+girls	115	42	Champ. Round 2	0	F	7-0	Victoria	Hernandez	Grace M Davis	Ashley	Rosales	Pacheco
+girls	115	43	Champ. Round 2	0	F	3-0	Yeraldi	Alvarez	Ceres	Angelina	Vang	Golden Valley (Merced)
+girls	115	44	Champ. Round 2	0	F	3-0	Averie	Claire	Lodi	Jayden	Reece	Denair
+girls	115	45	Champ. Round 2	0	F	14-3	Jennyfer	Cruz	Peter Johansen High	Jazleen	Vargas	Thomas Downey
+girls	115	46	Champ. Round 2	0	F	6-3	Jazmin	Blaine	Livingston	Cassandra	Zavala Tapia	Peter Johansen High
+girls	115	48	Champ. Round 2	0	F	3-0	Olivia	Duran	Modesto	Lexiana	Lopez	Denair
+girls	115	105	Cons. Round 2	1	F	3-1	Ashley	Rosales	Pacheco	Kimber	Wright	Mcqueen
+girls	115	144	Quarterfinal	0	F	3-0	Victoria	Hernandez	Grace M Davis	Yeraldi	Alvarez	Ceres
+girls	115	145	Quarterfinal	0	F	9-3	Averie	Claire	Lodi	Jennyfer	Cruz	Peter Johansen High
+girls	115	146	Quarterfinal	0	F	3-0	Jazmin	Blaine	Livingston	Alisandra	Perez	Central Valley  (Ceres)
+girls	115	147	Quarterfinal	0	F	9-0	Olivia	Duran	Modesto	Natalie	Campos	Golden Valley (Merced)
+girls	115	148	Cons. Round 3	1	F	8-0	Cassandra	Zavala Tapia	Peter Johansen High	Dayanari	Llamas	Central Valley  (Ceres)
+girls	115	149	Cons. Round 3	1	F	7-0	Jazleen	Vargas	Thomas Downey	Jayden	Reece	Denair
+girls	115	150	Cons. Round 3	1	F	3-0	Ashley	Rosales	Pacheco	Angelina	Vang	Golden Valley (Merced)
+girls	115	225	Cons. Round 4	1	F	6-1	Alisandra	Perez	Central Valley  (Ceres)	Lexiana	Lopez	Denair
+girls	115	226	Cons. Round 4	1	F	7-2	Cassandra	Zavala Tapia	Peter Johansen High	Natalie	Campos	Golden Valley (Merced)
+girls	115	227	Cons. Round 4	1	F	3-0	Yeraldi	Alvarez	Ceres	Jazleen	Vargas	Thomas Downey
+girls	115	228	Cons. Round 4	1	F	3-0	Jennyfer	Cruz	Peter Johansen High	Ashley	Rosales	Pacheco
+girls	115	281	Semifinal	0	F	3-0	Victoria	Hernandez	Grace M Davis	Averie	Claire	Lodi
+girls	115	282	Semifinal	0	F	3-0	Jazmin	Blaine	Livingston	Olivia	Duran	Modesto
+girls	115	309	Cons. Semi	1	F	11-2	Alisandra	Perez	Central Valley  (Ceres)	Cassandra	Zavala Tapia	Peter Johansen High
+girls	115	310	Cons. Semi	1	F	3-0	Yeraldi	Alvarez	Ceres	Jennyfer	Cruz	Peter Johansen High
+girls	115	334	5th Place Match	1	F	6-0	Yeraldi	Alvarez	Ceres	Alisandra	Perez	Central Valley  (Ceres)
+girls	115	348	3rd Place Match	1	F	0-0	Averie	Claire	Lodi	Olivia	Duran	Modesto
+girls	115	362	1st Place Match	0	F	11-10	Jazmin	Blaine	Livingston	Victoria	Hernandez	Grace M Davis
+girls	120	4	Champ. Round 1	0	F	9-2	Ileyah	Blaine	Livingston	Ella	Bautista	Golden Valley (Merced)
+girls	120	5	Champ. Round 1	0	F	3-0	Genesis	Marron	Central Valley  (Ceres)	Brianna	Morgan	Grace M Davis
+girls	120	6	Champ. Round 1	0	F	3-0	Terra	Campos	Pacheco	Dahlia	Lucero	Peter Johansen High
+girls	120	7	Champ. Round 1	0	F	3-2	Praise	Ingram	Modesto	Felicity	Pery	Stone Ridge Christian
+girls	120	8	Champ. Round 1	0	F	3-0	Kiley	Vang	Enochs	Jaqueline	Carrillo	Delhi
+girls	120	9	Champ. Round 1	0	F	4-4	Valeria	Alvarez	Central Valley  (Ceres)	Nayeli	Heredia	Riverbank
+girls	120	10	Champ. Round 1	0	D	14-10	Aneyscia	Pedraza	Ceres	Riley	Faivre	Peter Johansen High
+girls	120	49	Champ. Round 2	0	F	10-1	Ileyah	Blaine	Livingston	Scarlett	Lopez	Modesto
+girls	120	50	Champ. Round 2	0	F	3-0	Asa	Navarro Piceno	Central Valley  (Ceres)	Berenice	Garibay	Peter Johansen High
+girls	120	51	Champ. Round 2	0	F	3-0	Alize	Vargas	Golden Valley (Merced)	Genesis	Marron	Central Valley  (Ceres)
+girls	120	52	Champ. Round 2	0	F	6-1	Terra	Campos	Pacheco	Danna	Balcorta	Delhi
+girls	120	53	Champ. Round 2	0	F	3-0	Praise	Ingram	Modesto	Audrey	Gonzalez	Lodi
+girls	120	54	Champ. Round 2	0	F	7-0	Kiley	Vang	Enochs	Alayah	Ramos	Golden Valley (Merced)
+girls	120	55	Champ. Round 2	0	F	6-1	Valeria	Alvarez	Central Valley  (Ceres)	Madelyn	Luis	Golden Valley (Merced)
+girls	120	56	Champ. Round 2	0	F	3-0	Marthlyn	Barrera	Thomas Downey	Aneyscia	Pedraza	Ceres
+girls	120	106	Cons. Round 2	1	F	3-0	Aneyscia	Pedraza	Ceres	Ella	Bautista	Golden Valley (Merced)
+girls	120	107	Cons. Round 2	1	F	13-2	Alayah	Ramos	Golden Valley (Merced)	Brianna	Morgan	Grace M Davis
+girls	120	108	Cons. Round 2	1	F	3-0	Audrey	Gonzalez	Lodi	Dahlia	Lucero	Peter Johansen High
+girls	120	109	Cons. Round 2	1	F	3-0	Danna	Balcorta	Delhi	Felicity	Pery	Stone Ridge Christian
+girls	120	110	Cons. Round 2	1	F	3-0	Jaqueline	Carrillo	Delhi	Genesis	Marron	Central Valley  (Ceres)
+girls	120	111	Cons. Round 2	1	D	11-6	Berenice	Garibay	Peter Johansen High	Nayeli	Heredia	Riverbank
+girls	120	112	Cons. Round 2	1	F	6-0	Riley	Faivre	Peter Johansen High	Scarlett	Lopez	Modesto
+girls	120	151	Quarterfinal	0	F	6-1	Ileyah	Blaine	Livingston	Asa	Navarro Piceno	Central Valley  (Ceres)
+girls	120	152	Quarterfinal	0	F	15-3	Terra	Campos	Pacheco	Alize	Vargas	Golden Valley (Merced)
+girls	120	153	Quarterfinal	0	F	7-0	Praise	Ingram	Modesto	Kiley	Vang	Enochs
+girls	120	154	Quarterfinal	0	F	3-0	Marthlyn	Barrera	Thomas Downey	Valeria	Alvarez	Central Valley  (Ceres)
+girls	120	155	Cons. Round 3	1	F	3-6	Aneyscia	Pedraza	Ceres	Madelyn	Luis	Golden Valley (Merced)
+girls	120	156	Cons. Round 3	1	F	10-0	Audrey	Gonzalez	Lodi	Alayah	Ramos	Golden Valley (Merced)
+girls	120	157	Cons. Round 3	1	F	3-0	Danna	Balcorta	Delhi	Jaqueline	Carrillo	Delhi
+girls	120	158	Cons. Round 3	1	F	8-4	Berenice	Garibay	Peter Johansen High	Riley	Faivre	Peter Johansen High
+girls	120	229	Cons. Round 4	1	F	0-7	Aneyscia	Pedraza	Ceres	Kiley	Vang	Enochs
+girls	120	230	Cons. Round 4	1	F	3-0	Audrey	Gonzalez	Lodi	Valeria	Alvarez	Central Valley  (Ceres)
+girls	120	231	Cons. Round 4	1	MF	0-0	Danna	Balcorta	Delhi	Asa	Navarro Piceno	Central Valley  (Ceres)
+girls	120	232	Cons. Round 4	1	F	8-18	Berenice	Garibay	Peter Johansen High	Alize	Vargas	Golden Valley (Merced)
+girls	120	283	Semifinal	0	F	10-1	Ileyah	Blaine	Livingston	Terra	Campos	Pacheco
+girls	120	284	Semifinal	0	F	5-6	Marthlyn	Barrera	Thomas Downey	Praise	Ingram	Modesto
+girls	120	311	Cons. Semi	1	F	7-0	Audrey	Gonzalez	Lodi	Aneyscia	Pedraza	Ceres
+girls	120	312	Cons. Semi	1	F	3-1	Danna	Balcorta	Delhi	Berenice	Garibay	Peter Johansen High
+girls	120	335	5th Place Match	1	F	8-0	Audrey	Gonzalez	Lodi	Danna	Balcorta	Delhi
+girls	120	349	3rd Place Match	1	F	3-0	Praise	Ingram	Modesto	Terra	Campos	Pacheco
+girls	120	363	1st Place Match	0	F	10-0	Ileyah	Blaine	Livingston	Marthlyn	Barrera	Thomas Downey
+girls	125	11	Champ. Round 1	0	F	7-0	Gabriela	Ortiz	Grace M Davis	Arianna	Luna-Williams	Golden Valley (Merced)
+girls	125	12	Champ. Round 1	0	F	5-6	Antoinette	Wilkerson	Riverbank	Dazire	Knapps	Grace M Davis
+girls	125	13	Champ. Round 1	0	F	5-0	Julietta	Del Hoyo	Central Valley  (Ceres)	Kiralena	Laureta	Oakdale
+girls	125	57	Champ. Round 2	0	F	3-0	Gabriela	Ortiz	Grace M Davis	Sophia	Torres	Mcqueen
+girls	125	58	Champ. Round 2	0	F	9-0	Milah	Prado	Peter Johansen High	Brooklyn	Brooks	Hughson
+girls	125	59	Champ. Round 2	0	F	4-7	Alexa	Palacios	Central Valley  (Ceres)	Mia	Angeles	Modesto
+girls	125	60	Champ. Round 2	0	F	3-1	Angelina	Gonzalez	Livingston	Emma	Ramos	Golden Valley (Merced)
+girls	125	61	Champ. Round 2	0	F	12-5	Antoinette	Wilkerson	Riverbank	Samiha	White	Golden Valley (Merced)
+girls	125	62	Champ. Round 2	0	F	5-2	Gelena	Vargas	Lodi	Cyntia	Gonzalez Ojeda	Edison Senior
+girls	125	63	Champ. Round 2	0	F	3-0	Haydin	Gastelum	Golden Valley (Merced)	Joannie	Vasquez Calderon	Peter Johansen High
+girls	125	64	Champ. Round 2	0	F	3-0	Natalia	Rosales	Denair	Julietta	Del Hoyo	Central Valley  (Ceres)
+girls	125	113	Cons. Round 2	1	F	3-0	Julietta	Del Hoyo	Central Valley  (Ceres)	Arianna	Luna-Williams	Golden Valley (Merced)
+girls	125	114	Cons. Round 2	1	F	7-0	Dazire	Knapps	Grace M Davis	Emma	Ramos	Golden Valley (Merced)
+girls	125	115	Cons. Round 2	1	F	3-0	Kiralena	Laureta	Oakdale	Sophia	Torres	Mcqueen
+girls	125	159	Quarterfinal	0	F	11-1	Gabriela	Ortiz	Grace M Davis	Milah	Prado	Peter Johansen High
+girls	125	160	Quarterfinal	0	F	6-0	Angelina	Gonzalez	Livingston	Alexa	Palacios	Central Valley  (Ceres)
+girls	125	161	Quarterfinal	0	D	8-4	Antoinette	Wilkerson	Riverbank	Gelena	Vargas	Lodi
+girls	125	162	Quarterfinal	0	F	3-0	Natalia	Rosales	Denair	Haydin	Gastelum	Golden Valley (Merced)
+girls	125	163	Cons. Round 3	1	F	3-0	Julietta	Del Hoyo	Central Valley  (Ceres)	Joannie	Vasquez Calderon	Peter Johansen High
+girls	125	164	Cons. Round 3	1	F	8-5	Cyntia	Gonzalez Ojeda	Edison Senior	Samiha	White	Golden Valley (Merced)
+girls	125	165	Cons. Round 3	1	F	3-0	Dazire	Knapps	Grace M Davis	Mia	Angeles	Modesto
+girls	125	166	Cons. Round 3	1	F	6-0	Brooklyn	Brooks	Hughson	Kiralena	Laureta	Oakdale
+girls	125	233	Cons. Round 4	1	F	3-0	Julietta	Del Hoyo	Central Valley  (Ceres)	Gelena	Vargas	Lodi
+girls	125	234	Cons. Round 4	1	F	3-0	Cyntia	Gonzalez Ojeda	Edison Senior	Haydin	Gastelum	Golden Valley (Merced)
+girls	125	235	Cons. Round 4	1	F	2-6	Dazire	Knapps	Grace M Davis	Milah	Prado	Peter Johansen High
+girls	125	236	Cons. Round 4	1	F	8-3	Alexa	Palacios	Central Valley  (Ceres)	Brooklyn	Brooks	Hughson
+girls	125	285	Semifinal	0	F	3-0	Gabriela	Ortiz	Grace M Davis	Angelina	Gonzalez	Livingston
+girls	125	286	Semifinal	0	F	6-4	Natalia	Rosales	Denair	Antoinette	Wilkerson	Riverbank
+girls	125	313	Cons. Semi	1	F	4-3	Julietta	Del Hoyo	Central Valley  (Ceres)	Cyntia	Gonzalez Ojeda	Edison Senior
+girls	125	314	Cons. Semi	1	F	3-0	Dazire	Knapps	Grace M Davis	Alexa	Palacios	Central Valley  (Ceres)
+girls	125	336	5th Place Match	1	F	5-2	Julietta	Del Hoyo	Central Valley  (Ceres)	Dazire	Knapps	Grace M Davis
+girls	125	350	3rd Place Match	1	F	5-0	Antoinette	Wilkerson	Riverbank	Angelina	Gonzalez	Livingston
+girls	125	364	1st Place Match	0	F	3-0	Gabriela	Ortiz	Grace M Davis	Natalia	Rosales	Denair
+girls	130	14	Champ. Round 1	0	T	19-4	Sharon	Wheeling	Ceres	Xizel	Medina	Pacheco
+girls	130	15	Champ. Round 1	0	F	3-2	Adalynn	Deputy	Mcqueen	Jocelyn	Martinez	Central Valley  (Ceres)
+girls	130	16	Champ. Round 1	0	F	6-3	Adeline	Adams	Grace M Davis	Yden	Montenegro	Mcqueen
+girls	130	17	Champ. Round 1	0	F	10-2	Lilly	Lopez	Golden Valley (Merced)	Alison	Abrego-Ayala	Enochs
+girls	130	18	Champ. Round 1	0	F	3-0	Diana	Sotelo	Edison Senior	Jazlyn	Cisneros-Nunes	Ceres
+girls	130	65	Champ. Round 2	0	F	7-0	Makenzie	Miguel	Denair	Madelyn	Morales	Central Valley  (Ceres)
+girls	130	66	Champ. Round 2	0	F	3-0	Sharon	Wheeling	Ceres	Hazel	Hughes	Riverbank
+girls	130	67	Champ. Round 2	0	F	3-0	Alizabith	Dutton	Lodi	Adriana	Estrada	Edison Senior
+girls	130	68	Champ. Round 2	0	F	7-0	Adalynn	Deputy	Mcqueen	Isbeth	Diaz	Grace M Davis
+girls	130	69	Champ. Round 2	0	F	3-0	Adeline	Adams	Grace M Davis	Samira	Elshamy	Central Valley  (Ceres)
+girls	130	70	Champ. Round 2	0	F	4-3	Yaretzi	Moreno	Livingston	Lilly	Lopez	Golden Valley (Merced)
+girls	130	71	Champ. Round 2	0	F	3-0	Kayla	Hernandez	Peter Johansen High	Jazleen	Valencia	Delhi
+girls	130	72	Champ. Round 2	0	F	7-0	Diana	Sotelo	Edison Senior	Abigail	Melo	Pacheco
+girls	130	116	Cons. Round 2	1	F	7-0	Xizel	Medina	Pacheco	Jazleen	Valencia	Delhi
+girls	130	117	Cons. Round 2	1	T	17-1	Jocelyn	Martinez	Central Valley  (Ceres)	Samira	Elshamy	Central Valley  (Ceres)
+girls	130	118	Cons. Round 2	1	F	7-4	Isbeth	Diaz	Grace M Davis	Yden	Montenegro	Mcqueen
+girls	130	119	Cons. Round 2	1	F	10-1	Adriana	Estrada	Edison Senior	Alison	Abrego-Ayala	Enochs
+girls	130	120	Cons. Round 2	1	D	3-2	Jazlyn	Cisneros-Nunes	Ceres	Madelyn	Morales	Central Valley  (Ceres)
+girls	130	167	Quarterfinal	0	F	7-0	Makenzie	Miguel	Denair	Sharon	Wheeling	Ceres
+girls	130	168	Quarterfinal	0	F	10-5	Adalynn	Deputy	Mcqueen	Alizabith	Dutton	Lodi
+girls	130	169	Quarterfinal	0	T	15-0	Adeline	Adams	Grace M Davis	Yaretzi	Moreno	Livingston
+girls	130	170	Quarterfinal	0	F	10-0	Diana	Sotelo	Edison Senior	Kayla	Hernandez	Peter Johansen High
+girls	130	171	Cons. Round 3	1	F	4-3	Abigail	Melo	Pacheco	Xizel	Medina	Pacheco
+girls	130	172	Cons. Round 3	1	F	9-4	Jocelyn	Martinez	Central Valley  (Ceres)	Lilly	Lopez	Golden Valley (Merced)
+girls	130	173	Cons. Round 3	1	F	3-0	Isbeth	Diaz	Grace M Davis	Adriana	Estrada	Edison Senior
+girls	130	174	Cons. Round 3	1	F	7-1	Jazlyn	Cisneros-Nunes	Ceres	Hazel	Hughes	Riverbank
+girls	130	237	Cons. Round 4	1	F	12-2	Abigail	Melo	Pacheco	Yaretzi	Moreno	Livingston
+girls	130	238	Cons. Round 4	1	M	10-1	Kayla	Hernandez	Peter Johansen High	Jocelyn	Martinez	Central Valley  (Ceres)
+girls	130	239	Cons. Round 4	1	F	4-3	Isbeth	Diaz	Grace M Davis	Sharon	Wheeling	Ceres
+girls	130	240	Cons. Round 4	1	F	13-0	Jazlyn	Cisneros-Nunes	Ceres	Alizabith	Dutton	Lodi
+girls	130	287	Semifinal	0	F	3-0	Makenzie	Miguel	Denair	Adalynn	Deputy	Mcqueen
+girls	130	288	Semifinal	0	F	6-1	Diana	Sotelo	Edison Senior	Adeline	Adams	Grace M Davis
+girls	130	315	Cons. Semi	1	F	9-2	Kayla	Hernandez	Peter Johansen High	Abigail	Melo	Pacheco
+girls	130	316	Cons. Semi	1	F	4-0	Isbeth	Diaz	Grace M Davis	Jazlyn	Cisneros-Nunes	Ceres
+girls	130	337	5th Place Match	1	M	11-1	Kayla	Hernandez	Peter Johansen High	Isbeth	Diaz	Grace M Davis
+girls	130	351	3rd Place Match	1	F	2-4	Adalynn	Deputy	Mcqueen	Adeline	Adams	Grace M Davis
+girls	130	365	1st Place Match	0	F	15-14	Diana	Sotelo	Edison Senior	Makenzie	Miguel	Denair
+girls	135	19	Champ. Round 1	0	F	0-7	Roselyn	Naranjo Godinez	Thomas Downey	Yuritzi	Ibarra-Rios	Riverbank
+girls	135	20	Champ. Round 1	0	F	3-0	Angel	Peralta	Madera South	Galilea	Vargas	Delhi
+girls	135	21	Champ. Round 1	0	F	3-0	Miley	Sayers	Lodi	Sharon	Yerena Ruiz	Modesto
+girls	135	73	Champ. Round 2	0	F	13-0	Madison	Mcullough	Golden Valley (Merced)	Diora	Nop	Central Valley  (Ceres)
+girls	135	74	Champ. Round 2	0	F	6-5	Marisa	Garcia	Turlock	Roselyn	Naranjo Godinez	Thomas Downey
+girls	135	75	Champ. Round 2	0	F	9-12	Andrea	Quintero	Livingston	Nelmarie	Diaz	Central Valley  (Ceres)
+girls	135	76	Champ. Round 2	0	F	7-0	Angel	Peralta	Madera South	Mia	Asuncion	Grace M Davis
+girls	135	77	Champ. Round 2	0	F	0-3	Dulce	Rodriguez	Pacheco	Miley	Sayers	Lodi
+girls	135	78	Champ. Round 2	0	M	17-4	Delia	Koehn	Golden Valley (Merced)	Cadence	Amies	Denair
+girls	135	79	Champ. Round 2	0	F	3-0	Rosy	Hernandez	Edison Senior	Pearl	Ramirez	Central Valley  (Ceres)
+girls	135	80	Champ. Round 2	0	F	3-0	Kinsley	Sandoval	Mcqueen	Victoria	Herroz	Grace M Davis
+girls	135	121	Cons. Round 2	1	T	20-4	Yuritzi	Ibarra-Rios	Riverbank	Pearl	Ramirez	Central Valley  (Ceres)
+girls	135	122	Cons. Round 2	1	F	0-3	Miley	Sayers	Lodi	Galilea	Vargas	Delhi
+girls	135	123	Cons. Round 2	1	F	3-0	Mia	Asuncion	Grace M Davis	Sharon	Yerena Ruiz	Modesto
+girls	135	175	Quarterfinal	0	F	3-0	Madison	Mcullough	Golden Valley (Merced)	Marisa	Garcia	Turlock
+girls	135	176	Quarterfinal	0	F	6-1	Angel	Peralta	Madera South	Andrea	Quintero	Livingston
+girls	135	177	Quarterfinal	0	F	3-0	Dulce	Rodriguez	Pacheco	Delia	Koehn	Golden Valley (Merced)
+girls	135	178	Quarterfinal	0	F	14-0	Kinsley	Sandoval	Mcqueen	Rosy	Hernandez	Edison Senior
+girls	135	179	Cons. Round 3	1	F	3-0	Victoria	Herroz	Grace M Davis	Yuritzi	Ibarra-Rios	Riverbank
+girls	135	180	Cons. Round 3	1	F	3-0	Miley	Sayers	Lodi	Cadence	Amies	Denair
+girls	135	181	Cons. Round 3	1	F	4-4	Mia	Asuncion	Grace M Davis	Nelmarie	Diaz	Central Valley  (Ceres)
+girls	135	182	Cons. Round 3	1	F	6-1	Roselyn	Naranjo Godinez	Thomas Downey	Diora	Nop	Central Valley  (Ceres)
+girls	135	241	Cons. Round 4	1	F	3-0	Delia	Koehn	Golden Valley (Merced)	Victoria	Herroz	Grace M Davis
+girls	135	242	Cons. Round 4	1	F	9-2	Rosy	Hernandez	Edison Senior	Miley	Sayers	Lodi
+girls	135	243	Cons. Round 4	1	F	10-0	Mia	Asuncion	Grace M Davis	Marisa	Garcia	Turlock
+girls	135	244	Cons. Round 4	1	F	0-0	Andrea	Quintero	Livingston	Roselyn	Naranjo Godinez	Thomas Downey
+girls	135	289	Semifinal	0	M	15-5	Angel	Peralta	Madera South	Madison	Mcullough	Golden Valley (Merced)
+girls	135	290	Semifinal	0	F	3-0	Kinsley	Sandoval	Mcqueen	Dulce	Rodriguez	Pacheco
+girls	135	317	Cons. Semi	1	F	3-0	Rosy	Hernandez	Edison Senior	Delia	Koehn	Golden Valley (Merced)
+girls	135	318	Cons. Semi	1	M	14-3	Mia	Asuncion	Grace M Davis	Andrea	Quintero	Livingston
+girls	135	338	5th Place Match	1	F	3-0	Rosy	Hernandez	Edison Senior	Mia	Asuncion	Grace M Davis
+girls	135	352	3rd Place Match	1	D	6-1	Madison	Mcullough	Golden Valley (Merced)	Dulce	Rodriguez	Pacheco
+girls	135	366	1st Place Match	0	F	3-0	Angel	Peralta	Madera South	Kinsley	Sandoval	Mcqueen
+girls	140	81	Champ. Round 1	0	F	5-0	Rocio	Jurado	Delhi	Genesis	Sanchez	Golden Valley (Merced)
+girls	140	183	Quarterfinal	0	F	8-3	Victoria	Clark	Lodi	Nevaeh	Alanis	Enochs
+girls	140	184	Quarterfinal	0	F	0-7	Melanie	Gutierrez	Turlock	Rocio	Jurado	Delhi
+girls	140	185	Quarterfinal	0	F	2-3	Keioni	Ayala	Denair	Brooklyn	Wullenwaber	Thomas Downey
+girls	140	186	Quarterfinal	0	F	4-0	Kaylee	Miranda	Golden Valley (Merced)	Nydiah	Thomas	Edison Senior
+girls	140	245	Cons. Round 2	1	D	3-0	Brooklyn	Wullenwaber	Thomas Downey	Genesis	Sanchez	Golden Valley (Merced)
+girls	140	265	Cons. Round 3	1	F	3-0	Nydiah	Thomas	Edison Senior	Brooklyn	Wullenwaber	Thomas Downey
+girls	140	266	Cons. Round 3	1	F	6-0	Nevaeh	Alanis	Enochs	Rocio	Jurado	Delhi
+girls	140	291	Semifinal	0	F	3-0	Victoria	Clark	Lodi	Melanie	Gutierrez	Turlock
+girls	140	292	Semifinal	0	T	18-0	Kaylee	Miranda	Golden Valley (Merced)	Keioni	Ayala	Denair
+girls	140	319	Cons. Semi	1	F	3-0	Nydiah	Thomas	Edison Senior	Melanie	Gutierrez	Turlock
+girls	140	320	Cons. Semi	1	F	13-9	Nevaeh	Alanis	Enochs	Keioni	Ayala	Denair
+girls	140	339	5th Place Match	1	F	0-5	Keioni	Ayala	Denair	Melanie	Gutierrez	Turlock
+girls	140	353	3rd Place Match	1	F	3-0	Nydiah	Thomas	Edison Senior	Nevaeh	Alanis	Enochs
+girls	140	367	1st Place Match	0	F	10-9	Victoria	Clark	Lodi	Kaylee	Miranda	Golden Valley (Merced)
+girls	145	82	Champ. Round 1	0	F	3-1	Katie	Mendoza	Turlock	Camilla	Tome	Stone Ridge Christian
+girls	145	83	Champ. Round 1	0	F	3-0	Naomi	Rivera	Delhi	Bella	Madrigal	Lodi
+girls	145	187	Quarterfinal	0	F	7-0	Kaitlyn	De La Torre-Jackson	Mcqueen	Liyah	Edwards	Grace M Davis
+girls	145	188	Quarterfinal	0	F	10-0	Katie	Mendoza	Turlock	Nayeli	Mujica	Livingston
+girls	145	189	Quarterfinal	0	F	3-0	Naomi	Rivera	Delhi	Ianna	Soto	Thomas Downey
+girls	145	190	Quarterfinal	0	F	6-0	Mezmeriah	Zuniga	Ceres	Addisyn	Prudhel	Central Valley  (Ceres)
+girls	145	246	Cons. Round 2	1	F	3-0	Camilla	Tome	Stone Ridge Christian	Ianna	Soto	Thomas Downey
+girls	145	247	Cons. Round 2	1	F	4-0	Nayeli	Mujica	Livingston	Bella	Madrigal	Lodi
+girls	145	267	Cons. Round 3	1	F	2-3	Addisyn	Prudhel	Central Valley  (Ceres)	Camilla	Tome	Stone Ridge Christian
+girls	145	268	Cons. Round 3	1	D	7-6	Nayeli	Mujica	Livingston	Liyah	Edwards	Grace M Davis
+girls	145	293	Semifinal	0	F	3-0	Kaitlyn	De La Torre-Jackson	Mcqueen	Katie	Mendoza	Turlock
+girls	145	294	Semifinal	0	F	8-2	Mezmeriah	Zuniga	Ceres	Naomi	Rivera	Delhi
+girls	145	321	Cons. Semi	1	F	0-0	Addisyn	Prudhel	Central Valley  (Ceres)	Katie	Mendoza	Turlock
+girls	145	322	Cons. Semi	1	F	5-3	Naomi	Rivera	Delhi	Nayeli	Mujica	Livingston
+girls	145	340	5th Place Match	1	F	2-4	Katie	Mendoza	Turlock	Nayeli	Mujica	Livingston
+girls	145	354	3rd Place Match	1	F	3-0	Naomi	Rivera	Delhi	Addisyn	Prudhel	Central Valley  (Ceres)
+girls	145	368	1st Place Match	0	F	9-2	Kaitlyn	De La Torre-Jackson	Mcqueen	Mezmeriah	Zuniga	Ceres
+girls	155	22	Champ. Round 1	0	F	3-0	Vanessa	Carrasco	Golden Valley (Merced)	Alison	Vargas	Central Valley  (Ceres)
+girls	155	84	Champ. Round 2	0	F	7-0	Brianna	Thomas	Denair	Daniela	Gonzalez	Delhi
+girls	155	85	Champ. Round 2	0	F	3-0	Vanessa	Carrasco	Golden Valley (Merced)	Natalie	Juarez	Delhi
+girls	155	86	Champ. Round 2	0	MF	3-0	Julianna	Gonzalez	Delhi	Brianna	Moreno	Ceres
+girls	155	87	Champ. Round 2	0	F	3-0	Emilia	Silveira Montes	Turlock	Chloe	Brown	Peter Johansen High
+girls	155	88	Champ. Round 2	0	F	3-0	Sakari	Carthledge	Edison Senior	Camila	Martinez	Pacheco
+girls	155	89	Champ. Round 2	0	F	3-0	Isabella	Lloyd	Enochs	Camila	Nava	Delhi
+girls	155	90	Champ. Round 2	0	F	8-3	Yurehlly	Burgos	Golden Valley (Merced)	Hannah	Hernandez	Peter Johansen High
+girls	155	91	Champ. Round 2	0	F	3-0	Lexi	Perez	Livingston	Alani	Naranjo	Delhi
+girls	155	124	Cons. Round 2	1	F	3-0	Hannah	Hernandez	Peter Johansen High	Alison	Vargas	Central Valley  (Ceres)
+girls	155	191	Quarterfinal	0	F	7-0	Brianna	Thomas	Denair	Vanessa	Carrasco	Golden Valley (Merced)
+girls	155	192	Quarterfinal	0	F	3-0	Emilia	Silveira Montes	Turlock	Julianna	Gonzalez	Delhi
+girls	155	193	Quarterfinal	0	F	3-0	Sakari	Carthledge	Edison Senior	Isabella	Lloyd	Enochs
+girls	155	194	Quarterfinal	0	F	17-4	Lexi	Perez	Livingston	Yurehlly	Burgos	Golden Valley (Merced)
+girls	155	195	Cons. Round 3	1	F	3-0	Hannah	Hernandez	Peter Johansen High	Alani	Naranjo	Delhi
+girls	155	196	Cons. Round 3	1	FF	0-0	Camila	Nava	Delhi	Camila	Martinez	Pacheco
+girls	155	197	Cons. Round 3	1	FF	0-0	Chloe	Brown	Peter Johansen High	Brianna	Moreno	Ceres
+girls	155	198	Cons. Round 3	1	F	3-0	Daniela	Gonzalez	Delhi	Natalie	Juarez	Delhi
+girls	155	248	Cons. Round 4	1	D	3-2	Hannah	Hernandez	Peter Johansen High	Isabella	Lloyd	Enochs
+girls	155	249	Cons. Round 4	1	F	11-1	Yurehlly	Burgos	Golden Valley (Merced)	Camila	Nava	Delhi
+girls	155	250	Cons. Round 4	1	F	7-0	Vanessa	Carrasco	Golden Valley (Merced)	Chloe	Brown	Peter Johansen High
+girls	155	251	Cons. Round 4	1	D	7-5	Daniela	Gonzalez	Delhi	Julianna	Gonzalez	Delhi
+girls	155	295	Semifinal	0	F	3-0	Brianna	Thomas	Denair	Emilia	Silveira Montes	Turlock
+girls	155	296	Semifinal	0	F	3-0	Lexi	Perez	Livingston	Sakari	Carthledge	Edison Senior
+girls	155	323	Cons. Semi	1	D	4-3	Yurehlly	Burgos	Golden Valley (Merced)	Hannah	Hernandez	Peter Johansen High
+girls	155	324	Cons. Semi	1	F	10-2	Vanessa	Carrasco	Golden Valley (Merced)	Daniela	Gonzalez	Delhi
+girls	155	341	5th Place Match	1	F	3-0	Yurehlly	Burgos	Golden Valley (Merced)	Vanessa	Carrasco	Golden Valley (Merced)
+girls	155	355	3rd Place Match	1	D	15-10	Emilia	Silveira Montes	Turlock	Sakari	Carthledge	Edison Senior
+girls	155	369	1st Place Match	0	M	10-2	Lexi	Perez	Livingston	Brianna	Thomas	Denair
+girls	170	92	Champ. Round 1	0	F	3-0	Lynsey	Shelley	Lodi	Mariela	Mendoza-Barrera	Madera South
+girls	170	93	Champ. Round 1	0	F	12-2	Payton	DeJegar	Stone Ridge Christian	Janise	Jarquin-Mendoza	Golden Valley (Merced)
+girls	170	94	Champ. Round 1	0	F	3-8	Eliannah	Cantu	Golden Valley (Merced)	Bannia	Echavarria	Grace M Davis
+girls	170	95	Champ. Round 1	0	F	3-0	Elizabeth	Valencia	Livingston	Vivianna	Carrasco-Maya	Golden Valley (Merced)
+girls	170	199	Quarterfinal	0	F	4-3	Lynsey	Shelley	Lodi	Christina	Vang	Golden Valley (Merced)
+girls	170	200	Quarterfinal	0	F	5-3	Payton	DeJegar	Stone Ridge Christian	Madilynn	Almanza	Pacheco
+girls	170	201	Quarterfinal	0	F	6-8	Kaila	Fanene	Mcqueen	Eliannah	Cantu	Golden Valley (Merced)
+girls	170	202	Quarterfinal	0	F	3-6	Lesly	Hernandez	Central Valley  (Ceres)	Elizabeth	Valencia	Livingston
+girls	170	252	Cons. Round 2	1	F	3-0	Elizabeth	Valencia	Livingston	Mariela	Mendoza-Barrera	Madera South
+girls	170	253	Cons. Round 2	1	M	13-1	Eliannah	Cantu	Golden Valley (Merced)	Janise	Jarquin-Mendoza	Golden Valley (Merced)
+girls	170	254	Cons. Round 2	1	F	3-0	Bannia	Echavarria	Grace M Davis	Madilynn	Almanza	Pacheco
+girls	170	255	Cons. Round 2	1	F	11-0	Christina	Vang	Golden Valley (Merced)	Vivianna	Carrasco-Maya	Golden Valley (Merced)
+girls	170	269	Cons. Round 3	1	F	3-1	Elizabeth	Valencia	Livingston	Eliannah	Cantu	Golden Valley (Merced)
+girls	170	270	Cons. Round 3	1	F	3-0	Christina	Vang	Golden Valley (Merced)	Bannia	Echavarria	Grace M Davis
+girls	170	297	Semifinal	0	F	3-0	Lynsey	Shelley	Lodi	Payton	DeJegar	Stone Ridge Christian
+girls	170	298	Semifinal	0	F	9-1	Lesly	Hernandez	Central Valley  (Ceres)	Kaila	Fanene	Mcqueen
+girls	170	325	Cons. Semi	1	F	7-3	Elizabeth	Valencia	Livingston	Payton	DeJegar	Stone Ridge Christian
+girls	170	326	Cons. Semi	1	F	5-0	Christina	Vang	Golden Valley (Merced)	Kaila	Fanene	Mcqueen
+girls	170	342	5th Place Match	1	F	3-0	Payton	DeJegar	Stone Ridge Christian	Kaila	Fanene	Mcqueen
+girls	170	356	3rd Place Match	1	F	0-0	Christina	Vang	Golden Valley (Merced)	Elizabeth	Valencia	Livingston
+girls	170	370	1st Place Match	0	F	3-0	Lynsey	Shelley	Lodi	Lesly	Hernandez	Central Valley  (Ceres)
+girls	190	96	Champ. Round 1	0	F	3-0	Kaylee	Landis	Mcqueen	Xisally	Tello	Central Valley  (Ceres)
+girls	190	203	Quarterfinal	0	F	7-0	Kaylee	Landis	Mcqueen	Merri	Ornelas	Madera South
+girls	190	204	Quarterfinal	0	D	7-3	Danielle	Shaw	Denair	Mya	Ramirez Morales	Modesto
+girls	190	205	Quarterfinal	0	F	8-0	Kaylem	Llanez-Perez	Madera South	Emily	Lopez	Turlock
+girls	190	206	Quarterfinal	0	D	5-0	Kyndall	Stever	Oakdale	Evangelina	Sedillo	Ceres
+girls	190	256	Cons. Round 2	1	F	7-0	Evangelina	Sedillo	Ceres	Xisally	Tello	Central Valley  (Ceres)
+girls	190	271	Cons. Round 3	1	F	4-4	Evangelina	Sedillo	Ceres	Emily	Lopez	Turlock
+girls	190	272	Cons. Round 3	1	F	3-0	Merri	Ornelas	Madera South	Mya	Ramirez Morales	Modesto
+girls	190	299	Semifinal	0	F	3-0	Kaylee	Landis	Mcqueen	Danielle	Shaw	Denair
+girls	190	300	Semifinal	0	M	15-7	Kyndall	Stever	Oakdale	Kaylem	Llanez-Perez	Madera South
+girls	190	327	Cons. Semi	1	F	2-7	Evangelina	Sedillo	Ceres	Danielle	Shaw	Denair
+girls	190	328	Cons. Semi	1	F	6-0	Kaylem	Llanez-Perez	Madera South	Merri	Ornelas	Madera South
+girls	190	343	5th Place Match	1	F	1-3	Merri	Ornelas	Madera South	Danielle	Shaw	Denair
+girls	190	357	3rd Place Match	1	F	8-0	Kaylem	Llanez-Perez	Madera South	Evangelina	Sedillo	Ceres
+girls	190	371	1st Place Match	0	F	4-3	Kaylee	Landis	Mcqueen	Kyndall	Stever	Oakdale
+girls	235	97	Champ. Round 1	0	F	3-0	Annebella	Austin	Hughson	Jelsyn	Venegas-Hernandez	Golden Valley (Merced)
+girls	235	98	Champ. Round 1	0	F	3-0	Mattie	Stapleton	Lodi	Nissi	Garcia	Riverbank
+girls	235	99	Champ. Round 1	0	F	3-0	Stephanie	Pooler	Lodi	Courtney	Crane	Central Valley  (Ceres)
+girls	235	100	Champ. Round 1	0	F	7-0	Charleeze	Sachse	Denair	Aubrie	Perrin	Lodi
+girls	235	101	Champ. Round 1	0	F	7-0	Amaya	Diaz	Mcqueen	Paige	Nolan	Livingston
+girls	235	102	Champ. Round 1	0	F	3-0	Micaela	Maldonado	Central Valley  (Ceres)	Khloe	Ripley	Ceres
+girls	235	207	Quarterfinal	0	F	3-0	Annebella	Austin	Hughson	Mattie	Stapleton	Lodi
+girls	235	208	Quarterfinal	0	F	3-0	Leah	Marshall	Turlock	Stephanie	Pooler	Lodi
+girls	235	209	Quarterfinal	0	F	3-0	Ruby	Valencia	Delhi	Charleeze	Sachse	Denair
+girls	235	210	Quarterfinal	0	F	4-0	Micaela	Maldonado	Central Valley  (Ceres)	Amaya	Diaz	Mcqueen
+girls	235	211	Cons. Round 1	1	F	3-0	Jelsyn	Venegas-Hernandez	Golden Valley (Merced)	Nissi	Garcia	Riverbank
+girls	235	212	Cons. Round 1	1	F	12-2	Khloe	Ripley	Ceres	Paige	Nolan	Livingston
+girls	235	257	Cons. Round 2	1	F	3-0	Jelsyn	Venegas-Hernandez	Golden Valley (Merced)	Amaya	Diaz	Mcqueen
+girls	235	258	Cons. Round 2	1	FF	0-0	Charleeze	Sachse	Denair	Courtney	Crane	Central Valley  (Ceres)
+girls	235	259	Cons. Round 2	1	F	3-0	Stephanie	Pooler	Lodi	Aubrie	Perrin	Lodi
+girls	235	260	Cons. Round 2	1	F	2-9	Mattie	Stapleton	Lodi	Khloe	Ripley	Ceres
+girls	235	273	Cons. Round 3	1	F	0-4	Charleeze	Sachse	Denair	Jelsyn	Venegas-Hernandez	Golden Valley (Merced)
+girls	235	274	Cons. Round 3	1	M	14-2	Stephanie	Pooler	Lodi	Mattie	Stapleton	Lodi
+girls	235	301	Semifinal	0	F	3-0	Annebella	Austin	Hughson	Leah	Marshall	Turlock
+girls	235	302	Semifinal	0	F	3-0	Ruby	Valencia	Delhi	Micaela	Maldonado	Central Valley  (Ceres)
+girls	235	329	Cons. Semi	1	F	8-3	Leah	Marshall	Turlock	Charleeze	Sachse	Denair
+girls	235	330	Cons. Semi	1	F	3-0	Micaela	Maldonado	Central Valley  (Ceres)	Stephanie	Pooler	Lodi
+girls	235	344	5th Place Match	1	FF	0-0	Charleeze	Sachse	Denair	Stephanie	Pooler	Lodi
+girls	235	358	3rd Place Match	1	F	6-0	Micaela	Maldonado	Central Valley  (Ceres)	Leah	Marshall	Turlock
+girls	235	372	1st Place Match	0	F	3-0	Annebella	Austin	Hughson	Ruby	Valencia	Delhi

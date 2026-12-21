@@ -1,0 +1,301 @@
+# event: 13th Annual Granite Bay Invitational 2026 (Granite Bay High School, Granite Bay)
+# date: 2026-12-05
+# source: flowrestling event-hub 16100380, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	127	Quarterfinal	0	D	21-15	Devin	Tran	Pleasant Grove HS	Jacoby	Boyd	Lincoln HS (Lincoln)
+boys	106	128	Quarterfinal	0	F	9-6	Victor	Hernandez	Davis Senior HS	Carter	Buffington	Oakmont HS
+boys	106	129	Quarterfinal	0	F	3-0	Rodney	Piparo	Golden Sierra HS	Laik	Lariosa	Oakmont HS
+boys	106	130	Quarterfinal	0	M	13-5	Andrew	Williams	Pleasant Grove HS	Yuri	Grafman	Granite Bay HS
+boys	106	184	Semifinal	0	F	3-0	Devin	Tran	Pleasant Grove HS	Victor	Hernandez	Davis Senior HS
+boys	106	185	Semifinal	0	D	9-4	Andrew	Williams	Pleasant Grove HS	Rodney	Piparo	Golden Sierra HS
+boys	106	186	Cons. Round 1	1	F	7-5	Jacoby	Boyd	Lincoln HS (Lincoln)	Carter	Buffington	Oakmont HS
+boys	106	187	Cons. Round 1	1	F	7-3	Yuri	Grafman	Granite Bay HS	Laik	Lariosa	Oakmont HS
+boys	106	251	Cons. Semi	1	F	16-0	Rodney	Piparo	Golden Sierra HS	Jacoby	Boyd	Lincoln HS (Lincoln)
+boys	106	252	Cons. Semi	1	F	3-0	Yuri	Grafman	Granite Bay HS	Victor	Hernandez	Davis Senior HS
+boys	106	277	1st Place Match	0	F	10-5	Andrew	Williams	Pleasant Grove HS	Devin	Tran	Pleasant Grove HS
+boys	106	278	3rd Place Match	1	F	3-0	Rodney	Piparo	Golden Sierra HS	Yuri	Grafman	Granite Bay HS
+boys	113	150	Semifinal	0	F	12-2	Jesus	Antonio	Lincoln HS (Lincoln)	Matthew	Bordenave	Granite Bay HS
+boys	113	151	Semifinal	0	F	3-0	Dalton	Suda	Pleasant Grove HS	Baron	Cruz	Vanden HS
+boys	113	249	1st Place Match	0	F	6-1	Dalton	Suda	Pleasant Grove HS	Jesus	Antonio	Lincoln HS (Lincoln)
+boys	113	250	3rd Place Match	1	F	8-1	Matthew	Bordenave	Granite Bay HS	Baron	Cruz	Vanden HS
+boys	120	101	Champ. Round 1	0	F	10-1	Tamim	Faqiri	River Valley HS	Oliverr	Williams	Oak Ridge HS
+boys	120	102	Champ. Round 1	0	F	6-0	Trevor	Harris	Granite Bay HS	Alberto	Franco	Foothill HS
+boys	120	152	Quarterfinal	0	T	15-0	Landon	Amick	Pleasant Grove HS	Kort	Wilson	Lincoln HS (Lincoln)
+boys	120	153	Quarterfinal	0	FF	0-0	Tamim	Faqiri	River Valley HS	Aaden	Mulhall	Twelve Bridges HS
+boys	120	154	Quarterfinal	0	F	7-0	Alvin	Ikaika Tayo	Pleasant Grove HS	Nathaniel	Salinas	Vanden HS
+boys	120	155	Quarterfinal	0	F	10-0	Trevor	Harris	Granite Bay HS	Maximus	Minnikov	Oakmont HS
+boys	120	207	Cons. Round 2	1	D	9-4	Nathaniel	Salinas	Vanden HS	Oliverr	Williams	Oak Ridge HS
+boys	120	208	Cons. Round 2	1	FF	0-0	Kort	Wilson	Lincoln HS (Lincoln)	Alberto	Franco	Foothill HS
+boys	120	225	Semifinal	0	T	15-0	Landon	Amick	Pleasant Grove HS	Tamim	Faqiri	River Valley HS
+boys	120	226	Semifinal	0	F	5-3	Alvin	Ikaika Tayo	Pleasant Grove HS	Trevor	Harris	Granite Bay HS
+boys	120	227	Cons. Round 3	1	F	6-1	Maximus	Minnikov	Oakmont HS	Nathaniel	Salinas	Vanden HS
+boys	120	228	Cons. Round 3	1	FF	0-0	Kort	Wilson	Lincoln HS (Lincoln)	Aaden	Mulhall	Twelve Bridges HS
+boys	120	265	Cons. Semi	1	F	2-3	Tamim	Faqiri	River Valley HS	Maximus	Minnikov	Oakmont HS
+boys	120	266	Cons. Semi	1	T	17-0	Trevor	Harris	Granite Bay HS	Kort	Wilson	Lincoln HS (Lincoln)
+boys	120	291	1st Place Match	0	T	15-0	Landon	Amick	Pleasant Grove HS	Alvin	Ikaika Tayo	Pleasant Grove HS
+boys	120	292	3rd Place Match	1	FF	0-0	Trevor	Harris	Granite Bay HS	Tamim	Faqiri	River Valley HS
+boys	126	103	Champ. Round 1	0	F	10-5	Dyami	Lejeau	Oakmont HS	Jonathan	Basco	Pleasant Grove HS
+boys	126	104	Champ. Round 1	0	D	8-7	Mason	Jasper	Bradshaw Christian HS	Camden	Seidl	Twelve Bridges HS
+boys	126	105	Champ. Round 1	0	D	5-2	Ethan	Skelley-Garcia	River Valley HS	Cameron	Epperly Woolums	El Camino Fundamental HS
+boys	126	156	Quarterfinal	0	T	17-0	Dyami	Lejeau	Oakmont HS	Alexander	Takei	Davis Senior HS
+boys	126	157	Quarterfinal	0	F	7-3	Mason	Jasper	Bradshaw Christian HS	Efram	McFadyen	Mesa Verde HS
+boys	126	158	Quarterfinal	0	F	3-0	Owen	Pierce	Granite Bay HS	Joshua	Ayala	Lincoln HS (Lincoln)
+boys	126	159	Quarterfinal	0	F	5-0	Ethan	Skelley-Garcia	River Valley HS	Shahzad	Hakimi	Center HS
+boys	126	209	Cons. Round 2	1	F	8-3	Jonathan	Basco	Pleasant Grove HS	Shahzad	Hakimi	Center HS
+boys	126	210	Cons. Round 2	1	F	3-0	Camden	Seidl	Twelve Bridges HS	Joshua	Ayala	Lincoln HS (Lincoln)
+boys	126	211	Cons. Round 2	1	D	9-5	Cameron	Epperly Woolums	El Camino Fundamental HS	Alexander	Takei	Davis Senior HS
+boys	126	229	Semifinal	0	D	2-2	Dyami	Lejeau	Oakmont HS	Mason	Jasper	Bradshaw Christian HS
+boys	126	230	Semifinal	0	F	0-3	Owen	Pierce	Granite Bay HS	Ethan	Skelley-Garcia	River Valley HS
+boys	126	231	Cons. Round 3	1	F	15-1	Camden	Seidl	Twelve Bridges HS	Jonathan	Basco	Pleasant Grove HS
+boys	126	232	Cons. Round 3	1	M	16-4	Efram	McFadyen	Mesa Verde HS	Cameron	Epperly Woolums	El Camino Fundamental HS
+boys	126	267	Cons. Semi	1	D	8-3	Mason	Jasper	Bradshaw Christian HS	Camden	Seidl	Twelve Bridges HS
+boys	126	268	Cons. Semi	1	F	7-4	Ethan	Skelley-Garcia	River Valley HS	Efram	McFadyen	Mesa Verde HS
+boys	126	293	1st Place Match	0	M	13-2	Owen	Pierce	Granite Bay HS	Dyami	Lejeau	Oakmont HS
+boys	126	294	3rd Place Match	1	FF	0-0	Mason	Jasper	Bradshaw Christian HS	Ethan	Skelley-Garcia	River Valley HS
+boys	132	106	Champ. Round 1	0	F	0-0	Shamsullah	Rasekh	Foothill HS	Nathan	Beller	Oakmont HS
+boys	132	107	Champ. Round 1	0	M	13-4	Kayden	Summers	River Valley HS	Leo	Chang	Oak Ridge HS
+boys	132	108	Champ. Round 1	0	T	15-0	Calvin	Wilson	Pleasant Grove HS	Amari	Morales	Granite Bay HS
+boys	132	109	Champ. Round 1	0	T	18-2	Jordan	Gonzalez	Mesa Verde HS	John	Park	Colfax HS
+boys	132	110	Champ. Round 1	0	F	3-0	Eli	Petersen	Oak Ridge HS	Carlos	Moran-Mendez	Davis Senior HS
+boys	132	111	Champ. Round 1	0	F	3-0	Fuechi	Lor	Center HS	Gino	Beitpolous	Granite Bay HS
+boys	132	112	Champ. Round 1	0	F	4-3	Chase	Burritt	Vanden HS	Jeffery	Randall	Union Mine HS
+boys	132	160	Quarterfinal	0	D	7-2	Austin	Panicker	Granite Bay HS	Shamsullah	Rasekh	Foothill HS
+boys	132	161	Quarterfinal	0	F	3-8	Kayden	Summers	River Valley HS	Calvin	Wilson	Pleasant Grove HS
+boys	132	162	Quarterfinal	0	F	9-6	Eli	Petersen	Oak Ridge HS	Jordan	Gonzalez	Mesa Verde HS
+boys	132	163	Quarterfinal	0	T	19-3	Chase	Burritt	Vanden HS	Fuechi	Lor	Center HS
+boys	132	164	Cons. Round 1	1	F	3-0	Leo	Chang	Oak Ridge HS	Amari	Morales	Granite Bay HS
+boys	132	165	Cons. Round 1	1	D	10-7	John	Park	Colfax HS	Carlos	Moran-Mendez	Davis Senior HS
+boys	132	166	Cons. Round 1	1	F	3-0	Gino	Beitpolous	Granite Bay HS	Jeffery	Randall	Union Mine HS
+boys	132	212	Cons. Round 2	1	F	8-4	Nathan	Beller	Oakmont HS	Fuechi	Lor	Center HS
+boys	132	213	Cons. Round 2	1	D	10-9	Jordan	Gonzalez	Mesa Verde HS	Leo	Chang	Oak Ridge HS
+boys	132	214	Cons. Round 2	1	F	9-0	Calvin	Wilson	Pleasant Grove HS	John	Park	Colfax HS
+boys	132	215	Cons. Round 2	1	F	16-7	Shamsullah	Rasekh	Foothill HS	Gino	Beitpolous	Granite Bay HS
+boys	132	233	Semifinal	0	D	8-3	Austin	Panicker	Granite Bay HS	Kayden	Summers	River Valley HS
+boys	132	234	Semifinal	0	M	12-4	Eli	Petersen	Oak Ridge HS	Chase	Burritt	Vanden HS
+boys	132	235	Cons. Round 3	1	F	6-0	Nathan	Beller	Oakmont HS	Jordan	Gonzalez	Mesa Verde HS
+boys	132	236	Cons. Round 3	1	F	5-0	Shamsullah	Rasekh	Foothill HS	Calvin	Wilson	Pleasant Grove HS
+boys	132	269	Cons. Semi	1	T	16-1	Kayden	Summers	River Valley HS	Nathan	Beller	Oakmont HS
+boys	132	270	Cons. Semi	1	F	16-6	Shamsullah	Rasekh	Foothill HS	Chase	Burritt	Vanden HS
+boys	132	295	1st Place Match	0	F	3-0	Eli	Petersen	Oak Ridge HS	Austin	Panicker	Granite Bay HS
+boys	132	296	3rd Place Match	1	FF	0-0	Shamsullah	Rasekh	Foothill HS	Kayden	Summers	River Valley HS
+boys	138	131	Quarterfinal	0	T	15-0	Mohammad	Tahir Slayman	Center HS	Frankie	Suda	Pleasant Grove HS
+boys	138	132	Quarterfinal	0	F	10-0	Noah	Montoya	Granite Bay HS	Gabriel	Kang-Casler	Pleasant Grove HS
+boys	138	188	Semifinal	0	F	3-0	Mohammad	Tahir Slayman	Center HS	Zachary	Caraotta	Lincoln HS (Lincoln)
+boys	138	189	Semifinal	0	F	1-6	Josh	Bridges	Oakmont HS	Noah	Montoya	Granite Bay HS
+boys	138	253	Cons. Semi	1	F	4-3	Noah	Montoya	Granite Bay HS	Frankie	Suda	Pleasant Grove HS
+boys	138	254	Cons. Semi	1	F	9-2	Zachary	Caraotta	Lincoln HS (Lincoln)	Gabriel	Kang-Casler	Pleasant Grove HS
+boys	138	279	1st Place Match	0	F	8-0	Mohammad	Tahir Slayman	Center HS	Josh	Bridges	Oakmont HS
+boys	138	280	3rd Place Match	1	FF	0-0	Noah	Montoya	Granite Bay HS	Zachary	Caraotta	Lincoln HS (Lincoln)
+boys	144	113	Champ. Round 1	0	F	13-1	Isaac	Quilpa	Granite Bay HS	Joseph	Khaira	Lincoln HS (Lincoln)
+boys	144	114	Champ. Round 1	0	F	20-12	Tanner	Hunter	Center HS	Austin	Karbo	Rio Vista HS
+boys	144	115	Champ. Round 1	0	F	3-0	Ryder	Walsh	Oakmont HS	Talon	Ross-Hart	Lincoln HS (Lincoln)
+boys	144	116	Champ. Round 1	0	T	16-0	Shahzad	Sadat	Foothill HS	James	Dionida	Oak Ridge HS
+boys	144	117	Champ. Round 1	0	F	7-0	Ashton	Bethke	Twelve Bridges HS	Cristian	Rodriguez	Pleasant Grove HS
+boys	144	167	Quarterfinal	0	F	13-3	Isaac	Quilpa	Granite Bay HS	Tanner	Hunter	Center HS
+boys	144	168	Quarterfinal	0	D	14-8	Andy	Cho	Bradshaw Christian HS	Noah	Hinson	Twelve Bridges HS
+boys	144	169	Quarterfinal	0	T	27-9	Ryder	Walsh	Oakmont HS	Ej	Impuerto	Granite Bay HS
+boys	144	170	Quarterfinal	0	F	3-3	Ashton	Bethke	Twelve Bridges HS	Shahzad	Sadat	Foothill HS
+boys	144	171	Cons. Round 1	1	F	7-11	Joseph	Khaira	Lincoln HS (Lincoln)	Austin	Karbo	Rio Vista HS
+boys	144	172	Cons. Round 1	1	M	12-0	Cristian	Rodriguez	Pleasant Grove HS	James	Dionida	Oak Ridge HS
+boys	144	216	Cons. Round 2	1	F	9-13	Shahzad	Sadat	Foothill HS	Joseph	Khaira	Lincoln HS (Lincoln)
+boys	144	217	Cons. Round 2	1	F	18-4	Noah	Hinson	Twelve Bridges HS	Talon	Ross-Hart	Lincoln HS (Lincoln)
+boys	144	218	Cons. Round 2	1	D	7-2	Cristian	Rodriguez	Pleasant Grove HS	Tanner	Hunter	Center HS
+boys	144	237	Semifinal	0	F	3-0	Isaac	Quilpa	Granite Bay HS	Andy	Cho	Bradshaw Christian HS
+boys	144	238	Semifinal	0	F	3-0	Ashton	Bethke	Twelve Bridges HS	Ryder	Walsh	Oakmont HS
+boys	144	239	Cons. Round 3	1	F	6-8	Shahzad	Sadat	Foothill HS	Ej	Impuerto	Granite Bay HS
+boys	144	240	Cons. Round 3	1	D	10-7	Cristian	Rodriguez	Pleasant Grove HS	Noah	Hinson	Twelve Bridges HS
+boys	144	271	Cons. Semi	1	D	5-0	Shahzad	Sadat	Foothill HS	Andy	Cho	Bradshaw Christian HS
+boys	144	272	Cons. Semi	1	D	8-7	Cristian	Rodriguez	Pleasant Grove HS	Ryder	Walsh	Oakmont HS
+boys	144	297	1st Place Match	0	D	10-9	Ashton	Bethke	Twelve Bridges HS	Isaac	Quilpa	Granite Bay HS
+boys	144	298	3rd Place Match	1	D	4-2	Shahzad	Sadat	Foothill HS	Cristian	Rodriguez	Pleasant Grove HS
+boys	150	118	Champ. Round 1	0	F	9-12	Colby	Carlson	Golden Sierra HS	Matteo	Sims	Granite Bay HS
+boys	150	119	Champ. Round 1	0	M	14-3	Chueyi	Lor	Center HS	Thomas	Klem	Oakmont HS
+boys	150	120	Champ. Round 1	0	F	8-5	Brandon	Kitamura	Bradshaw Christian HS	Cash	Ormando	Twelve Bridges HS
+boys	150	121	Champ. Round 1	0	F	3-0	Josiah	Cain	Oak Ridge HS	Daevon	Fountila	Vanden HS
+boys	150	122	Champ. Round 1	0	F	9-1	Ryder	Degmetich	Union Mine HS	Allen	McFadden	Foothill HS
+boys	150	123	Champ. Round 1	0	FF	0-0	August	Bethke	Twelve Bridges HS	Roman	Dionida	Oak Ridge HS
+boys	150	124	Champ. Round 1	0	F	5-4	Ullubii	Balgishiev	Mesa Verde HS	Talon	Brommerich	Lincoln HS (Lincoln)
+boys	150	173	Quarterfinal	0	F	6-1	Colby	Carlson	Golden Sierra HS	Chueyi	Lor	Center HS
+boys	150	174	Quarterfinal	0	M	13-2	Brandon	Kitamura	Bradshaw Christian HS	Josiah	Cain	Oak Ridge HS
+boys	150	175	Quarterfinal	0	F	19-7	Ryder	Degmetich	Union Mine HS	Jermiah	Perez	Pleasant Grove HS
+boys	150	176	Quarterfinal	0	F	2-3	August	Bethke	Twelve Bridges HS	Ullubii	Balgishiev	Mesa Verde HS
+boys	150	177	Cons. Round 1	1	F	7-0	Matteo	Sims	Granite Bay HS	Thomas	Klem	Oakmont HS
+boys	150	178	Cons. Round 1	1	F	10-0	Cash	Ormando	Twelve Bridges HS	Daevon	Fountila	Vanden HS
+boys	150	179	Cons. Round 1	1	FF	0-0	Talon	Brommerich	Lincoln HS (Lincoln)	Roman	Dionida	Oak Ridge HS
+boys	150	219	Cons. Round 2	1	F	5-2	Matteo	Sims	Granite Bay HS	Ullubii	Balgishiev	Mesa Verde HS
+boys	150	220	Cons. Round 2	1	D	9-4	Cash	Ormando	Twelve Bridges HS	Jermiah	Perez	Pleasant Grove HS
+boys	150	221	Cons. Round 2	1	D	9-5	Josiah	Cain	Oak Ridge HS	Allen	McFadden	Foothill HS
+boys	150	222	Cons. Round 2	1	F	3-1	Talon	Brommerich	Lincoln HS (Lincoln)	Chueyi	Lor	Center HS
+boys	150	241	Semifinal	0	FF	0-0	Colby	Carlson	Golden Sierra HS	Brandon	Kitamura	Bradshaw Christian HS
+boys	150	242	Semifinal	0	F	3-0	August	Bethke	Twelve Bridges HS	Ryder	Degmetich	Union Mine HS
+boys	150	243	Cons. Round 3	1	F	5-3	Cash	Ormando	Twelve Bridges HS	Matteo	Sims	Granite Bay HS
+boys	150	244	Cons. Round 3	1	M	11-3	Josiah	Cain	Oak Ridge HS	Talon	Brommerich	Lincoln HS (Lincoln)
+boys	150	273	Cons. Semi	1	FF	0-0	Cash	Ormando	Twelve Bridges HS	Brandon	Kitamura	Bradshaw Christian HS
+boys	150	274	Cons. Semi	1	T	16-1	Ryder	Degmetich	Union Mine HS	Josiah	Cain	Oak Ridge HS
+boys	150	299	1st Place Match	0	F	10-0	August	Bethke	Twelve Bridges HS	Colby	Carlson	Golden Sierra HS
+boys	150	300	3rd Place Match	1	D	5-1	Ryder	Degmetich	Union Mine HS	Cash	Ormando	Twelve Bridges HS
+boys	157	125	Champ. Round 1	0	F	9-2	Brady	McCarthy	Granite Bay HS	Brandon	Stevens	Mesa Verde HS
+boys	157	126	Champ. Round 1	0	F	6-0	Declan	McCarthy	Davis Senior HS	Grant	Hosking	Vanden HS
+boys	157	180	Quarterfinal	0	D	14-11	Brady	McCarthy	Granite Bay HS	Henry	Velasquez	Oakmont HS
+boys	157	181	Quarterfinal	0	T	15-0	Mohammad	Hamra	Foothill HS	Cooper	Anderson	El Camino Fundamental HS
+boys	157	182	Quarterfinal	0	D	10-5	Declan	McCarthy	Davis Senior HS	Levi	Degmetich	Union Mine HS
+boys	157	224	Cons. Round 2	1	F	16-3	Cooper	Anderson	El Camino Fundamental HS	Grant	Hosking	Vanden HS
+boys	157	245	Semifinal	0	T	19-3	Brady	McCarthy	Granite Bay HS	Mohammad	Hamra	Foothill HS
+boys	157	246	Semifinal	0	D	12-5	Alex	Malato	Pleasant Grove HS	Declan	McCarthy	Davis Senior HS
+boys	157	247	Cons. Round 3	1	F	5-0	Levi	Degmetich	Union Mine HS	Brandon	Stevens	Mesa Verde HS
+boys	157	248	Cons. Round 3	1	F	14-0	Henry	Velasquez	Oakmont HS	Cooper	Anderson	El Camino Fundamental HS
+boys	157	275	Cons. Semi	1	T	20-3	Mohammad	Hamra	Foothill HS	Levi	Degmetich	Union Mine HS
+boys	157	276	Cons. Semi	1	M	12-4	Declan	McCarthy	Davis Senior HS	Henry	Velasquez	Oakmont HS
+boys	157	301	1st Place Match	0	D	13-7	Brady	McCarthy	Granite Bay HS	Alex	Malato	Pleasant Grove HS
+boys	157	302	3rd Place Match	1	D	10-3	Mohammad	Hamra	Foothill HS	Declan	McCarthy	Davis Senior HS
+boys	165	133	Quarterfinal	0	F	2-3	Brycen	De La Cruz	Pleasant Grove HS	Eligh	Hester	Vanden HS
+boys	165	134	Quarterfinal	0	F	14-3	Abdul	Mosawer Hakimi	Foothill HS	Julian	McCaffrey	Davis Senior HS
+boys	165	135	Quarterfinal	0	F	7-0	Lucas	Duncan	Pleasant Grove HS	Mason	Porter	Center HS
+boys	165	190	Semifinal	0	F	12-1	Abdul	Mosawer Hakimi	Foothill HS	Brycen	De La Cruz	Pleasant Grove HS
+boys	165	191	Semifinal	0	D	6-5	Lucas	Duncan	Pleasant Grove HS	Nicholas	Albornoz	Twelve Bridges HS
+boys	165	192	Cons. Round 1	1	F	3-0	Julian	McCaffrey	Davis Senior HS	Eligh	Hester	Vanden HS
+boys	165	255	Cons. Semi	1	D	4-1	Nicholas	Albornoz	Twelve Bridges HS	Julian	McCaffrey	Davis Senior HS
+boys	165	256	Cons. Semi	1	F	3-0	Brycen	De La Cruz	Pleasant Grove HS	Mason	Porter	Center HS
+boys	165	281	1st Place Match	0	F	16-4	Abdul	Mosawer Hakimi	Foothill HS	Lucas	Duncan	Pleasant Grove HS
+boys	165	282	3rd Place Match	1	F	14-1	Nicholas	Albornoz	Twelve Bridges HS	Brycen	De La Cruz	Pleasant Grove HS
+boys	175	136	Quarterfinal	0	F	3-0	Ben	Calia	Granite Bay HS	Hunter	Baker	Colfax HS
+boys	175	137	Quarterfinal	0	D	13-6	Bryant	Fulton	Davis Senior HS	Cruz	Torres	Oakmont HS
+boys	175	138	Quarterfinal	0	D	13-7	Demetri	Wright	Foothill HS	Fernando	Cervantes	River Valley HS
+boys	175	193	Semifinal	0	F	3-0	Ben	Calia	Granite Bay HS	Robert	Bledsoe	Center HS
+boys	175	194	Semifinal	0	D	4-1	Demetri	Wright	Foothill HS	Bryant	Fulton	Davis Senior HS
+boys	175	195	Cons. Round 1	1	F	3-1	Cruz	Torres	Oakmont HS	Fernando	Cervantes	River Valley HS
+boys	175	257	Cons. Semi	1	D	11-6	Bryant	Fulton	Davis Senior HS	Hunter	Baker	Colfax HS
+boys	175	258	Cons. Semi	1	F	3-0	Cruz	Torres	Oakmont HS	Robert	Bledsoe	Center HS
+boys	175	283	1st Place Match	0	F	3-0	Ben	Calia	Granite Bay HS	Demetri	Wright	Foothill HS
+boys	175	284	3rd Place Match	1	F	0-0	Cruz	Torres	Oakmont HS	Bryant	Fulton	Davis Senior HS
+boys	190	139	Quarterfinal	0	F	3-0	Lorenzo	Aguliar	Lincoln HS (Lincoln)	Jackson	Rossman	Twelve Bridges HS
+boys	190	140	Quarterfinal	0	F	1-10	Gabriel	Macres	Pleasant Grove HS	Jack	Pitts	Golden Sierra HS
+boys	190	141	Quarterfinal	0	D	13-12	Henry	Rosendale	Davis Senior HS	Caden	Burritt	Vanden HS
+boys	190	142	Quarterfinal	0	F	6-4	Noah	Musleh	Colfax HS	Addison	James	Oakmont HS
+boys	190	196	Semifinal	0	F	17-11	Gabriel	Macres	Pleasant Grove HS	Lorenzo	Aguliar	Lincoln HS (Lincoln)
+boys	190	197	Semifinal	0	D	7-0	Henry	Rosendale	Davis Senior HS	Noah	Musleh	Colfax HS
+boys	190	198	Cons. Round 1	1	F	3-0	Jack	Pitts	Golden Sierra HS	Jackson	Rossman	Twelve Bridges HS
+boys	190	199	Cons. Round 1	1	F	12-2	Caden	Burritt	Vanden HS	Addison	James	Oakmont HS
+boys	190	259	Cons. Semi	1	F	8-3	Noah	Musleh	Colfax HS	Jack	Pitts	Golden Sierra HS
+boys	190	260	Cons. Semi	1	F	3-0	Caden	Burritt	Vanden HS	Lorenzo	Aguliar	Lincoln HS (Lincoln)
+boys	190	285	1st Place Match	0	D	13-8	Gabriel	Macres	Pleasant Grove HS	Henry	Rosendale	Davis Senior HS
+boys	190	286	3rd Place Match	1	M	11-2	Noah	Musleh	Colfax HS	Caden	Burritt	Vanden HS
+boys	215	143	Quarterfinal	0	FF	0-0	Dallas	Montoya	Lincoln HS (Lincoln)	Brody	Schaiper	Granite Bay HS
+boys	215	144	Quarterfinal	0	F	5-2	Braden	Davis	Pleasant Grove HS	Jesse	Rubalcaba	Davis Senior HS
+boys	215	145	Quarterfinal	0	F	6-8	Josh	Wyatt	Foothill HS	Gabriel	Nevarez	Center HS
+boys	215	200	Semifinal	0	F	3-0	Dallas	Montoya	Lincoln HS (Lincoln)	Aidyn	Leif	Colfax HS
+boys	215	201	Semifinal	0	F	6-1	Josh	Wyatt	Foothill HS	Braden	Davis	Pleasant Grove HS
+boys	215	202	Cons. Round 1	1	F	6-8	Jesse	Rubalcaba	Davis Senior HS	Gabriel	Nevarez	Center HS
+boys	215	261	Cons. Semi	1	T	19-3	Braden	Davis	Pleasant Grove HS	Brody	Schaiper	Granite Bay HS
+boys	215	262	Cons. Semi	1	F	7-0	Jesse	Rubalcaba	Davis Senior HS	Aidyn	Leif	Colfax HS
+boys	215	287	1st Place Match	0	F	6-7	Josh	Wyatt	Foothill HS	Dallas	Montoya	Lincoln HS (Lincoln)
+boys	215	288	3rd Place Match	1	FF	0-0	Jesse	Rubalcaba	Davis Senior HS	Braden	Davis	Pleasant Grove HS
+boys	285	146	Quarterfinal	0	F	4-5	Logan	Ingle	Union Mine HS	Dallin	McDade	Colfax HS
+boys	285	147	Quarterfinal	0	F	7-0	Miles	Gibbons	Oakmont HS	Rennar	Hancock	Center HS
+boys	285	148	Quarterfinal	0	F	12-3	Benjamin	Wade	Lincoln HS (Lincoln)	Antonio	Gonzalez	Foothill HS
+boys	285	149	Quarterfinal	0	F	7-1	Aiden	Herrera	Granite Bay HS	Sukhman	Dhaliwal	Pleasant Grove HS
+boys	285	203	Semifinal	0	F	0-0	Logan	Ingle	Union Mine HS	Miles	Gibbons	Oakmont HS
+boys	285	204	Semifinal	0	F	3-0	Aiden	Herrera	Granite Bay HS	Benjamin	Wade	Lincoln HS (Lincoln)
+boys	285	205	Cons. Round 1	1	F	3-1	Dallin	McDade	Colfax HS	Rennar	Hancock	Center HS
+boys	285	206	Cons. Round 1	1	F	5-0	Antonio	Gonzalez	Foothill HS	Sukhman	Dhaliwal	Pleasant Grove HS
+boys	285	263	Cons. Semi	1	FF	0-0	Dallin	McDade	Colfax HS	Benjamin	Wade	Lincoln HS (Lincoln)
+boys	285	264	Cons. Semi	1	FF	0-0	Antonio	Gonzalez	Foothill HS	Miles	Gibbons	Oakmont HS
+boys	285	289	1st Place Match	0	F	4-3	Logan	Ingle	Union Mine HS	Aiden	Herrera	Granite Bay HS
+boys	285	290	3rd Place Match	1	F	5-2	Dallin	McDade	Colfax HS	Antonio	Gonzalez	Foothill HS
+girls	100	621	Semifinal	0	F	8-2	Zoe	Price	Pleasant Grove HS	Baelyn	Grant	Colfax HS
+girls	100	622	Semifinal	0	F	17-2	Pia	Hill	Folsom HS (Girls)	Jayla	Jennings	Oak Ridge HS
+girls	100	658	1st Place Match	0	F	9-1	Pia	Hill	Folsom HS (Girls)	Zoe	Price	Pleasant Grove HS
+girls	100	659	3rd Place Match	1	M	11-1	Jayla	Jennings	Oak Ridge HS	Baelyn	Grant	Colfax HS
+girls	105	623	Semifinal	0	F	16-1	Bronwynn	Garrett	Fernley HS (Girls)	Marlowe	Buyayo	Pleasant Grove HS
+girls	105	624	Semifinal	0	F	9-0	Jalissa	Lopez	Folsom HS (Girls)	Elysha	Gamboa	Vanden HS
+girls	105	660	1st Place Match	0	F	6-1	Bronwynn	Garrett	Fernley HS (Girls)	Jalissa	Lopez	Folsom HS (Girls)
+girls	105	661	3rd Place Match	1	F	7-0	Marlowe	Buyayo	Pleasant Grove HS	Elysha	Gamboa	Vanden HS
+girls	110	601	Champ. Round 1	0	F	3-0	Katia	Amarante	Bradshaw Christian HS	Emma	Moreno	Foothill HS
+girls	110	627	Quarterfinal	0	F	20-5	Lauren	Catiis	Twelve Bridges HS	Katia	Amarante	Bradshaw Christian HS
+girls	110	628	Quarterfinal	0	F	6-3	Valentina	Cheng	Oak Ridge HS	Chase	Longo	Davis Senior HS
+girls	110	629	Quarterfinal	0	F	11-0	Dylann	Xi	Pleasant Grove HS	Isla	Delfin	Colfax HS
+girls	110	630	Quarterfinal	0	F	6-0	Faith	Mhondo	Fernley HS (Girls)	Myla	Downs	Vanden HS
+girls	110	652	Cons. Round 2	1	F	3-0	Myla	Downs	Vanden HS	Emma	Moreno	Foothill HS
+girls	110	654	Semifinal	0	T	24-4	Lauren	Catiis	Twelve Bridges HS	Valentina	Cheng	Oak Ridge HS
+girls	110	655	Semifinal	0	F	7-0	Faith	Mhondo	Fernley HS (Girls)	Dylann	Xi	Pleasant Grove HS
+girls	110	656	Cons. Round 3	1	F	5-5	Myla	Downs	Vanden HS	Isla	Delfin	Colfax HS
+girls	110	657	Cons. Round 3	1	F	3-0	Katia	Amarante	Bradshaw Christian HS	Chase	Longo	Davis Senior HS
+girls	110	678	Cons. Semi	1	F	3-0	Valentina	Cheng	Oak Ridge HS	Myla	Downs	Vanden HS
+girls	110	679	Cons. Semi	1	F	2-2	Dylann	Xi	Pleasant Grove HS	Katia	Amarante	Bradshaw Christian HS
+girls	110	699	1st Place Match	0	F	9-0	Lauren	Catiis	Twelve Bridges HS	Faith	Mhondo	Fernley HS (Girls)
+girls	110	700	3rd Place Match	1	F	16-5	Dylann	Xi	Pleasant Grove HS	Valentina	Cheng	Oak Ridge HS
+girls	115	602	Quarterfinal	0	F	7-0	Brissa	Ortiz	Foothill HS	Makayla	Bryson	Pleasant Grove HS
+girls	115	603	Quarterfinal	0	F	12-6	Blessing	Mhondo	Fernley HS (Girls)	Michelle	Mobley	Oak Ridge HS
+girls	115	631	Semifinal	0	F	6-0	Blessing	Mhondo	Fernley HS (Girls)	Brissa	Ortiz	Foothill HS
+girls	115	632	Semifinal	0	F	7-0	Audrey	Dip	Pleasant Grove HS	Kierstyn	Thompson	Folsom HS (Girls)
+girls	115	633	Cons. Round 1	1	F	7-0	Michelle	Mobley	Oak Ridge HS	Makayla	Bryson	Pleasant Grove HS
+girls	115	664	Cons. Semi	1	F	11-0	Michelle	Mobley	Oak Ridge HS	Kierstyn	Thompson	Folsom HS (Girls)
+girls	115	681	1st Place Match	0	F	3-0	Blessing	Mhondo	Fernley HS (Girls)	Audrey	Dip	Pleasant Grove HS
+girls	115	682	3rd Place Match	1	F	3-0	Michelle	Mobley	Oak Ridge HS	Brissa	Ortiz	Foothill HS
+girls	120	604	Quarterfinal	0	F	7-0	Anna	Berchanskaya	Rocklin HS	Harleigh	Marshall	Vanden HS
+girls	120	605	Quarterfinal	0	F	7-0	Rebecca	Wong	Davis Senior HS	Rein	Mcguigan	Colfax HS
+girls	120	634	Semifinal	0	F	7-0	Anna	Berchanskaya	Rocklin HS	Ivania	Barragan	Mesa Verde HS
+girls	120	635	Semifinal	0	F	10-6	Rebecca	Wong	Davis Senior HS	Malea	Kibbe	River Valley HS
+girls	120	665	Cons. Semi	1	F	7-1	Malea	Kibbe	River Valley HS	Harleigh	Marshall	Vanden HS
+girls	120	666	Cons. Semi	1	F	7-0	Ivania	Barragan	Mesa Verde HS	Rein	Mcguigan	Colfax HS
+girls	120	683	1st Place Match	0	F	7-7	Rebecca	Wong	Davis Senior HS	Anna	Berchanskaya	Rocklin HS
+girls	120	684	3rd Place Match	1	F	3-0	Malea	Kibbe	River Valley HS	Ivania	Barragan	Mesa Verde HS
+girls	125	606	Quarterfinal	0	F	17-2	Kailiea	Marie McFarland	Folsom HS (Girls)	Khloe	Beall	River Valley HS
+girls	125	607	Quarterfinal	0	F	14-3	Isabelle	Perroud	Davis Senior HS	Miyah	Guzman	Pleasant Grove HS
+girls	125	636	Semifinal	0	F	7-0	Abigail	Denton	Bradshaw Christian HS	Isabelle	Perroud	Davis Senior HS
+girls	125	667	Cons. Semi	1	F	7-0	Khloe	Beall	River Valley HS	Isabelle	Perroud	Davis Senior HS
+girls	125	685	1st Place Match	0	F	3-0	Kailiea	Marie McFarland	Folsom HS (Girls)	Abigail	Denton	Bradshaw Christian HS
+girls	125	686	3rd Place Match	1	F	3-0	Khloe	Beall	River Valley HS	Miyah	Guzman	Pleasant Grove HS
+girls	130	608	Quarterfinal	0	F	3-0	Sawyer	Hodson	Oak Ridge HS	Valeria	Reyes-Gonzoles	Vanden HS
+girls	130	609	Quarterfinal	0	F	4-7	Rebekah	Simmons	Pleasant Grove HS	Amy	Drahotuski	Rocklin HS
+girls	130	610	Quarterfinal	0	T	18-3	Annika	Scott	Folsom HS (Girls)	Kathya	Garcia	Davis Senior HS
+girls	130	637	Semifinal	0	D	13-10	Rebekah	Simmons	Pleasant Grove HS	Sawyer	Hodson	Oak Ridge HS
+girls	130	638	Semifinal	0	F	7-0	Annika	Scott	Folsom HS (Girls)	Lyasia	Freeman	El Camino Fundamental HS
+girls	130	639	Cons. Round 1	1	FF	0-0	Valeria	Reyes-Gonzoles	Vanden HS	Amy	Drahotuski	Rocklin HS
+girls	130	669	Cons. Semi	1	F	7-0	Lyasia	Freeman	El Camino Fundamental HS	Valeria	Reyes-Gonzoles	Vanden HS
+girls	130	670	Cons. Semi	1	F	9-8	Kathya	Garcia	Davis Senior HS	Sawyer	Hodson	Oak Ridge HS
+girls	130	687	1st Place Match	0	F	3-0	Annika	Scott	Folsom HS (Girls)	Rebekah	Simmons	Pleasant Grove HS
+girls	130	688	3rd Place Match	1	F	9-10	Kathya	Garcia	Davis Senior HS	Lyasia	Freeman	El Camino Fundamental HS
+girls	135	611	Quarterfinal	0	F	7-0	Leni	Garcia	Folsom HS (Girls)	Annalynn	Young	Fernley HS (Girls)
+girls	135	640	Semifinal	0	F	7-0	Leni	Garcia	Folsom HS (Girls)	Bethany	Staley	Rio Vista HS
+girls	135	641	Semifinal	0	F	10-3	Whitney	Burkman	Pleasant Grove HS	ReAnna	Buys	Lincoln HS (Lincoln)
+girls	135	671	Cons. Semi	1	F	10-0	Annalynn	Young	Fernley HS (Girls)	ReAnna	Buys	Lincoln HS (Lincoln)
+girls	135	689	1st Place Match	0	F	11-0	Leni	Garcia	Folsom HS (Girls)	Whitney	Burkman	Pleasant Grove HS
+girls	135	690	3rd Place Match	1	F	11-1	Annalynn	Young	Fernley HS (Girls)	Bethany	Staley	Rio Vista HS
+girls	145	612	Quarterfinal	0	F	3-0	Daniele	Allvord	Mesa Verde HS	Lauren	Oerding	Davis Senior HS
+girls	145	642	Semifinal	0	F	7-0	Daniele	Allvord	Mesa Verde HS	Honeybelle	McGill	Golden Sierra HS
+girls	145	643	Semifinal	0	F	2-3	Gurnoor	Virk	Vanden HS	Allie	Siirila	Fernley HS (Girls)
+girls	145	672	Cons. Semi	1	F	10-4	Lauren	Oerding	Davis Senior HS	Allie	Siirila	Fernley HS (Girls)
+girls	145	691	1st Place Match	0	F	7-0	Daniele	Allvord	Mesa Verde HS	Gurnoor	Virk	Vanden HS
+girls	145	692	3rd Place Match	1	F	11-6	Honeybelle	McGill	Golden Sierra HS	Lauren	Oerding	Davis Senior HS
+girls	155	613	Quarterfinal	0	F	7-0	Mila	Thompson	Folsom HS (Girls)	Nizhoni	Segura	Union Mine HS
+girls	155	614	Quarterfinal	0	F	10-0	Virginia	Johnson	Colfax HS	Samyrah	Martinez	Rio Vista HS
+girls	155	615	Quarterfinal	0	F	6-0	Charlotte	Hazen	Colfax HS	Gasia	Gatson	Rio Vista HS
+girls	155	616	Quarterfinal	0	F	7-0	Helena	Rodriguez	Granite Bay HS	Andrea	Penton	Fernley HS (Girls)
+girls	155	644	Semifinal	0	F	7-0	Mila	Thompson	Folsom HS (Girls)	Virginia	Johnson	Colfax HS
+girls	155	645	Semifinal	0	F	6-0	Helena	Rodriguez	Granite Bay HS	Charlotte	Hazen	Colfax HS
+girls	155	646	Cons. Round 1	1	F	9-1	Samyrah	Martinez	Rio Vista HS	Nizhoni	Segura	Union Mine HS
+girls	155	647	Cons. Round 1	1	F	9-3	Andrea	Penton	Fernley HS (Girls)	Gasia	Gatson	Rio Vista HS
+girls	155	673	Cons. Semi	1	F	5-0	Charlotte	Hazen	Colfax HS	Samyrah	Martinez	Rio Vista HS
+girls	155	674	Cons. Semi	1	F	7-0	Andrea	Penton	Fernley HS (Girls)	Virginia	Johnson	Colfax HS
+girls	155	693	1st Place Match	0	F	3-0	Helena	Rodriguez	Granite Bay HS	Mila	Thompson	Folsom HS (Girls)
+girls	155	694	3rd Place Match	1	F	7-0	Charlotte	Hazen	Colfax HS	Andrea	Penton	Fernley HS (Girls)
+girls	170	617	Quarterfinal	0	F	6-0	Sophia	Aguilar	Lincoln HS (Lincoln)	Janessaa	McDowell	Rio Vista HS
+girls	170	618	Quarterfinal	0	F	7-0	Lilah	Wiley	Pleasant Grove HS	Sofia	Zuykov	Lincoln HS (Lincoln)
+girls	170	648	Semifinal	0	F	3-0	Peyton	Benson	Fernley HS (Girls)	Sophia	Aguilar	Lincoln HS (Lincoln)
+girls	170	649	Semifinal	0	F	3-1	Evelette	Giomi	Rocklin HS	Lilah	Wiley	Pleasant Grove HS
+girls	170	675	Cons. Semi	1	F	3-0	Lilah	Wiley	Pleasant Grove HS	Janessaa	McDowell	Rio Vista HS
+girls	170	695	1st Place Match	0	F	3-0	Evelette	Giomi	Rocklin HS	Peyton	Benson	Fernley HS (Girls)
+girls	170	696	3rd Place Match	1	F	14-0	Lilah	Wiley	Pleasant Grove HS	Sophia	Aguilar	Lincoln HS (Lincoln)
+girls	190	619	Quarterfinal	0	F	16-2	Kaylee	Petrasunas	Pleasant Grove HS	Lucy	Gregg	Rocklin HS
+girls	190	650	Semifinal	0	F	3-0	Kaylee	Petrasunas	Pleasant Grove HS	Sierra	Paugh	Colfax HS
+girls	190	651	Semifinal	0	F	3-0	Faith	Paulman	Fernley HS (Girls)	Kymorah	Love	Foothill HS
+girls	190	677	Cons. Semi	1	F	2-3	Lucy	Gregg	Rocklin HS	Kymorah	Love	Foothill HS
+girls	190	697	1st Place Match	0	F	8-10	Kaylee	Petrasunas	Pleasant Grove HS	Faith	Paulman	Fernley HS (Girls)
+girls	190	698	3rd Place Match	1	F	0-3	Lucy	Gregg	Rocklin HS	Sierra	Paugh	Colfax HS
+girls	235	625	Semifinal	0	F	7-0	Ella	Neidich	Pleasant Grove HS	Violet	Tipton	El Camino Fundamental HS
+girls	235	626	Semifinal	0	F	3-0	Zoe	Gillespie	Fernley HS (Girls)	Analiee	Silva	Mesa Verde HS
+girls	235	662	1st Place Match	0	F	6-0	Zoe	Gillespie	Fernley HS (Girls)	Ella	Neidich	Pleasant Grove HS
+girls	235	663	3rd Place Match	1	F	7-0	Analiee	Silva	Mesa Verde HS	Violet	Tipton	El Camino Fundamental HS

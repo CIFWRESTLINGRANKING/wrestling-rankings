@@ -1,0 +1,338 @@
+# event: 2026 Battle at the Border (Del Norte High School, Crescent City)
+# date: 2026-12-05
+# source: flowrestling event-hub 16381743, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	32	Round 2	0	F	0-0	Wade	McColgan	South Medford (out of state)	Frank	Moses-Davee	Gold Beach (out of state)
+boys	106	33	Round 2	0	F	0-0	Walthari	Bertolino	Willits	WESLEY	PHILLIPS	Del Norte
+boys	106	131	Quarterfinal	0	F	0-0	Maximus	Petrie	Brookings (out of state)	Wade	McColgan	South Medford (out of state)
+boys	106	132	Quarterfinal	0	T	16-1	Walthari	Bertolino	Willits	Travis	Powers	Willits
+boys	106	133	Quarterfinal	0	F	0-0	Blaine	Martin	Arcata	Connor	Livdahl	South Medford (out of state)
+boys	106	134	Cons. Round 3	1	F	0-0	Connor	Livdahl	South Medford (out of state)	Frank	Moses-Davee	Gold Beach (out of state)
+boys	106	227	Semifinal	0	F	0-0	Maximus	Petrie	Brookings (out of state)	Alden	Teixeira	North Bend (out of state)
+boys	106	228	Semifinal	0	T	17-0	Blaine	Martin	Arcata	Walthari	Bertolino	Willits
+boys	106	229	Cons. Quarter	1	F	0-0	Wade	McColgan	South Medford (out of state)	WESLEY	PHILLIPS	Del Norte
+boys	106	230	Cons. Quarter	1	F	0-0	Connor	Livdahl	South Medford (out of state)	Travis	Powers	Willits
+boys	106	281	Cons. Semi	1	FF	0-0	Walthari	Bertolino	Willits	Wade	McColgan	South Medford (out of state)
+boys	106	282	Cons. Semi	1	F	0-0	Connor	Livdahl	South Medford (out of state)	Alden	Teixeira	North Bend (out of state)
+boys	106	307	3rd Place Match	1	F	0-0	Walthari	Bertolino	Willits	Connor	Livdahl	South Medford (out of state)
+boys	106	321	1st Place Match	0	F	0-0	Blaine	Martin	Arcata	Maximus	Petrie	Brookings (out of state)
+boys	113	231	Semifinal	0	FF	0-0	Vladimir	Bertolino	Willits	Cassius	Barter	Arcata
+boys	113	232	Semifinal	0	F	0-0	Jaylon	Bean	Fortuna	Roman	Guerrero-Stephenson	Fortuna
+boys	113	308	3rd Place Match	1	F	0-0	Roman	Guerrero-Stephenson	Fortuna	Cassius	Barter	Arcata
+boys	113	322	1st Place Match	0	T	18-1	Vladimir	Bertolino	Willits	Jaylon	Bean	Fortuna
+boys	120	34	Round 2	0	F	0-0	Calvin	Baglietto	South Medford (out of state)	JAYDEN	WALKINGTON	Del Norte
+boys	120	35	Round 2	0	F	0-0	Kingston	Lee	Arcata	Luke	Primo	South Medford (out of state)
+boys	120	36	Round 2	0	F	0-0	Noah	White	North Bend (out of state)	Alan	Garcia-Gonzalez	Fortuna
+boys	120	135	Quarterfinal	0	F	0-0	DAVID	BURSHEM	Del Norte	Calvin	Baglietto	South Medford (out of state)
+boys	120	136	Quarterfinal	0	F	0-0	Kingston	Lee	Arcata	Kai	Kennedy	Eureka
+boys	120	137	Quarterfinal	0	F	0-0	Tyler	Shelton	Arcata	Liam	Fairbairn	South Medford (out of state)
+boys	120	138	Cons. Round 3	1	F	0-0	Calvin	Baglietto	South Medford (out of state)	Alan	Garcia-Gonzalez	Fortuna
+boys	120	139	Cons. Round 3	1	F	0-0	Liam	Fairbairn	South Medford (out of state)	Luke	Primo	South Medford (out of state)
+boys	120	233	Semifinal	0	F	0-0	DAVID	BURSHEM	Del Norte	Kingston	Lee	Arcata
+boys	120	234	Semifinal	0	F	0-0	Noah	White	North Bend (out of state)	Tyler	Shelton	Arcata
+boys	120	235	Cons. Quarter	1	F	0-0	Calvin	Baglietto	South Medford (out of state)	Kai	Kennedy	Eureka
+boys	120	236	Cons. Quarter	1	F	0-0	Liam	Fairbairn	South Medford (out of state)	JAYDEN	WALKINGTON	Del Norte
+boys	120	283	Cons. Semi	1	F	0-0	Tyler	Shelton	Arcata	Calvin	Baglietto	South Medford (out of state)
+boys	120	284	Cons. Semi	1	F	0-0	Kingston	Lee	Arcata	Liam	Fairbairn	South Medford (out of state)
+boys	120	309	3rd Place Match	1	F	3-0	Kingston	Lee	Arcata	Tyler	Shelton	Arcata
+boys	120	323	1st Place Match	0	F	0-0	DAVID	BURSHEM	Del Norte	Noah	White	North Bend (out of state)
+boys	126	1	Round 1	0	T	25-10	Ollie	Goldstein	Arcata	Aiden	McCallo	Fortuna
+boys	126	2	Round 1	0	F	0-0	Mattaniah	Dare	Fortuna	Brian	Bakewell	Willits
+boys	126	3	Round 1	0	F	0-0	Titus	Cobb	Eureka	Ryder	White	North Bend (out of state)
+boys	126	4	Round 1	0	F	0-0	Mateo	Cruz	Fortuna	Zeno	Fosnaugh	St Bernards
+boys	126	37	Round 2	0	F	0-0	Grady	Neville	South Medford (out of state)	Ollie	Goldstein	Arcata
+boys	126	38	Round 2	0	D	13-9	Mattaniah	Dare	Fortuna	CAEL	WORLEY	Del Norte
+boys	126	39	Round 2	0	M	18-8	Harley	Cavallini	South Medford (out of state)	Timothy	Abeyta	Fortuna
+boys	126	40	Round 2	0	F	0-0	Braiden	Pitchford	Gold Beach (out of state)	Mateo	Cruz	Fortuna
+boys	126	90	Cons. Round 1	1	D	17-14	Brian	Bakewell	Willits	Mateo	Cruz	Fortuna
+boys	126	91	Cons. Round 1	1	F	0-0	Ollie	Goldstein	Arcata	Ryder	White	North Bend (out of state)
+boys	126	92	Cons. Round 1	1	M	11-3	CAEL	WORLEY	Del Norte	Zeno	Fosnaugh	St Bernards
+boys	126	93	Cons. Round 2	1	MF	0-0	Timothy	Abeyta	Fortuna	CAEL	WORLEY	Del Norte
+boys	126	140	Quarterfinal	0	F	0-0	Logan	Hunter	Eureka	Grady	Neville	South Medford (out of state)
+boys	126	141	Quarterfinal	0	M	10-0	Mattaniah	Dare	Fortuna	Harley	Cavallini	South Medford (out of state)
+boys	126	142	Quarterfinal	0	F	0-0	LUCAS	LOPEZ	Del Norte	Titus	Cobb	Eureka
+boys	126	143	Quarterfinal	0	F	0-0	Braiden	Pitchford	Gold Beach (out of state)	Daniel	Woods	Mckinleyville
+boys	126	144	Cons. Round 3	1	F	0-0	Grady	Neville	South Medford (out of state)	Aiden	McCallo	Fortuna
+boys	126	145	Cons. Round 3	1	D	13-7	Harley	Cavallini	South Medford (out of state)	Brian	Bakewell	Willits
+boys	126	146	Cons. Round 3	1	F	0-0	Titus	Cobb	Eureka	Ollie	Goldstein	Arcata
+boys	126	147	Cons. Round 3	1	F	0-0	Daniel	Woods	Mckinleyville	Timothy	Abeyta	Fortuna
+boys	126	237	Semifinal	0	T	15-0	Logan	Hunter	Eureka	Mattaniah	Dare	Fortuna
+boys	126	238	Semifinal	0	D	12-8	LUCAS	LOPEZ	Del Norte	Braiden	Pitchford	Gold Beach (out of state)
+boys	126	239	Cons. Quarter	1	F	0-0	Harley	Cavallini	South Medford (out of state)	Grady	Neville	South Medford (out of state)
+boys	126	240	Cons. Quarter	1	F	0-0	Daniel	Woods	Mckinleyville	Titus	Cobb	Eureka
+boys	126	285	Cons. Semi	1	MF	0-0	Harley	Cavallini	South Medford (out of state)	Braiden	Pitchford	Gold Beach (out of state)
+boys	126	286	Cons. Semi	1	D	10-7	Daniel	Woods	Mckinleyville	Mattaniah	Dare	Fortuna
+boys	126	310	3rd Place Match	1	F	0-0	Daniel	Woods	Mckinleyville	Harley	Cavallini	South Medford (out of state)
+boys	126	324	1st Place Match	0	MF	0-0	Logan	Hunter	Eureka	LUCAS	LOPEZ	Del Norte
+boys	132	5	Round 1	0	F	0-0	Ari	Reissner	Arcata	Omar	Arizaga	South Medford (out of state)
+boys	132	6	Round 1	0	F	0-0	Sebastian	King	Brookings (out of state)	Ezekiel	Russell	South Fork
+boys	132	7	Round 1	0	F	0-0	Dorian	Mendez	Fortuna	Jack	Fisher	Eureka
+boys	132	41	Round 2	0	F	0-0	Ari	Reissner	Arcata	Uriah	Stoner	Eureka
+boys	132	42	Round 2	0	T	15-0	Liam	Edgar	South Medford (out of state)	Wyatt	Marshall	Willits
+boys	132	43	Round 2	0	F	0-0	Sebastian	King	Brookings (out of state)	Nicholas	Roberts	Brookings (out of state)
+boys	132	44	Round 2	0	F	0-0	Dorian	Mendez	Fortuna	Ethan	Allman	South Medford (out of state)
+boys	132	94	Cons. Round 1	1	F	0-0	Nicholas	Roberts	Brookings (out of state)	Omar	Arizaga	South Medford (out of state)
+boys	132	95	Cons. Round 1	1	F	0-0	Ezekiel	Russell	South Fork	Uriah	Stoner	Eureka
+boys	132	96	Cons. Round 1	1	F	0-0	Jack	Fisher	Eureka	Wyatt	Marshall	Willits
+boys	132	148	Quarterfinal	0	F	0-0	Ryker	Pruett	North Bend (out of state)	Ari	Reissner	Arcata
+boys	132	149	Quarterfinal	0	F	0-0	Liam	Edgar	South Medford (out of state)	Jorge	Aguirre	Gold Beach (out of state)
+boys	132	150	Quarterfinal	0	F	0-0	Thoren	Weeks	Fortuna	Sebastian	King	Brookings (out of state)
+boys	132	151	Quarterfinal	0	T	18-1	Aiden	Punihaole-Figueroa	Willits	Dorian	Mendez	Fortuna
+boys	132	152	Cons. Round 3	1	F	0-0	Ari	Reissner	Arcata	Nicholas	Roberts	Brookings (out of state)
+boys	132	153	Cons. Round 3	1	F	0-0	Ethan	Allman	South Medford (out of state)	Jorge	Aguirre	Gold Beach (out of state)
+boys	132	154	Cons. Round 3	1	F	0-0	Sebastian	King	Brookings (out of state)	Ezekiel	Russell	South Fork
+boys	132	155	Cons. Round 3	1	F	0-0	Jack	Fisher	Eureka	Dorian	Mendez	Fortuna
+boys	132	241	Semifinal	0	F	0-0	Ryker	Pruett	North Bend (out of state)	Liam	Edgar	South Medford (out of state)
+boys	132	242	Semifinal	0	D	4-1	Aiden	Punihaole-Figueroa	Willits	Thoren	Weeks	Fortuna
+boys	132	243	Cons. Quarter	1	F	0-0	Ethan	Allman	South Medford (out of state)	Ari	Reissner	Arcata
+boys	132	244	Cons. Quarter	1	F	0-0	Jack	Fisher	Eureka	Sebastian	King	Brookings (out of state)
+boys	132	287	Cons. Semi	1	F	0-0	Thoren	Weeks	Fortuna	Ethan	Allman	South Medford (out of state)
+boys	132	288	Cons. Semi	1	D	8-6	Liam	Edgar	South Medford (out of state)	Jack	Fisher	Eureka
+boys	132	311	3rd Place Match	1	F	0-0	Thoren	Weeks	Fortuna	Liam	Edgar	South Medford (out of state)
+boys	132	325	1st Place Match	0	T	22-3	Ryker	Pruett	North Bend (out of state)	Aiden	Punihaole-Figueroa	Willits
+boys	138	8	Round 1	0	F	0-0	COLTON	MAGANA	Del Norte	Hunter	Weaver	Gold Beach (out of state)
+boys	138	9	Round 1	0	F	0-0	Jesse	Roberts	Hoopa	Logan	Kern	South Medford (out of state)
+boys	138	10	Round 1	0	F	0-0	Elijah	Susmilch	Fortuna	Shawn	Rasmussen	South Medford (out of state)
+boys	138	11	Round 1	0	F	0-0	Jaxon	Sovereign	Fortuna	Cody	Wheeler	South Fork
+boys	138	45	Round 2	0	F	0-0	COLTON	MAGANA	Del Norte	Ellias	Wallman	South Medford (out of state)
+boys	138	46	Round 2	0	F	0-0	Jesse	Roberts	Hoopa	Gabriel	Perez	Eureka
+boys	138	47	Round 2	0	F	0-0	Brason	Hunter	Eureka	Colton	Smith	Arcata
+boys	138	48	Round 2	0	F	0-0	William	Burcell	Willits	Andres	Mendez	Fortuna
+boys	138	49	Round 2	0	F	0-0	Elijah	Susmilch	Fortuna	Lucas	Luo	North Bend (out of state)
+boys	138	50	Round 2	0	F	0-0	Jaxon	Sovereign	Fortuna	Devry	Davis	South Medford (out of state)
+boys	138	51	Round 2	0	F	0-0	Emmett	Veilleux	Willits	Yoshi	Hatch	South Fork
+boys	138	97	Cons. Round 1	1	F	0-0	Hunter	Weaver	Gold Beach (out of state)	Lucas	Luo	North Bend (out of state)
+boys	138	98	Cons. Round 1	1	F	0-0	Devry	Davis	South Medford (out of state)	Logan	Kern	South Medford (out of state)
+boys	138	99	Cons. Round 1	1	F	0-0	Ellias	Wallman	South Medford (out of state)	Shawn	Rasmussen	South Medford (out of state)
+boys	138	100	Cons. Round 1	1	F	0-0	Cody	Wheeler	South Fork	Gabriel	Perez	Eureka
+boys	138	101	Cons. Round 2	1	F	0-0	Andres	Mendez	Fortuna	Hunter	Weaver	Gold Beach (out of state)
+boys	138	102	Cons. Round 2	1	F	0-0	Yoshi	Hatch	South Fork	Devry	Davis	South Medford (out of state)
+boys	138	103	Cons. Round 2	1	D	7-5	Colton	Smith	Arcata	Cody	Wheeler	South Fork
+boys	138	156	Quarterfinal	0	F	0-0	Leland	Lake	Arcata	COLTON	MAGANA	Del Norte
+boys	138	157	Quarterfinal	0	F	0-0	Brason	Hunter	Eureka	Jesse	Roberts	Hoopa
+boys	138	158	Quarterfinal	0	F	0-0	William	Burcell	Willits	Elijah	Susmilch	Fortuna
+boys	138	159	Quarterfinal	0	F	0-0	Jaxon	Sovereign	Fortuna	Emmett	Veilleux	Willits
+boys	138	160	Cons. Round 3	1	T	17-2	COLTON	MAGANA	Del Norte	Andres	Mendez	Fortuna
+boys	138	161	Cons. Round 3	1	F	0-0	Jesse	Roberts	Hoopa	Yoshi	Hatch	South Fork
+boys	138	162	Cons. Round 3	1	F	0-0	Ellias	Wallman	South Medford (out of state)	Elijah	Susmilch	Fortuna
+boys	138	163	Cons. Round 3	1	F	3-0	Colton	Smith	Arcata	Emmett	Veilleux	Willits
+boys	138	245	Semifinal	0	D	11-4	Leland	Lake	Arcata	Brason	Hunter	Eureka
+boys	138	246	Semifinal	0	F	0-0	Jaxon	Sovereign	Fortuna	William	Burcell	Willits
+boys	138	247	Cons. Quarter	1	F	4-0	COLTON	MAGANA	Del Norte	Jesse	Roberts	Hoopa
+boys	138	248	Cons. Quarter	1	F	0-0	Colton	Smith	Arcata	Ellias	Wallman	South Medford (out of state)
+boys	138	289	Cons. Semi	1	F	0-0	COLTON	MAGANA	Del Norte	William	Burcell	Willits
+boys	138	290	Cons. Semi	1	F	0-0	Brason	Hunter	Eureka	Colton	Smith	Arcata
+boys	138	312	3rd Place Match	1	FF	0-0	Brason	Hunter	Eureka	COLTON	MAGANA	Del Norte
+boys	138	326	1st Place Match	0	F	0-0	Leland	Lake	Arcata	Jaxon	Sovereign	Fortuna
+boys	144	12	Round 1	0	F	0-0	Elias	Haro	Brookings (out of state)	Mason	Town	Fortuna
+boys	144	13	Round 1	0	F	0-0	GEORGE	CLARK	Del Norte	Michael	Stauffacher	Fortuna
+boys	144	14	Round 1	0	F	0-0	Truman	Wallace	South Medford (out of state)	Justin	Chheng	Eureka
+boys	144	52	Round 2	0	F	0-0	Elias	Haro	Brookings (out of state)	WYCLEEFF	PEREA HERNANDEZ	Del Norte
+boys	144	53	Round 2	0	F	0-0	CJ	NORRIS	Del Norte	Carlito	Torres	Fortuna
+boys	144	54	Round 2	0	F	0-0	Owen	Smith	Hoopa	GEORGE	CLARK	Del Norte
+boys	144	55	Round 2	0	F	0-0	Truman	Wallace	South Medford (out of state)	Liam	Medina	Eureka
+boys	144	104	Cons. Round 1	1	F	0-0	Mason	Town	Fortuna	GEORGE	CLARK	Del Norte
+boys	144	105	Cons. Round 1	1	F	0-0	WYCLEEFF	PEREA HERNANDEZ	Del Norte	Michael	Stauffacher	Fortuna
+boys	144	106	Cons. Round 1	1	F	0-0	Carlito	Torres	Fortuna	Justin	Chheng	Eureka
+boys	144	164	Quarterfinal	0	F	0-0	Elias	Haro	Brookings (out of state)	Luceous	Weeks	Fortuna
+boys	144	165	Quarterfinal	0	T	17-2	CJ	NORRIS	Del Norte	Owen	Gabbert	Eureka
+boys	144	166	Quarterfinal	0	F	0-0	Owen	Smith	Hoopa	Frankie	Girtman	North Bend (out of state)
+boys	144	167	Quarterfinal	0	F	0-0	Truman	Wallace	South Medford (out of state)	Michael	Provencio	South Medford (out of state)
+boys	144	168	Cons. Round 3	1	D	8-4	Luceous	Weeks	Fortuna	Mason	Town	Fortuna
+boys	144	169	Cons. Round 3	1	F	0-0	Owen	Gabbert	Eureka	Liam	Medina	Eureka
+boys	144	170	Cons. Round 3	1	F	0-0	Frankie	Girtman	North Bend (out of state)	WYCLEEFF	PEREA HERNANDEZ	Del Norte
+boys	144	171	Cons. Round 3	1	F	0-0	Michael	Provencio	South Medford (out of state)	Carlito	Torres	Fortuna
+boys	144	249	Semifinal	0	D	6-2	CJ	NORRIS	Del Norte	Elias	Haro	Brookings (out of state)
+boys	144	250	Semifinal	0	M	15-4	Truman	Wallace	South Medford (out of state)	Owen	Smith	Hoopa
+boys	144	251	Cons. Quarter	1	F	0-0	Luceous	Weeks	Fortuna	Owen	Gabbert	Eureka
+boys	144	252	Cons. Quarter	1	F	0-0	Michael	Provencio	South Medford (out of state)	Frankie	Girtman	North Bend (out of state)
+boys	144	291	Cons. Semi	1	F	0-0	Luceous	Weeks	Fortuna	Owen	Smith	Hoopa
+boys	144	292	Cons. Semi	1	F	0-0	Michael	Provencio	South Medford (out of state)	Elias	Haro	Brookings (out of state)
+boys	144	313	3rd Place Match	1	F	0-0	Luceous	Weeks	Fortuna	Michael	Provencio	South Medford (out of state)
+boys	144	327	1st Place Match	0	T	16-1	CJ	NORRIS	Del Norte	Truman	Wallace	South Medford (out of state)
+boys	150	15	Round 1	0	F	0-0	Frank	Masten	Hoopa	James	Turner	Mckinleyville
+boys	150	16	Round 1	0	F	9-0	Caden	Wise	South Medford (out of state)	Tristan	Lara	Mckinleyville
+boys	150	17	Round 1	0	F	0-0	Dominic	Caruso	Arcata	DAWSON	WEBER	Del Norte
+boys	150	18	Round 1	0	F	0-0	Jaden	McAllister	North Bend (out of state)	Atreyu	Thompson	Fortuna
+boys	150	56	Round 2	0	F	0-0	Frank	Masten	Hoopa	Baker	Neville	South Medford (out of state)
+boys	150	57	Round 2	0	F	0-0	Caden	Wise	South Medford (out of state)	Logan	Olufsen	Eureka
+boys	150	58	Round 2	0	M	19-7	GUSTAVO	VENEGAS-OCHOA	Del Norte	LUCAS	FOX	Del Norte
+boys	150	59	Round 2	0	F	0-0	Sawyer	McMahan	South Fork	Brett	Coleman	Fortuna
+boys	150	60	Round 2	0	F	0-0	Vonte	Ruiz	South Medford (out of state)	Dominic	Caruso	Arcata
+boys	150	61	Round 2	0	F	0-0	Maddox	Boham	St Bernards	Jaden	McAllister	North Bend (out of state)
+boys	150	62	Round 2	0	F	0-0	Kaidan	Bell	Arcata	Ziah	Kobley	Eureka
+boys	150	107	Cons. Round 1	1	T	16-1	Dominic	Caruso	Arcata	James	Turner	Mckinleyville
+boys	150	108	Cons. Round 1	1	F	0-0	Jaden	McAllister	North Bend (out of state)	Tristan	Lara	Mckinleyville
+boys	150	109	Cons. Round 1	1	M	19-11	DAWSON	WEBER	Del Norte	Baker	Neville	South Medford (out of state)
+boys	150	110	Cons. Round 1	1	F	0-0	Logan	Olufsen	Eureka	Atreyu	Thompson	Fortuna
+boys	150	111	Cons. Round 2	1	F	0-0	Brett	Coleman	Fortuna	Dominic	Caruso	Arcata
+boys	150	112	Cons. Round 2	1	F	0-0	Ziah	Kobley	Eureka	Jaden	McAllister	North Bend (out of state)
+boys	150	113	Cons. Round 2	1	M	19-5	LUCAS	FOX	Del Norte	Logan	Olufsen	Eureka
+boys	150	172	Quarterfinal	0	F	0-0	REMINGTON	ESCOBEDO	Del Norte	Frank	Masten	Hoopa
+boys	150	173	Quarterfinal	0	F	0-0	GUSTAVO	VENEGAS-OCHOA	Del Norte	Caden	Wise	South Medford (out of state)
+boys	150	174	Quarterfinal	0	F	0-0	Vonte	Ruiz	South Medford (out of state)	Sawyer	McMahan	South Fork
+boys	150	175	Quarterfinal	0	F	0-0	Kaidan	Bell	Arcata	Maddox	Boham	St Bernards
+boys	150	176	Cons. Round 3	1	T	17-0	Brett	Coleman	Fortuna	Frank	Masten	Hoopa
+boys	150	177	Cons. Round 3	1	F	0-0	Caden	Wise	South Medford (out of state)	Ziah	Kobley	Eureka
+boys	150	178	Cons. Round 3	1	F	0-0	Sawyer	McMahan	South Fork	DAWSON	WEBER	Del Norte
+boys	150	179	Cons. Round 3	1	F	3-0	LUCAS	FOX	Del Norte	Maddox	Boham	St Bernards
+boys	150	253	Semifinal	0	F	0-0	REMINGTON	ESCOBEDO	Del Norte	GUSTAVO	VENEGAS-OCHOA	Del Norte
+boys	150	254	Semifinal	0	F	0-0	Kaidan	Bell	Arcata	Vonte	Ruiz	South Medford (out of state)
+boys	150	255	Cons. Quarter	1	F	0-0	Brett	Coleman	Fortuna	Caden	Wise	South Medford (out of state)
+boys	150	256	Cons. Quarter	1	F	0-0	LUCAS	FOX	Del Norte	Sawyer	McMahan	South Fork
+boys	150	293	Cons. Semi	1	T	15-0	Brett	Coleman	Fortuna	Vonte	Ruiz	South Medford (out of state)
+boys	150	294	Cons. Semi	1	T	20-3	GUSTAVO	VENEGAS-OCHOA	Del Norte	LUCAS	FOX	Del Norte
+boys	150	314	3rd Place Match	1	F	0-0	GUSTAVO	VENEGAS-OCHOA	Del Norte	Brett	Coleman	Fortuna
+boys	150	328	1st Place Match	0	INJ	0-0	Kaidan	Bell	Arcata	REMINGTON	ESCOBEDO	Del Norte
+boys	157	19	Round 1	0	F	0-0	Riley	Chairez	Fortuna	Caden	Patterson	Eureka
+boys	157	20	Round 1	0	F	0-0	Dominic	Boyce	Fortuna	Cristian	De La Rosa Torres	Eureka
+boys	157	21	Round 1	0	F	0-0	Kane	Sesepasara	South Medford (out of state)	SALVADOR	VENEGAS-OCHOA	Del Norte
+boys	157	22	Round 1	0	F	0-0	Jordan	Johnson	Mckinleyville	Carter	Hash	South Medford (out of state)
+boys	157	23	Round 1	0	F	0-0	JUSTIN	OSBURNE	Del Norte	Hunter	Ferguson	South Fork
+boys	157	63	Round 2	0	MF	0-0	Dakota	Bestui	St Bernards	Riley	Chairez	Fortuna
+boys	157	64	Round 2	0	F	0-0	JAXSON	MEYER-ZLOKOVICH	Del Norte	Prince	Bell	Willits
+boys	157	65	Round 2	0	F	0-0	Dominic	Boyce	Fortuna	Colton	Brix	South Medford (out of state)
+boys	157	66	Round 2	0	F	0-0	Isaac	Montes de Oca	South Medford (out of state)	Michael	Lu	North Bend (out of state)
+boys	157	67	Round 2	0	F	0-0	Parker	Pruett	North Bend (out of state)	LANDON	HILL	Del Norte
+boys	157	68	Round 2	0	F	0-0	Kane	Sesepasara	South Medford (out of state)	Kyle	Cox	Ferndale
+boys	157	69	Round 2	0	F	0-0	Tanner	Pride	South Medford (out of state)	Jordan	Johnson	Mckinleyville
+boys	157	70	Round 2	0	F	0-0	JUSTIN	OSBURNE	Del Norte	Alexander	Luna-Rodriguez	Eureka
+boys	157	114	Cons. Round 1	1	T	22-7	Caden	Patterson	Eureka	LANDON	HILL	Del Norte
+boys	157	115	Cons. Round 1	1	F	0-0	Jordan	Johnson	Mckinleyville	Cristian	De La Rosa Torres	Eureka
+boys	157	116	Cons. Round 1	1	F	0-0	SALVADOR	VENEGAS-OCHOA	Del Norte	Prince	Bell	Willits
+boys	157	117	Cons. Round 1	1	F	0-0	Colton	Brix	South Medford (out of state)	Carter	Hash	South Medford (out of state)
+boys	157	118	Cons. Round 1	1	F	0-0	Michael	Lu	North Bend (out of state)	Hunter	Ferguson	South Fork
+boys	157	119	Cons. Round 2	1	D	7-4	Caden	Patterson	Eureka	Kyle	Cox	Ferndale
+boys	157	120	Cons. Round 2	1	D	9-4	Alexander	Luna-Rodriguez	Eureka	Jordan	Johnson	Mckinleyville
+boys	157	121	Cons. Round 2	1	MF	0-0	SALVADOR	VENEGAS-OCHOA	Del Norte	Riley	Chairez	Fortuna
+boys	157	122	Cons. Round 2	1	MF	0-0	Michael	Lu	North Bend (out of state)	Colton	Brix	South Medford (out of state)
+boys	157	180	Quarterfinal	0	F	0-0	Dakota	Bestui	St Bernards	JAXSON	MEYER-ZLOKOVICH	Del Norte
+boys	157	181	Quarterfinal	0	F	0-0	Isaac	Montes de Oca	South Medford (out of state)	Dominic	Boyce	Fortuna
+boys	157	182	Quarterfinal	0	F	0-0	Parker	Pruett	North Bend (out of state)	Kane	Sesepasara	South Medford (out of state)
+boys	157	183	Quarterfinal	0	M	11-0	JUSTIN	OSBURNE	Del Norte	Tanner	Pride	South Medford (out of state)
+boys	157	184	Cons. Round 3	1	F	11-8	JAXSON	MEYER-ZLOKOVICH	Del Norte	Caden	Patterson	Eureka
+boys	157	185	Cons. Round 3	1	F	0-0	Alexander	Luna-Rodriguez	Eureka	Dominic	Boyce	Fortuna
+boys	157	186	Cons. Round 3	1	F	0-0	Kane	Sesepasara	South Medford (out of state)	SALVADOR	VENEGAS-OCHOA	Del Norte
+boys	157	187	Cons. Round 3	1	M	10-0	Tanner	Pride	South Medford (out of state)	Michael	Lu	North Bend (out of state)
+boys	157	257	Semifinal	0	D	11-5	Dakota	Bestui	St Bernards	Isaac	Montes de Oca	South Medford (out of state)
+boys	157	258	Semifinal	0	F	0-0	Parker	Pruett	North Bend (out of state)	JUSTIN	OSBURNE	Del Norte
+boys	157	259	Cons. Quarter	1	F	0-0	Alexander	Luna-Rodriguez	Eureka	JAXSON	MEYER-ZLOKOVICH	Del Norte
+boys	157	260	Cons. Quarter	1	F	4-1	Kane	Sesepasara	South Medford (out of state)	Tanner	Pride	South Medford (out of state)
+boys	157	295	Cons. Semi	1	F	0-0	JUSTIN	OSBURNE	Del Norte	Alexander	Luna-Rodriguez	Eureka
+boys	157	296	Cons. Semi	1	D	8-4	Isaac	Montes de Oca	South Medford (out of state)	Kane	Sesepasara	South Medford (out of state)
+boys	157	315	3rd Place Match	1	D	6-3	Isaac	Montes de Oca	South Medford (out of state)	JUSTIN	OSBURNE	Del Norte
+boys	157	329	1st Place Match	0	F	0-0	Parker	Pruett	North Bend (out of state)	Dakota	Bestui	St Bernards
+boys	165	24	Round 1	0	INJ	0-0	Bowdy	Hicks	Mckinleyville	Asa	Mason	Arcata
+boys	165	25	Round 1	0	F	0-0	Coltyn	Rasella	Mckinleyville	Cash	Jones	Arcata
+boys	165	71	Round 2	0	F	0-0	Bowdy	Hicks	Mckinleyville	Elijah	Easley	Mckinleyville
+boys	165	72	Round 2	0	F	0-0	Kai	Cavness	Eureka	Zane	Cabrera	South Medford (out of state)
+boys	165	73	Round 2	0	F	0-0	William	Garcia-Tilala	North Bend (out of state)	COOPER	PRATT	Del Norte
+boys	165	74	Round 2	0	F	0-0	Stefin	Wright	South Medford (out of state)	Coltyn	Rasella	Mckinleyville
+boys	165	123	Cons. Round 1	1	FF	0-0	COOPER	PRATT	Del Norte	Asa	Mason	Arcata
+boys	165	124	Cons. Round 1	1	F	0-0	Zane	Cabrera	South Medford (out of state)	Cash	Jones	Arcata
+boys	165	188	Quarterfinal	0	F	0-0	Brian	Bowles	Willits	Bowdy	Hicks	Mckinleyville
+boys	165	189	Quarterfinal	0	F	0-0	Kai	Cavness	Eureka	Devilin	Walsh	Eureka
+boys	165	190	Quarterfinal	0	F	0-0	William	Garcia-Tilala	North Bend (out of state)	KAYLEB	CARROLL	Del Norte
+boys	165	191	Quarterfinal	0	F	0-0	Stefin	Wright	South Medford (out of state)	Landon	Shapiro	North Bend (out of state)
+boys	165	192	Cons. Round 3	1	D	7-5	Bowdy	Hicks	Mckinleyville	COOPER	PRATT	Del Norte
+boys	165	193	Cons. Round 3	1	F	0-0	Coltyn	Rasella	Mckinleyville	Devilin	Walsh	Eureka
+boys	165	194	Cons. Round 3	1	MF	0-0	KAYLEB	CARROLL	Del Norte	Elijah	Easley	Mckinleyville
+boys	165	195	Cons. Round 3	1	F	0-0	Zane	Cabrera	South Medford (out of state)	Landon	Shapiro	North Bend (out of state)
+boys	165	261	Semifinal	0	F	0-0	Brian	Bowles	Willits	Kai	Cavness	Eureka
+boys	165	262	Semifinal	0	F	0-0	William	Garcia-Tilala	North Bend (out of state)	Stefin	Wright	South Medford (out of state)
+boys	165	263	Cons. Quarter	1	F	0-0	Coltyn	Rasella	Mckinleyville	Bowdy	Hicks	Mckinleyville
+boys	165	264	Cons. Quarter	1	F	0-0	Zane	Cabrera	South Medford (out of state)	KAYLEB	CARROLL	Del Norte
+boys	165	297	Cons. Semi	1	F	4-4	Stefin	Wright	South Medford (out of state)	Coltyn	Rasella	Mckinleyville
+boys	165	298	Cons. Semi	1	T	20-5	Kai	Cavness	Eureka	Zane	Cabrera	South Medford (out of state)
+boys	165	316	3rd Place Match	1	F	0-0	Kai	Cavness	Eureka	Stefin	Wright	South Medford (out of state)
+boys	165	330	1st Place Match	0	M	12-1	William	Garcia-Tilala	North Bend (out of state)	Brian	Bowles	Willits
+boys	175	26	Round 1	0	F	0-0	EDWARD	NORRIS	Del Norte	Hayden	Flynn	St Bernards
+boys	175	27	Round 1	0	F	0-0	NUREMIR	MEDETBEKOV	Del Norte	Kain	Whittaker	Gold Beach (out of state)
+boys	175	76	Round 2	0	F	0-0	Edward	Osorio	Eureka	STUART	MCCONNELL	Del Norte
+boys	175	77	Round 2	0	F	0-0	Jackson	Davis	Fortuna	Alejandro	Banuelos	South Medford (out of state)
+boys	175	78	Round 2	0	F	0-0	NUREMIR	MEDETBEKOV	Del Norte	Aidan	Hult	Willits
+boys	175	125	Cons. Round 1	1	F	0-0	Hayden	Flynn	St Bernards	Alejandro	Banuelos	South Medford (out of state)
+boys	175	126	Cons. Round 1	1	F	0-0	Kain	Whittaker	Gold Beach (out of state)	STUART	MCCONNELL	Del Norte
+boys	175	196	Quarterfinal	0	F	0-0	Francisco	Mendez	Mckinleyville	EDWARD	NORRIS	Del Norte
+boys	175	197	Quarterfinal	0	FF	0-0	Carter	Schack	South Medford (out of state)	Edward	Osorio	Eureka
+boys	175	198	Quarterfinal	0	F	0-0	Nikolai	Ritchley	Willits	Jackson	Davis	Fortuna
+boys	175	199	Quarterfinal	0	F	0-0	Brady	Rains	Arcata	NUREMIR	MEDETBEKOV	Del Norte
+boys	175	200	Cons. Round 3	1	F	0-0	EDWARD	NORRIS	Del Norte	Hayden	Flynn	St Bernards
+boys	175	201	Cons. Round 3	1	FF	0-0	Aidan	Hult	Willits	Edward	Osorio	Eureka
+boys	175	203	Cons. Round 3	1	F	0-0	NUREMIR	MEDETBEKOV	Del Norte	Kain	Whittaker	Gold Beach (out of state)
+boys	175	265	Semifinal	0	F	0-0	Francisco	Mendez	Mckinleyville	Carter	Schack	South Medford (out of state)
+boys	175	266	Semifinal	0	F	0-0	Brady	Rains	Arcata	Nikolai	Ritchley	Willits
+boys	175	267	Cons. Quarter	1	F	0-0	EDWARD	NORRIS	Del Norte	Aidan	Hult	Willits
+boys	175	268	Cons. Quarter	1	F	0-0	NUREMIR	MEDETBEKOV	Del Norte	Jackson	Davis	Fortuna
+boys	175	299	Cons. Semi	1	F	4-0	EDWARD	NORRIS	Del Norte	Nikolai	Ritchley	Willits
+boys	175	300	Cons. Semi	1	F	0-0	Carter	Schack	South Medford (out of state)	NUREMIR	MEDETBEKOV	Del Norte
+boys	175	317	3rd Place Match	1	D	2-0	EDWARD	NORRIS	Del Norte	Carter	Schack	South Medford (out of state)
+boys	175	331	1st Place Match	0	F	0-0	Francisco	Mendez	Mckinleyville	Brady	Rains	Arcata
+boys	190	79	Round 2	0	F	0-0	Brody	Texeira	South Medford (out of state)	Iziah	Folsom	Willits
+boys	190	80	Round 2	0	D	1-0	Nolan	O`Callaghan	North Bend (out of state)	Judah	Ratliff	Brookings (out of state)
+boys	190	81	Round 2	0	M	17-6	Sam	Marquez	Mckinleyville	Liam	Hamilton	Brookings (out of state)
+boys	190	82	Round 2	0	F	0-0	Ashton	Vigil	Hoopa	Edwardo	Perez-Martinez	St Bernards
+boys	190	204	Quarterfinal	0	F	0-0	Brody	Foss	South Medford (out of state)	Brody	Texeira	South Medford (out of state)
+boys	190	205	Quarterfinal	0	F	0-0	Nolan	O`Callaghan	North Bend (out of state)	Dairon	Barajas-Salgado	Eureka
+boys	190	206	Quarterfinal	0	F	0-0	Jude	Flury	South Medford (out of state)	Sam	Marquez	Mckinleyville
+boys	190	207	Quarterfinal	0	F	0-0	KYSEN	NEWTON	Del Norte	Ashton	Vigil	Hoopa
+boys	190	208	Cons. Round 3	1	F	0-0	Brody	Texeira	South Medford (out of state)	Liam	Hamilton	Brookings (out of state)
+boys	190	209	Cons. Round 3	1	F	0-0	Edwardo	Perez-Martinez	St Bernards	Dairon	Barajas-Salgado	Eureka
+boys	190	210	Cons. Round 3	1	F	0-0	Iziah	Folsom	Willits	Sam	Marquez	Mckinleyville
+boys	190	211	Cons. Round 3	1	M	12-1	Ashton	Vigil	Hoopa	Judah	Ratliff	Brookings (out of state)
+boys	190	269	Semifinal	0	F	0-0	Brody	Foss	South Medford (out of state)	Nolan	O`Callaghan	North Bend (out of state)
+boys	190	270	Semifinal	0	F	0-0	KYSEN	NEWTON	Del Norte	Jude	Flury	South Medford (out of state)
+boys	190	271	Cons. Quarter	1	F	0-0	Brody	Texeira	South Medford (out of state)	Edwardo	Perez-Martinez	St Bernards
+boys	190	272	Cons. Quarter	1	F	0-0	Ashton	Vigil	Hoopa	Iziah	Folsom	Willits
+boys	190	301	Cons. Semi	1	F	0-0	Jude	Flury	South Medford (out of state)	Brody	Texeira	South Medford (out of state)
+boys	190	302	Cons. Semi	1	M	13-2	Nolan	O`Callaghan	North Bend (out of state)	Ashton	Vigil	Hoopa
+boys	190	318	3rd Place Match	1	D	9-3	Jude	Flury	South Medford (out of state)	Nolan	O`Callaghan	North Bend (out of state)
+boys	190	332	1st Place Match	0	F	0-0	Brody	Foss	South Medford (out of state)	KYSEN	NEWTON	Del Norte
+boys	215	83	Round 2	0	F	0-0	Nevan	Rosa	Eureka	Mason	Goff	Fortuna
+boys	215	84	Round 2	0	F	0-0	Uriah	Trevino	Willits	Monte	Scow	South Medford (out of state)
+boys	215	85	Round 2	0	F	0-0	Ethan	Horgan	Brookings (out of state)	David	Burns	Fortuna
+boys	215	212	Quarterfinal	0	F	0-0	Brayden	Timmerman	Fortuna	Ruben	Peredia	Ferndale
+boys	215	213	Quarterfinal	0	F	0-0	Nevan	Rosa	Eureka	James	Mattson	Willits
+boys	215	214	Quarterfinal	0	T	22-7	Levi	Radliff	Brookings (out of state)	Uriah	Trevino	Willits
+boys	215	215	Quarterfinal	0	F	0-0	Zain	Marshall	Willits	Ethan	Horgan	Brookings (out of state)
+boys	215	216	Cons. Round 3	1	F	0-0	Ruben	Peredia	Ferndale	Monte	Scow	South Medford (out of state)
+boys	215	217	Cons. Round 3	1	F	0-3	James	Mattson	Willits	David	Burns	Fortuna
+boys	215	218	Cons. Round 3	1	F	10-3	Ethan	Horgan	Brookings (out of state)	Mason	Goff	Fortuna
+boys	215	273	Semifinal	0	F	0-0	Brayden	Timmerman	Fortuna	Nevan	Rosa	Eureka
+boys	215	274	Semifinal	0	F	0-0	Levi	Radliff	Brookings (out of state)	Zain	Marshall	Willits
+boys	215	275	Cons. Quarter	1	F	0-0	Ruben	Peredia	Ferndale	James	Mattson	Willits
+boys	215	276	Cons. Quarter	1	MF	0-0	Uriah	Trevino	Willits	Ethan	Horgan	Brookings (out of state)
+boys	215	303	Cons. Semi	1	M	14-2	Zain	Marshall	Willits	Ruben	Peredia	Ferndale
+boys	215	304	Cons. Semi	1	F	0-0	Nevan	Rosa	Eureka	Uriah	Trevino	Willits
+boys	215	319	3rd Place Match	1	F	0-0	Nevan	Rosa	Eureka	Zain	Marshall	Willits
+boys	215	333	1st Place Match	0	F	0-0	Brayden	Timmerman	Fortuna	Levi	Radliff	Brookings (out of state)
+boys	285	28	Round 1	0	F	0-0	Carter	Ruiz	Arcata	Titus	Armstrong	Gold Beach (out of state)
+boys	285	29	Round 1	0	F	0-0	Timber	Chivrell	Mckinleyville	Xander	Ridge-Escoto	South Medford (out of state)
+boys	285	30	Round 1	0	F	0-0	RICARDO	BORGES	Del Norte	Bennett	Minger	Arcata
+boys	285	31	Round 1	0	F	0-0	Marcus	Ortiz	South Medford (out of state)	Jose	Bautista-Cabrera	Fortuna
+boys	285	86	Round 2	0	F	0-0	Carter	Ruiz	Arcata	Dustin	Barber	St Bernards
+boys	285	87	Round 2	0	F	0-0	Dylan	Sutton	South Medford (out of state)	Timber	Chivrell	Mckinleyville
+boys	285	88	Round 2	0	F	0-0	RICARDO	BORGES	Del Norte	Jackson	Barbitta	Willits
+boys	285	89	Round 2	0	D	7-2	Kade	Petri	Brookings (out of state)	Marcus	Ortiz	South Medford (out of state)
+boys	285	127	Cons. Round 1	1	F	0-0	Titus	Armstrong	Gold Beach (out of state)	Jackson	Barbitta	Willits
+boys	285	128	Cons. Round 1	1	F	0-0	Marcus	Ortiz	South Medford (out of state)	Xander	Ridge-Escoto	South Medford (out of state)
+boys	285	129	Cons. Round 1	1	F	0-0	Dustin	Barber	St Bernards	Bennett	Minger	Arcata
+boys	285	130	Cons. Round 1	1	F	0-0	Jose	Bautista-Cabrera	Fortuna	Timber	Chivrell	Mckinleyville
+boys	285	219	Quarterfinal	0	D	8-6	Carter	Ruiz	Arcata	Angel	Zaragoza	Ferndale
+boys	285	220	Quarterfinal	0	D	6-3	Dylan	Sutton	South Medford (out of state)	Jonathan	Glass	Fortuna
+boys	285	221	Quarterfinal	0	F	0-0	Gilberto	Hernandez	Eureka	RICARDO	BORGES	Del Norte
+boys	285	222	Quarterfinal	0	F	0-0	Kade	Petri	Brookings (out of state)	Rano	Thomas	Willits
+boys	285	223	Cons. Round 3	1	F	0-0	Angel	Zaragoza	Ferndale	Titus	Armstrong	Gold Beach (out of state)
+boys	285	224	Cons. Round 3	1	F	4-1	Marcus	Ortiz	South Medford (out of state)	Jonathan	Glass	Fortuna
+boys	285	225	Cons. Round 3	1	F	0-0	RICARDO	BORGES	Del Norte	Dustin	Barber	St Bernards
+boys	285	226	Cons. Round 3	1	F	7-0	Rano	Thomas	Willits	Jose	Bautista-Cabrera	Fortuna
+boys	285	277	Semifinal	0	D	7-1	Dylan	Sutton	South Medford (out of state)	Carter	Ruiz	Arcata
+boys	285	278	Semifinal	0	F	0-0	Kade	Petri	Brookings (out of state)	Gilberto	Hernandez	Eureka
+boys	285	279	Cons. Quarter	1	D	2-0	Angel	Zaragoza	Ferndale	Marcus	Ortiz	South Medford (out of state)
+boys	285	280	Cons. Quarter	1	F	0-0	Rano	Thomas	Willits	RICARDO	BORGES	Del Norte
+boys	285	305	Cons. Semi	1	F	0-0	Angel	Zaragoza	Ferndale	Gilberto	Hernandez	Eureka
+boys	285	306	Cons. Semi	1	F	0-0	Rano	Thomas	Willits	Carter	Ruiz	Arcata
+boys	285	320	3rd Place Match	1	F	0-0	Rano	Thomas	Willits	Angel	Zaragoza	Ferndale
+boys	285	334	1st Place Match	0	F	0-0	Dylan	Sutton	South Medford (out of state)	Kade	Petri	Brookings (out of state)

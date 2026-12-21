@@ -1,0 +1,254 @@
+# event: Girl on Fire (Sweetwater Union High School, National City)
+# date: 2026-11-21
+# source: flowrestling event-hub 16418553, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	91	Quarterfinal	0	F	5-2	Khloe	Guillen	Central Union	Ashly	Garcia	Calipatria
+girls	100	92	Quarterfinal	0	F	3-0	Eva-Arabella	Tehrani	Mater Dei Catholic	Selma	Biam	Steele Canyon
+girls	100	93	Quarterfinal	0	T	17-1	Laila	Navarro	Brawley Union	Aniya	Sinohui	Olympian
+girls	100	136	Semifinal	0	F	11-1	Khloe	Guillen	Central Union	Eva-Arabella	Tehrani	Mater Dei Catholic
+girls	100	137	Semifinal	0	T	17-1	Laila	Navarro	Brawley Union	Chaluni	Martinez	West Hills
+girls	100	138	Cons. Round 1	1	F	9-3	Ashly	Garcia	Calipatria	Selma	Biam	Steele Canyon
+girls	100	190	Cons. Semi	1	D	9-5	Chaluni	Martinez	West Hills	Ashly	Garcia	Calipatria
+girls	100	191	Cons. Semi	1	F	11-2	Eva-Arabella	Tehrani	Mater Dei Catholic	Aniya	Sinohui	Olympian
+girls	100	219	1st Place Match	0	F	17-7	Laila	Navarro	Brawley Union	Khloe	Guillen	Central Union
+girls	100	220	3rd Place Match	1	F	4-7	Eva-Arabella	Tehrani	Mater Dei Catholic	Chaluni	Martinez	West Hills
+girls	105	1	Champ. Round 1	0	D	15-13	Jheneve	Parra	Central Union	Tessa	Magnuson	University City
+girls	105	2	Champ. Round 1	0	F	7-0	Jaslene	Peña	Bonita Vista	Olivia	Lee	Scripps Ranch
+girls	105	3	Champ. Round 1	0	F	3-0	Jennessa	Ubence	Brawley Union	Zoe	Herper	Mission Bay
+girls	105	4	Champ. Round 1	0	F	3-0	Leilani	Slye	Sweetwater	Paloma	Jarumayan	Montgomery
+girls	105	5	Champ. Round 1	0	F	3-0	Olivia	Milligan	Helix Charter	Camila	Madera	Olympian
+girls	105	40	Quarterfinal	0	F	7-0	Reynalyn	Geronimo	Paloma Valley	Jheneve	Parra	Central Union
+girls	105	41	Quarterfinal	0	F	3-0	Genesis	Tovar	Montgomery	Jaslene	Peña	Bonita Vista
+girls	105	42	Quarterfinal	0	F	3-0	Jennessa	Ubence	Brawley Union	Leilani	Slye	Sweetwater
+girls	105	43	Cons. Round 1	1	F	5-3	Zoe	Herper	Mission Bay	Paloma	Jarumayan	Montgomery
+girls	105	44	Quarterfinal	0	F	3-0	Krisabella	Villalobos	Sweetwater	Olivia	Milligan	Helix Charter
+girls	105	94	Cons. Round 2	1	F	3-1	Olivia	Milligan	Helix Charter	Tessa	Magnuson	University City
+girls	105	95	Cons. Round 2	1	M	18-6	Olivia	Lee	Scripps Ranch	Leilani	Slye	Sweetwater
+girls	105	96	Cons. Round 2	1	F	16-12	Jaslene	Peña	Bonita Vista	Zoe	Herper	Mission Bay
+girls	105	97	Cons. Round 2	1	D	6-0	Camila	Madera	Olympian	Jheneve	Parra	Central Union
+girls	105	139	Semifinal	0	F	3-0	Reynalyn	Geronimo	Paloma Valley	Genesis	Tovar	Montgomery
+girls	105	140	Semifinal	0	M	12-3	Jennessa	Ubence	Brawley Union	Krisabella	Villalobos	Sweetwater
+girls	105	141	Cons. Round 3	1	F	11-0	Olivia	Milligan	Helix Charter	Olivia	Lee	Scripps Ranch
+girls	105	142	Cons. Round 3	1	T	16-1	Jaslene	Peña	Bonita Vista	Camila	Madera	Olympian
+girls	105	192	Cons. Semi	1	F	7-0	Genesis	Tovar	Montgomery	Olivia	Milligan	Helix Charter
+girls	105	193	Cons. Semi	1	F	7-0	Krisabella	Villalobos	Sweetwater	Jaslene	Peña	Bonita Vista
+girls	105	221	1st Place Match	0	M	17-6	Reynalyn	Geronimo	Paloma Valley	Jennessa	Ubence	Brawley Union
+girls	105	222	3rd Place Match	1	F	9-0	Krisabella	Villalobos	Sweetwater	Genesis	Tovar	Montgomery
+girls	110	6	Champ. Round 1	0	D	8-4	Fatima	Soto	Ramona	Galina	Peter	Eastlake
+girls	110	7	Champ. Round 1	0	T	18-2	Elizabeth	Byland	Hilltop	Nora	Grace Redcrow	Eastlake
+girls	110	8	Champ. Round 1	0	F	10-0	Elyza	DeGuzman	Olympian	Kimberly	Acevedo	Mission Hills
+girls	110	45	Quarterfinal	0	D	7-2	Sarah	Stark	Carlsbad	Fatima	Soto	Ramona
+girls	110	46	Quarterfinal	0	M	23-11	Yaretzi	Gutierrez	Helix Charter	Emma	Payan	Bonita Vista
+girls	110	47	Quarterfinal	0	F	7-0	Elyza	DeGuzman	Olympian	Siobhan	Rathbun	Helix Charter
+girls	110	98	Cons. Round 2	1	D	6-1	Siobhan	Rathbun	Helix Charter	Galina	Peter	Eastlake
+girls	110	99	Cons. Round 2	1	T	21-5	Emma	Payan	Bonita Vista	Nora	Grace Redcrow	Eastlake
+girls	110	100	Cons. Round 2	1	D	13-6	Kimberly	Acevedo	Mission Hills	Fatima	Soto	Ramona
+girls	110	143	Semifinal	0	F	3-0	Sarah	Stark	Carlsbad	Yaretzi	Gutierrez	Helix Charter
+girls	110	144	Semifinal	0	D	3-0	Elyza	DeGuzman	Olympian	Elizabeth	Byland	Hilltop
+girls	110	145	Cons. Round 3	1	F	3-0	Kimberly	Acevedo	Mission Hills	Emma	Payan	Bonita Vista
+girls	110	194	Cons. Semi	1	T	15-0	Yaretzi	Gutierrez	Helix Charter	Siobhan	Rathbun	Helix Charter
+girls	110	195	Cons. Semi	1	F	9-4	Elizabeth	Byland	Hilltop	Kimberly	Acevedo	Mission Hills
+girls	110	223	1st Place Match	0	F	7-3	Sarah	Stark	Carlsbad	Elyza	DeGuzman	Olympian
+girls	110	224	3rd Place Match	1	F	7-1	Elizabeth	Byland	Hilltop	Yaretzi	Gutierrez	Helix Charter
+girls	115	9	Champ. Round 1	0	D	11-7	Faith	Anaya	Rancho Buena Vista	Jocelyn	Bejarano	Central Union
+girls	115	10	Champ. Round 1	0	F	2-3	Monica	Cifuentes	Steele Canyon	Brooke	Lockyer	Ramona
+girls	115	11	Champ. Round 1	0	F	3-1	Megan	Martinez Estrada	Central Union	Daphne	Guillen	Paloma Valley
+girls	115	48	Quarterfinal	0	F	3-0	Julyssa	Arce	Brawley Union	Aidee	Arroyo	Mission Hills
+girls	115	49	Quarterfinal	0	F	7-3	Faith	Anaya	Rancho Buena Vista	Alicia	Melendez	Sweetwater
+girls	115	50	Quarterfinal	0	F	3-0	Deseray	Thomas	Brawley Union	Monica	Cifuentes	Steele Canyon
+girls	115	51	Quarterfinal	0	F	6-1	Megan	Martinez Estrada	Central Union	Erika	Tuazon	Morse
+girls	115	101	Cons. Round 2	1	F	6-5	Jocelyn	Bejarano	Central Union	Monica	Cifuentes	Steele Canyon
+girls	115	102	Cons. Round 2	1	F	10-4	Alicia	Melendez	Sweetwater	Brooke	Lockyer	Ramona
+girls	115	103	Cons. Round 2	1	F	4-6	Aidee	Arroyo	Mission Hills	Daphne	Guillen	Paloma Valley
+girls	115	146	Semifinal	0	F	3-0	Julyssa	Arce	Brawley Union	Faith	Anaya	Rancho Buena Vista
+girls	115	147	Semifinal	0	F	9-1	Megan	Martinez Estrada	Central Union	Deseray	Thomas	Brawley Union
+girls	115	148	Cons. Round 3	1	F	3-0	Erika	Tuazon	Morse	Jocelyn	Bejarano	Central Union
+girls	115	149	Cons. Round 3	1	M	9-1	Aidee	Arroyo	Mission Hills	Alicia	Melendez	Sweetwater
+girls	115	196	Cons. Semi	1	F	6-6	Faith	Anaya	Rancho Buena Vista	Erika	Tuazon	Morse
+girls	115	197	Cons. Semi	1	F	2-0	Deseray	Thomas	Brawley Union	Aidee	Arroyo	Mission Hills
+girls	115	225	1st Place Match	0	D	9-6	Julyssa	Arce	Brawley Union	Megan	Martinez Estrada	Central Union
+girls	115	226	3rd Place Match	1	F	3-0	Faith	Anaya	Rancho Buena Vista	Deseray	Thomas	Brawley Union
+girls	120	12	Champ. Round 1	0	F	10-2	Elisha	Vera	Olympian	Avery	Randall-Perez	San Marcos
+girls	120	13	Champ. Round 1	0	F	12-1	Jasmine	Franco	University City	Sofia	Siem	Scripps Ranch
+girls	120	14	Champ. Round 1	0	F	12-1	Ghina	Almshat	Steele Canyon	Alyssa	White	Coastal Academy
+girls	120	15	Champ. Round 1	0	F	3-0	Samantha	Martinez	Sultana	Brooklynn	Romero	Calipatria
+girls	120	52	Champ. Round 2	0	F	3-0	Audrina	Beltran	Central Union	Rosalie	Jara	Paloma Valley
+girls	120	53	Champ. Round 2	0	F	5-4	Olivia	Grace Delosreyes	Eastlake	Elisha	Vera	Olympian
+girls	120	54	Champ. Round 2	0	F	5-2	Jasmine	Franco	University City	Aubrielle	Molina	Central Union
+girls	120	55	Champ. Round 2	0	F	11-2	Diamond	Santiago	Mission Hills	Ghina	Almshat	Steele Canyon
+girls	120	56	Champ. Round 2	0	F	15-8	Victoria	De La Vega	Eastlake	Hailey	Vanderslice	Coastal Academy
+girls	120	57	Champ. Round 2	0	F	3-0	Lyla	E Chase	Ramona	Shyah	Montecinos	Rancho Buena Vista
+girls	120	58	Champ. Round 2	0	D	11-4	Angelina	Grijalva	Brawley Union	Isabella	Leal	Hilltop
+girls	120	59	Champ. Round 2	0	F	3-0	Samantha	Martinez	Sultana	Alexis	Mendez	Central Union
+girls	120	104	Quarterfinal	0	F	9-0	Audrina	Beltran	Central Union	Olivia	Grace Delosreyes	Eastlake
+girls	120	105	Quarterfinal	0	M	14-4	Diamond	Santiago	Mission Hills	Jasmine	Franco	University City
+girls	120	106	Quarterfinal	0	F	10-15	Victoria	De La Vega	Eastlake	Lyla	E Chase	Ramona
+girls	120	107	Quarterfinal	0	F	3-0	Samantha	Martinez	Sultana	Angelina	Grijalva	Brawley Union
+girls	120	108	Cons. Round 2	1	F	3-1	Avery	Randall-Perez	San Marcos	Isabella	Leal	Hilltop
+girls	120	109	Cons. Round 2	1	FF	0-0	Sofia	Siem	Scripps Ranch	Shyah	Montecinos	Rancho Buena Vista
+girls	120	110	Cons. Round 2	1	T	21-6	Alyssa	White	Coastal Academy	Hailey	Vanderslice	Coastal Academy
+girls	120	111	Cons. Round 2	1	F	7-8	Rosalie	Jara	Paloma Valley	Brooklynn	Romero	Calipatria
+girls	120	150	Semifinal	0	F	3-0	Audrina	Beltran	Central Union	Diamond	Santiago	Mission Hills
+girls	120	151	Semifinal	0	F	15-2	Samantha	Martinez	Sultana	Victoria	De La Vega	Eastlake
+girls	120	152	Cons. Round 3	1	F	11-0	Olivia	Grace Delosreyes	Eastlake	Jasmine	Franco	University City
+girls	120	153	Cons. Round 3	1	F	3-0	Angelina	Grijalva	Brawley Union	Lyla	E Chase	Ramona
+girls	120	154	Cons. Round 3	1	F	0-1	Alexis	Mendez	Central Union	Avery	Randall-Perez	San Marcos
+girls	120	155	Cons. Round 3	1	F	5-4	Alyssa	White	Coastal Academy	Sofia	Siem	Scripps Ranch
+girls	120	156	Cons. Round 3	1	F	8-6	Aubrielle	Molina	Central Union	Ghina	Almshat	Steele Canyon
+girls	120	157	Cons. Round 3	1	D	12-6	Rosalie	Jara	Paloma Valley	Elisha	Vera	Olympian
+girls	120	198	Cons. Round 4	1	T	17-1	Olivia	Grace Delosreyes	Eastlake	Victoria	De La Vega	Eastlake
+girls	120	199	Cons. Round 4	1	D	5-1	Diamond	Santiago	Mission Hills	Angelina	Grijalva	Brawley Union
+girls	120	200	Cons. Round 4	1	F	3-0	Alexis	Mendez	Central Union	Alyssa	White	Coastal Academy
+girls	120	201	Cons. Round 4	1	MF	0-0	Rosalie	Jara	Paloma Valley	Aubrielle	Molina	Central Union
+girls	120	227	1st Place Match	0	M	10-0	Samantha	Martinez	Sultana	Audrina	Beltran	Central Union
+girls	120	228	3rd Place Match	1	F	14-0	Olivia	Grace Delosreyes	Eastlake	Diamond	Santiago	Mission Hills
+girls	120	229	5th Place Match	1	T	15-0	Angelina	Grijalva	Brawley Union	Victoria	De La Vega	Eastlake
+girls	120	230	Consolation 1st	1	F	3-0	Alexis	Mendez	Central Union	Rosalie	Jara	Paloma Valley
+girls	125	16	Champ. Round 1	0	F	5-2	Marleen	Rodriguez	Brawley Union	Zarah	Verano	Olympian
+girls	125	17	Champ. Round 1	0	F	8-9	Haylie	Porter	Steele Canyon	Yaricia	Hernandez	Santana
+girls	125	18	Champ. Round 1	0	F	3-0	Charli	Ramirez	San Marcos	Jasmine	Herrerra	University City
+girls	125	60	Quarterfinal	0	F	3-0	Arabella	Rascon	Central Union	Marleen	Rodriguez	Brawley Union
+girls	125	61	Quarterfinal	0	F	3-0	Miriam	Matcalf	Mission Bay	Jimena	Torresespejo	Bonita Vista
+girls	125	62	Quarterfinal	0	M	19-6	Mikomay	Grubbs	Coastal Academy	Haylie	Porter	Steele Canyon
+girls	125	63	Quarterfinal	0	F	3-0	Sophia	Cardona	West Hills	Charli	Ramirez	San Marcos
+girls	125	112	Cons. Round 2	1	D	9-6	Zarah	Verano	Olympian	Charli	Ramirez	San Marcos
+girls	125	113	Cons. Round 2	1	F	7-0	Yaricia	Hernandez	Santana	Jimena	Torresespejo	Bonita Vista
+girls	125	114	Cons. Round 2	1	F	7-0	Marleen	Rodriguez	Brawley Union	Jasmine	Herrerra	University City
+girls	125	158	Semifinal	0	F	3-0	Arabella	Rascon	Central Union	Miriam	Matcalf	Mission Bay
+girls	125	159	Semifinal	0	F	9-2	Mikomay	Grubbs	Coastal Academy	Sophia	Cardona	West Hills
+girls	125	160	Cons. Round 3	1	F	6-3	Haylie	Porter	Steele Canyon	Zarah	Verano	Olympian
+girls	125	161	Cons. Round 3	1	T	18-0	Marleen	Rodriguez	Brawley Union	Yaricia	Hernandez	Santana
+girls	125	202	Cons. Semi	1	F	4-0	Miriam	Matcalf	Mission Bay	Haylie	Porter	Steele Canyon
+girls	125	203	Cons. Semi	1	M	14-2	Marleen	Rodriguez	Brawley Union	Sophia	Cardona	West Hills
+girls	125	231	1st Place Match	0	F	3-0	Arabella	Rascon	Central Union	Mikomay	Grubbs	Coastal Academy
+girls	125	232	3rd Place Match	1	D	9-6	Marleen	Rodriguez	Brawley Union	Miriam	Matcalf	Mission Bay
+girls	130	19	Champ. Round 1	0	F	7-0	Lidia	Bailey	Mission Hills	Jacqueline	Barajas	Steele Canyon
+girls	130	20	Champ. Round 1	0	F	3-6	Zoe	Mathis	Santana	Ashley	Arredondo	San Ysidro
+girls	130	64	Quarterfinal	0	F	3-0	Lidia	Bailey	Mission Hills	ZenAria	Gracie-Barber	Mission Bay
+girls	130	65	Quarterfinal	0	F	5-3	Arianny	Torres	Brawley Union	Emme	De Mesa	Eastlake
+girls	130	66	Quarterfinal	0	M	16-6	Zoe	Mathis	Santana	Sulay	Ramirez	Olympian
+girls	130	67	Quarterfinal	0	F	13-2	Gianna	Mottola	Paloma Valley	Gabriela	Newby	Eastlake
+girls	130	115	Cons. Round 2	1	F	9-3	Jacqueline	Barajas	Steele Canyon	Gabriela	Newby	Eastlake
+girls	130	116	Cons. Round 2	1	F	6-0	Emme	De Mesa	Eastlake	Ashley	Arredondo	San Ysidro
+girls	130	162	Semifinal	0	F	7-3	Arianny	Torres	Brawley Union	Lidia	Bailey	Mission Hills
+girls	130	163	Semifinal	0	F	7-0	Gianna	Mottola	Paloma Valley	Zoe	Mathis	Santana
+girls	130	164	Cons. Round 3	1	F	6-0	Sulay	Ramirez	Olympian	Jacqueline	Barajas	Steele Canyon
+girls	130	165	Cons. Round 3	1	F	3-0	Emme	De Mesa	Eastlake	ZenAria	Gracie-Barber	Mission Bay
+girls	130	204	Cons. Semi	1	F	6-8	Sulay	Ramirez	Olympian	Lidia	Bailey	Mission Hills
+girls	130	205	Cons. Semi	1	F	7-0	Emme	De Mesa	Eastlake	Zoe	Mathis	Santana
+girls	130	233	1st Place Match	0	M	8-0	Arianny	Torres	Brawley Union	Gianna	Mottola	Paloma Valley
+girls	130	234	3rd Place Match	1	F	5-0	Emme	De Mesa	Eastlake	Sulay	Ramirez	Olympian
+girls	135	21	Champ. Round 1	0	F	11-0	Anaya	Chavez	Helix Charter	Karolynna	Rivera	Bonita Vista
+girls	135	22	Champ. Round 1	0	F	0-3	Briana	Barrera	Mission Hills	Valerie	Pablo	Hilltop
+girls	135	68	Quarterfinal	0	F	3-0	Chloe	Holguin	University City	Anaya	Chavez	Helix Charter
+girls	135	69	Quarterfinal	0	F	7-0	Sydney	Proctor	West Hills	Savannah	Bravo	Brawley Union
+girls	135	70	Quarterfinal	0	F	3-0	Isabella	Ramirez	Bonita Vista	Emely	Trinidad	Sultana
+girls	135	71	Quarterfinal	0	F	6-1	Briana	Barrera	Mission Hills	Isabella	Acho	Steele Canyon
+girls	135	117	Cons. Round 2	1	INJ	3-0	Karolynna	Rivera	Bonita Vista	Isabella	Acho	Steele Canyon
+girls	135	118	Cons. Round 2	1	F	9-0	Anaya	Chavez	Helix Charter	Valerie	Pablo	Hilltop
+girls	135	166	Semifinal	0	F	3-0	Chloe	Holguin	University City	Sydney	Proctor	West Hills
+girls	135	167	Semifinal	0	FF	0-0	Briana	Barrera	Mission Hills	Isabella	Ramirez	Bonita Vista
+girls	135	168	Cons. Round 3	1	F	3-1	Karolynna	Rivera	Bonita Vista	Emely	Trinidad	Sultana
+girls	135	169	Cons. Round 3	1	F	12-0	Anaya	Chavez	Helix Charter	Savannah	Bravo	Brawley Union
+girls	135	206	Cons. Semi	1	F	3-0	Sydney	Proctor	West Hills	Karolynna	Rivera	Bonita Vista
+girls	135	207	Cons. Semi	1	FF	0-0	Anaya	Chavez	Helix Charter	Isabella	Ramirez	Bonita Vista
+girls	135	235	1st Place Match	0	F	8-1	Chloe	Holguin	University City	Briana	Barrera	Mission Hills
+girls	135	236	3rd Place Match	1	F	4-0	Anaya	Chavez	Helix Charter	Sydney	Proctor	West Hills
+girls	140	23	Champ. Round 1	0	F	13-0	Tatianna	Barrientos	Hilltop	Evelyn	Isaza	Paloma Valley
+girls	140	24	Champ. Round 1	0	F	3-0	Tatiana	Lopez	Mission Bay	Teng	Teng Leon	Bonita Vista
+girls	140	25	Champ. Round 1	0	F	4-6	Maria	Dragu	San Marcos	Jacqueline	Santoyo	Helix Charter
+girls	140	26	Champ. Round 1	0	F	3-0	Amaleah	Demattia	San Marcos	Layla	Schoen	Bonita Vista
+girls	140	27	Champ. Round 1	0	T	17-1	Malia	Kollmeyer	Scripps Ranch	Penelope	Munoz	Santana
+girls	140	72	Quarterfinal	0	F	3-0	Jasmine	Haase	West Hills	Tatianna	Barrientos	Hilltop
+girls	140	73	Quarterfinal	0	F	3-0	Tatiana	Lopez	Mission Bay	Pamela	Garcia	Chula Vista
+girls	140	74	Quarterfinal	0	F	3-0	Aynnara	Quintero	Olympian	Maria	Dragu	San Marcos
+girls	140	75	Quarterfinal	0	F	15-4	Malia	Kollmeyer	Scripps Ranch	Amaleah	Demattia	San Marcos
+girls	140	76	Cons. Round 1	1	F	12-3	Penelope	Munoz	Santana	Layla	Schoen	Bonita Vista
+girls	140	119	Cons. Round 2	1	F	3-0	Amaleah	Demattia	San Marcos	Evelyn	Isaza	Paloma Valley
+girls	140	120	Cons. Round 2	1	F	4-1	Maria	Dragu	San Marcos	Teng	Teng Leon	Bonita Vista
+girls	140	121	Cons. Round 2	1	F	6-6	Pamela	Garcia	Chula Vista	Jacqueline	Santoyo	Helix Charter
+girls	140	122	Cons. Round 2	1	F	4-2	Penelope	Munoz	Santana	Tatianna	Barrientos	Hilltop
+girls	140	170	Semifinal	0	F	3-0	Tatiana	Lopez	Mission Bay	Jasmine	Haase	West Hills
+girls	140	171	Semifinal	0	M	10-0	Malia	Kollmeyer	Scripps Ranch	Aynnara	Quintero	Olympian
+girls	140	172	Cons. Round 3	1	F	11-3	Maria	Dragu	San Marcos	Amaleah	Demattia	San Marcos
+girls	140	173	Cons. Round 3	1	F	2-2	Pamela	Garcia	Chula Vista	Penelope	Munoz	Santana
+girls	140	208	Cons. Semi	1	F	0-0	Jasmine	Haase	West Hills	Maria	Dragu	San Marcos
+girls	140	209	Cons. Semi	1	F	12-2	Aynnara	Quintero	Olympian	Pamela	Garcia	Chula Vista
+girls	140	237	1st Place Match	0	F	3-0	Malia	Kollmeyer	Scripps Ranch	Tatiana	Lopez	Mission Bay
+girls	140	238	3rd Place Match	1	F	3-0	Aynnara	Quintero	Olympian	Jasmine	Haase	West Hills
+girls	145	28	Champ. Round 1	0	F	7-0	Sophia	Navea	Olympian	Victoria	Villegas	Sweetwater
+girls	145	29	Champ. Round 1	0	F	3-0	Lyla	Ibarra	Mater Dei Catholic	Osiris	Cortes	Sweetwater
+girls	145	77	Quarterfinal	0	F	3-0	Viviana	Ramirez	Helix Charter	Natalia	Corrao-broussard	Mater Dei Catholic
+girls	145	78	Quarterfinal	0	F	3-0	Isabel	Garcia	Steele Canyon	Sophia	Navea	Olympian
+girls	145	79	Quarterfinal	0	F	6-0	Angelina	Garcia	Sultana	Lyla	Ibarra	Mater Dei Catholic
+girls	145	80	Quarterfinal	0	D	5-1	Jasmine	Mejia	Paloma Valley	Delayni	Perez	Brawley Union
+girls	145	123	Cons. Round 2	1	F	5-0	Lyla	Ibarra	Mater Dei Catholic	Victoria	Villegas	Sweetwater
+girls	145	124	Cons. Round 2	1	F	7-0	Sophia	Navea	Olympian	Osiris	Cortes	Sweetwater
+girls	145	174	Semifinal	0	M	13-3	Isabel	Garcia	Steele Canyon	Viviana	Ramirez	Helix Charter
+girls	145	175	Semifinal	0	F	8-5	Angelina	Garcia	Sultana	Jasmine	Mejia	Paloma Valley
+girls	145	176	Cons. Round 3	1	M	14-5	Delayni	Perez	Brawley Union	Lyla	Ibarra	Mater Dei Catholic
+girls	145	177	Cons. Round 3	1	F	7-0	Natalia	Corrao-broussard	Mater Dei Catholic	Sophia	Navea	Olympian
+girls	145	210	Cons. Semi	1	F	2-3	Viviana	Ramirez	Helix Charter	Delayni	Perez	Brawley Union
+girls	145	211	Cons. Semi	1	F	7-0	Natalia	Corrao-broussard	Mater Dei Catholic	Jasmine	Mejia	Paloma Valley
+girls	145	239	1st Place Match	0	F	0-0	Isabel	Garcia	Steele Canyon	Angelina	Garcia	Sultana
+girls	145	240	3rd Place Match	1	F	8-0	Viviana	Ramirez	Helix Charter	Natalia	Corrao-broussard	Mater Dei Catholic
+girls	155	30	Champ. Round 1	0	F	16-5	Valentina	Soto	Central Union	Zofia	Dowd	Mission Hills
+girls	155	31	Champ. Round 1	0	F	14-3	Taylor	Midgette	Helix Charter	Asia	Kroese	Sweetwater
+girls	155	32	Champ. Round 1	0	F	2-1	Juliana	`jj` Thiel	Steele Canyon	Arlene	Miramontes	Hilltop
+girls	155	33	Champ. Round 1	0	F	3-0	Athena	Romensas	West Hills	Julissa	Ruiz	Brawley Union
+girls	155	34	Champ. Round 1	0	T	18-1	Giuliaha	Pekelder	Ramona	Taylor	Morton	Eastlake
+girls	155	81	Quarterfinal	0	F	3-0	Valentina	Soto	Central Union	Taylor	Midgette	Helix Charter
+girls	155	82	Cons. Round 1	1	FF	0-0	Asia	Kroese	Sweetwater	Zofia	Dowd	Mission Hills
+girls	155	83	Quarterfinal	0	M	10-2	Juliana	`jj` Thiel	Steele Canyon	Yudit	Murillo	Central Union
+girls	155	84	Quarterfinal	0	F	3-0	Athena	Romensas	West Hills	Amiyah	Johnson	Central Union
+girls	155	85	Quarterfinal	0	T	17-0	Giuliaha	Pekelder	Ramona	Layla	Chiang	Central Union
+girls	155	125	Cons. Round 2	1	F	6-0	Layla	Chiang	Central Union	Asia	Kroese	Sweetwater
+girls	155	126	Cons. Round 2	1	D	3-2	Amiyah	Johnson	Central Union	Arlene	Miramontes	Hilltop
+girls	155	127	Cons. Round 2	1	D	5-1	Julissa	Ruiz	Brawley Union	Yudit	Murillo	Central Union
+girls	155	128	Cons. Round 2	1	F	6-4	Taylor	Morton	Eastlake	Taylor	Midgette	Helix Charter
+girls	155	178	Semifinal	0	F	14-2	Valentina	Soto	Central Union	Juliana	`jj` Thiel	Steele Canyon
+girls	155	179	Semifinal	0	F	6-0	Giuliaha	Pekelder	Ramona	Athena	Romensas	West Hills
+girls	155	180	Cons. Round 3	1	F	6-0	Layla	Chiang	Central Union	Amiyah	Johnson	Central Union
+girls	155	181	Cons. Round 3	1	F	5-5	Taylor	Morton	Eastlake	Julissa	Ruiz	Brawley Union
+girls	155	212	Cons. Semi	1	M	17-6	Layla	Chiang	Central Union	Juliana	`jj` Thiel	Steele Canyon
+girls	155	213	Cons. Semi	1	F	3-0	Athena	Romensas	West Hills	Taylor	Morton	Eastlake
+girls	155	241	1st Place Match	0	F	11-0	Giuliaha	Pekelder	Ramona	Valentina	Soto	Central Union
+girls	155	242	3rd Place Match	1	F	3-0	Athena	Romensas	West Hills	Layla	Chiang	Central Union
+girls	170	35	Champ. Round 1	0	F	6-0	Viviana	Romo	Chula Vista	Abril	Bush	Rancho Buena Vista
+girls	170	36	Champ. Round 1	0	F	6-4	Leila	Keeran	Bonita Vista	Reia	Kawashiro	Olympian
+girls	170	37	Champ. Round 1	0	F	5-0	Isabella	Ceja	Helix Charter	Zoey	Nguyen	Eastlake
+girls	170	38	Champ. Round 1	0	F	3-0	Izabella	Cobos	Brawley Union	Lia	Pena	Chula Vista
+girls	170	39	Champ. Round 1	0	F	5-1	Grace	Lam Yuen	Paloma Valley	Carly	Etheridge	Sultana
+girls	170	86	Quarterfinal	0	F	6-4	Viviana	Romo	Chula Vista	Alyssa	Gaxiola	Steele Canyon
+girls	170	87	Quarterfinal	0	F	4-5	Isabella	Ceja	Helix Charter	Leila	Keeran	Bonita Vista
+girls	170	88	Cons. Round 1	1	F	3-0	Reia	Kawashiro	Olympian	Zoey	Nguyen	Eastlake
+girls	170	89	Quarterfinal	0	F	3-0	Bianca	Fagerlund Grebow	Helix Charter	Izabella	Cobos	Brawley Union
+girls	170	90	Quarterfinal	0	F	3-0	Sophie	Geller	Scripps Ranch	Grace	Lam Yuen	Paloma Valley
+girls	170	129	Cons. Round 2	1	D	6-2	Grace	Lam Yuen	Paloma Valley	Abril	Bush	Rancho Buena Vista
+girls	170	130	Cons. Round 2	1	F	5-7	Reia	Kawashiro	Olympian	Izabella	Cobos	Brawley Union
+girls	170	131	Cons. Round 2	1	F	7-0	Leila	Keeran	Bonita Vista	Lia	Pena	Chula Vista
+girls	170	132	Cons. Round 2	1	F	4-2	Alyssa	Gaxiola	Steele Canyon	Carly	Etheridge	Sultana
+girls	170	182	Semifinal	0	D	4-2	Isabella	Ceja	Helix Charter	Viviana	Romo	Chula Vista
+girls	170	183	Semifinal	0	F	11-1	Bianca	Fagerlund Grebow	Helix Charter	Sophie	Geller	Scripps Ranch
+girls	170	184	Cons. Round 3	1	D	8-3	Grace	Lam Yuen	Paloma Valley	Reia	Kawashiro	Olympian
+girls	170	185	Cons. Round 3	1	F	3-3	Leila	Keeran	Bonita Vista	Alyssa	Gaxiola	Steele Canyon
+girls	170	214	Cons. Semi	1	D	4-2	Viviana	Romo	Chula Vista	Grace	Lam Yuen	Paloma Valley
+girls	170	215	Cons. Semi	1	F	3-0	Sophie	Geller	Scripps Ranch	Leila	Keeran	Bonita Vista
+girls	170	243	1st Place Match	0	M	11-3	Bianca	Fagerlund Grebow	Helix Charter	Isabella	Ceja	Helix Charter
+girls	170	244	3rd Place Match	1	F	6-0	Sophie	Geller	Scripps Ranch	Viviana	Romo	Chula Vista
+girls	190	133	Quarterfinal	0	F	4-1	Abigail	Dentice	Carlsbad	Patricia	Jablonski	Sultana
+girls	190	186	Semifinal	0	D	9-2	Mia	Baez	Brawley Union	Abigail	Dentice	Carlsbad
+girls	190	187	Semifinal	0	F	7-3	Alexis	Streeter	Paloma Valley	Isis	Rivas	Otay Ranch
+girls	190	216	Cons. Semi	1	F	4-3	Isis	Rivas	Otay Ranch	Patricia	Jablonski	Sultana
+girls	190	245	1st Place Match	0	F	7-1	Alexis	Streeter	Paloma Valley	Mia	Baez	Brawley Union
+girls	190	246	3rd Place Match	1	F	3-3	Isis	Rivas	Otay Ranch	Abigail	Dentice	Carlsbad
+girls	235	134	Quarterfinal	0	F	7-0	Robin	Moore	Ramona	Alyssa	Riggs	Bonita Vista
+girls	235	135	Quarterfinal	0	F	3-0	Adriana	Shepard	Otay Ranch	Kassia-Re	Thomas	Eastlake
+girls	235	188	Semifinal	0	F	3-0	Robin	Moore	Ramona	Myree	Pacheco	Santana
+girls	235	189	Semifinal	0	F	3-0	Alana	Lara	Helix Charter	Adriana	Shepard	Otay Ranch
+girls	235	217	Cons. Semi	1	F	3-7	Alyssa	Riggs	Bonita Vista	Adriana	Shepard	Otay Ranch
+girls	235	218	Cons. Semi	1	F	4-0	Kassia-Re	Thomas	Eastlake	Myree	Pacheco	Santana
+girls	235	247	1st Place Match	0	F	10-2	Alana	Lara	Helix Charter	Robin	Moore	Ramona
+girls	235	248	3rd Place Match	1	F	13-0	Kassia-Re	Thomas	Eastlake	Alyssa	Riggs	Bonita Vista

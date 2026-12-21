@@ -1,0 +1,411 @@
+# event: 2026 Redwood Rumble (Redwood High School, Larkspur)
+# date: 2026-11-28
+# source: flowrestling event-hub 16234043, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	40	Champ. Round 1	0	D	7-4	Henry	Smith	Casa Grande	Elias	Selianitis	El Camino  (South San Francisco)
+boys	106	41	Champ. Round 1	0	T	20-3	Tim	Redding	Vacaville	Oscar	Leung	California  (San Ramon)
+boys	106	131	Quarterfinal	0	F	3-0	Sam	Svitana	Mcqueen	Jace	Granger	Petaluma High Shcool
+boys	106	132	Quarterfinal	0	F	13-8	Julian	Platero	Washington  (Fremont)	Carter	Pearce	San Marin
+boys	106	133	Quarterfinal	0	F	3-0	Jayce	Realiza	Amador Valley	Henry	Smith	Casa Grande
+boys	106	134	Quarterfinal	0	T	19-4	Rex	Kohner	Redwood -Larkspur	Tim	Redding	Vacaville
+boys	106	242	Cons. Round 2	1	F	16-6	Elias	Selianitis	El Camino  (South San Francisco)	Carter	Pearce	San Marin
+boys	106	243	Cons. Round 2	1	F	3-11	Jace	Granger	Petaluma High Shcool	Oscar	Leung	California  (San Ramon)
+boys	106	316	Semifinal	0	F	7-0	Sam	Svitana	Mcqueen	Julian	Platero	Washington  (Fremont)
+boys	106	317	Semifinal	0	M	12-3	Rex	Kohner	Redwood -Larkspur	Jayce	Realiza	Amador Valley
+boys	106	318	Cons. Semi	1	M	14-0	Henry	Smith	Casa Grande	Tim	Redding	Vacaville
+boys	106	319	Cons. Semi	1	D	6-3	Elias	Selianitis	El Camino  (South San Francisco)	Jace	Granger	Petaluma High Shcool
+boys	106	385	1st Place Match	0	T	20-4	Sam	Svitana	Mcqueen	Rex	Kohner	Redwood -Larkspur
+boys	106	386	3rd Place Match	1	T	17-0	Jayce	Realiza	Amador Valley	Julian	Platero	Washington  (Fremont)
+boys	106	387	5th Place Match	1	F	6-0	Henry	Smith	Casa Grande	Elias	Selianitis	El Camino  (South San Francisco)
+boys	106	388	7th Place Match	1	F	10-0	Tim	Redding	Vacaville	Jace	Granger	Petaluma High Shcool
+boys	113	42	Champ. Round 1	0	F	7-0	Archie	Mendez	Fernley	Aiden	San Felipe	El Camino  (South San Francisco)
+boys	113	43	Champ. Round 1	0	M	20-6	Jacob	Baglietto	Casa Grande	Jonathan	Escat	California  (San Ramon)
+boys	113	44	Champ. Round 1	0	F	9-4	Hilario	Aguirre	Pioneer  (Woodland)	Frank	Westmoreland	Amador Valley
+boys	113	45	Champ. Round 1	0	F	10-1	Ian	Stewart	East Nicolaus	Abdul	Mannan	Redwood -Larkspur
+boys	113	46	Champ. Round 1	0	T	16-1	Enzo	Ramirez	Liberty	Kalel	Anderson	Petaluma High Shcool
+boys	113	47	Champ. Round 1	0	F	15-2	Andy	Ocampos	Petaluma High Shcool	Braden	Arriola	Alhambra  (Martinez)
+boys	113	48	Champ. Round 1	0	F	3-0	Niko	Selianitis	El Camino  (South San Francisco)	Jack	Dobel	Archbishop Riordan
+boys	113	135	Quarterfinal	0	T	15-0	Archie	Mendez	Fernley	Jacob	Baglietto	Casa Grande
+boys	113	136	Quarterfinal	0	F	14-1	Ian	Stewart	East Nicolaus	Hilario	Aguirre	Pioneer  (Woodland)
+boys	113	137	Quarterfinal	0	F	3-0	Enzo	Ramirez	Liberty	Alivia	Plexico	Petaluma High Shcool
+boys	113	138	Quarterfinal	0	F	3-0	Niko	Selianitis	El Camino  (South San Francisco)	Andy	Ocampos	Petaluma High Shcool
+boys	113	139	Cons. Round 1	1	T	19-2	Aiden	San Felipe	El Camino  (South San Francisco)	Jonathan	Escat	California  (San Ramon)
+boys	113	140	Cons. Round 1	1	F	3-0	Frank	Westmoreland	Amador Valley	Abdul	Mannan	Redwood -Larkspur
+boys	113	141	Cons. Round 1	1	D	12-6	Braden	Arriola	Alhambra  (Martinez)	Jack	Dobel	Archbishop Riordan
+boys	113	244	Cons. Round 2	1	D	11-6	Andy	Ocampos	Petaluma High Shcool	Aiden	San Felipe	El Camino  (South San Francisco)
+boys	113	245	Cons. Round 2	1	T	15-0	Frank	Westmoreland	Amador Valley	Alivia	Plexico	Petaluma High Shcool
+boys	113	246	Cons. Round 2	1	D	13-9	Hilario	Aguirre	Pioneer  (Woodland)	Kalel	Anderson	Petaluma High Shcool
+boys	113	247	Cons. Round 2	1	T	17-2	Jacob	Baglietto	Casa Grande	Braden	Arriola	Alhambra  (Martinez)
+boys	113	320	Semifinal	0	T	17-1	Archie	Mendez	Fernley	Ian	Stewart	East Nicolaus
+boys	113	321	Semifinal	0	F	10-6	Niko	Selianitis	El Camino  (South San Francisco)	Enzo	Ramirez	Liberty
+boys	113	322	Cons. Semi	1	F	3-0	Andy	Ocampos	Petaluma High Shcool	Frank	Westmoreland	Amador Valley
+boys	113	323	Cons. Semi	1	F	13-10	Hilario	Aguirre	Pioneer  (Woodland)	Jacob	Baglietto	Casa Grande
+boys	113	389	1st Place Match	0	D	9-2	Niko	Selianitis	El Camino  (South San Francisco)	Archie	Mendez	Fernley
+boys	113	390	3rd Place Match	1	M	13-0	Enzo	Ramirez	Liberty	Ian	Stewart	East Nicolaus
+boys	113	391	5th Place Match	1	F	12-2	Andy	Ocampos	Petaluma High Shcool	Hilario	Aguirre	Pioneer  (Woodland)
+boys	113	392	7th Place Match	1	M	13-5	Jacob	Baglietto	Casa Grande	Frank	Westmoreland	Amador Valley
+boys	120	1	Champ. Round 1	0	D	14-11	Noah	Medina	Vacaville	Jaedin	Chin	El Camino  (South San Francisco)
+boys	120	2	Champ. Round 1	0	D	12-9	Eli	Witt	Alhambra  (Martinez)	Maxim	Miranda	Pioneer  (Woodland)
+boys	120	79	Champ. Round 2	0	F	13-1	Jacob	Preza	Vacaville	Anzo	Shih	San Marin
+boys	120	80	Champ. Round 2	0	F	9-0	Nick	Nigro	Amador Valley	Ethan	Joe	California  (San Ramon)
+boys	120	81	Champ. Round 2	0	F	3-0	Yahshuah	Tuliao	Sacred Heart Cathedral Prep	Bryan	Rotor	Fernley
+boys	120	82	Champ. Round 2	0	F	13-7	Noah	Medina	Vacaville	Jared	Teodoro	Benicia
+boys	120	83	Champ. Round 2	0	F	3-0	Connor	Donohue	Ukiah	Bensen	junyao Ma	Lowell
+boys	120	84	Champ. Round 2	0	F	14-2	Ayaan	Naseer	Redwood -Larkspur	Eli	Witt	Alhambra  (Martinez)
+boys	120	174	Quarterfinal	0	F	6-0	Jayson	Sanchez	Liberty	Jacob	Preza	Vacaville
+boys	120	175	Quarterfinal	0	F	4-3	Yahshuah	Tuliao	Sacred Heart Cathedral Prep	Nick	Nigro	Amador Valley
+boys	120	176	Quarterfinal	0	M	18-4	Connor	Donohue	Ukiah	Noah	Medina	Vacaville
+boys	120	177	Quarterfinal	0	T	16-1	Ayaan	Naseer	Redwood -Larkspur	Kade	Gee	Lowell
+boys	120	178	Cons. Round 2	1	F	11-7	Bryan	Rotor	Fernley	Ethan	Joe	California  (San Ramon)
+boys	120	179	Cons. Round 2	1	INJ	0-0	Bensen	junyao Ma	Lowell	Jared	Teodoro	Benicia
+boys	120	266	Semifinal	0	F	6-0	Jayson	Sanchez	Liberty	Yahshuah	Tuliao	Sacred Heart Cathedral Prep
+boys	120	267	Semifinal	0	F	3-0	Ayaan	Naseer	Redwood -Larkspur	Connor	Donohue	Ukiah
+boys	120	268	Cons. Round 3	1	D	10-9	Nick	Nigro	Amador Valley	Jacob	Preza	Vacaville
+boys	120	269	Cons. Round 3	1	D	8-3	Noah	Medina	Vacaville	Kade	Gee	Lowell
+boys	120	270	Cons. Round 3	1	F	3-0	Anzo	Shih	San Marin	Bryan	Rotor	Fernley
+boys	120	271	Cons. Round 3	1	F	4-6	Eli	Witt	Alhambra  (Martinez)	Bensen	junyao Ma	Lowell
+boys	120	272	Cons. Round 3	1	D	6-2	Jaedin	Chin	El Camino  (South San Francisco)	Maxim	Miranda	Pioneer  (Woodland)
+boys	120	344	1st Place Match	0	D	10-4	Jayson	Sanchez	Liberty	Ayaan	Naseer	Redwood -Larkspur
+boys	120	345	3rd Place Match	1	F	15-11	Connor	Donohue	Ukiah	Yahshuah	Tuliao	Sacred Heart Cathedral Prep
+boys	120	346	5th Place Match	1	D	8-7	Noah	Medina	Vacaville	Nick	Nigro	Amador Valley
+boys	120	347	7th Place Match	1	T	15-0	Jacob	Preza	Vacaville	Kade	Gee	Lowell
+boys	120	348	Consolation 1st	1	F	9-5	Anzo	Shih	San Marin	Eli	Witt	Alhambra  (Martinez)
+boys	126	3	Champ. Round 1	0	F	14-3	Aidan	Gibson	Vintage	Orion	Smith	San Marin
+boys	126	4	Champ. Round 1	0	F	6-5	Jack	Archer	Petaluma High Shcool	Oscar	Gallisa	Sacred Heart Cathedral Prep
+boys	126	5	Champ. Round 1	0	F	9-5	Kyle	Lee jr.	Pioneer  (Woodland)	Tyagin	Desai	Miramonte
+boys	126	6	Champ. Round 1	0	M	9-1	Hayden	Reynosa	Ukiah	Kaleb	Butcher	Pioneer  (Woodland)
+boys	126	7	Champ. Round 1	0	F	3-0	Romeo	Martinez	Casa Grande	Duke	Zak	Alhambra  (Martinez)
+boys	126	8	Champ. Round 1	0	F	11-0	Cash	Jackson	Alhambra  (Martinez)	Anthony	Caires	Archbishop Riordan
+boys	126	9	Champ. Round 1	0	D	11-5	Matthew	Demonteverde	Mount Diablo	Devin	Soliman	Fernley
+boys	126	85	Champ. Round 2	0	F	3-0	Cooper	Sandoval	Mcqueen	Koen	Bautista	Benicia
+boys	126	86	Champ. Round 2	0	F	5-4	Aidan	Gibson	Vintage	Spencer	Sisneros	San Marin
+boys	126	87	Champ. Round 2	0	F	3-0	Jack	Laughlin	Casa Grande	Jack	Archer	Petaluma High Shcool
+boys	126	88	Champ. Round 2	0	F	6-1	Nathan	Chow	California  (San Ramon)	Kyle	Lee jr.	Pioneer  (Woodland)
+boys	126	89	Champ. Round 2	0	D	12-11	Romeo	Martinez	Casa Grande	Luke	Staley	Amador Valley
+boys	126	90	Champ. Round 2	0	T	17-1	Tristan	Bartonico	Liberty	Matthew	Demonteverde	Mount Diablo
+boys	126	180	Quarterfinal	0	F	3-0	Cooper	Sandoval	Mcqueen	Aidan	Gibson	Vintage
+boys	126	181	Quarterfinal	0	M	14-5	Nathan	Chow	California  (San Ramon)	Jack	Laughlin	Casa Grande
+boys	126	182	Quarterfinal	0	F	7-0	Romeo	Martinez	Casa Grande	Hayden	Reynosa	Ukiah
+boys	126	183	Quarterfinal	0	F	3-0	Tristan	Bartonico	Liberty	Cash	Jackson	Alhambra  (Martinez)
+boys	126	184	Cons. Round 2	1	T	17-1	Spencer	Sisneros	San Marin	Koen	Bautista	Benicia
+boys	126	185	Cons. Round 2	1	F	11-5	Kyle	Lee jr.	Pioneer  (Woodland)	Jack	Archer	Petaluma High Shcool
+boys	126	188	Cons. Round 2	1	F	11-1	Tyagin	Desai	Miramonte	Oscar	Gallisa	Sacred Heart Cathedral Prep
+boys	126	189	Cons. Round 2	1	F	3-0	Kaleb	Butcher	Pioneer  (Woodland)	Duke	Zak	Alhambra  (Martinez)
+boys	126	190	Cons. Round 2	1	F	7-0	Devin	Soliman	Fernley	Anthony	Caires	Archbishop Riordan
+boys	126	273	Semifinal	0	F	4-0	Cooper	Sandoval	Mcqueen	Nathan	Chow	California  (San Ramon)
+boys	126	274	Semifinal	0	T	15-0	Tristan	Bartonico	Liberty	Romeo	Martinez	Casa Grande
+boys	126	275	Cons. Round 3	1	D	11-9	Aidan	Gibson	Vintage	Jack	Laughlin	Casa Grande
+boys	126	276	Cons. Round 3	1	F	0-3	Hayden	Reynosa	Ukiah	Cash	Jackson	Alhambra  (Martinez)
+boys	126	277	Cons. Round 3	1	F	6-0	Spencer	Sisneros	San Marin	Kyle	Lee jr.	Pioneer  (Woodland)
+boys	126	278	Cons. Round 3	1	D	12-5	Luke	Staley	Amador Valley	Matthew	Demonteverde	Mount Diablo
+boys	126	279	Cons. Round 3	1	F	14-7	Tyagin	Desai	Miramonte	Orion	Smith	San Marin
+boys	126	280	Cons. Round 3	1	D	9-2	Devin	Soliman	Fernley	Kaleb	Butcher	Pioneer  (Woodland)
+boys	126	349	1st Place Match	0	F	3-1	Cooper	Sandoval	Mcqueen	Tristan	Bartonico	Liberty
+boys	126	350	3rd Place Match	1	M	12-2	Nathan	Chow	California  (San Ramon)	Romeo	Martinez	Casa Grande
+boys	126	351	5th Place Match	1	F	9-5	Aidan	Gibson	Vintage	Hayden	Reynosa	Ukiah
+boys	126	352	7th Place Match	1	F	10-0	Jack	Laughlin	Casa Grande	Cash	Jackson	Alhambra  (Martinez)
+boys	126	353	Consolation 1st	1	F	13-1	Spencer	Sisneros	San Marin	Luke	Staley	Amador Valley
+boys	126	354	Consolation 1st	1	F	4-3	Devin	Soliman	Fernley	Tyagin	Desai	Miramonte
+boys	132	10	Champ. Round 1	0	F	3-0	Ashton	Wong	California  (San Ramon)	Beckho	Keum	Archbishop Riordan
+boys	132	11	Champ. Round 1	0	F	6-0	Roman	De los santos	Ukiah	Oliver	Lally	Terra Linda
+boys	132	12	Champ. Round 1	0	F	2-3	Kyle	Edwards	Fernley	Dominic	Greco	San Marin
+boys	132	13	Champ. Round 1	0	F	14-1	Kaeyo	Nadonza	El Camino  (South San Francisco)	Jeremy	Gorman	Redwood -Larkspur
+boys	132	91	Champ. Round 2	0	T	23-4	Dylan	Powell	Lowell	Hiram	Suhail	Benicia
+boys	132	92	Champ. Round 2	0	M	15-4	Rocco	Betti	Monte Vista  (Danville)	Markos	Procopiou	El Cerrito
+boys	132	93	Champ. Round 2	0	D	13-9	Braxton	Unson	Benicia	Ashton	Wong	California  (San Ramon)
+boys	132	94	Champ. Round 2	0	INJ	6-6	Adair	Reyes	Casa Grande	Roman	De los santos	Ukiah
+boys	132	95	Champ. Round 2	0	F	11-0	Tayden	Tuttle	Mcqueen	Kyle	Edwards	Fernley
+boys	132	96	Champ. Round 2	0	F	7-0	Kaeyo	Nadonza	El Camino  (South San Francisco)	Trey	Morris	East Nicolaus
+boys	132	97	Champ. Round 2	0	F	3-0	Trent	Lopez	Vacaville	Henry	Odell	Washington  (Fremont)
+boys	132	98	Champ. Round 2	0	T	19-3	Almas	Shirzad	Mount Diablo	Louis	Little	Pioneer  (Woodland)
+boys	132	191	Quarterfinal	0	F	6-4	Dylan	Powell	Lowell	Rocco	Betti	Monte Vista  (Danville)
+boys	132	192	Quarterfinal	0	D	20-13	Braxton	Unson	Benicia	Adair	Reyes	Casa Grande
+boys	132	193	Quarterfinal	0	T	23-4	Tayden	Tuttle	Mcqueen	Kaeyo	Nadonza	El Camino  (South San Francisco)
+boys	132	194	Quarterfinal	0	D	7-6	Almas	Shirzad	Mount Diablo	Trent	Lopez	Vacaville
+boys	132	195	Cons. Round 2	1	F	0-0	Hiram	Suhail	Benicia	Markos	Procopiou	El Cerrito
+boys	132	196	Cons. Round 2	1	INJ	0-0	Ashton	Wong	California  (San Ramon)	Roman	De los santos	Ukiah
+boys	132	197	Cons. Round 2	1	D	18-12	Kyle	Edwards	Fernley	Trey	Morris	East Nicolaus
+boys	132	198	Cons. Round 2	1	F	3-0	Henry	Odell	Washington  (Fremont)	Louis	Little	Pioneer  (Woodland)
+boys	132	199	Cons. Round 2	1	F	7-3	Beckho	Keum	Archbishop Riordan	Oliver	Lally	Terra Linda
+boys	132	200	Cons. Round 2	1	T	22-4	Dominic	Greco	San Marin	Jeremy	Gorman	Redwood -Larkspur
+boys	132	281	Semifinal	0	M	10-0	Dylan	Powell	Lowell	Braxton	Unson	Benicia
+boys	132	282	Semifinal	0	T	16-0	Tayden	Tuttle	Mcqueen	Almas	Shirzad	Mount Diablo
+boys	132	283	Cons. Round 3	1	M	16-7	Rocco	Betti	Monte Vista  (Danville)	Adair	Reyes	Casa Grande
+boys	132	284	Cons. Round 3	1	F	7-1	Trent	Lopez	Vacaville	Kaeyo	Nadonza	El Camino  (South San Francisco)
+boys	132	285	Cons. Round 3	1	M	14-6	Ashton	Wong	California  (San Ramon)	Hiram	Suhail	Benicia
+boys	132	286	Cons. Round 3	1	F	5-7	Henry	Odell	Washington  (Fremont)	Kyle	Edwards	Fernley
+boys	132	355	1st Place Match	0	M	9-1	Tayden	Tuttle	Mcqueen	Dylan	Powell	Lowell
+boys	132	356	3rd Place Match	1	F	7-1	Almas	Shirzad	Mount Diablo	Braxton	Unson	Benicia
+boys	132	357	5th Place Match	1	F	7-6	Trent	Lopez	Vacaville	Rocco	Betti	Monte Vista  (Danville)
+boys	132	358	7th Place Match	1	F	21-11	Adair	Reyes	Casa Grande	Kaeyo	Nadonza	El Camino  (South San Francisco)
+boys	132	359	Consolation 1st	1	T	17-1	Ashton	Wong	California  (San Ramon)	Henry	Odell	Washington  (Fremont)
+boys	132	360	Consolation 1st	1	F	4-6	Beckho	Keum	Archbishop Riordan	Dominic	Greco	San Marin
+boys	138	14	Champ. Round 1	0	F	5-0	Joshe	Padilla	Fernley	Whestley	Garcia	Foothill  (Pleasanton)
+boys	138	15	Champ. Round 1	0	F	7-0	Romeo	Castro	El Camino  (South San Francisco)	Hudson	Coombs	Archbishop Riordan
+boys	138	16	Champ. Round 1	0	F	8-10	Jacob	Pierson	Benicia	Isa	Ahmed	Miramonte
+boys	138	99	Champ. Round 2	0	F	12-3	Abe	Coronado	Mcqueen	Gabriel	Mercier	Alhambra  (Martinez)
+boys	138	100	Champ. Round 2	0	F	3-0	Will	Parsons	Vacaville	Kyle	Ranjbar	Petaluma High Shcool
+boys	138	101	Champ. Round 2	0	D	8-6	Joshe	Padilla	Fernley	Zayd	Barukzai	Amador Valley
+boys	138	102	Champ. Round 2	0	F	6-1	Romeo	Castro	El Camino  (South San Francisco)	Colden	Winters	East Nicolaus
+boys	138	103	Champ. Round 2	0	T	15-0	Cole	Millan	Liberty	Jacob	Pierson	Benicia
+boys	138	104	Champ. Round 2	0	F	6-0	Carlos	Reyes	Ukiah	Cyrus	Vasseghi	San Marin
+boys	138	105	Champ. Round 2	0	F	10-0	Kaiden	Casmey	Casa Grande	Ethan	Ackermann	California  (San Ramon)
+boys	138	106	Champ. Round 2	0	F	11-2	Dylan	Morton	Redwood -Larkspur	Noah	Kaijankoski	Tamalpais
+boys	138	201	Quarterfinal	0	T	17-2	Abe	Coronado	Mcqueen	Will	Parsons	Vacaville
+boys	138	202	Quarterfinal	0	T	22-4	Romeo	Castro	El Camino  (South San Francisco)	Joshe	Padilla	Fernley
+boys	138	203	Quarterfinal	0	T	15-0	Cole	Millan	Liberty	Carlos	Reyes	Ukiah
+boys	138	204	Quarterfinal	0	F	11-0	Dylan	Morton	Redwood -Larkspur	Kaiden	Casmey	Casa Grande
+boys	138	205	Cons. Round 2	1	D	12-9	Gabriel	Mercier	Alhambra  (Martinez)	Kyle	Ranjbar	Petaluma High Shcool
+boys	138	206	Cons. Round 2	1	F	13-0	Colden	Winters	East Nicolaus	Zayd	Barukzai	Amador Valley
+boys	138	207	Cons. Round 2	1	F	3-0	Jacob	Pierson	Benicia	Cyrus	Vasseghi	San Marin
+boys	138	208	Cons. Round 2	1	D	14-8	Noah	Kaijankoski	Tamalpais	Ethan	Ackermann	California  (San Ramon)
+boys	138	209	Cons. Round 2	1	F	4-10	Hudson	Coombs	Archbishop Riordan	Whestley	Garcia	Foothill  (Pleasanton)
+boys	138	287	Semifinal	0	F	9-2	Abe	Coronado	Mcqueen	Romeo	Castro	El Camino  (South San Francisco)
+boys	138	288	Semifinal	0	M	11-0	Dylan	Morton	Redwood -Larkspur	Cole	Millan	Liberty
+boys	138	289	Cons. Round 3	1	F	10-0	Will	Parsons	Vacaville	Joshe	Padilla	Fernley
+boys	138	290	Cons. Round 3	1	INJ	0-0	Carlos	Reyes	Ukiah	Kaiden	Casmey	Casa Grande
+boys	138	291	Cons. Round 3	1	F	3-0	Colden	Winters	East Nicolaus	Gabriel	Mercier	Alhambra  (Martinez)
+boys	138	292	Cons. Round 3	1	F	8-4	Jacob	Pierson	Benicia	Noah	Kaijankoski	Tamalpais
+boys	138	361	1st Place Match	0	T	18-3	Abe	Coronado	Mcqueen	Dylan	Morton	Redwood -Larkspur
+boys	138	362	3rd Place Match	1	T	18-1	Cole	Millan	Liberty	Romeo	Castro	El Camino  (South San Francisco)
+boys	138	363	5th Place Match	1	F	23-8	Will	Parsons	Vacaville	Carlos	Reyes	Ukiah
+boys	138	364	7th Place Match	1	INJ	0-0	Joshe	Padilla	Fernley	Kaiden	Casmey	Casa Grande
+boys	138	365	Consolation 1st	1	F	10-3	Colden	Winters	East Nicolaus	Jacob	Pierson	Benicia
+boys	138	366	Consolation 1st	1	F	3-0	Isa	Ahmed	Miramonte	Hudson	Coombs	Archbishop Riordan
+boys	144	17	Champ. Round 1	0	F	3-0	Daniel	Alvarez	Ukiah B	Mitchell	Bautista	Redwood -Larkspur
+boys	144	18	Champ. Round 1	0	T	18-0	Bradley	Johnson	Vacaville	Ari	Stein	Terra Linda
+boys	144	19	Champ. Round 1	0	M	13-2	Mauricio	Garcia	Mount Diablo	Mateo	Verlanic	Lowell
+boys	144	20	Champ. Round 1	0	F	0-3	Leonardo	Lopez	California  (San Ramon)	Neal	Sood	Monte Vista  (Danville)
+boys	144	21	Champ. Round 1	0	F	3-6	Archer	Fox	Amador Valley	Joshua	Buksa	Casa Grande
+boys	144	22	Champ. Round 1	0	F	3-0	James	Lord	Liberty	Hector	Alcantara	Petaluma High Shcool
+boys	144	23	Champ. Round 1	0	F	9-8	Ivan	Arias	Fernley	Kashmir	Govinda	Ukiah B
+boys	144	107	Champ. Round 2	0	F	7-0	Zaiden	Hill	Mcqueen	Daniel	Alvarez	Ukiah B
+boys	144	108	Champ. Round 2	0	F	15-5	Bradley	Johnson	Vacaville	Darby	Powell	Archbishop Riordan
+boys	144	109	Champ. Round 2	0	D	16-10	Diesel	Ganley	Casa Grande	Mauricio	Garcia	Mount Diablo
+boys	144	110	Champ. Round 2	0	T	18-2	Finn	Hura	Miramonte	Brayden	Cruz	Fernley
+boys	144	111	Champ. Round 2	0	F	9-3	Tyler	Coleman	Washington  (Fremont)	Luis	Zaragoza	San Marin
+boys	144	112	Champ. Round 2	0	M	13-5	James	Lord	Liberty	Archer	Fox	Amador Valley
+boys	144	113	Champ. Round 2	0	T	18-1	Nico	Capri	Ukiah	Ivan	Arias	Fernley
+boys	144	114	Cons. Round 1	1	F	3-0	Joshua	Buksa	Casa Grande	Hector	Alcantara	Petaluma High Shcool
+boys	144	210	Quarterfinal	0	F	7-0	Zaiden	Hill	Mcqueen	Bradley	Johnson	Vacaville
+boys	144	211	Quarterfinal	0	F	8-3	Diesel	Ganley	Casa Grande	Leonardo	Lopez	California  (San Ramon)
+boys	144	212	Quarterfinal	0	T	15-0	Finn	Hura	Miramonte	Tyler	Coleman	Washington  (Fremont)
+boys	144	213	Quarterfinal	0	F	2-3	Nico	Capri	Ukiah	James	Lord	Liberty
+boys	144	214	Cons. Round 2	1	F	3-0	Daniel	Alvarez	Ukiah B	Darby	Powell	Archbishop Riordan
+boys	144	216	Cons. Round 2	1	INJ	4-1	Brayden	Cruz	Fernley	Luis	Zaragoza	San Marin
+boys	144	217	Cons. Round 2	1	D	9-7	Archer	Fox	Amador Valley	Ivan	Arias	Fernley
+boys	144	218	Cons. Round 2	1	F	6-0	Ari	Stein	Terra Linda	Mitchell	Bautista	Redwood -Larkspur
+boys	144	219	Cons. Round 2	1	D	13-8	Neal	Sood	Monte Vista  (Danville)	Mateo	Verlanic	Lowell
+boys	144	220	Cons. Round 2	1	M	10-0	Kashmir	Govinda	Ukiah B	Joshua	Buksa	Casa Grande
+boys	144	293	Semifinal	0	T	16-0	Zaiden	Hill	Mcqueen	Diesel	Ganley	Casa Grande
+boys	144	294	Semifinal	0	D	6-3	Nico	Capri	Ukiah	Finn	Hura	Miramonte
+boys	144	295	Cons. Round 3	1	F	11-0	Bradley	Johnson	Vacaville	Leonardo	Lopez	California  (San Ramon)
+boys	144	296	Cons. Round 3	1	M	12-4	Tyler	Coleman	Washington  (Fremont)	James	Lord	Liberty
+boys	144	297	Cons. Round 3	1	M	14-5	Daniel	Alvarez	Ukiah B	Mauricio	Garcia	Mount Diablo
+boys	144	298	Cons. Round 3	1	T	17-1	Brayden	Cruz	Fernley	Archer	Fox	Amador Valley
+boys	144	299	Cons. Round 3	1	F	16-8	Neal	Sood	Monte Vista  (Danville)	Ari	Stein	Terra Linda
+boys	144	367	1st Place Match	0	T	17-2	Zaiden	Hill	Mcqueen	Nico	Capri	Ukiah
+boys	144	368	3rd Place Match	1	F	14-0	Finn	Hura	Miramonte	Diesel	Ganley	Casa Grande
+boys	144	369	5th Place Match	1	INJ	0-0	Bradley	Johnson	Vacaville	Tyler	Coleman	Washington  (Fremont)
+boys	144	370	7th Place Match	1	F	3-3	James	Lord	Liberty	Leonardo	Lopez	California  (San Ramon)
+boys	144	371	Consolation 1st	1	F	3-0	Brayden	Cruz	Fernley	Daniel	Alvarez	Ukiah B
+boys	144	372	Consolation 1st	1	D	11-6	Kashmir	Govinda	Ukiah B	Neal	Sood	Monte Vista  (Danville)
+boys	150	49	Champ. Round 1	0	T	15-0	Levi	Heater	Mcqueen	Owen	Shore	Tamalpais
+boys	150	50	Champ. Round 1	0	F	3-0	Jon	Leamer	Vintage	Noah	Ramirez	Petaluma High Shcool
+boys	150	51	Champ. Round 1	0	T	19-4	Carlos	Rosales	Ukiah B	Sebastian	Mclean	San Marin
+boys	150	52	Champ. Round 1	0	T	17-0	Aiden	Platero	Washington  (Fremont)	Ryoku	Everett	Archbishop Riordan
+boys	150	53	Champ. Round 1	0	M	20-8	Brendon	Magill	Fernley	Gabriel	Ochoa	Sacred Heart Cathedral Prep
+boys	150	54	Champ. Round 1	0	T	17-2	Will	Bramhill	East Nicolaus	Patrick	Mellett	Sacred Heart Cathedral Prep
+boys	150	55	Champ. Round 1	0	T	15-0	Gunner	Crook	Ukiah	Boden	Wilson elsokkary	Foothill  (Pleasanton)
+boys	150	142	Quarterfinal	0	F	3-0	Jon	Leamer	Vintage	Levi	Heater	Mcqueen
+boys	150	143	Quarterfinal	0	D	1-0	Carlos	Rosales	Ukiah B	Dylan	Leyba	Casa Grande
+boys	150	144	Quarterfinal	0	M	11-1	Aiden	Platero	Washington  (Fremont)	Brendon	Magill	Fernley
+boys	150	145	Quarterfinal	0	F	13-0	Gunner	Crook	Ukiah	Will	Bramhill	East Nicolaus
+boys	150	146	Cons. Round 1	1	F	10-0	Noah	Ramirez	Petaluma High Shcool	Owen	Shore	Tamalpais
+boys	150	147	Cons. Round 1	1	F	3-7	Ryoku	Everett	Archbishop Riordan	Gabriel	Ochoa	Sacred Heart Cathedral Prep
+boys	150	148	Cons. Round 1	1	F	6-0	Boden	Wilson elsokkary	Foothill  (Pleasanton)	Patrick	Mellett	Sacred Heart Cathedral Prep
+boys	150	248	Cons. Round 2	1	F	6-0	Noah	Ramirez	Petaluma High Shcool	Will	Bramhill	East Nicolaus
+boys	150	249	Cons. Round 2	1	T	18-2	Brendon	Magill	Fernley	Sebastian	Mclean	San Marin
+boys	150	250	Cons. Round 2	1	M	17-5	Dylan	Leyba	Casa Grande	Ryoku	Everett	Archbishop Riordan
+boys	150	251	Cons. Round 2	1	T	18-3	Levi	Heater	Mcqueen	Boden	Wilson elsokkary	Foothill  (Pleasanton)
+boys	150	324	Semifinal	0	D	9-3	Jon	Leamer	Vintage	Carlos	Rosales	Ukiah B
+boys	150	325	Semifinal	0	D	4-3	Aiden	Platero	Washington  (Fremont)	Gunner	Crook	Ukiah
+boys	150	326	Cons. Semi	1	D	8-3	Noah	Ramirez	Petaluma High Shcool	Brendon	Magill	Fernley
+boys	150	327	Cons. Semi	1	T	17-2	Levi	Heater	Mcqueen	Dylan	Leyba	Casa Grande
+boys	150	393	1st Place Match	0	D	15-11	Aiden	Platero	Washington  (Fremont)	Jon	Leamer	Vintage
+boys	150	394	3rd Place Match	1	M	15-1	Gunner	Crook	Ukiah	Carlos	Rosales	Ukiah B
+boys	150	395	5th Place Match	1	T	20-5	Levi	Heater	Mcqueen	Noah	Ramirez	Petaluma High Shcool
+boys	150	396	7th Place Match	1	M	13-0	Dylan	Leyba	Casa Grande	Brendon	Magill	Fernley
+boys	157	24	Champ. Round 1	0	F	5-0	Eli	Slaughter	Fernley	Nathan	Battugs	El Cerrito
+boys	157	25	Champ. Round 1	0	F	3-7	Valentino	Lopez	Pioneer  (Woodland)	Alan	Mendieta	Vintage
+boys	157	26	Champ. Round 1	0	D	11-9	Jake	Briggs	Casa Grande	Matthew	Foley	Mcqueen
+boys	157	27	Champ. Round 1	0	D	14-12	Rocky	Chestnut	Benicia	Nathan	Luk	Lowell
+boys	157	28	Champ. Round 1	0	F	10-4	Alexander	Yu	California  (San Ramon)	Kaiden	Stewart	Vacaville
+boys	157	29	Champ. Round 1	0	F	3-0	Koah	Capri	Ukiah	Zafir	Rahman	Foothill  (Pleasanton)
+boys	157	30	Champ. Round 1	0	F	6-1	Jesus	Garcia	Ukiah B	Kai	Probst	Terra Linda
+boys	157	31	Champ. Round 1	0	F	3-0	Eli	Chommanard	Sacred Heart Cathedral Prep	Connor	Atkinson	Amador Valley
+boys	157	32	Champ. Round 1	0	F	3-0	Blake	Nelson	Ukiah B	Justin	Beucler	Alhambra  (Martinez)
+boys	157	115	Champ. Round 2	0	F	12-3	Cael	Staggs	Mcqueen	Eli	Slaughter	Fernley
+boys	157	116	Champ. Round 2	0	F	3-0	Valentino	Lopez	Pioneer  (Woodland)	Adam	Awad	Amador Valley
+boys	157	117	Champ. Round 2	0	F	6-1	Jake	Briggs	Casa Grande	Rocky	Chestnut	Benicia
+boys	157	118	Champ. Round 2	0	F	3-0	Alexander	Yu	California  (San Ramon)	Anthony	Oda	Archbishop Riordan
+boys	157	119	Champ. Round 2	0	F	15-1	Jesus	Garcia	Ukiah B	Hamish	Johnson	Vintage
+boys	157	120	Champ. Round 2	0	F	6-2	James	Newton-Busalacchi	El Camino  (South San Francisco)	Blake	Nelson	Ukiah B
+boys	157	121	Cons. Round 1	1	F	4-0	Matthew	Foley	Mcqueen	Nathan	Luk	Lowell
+boys	157	221	Quarterfinal	0	F	24-3	Cael	Staggs	Mcqueen	Valentino	Lopez	Pioneer  (Woodland)
+boys	157	222	Quarterfinal	0	D	12-10	Jake	Briggs	Casa Grande	Alexander	Yu	California  (San Ramon)
+boys	157	223	Quarterfinal	0	F	3-0	Jesus	Garcia	Ukiah B	Koah	Capri	Ukiah
+boys	157	224	Quarterfinal	0	F	14-2	James	Newton-Busalacchi	El Camino  (South San Francisco)	Eli	Chommanard	Sacred Heart Cathedral Prep
+boys	157	225	Cons. Round 2	1	F	3-0	Eli	Slaughter	Fernley	Adam	Awad	Amador Valley
+boys	157	226	Cons. Round 2	1	INJ	0-0	Rocky	Chestnut	Benicia	Anthony	Oda	Archbishop Riordan
+boys	157	229	Cons. Round 2	1	F	10-0	Alan	Mendieta	Vintage	Nathan	Battugs	El Cerrito
+boys	157	230	Cons. Round 2	1	F	11-11	Matthew	Foley	Mcqueen	Kaiden	Stewart	Vacaville
+boys	157	231	Cons. Round 2	1	T	18-3	Zafir	Rahman	Foothill  (Pleasanton)	Kai	Probst	Terra Linda
+boys	157	232	Cons. Round 2	1	F	0-3	Justin	Beucler	Alhambra  (Martinez)	Connor	Atkinson	Amador Valley
+boys	157	300	Semifinal	0	F	9-2	Cael	Staggs	Mcqueen	Jake	Briggs	Casa Grande
+boys	157	301	Semifinal	0	F	16-8	James	Newton-Busalacchi	El Camino  (South San Francisco)	Jesus	Garcia	Ukiah B
+boys	157	302	Cons. Round 3	1	T	15-0	Alexander	Yu	California  (San Ramon)	Valentino	Lopez	Pioneer  (Woodland)
+boys	157	303	Cons. Round 3	1	F	9-2	Koah	Capri	Ukiah	Eli	Chommanard	Sacred Heart Cathedral Prep
+boys	157	304	Cons. Round 3	1	F	10-1	Eli	Slaughter	Fernley	Rocky	Chestnut	Benicia
+boys	157	305	Cons. Round 3	1	INJ	0-0	Hamish	Johnson	Vintage	Blake	Nelson	Ukiah B
+boys	157	306	Cons. Round 3	1	T	19-3	Matthew	Foley	Mcqueen	Alan	Mendieta	Vintage
+boys	157	307	Cons. Round 3	1	F	19-4	Zafir	Rahman	Foothill  (Pleasanton)	Justin	Beucler	Alhambra  (Martinez)
+boys	157	373	1st Place Match	0	F	5-7	Cael	Staggs	Mcqueen	James	Newton-Busalacchi	El Camino  (South San Francisco)
+boys	157	374	3rd Place Match	1	F	3-0	Jesus	Garcia	Ukiah B	Jake	Briggs	Casa Grande
+boys	157	375	5th Place Match	1	D	15-8	Alexander	Yu	California  (San Ramon)	Koah	Capri	Ukiah
+boys	157	376	7th Place Match	1	F	3-1	Valentino	Lopez	Pioneer  (Woodland)	Eli	Chommanard	Sacred Heart Cathedral Prep
+boys	157	377	Consolation 1st	1	M	13-1	Hamish	Johnson	Vintage	Eli	Slaughter	Fernley
+boys	157	378	Consolation 1st	1	F	5-10	Matthew	Foley	Mcqueen	Zafir	Rahman	Foothill  (Pleasanton)
+boys	165	33	Champ. Round 1	0	D	6-4	Joel	Chappel	Ukiah B	Hector	Torres	Washington  (Fremont)
+boys	165	34	Champ. Round 1	0	M	13-0	Alex	Maier	Ukiah	Luka	Koppel	Amador Valley
+boys	165	35	Champ. Round 1	0	F	6-0	Xander	Hsu doo	Lowell	Kylan	Sommer	Terra Linda
+boys	165	36	Champ. Round 1	0	F	3-0	Cole	Atkinson	Mcqueen	Ryan	(xuan) Ouyang	California  (San Ramon)
+boys	165	37	Champ. Round 1	0	F	3-0	Jayden	Scripilliti	Fernley	Ian	Johnston	Pioneer  (Woodland)
+boys	165	38	Champ. Round 1	0	M	24-16	Kai	Roldan	Washington  (Fremont)	Steve	Kent	Vacaville
+boys	165	39	Champ. Round 1	0	F	3-1	Rocco	Caputi	Chesterton Academy of St. Serra	Hunter	Arndt	Petaluma High Shcool
+boys	165	122	Champ. Round 2	0	F	3-0	Isaid	Solis	Fernley	Nicholas	Berkowitz	Redwood -Larkspur
+boys	165	123	Champ. Round 2	0	T	17-0	Alex	Maier	Ukiah	Joel	Chappel	Ukiah B
+boys	165	124	Champ. Round 2	0	M	19-7	Samuel	Armerding	Monte Vista  (Danville)	Cole	Atkinson	Mcqueen
+boys	165	125	Champ. Round 2	0	F	13-2	Lucas	Valdez	El Camino  (South San Francisco)	Jayden	Scripilliti	Fernley
+boys	165	126	Champ. Round 2	0	D	6-2	Adrian	Yeom	Amador Valley	Charles	Seraphine	Redwood -Larkspur
+boys	165	127	Champ. Round 2	0	F	6-0	Rocco	Caputi	Chesterton Academy of St. Serra	Kai	Roldan	Washington  (Fremont)
+boys	165	128	Champ. Round 2	0	T	15-0	Darren	Brooks	Mcqueen	Benny	Martin	Casa Grande
+boys	165	129	Cons. Round 1	1	M	16-8	Hector	Torres	Washington  (Fremont)	Luka	Koppel	Amador Valley
+boys	165	130	Cons. Round 1	1	D	12-9	Steve	Kent	Vacaville	Hunter	Arndt	Petaluma High Shcool
+boys	165	233	Quarterfinal	0	F	13-0	Isaid	Solis	Fernley	Alex	Maier	Ukiah
+boys	165	234	Quarterfinal	0	F	3-0	Samuel	Armerding	Monte Vista  (Danville)	Xander	Hsu doo	Lowell
+boys	165	235	Quarterfinal	0	F	13-2	Lucas	Valdez	El Camino  (South San Francisco)	Adrian	Yeom	Amador Valley
+boys	165	236	Quarterfinal	0	F	7-0	Darren	Brooks	Mcqueen	Rocco	Caputi	Chesterton Academy of St. Serra
+boys	165	237	Cons. Round 2	1	M	9-0	Joel	Chappel	Ukiah B	Nicholas	Berkowitz	Redwood -Larkspur
+boys	165	239	Cons. Round 2	1	M	12-4	Charles	Seraphine	Redwood -Larkspur	Jayden	Scripilliti	Fernley
+boys	165	240	Cons. Round 2	1	M	15-1	Kai	Roldan	Washington  (Fremont)	Benny	Martin	Casa Grande
+boys	165	241	Cons. Round 2	1	F	4-3	Kylan	Sommer	Terra Linda	Ryan	(xuan) Ouyang	California  (San Ramon)
+boys	165	308	Semifinal	0	F	11-2	Samuel	Armerding	Monte Vista  (Danville)	Isaid	Solis	Fernley
+boys	165	309	Semifinal	0	T	18-2	Darren	Brooks	Mcqueen	Lucas	Valdez	El Camino  (South San Francisco)
+boys	165	310	Cons. Round 3	1	D	6-0	Xander	Hsu doo	Lowell	Alex	Maier	Ukiah
+boys	165	311	Cons. Round 3	1	D	8-4	Adrian	Yeom	Amador Valley	Rocco	Caputi	Chesterton Academy of St. Serra
+boys	165	312	Cons. Round 3	1	F	7-0	Cole	Atkinson	Mcqueen	Joel	Chappel	Ukiah B
+boys	165	313	Cons. Round 3	1	F	3-0	Charles	Seraphine	Redwood -Larkspur	Kai	Roldan	Washington  (Fremont)
+boys	165	314	Cons. Round 3	1	F	6-3	Hector	Torres	Washington  (Fremont)	Kylan	Sommer	Terra Linda
+boys	165	315	Cons. Round 3	1	F	11-0	Steve	Kent	Vacaville	Ian	Johnston	Pioneer  (Woodland)
+boys	165	379	1st Place Match	0	D	14-10	Samuel	Armerding	Monte Vista  (Danville)	Darren	Brooks	Mcqueen
+boys	165	380	3rd Place Match	1	F	0-0	Isaid	Solis	Fernley	Lucas	Valdez	El Camino  (South San Francisco)
+boys	165	381	5th Place Match	1	M	13-3	Adrian	Yeom	Amador Valley	Xander	Hsu doo	Lowell
+boys	165	382	7th Place Match	1	F	0-1	Alex	Maier	Ukiah	Rocco	Caputi	Chesterton Academy of St. Serra
+boys	165	383	Consolation 1st	1	F	3-0	Cole	Atkinson	Mcqueen	Charles	Seraphine	Redwood -Larkspur
+boys	165	384	Consolation 1st	1	T	16-1	Steve	Kent	Vacaville	Hector	Torres	Washington  (Fremont)
+boys	175	56	Champ. Round 1	0	F	5-0	Jayse	Jones	Fernley	Vincent	Becker	Foothill  (Pleasanton)
+boys	175	57	Champ. Round 1	0	F	13-2	Lucas	Heiman	Casa Grande	Mason	Chappell	Petaluma High Shcool
+boys	175	58	Champ. Round 1	0	F	3-0	Noah	Holley	Casa Grande	Jack	Bailey	Alhambra  (Martinez)
+boys	175	59	Champ. Round 1	0	F	11-0	Gabe	Ingraham	Vacaville	Nicolas	Arnold	San Marin
+boys	175	60	Champ. Round 1	0	T	17-0	Aiden	Kight	Monte Vista  (Danville)	Miguel	Castaneda-alcanzar	Pioneer  (Woodland)
+boys	175	61	Champ. Round 1	0	D	8-7	Oskar	Orr	Miramonte	Connor	Mcneil	Ukiah B
+boys	175	62	Champ. Round 1	0	F	11-5	Jeremiah	Reedy	Ukiah B	Tysin	Costella	Vintage
+boys	175	63	Champ. Round 1	0	F	3-0	Trent	Christensen	Ukiah	Kendrick	Palacios	Archbishop Riordan
+boys	175	149	Quarterfinal	0	INJ	0-0	Jayse	Jones	Fernley	Lucas	Heiman	Casa Grande
+boys	175	150	Quarterfinal	0	F	6-1	Noah	Holley	Casa Grande	Gabe	Ingraham	Vacaville
+boys	175	151	Quarterfinal	0	D	9-6	Aiden	Kight	Monte Vista  (Danville)	Oskar	Orr	Miramonte
+boys	175	152	Quarterfinal	0	F	8-1	Trent	Christensen	Ukiah	Jeremiah	Reedy	Ukiah B
+boys	175	153	Cons. Round 1	1	F	11-2	Vincent	Becker	Foothill  (Pleasanton)	Mason	Chappell	Petaluma High Shcool
+boys	175	154	Cons. Round 1	1	D	7-2	Jack	Bailey	Alhambra  (Martinez)	Nicolas	Arnold	San Marin
+boys	175	155	Cons. Round 1	1	FF	0-0	Miguel	Castaneda-alcanzar	Pioneer  (Woodland)	Connor	Mcneil	Ukiah B
+boys	175	156	Cons. Round 1	1	F	3-0	Tysin	Costella	Vintage	Kendrick	Palacios	Archbishop Riordan
+boys	175	252	Cons. Round 2	1	DQ	0-0	Jeremiah	Reedy	Ukiah B	Vincent	Becker	Foothill  (Pleasanton)
+boys	175	253	Cons. Round 2	1	F	7-0	Oskar	Orr	Miramonte	Jack	Bailey	Alhambra  (Martinez)
+boys	175	254	Cons. Round 2	1	T	17-2	Gabe	Ingraham	Vacaville	Miguel	Castaneda-alcanzar	Pioneer  (Woodland)
+boys	175	255	Cons. Round 2	1	INJ	0-0	Tysin	Costella	Vintage	Lucas	Heiman	Casa Grande
+boys	175	328	Semifinal	0	M	14-3	Noah	Holley	Casa Grande	Jayse	Jones	Fernley
+boys	175	329	Semifinal	0	M	16-3	Trent	Christensen	Ukiah	Aiden	Kight	Monte Vista  (Danville)
+boys	175	330	Cons. Semi	1	M	12-1	Oskar	Orr	Miramonte	Jeremiah	Reedy	Ukiah B
+boys	175	331	Cons. Semi	1	F	8-6	Gabe	Ingraham	Vacaville	Tysin	Costella	Vintage
+boys	175	397	1st Place Match	0	D	8-5	Trent	Christensen	Ukiah	Noah	Holley	Casa Grande
+boys	175	398	3rd Place Match	1	D	11-9	Jayse	Jones	Fernley	Aiden	Kight	Monte Vista  (Danville)
+boys	175	399	5th Place Match	1	F	9-2	Gabe	Ingraham	Vacaville	Oskar	Orr	Miramonte
+boys	175	400	7th Place Match	1	T	16-0	Tysin	Costella	Vintage	Jeremiah	Reedy	Ukiah B
+boys	190	64	Champ. Round 1	0	F	5-0	Blake	Christensen	Ukiah	Samuel	Arvelo	Foothill  (Pleasanton)
+boys	190	65	Champ. Round 1	0	F	11-0	Alex	Davis	Fernley	Roman	Chicatti	Vintage
+boys	190	66	Champ. Round 1	0	F	10-1	Isaac	Martin	Casa Grande	Guy	Hribar	Tamalpais
+boys	190	67	Champ. Round 1	0	F	8-3	Kade	Gregory	Amador Valley	Kevin	Jia	Archbishop Riordan
+boys	190	68	Champ. Round 1	0	M	14-2	Davit	Baghdasaryan	Amador Valley	Eli	Fogel	Liberty
+boys	190	69	Champ. Round 1	0	T	16-1	Nathaniel	Trujillo	Benicia	Dylan	Wensloff	Petaluma High Shcool
+boys	190	70	Champ. Round 1	0	F	9-0	Travis	Boisa	Mcqueen	Lucas	Simonton	Tamalpais
+boys	190	71	Champ. Round 1	0	T	15-0	Drake	Smith	Monte Vista  (Danville)	Donald	Cifuentes	Terra Linda
+boys	190	157	Quarterfinal	0	F	7-0	Blake	Christensen	Ukiah	Alex	Davis	Fernley
+boys	190	158	Quarterfinal	0	T	20-3	Isaac	Martin	Casa Grande	Kade	Gregory	Amador Valley
+boys	190	159	Quarterfinal	0	F	10-1	Davit	Baghdasaryan	Amador Valley	Nathaniel	Trujillo	Benicia
+boys	190	160	Quarterfinal	0	F	12-6	Drake	Smith	Monte Vista  (Danville)	Travis	Boisa	Mcqueen
+boys	190	161	Cons. Round 1	1	M	9-0	Roman	Chicatti	Vintage	Samuel	Arvelo	Foothill  (Pleasanton)
+boys	190	162	Cons. Round 1	1	INJ	0-0	Guy	Hribar	Tamalpais	Kevin	Jia	Archbishop Riordan
+boys	190	163	Cons. Round 1	1	F	13-0	Eli	Fogel	Liberty	Dylan	Wensloff	Petaluma High Shcool
+boys	190	164	Cons. Round 1	1	F	6-1	Donald	Cifuentes	Terra Linda	Lucas	Simonton	Tamalpais
+boys	190	256	Cons. Round 2	1	F	13-1	Travis	Boisa	Mcqueen	Roman	Chicatti	Vintage
+boys	190	257	Cons. Round 2	1	F	5-6	Guy	Hribar	Tamalpais	Nathaniel	Trujillo	Benicia
+boys	190	258	Cons. Round 2	1	F	6-0	Eli	Fogel	Liberty	Kade	Gregory	Amador Valley
+boys	190	259	Cons. Round 2	1	D	9-5	Donald	Cifuentes	Terra Linda	Alex	Davis	Fernley
+boys	190	332	Semifinal	0	F	4-1	Blake	Christensen	Ukiah	Isaac	Martin	Casa Grande
+boys	190	333	Semifinal	0	F	6-0	Drake	Smith	Monte Vista  (Danville)	Davit	Baghdasaryan	Amador Valley
+boys	190	334	Cons. Semi	1	INJ	0-0	Travis	Boisa	Mcqueen	Guy	Hribar	Tamalpais
+boys	190	335	Cons. Semi	1	INJ	0-0	Eli	Fogel	Liberty	Donald	Cifuentes	Terra Linda
+boys	190	401	1st Place Match	0	M	12-0	Blake	Christensen	Ukiah	Drake	Smith	Monte Vista  (Danville)
+boys	190	402	3rd Place Match	1	D	11-10	Isaac	Martin	Casa Grande	Davit	Baghdasaryan	Amador Valley
+boys	190	403	5th Place Match	1	D	8-3	Eli	Fogel	Liberty	Travis	Boisa	Mcqueen
+boys	215	72	Champ. Round 1	0	F	3-0	Nolan	Mcneil	Ukiah	Jonah	Castro	California  (San Ramon)
+boys	215	73	Champ. Round 1	0	F	2-3	Nate	Ouellette	Amador Valley	An	Nguyen	Archbishop Riordan
+boys	215	74	Champ. Round 1	0	F	3-0	Landon	Pearce	San Marin	Colton	Perrault	Vacaville
+boys	215	75	Champ. Round 1	0	F	17-12	Bradley	Galang	El Camino  (South San Francisco)	Matthew	Mcdowell	Fernley
+boys	215	76	Champ. Round 1	0	F	9-2	Dylan	G Hayes	Tamalpais	Andrew	Anderson	Vacaville
+boys	215	165	Quarterfinal	0	F	9-0	Nolan	Mcneil	Ukiah	Max	Torres	Fernley
+boys	215	166	Quarterfinal	0	F	3-0	Nate	Ouellette	Amador Valley	Sergio	Dominguez	Ukiah B
+boys	215	167	Quarterfinal	0	F	10-3	Landon	Pearce	San Marin	Nowell	Cabrales	Foothill  (Pleasanton)
+boys	215	168	Quarterfinal	0	F	3-1	Dylan	G Hayes	Tamalpais	Bradley	Galang	El Camino  (South San Francisco)
+boys	215	169	Cons. Round 1	1	D	8-5	Matthew	Mcdowell	Fernley	Andrew	Anderson	Vacaville
+boys	215	260	Cons. Round 2	1	F	6-0	Bradley	Galang	El Camino  (South San Francisco)	Jonah	Castro	California  (San Ramon)
+boys	215	261	Cons. Round 2	1	F	4-0	Nowell	Cabrales	Foothill  (Pleasanton)	An	Nguyen	Archbishop Riordan
+boys	215	262	Cons. Round 2	1	D	7-0	Sergio	Dominguez	Ukiah B	Colton	Perrault	Vacaville
+boys	215	263	Cons. Round 2	1	INJ	0-0	Matthew	Mcdowell	Fernley	Max	Torres	Fernley
+boys	215	336	Semifinal	0	D	7-2	Nolan	Mcneil	Ukiah	Nate	Ouellette	Amador Valley
+boys	215	337	Semifinal	0	F	3-0	Dylan	G Hayes	Tamalpais	Landon	Pearce	San Marin
+boys	215	338	Cons. Semi	1	F	15-1	Bradley	Galang	El Camino  (South San Francisco)	Nowell	Cabrales	Foothill  (Pleasanton)
+boys	215	339	Cons. Semi	1	F	3-0	Sergio	Dominguez	Ukiah B	Matthew	Mcdowell	Fernley
+boys	215	405	1st Place Match	0	D	16-9	Dylan	G Hayes	Tamalpais	Nolan	Mcneil	Ukiah
+boys	215	406	3rd Place Match	1	F	5-0	Landon	Pearce	San Marin	Nate	Ouellette	Amador Valley
+boys	215	407	5th Place Match	1	F	6-0	Bradley	Galang	El Camino  (South San Francisco)	Sergio	Dominguez	Ukiah B
+boys	215	408	7th Place Match	1	F	9-0	Matthew	Mcdowell	Fernley	Nowell	Cabrales	Foothill  (Pleasanton)
+boys	285	77	Champ. Round 1	0	F	3-0	Logan	Houck	Liberty	Nathaniel	Sampior-Davis	Sacred Heart Cathedral Prep
+boys	285	78	Champ. Round 1	0	F	8-5	Miro	Salvado	San Marin	Bobby	Hribar	Tamalpais
+boys	285	170	Quarterfinal	0	F	9-6	Koen	Kreller	Fernley	Logan	Houck	Liberty
+boys	285	171	Quarterfinal	0	F	2-3	David	Coronado	San Marin	Ihsan	Zghoul	Monte Vista  (Danville)
+boys	285	172	Quarterfinal	0	F	3-0	Davian	Martinez Bejarano	El Camino  (South San Francisco)	Miro	Salvado	San Marin
+boys	285	173	Quarterfinal	0	F	12-3	Trayvon	Mcneil	Ukiah	Jeremiah	Fanene	Mcqueen
+boys	285	264	Cons. Round 2	1	F	2-0	Jeremiah	Fanene	Mcqueen	Nathaniel	Sampior-Davis	Sacred Heart Cathedral Prep
+boys	285	265	Cons. Round 2	1	F	7-0	Ihsan	Zghoul	Monte Vista  (Danville)	Bobby	Hribar	Tamalpais
+boys	285	340	Semifinal	0	F	15-5	Koen	Kreller	Fernley	David	Coronado	San Marin
+boys	285	341	Semifinal	0	D	10-5	Davian	Martinez Bejarano	El Camino  (South San Francisco)	Trayvon	Mcneil	Ukiah
+boys	285	342	Cons. Semi	1	F	2-1	Jeremiah	Fanene	Mcqueen	Miro	Salvado	San Marin
+boys	285	343	Cons. Semi	1	F	7-1	Logan	Houck	Liberty	Ihsan	Zghoul	Monte Vista  (Danville)
+boys	285	409	1st Place Match	0	T	17-1	Davian	Martinez Bejarano	El Camino  (South San Francisco)	Koen	Kreller	Fernley
+boys	285	410	3rd Place Match	1	F	14-1	Trayvon	Mcneil	Ukiah	David	Coronado	San Marin
+boys	285	411	5th Place Match	1	F	6-0	Jeremiah	Fanene	Mcqueen	Logan	Houck	Liberty
+boys	285	412	7th Place Match	1	T	21-6	Ihsan	Zghoul	Monte Vista  (Danville)	Miro	Salvado	San Marin

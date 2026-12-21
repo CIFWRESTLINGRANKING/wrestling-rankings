@@ -1,0 +1,407 @@
+# event: Albany Girls Tournament (Albany High School, Albany)
+# date: 2026-12-05
+# source: flowrestling event-hub 16142633, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	62	Champ. Round 1	0	F	4-6	Kali	Macalino	El Camino  (South San Francisco)	Adayleen	Avalos	Heritage  (Brentwood)
+girls	100	63	Champ. Round 1	0	F	3-0	REBEKAH	GUTIERREZ	College Park	Madison	Bajarias	Dublin
+girls	100	64	Champ. Round 1	0	F	8-3	Isabelle	Griffin	California  (San Ramon)	Isabel	Oh	Acalanes
+girls	100	233	Quarterfinal	0	F	6-0	Julianna	Rodriguez	Clayton Valley School	Kali	Macalino	El Camino  (South San Francisco)
+girls	100	234	Quarterfinal	0	F	11-0	REBEKAH	GUTIERREZ	College Park	Crystal	Martinez Perez	Concord
+girls	100	235	Quarterfinal	0	F	7-4	Isabelle	Griffin	California  (San Ramon)	Aliyah	Marcus	Soquel
+girls	100	236	Quarterfinal	0	F	3-0	Jaime	Mosley-Calderon-Self	San Leandro	Audrey	Chu	Monte Vista  (Danville)
+girls	100	393	Cons. Round 1	1	F	3-0	Audrey	Chu	Monte Vista  (Danville)	Adayleen	Avalos	Heritage  (Brentwood)
+girls	100	394	Cons. Round 1	1	F	10-1	Aliyah	Marcus	Soquel	Madison	Bajarias	Dublin
+girls	100	395	Cons. Round 1	1	F	19-7	Crystal	Martinez Perez	Concord	Isabel	Oh	Acalanes
+girls	100	491	Cons. Round 2	1	T	19-4	Aliyah	Marcus	Soquel	Audrey	Chu	Monte Vista  (Danville)
+girls	100	492	Cons. Round 2	1	F	1-3	Crystal	Martinez Perez	Concord	Kali	Macalino	El Camino  (South San Francisco)
+girls	100	617	Semifinal	0	F	8-7	REBEKAH	GUTIERREZ	College Park	Julianna	Rodriguez	Clayton Valley School
+girls	100	618	Semifinal	0	F	8-1	Jaime	Mosley-Calderon-Self	San Leandro	Isabelle	Griffin	California  (San Ramon)
+girls	100	619	Cons. Semi	1	F	3-0	Julianna	Rodriguez	Clayton Valley School	Aliyah	Marcus	Soquel
+girls	100	620	Cons. Semi	1	F	3-0	Isabelle	Griffin	California  (San Ramon)	Crystal	Martinez Perez	Concord
+girls	100	728	1st Place Match	0	F	3-0	Jaime	Mosley-Calderon-Self	San Leandro	REBEKAH	GUTIERREZ	College Park
+girls	100	729	3rd Place Match	1	F	8-0	Isabelle	Griffin	California  (San Ramon)	Julianna	Rodriguez	Clayton Valley School
+girls	100	730	5th Place Match	1	T	18-3	Aliyah	Marcus	Soquel	Crystal	Martinez Perez	Concord
+girls	105	36	Champ. Round 1	0	F	3-0	Charlie	Murphy	Tamalpais	Linsey	Dang	Clayton Valley School
+girls	105	37	Champ. Round 1	0	F	9-0	Sienna	Horger	Tamalpais	Hayley	Biasbas	Castro Valley
+girls	105	38	Champ. Round 1	0	F	7-0	Nylah	Puccetti	Rancho Cotate	Lily	Houle	Livermore
+girls	105	240	Champ. Round 2	0	F	3-0	Cali	Courteau	California  (San Ramon)	Mailena	Yang	Campolindo
+girls	105	241	Champ. Round 2	0	F	2-3	Jayla	Kluver	Concord	Charlie	Murphy	Tamalpais
+girls	105	242	Champ. Round 2	0	F	3-0	Nesie	Chun	El Cerrito	Ava	Polaco	Berkeley
+girls	105	243	Champ. Round 2	0	F	3-0	Liliana	Trujillo	Heritage  (Brentwood)	Rylee	Asamoto	Soquel
+girls	105	244	Champ. Round 2	0	F	9-7	Nyeuara	Jenkins-Ganter	Pittsburg Senior	Sienna	Horger	Tamalpais
+girls	105	245	Champ. Round 2	0	T	16-1	Aislyn	Yuen	George Washington	Nylah	Puccetti	Rancho Cotate
+girls	105	246	Champ. Round 2	0	F	10-8	Gwyneth	Lee	Acalanes	Blair	Mays	Vintage
+girls	105	247	Champ. Round 2	0	F	6-1	Alex	Taylor	Monte Vista  (Danville)	Kelly	Chau	Dougherty Valley
+girls	105	410	Quarterfinal	0	M	15-2	Cali	Courteau	California  (San Ramon)	Jayla	Kluver	Concord
+girls	105	411	Quarterfinal	0	F	3-0	Liliana	Trujillo	Heritage  (Brentwood)	Nesie	Chun	El Cerrito
+girls	105	412	Quarterfinal	0	F	3-0	Nyeuara	Jenkins-Ganter	Pittsburg Senior	Aislyn	Yuen	George Washington
+girls	105	413	Quarterfinal	0	F	3-0	Alex	Taylor	Monte Vista  (Danville)	Gwyneth	Lee	Acalanes
+girls	105	414	Cons. Round 2	1	D	7-0	Linsey	Dang	Clayton Valley School	Blair	Mays	Vintage
+girls	105	415	Cons. Round 2	1	D	8-1	Rylee	Asamoto	Soquel	Hayley	Biasbas	Castro Valley
+girls	105	416	Cons. Round 2	1	F	3-0	Ava	Polaco	Berkeley	Lily	Houle	Livermore
+girls	105	555	Semifinal	0	F	7-5	Cali	Courteau	California  (San Ramon)	Liliana	Trujillo	Heritage  (Brentwood)
+girls	105	556	Semifinal	0	M	16-7	Nyeuara	Jenkins-Ganter	Pittsburg Senior	Alex	Taylor	Monte Vista  (Danville)
+girls	105	557	Cons. Round 3	1	F	1-3	Jayla	Kluver	Concord	Nesie	Chun	El Cerrito
+girls	105	558	Cons. Round 3	1	F	12-1	Aislyn	Yuen	George Washington	Gwyneth	Lee	Acalanes
+girls	105	559	Cons. Round 3	1	F	11-0	Linsey	Dang	Clayton Valley School	Kelly	Chau	Dougherty Valley
+girls	105	560	Cons. Round 3	1	D	11-10	Sienna	Horger	Tamalpais	Nylah	Puccetti	Rancho Cotate
+girls	105	561	Cons. Round 3	1	F	7-0	Ava	Polaco	Berkeley	Rylee	Asamoto	Soquel
+girls	105	562	Cons. Round 3	1	F	14-3	Mailena	Yang	Campolindo	Charlie	Murphy	Tamalpais
+girls	105	625	Cons. Round 4	1	F	9-0	Alex	Taylor	Monte Vista  (Danville)	Jayla	Kluver	Concord
+girls	105	626	Cons. Round 4	1	T	20-4	Aislyn	Yuen	George Washington	Liliana	Trujillo	Heritage  (Brentwood)
+girls	105	627	Cons. Round 4	1	F	3-0	Sienna	Horger	Tamalpais	Linsey	Dang	Clayton Valley School
+girls	105	628	Cons. Round 4	1	F	4-0	Ava	Polaco	Berkeley	Mailena	Yang	Campolindo
+girls	105	734	1st Place Match	0	F	3-0	Cali	Courteau	California  (San Ramon)	Nyeuara	Jenkins-Ganter	Pittsburg Senior
+girls	105	735	3rd Place Match	1	F	7-0	Alex	Taylor	Monte Vista  (Danville)	Aislyn	Yuen	George Washington
+girls	105	736	5th Place Match	1	F	9-0	Liliana	Trujillo	Heritage  (Brentwood)	Jayla	Kluver	Concord
+girls	105	737	Consolation 1st	1	F	7-3	Ava	Polaco	Berkeley	Sienna	Horger	Tamalpais
+girls	110	65	Champ. Round 1	0	F	6-5	Alessandra	Carmona	Alhambra  (Martinez)	Abigail	Ortiz Meza	Napa
+girls	110	66	Champ. Round 1	0	F	3-0	Madison	Pareja	San Lorenzo	Ilyanna	Davis	Dublin
+girls	110	67	Champ. Round 1	0	F	6-3	Leatata	Simmons	Heritage  (Brentwood)	Ayla	Tyler	Spanish Springs
+girls	110	237	Quarterfinal	0	F	7-0	Alessandra	Carmona	Alhambra  (Martinez)	Ashlynn	Wang	Alameda High School
+girls	110	238	Quarterfinal	0	F	6-0	Eleni	Cosico	El Camino  (South San Francisco)	Madison	Pareja	San Lorenzo
+girls	110	239	Quarterfinal	0	F	3-0	Zoe	Russey	Alhambra  (Martinez)	Leatata	Simmons	Heritage  (Brentwood)
+girls	110	396	Cons. Round 1	1	F	10-1	Leatata	Simmons	Heritage  (Brentwood)	Abigail	Ortiz Meza	Napa
+girls	110	397	Cons. Round 1	1	MF	0-0	Ayla	Tyler	Spanish Springs	Ashlynn	Wang	Alameda High School
+girls	110	493	Cons. Round 2	1	F	8-8	Leatata	Simmons	Heritage  (Brentwood)	Madison	Pareja	San Lorenzo
+girls	110	494	Cons. Round 2	1	F	13-6	Ilyanna	Davis	Dublin	Ayla	Tyler	Spanish Springs
+girls	110	621	Semifinal	0	F	3-0	Alessandra	Carmona	Alhambra  (Martinez)	Danica	Ponce	San Leandro
+girls	110	622	Semifinal	0	F	11-3	Eleni	Cosico	El Camino  (South San Francisco)	Zoe	Russey	Alhambra  (Martinez)
+girls	110	623	Cons. Semi	1	F	10-0	Leatata	Simmons	Heritage  (Brentwood)	Danica	Ponce	San Leandro
+girls	110	624	Cons. Semi	1	F	7-0	Zoe	Russey	Alhambra  (Martinez)	Ilyanna	Davis	Dublin
+girls	110	731	1st Place Match	0	F	3-0	Eleni	Cosico	El Camino  (South San Francisco)	Alessandra	Carmona	Alhambra  (Martinez)
+girls	110	732	3rd Place Match	1	F	3-1	Zoe	Russey	Alhambra  (Martinez)	Leatata	Simmons	Heritage  (Brentwood)
+girls	110	733	5th Place Match	1	M	12-3	Danica	Ponce	San Leandro	Ilyanna	Davis	Dublin
+girls	115	39	Champ. Round 1	0	F	3-0	Arden	Galante	Vintage	Charlotte	McKay	Terra Linda
+girls	115	40	Champ. Round 1	0	F	6-1	Gianna	Barbieri	San Leandro	Noe	Schimek	Alhambra  (Martinez)
+girls	115	41	Champ. Round 1	0	F	5-12	Nana	Mei	Lowell	Cassandra	Santos	Novato
+girls	115	42	Champ. Round 1	0	F	7-0	winnie	O`Callaghan	Sacred Heart Cathedral Prep	Liliana	Garcia	Livermore
+girls	115	43	Champ. Round 1	0	F	3-0	Brianna	Lyster	Clayton Valley School	Annabel	Reyes	Dublin
+girls	115	44	Champ. Round 1	0	F	3-0	Kaylan	Joe	California  (San Ramon)	Emily	Somerville	Spanish Springs
+girls	115	248	Champ. Round 2	0	F	6-0	Priseya	Ornelas	Tennyson	Monica	Paz	San Leandro
+girls	115	249	Champ. Round 2	0	F	3-0	Shiori	kawaguchi	Pittsburg Senior	Arden	Galante	Vintage
+girls	115	250	Champ. Round 2	0	F	12-0	Gianna	Florence	Castro Valley	Xitlali	Mejia	Analy
+girls	115	251	Champ. Round 2	0	F	3-1	Lydia	Vimolchalao	Berean Christian	Gianna	Barbieri	San Leandro
+girls	115	252	Champ. Round 2	0	F	11-7	Grace	Cao	American	Nana	Mei	Lowell
+girls	115	253	Champ. Round 2	0	F	3-0	Brianna	Lyster	Clayton Valley School	Audrey	Lo	Alameda High School
+girls	115	417	Quarterfinal	0	F	10-0	Priseya	Ornelas	Tennyson	Shiori	kawaguchi	Pittsburg Senior
+girls	115	418	Quarterfinal	0	F	13-10	Gianna	Florence	Castro Valley	Lydia	Vimolchalao	Berean Christian
+girls	115	419	Quarterfinal	0	F	10-0	Grace	Cao	American	winnie	O`Callaghan	Sacred Heart Cathedral Prep
+girls	115	420	Quarterfinal	0	F	6-3	Kaylan	Joe	California  (San Ramon)	Brianna	Lyster	Clayton Valley School
+girls	115	421	Cons. Round 2	1	D	11-4	Charlotte	McKay	Terra Linda	Audrey	Lo	Alameda High School
+girls	115	422	Cons. Round 2	1	F	6-0	Nana	Mei	Lowell	Noe	Schimek	Alhambra  (Martinez)
+girls	115	423	Cons. Round 2	1	M	12-1	Cassandra	Santos	Novato	Gianna	Barbieri	San Leandro
+girls	115	424	Cons. Round 2	1	F	8-3	Liliana	Garcia	Livermore	Xitlali	Mejia	Analy
+girls	115	425	Cons. Round 2	1	F	6-0	Arden	Galante	Vintage	Annabel	Reyes	Dublin
+girls	115	426	Cons. Round 2	1	F	0-0	Monica	Paz	San Leandro	Emily	Somerville	Spanish Springs
+girls	115	563	Semifinal	0	F	13-1	Priseya	Ornelas	Tennyson	Gianna	Florence	Castro Valley
+girls	115	564	Semifinal	0	F	7-0	Kaylan	Joe	California  (San Ramon)	Grace	Cao	American
+girls	115	565	Cons. Round 3	1	F	3-6	Shiori	kawaguchi	Pittsburg Senior	Lydia	Vimolchalao	Berean Christian
+girls	115	566	Cons. Round 3	1	F	7-3	winnie	O`Callaghan	Sacred Heart Cathedral Prep	Brianna	Lyster	Clayton Valley School
+girls	115	567	Cons. Round 3	1	F	4-9	Liliana	Garcia	Livermore	Cassandra	Santos	Novato
+girls	115	568	Cons. Round 3	1	D	6-4	Monica	Paz	San Leandro	Arden	Galante	Vintage
+girls	115	629	Cons. Round 4	1	F	6-2	Shiori	kawaguchi	Pittsburg Senior	Grace	Cao	American
+girls	115	630	Cons. Round 4	1	F	3-0	Gianna	Florence	Castro Valley	winnie	O`Callaghan	Sacred Heart Cathedral Prep
+girls	115	631	Cons. Round 4	1	F	3-0	Nana	Mei	Lowell	Charlotte	McKay	Terra Linda
+girls	115	632	Cons. Round 4	1	F	5-6	Monica	Paz	San Leandro	Liliana	Garcia	Livermore
+girls	115	738	1st Place Match	0	F	6-0	Priseya	Ornelas	Tennyson	Kaylan	Joe	California  (San Ramon)
+girls	115	739	3rd Place Match	1	F	16-6	Shiori	kawaguchi	Pittsburg Senior	Gianna	Florence	Castro Valley
+girls	115	740	5th Place Match	1	F	3-0	Grace	Cao	American	winnie	O`Callaghan	Sacred Heart Cathedral Prep
+girls	115	741	Consolation 1st	1	F	8-7	Nana	Mei	Lowell	Monica	Paz	San Leandro
+girls	120	45	Champ. Round 1	0	F	9-5	Molly	Lloyd Hutchinson	Novato	Isabella	Lama	Alameda High School
+girls	120	46	Champ. Round 1	0	F	14-3	Brooklyn	Imelli	Spanish Springs	NATALIA	ANDRES	College Park
+girls	120	47	Champ. Round 1	0	F	3-0	Irene	Stoilova	Terra Linda	Kimberly	Gutierrez	Castro Valley
+girls	120	48	Champ. Round 1	0	D	9-3	Selena	Tirado	Windsor	Danni	Marquez	Castro Valley
+girls	120	49	Champ. Round 1	0	T	19-2	Mariah	Main	Arroyo  (San Lorenzo)	Ashlynn	Beam	Concord
+girls	120	50	Champ. Round 1	0	F	5-2	Raelene	Nadonza	El Camino  (South San Francisco)	Arianni	Martija	Pittsburg Senior
+girls	120	51	Champ. Round 1	0	F	6-0	Alexandra	Anguelouch	American	Mishell	Cardona	Abraham Lincoln (San Fran)
+girls	120	52	Champ. Round 1	0	F	3-0	Faith	McMorries	Windsor	Jasmin	Gil	Soquel
+girls	120	53	Champ. Round 1	0	F	6-1	Luz	Estrada	Mt Diablo	Brisa	Diaz-Ruiz	Soquel
+girls	120	54	Champ. Round 1	0	F	9-2	Kate	Gonzales	Maria Carrillo	Charlie	Somi	Campolindo
+girls	120	254	Champ. Round 2	0	D	12-9	Molly	Lloyd Hutchinson	Novato	Jayden	Uhl	Vintage
+girls	120	255	Champ. Round 2	0	F	7-0	Brooklyn	Imelli	Spanish Springs	Irene	Stoilova	Terra Linda
+girls	120	256	Champ. Round 2	0	F	9-3	Mariah	Main	Arroyo  (San Lorenzo)	Selena	Tirado	Windsor
+girls	120	257	Champ. Round 2	0	F	3-0	MADISON	BARRETT	College Park	Raelene	Nadonza	El Camino  (South San Francisco)
+girls	120	258	Champ. Round 2	0	F	17-7	Faith	McMorries	Windsor	Alexandra	Anguelouch	American
+girls	120	259	Champ. Round 2	0	T	20-3	Luz	Estrada	Mt Diablo	Kate	Gonzales	Maria Carrillo
+girls	120	260	Champ. Round 2	0	F	3-0	Jesirra	Persaud	Liberty	Cosette	Taylor	St Helena
+girls	120	261	Cons. Round 1	1	F	3-0	NATALIA	ANDRES	College Park	Kimberly	Gutierrez	Castro Valley
+girls	120	262	Cons. Round 1	1	F	6-3	Danni	Marquez	Castro Valley	Ashlynn	Beam	Concord
+girls	120	263	Cons. Round 1	1	F	4-0	Mishell	Cardona	Abraham Lincoln (San Fran)	Jasmin	Gil	Soquel
+girls	120	264	Cons. Round 1	1	F	3-0	Brisa	Diaz-Ruiz	Soquel	Charlie	Somi	Campolindo
+girls	120	427	Quarterfinal	0	T	15-0	Solei	Tello	Clayton Valley School	Molly	Lloyd Hutchinson	Novato
+girls	120	428	Quarterfinal	0	F	9-2	Brooklyn	Imelli	Spanish Springs	Mariah	Main	Arroyo  (San Lorenzo)
+girls	120	429	Quarterfinal	0	F	7-0	MADISON	BARRETT	College Park	Faith	McMorries	Windsor
+girls	120	430	Quarterfinal	0	F	10-0	Jesirra	Persaud	Liberty	Luz	Estrada	Mt Diablo
+girls	120	431	Cons. Round 2	1	F	10-1	Kate	Gonzales	Maria Carrillo	Isabella	Lama	Alameda High School
+girls	120	432	Cons. Round 2	1	M	13-2	NATALIA	ANDRES	College Park	Alexandra	Anguelouch	American
+girls	120	433	Cons. Round 2	1	F	18-8	Danni	Marquez	Castro Valley	Raelene	Nadonza	El Camino  (South San Francisco)
+girls	120	434	Cons. Round 2	1	F	3-0	Selena	Tirado	Windsor	Arianni	Martija	Pittsburg Senior
+girls	120	435	Cons. Round 2	1	D	4-3	Irene	Stoilova	Terra Linda	Mishell	Cardona	Abraham Lincoln (San Fran)
+girls	120	436	Cons. Round 2	1	F	7-0	Jayden	Uhl	Vintage	Brisa	Diaz-Ruiz	Soquel
+girls	120	569	Semifinal	0	D	8-5	Solei	Tello	Clayton Valley School	Brooklyn	Imelli	Spanish Springs
+girls	120	570	Semifinal	0	F	14-11	Jesirra	Persaud	Liberty	MADISON	BARRETT	College Park
+girls	120	571	Cons. Round 3	1	F	2-6	Molly	Lloyd Hutchinson	Novato	Mariah	Main	Arroyo  (San Lorenzo)
+girls	120	572	Cons. Round 3	1	F	6-0	Luz	Estrada	Mt Diablo	Faith	McMorries	Windsor
+girls	120	573	Cons. Round 3	1	F	3-0	Kate	Gonzales	Maria Carrillo	Cosette	Taylor	St Helena
+girls	120	574	Cons. Round 3	1	M	14-1	NATALIA	ANDRES	College Park	Danni	Marquez	Castro Valley
+girls	120	575	Cons. Round 3	1	M	10-0	Selena	Tirado	Windsor	Irene	Stoilova	Terra Linda
+girls	120	633	Cons. Round 4	1	F	7-0	MADISON	BARRETT	College Park	Molly	Lloyd Hutchinson	Novato
+girls	120	634	Cons. Round 4	1	D	8-5	Brooklyn	Imelli	Spanish Springs	Luz	Estrada	Mt Diablo
+girls	120	635	Cons. Round 4	1	D	7-6	NATALIA	ANDRES	College Park	Kate	Gonzales	Maria Carrillo
+girls	120	636	Cons. Round 4	1	F	6-0	Jayden	Uhl	Vintage	Selena	Tirado	Windsor
+girls	120	742	1st Place Match	0	M	10-0	Solei	Tello	Clayton Valley School	Jesirra	Persaud	Liberty
+girls	120	743	3rd Place Match	1	F	12-6	MADISON	BARRETT	College Park	Brooklyn	Imelli	Spanish Springs
+girls	120	744	5th Place Match	1	T	21-6	Luz	Estrada	Mt Diablo	Molly	Lloyd Hutchinson	Novato
+girls	120	745	Consolation 1st	1	D	11-4	Jayden	Uhl	Vintage	NATALIA	ANDRES	College Park
+girls	125	55	Champ. Round 1	0	F	6-9	Angeline	Galon	Oceana	Lilah	Voravong Nhean	Dublin
+girls	125	56	Champ. Round 1	0	F	12-1	Carlie	Wong	Berean Christian	Aubrey	Finer	Heritage  (Brentwood)
+girls	125	57	Champ. Round 1	0	T	16-1	Maya	Shu	Campolindo	Sadie	Jacobsen	Spanish Springs
+girls	125	58	Champ. Round 1	0	F	3-0	MIRABELLA	GUM	College Park	Jasmin	Garcia	Novato
+girls	125	59	Champ. Round 1	0	F	2-5	Kylie	Gutierrez	Angelo Rodriguez	Sofia	Sciortino	Rancho Cotate
+girls	125	60	Champ. Round 1	0	F	3-0	Amiyah	Simmons	Heritage  (Brentwood)	Ava	Jamison	Angelo Rodriguez
+girls	125	61	Champ. Round 1	0	F	9-3	Valerie	Rasmussen	Analy	Reva	Gupta	Dublin
+girls	125	265	Champ. Round 2	0	F	3-0	Alina	Guillen	Foothill  (Pleasanton)	Angeline	Galon	Oceana
+girls	125	266	Champ. Round 2	0	F	9-0	Carlie	Wong	Berean Christian	Mia	Passariello	Liberty
+girls	125	267	Champ. Round 2	0	T	15-0	Diana	Zarco	Livermore	Maya	Shu	Campolindo
+girls	125	268	Champ. Round 2	0	F	3-0	Johanna	Mendoza	Dougherty Valley	Natalie	Gutierrez	Castro Valley
+girls	125	269	Champ. Round 2	0	F	6-4	Kylie	Gutierrez	Angelo Rodriguez	Mariah	Lejender	El Camino  (South San Francisco)
+girls	125	270	Champ. Round 2	0	F	7-0	Emma	Benedetti	Casa Grande	Amiyah	Simmons	Heritage  (Brentwood)
+girls	125	271	Champ. Round 2	0	F	3-0	Lyla	Tillman	American	Valerie	Rasmussen	Analy
+girls	125	437	Quarterfinal	0	F	3-0	Alina	Guillen	Foothill  (Pleasanton)	Carlie	Wong	Berean Christian
+girls	125	438	Quarterfinal	0	D	7-3	Diana	Zarco	Livermore	MIRABELLA	GUM	College Park
+girls	125	439	Quarterfinal	0	F	3-0	Johanna	Mendoza	Dougherty Valley	Kylie	Gutierrez	Angelo Rodriguez
+girls	125	440	Quarterfinal	0	F	2-3	Emma	Benedetti	Casa Grande	Lyla	Tillman	American
+girls	125	441	Cons. Round 2	1	F	3-0	Lilah	Voravong Nhean	Dublin	Valerie	Rasmussen	Analy
+girls	125	442	Cons. Round 2	1	T	16-1	Amiyah	Simmons	Heritage  (Brentwood)	Aubrey	Finer	Heritage  (Brentwood)
+girls	125	443	Cons. Round 2	1	M	16-3	Mariah	Lejender	El Camino  (South San Francisco)	Sadie	Jacobsen	Spanish Springs
+girls	125	444	Cons. Round 2	1	F	10-0	Jasmin	Garcia	Novato	Natalie	Gutierrez	Castro Valley
+girls	125	445	Cons. Round 2	1	F	11-13	Maya	Shu	Campolindo	Sofia	Sciortino	Rancho Cotate
+girls	125	446	Cons. Round 2	1	F	2-0	Mia	Passariello	Liberty	Ava	Jamison	Angelo Rodriguez
+girls	125	447	Cons. Round 2	1	F	3-0	Angeline	Galon	Oceana	Reva	Gupta	Dublin
+girls	125	576	Semifinal	0	INJ	9-1	Alina	Guillen	Foothill  (Pleasanton)	Diana	Zarco	Livermore
+girls	125	577	Semifinal	0	F	16-7	Johanna	Mendoza	Dougherty Valley	Emma	Benedetti	Casa Grande
+girls	125	578	Cons. Round 3	1	F	8-13	Carlie	Wong	Berean Christian	MIRABELLA	GUM	College Park
+girls	125	579	Cons. Round 3	1	F	3-0	Lyla	Tillman	American	Kylie	Gutierrez	Angelo Rodriguez
+girls	125	580	Cons. Round 3	1	F	6-0	Amiyah	Simmons	Heritage  (Brentwood)	Lilah	Voravong Nhean	Dublin
+girls	125	581	Cons. Round 3	1	F	7-0	Mariah	Lejender	El Camino  (South San Francisco)	Jasmin	Garcia	Novato
+girls	125	582	Cons. Round 3	1	F	3-0	Angeline	Galon	Oceana	Mia	Passariello	Liberty
+girls	125	637	Cons. Round 4	1	F	2-3	Emma	Benedetti	Casa Grande	Carlie	Wong	Berean Christian
+girls	125	638	Cons. Round 4	1	FF	0-0	Lyla	Tillman	American	Diana	Zarco	Livermore
+girls	125	639	Cons. Round 4	1	F	14-3	Amiyah	Simmons	Heritage  (Brentwood)	Mariah	Lejender	El Camino  (South San Francisco)
+girls	125	640	Cons. Round 4	1	F	21-7	Angeline	Galon	Oceana	Maya	Shu	Campolindo
+girls	125	746	1st Place Match	0	F	5-4	Johanna	Mendoza	Dougherty Valley	Alina	Guillen	Foothill  (Pleasanton)
+girls	125	747	3rd Place Match	1	F	2-13	Emma	Benedetti	Casa Grande	Lyla	Tillman	American
+girls	125	748	5th Place Match	1	MF	0-0	Carlie	Wong	Berean Christian	Diana	Zarco	Livermore
+girls	125	749	Consolation 1st	1	F	3-0	Angeline	Galon	Oceana	Amiyah	Simmons	Heritage  (Brentwood)
+girls	130	1	Champ. Round 1	0	F	0-0	Adell	Anderson	San Ramon Valley	Elinor	Bajuniemi	Las Lomas
+girls	130	2	Champ. Round 1	0	F	0-0	Olivia	Gonzalez	Alameda High School	Bella	Duran	Windsor
+girls	130	3	Champ. Round 1	0	F	0-0	Mikayla	Rayrao	Angelo Rodriguez	KAYA	TAW	College Park
+girls	130	4	Champ. Round 1	0	F	0-0	Camila	Bustos	Tennyson	Pavitra	Mavuru	American
+girls	130	5	Champ. Round 1	0	F	0-0	Kivian	Gracie	Heritage  (Brentwood)	Bella	Lopez	Clayton Valley School
+girls	130	6	Champ. Round 1	0	F	0-0	Ashley	Silverman	Miramonte	MJ	Joj Calel	Dublin
+girls	130	183	Champ. Round 2	0	F	3-0	Isabella	Corea	Spanish Springs	Adell	Anderson	San Ramon Valley
+girls	130	184	Champ. Round 2	0	F	0-0	Mikayla	Rayrao	Angelo Rodriguez	Lilliana	Ramirez	Liberty
+girls	130	185	Champ. Round 2	0	F	7-0	Anvita	Maram	Dougherty Valley	Camila	Bustos	Tennyson
+girls	130	186	Champ. Round 2	0	F	7-3	Kivian	Gracie	Heritage  (Brentwood)	Bianca	Stork	Amador Valley
+girls	130	272	Cons. Round 2	1	F	0-3	Lilliana	Ramirez	Liberty	Elinor	Bajuniemi	Las Lomas
+girls	130	273	Cons. Round 2	1	D	7-3	Adell	Anderson	San Ramon Valley	KAYA	TAW	College Park
+girls	130	274	Cons. Round 2	1	F	9-3	MJ	Joj Calel	Dublin	Camila	Bustos	Tennyson
+girls	130	448	Quarterfinal	0	T	15-0	Isabella	Corea	Spanish Springs	Olivia	Gonzalez	Alameda High School
+girls	130	449	Quarterfinal	0	F	3-0	Mikayla	Rayrao	Angelo Rodriguez	Aryanna	Rivera	Clayton Valley School
+girls	130	450	Quarterfinal	0	M	15-5	Anvita	Maram	Dougherty Valley	Kivian	Gracie	Heritage  (Brentwood)
+girls	130	451	Quarterfinal	0	F	3-0	Melanie	Feng	Mills	Ashley	Silverman	Miramonte
+girls	130	452	Cons. Round 3	1	F	3-0	Lilliana	Ramirez	Liberty	Bella	Duran	Windsor
+girls	130	453	Cons. Round 3	1	F	0-3	Bella	Lopez	Clayton Valley School	Pavitra	Mavuru	American
+girls	130	454	Cons. Round 3	1	F	3-0	Bianca	Stork	Amador Valley	MJ	Joj Calel	Dublin
+girls	130	583	Cons. Round 4	1	T	19-4	Lilliana	Ramirez	Liberty	Aryanna	Rivera	Clayton Valley School
+girls	130	584	Cons. Round 4	1	F	3-0	Olivia	Gonzalez	Alameda High School	Adell	Anderson	San Ramon Valley
+girls	130	585	Cons. Round 4	1	F	9-0	Ashley	Silverman	Miramonte	Bella	Lopez	Clayton Valley School
+girls	130	586	Cons. Round 4	1	D	8-2	Kivian	Gracie	Heritage  (Brentwood)	Bianca	Stork	Amador Valley
+girls	130	701	Semifinal	0	F	3-0	Mikayla	Rayrao	Angelo Rodriguez	Isabella	Corea	Spanish Springs
+girls	130	702	Semifinal	0	F	6-0	Anvita	Maram	Dougherty Valley	Melanie	Feng	Mills
+girls	130	703	Cons. Round 5	1	F	7-0	Lilliana	Ramirez	Liberty	Olivia	Gonzalez	Alameda High School
+girls	130	704	Cons. Round 5	1	F	7-10	Kivian	Gracie	Heritage  (Brentwood)	Ashley	Silverman	Miramonte
+girls	130	750	Cons. Semi	1	T	20-3	Melanie	Feng	Mills	Lilliana	Ramirez	Liberty
+girls	130	751	Cons. Semi	1	F	8-11	Isabella	Corea	Spanish Springs	Kivian	Gracie	Heritage  (Brentwood)
+girls	130	756	1st Place Match	0	F	3-0	Mikayla	Rayrao	Angelo Rodriguez	Anvita	Maram	Dougherty Valley
+girls	130	757	3rd Place Match	1	F	3-0	Isabella	Corea	Spanish Springs	Melanie	Feng	Mills
+girls	135	12	Champ. Round 1	0	T	16-0	Maliah	Poueu Ramos	Windsor	Demi	Dixon	Dublin
+girls	135	13	Champ. Round 1	0	F	2-3	Peyton	Jodie	Clayton Valley School	Shelby	Paoli	Analy
+girls	135	14	Champ. Round 1	0	F	3-0	Victoria	Fierro Ocampo	Berkeley	Alexa	Leon Zambrano	Napa
+girls	135	15	Champ. Round 1	0	F	3-0	Jazlynn	Zhou	Lowell	Valerie	Dee	American
+girls	135	16	Champ. Round 1	0	F	13-3	Aliyah	White	Casa Grande	KAYLI	WRIGHT	College Park
+girls	135	17	Champ. Round 1	0	T	18-3	Sherry	Wu	Dublin	Mia	Stukalov	Las Lomas
+girls	135	18	Champ. Round 1	0	T	17-2	Jairha	Cardenas	Rancho Cotate	Allison	Caracamo Oliva	El Camino  (South San Francisco)
+girls	135	19	Champ. Round 1	0	T	17-2	Angelina	Schlumpberger	Albany	Mia	Weinberger	Castro Valley
+girls	135	201	Quarterfinal	0	F	11-0	Maliah	Poueu Ramos	Windsor	Peyton	Jodie	Clayton Valley School
+girls	135	202	Quarterfinal	0	F	11-2	Victoria	Fierro Ocampo	Berkeley	Jazlynn	Zhou	Lowell
+girls	135	203	Quarterfinal	0	F	6-2	Aliyah	White	Casa Grande	Sherry	Wu	Dublin
+girls	135	204	Quarterfinal	0	F	6-0	Angelina	Schlumpberger	Albany	Jairha	Cardenas	Rancho Cotate
+girls	135	205	Cons. Round 1	1	F	7-0	Demi	Dixon	Dublin	Shelby	Paoli	Analy
+girls	135	206	Cons. Round 1	1	F	6-6	Valerie	Dee	American	Alexa	Leon Zambrano	Napa
+girls	135	207	Cons. Round 1	1	F	3-0	KAYLI	WRIGHT	College Park	Mia	Stukalov	Las Lomas
+girls	135	208	Cons. Round 1	1	F	3-1	Allison	Caracamo Oliva	El Camino  (South San Francisco)	Mia	Weinberger	Castro Valley
+girls	135	381	Cons. Round 2	1	F	3-3	Jairha	Cardenas	Rancho Cotate	Demi	Dixon	Dublin
+girls	135	382	Cons. Round 2	1	F	3-0	Sherry	Wu	Dublin	Valerie	Dee	American
+girls	135	383	Cons. Round 2	1	F	0-0	Jazlynn	Zhou	Lowell	KAYLI	WRIGHT	College Park
+girls	135	384	Cons. Round 2	1	D	6-3	Peyton	Jodie	Clayton Valley School	Allison	Caracamo Oliva	El Camino  (South San Francisco)
+girls	135	471	Semifinal	0	F	3-0	Maliah	Poueu Ramos	Windsor	Victoria	Fierro Ocampo	Berkeley
+girls	135	472	Semifinal	0	M	14-5	Angelina	Schlumpberger	Albany	Aliyah	White	Casa Grande
+girls	135	473	Cons. Round 3	1	D	6-2	Sherry	Wu	Dublin	Jairha	Cardenas	Rancho Cotate
+girls	135	474	Cons. Round 3	1	F	0-0	Jazlynn	Zhou	Lowell	Peyton	Jodie	Clayton Valley School
+girls	135	595	Cons. Semi	1	F	4-3	Sherry	Wu	Dublin	Victoria	Fierro Ocampo	Berkeley
+girls	135	596	Cons. Semi	1	F	3-0	Aliyah	White	Casa Grande	Jazlynn	Zhou	Lowell
+girls	135	713	1st Place Match	0	F	4-3	Angelina	Schlumpberger	Albany	Maliah	Poueu Ramos	Windsor
+girls	135	714	3rd Place Match	1	D	12-6	Sherry	Wu	Dublin	Aliyah	White	Casa Grande
+girls	135	715	5th Place Match	1	F	3-2	Jazlynn	Zhou	Lowell	Victoria	Fierro Ocampo	Berkeley
+girls	140	7	Champ. Round 1	0	F	5-5	Mileen	Pablan	Arroyo  (San Lorenzo)	MADILYNN	TODD	College Park
+girls	140	187	Champ. Round 2	0	F	3-0	Jaycelin	Smith	Heritage  (Brentwood)	Mileen	Pablan	Arroyo  (San Lorenzo)
+girls	140	188	Champ. Round 2	0	F	9-2	Hannah	Lee	San Ramon Valley	Renata	Ortiz Cardenas	Concord
+girls	140	189	Champ. Round 2	0	F	3-0	Delaney	Gonzaga	Liberty	Ariana	Brar	Las Lomas
+girls	140	190	Champ. Round 2	0	F	13-0	Helena	Valkonen	San Leandro	Zoey	Osvald	Albany
+girls	140	191	Champ. Round 2	0	F	10-0	Amari	Simmons	Heritage  (Brentwood)	Raeann	Allen	Pittsburg Senior
+girls	140	192	Champ. Round 2	0	F	6-0	Zara	Zeidler	Casa Grande	Samantha	Gutierrez	Castro Valley
+girls	140	193	Champ. Round 2	0	F	7-0	Keyling	Chavarria	Tennyson	Eleanor	Fox	San Marin
+girls	140	194	Champ. Round 2	0	F	8-0	Essence	Abasolo	Amador Valley	Michelle	Montano-Martinez	El Camino  (South San Francisco)
+girls	140	275	Cons. Round 2	1	F	3-0	MADILYNN	TODD	College Park	Zoey	Osvald	Albany
+girls	140	455	Quarterfinal	0	F	3-0	Jaycelin	Smith	Heritage  (Brentwood)	Hannah	Lee	San Ramon Valley
+girls	140	456	Quarterfinal	0	T	17-0	Helena	Valkonen	San Leandro	Delaney	Gonzaga	Liberty
+girls	140	457	Quarterfinal	0	F	6-5	Zara	Zeidler	Casa Grande	Amari	Simmons	Heritage  (Brentwood)
+girls	140	458	Quarterfinal	0	F	9-2	Essence	Abasolo	Amador Valley	Keyling	Chavarria	Tennyson
+girls	140	459	Cons. Round 3	1	F	9-0	MADILYNN	TODD	College Park	Ariana	Brar	Las Lomas
+girls	140	460	Cons. Round 3	1	D	6-3	Renata	Ortiz Cardenas	Concord	Mileen	Pablan	Arroyo  (San Lorenzo)
+girls	140	461	Cons. Round 3	1	F	3-0	Eleanor	Fox	San Marin	Michelle	Montano-Martinez	El Camino  (South San Francisco)
+girls	140	462	Cons. Round 3	1	F	4-6	Samantha	Gutierrez	Castro Valley	Raeann	Allen	Pittsburg Senior
+girls	140	587	Cons. Round 4	1	F	5-4	Delaney	Gonzaga	Liberty	MADILYNN	TODD	College Park
+girls	140	588	Cons. Round 4	1	F	21-8	Hannah	Lee	San Ramon Valley	Renata	Ortiz Cardenas	Concord
+girls	140	589	Cons. Round 4	1	F	9-6	Keyling	Chavarria	Tennyson	Eleanor	Fox	San Marin
+girls	140	590	Cons. Round 4	1	F	3-2	Amari	Simmons	Heritage  (Brentwood)	Samantha	Gutierrez	Castro Valley
+girls	140	705	Semifinal	0	F	3-0	Jaycelin	Smith	Heritage  (Brentwood)	Helena	Valkonen	San Leandro
+girls	140	706	Semifinal	0	M	11-3	Essence	Abasolo	Amador Valley	Zara	Zeidler	Casa Grande
+girls	140	707	Cons. Round 5	1	MF	0-0	Delaney	Gonzaga	Liberty	Hannah	Lee	San Ramon Valley
+girls	140	708	Cons. Round 5	1	F	9-0	Amari	Simmons	Heritage  (Brentwood)	Keyling	Chavarria	Tennyson
+girls	140	752	Cons. Semi	1	F	7-0	Zara	Zeidler	Casa Grande	Delaney	Gonzaga	Liberty
+girls	140	753	Cons. Semi	1	FF	0-0	Amari	Simmons	Heritage  (Brentwood)	Helena	Valkonen	San Leandro
+girls	140	759	1st Place Match	0	F	7-0	Essence	Abasolo	Amador Valley	Jaycelin	Smith	Heritage  (Brentwood)
+girls	140	760	3rd Place Match	1	F	2-10	Zara	Zeidler	Casa Grande	Amari	Simmons	Heritage  (Brentwood)
+girls	140	761	5th Place Match	1	MF	0-0	Delaney	Gonzaga	Liberty	Helena	Valkonen	San Leandro
+girls	145	20	Champ. Round 1	0	F	7-0	Keirabella	Brown	Concord	Maycue	Mark	Lowell
+girls	145	21	Champ. Round 1	0	F	3-0	Ruby	Fleish	Windsor	Maya	Mullins-Thomaz	Oceana
+girls	145	22	Champ. Round 1	0	F	10-0	Zoey	Parks	Monte Vista  (Danville)	Arianna	Ricco	Analy
+girls	145	23	Champ. Round 1	0	F	7-0	Alayna	Sershen	Castro Valley	Olivia	O`Donnell	Dublin
+girls	145	24	Champ. Round 1	0	F	3-0	Emma	Fitch	Pittsburg Senior	Jazmin	Lara	Clayton Valley School
+girls	145	25	Champ. Round 1	0	D	7-0	Cayleigh	Farrar	Miramonte	Grace	Riddleberger	Vintage
+girls	145	26	Champ. Round 1	0	F	16-2	Madilyn	Koscinski	Castro Valley	Alex	Ramirez	Berean Christian
+girls	145	27	Champ. Round 1	0	F	3-0	Arielle	Zeidler	Casa Grande	Kaylin	Lindberg	Spanish Springs
+girls	145	209	Quarterfinal	0	F	18-3	Keirabella	Brown	Concord	Ruby	Fleish	Windsor
+girls	145	210	Quarterfinal	0	F	3-0	Zoey	Parks	Monte Vista  (Danville)	Alayna	Sershen	Castro Valley
+girls	145	211	Quarterfinal	0	F	10-0	Emma	Fitch	Pittsburg Senior	Cayleigh	Farrar	Miramonte
+girls	145	212	Quarterfinal	0	F	16-4	Madilyn	Koscinski	Castro Valley	Arielle	Zeidler	Casa Grande
+girls	145	213	Cons. Round 1	1	F	8-2	Maya	Mullins-Thomaz	Oceana	Maycue	Mark	Lowell
+girls	145	214	Cons. Round 1	1	F	11-2	Olivia	O`Donnell	Dublin	Arianna	Ricco	Analy
+girls	145	215	Cons. Round 1	1	F	3-0	Grace	Riddleberger	Vintage	Jazmin	Lara	Clayton Valley School
+girls	145	216	Cons. Round 1	1	F	6-0	Alex	Ramirez	Berean Christian	Kaylin	Lindberg	Spanish Springs
+girls	145	385	Cons. Round 2	1	F	1-12	Maya	Mullins-Thomaz	Oceana	Arielle	Zeidler	Casa Grande
+girls	145	386	Cons. Round 2	1	F	6-0	Cayleigh	Farrar	Miramonte	Olivia	O`Donnell	Dublin
+girls	145	387	Cons. Round 2	1	F	5-0	Alayna	Sershen	Castro Valley	Grace	Riddleberger	Vintage
+girls	145	388	Cons. Round 2	1	F	3-0	Ruby	Fleish	Windsor	Alex	Ramirez	Berean Christian
+girls	145	475	Semifinal	0	T	15-0	Keirabella	Brown	Concord	Zoey	Parks	Monte Vista  (Danville)
+girls	145	476	Semifinal	0	F	3-0	Emma	Fitch	Pittsburg Senior	Madilyn	Koscinski	Castro Valley
+girls	145	477	Cons. Round 3	1	F	3-0	Cayleigh	Farrar	Miramonte	Maya	Mullins-Thomaz	Oceana
+girls	145	478	Cons. Round 3	1	F	3-3	Ruby	Fleish	Windsor	Alayna	Sershen	Castro Valley
+girls	145	597	Cons. Semi	1	F	12-5	Zoey	Parks	Monte Vista  (Danville)	Cayleigh	Farrar	Miramonte
+girls	145	598	Cons. Semi	1	F	6-0	Ruby	Fleish	Windsor	Madilyn	Koscinski	Castro Valley
+girls	145	716	1st Place Match	0	F	5-0	Keirabella	Brown	Concord	Emma	Fitch	Pittsburg Senior
+girls	145	717	3rd Place Match	1	F	7-6	Ruby	Fleish	Windsor	Zoey	Parks	Monte Vista  (Danville)
+girls	145	718	5th Place Match	1	F	4-3	Cayleigh	Farrar	Miramonte	Madilyn	Koscinski	Castro Valley
+girls	155	8	Champ. Round 1	0	M	14-4	Jessica	Guzman Rodriguez	Concord	Chloe	Messer	Arroyo  (San Lorenzo)
+girls	155	9	Champ. Round 1	0	F	7-0	Norah	Grigsby	Heritage  (Brentwood)	Neveah	Fellows	Soquel
+girls	155	10	Champ. Round 1	0	T	17-2	Jasmine	Richardson	Maria Carrillo	Litzy	Lopez Dorantes	Rancho Cotate
+girls	155	11	Champ. Round 1	0	F	9-1	Axel	Ambrose	Castro Valley	Logahn	Boatwright	San Ramon Valley
+girls	155	195	Champ. Round 2	0	F	3-0	Amira	Tau Lagrone	Spanish Springs	Jessica	Guzman Rodriguez	Concord
+girls	155	196	Champ. Round 2	0	F	6-0	Norah	Grigsby	Heritage  (Brentwood)	Mia	Poe	San Leandro
+girls	155	197	Champ. Round 2	0	F	2-3	Alyson	Guerrero	California  (San Ramon)	Madisson	Espinoza	Napa
+girls	155	198	Champ. Round 2	0	T	17-2	Julianna	Ouye	American	Smrithi	Harishankar	Dougherty Valley
+girls	155	199	Champ. Round 2	0	F	4-3	Ariele	Guillen	Tennyson	Jasmine	Richardson	Maria Carrillo
+girls	155	200	Champ. Round 2	0	F	4-6	Selma	Steyteyieh	Vintage	Axel	Ambrose	Castro Valley
+girls	155	276	Cons. Round 2	1	F	7-3	Chloe	Messer	Arroyo  (San Lorenzo)	Madisson	Espinoza	Napa
+girls	155	277	Cons. Round 2	1	F	3-0	Logahn	Boatwright	San Ramon Valley	Smrithi	Harishankar	Dougherty Valley
+girls	155	463	Quarterfinal	0	F	4-3	Amira	Tau Lagrone	Spanish Springs	Leilani	Augusta	El Cerrito
+girls	155	464	Quarterfinal	0	F	9-1	Alyson	Guerrero	California  (San Ramon)	Norah	Grigsby	Heritage  (Brentwood)
+girls	155	465	Quarterfinal	0	F	6-3	Julianna	Ouye	American	Ariele	Guillen	Tennyson
+girls	155	466	Quarterfinal	0	F	3-0	Selma	Steyteyieh	Vintage	McKenzie	Berg	Monte Vista  (Danville)
+girls	155	467	Cons. Round 3	1	F	3-0	Mia	Poe	San Leandro	Chloe	Messer	Arroyo  (San Lorenzo)
+girls	155	468	Cons. Round 3	1	F	9-0	Jessica	Guzman Rodriguez	Concord	Neveah	Fellows	Soquel
+girls	155	469	Cons. Round 3	1	F	3-0	Axel	Ambrose	Castro Valley	Litzy	Lopez Dorantes	Rancho Cotate
+girls	155	470	Cons. Round 3	1	F	8-1	Logahn	Boatwright	San Ramon Valley	Jasmine	Richardson	Maria Carrillo
+girls	155	591	Cons. Round 4	1	F	5-3	Norah	Grigsby	Heritage  (Brentwood)	Mia	Poe	San Leandro
+girls	155	592	Cons. Round 4	1	D	7-4	Leilani	Augusta	El Cerrito	Jessica	Guzman Rodriguez	Concord
+girls	155	593	Cons. Round 4	1	F	7-1	Axel	Ambrose	Castro Valley	McKenzie	Berg	Monte Vista  (Danville)
+girls	155	594	Cons. Round 4	1	F	9-8	Ariele	Guillen	Tennyson	Logahn	Boatwright	San Ramon Valley
+girls	155	709	Semifinal	0	F	2-3	Alyson	Guerrero	California  (San Ramon)	Amira	Tau Lagrone	Spanish Springs
+girls	155	710	Semifinal	0	M	12-1	Julianna	Ouye	American	Selma	Steyteyieh	Vintage
+girls	155	711	Cons. Round 5	1	F	16-17	Leilani	Augusta	El Cerrito	Norah	Grigsby	Heritage  (Brentwood)
+girls	155	712	Cons. Round 5	1	F	4-2	Axel	Ambrose	Castro Valley	Ariele	Guillen	Tennyson
+girls	155	754	Cons. Semi	1	F	11-0	Selma	Steyteyieh	Vintage	Leilani	Augusta	El Cerrito
+girls	155	755	Cons. Semi	1	INJ	3-0	Axel	Ambrose	Castro Valley	Amira	Tau Lagrone	Spanish Springs
+girls	155	762	1st Place Match	0	F	3-0	Alyson	Guerrero	California  (San Ramon)	Julianna	Ouye	American
+girls	155	763	3rd Place Match	1	MF	0-0	Selma	Steyteyieh	Vintage	Axel	Ambrose	Castro Valley
+girls	155	764	5th Place Match	1	FF	0-0	Leilani	Augusta	El Cerrito	Amira	Tau Lagrone	Spanish Springs
+girls	170	28	Champ. Round 1	0	F	3-0	Catania	Dekeyrel	San Marin	Ariana	Vasquez	Analy
+girls	170	29	Champ. Round 1	0	F	10-0	Brooklyn	Tuttle	Heritage  (Brentwood)	Fernanda	Herrera	Arroyo  (San Lorenzo)
+girls	170	30	Champ. Round 1	0	F	7-0	Kendra	Koch	San Ramon Valley	Piper	Dodge	San Leandro
+girls	170	31	Champ. Round 1	0	F	3-0	EMILIA	MAGALLON	College Park	Abryanna	Alfaro	Santa Rosa
+girls	170	32	Champ. Round 1	0	F	12-4	Kate	Gardner	Maria Carrillo	Ruhee	Pauls	American
+girls	170	33	Champ. Round 1	0	F	6-0	Isabella	Garcia	Angelo Rodriguez	Alyssa	Gonzaga	Liberty
+girls	170	34	Champ. Round 1	0	F	5-15	Haley	Holmes	California  (San Ramon)	Alyssa	Rastarhuyeva	Berean Christian
+girls	170	35	Champ. Round 1	0	F	3-0	Sloane	Knighton	Benicia	Brooklyn	Bailey	Rancho Cotate
+girls	170	217	Quarterfinal	0	F	9-3	Catania	Dekeyrel	San Marin	Brooklyn	Tuttle	Heritage  (Brentwood)
+girls	170	218	Quarterfinal	0	F	4-3	EMILIA	MAGALLON	College Park	Kendra	Koch	San Ramon Valley
+girls	170	219	Quarterfinal	0	F	3-0	Isabella	Garcia	Angelo Rodriguez	Kate	Gardner	Maria Carrillo
+girls	170	220	Quarterfinal	0	F	3-0	Sloane	Knighton	Benicia	Haley	Holmes	California  (San Ramon)
+girls	170	221	Cons. Round 1	1	F	5-6	Fernanda	Herrera	Arroyo  (San Lorenzo)	Ariana	Vasquez	Analy
+girls	170	222	Cons. Round 1	1	F	0-3	Abryanna	Alfaro	Santa Rosa	Piper	Dodge	San Leandro
+girls	170	223	Cons. Round 1	1	F	5-3	Alyssa	Gonzaga	Liberty	Ruhee	Pauls	American
+girls	170	224	Cons. Round 1	1	F	3-0	Alyssa	Rastarhuyeva	Berean Christian	Brooklyn	Bailey	Rancho Cotate
+girls	170	389	Cons. Round 2	1	F	2-5	Haley	Holmes	California  (San Ramon)	Fernanda	Herrera	Arroyo  (San Lorenzo)
+girls	170	390	Cons. Round 2	1	F	2-3	Abryanna	Alfaro	Santa Rosa	Kate	Gardner	Maria Carrillo
+girls	170	391	Cons. Round 2	1	F	3-7	Alyssa	Gonzaga	Liberty	Kendra	Koch	San Ramon Valley
+girls	170	392	Cons. Round 2	1	F	2-3	Brooklyn	Tuttle	Heritage  (Brentwood)	Alyssa	Rastarhuyeva	Berean Christian
+girls	170	479	Semifinal	0	F	0-0	Catania	Dekeyrel	San Marin	EMILIA	MAGALLON	College Park
+girls	170	480	Semifinal	0	M	15-5	Isabella	Garcia	Angelo Rodriguez	Sloane	Knighton	Benicia
+girls	170	481	Cons. Round 3	1	F	3-0	Abryanna	Alfaro	Santa Rosa	Haley	Holmes	California  (San Ramon)
+girls	170	482	Cons. Round 3	1	F	6-0	Brooklyn	Tuttle	Heritage  (Brentwood)	Alyssa	Gonzaga	Liberty
+girls	170	599	Cons. Semi	1	F	0-0	Abryanna	Alfaro	Santa Rosa	EMILIA	MAGALLON	College Park
+girls	170	600	Cons. Semi	1	F	4-3	Brooklyn	Tuttle	Heritage  (Brentwood)	Sloane	Knighton	Benicia
+girls	170	719	1st Place Match	0	F	4-3	Catania	Dekeyrel	San Marin	Isabella	Garcia	Angelo Rodriguez
+girls	170	720	3rd Place Match	1	F	11-10	Brooklyn	Tuttle	Heritage  (Brentwood)	Abryanna	Alfaro	Santa Rosa
+girls	170	721	5th Place Match	1	INJ	0-0	Sloane	Knighton	Benicia	EMILIA	MAGALLON	College Park
+girls	190	225	Quarterfinal	0	F	4-7	Valentina	Corvinelli	Benicia	Dania	Nanez	California  (San Ramon)
+girls	190	226	Quarterfinal	0	F	6-4	Sierra	James	San Lorenzo	Briallen	Williams	Spanish Springs
+girls	190	227	Quarterfinal	0	F	3-0	Naila	James	San Lorenzo	Samara	Dhankhar	Dougherty Valley
+girls	190	228	Quarterfinal	0	F	3-0	Maya	Juarez	Amador Valley	Stephanie	Hernandez Cortez	Napa
+girls	190	483	Semifinal	0	F	5-0	Valentina	Corvinelli	Benicia	Sierra	James	San Lorenzo
+girls	190	484	Semifinal	0	F	9-0	Maya	Juarez	Amador Valley	Naila	James	San Lorenzo
+girls	190	485	Cons. Round 3	1	F	3-0	Stephanie	Hernandez Cortez	Napa	Samara	Dhankhar	Dougherty Valley
+girls	190	486	Cons. Round 3	1	F	3-0	Dania	Nanez	California  (San Ramon)	Briallen	Williams	Spanish Springs
+girls	190	601	Cons. Semi	1	D	8-6	Stephanie	Hernandez Cortez	Napa	Sierra	James	San Lorenzo
+girls	190	602	Cons. Semi	1	F	3-0	Dania	Nanez	California  (San Ramon)	Naila	James	San Lorenzo
+girls	190	722	1st Place Match	0	F	12-1	Valentina	Corvinelli	Benicia	Maya	Juarez	Amador Valley
+girls	190	723	3rd Place Match	1	F	3-0	Dania	Nanez	California  (San Ramon)	Stephanie	Hernandez Cortez	Napa
+girls	190	724	5th Place Match	1	D	7-5	Naila	James	San Lorenzo	Sierra	James	San Lorenzo
+girls	235	229	Quarterfinal	0	F	3-0	Kelailah	Johnson	Mills	Kenny	Monteleone	Tennyson
+girls	235	230	Quarterfinal	0	F	3-0	Mackenzie	Cauthen	Concord	Fauna	last	Napa
+girls	235	231	Quarterfinal	0	F	4-5	Jocelyn	Conrado-Boslar	Novato	Sophia	Bonilla	Castro Valley
+girls	235	232	Quarterfinal	0	F	8-1	Neva	Ramos	Healdsburg	Alexa	Sanchez	Rancho Cotate
+girls	235	487	Semifinal	0	F	3-0	Kelailah	Johnson	Mills	Mackenzie	Cauthen	Concord
+girls	235	488	Semifinal	0	D	7-2	Jocelyn	Conrado-Boslar	Novato	Neva	Ramos	Healdsburg
+girls	235	489	Cons. Round 3	1	MF	0-0	Sophia	Bonilla	Castro Valley	Alexa	Sanchez	Rancho Cotate
+girls	235	490	Cons. Round 3	1	F	0-0	Kenny	Monteleone	Tennyson	Fauna	last	Napa
+girls	235	603	Cons. Semi	1	F	2-3	Sophia	Bonilla	Castro Valley	Mackenzie	Cauthen	Concord
+girls	235	604	Cons. Semi	1	F	0-5	Kenny	Monteleone	Tennyson	Neva	Ramos	Healdsburg
+girls	235	725	1st Place Match	0	F	3-0	Kelailah	Johnson	Mills	Jocelyn	Conrado-Boslar	Novato
+girls	235	726	3rd Place Match	1	F	3-0	Sophia	Bonilla	Castro Valley	Kenny	Monteleone	Tennyson
+girls	235	727	5th Place Match	1	F	2-3	Neva	Ramos	Healdsburg	Mackenzie	Cauthen	Concord

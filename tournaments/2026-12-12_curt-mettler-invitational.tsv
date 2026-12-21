@@ -1,0 +1,385 @@
+# event: Curt Mettler Invitational- 2026 (Elk Grove High School, Elk Grove)
+# date: 2026-12-12
+# source: flowrestling event-hub 16353759, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106		1st Place Match	0	F	12-3	Angelo	Cruz	Folsom	Luis	Ramos	Shasta Charter
+boys	106		3rd Place Match	1	F	6-0	Aiden	Howard	Shasta	Lemar	Mehdawi	Sheldon
+boys	106		Cons. Semi	1	M	13-4	Aiden	Howard	Shasta	Morgan	Cruise	Rocklin
+boys	106		Cons. Semi	1	F	9-0	Lemar	Mehdawi	Sheldon	Yuri	Grafman	Granite Bay
+boys	106		5th Place Match	1	F	10-0	Yuri	Grafman	Granite Bay	Morgan	Cruise	Rocklin
+boys	106		Cons. Round 3	1	F	3-0	Aiden	Howard	Shasta	Christopher	Adame-Contreras	Merced
+boys	106		Cons. Round 3	1	F	6-3	Lemar	Mehdawi	Sheldon	Victor	Hernandez	Davis Senior
+boys	106		Cons. Round 2	1	F	8-0	Aiden	Howard	Shasta	Nicholas	Garcia	Elk Grove Senior
+boys	106		Cons. Round 2	1	T	15-0	Christopher	Adame-Contreras	Merced	Easton	Simms	Justin-Siena
+boys	106		Cons. Round 2	1	M	11-0	Lemar	Mehdawi	Sheldon	Henry	Smith	Casa Grande
+boys	106		Cons. Round 2	1	F	3-0	Victor	Hernandez	Davis Senior	Ibraheem	Albayati	Casa Roble
+boys	106		Semifinal	0	T	17-0	Luis	Ramos	Shasta Charter	Morgan	Cruise	Rocklin
+boys	106		Semifinal	0	T	17-2	Angelo	Cruz	Folsom	Yuri	Grafman	Granite Bay
+boys	106		Quarterfinal	0	F	7-0	Luis	Ramos	Shasta Charter	Ibraheem	Albayati	Casa Roble
+boys	106		Quarterfinal	0	D	5-0	Morgan	Cruise	Rocklin	Lemar	Mehdawi	Sheldon
+boys	106		Quarterfinal	0	F	3-0	Yuri	Grafman	Granite Bay	Christopher	Adame-Contreras	Merced
+boys	106		Quarterfinal	0	F	16-3	Angelo	Cruz	Folsom	Aiden	Howard	Shasta
+boys	106		Champ. Round 1	0	D	4-3	Ibraheem	Albayati	Casa Roble	Nicholas	Garcia	Elk Grove Senior
+boys	106		Champ. Round 1	0	F	3-0	Morgan	Cruise	Rocklin	Easton	Simms	Justin-Siena
+boys	106		Champ. Round 1	0	D	6-4	Christopher	Adame-Contreras	Merced	Henry	Smith	Casa Grande
+boys	106		Champ. Round 1	0	F	3-0	Aiden	Howard	Shasta	Victor	Hernandez	Davis Senior
+boys	113		1st Place Match	0	F	4-12	RJ	Lim	Elk Grove Junior	Yaser	Quintero	Madera
+boys	113		3rd Place Match	1	D	9-5	Noah	Silva	Bellarmine Prep (San Jose)	Vinh	Ta	Elk Grove Senior
+boys	113		Cons. Semi	1	T	15-0	Vinh	Ta	Elk Grove Senior	Lincoln	Leidecker	Rocklin
+boys	113		Cons. Semi	1	F	3-1	Noah	Silva	Bellarmine Prep (San Jose)	David	Nguyen	Bella Vista
+boys	113		5th Place Match	1	T	16-0	David	Nguyen	Bella Vista	Lincoln	Leidecker	Rocklin
+boys	113		Cons. Round 3	1	T	20-2	Lincoln	Leidecker	Rocklin	Mitchell	Danahoo	Amador
+boys	113		Cons. Round 3	1	T	15-0	David	Nguyen	Bella Vista	Raul	Ramirez	Laguna Creek H S
+boys	113		Cons. Round 2	1	F	11-7	Mitchell	Danahoo	Amador	Rian	Anonuevo	Justin-Siena
+boys	113		Cons. Round 2	1	D	8-6	Lincoln	Leidecker	Rocklin	Ryan	Pejsa	Las Plumas
+boys	113		Cons. Round 2	1	T	16-1	David	Nguyen	Bella Vista	Aiden	Trunzo	Bella Vista
+boys	113		Cons. Round 2	1	F	17-3	Raul	Ramirez	Laguna Creek H S	Walter	Kawahara	Las Lomas
+boys	113		Semifinal	0	D	9-7	Yaser	Quintero	Madera	Vinh	Ta	Elk Grove Senior
+boys	113		Semifinal	0	D	10-7	RJ	Lim	Elk Grove Junior	Noah	Silva	Bellarmine Prep (San Jose)
+boys	113		Cons. Round 1	1	F	4-6	Mitchell	Danahoo	Amador	Jacob	Baglietto	Casa Grande
+boys	113		Cons. Round 1	1	F	11-1	Lincoln	Leidecker	Rocklin	MJ	Bordenave	Granite Bay
+boys	113		Cons. Round 1	1	F	13-2	David	Nguyen	Bella Vista	Ian	Fimbres	Amador
+boys	113		Quarterfinal	0	T	20-4	Yaser	Quintero	Madera	Raul	Ramirez	Laguna Creek H S
+boys	113		Quarterfinal	0	M	15-7	Vinh	Ta	Elk Grove Senior	Aiden	Trunzo	Bella Vista
+boys	113		Quarterfinal	0	D	15-8	Noah	Silva	Bellarmine Prep (San Jose)	Ryan	Pejsa	Las Plumas
+boys	113		Quarterfinal	0	F	5-0	RJ	Lim	Elk Grove Junior	Rian	Anonuevo	Justin-Siena
+boys	113		Champ. Round 1	0	F	11-0	Yaser	Quintero	Madera	Mitchell	Danahoo	Amador
+boys	113		Champ. Round 1	0	F	3-0	Raul	Ramirez	Laguna Creek H S	Jacob	Baglietto	Casa Grande
+boys	113		Champ. Round 1	0	M	13-2	Aiden	Trunzo	Bella Vista	MJ	Bordenave	Granite Bay
+boys	113		Champ. Round 1	0	T	16-1	Vinh	Ta	Elk Grove Senior	Lincoln	Leidecker	Rocklin
+boys	113		Champ. Round 1	0	D	9-5	Noah	Silva	Bellarmine Prep (San Jose)	David	Nguyen	Bella Vista
+boys	113		Champ. Round 1	0	F	11-3	Ryan	Pejsa	Las Plumas	Ian	Fimbres	Amador
+boys	113		Champ. Round 1	0	T	20-2	RJ	Lim	Elk Grove Junior	Walter	Kawahara	Las Lomas
+boys	120		1st Place Match	0	F	9-1	Camm	Colgate	Evergreen	Danny	Longhurst	Amador
+boys	120		3rd Place Match	1	D	5-3	Jason	Liau	Bellarmine Prep (San Jose)	William	McConnell	Elk Grove Senior
+boys	120		Cons. Semi	1	F	5-2	William	McConnell	Elk Grove Senior	Cooper	Colgate	Evergreen
+boys	120		Cons. Semi	1	M	12-0	Jason	Liau	Bellarmine Prep (San Jose)	Ryu	Davis	Merced
+boys	120		5th Place Match	1	F	8-7	Cooper	Colgate	Evergreen	Ryu	Davis	Merced
+boys	120		Cons. Round 3	1	F	11-0	Cooper	Colgate	Evergreen	Lucas	Duran	Madera
+boys	120		Cons. Round 3	1	F	14-6	Jason	Liau	Bellarmine Prep (San Jose)	Morgan	Stevens	Shasta
+boys	120		Cons. Round 2	1	M	8-0	Lucas	Duran	Madera	Michael	Castillo	Sheldon
+boys	120		Cons. Round 2	1	F	9-0	Cooper	Colgate	Evergreen	MAVERICK	SHAMBLIN	Las Plumas
+boys	120		Cons. Round 2	1	F	3-0	Jason	Liau	Bellarmine Prep (San Jose)	Ty	Kelly	Bella Vista
+boys	120		Cons. Round 2	1	F	3-0	Morgan	Stevens	Shasta	Hunter	Cruise	Rocklin
+boys	120		Semifinal	0	M	14-6	Danny	Longhurst	Amador	William	McConnell	Elk Grove Senior
+boys	120		Semifinal	0	F	3-0	Camm	Colgate	Evergreen	Ryu	Davis	Merced
+boys	120		Cons. Round 1	1	F	3-0	Lucas	Duran	Madera	Julius	Jean	Merced
+boys	120		Cons. Round 1	1	F	3-0	Cooper	Colgate	Evergreen	Gabriel	Carbajal	Casa Roble
+boys	120		Cons. Round 1	1	M	10-0	Ty	Kelly	Bella Vista	Andrew	Whitacre	Casa Grande
+boys	120		Cons. Round 1	1	M	12-3	Hunter	Cruise	Rocklin	Trevor	Harris	Granite Bay
+boys	120		Quarterfinal	0	D	11-6	William	McConnell	Elk Grove Senior	Morgan	Stevens	Shasta
+boys	120		Quarterfinal	0	D	17-10	Danny	Longhurst	Amador	Jason	Liau	Bellarmine Prep (San Jose)
+boys	120		Quarterfinal	0	F	10-0	Ryu	Davis	Merced	MAVERICK	SHAMBLIN	Las Plumas
+boys	120		Quarterfinal	0	F	3-0	Camm	Colgate	Evergreen	Michael	Castillo	Sheldon
+boys	120		Champ. Round 1	0	F	13-2	Morgan	Stevens	Shasta	Julius	Jean	Merced
+boys	120		Champ. Round 1	0	T	15-0	William	McConnell	Elk Grove Senior	Lucas	Duran	Madera
+boys	120		Champ. Round 1	0	F	3-0	Danny	Longhurst	Amador	Cooper	Colgate	Evergreen
+boys	120		Champ. Round 1	0	F	12-0	Jason	Liau	Bellarmine Prep (San Jose)	Gabriel	Carbajal	Casa Roble
+boys	120		Champ. Round 1	0	T	19-3	Ryu	Davis	Merced	Andrew	Whitacre	Casa Grande
+boys	120		Champ. Round 1	0	F	3-3	MAVERICK	SHAMBLIN	Las Plumas	Ty	Kelly	Bella Vista
+boys	120		Champ. Round 1	0	D	5-4	Michael	Castillo	Sheldon	Trevor	Harris	Granite Bay
+boys	120		Champ. Round 1	0	F	14-1	Camm	Colgate	Evergreen	Hunter	Cruise	Rocklin
+boys	126		5th Place Match	1	D	4-1	Dylan	Felipe	Bellarmine Prep (San Jose)	Asa	Pelletier	Las Lomas
+boys	126		3rd Place Match	1	M	15-1	Caiden	Avila	Madera	Preston	Siegfried	Folsom
+boys	126		Cons. Round 4	1	F	16-5	Romal	Hussini	Laguna Creek H S	COLSEN	CAMILLI	Las Plumas
+boys	126		Cons. Round 4	1	T	17-2	Jacob	Pham	Bellarmine Prep (San Jose)	Mason	Thor	Merced
+boys	126		Cons. Round 4	1	F	11-0	Caiden	Avila	Madera	Asa	Pelletier	Las Lomas
+boys	126		Cons. Round 4	1	D	3-2	Preston	Siegfried	Folsom	Dylan	Felipe	Bellarmine Prep (San Jose)
+boys	126		1st Place Match	0	F	9-2	Derek	Gonzaga	Elk Grove Senior	Aris	Gordon	Bella Vista
+boys	126		Semifinal	0	F	3-0	Aris	Gordon	Bella Vista	Preston	Siegfried	Folsom
+boys	126		Semifinal	0	F	9-2	Derek	Gonzaga	Elk Grove Senior	Asa	Pelletier	Las Lomas
+boys	126		Quarterfinal	0	F	3-0	Aris	Gordon	Bella Vista	Caiden	Avila	Madera
+boys	126		Quarterfinal	0	F	0-5	Preston	Siegfried	Folsom	Seraf	Brown	Shasta Charter
+boys	126		Quarterfinal	0	D	6-5	Asa	Pelletier	Las Lomas	Dylan	Felipe	Bellarmine Prep (San Jose)
+boys	126		Quarterfinal	0	F	16-3	Derek	Gonzaga	Elk Grove Senior	Owen	Pierce	Granite Bay
+boys	126		Consolation 1st	1	M	10-0	Jacob	Pham	Bellarmine Prep (San Jose)	Romal	Hussini	Laguna Creek H S
+boys	126		Cons. Round 2	1	F	6-1	Romal	Hussini	Laguna Creek H S	Alexis	Davila	Rocklin
+boys	126		Cons. Round 2	1	F	7-3	COLSEN	CAMILLI	Las Plumas	Efram	McFadyen	Mesa Verde
+boys	126		Cons. Round 2	1	F	6-0	Jack	Laughlin	Casa Grande	Bradley	Burdine	Folsom
+boys	126		Cons. Round 2	1	M	16-6	Mason	Thor	Merced	Jose	Mendoza-Magana	Merced
+boys	126		Cons. Round 2	1	T	16-0	Jacob	Pham	Bellarmine Prep (San Jose)	Westin	Cokinos	Bella Vista
+boys	126		Cons. Round 3	1	F	14-1	Romal	Hussini	Laguna Creek H S	Alexander	Takei	Davis Senior
+boys	126		Cons. Round 3	1	M	15-2	COLSEN	CAMILLI	Las Plumas	Romeo	Martinez	Casa Grande
+boys	126		Cons. Round 3	1	T	16-1	Mason	Thor	Merced	Jack	Laughlin	Casa Grande
+boys	126		Cons. Round 3	1	M	9-1	Jacob	Pham	Bellarmine Prep (San Jose)	Cael	Torres	Elk Grove Junior
+boys	126		Cons. Round 3	1	M	12-3	Caiden	Avila	Madera	Seraf	Brown	Shasta Charter
+boys	126		Cons. Round 3	1	M	13-3	Dylan	Felipe	Bellarmine Prep (San Jose)	Owen	Pierce	Granite Bay
+boys	126		Champ. Round 2	0	M	10-1	Caiden	Avila	Madera	Jacob	Pham	Bellarmine Prep (San Jose)
+boys	126		Champ. Round 2	0	F	5-0	Aris	Gordon	Bella Vista	Cael	Torres	Elk Grove Junior
+boys	126		Champ. Round 2	0	F	3-0	Preston	Siegfried	Folsom	Mason	Thor	Merced
+boys	126		Champ. Round 2	0	T	17-1	Seraf	Brown	Shasta Charter	Jack	Laughlin	Casa Grande
+boys	126		Champ. Round 2	0	F	7-1	Dylan	Felipe	Bellarmine Prep (San Jose)	COLSEN	CAMILLI	Las Plumas
+boys	126		Champ. Round 2	0	F	8-1	Asa	Pelletier	Las Lomas	Romeo	Martinez	Casa Grande
+boys	126		Champ. Round 2	0	F	7-0	Owen	Pierce	Granite Bay	Alexander	Takei	Davis Senior
+boys	126		Champ. Round 2	0	T	18-1	Derek	Gonzaga	Elk Grove Senior	Alexis	Davila	Rocklin
+boys	126		Champ. Round 1	0	F	12-3	Jacob	Pham	Bellarmine Prep (San Jose)	Romal	Hussini	Laguna Creek H S
+boys	126		Champ. Round 1	0	F	14-2	Jack	Laughlin	Casa Grande	Efram	McFadyen	Mesa Verde
+boys	126		Champ. Round 1	0	D	9-4	Dylan	Felipe	Bellarmine Prep (San Jose)	Bradley	Burdine	Folsom
+boys	126		Champ. Round 1	0	D	8-7	Romeo	Martinez	Casa Grande	Jose	Mendoza-Magana	Merced
+boys	126		Champ. Round 1	0	M	9-1	Alexis	Davila	Rocklin	Westin	Cokinos	Bella Vista
+boys	132		5th Place Match	1	F	6-1	Syris	Olsen	Amador	Xavier	Trinidad	Merced
+boys	132		3rd Place Match	1	D	11-5	Waylon	Shaw	Fortuna	Paul	Portugal	Elk Grove Junior
+boys	132		Cons. Round 4	1	D	18-14	Keith	Le	Bellarmine Prep (San Jose)	Suhrab	Quraishi	Folsom
+boys	132		Cons. Round 4	1	F	12-0	Joseph	Moreno	Madera	Adair	Reyes	Casa Grande
+boys	132		Cons. Round 4	1	T	15-0	Paul	Portugal	Elk Grove Junior	Syris	Olsen	Amador
+boys	132		Cons. Round 4	1	D	9-3	Waylon	Shaw	Fortuna	Xavier	Trinidad	Merced
+boys	132		1st Place Match	0	F	3-3	Kayleb	Chao	Elk Grove Senior	Dylan	Matthews	Shasta
+boys	132		Semifinal	0	T	18-1	Dylan	Matthews	Shasta	Waylon	Shaw	Fortuna
+boys	132		Semifinal	0	F	16-2	Kayleb	Chao	Elk Grove Senior	Syris	Olsen	Amador
+boys	132		Quarterfinal	0	F	11-3	Dylan	Matthews	Shasta	Zander	Hoover	Laguna Creek H S
+boys	132		Quarterfinal	0	M	12-2	Waylon	Shaw	Fortuna	Paul	Portugal	Elk Grove Junior
+boys	132		Quarterfinal	0	M	12-3	Syris	Olsen	Amador	Kamdyn	Emmons	Hope
+boys	132		Quarterfinal	0	M	15-3	Kayleb	Chao	Elk Grove Senior	Xavier	Trinidad	Merced
+boys	132		Consolation 1st	1	T	18-2	Joseph	Moreno	Madera	Keith	Le	Bellarmine Prep (San Jose)
+boys	132		Cons. Round 2	1	M	19-11	Suhrab	Quraishi	Folsom	Romeo	Santos	Amador
+boys	132		Cons. Round 2	1	F	5-3	Elijio	Gutierez	Merced	Amari	Morales	Granite Bay
+boys	132		Cons. Round 2	1	T	23-7	Keith	Le	Bellarmine Prep (San Jose)	Dat	Ta	Elk Grove Sophmore
+boys	132		Cons. Round 2	1	M	8-0	Jayce	Gravitt	Bella Vista	Issac	Aguilar	Rocklin
+boys	132		Cons. Round 2	1	D	7-0	Joseph	Moreno	Madera	Jordan	Beloberk	Bella Vista
+boys	132		Cons. Round 2	1	M	15-3	Adair	Reyes	Casa Grande	Luke	Vaughn-Luma	Bellarmine Prep (San Jose)
+boys	132		Cons. Round 2	1	T	17-0	Rayver	Obispo	Sheldon	Jacob	Maiden	Justin-Siena
+boys	132		Cons. Round 3	1	F	11-6	Suhrab	Quraishi	Folsom	Jett	Gonzalez	Las Lomas
+boys	132		Cons. Round 3	1	D	9-4	Keith	Le	Bellarmine Prep (San Jose)	Elijio	Gutierez	Merced
+boys	132		Cons. Round 3	1	M	14-4	Joseph	Moreno	Madera	Jayce	Gravitt	Bella Vista
+boys	132		Cons. Round 3	1	D	12-5	Adair	Reyes	Casa Grande	Rayver	Obispo	Sheldon
+boys	132		Cons. Round 3	1	D	10-9	Paul	Portugal	Elk Grove Junior	Zander	Hoover	Laguna Creek H S
+boys	132		Cons. Round 3	1	M	14-3	Xavier	Trinidad	Merced	Kamdyn	Emmons	Hope
+boys	132		Champ. Round 2	0	T	19-3	Dylan	Matthews	Shasta	Rayver	Obispo	Sheldon
+boys	132		Champ. Round 2	0	D	7-1	Zander	Hoover	Laguna Creek H S	Adair	Reyes	Casa Grande
+boys	132		Champ. Round 2	0	D	4-1	Paul	Portugal	Elk Grove Junior	Joseph	Moreno	Madera
+boys	132		Champ. Round 2	0	D	12-7	Waylon	Shaw	Fortuna	Jayce	Gravitt	Bella Vista
+boys	132		Champ. Round 2	0	F	14-7	Kamdyn	Emmons	Hope	Dat	Ta	Elk Grove Sophmore
+boys	132		Champ. Round 2	0	F	0-0	Syris	Olsen	Amador	Amari	Morales	Granite Bay
+boys	132		Champ. Round 2	0	T	20-3	Xavier	Trinidad	Merced	Suhrab	Quraishi	Folsom
+boys	132		Champ. Round 2	0	T	19-4	Kayleb	Chao	Elk Grove Senior	Jett	Gonzalez	Las Lomas
+boys	132		Champ. Round 1	0	T	22-6	Adair	Reyes	Casa Grande	Romeo	Santos	Amador
+boys	132		Champ. Round 1	0	T	16-0	Joseph	Moreno	Madera	Elijio	Gutierez	Merced
+boys	132		Champ. Round 1	0	F	7-0	Jayce	Gravitt	Bella Vista	Keith	Le	Bellarmine Prep (San Jose)
+boys	132		Champ. Round 1	0	D	8-6	Dat	Ta	Elk Grove Sophmore	Issac	Aguilar	Rocklin
+boys	132		Champ. Round 1	0	D	6-3	Amari	Morales	Granite Bay	Jordan	Beloberk	Bella Vista
+boys	132		Champ. Round 1	0	F	22-20	Suhrab	Quraishi	Folsom	Luke	Vaughn-Luma	Bellarmine Prep (San Jose)
+boys	132		Champ. Round 1	0	T	19-4	Jett	Gonzalez	Las Lomas	Jacob	Maiden	Justin-Siena
+boys	138		5th Place Match	1	M	11-1	Beckett	Resner	Shasta	Noah	Montoya	Granite Bay
+boys	138		3rd Place Match	1	D	7-4	Elias	Castaneda	Bella Vista	Jovani	Sandoval	Elk Grove Senior
+boys	138		Cons. Round 4	1	M	17-3	Matthew	Walker	Elk Grove Sophmore	Malik	Robinson	Merced
+boys	138		Cons. Round 4	1	D	12-7	Spencer	Stockett	Bella Vista	Sulaiman	Nasim	Sheldon
+boys	138		Cons. Round 4	1	T	19-3	Elias	Castaneda	Bella Vista	Noah	Montoya	Granite Bay
+boys	138		Cons. Round 4	1	M	9-1	Jovani	Sandoval	Elk Grove Senior	Beckett	Resner	Shasta
+boys	138		1st Place Match	0	D	5-4	Joey	Guanella	Windsor	CJ	Lopez	Elk Grove Junior
+boys	138		Semifinal	0	D	1-0	Joey	Guanella	Windsor	Jovani	Sandoval	Elk Grove Senior
+boys	138		Semifinal	0	F	0-3	CJ	Lopez	Elk Grove Junior	Elias	Castaneda	Bella Vista
+boys	138		Quarterfinal	0	F	3-0	Joey	Guanella	Windsor	Juan	Puac	Folsom
+boys	138		Quarterfinal	0	FF	0-0	Jovani	Sandoval	Elk Grove Senior	Noah	Montoya	Granite Bay
+boys	138		Quarterfinal	0	D	4-0	CJ	Lopez	Elk Grove Junior	Beckett	Resner	Shasta
+boys	138		Quarterfinal	0	T	18-1	Elias	Castaneda	Bella Vista	Jonathan	Gomez	Madera
+boys	138		Consolation 1st	1	F	3-0	Matthew	Walker	Elk Grove Sophmore	Spencer	Stockett	Bella Vista
+boys	138		Cons. Round 2	1	F	9-3	Siliman	Amiri	Laguna Creek H S	Kaiden	Casmey	Casa Grande
+boys	138		Cons. Round 2	1	F	7-0	Spencer	Stockett	Bella Vista	Aiden	Robinson	Rocklin
+boys	138		Cons. Round 3	1	F	11-2	Matthew	Walker	Elk Grove Sophmore	Siliman	Amiri	Laguna Creek H S
+boys	138		Cons. Round 3	1	FF	0-0	Malik	Robinson	Merced	Angelo	Pannucci	Yreka
+boys	138		Cons. Round 3	1	F	10-0	Sulaiman	Nasim	Sheldon	Mathyus	Xiong	Shasta
+boys	138		Cons. Round 3	1	T	17-1	Spencer	Stockett	Bella Vista	Sylace	Martin	Las Plumas
+boys	138		Cons. Round 3	1	F	3-0	Noah	Montoya	Granite Bay	Juan	Puac	Folsom
+boys	138		Cons. Round 3	1	D	12-5	Beckett	Resner	Shasta	Jonathan	Gomez	Madera
+boys	138		Champ. Round 2	0	F	6-1	Joey	Guanella	Windsor	Spencer	Stockett	Bella Vista
+boys	138		Champ. Round 2	0	T	18-1	Juan	Puac	Folsom	Sylace	Martin	Las Plumas
+boys	138		Champ. Round 2	0	T	21-5	Noah	Montoya	Granite Bay	Sulaiman	Nasim	Sheldon
+boys	138		Champ. Round 2	0	F	10-1	Jovani	Sandoval	Elk Grove Senior	Mathyus	Xiong	Shasta
+boys	138		Champ. Round 2	0	T	22-6	CJ	Lopez	Elk Grove Junior	Malik	Robinson	Merced
+boys	138		Champ. Round 2	0	FF	0-0	Beckett	Resner	Shasta	Angelo	Pannucci	Yreka
+boys	138		Champ. Round 2	0	F	9-0	Jonathan	Gomez	Madera	Matthew	Walker	Elk Grove Sophmore
+boys	138		Champ. Round 2	0	F	9-2	Elias	Castaneda	Bella Vista	Kaiden	Casmey	Casa Grande
+boys	138		Champ. Round 1	0	F	3-3	Spencer	Stockett	Bella Vista	Siliman	Amiri	Laguna Creek H S
+boys	138		Champ. Round 1	0	F	3-0	Kaiden	Casmey	Casa Grande	Aiden	Robinson	Rocklin
+boys	144		1st Place Match	0	F	6-1	CARLOS	TELLY	Las Plumas	Jake	Hocker	Elk Grove Senior
+boys	144		3rd Place Match	1	D	5-3	Richard	Mujagic	Bella Vista	Ramiro	Gonzalez	Madera
+boys	144		Cons. Semi	1	F	10-2	Richard	Mujagic	Bella Vista	Isaac	Quilpa	Granite Bay
+boys	144		Cons. Semi	1	D	4-2	Ramiro	Gonzalez	Madera	Jack	Gonzalez	Merced
+boys	144		5th Place Match	1	MF	0-0	Jack	Gonzalez	Merced	Isaac	Quilpa	Granite Bay
+boys	144		Cons. Round 3	1	F	7-0	Isaac	Quilpa	Granite Bay	Jadyn	Young	Laguna Creek H S
+boys	144		Cons. Round 3	1	F	7-0	Ramiro	Gonzalez	Madera	Eli	Sybert	Shasta
+boys	144		Cons. Round 2	1	F	3-0	Jadyn	Young	Laguna Creek H S	Anthony	`Ocho` Wuelfing	Rocklin
+boys	144		Cons. Round 2	1	T	16-0	Isaac	Quilpa	Granite Bay	Kevin	Spaulding	Casa Roble
+boys	144		Cons. Round 2	1	F	10-4	Eli	Sybert	Shasta	Jose	Guzman	Sheldon
+boys	144		Cons. Round 2	1	F	8-0	Ramiro	Gonzalez	Madera	Ayan	Pahwa	Folsom
+boys	144		Semifinal	0	D	3-0	Jake	Hocker	Elk Grove Senior	Richard	Mujagic	Bella Vista
+boys	144		Semifinal	0	F	3-0	CARLOS	TELLY	Las Plumas	Jack	Gonzalez	Merced
+boys	144		Cons. Round 1	1	D	9-5	Anthony	`Ocho` Wuelfing	Rocklin	Joshua	Buksa	Casa Grande
+boys	144		Cons. Round 1	1	F	7-8	Kevin	Spaulding	Casa Roble	Damir	Tologonov	Las Lomas
+boys	144		Cons. Round 1	1	F	3-1	Eli	Sybert	Shasta	Jeffery	Paradiso	Elk Grove Junior
+boys	144		Cons. Round 1	1	F	7-0	Ramiro	Gonzalez	Madera	EJ	Breyfogle	Casa Grande
+boys	144		Quarterfinal	0	F	6-0	Richard	Mujagic	Bella Vista	Ayan	Pahwa	Folsom
+boys	144		Quarterfinal	0	T	18-3	Jake	Hocker	Elk Grove Senior	Jose	Guzman	Sheldon
+boys	144		Quarterfinal	0	F	13-1	Jack	Gonzalez	Merced	Isaac	Quilpa	Granite Bay
+boys	144		Quarterfinal	0	F	9-0	CARLOS	TELLY	Las Plumas	Jadyn	Young	Laguna Creek H S
+boys	144		Champ. Round 1	0	T	17-2	Richard	Mujagic	Bella Vista	Anthony	`Ocho` Wuelfing	Rocklin
+boys	144		Champ. Round 1	0	M	10-1	Ayan	Pahwa	Folsom	Joshua	Buksa	Casa Grande
+boys	144		Champ. Round 1	0	F	4-7	Jose	Guzman	Sheldon	Kevin	Spaulding	Casa Roble
+boys	144		Champ. Round 1	0	F	13-2	Jake	Hocker	Elk Grove Senior	Damir	Tologonov	Las Lomas
+boys	144		Champ. Round 1	0	T	17-2	Jack	Gonzalez	Merced	Jeffery	Paradiso	Elk Grove Junior
+boys	144		Champ. Round 1	0	F	9-1	Isaac	Quilpa	Granite Bay	Eli	Sybert	Shasta
+boys	144		Champ. Round 1	0	F	5-9	Jadyn	Young	Laguna Creek H S	Ramiro	Gonzalez	Madera
+boys	144		Champ. Round 1	0	T	17-2	CARLOS	TELLY	Las Plumas	EJ	Breyfogle	Casa Grande
+boys	150		5th Place Match	1	T	18-0	Philip	Hong	Las Lomas	Brayden	Decarlo	Amador
+boys	150		3rd Place Match	1	D	7-1	Robert	Stahl	Mesa Verde	Matt	Powers	Bella Vista
+boys	150		Cons. Round 4	1	F	9-0	Braden	Sioredas	San Luis Obispo Classical Academy	ullubii	Balgishiev	Mesa Verde
+boys	150		Cons. Round 4	1	M	11-2	Tristan	Smith	Shasta	Noah	Whitechurch	Rocklin
+boys	150		Cons. Round 4	1	D	5-2	Robert	Stahl	Mesa Verde	Philip	Hong	Las Lomas
+boys	150		Cons. Round 4	1	T	17-1	Matt	Powers	Bella Vista	Brayden	Decarlo	Amador
+boys	150		1st Place Match	0	D	4-1	Julian	Brillantes	Elk Grove Senior	Anjelo	Reyes	Madera
+boys	150		Semifinal	0	D	7-2	Julian	Brillantes	Elk Grove Senior	Matt	Powers	Bella Vista
+boys	150		Semifinal	0	F	3-0	Anjelo	Reyes	Madera	Philip	Hong	Las Lomas
+boys	150		Quarterfinal	0	F	20-8	Matt	Powers	Bella Vista	RYKER	PAGENKOPP	Las Plumas
+boys	150		Quarterfinal	0	D	2-1	Julian	Brillantes	Elk Grove Senior	Robert	Stahl	Mesa Verde
+boys	150		Quarterfinal	0	T	18-1	Philip	Hong	Las Lomas	Henry	Bray	Yreka
+boys	150		Quarterfinal	0	F	7-0	Anjelo	Reyes	Madera	Brayden	Decarlo	Amador
+boys	150		Consolation 1st	1	D	13-12	Tristan	Smith	Shasta	Braden	Sioredas	San Luis Obispo Classical Academy
+boys	150		Cons. Round 2	1	F	3-0	Mateo	Dulay	Bellarmine Prep (San Jose)	Joseph	Vang	Yreka
+boys	150		Cons. Round 2	1	M	14-6	EJ	Impuerto	Granite Bay	Rawson	Ruggles	Bella Vista
+boys	150		Cons. Round 2	1	F	6-0	Tristan	Smith	Shasta	Van	Posey	Elk Grove Junior
+boys	150		Cons. Round 2	1	D	7-0	Noah	Whitechurch	Rocklin	Angel	Gracia	Laguna Creek H S
+boys	150		Cons. Round 3	1	F	10-2	Braden	Sioredas	San Luis Obispo Classical Academy	Mateo	Dulay	Bellarmine Prep (San Jose)
+boys	150		Cons. Round 3	1	F	5-1	ullubii	Balgishiev	Mesa Verde	EJ	Impuerto	Granite Bay
+boys	150		Cons. Round 3	1	F	6-1	Tristan	Smith	Shasta	Taylor	Wohn	Yreka
+boys	150		Cons. Round 3	1	F	11-0	Noah	Whitechurch	Rocklin	Faysal	Brakat	Sheldon
+boys	150		Cons. Round 3	1	T	20-3	Robert	Stahl	Mesa Verde	RYKER	PAGENKOPP	Las Plumas
+boys	150		Cons. Round 3	1	T	18-2	Brayden	Decarlo	Amador	Henry	Bray	Yreka
+boys	150		Champ. Round 2	0	M	12-1	Matt	Powers	Bella Vista	Noah	Whitechurch	Rocklin
+boys	150		Champ. Round 2	0	F	17-5	RYKER	PAGENKOPP	Las Plumas	Faysal	Brakat	Sheldon
+boys	150		Champ. Round 2	0	F	10-1	Julian	Brillantes	Elk Grove Senior	Taylor	Wohn	Yreka
+boys	150		Champ. Round 2	0	F	3-0	Robert	Stahl	Mesa Verde	Tristan	Smith	Shasta
+boys	150		Champ. Round 2	0	F	3-0	Philip	Hong	Las Lomas	Rawson	Ruggles	Bella Vista
+boys	150		Champ. Round 2	0	F	8-7	Henry	Bray	Yreka	ullubii	Balgishiev	Mesa Verde
+boys	150		Champ. Round 2	0	D	10-3	Brayden	Decarlo	Amador	Braden	Sioredas	San Luis Obispo Classical Academy
+boys	150		Champ. Round 2	0	T	17-2	Anjelo	Reyes	Madera	Mateo	Dulay	Bellarmine Prep (San Jose)
+boys	150		Champ. Round 1	0	F	3-0	Noah	Whitechurch	Rocklin	Joseph	Vang	Yreka
+boys	150		Champ. Round 1	0	F	15-2	Tristan	Smith	Shasta	EJ	Impuerto	Granite Bay
+boys	150		Champ. Round 1	0	F	8-2	Rawson	Ruggles	Bella Vista	Van	Posey	Elk Grove Junior
+boys	150		Champ. Round 1	0	D	7-5	Mateo	Dulay	Bellarmine Prep (San Jose)	Angel	Gracia	Laguna Creek H S
+boys	157		1st Place Match	0	D	11-4	Brady	McCarthy	Granite Bay	Pietro	Schineider	Shasta
+boys	157		3rd Place Match	1	F	7-0	Aiken	Nguyen	Sheldon	Jesus	Lucas-Beltran	Madera
+boys	157		Cons. Semi	1	D	3-0	Aiken	Nguyen	Sheldon	Deegan	Trumbull	Bella Vista
+boys	157		Cons. Semi	1	M	13-5	Jesus	Lucas-Beltran	Madera	Jake	Briggs	Casa Grande
+boys	157		5th Place Match	1	F	0-3	Deegan	Trumbull	Bella Vista	Jake	Briggs	Casa Grande
+boys	157		Cons. Round 3	1	F	4-3	Deegan	Trumbull	Bella Vista	Duke	Hodson	Folsom
+boys	157		Cons. Round 3	1	D	8-3	Jesus	Lucas-Beltran	Madera	Declan	McCarthy	Davis Senior
+boys	157		Cons. Round 2	1	F	4-1	Deegan	Trumbull	Bella Vista	Faisal	Almosuli	Rocklin
+boys	157		Cons. Round 2	1	F	3-0	Duke	Hodson	Folsom	Abram	Mannix	Yreka
+boys	157		Cons. Round 2	1	T	15-0	Declan	McCarthy	Davis Senior	Anjelo	Mendoza-Ramos	Merced
+boys	157		Cons. Round 2	1	F	6-1	Jesus	Lucas-Beltran	Madera	Caleb	Salazar	Yreka
+boys	157		Semifinal	0	D	12-5	Brady	McCarthy	Granite Bay	Aiken	Nguyen	Sheldon
+boys	157		Semifinal	0	F	3-0	Pietro	Schineider	Shasta	Jake	Briggs	Casa Grande
+boys	157		Cons. Round 1	1	F	12-2	Faisal	Almosuli	Rocklin	Roland	Blank	Elk Grove Senior
+boys	157		Cons. Round 1	1	D	7-5	Abram	Mannix	Yreka	Ethan	Cerezo Avalos	Laguna Creek H S
+boys	157		Cons. Round 1	1	F	1-9	Anjelo	Mendoza-Ramos	Merced	Eisuke	Ochiai	Las Lomas
+boys	157		Cons. Round 1	1	F	6-0	Caleb	Salazar	Yreka	CHARLES	VANG	Las Plumas
+boys	157		Quarterfinal	0	D	4-2	Brady	McCarthy	Granite Bay	Jesus	Lucas-Beltran	Madera
+boys	157		Quarterfinal	0	F	6-0	Aiken	Nguyen	Sheldon	Declan	McCarthy	Davis Senior
+boys	157		Quarterfinal	0	T	23-8	Jake	Briggs	Casa Grande	Duke	Hodson	Folsom
+boys	157		Quarterfinal	0	D	13-10	Pietro	Schineider	Shasta	Deegan	Trumbull	Bella Vista
+boys	157		Champ. Round 1	0	D	7-2	Brady	McCarthy	Granite Bay	Faisal	Almosuli	Rocklin
+boys	157		Champ. Round 1	0	T	21-5	Jesus	Lucas-Beltran	Madera	Roland	Blank	Elk Grove Senior
+boys	157		Champ. Round 1	0	T	16-0	Declan	McCarthy	Davis Senior	Abram	Mannix	Yreka
+boys	157		Champ. Round 1	0	M	9-0	Aiken	Nguyen	Sheldon	Ethan	Cerezo Avalos	Laguna Creek H S
+boys	157		Champ. Round 1	0	F	7-0	Duke	Hodson	Folsom	Anjelo	Mendoza-Ramos	Merced
+boys	157		Champ. Round 1	0	F	12-1	Jake	Briggs	Casa Grande	Eisuke	Ochiai	Las Lomas
+boys	157		Champ. Round 1	0	F	10-0	Deegan	Trumbull	Bella Vista	CHARLES	VANG	Las Plumas
+boys	157		Champ. Round 1	0	F	6-1	Pietro	Schineider	Shasta	Caleb	Salazar	Yreka
+boys	165		1st Place Match	0	F	4-5	Amun	Wedderburn	Sheldon	Eric	Rueles	Madera
+boys	165		3rd Place Match	1	F	16-8	Rhett	Baird	Elk Grove Senior	Milad	Samadi	Bella Vista
+boys	165		Cons. Semi	1	F	14-0	Milad	Samadi	Bella Vista	Joseph	Mannix	Yreka
+boys	165		Cons. Semi	1	T	18-0	Rhett	Baird	Elk Grove Senior	Phuc	Nguyen	Folsom
+boys	165		5th Place Match	1	T	17-0	Phuc	Nguyen	Folsom	Joseph	Mannix	Yreka
+boys	165		Cons. Round 3	1	F	6-0	Milad	Samadi	Bella Vista	Kyrylo	Skoropadskyi	Las Lomas
+boys	165		Cons. Round 3	1	F	5-1	Rhett	Baird	Elk Grove Senior	Julian	McCaffrey	Davis Senior
+boys	165		Cons. Round 2	1	F	2-7	Kyrylo	Skoropadskyi	Las Lomas	Branden	Carnate	Justin-Siena
+boys	165		Cons. Round 2	1	M	8-0	Julian	McCaffrey	Davis Senior	Benny	Martin	Casa Grande
+boys	165		Semifinal	0	F	3-0	Amun	Wedderburn	Sheldon	Joseph	Mannix	Yreka
+boys	165		Semifinal	0	M	15-2	Eric	Rueles	Madera	Phuc	Nguyen	Folsom
+boys	165		Quarterfinal	0	D	10-6	Joseph	Mannix	Yreka	Julian	McCaffrey	Davis Senior
+boys	165		Quarterfinal	0	D	7-0	Amun	Wedderburn	Sheldon	Rhett	Baird	Elk Grove Senior
+boys	165		Quarterfinal	0	F	3-0	Eric	Rueles	Madera	Kyrylo	Skoropadskyi	Las Lomas
+boys	165		Quarterfinal	0	T	21-2	Phuc	Nguyen	Folsom	Milad	Samadi	Bella Vista
+boys	165		Champ. Round 1	0	F	3-0	Rhett	Baird	Elk Grove Senior	Branden	Carnate	Justin-Siena
+boys	165		Champ. Round 1	0	M	11-2	Milad	Samadi	Bella Vista	Benny	Martin	Casa Grande
+boys	175		1st Place Match	0	D	7-1	Jayden	Wanalista	Justin-Siena	Noah	Holley	Casa Grande
+boys	175		3rd Place Match	1	F	5-0	Ben	Calia	Granite Bay	Cayden	Fredrick	Amador
+boys	175		Cons. Semi	1	T	15-0	Ben	Calia	Granite Bay	Kyler	Buehner	Merced
+boys	175		Cons. Semi	1	F	7-0	Cayden	Fredrick	Amador	Caden	Callison	Yreka
+boys	175		5th Place Match	1	F	5-4	Kyler	Buehner	Merced	Caden	Callison	Yreka
+boys	175		Cons. Round 3	1	D	9-7	Kyler	Buehner	Merced	Luke	Matayoshi	Shasta
+boys	175		Cons. Round 3	1	F	5-6	Caden	Callison	Yreka	Daniel	Clark	Amador
+boys	175		Cons. Round 2	1	D	10-4	Kyler	Buehner	Merced	Damian	Gutierrez	Madera
+boys	175		Cons. Round 2	1	F	3-7	Luke	Matayoshi	Shasta	James	Wise	Sheldon
+boys	175		Cons. Round 2	1	F	9-1	Daniel	Clark	Amador	Bryant	Fulton	Davis Senior
+boys	175		Cons. Round 2	1	F	3-4	Caden	Callison	Yreka	Eli	Voight	Elk Grove Senior
+boys	175		Semifinal	0	D	8-4	Noah	Holley	Casa Grande	Ben	Calia	Granite Bay
+boys	175		Semifinal	0	F	3-0	Jayden	Wanalista	Justin-Siena	Cayden	Fredrick	Amador
+boys	175		Cons. Round 1	1	F	6-2	Luke	Matayoshi	Shasta	David	Benson	Yreka
+boys	175		Cons. Round 1	1	F	3-0	Bryant	Fulton	Davis Senior	Daniel	Araiza-Kleier	Yreka
+boys	175		Quarterfinal	0	F	3-0	Ben	Calia	Granite Bay	Eli	Voight	Elk Grove Senior
+boys	175		Quarterfinal	0	T	16-0	Noah	Holley	Casa Grande	Daniel	Clark	Amador
+boys	175		Quarterfinal	0	F	9-3	Cayden	Fredrick	Amador	James	Wise	Sheldon
+boys	175		Quarterfinal	0	F	1-3	Jayden	Wanalista	Justin-Siena	Kyler	Buehner	Merced
+boys	175		Champ. Round 1	0	D	9-6	Eli	Voight	Elk Grove Senior	Damian	Gutierrez	Madera
+boys	175		Champ. Round 1	0	F	3-0	Noah	Holley	Casa Grande	Luke	Matayoshi	Shasta
+boys	175		Champ. Round 1	0	F	7-0	Daniel	Clark	Amador	David	Benson	Yreka
+boys	175		Champ. Round 1	0	F	3-0	Cayden	Fredrick	Amador	Daniel	Araiza-Kleier	Yreka
+boys	175		Champ. Round 1	0	F	3-0	James	Wise	Sheldon	Bryant	Fulton	Davis Senior
+boys	175		Champ. Round 1	0	F	7-6	Kyler	Buehner	Merced	Caden	Callison	Yreka
+boys	190		1st Place Match	0	F	9-0	Patrick	Rieger	Amador	Isaac	Martin	Casa Grande
+boys	190		3rd Place Match	1	D	8-2	Brody	Macdonald	Elk Grove Senior	Henry	Rosendale	Davis Senior
+boys	190		Cons. Semi	1	F	7-0	Brody	Macdonald	Elk Grove Senior	Logan	Clark	Elk Grove Junior
+boys	190		Cons. Semi	1	D	6-1	Henry	Rosendale	Davis Senior	Adrian	Hernandez	Madera
+boys	190		5th Place Match	1	F	3-0	Adrian	Hernandez	Madera	Logan	Clark	Elk Grove Junior
+boys	190		Cons. Round 3	1	D	1-0	Logan	Clark	Elk Grove Junior	Wyatt	Kent	Shasta
+boys	190		Cons. Round 3	1	F	10-0	Adrian	Hernandez	Madera	Brayden	Swenson	Rocklin
+boys	190		Cons. Round 2	1	F	3-0	Logan	Clark	Elk Grove Junior	Jeremy	Sadler	Bella Vista
+boys	190		Cons. Round 2	1	M	13-3	Wyatt	Kent	Shasta	Max	Alonso	Bellarmine Prep (San Jose)
+boys	190		Cons. Round 2	1	T	16-0	Brayden	Swenson	Rocklin	Noah	Hurtado	Yreka
+boys	190		Cons. Round 2	1	T	16-0	Adrian	Hernandez	Madera	Gabrial	Escareno	Justin-Siena
+boys	190		Semifinal	0	F	5-3	Isaac	Martin	Casa Grande	Brody	Macdonald	Elk Grove Senior
+boys	190		Semifinal	0	F	8-0	Patrick	Rieger	Amador	Henry	Rosendale	Davis Senior
+boys	190		Cons. Round 1	1	F	3-0	Brayden	Swenson	Rocklin	SILAS	MIX	Las Plumas
+boys	190		Quarterfinal	0	F	18-11	Isaac	Martin	Casa Grande	Adrian	Hernandez	Madera
+boys	190		Quarterfinal	0	F	9-0	Brody	Macdonald	Elk Grove Senior	Noah	Hurtado	Yreka
+boys	190		Quarterfinal	0	F	8-0	Henry	Rosendale	Davis Senior	Max	Alonso	Bellarmine Prep (San Jose)
+boys	190		Quarterfinal	0	F	3-0	Patrick	Rieger	Amador	Logan	Clark	Elk Grove Junior
+boys	190		Champ. Round 1	0	F	9-1	Isaac	Martin	Casa Grande	Jeremy	Sadler	Bella Vista
+boys	190		Champ. Round 1	0	F	6-1	Brody	Macdonald	Elk Grove Senior	Wyatt	Kent	Shasta
+boys	190		Champ. Round 1	0	D	7-3	Henry	Rosendale	Davis Senior	Brayden	Swenson	Rocklin
+boys	190		Champ. Round 1	0	F	7-7	Max	Alonso	Bellarmine Prep (San Jose)	SILAS	MIX	Las Plumas
+boys	190		Champ. Round 1	0	F	17-5	Logan	Clark	Elk Grove Junior	Gabrial	Escareno	Justin-Siena
+boys	215		1st Place Match	0	M	14-2	Rene	Delgado	Casa Roble	Isaac	Perez	Madera
+boys	215		3rd Place Match	1	M	10-0	Brayden	Timmerman	Fortuna	Roman	Baganz	Elk Grove Senior
+boys	215		Cons. Semi	1	D	7-3	Roman	Baganz	Elk Grove Senior	Charlie	Keough	Bella Vista
+boys	215		Cons. Semi	1	D	7-0	Brayden	Timmerman	Fortuna	Will	Hedrick	Bella Vista
+boys	215		5th Place Match	1	D	4-1	Will	Hedrick	Bella Vista	Charlie	Keough	Bella Vista
+boys	215		Cons. Round 3	1	F	5-0	Roman	Baganz	Elk Grove Senior	CAMERON	FRYER	Las Plumas
+boys	215		Cons. Round 3	1	F	2-7	Brayden	Timmerman	Fortuna	Arlo	Goldberg	Las Lomas
+boys	215		Cons. Round 2	1	D	6-0	Roman	Baganz	Elk Grove Senior	Daniel	Saifi	Folsom
+boys	215		Cons. Round 2	1	F	6-1	CAMERON	FRYER	Las Plumas	Johnny	Shumak	Casa Roble
+boys	215		Cons. Round 2	1	F	16-2	Arlo	Goldberg	Las Lomas	Joseph	Aguirre	Laguna Creek H S
+boys	215		Cons. Round 2	1	FF	0-0	Brayden	Timmerman	Fortuna	Matthew	Faughn	Granite Bay
+boys	215		Semifinal	0	F	4-0	Isaac	Perez	Madera	Charlie	Keough	Bella Vista
+boys	215		Semifinal	0	D	7-5	Rene	Delgado	Casa Roble	Will	Hedrick	Bella Vista
+boys	215		Cons. Round 1	1	F	3-0	Johnny	Shumak	Casa Roble	Moises	Noriega	San Luis Obispo Classical Academy
+boys	215		Cons. Round 1	1	F	3-0	Joseph	Aguirre	Laguna Creek H S	Alexis	Lopez	Bellarmine Prep (San Jose)
+boys	215		Quarterfinal	0	F	3-3	Charlie	Keough	Bella Vista	Brayden	Timmerman	Fortuna
+boys	215		Quarterfinal	0	F	3-0	Isaac	Perez	Madera	Arlo	Goldberg	Las Lomas
+boys	215		Quarterfinal	0	F	10-0	Will	Hedrick	Bella Vista	CAMERON	FRYER	Las Plumas
+boys	215		Quarterfinal	0	F	1-3	Rene	Delgado	Casa Roble	Roman	Baganz	Elk Grove Senior
+boys	215		Champ. Round 1	0	T	16-0	Charlie	Keough	Bella Vista	Daniel	Saifi	Folsom
+boys	215		Champ. Round 1	0	F	3-0	Arlo	Goldberg	Las Lomas	Moises	Noriega	San Luis Obispo Classical Academy
+boys	215		Champ. Round 1	0	F	0-0	Isaac	Perez	Madera	Johnny	Shumak	Casa Roble
+boys	215		Champ. Round 1	0	F	3-0	Will	Hedrick	Bella Vista	Alexis	Lopez	Bellarmine Prep (San Jose)
+boys	215		Champ. Round 1	0	F	3-2	CAMERON	FRYER	Las Plumas	Joseph	Aguirre	Laguna Creek H S
+boys	215		Champ. Round 1	0	FF	0-0	Roman	Baganz	Elk Grove Senior	Matthew	Faughn	Granite Bay
+boys	285		1st Place Match	0	F	3-0	James	Hayden	Bellarmine Prep (San Jose)	CONNER	FRYER	Las Plumas
+boys	285		3rd Place Match	1	M	13-5	Cyrus	Nicol	Amador	Michael	Cruz	Laguna Creek H S
+boys	285		Cons. Semi	1	F	12-11	Cyrus	Nicol	Amador	Aiden	Herrera	Granite Bay
+boys	285		Semifinal	0	F	5-0	CONNER	FRYER	Las Plumas	Aiden	Herrera	Granite Bay
+boys	285		Semifinal	0	F	3-0	James	Hayden	Bellarmine Prep (San Jose)	Michael	Cruz	Laguna Creek H S
+boys	285		Quarterfinal	0	D	8-6	Michael	Cruz	Laguna Creek H S	Cyrus	Nicol	Amador

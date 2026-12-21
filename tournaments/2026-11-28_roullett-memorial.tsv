@@ -1,0 +1,663 @@
+# event: 4th Annual Roullett Memorial (Las Plumas High School, Oroville)
+# date: 2026-11-28
+# source: flowrestling event-hub 16246594, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106		1st Place Match	0	F	7-0	Lemar	Mehdawi	Sheldon	Luis	Ramos	Shasta Charter Academy
+boys	106		3rd Place Match	1	F	3-0	Daniel	Taylor	Foothill  (Palo Cedro)	Jackson	Yung	Cosumnes Oaks
+boys	106		5th Place Match	1	F	14-9	Hayden	Boise	Willows	Aaron	Cao	Franklin
+boys	106		Cons. Semi	1	F	5-0	Daniel	Taylor	Foothill  (Palo Cedro)	Aaron	Cao	Franklin
+boys	106		Cons. Semi	1	F	12-0	Jackson	Yung	Cosumnes Oaks	Hayden	Boise	Willows
+boys	106		Cons. Round 3	1	F	3-0	Daniel	Taylor	Foothill  (Palo Cedro)	Jeremiah	Pamaran	Will C. Wood
+boys	106		Cons. Round 3	1	F	3-0	Hayden	Boise	Willows	Hank	Hawes	Red Bluff
+boys	106		Semifinal	0	F	3-0	Lemar	Mehdawi	Sheldon	Aaron	Cao	Franklin
+boys	106		Semifinal	0	T	20-4	Luis	Ramos	Shasta Charter Academy	Jackson	Yung	Cosumnes Oaks
+boys	106		Quarterfinal	0	F	3-0	Aaron	Cao	Franklin	Hank	Hawes	Red Bluff
+boys	106		Quarterfinal	0	F	7-0	Lemar	Mehdawi	Sheldon	Hayden	Boise	Willows
+boys	106		Quarterfinal	0	F	3-0	Jackson	Yung	Cosumnes Oaks	Jeremiah	Pamaran	Will C. Wood
+boys	106		Quarterfinal	0	T	26-8	Luis	Ramos	Shasta Charter Academy	Daniel	Taylor	Foothill  (Palo Cedro)
+boys	106		Champ. Round 1	0	D	16-15	Hank	Hawes	Red Bluff	Cameron	Teaster	Quincy
+boys	106		Champ. Round 1	0	F	3-0	Jackson	Yung	Cosumnes Oaks	Ryder	Neville	Las Plumas
+boys	106		Cons. Round 2	1	F	3-0	Daniel	Taylor	Foothill  (Palo Cedro)	Cameron	Teaster	Quincy
+boys	106		Cons. Round 2	1	F	5-0	Hayden	Boise	Willows	Ryder	Neville	Las Plumas
+boys	113		1st Place Match	0	F	3-0	Julian	Blue	Sheldon	Trevor	Painter	Corning
+boys	113		3rd Place Match	1	F	9-1	Bentley	Cormany	Corning	Dillan	Sampson	Will C. Wood
+boys	113		5th Place Match	1	F	6-0	Tiago	Cardoza	Durham	Elijah	Rechs	Pleasant Valley
+boys	113		Cons. Semi	1	F	8-1	Dillan	Sampson	Will C. Wood	Elijah	Rechs	Pleasant Valley
+boys	113		Cons. Semi	1	D	13-9	Bentley	Cormany	Corning	Tiago	Cardoza	Durham
+boys	113		Cons. Round 3	1	D	5-1	Elijah	Rechs	Pleasant Valley	Anthony	Knott	Foothill  (Palo Cedro)
+boys	113		Cons. Round 3	1	F	3-0	Bentley	Cormany	Corning	Luke	Jones	Evergreen
+boys	113		Semifinal	0	F	16-12	Trevor	Painter	Corning	Dillan	Sampson	Will C. Wood
+boys	113		Semifinal	0	M	17-3	Julian	Blue	Sheldon	Tiago	Cardoza	Durham
+boys	113		Quarterfinal	0	F	3-0	Dillan	Sampson	Will C. Wood	Chamar	Williams	Gridley
+boys	113		Quarterfinal	0	F	10-1	Trevor	Painter	Corning	Zackary	Nolan	Willows
+boys	113		Quarterfinal	0	F	9-0	Julian	Blue	Sheldon	Anthony	Knott	Foothill  (Palo Cedro)
+boys	113		Quarterfinal	0	F	13-0	Tiago	Cardoza	Durham	Elijah	Rechs	Pleasant Valley
+boys	113		Champ. Round 1	0	D	5-4	Dillan	Sampson	Will C. Wood	Kyler	Zuckerman	Chico
+boys	113		Champ. Round 1	0	T	16-0	Julian	Blue	Sheldon	Bentley	Cormany	Corning
+boys	113		Champ. Round 1	0	F	3-0	Tiago	Cardoza	Durham	Luke	Jones	Evergreen
+boys	113		Cons. Round 2	1	D	7-3	Elijah	Rechs	Pleasant Valley	Kyler	Zuckerman	Chico
+boys	113		Cons. Round 2	1	F	4-3	Bentley	Cormany	Corning	Zackary	Nolan	Willows
+boys	113		Cons. Round 2	1	F	14-1	Luke	Jones	Evergreen	Chamar	Williams	Gridley
+boys	120		1st Place Match	0	F	5-0	Cooper	Colgate	Evergreen	Aiden	Salindong	Pleasant Valley
+boys	120		3rd Place Match	1	F	6-0	Giovanni	Martinez	Franklin	Michael	Castillo	Sheldon
+boys	120		5th Place Match	1	M	13-2	MAVERICK	SHAMBLIN	Las Plumas	Ryan	Muehlbauer	Chico
+boys	120		Cons. Semi	1	F	3-0	Giovanni	Martinez	Franklin	Ryan	Muehlbauer	Chico
+boys	120		Cons. Semi	1	D	5-0	Michael	Castillo	Sheldon	MAVERICK	SHAMBLIN	Las Plumas
+boys	120		Cons. Round 3	1	D	8-6	Ryan	Muehlbauer	Chico	Cameron	Thurman	Las Plumas
+boys	120		Cons. Round 3	1	M	10-1	MAVERICK	SHAMBLIN	Las Plumas	Draven	Cowger	Corning
+boys	120		Semifinal	0	F	2-3	Cooper	Colgate	Evergreen	Giovanni	Martinez	Franklin
+boys	120		Semifinal	0	F	3-0	Aiden	Salindong	Pleasant Valley	Michael	Castillo	Sheldon
+boys	120		Cons. Round 1	1	F	3-0	Ryan	Muehlbauer	Chico	Christopher	Sanchez	Marysville
+boys	120		Cons. Round 1	1	T	28-12	MAVERICK	SHAMBLIN	Las Plumas	Levi	Judd	Oroville
+boys	120		Cons. Round 1	1	D	8-6	Alberto	Franco	Foothill (Sacramento)	Jayden	Shea	Quincy
+boys	120		Quarterfinal	0	F	3-0	Cooper	Colgate	Evergreen	Draven	Cowger	Corning
+boys	120		Quarterfinal	0	F	3-1	Giovanni	Martinez	Franklin	Jacoby	Stringer	Red Bluff
+boys	120		Quarterfinal	0	F	3-0	Michael	Castillo	Sheldon	Sawyer	Clark	Foothill  (Palo Cedro)
+boys	120		Quarterfinal	0	F	3-0	Aiden	Salindong	Pleasant Valley	Carlos	Mojica	Gridley
+boys	120		Champ. Round 1	0	F	5-0	Cooper	Colgate	Evergreen	Cameron	Thurman	Las Plumas
+boys	120		Champ. Round 1	0	F	3-0	Jacoby	Stringer	Red Bluff	Christopher	Sanchez	Marysville
+boys	120		Champ. Round 1	0	F	10-0	Giovanni	Martinez	Franklin	Ryan	Muehlbauer	Chico
+boys	120		Champ. Round 1	0	F	3-0	Michael	Castillo	Sheldon	MAVERICK	SHAMBLIN	Las Plumas
+boys	120		Champ. Round 1	0	F	5-0	Sawyer	Clark	Foothill  (Palo Cedro)	Levi	Judd	Oroville
+boys	120		Champ. Round 1	0	F	5-7	Carlos	Mojica	Gridley	Alberto	Franco	Foothill (Sacramento)
+boys	120		Champ. Round 1	0	F	7-0	Aiden	Salindong	Pleasant Valley	Jayden	Shea	Quincy
+boys	120		Cons. Round 2	1	F	0-0	Cameron	Thurman	Las Plumas	Carlos	Mojica	Gridley
+boys	120		Cons. Round 2	1	F	8-6	Ryan	Muehlbauer	Chico	Sawyer	Clark	Foothill  (Palo Cedro)
+boys	120		Cons. Round 2	1	D	15-12	MAVERICK	SHAMBLIN	Las Plumas	Jacoby	Stringer	Red Bluff
+boys	120		Cons. Round 2	1	F	3-0	Draven	Cowger	Corning	Alberto	Franco	Foothill (Sacramento)
+boys	126		5th Place Match	1	F	10-1	Aiden	Odor	Oroville	Arthur	Littler	Marysville
+boys	126		Consolation 1st	1	F	10-0	TRENTON	VANNUCCI	Paradise	Avery	Ruiz	Cosumnes Oaks
+boys	126		3rd Place Match	1	D	12-8	Tyler	Ishimoto	Franklin	Steven	moreno	Lindhurst
+boys	126		Cons. Round 4	1	T	16-0	TRENTON	VANNUCCI	Paradise	Austin	Leach	Will C. Wood
+boys	126		Cons. Round 4	1	F	10-0	Avery	Ruiz	Cosumnes Oaks	Jacob	Bowman	Hope
+boys	126		Cons. Round 4	1	M	13-4	Tyler	Ishimoto	Franklin	Aiden	Odor	Oroville
+boys	126		Cons. Round 4	1	F	10-6	Steven	moreno	Lindhurst	Arthur	Littler	Marysville
+boys	126		1st Place Match	0	T	17-2	Camm	Colgate	Evergreen	COLSEN	CAMILLI	Las Plumas
+boys	126		Quarterfinal	0	F	22-9	Steven	moreno	Lindhurst	Buniamin	Sedeqy	Sheldon
+boys	126		Quarterfinal	0	T	24-4	COLSEN	CAMILLI	Las Plumas	Tyler	Ishimoto	Franklin
+boys	126		Quarterfinal	0	F	3-0	Aiden	Odor	Oroville	Arthur	Littler	Marysville
+boys	126		Quarterfinal	0	T	21-6	Camm	Colgate	Evergreen	BRAYDEN	LIPSCOMB	West Valley
+boys	126		Semifinal	0	T	18-2	COLSEN	CAMILLI	Las Plumas	Steven	moreno	Lindhurst
+boys	126		Semifinal	0	T	20-3	Camm	Colgate	Evergreen	Aiden	Odor	Oroville
+boys	126		Cons. Round 3	1	D	11-6	Austin	Leach	Will C. Wood	Mason	Dillon	Pleasant Valley
+boys	126		Cons. Round 3	1	M	11-0	TRENTON	VANNUCCI	Paradise	Liam	Reddam	Chico
+boys	126		Cons. Round 3	1	F	3-0	Avery	Ruiz	Cosumnes Oaks	Daniel	Cossio	Marysville
+boys	126		Cons. Round 3	1	T	26-7	Jacob	Bowman	Hope	Wesley	Smith	Red Bluff
+boys	126		Cons. Round 3	1	F	2-3	Tyler	Ishimoto	Franklin	Buniamin	Sedeqy	Sheldon
+boys	126		Cons. Round 3	1	D	9-7	Arthur	Littler	Marysville	BRAYDEN	LIPSCOMB	West Valley
+boys	126		Cons. Round 2	1	F	3-0	Mason	Dillon	Pleasant Valley	Dallas	Teaster	Quincy
+boys	126		Cons. Round 2	1	F	3-0	Liam	Reddam	Chico	Nraug	Tshaj-Lij Vue	Enterprise
+boys	126		Cons. Round 2	1	F	6-0	Avery	Ruiz	Cosumnes Oaks	Jesus	Montalvo	Orland
+boys	126		Cons. Round 2	1	F	10-1	Wesley	Smith	Red Bluff	Christian	Porcayo	Gridley
+boys	126		Champ. Round 2	0	F	5-0	Buniamin	Sedeqy	Sheldon	Jacob	Bowman	Hope
+boys	126		Champ. Round 2	0	F	6-1	Steven	moreno	Lindhurst	Christian	Porcayo	Gridley
+boys	126		Champ. Round 2	0	F	3-0	Tyler	Ishimoto	Franklin	Daniel	Cossio	Marysville
+boys	126		Champ. Round 2	0	F	6-1	COLSEN	CAMILLI	Las Plumas	Jesus	Montalvo	Orland
+boys	126		Champ. Round 2	0	F	0-4	Arthur	Littler	Marysville	TRENTON	VANNUCCI	Paradise
+boys	126		Champ. Round 2	0	F	8-10	Aiden	Odor	Oroville	Liam	Reddam	Chico
+boys	126		Champ. Round 2	0	D	11-6	BRAYDEN	LIPSCOMB	West Valley	Austin	Leach	Will C. Wood
+boys	126		Champ. Round 2	0	F	17-2	Camm	Colgate	Evergreen	Dallas	Teaster	Quincy
+boys	126		Champ. Round 1	0	T	15-0	Jacob	Bowman	Hope	Mason	Dillon	Pleasant Valley
+boys	126		Champ. Round 1	0	F	3-0	Daniel	Cossio	Marysville	Nraug	Tshaj-Lij Vue	Enterprise
+boys	126		Champ. Round 1	0	F	8-0	TRENTON	VANNUCCI	Paradise	Avery	Ruiz	Cosumnes Oaks
+boys	126		Champ. Round 1	0	F	4-3	Austin	Leach	Will C. Wood	Wesley	Smith	Red Bluff
+boys	132		5th Place Match	1	F	10-0	Carlos	coronel	Lindhurst	Jason	Blankenship	Lassen
+boys	132		Consolation 1st	1	D	11-7	Jordan	Gonzalez	Mesa Verde	Rayver	Obispo	Sheldon
+boys	132		3rd Place Match	1	T	17-0	CURTIS	WERT	West Valley	David	De Camp	Cosumnes Oaks
+boys	132		Cons. Round 4	1	F	4-0	Jordan	Gonzalez	Mesa Verde	Jesse	Lopez	Lassen
+boys	132		Cons. Round 4	1	T	15-0	Rayver	Obispo	Sheldon	Max	Duran	Las Plumas
+boys	132		Cons. Round 4	1	D	8-4	David	De Camp	Cosumnes Oaks	Jason	Blankenship	Lassen
+boys	132		Cons. Round 4	1	M	11-3	CURTIS	WERT	West Valley	Carlos	coronel	Lindhurst
+boys	132		1st Place Match	0	F	7-0	Kamdyn	Emmons	Hope	Jameson	Rogers	Corning
+boys	132		Quarterfinal	0	T	15-0	Kamdyn	Emmons	Hope	Jason	Blankenship	Lassen
+boys	132		Quarterfinal	0	F	0-0	CURTIS	WERT	West Valley	ALEJANDRO	HAZELTON	Pleasant Valley
+boys	132		Quarterfinal	0	D	13-12	David	De Camp	Cosumnes Oaks	Carlos	coronel	Lindhurst
+boys	132		Quarterfinal	0	F	3-0	Jameson	Rogers	Corning	Dominic	A. Trevino	Will C. Wood
+boys	132		Semifinal	0	F	3-0	Kamdyn	Emmons	Hope	CURTIS	WERT	West Valley
+boys	132		Semifinal	0	T	17-0	Jameson	Rogers	Corning	David	De Camp	Cosumnes Oaks
+boys	132		Cons. Round 3	1	F	6-0	Jesse	Lopez	Lassen	Kaidin	Cook	Enterprise
+boys	132		Cons. Round 3	1	T	18-3	Jordan	Gonzalez	Mesa Verde	Ryan	Pejsa	Las Plumas
+boys	132		Cons. Round 3	1	D	9-8	Rayver	Obispo	Sheldon	Gabriel	Perez-Wayman	Chico
+boys	132		Cons. Round 3	1	D	8-3	Max	Duran	Las Plumas	CASH	RODRIGUEZ	Enterprise
+boys	132		Cons. Round 3	1	F	3-2	Jason	Blankenship	Lassen	ALEJANDRO	HAZELTON	Pleasant Valley
+boys	132		Cons. Round 3	1	F	2-5	Carlos	coronel	Lindhurst	Dominic	A. Trevino	Will C. Wood
+boys	132		Cons. Round 2	1	T	22-7	Jesse	Lopez	Lassen	Owen	Vasquez	Willows
+boys	132		Cons. Round 2	1	F	7-0	Jordan	Gonzalez	Mesa Verde	Calin	Nall	Marysville
+boys	132		Cons. Round 2	1	F	3-1	Ryan	Pejsa	Las Plumas	Maison	Graves	Foothill  (Palo Cedro)
+boys	132		Cons. Round 2	1	T	16-0	Rayver	Obispo	Sheldon	Zyrus	Perez	Marysville
+boys	132		Cons. Round 2	1	T	19-1	Gabriel	Perez-Wayman	Chico	Osvaldo	Robles-Tovar	Enterprise
+boys	132		Cons. Round 2	1	D	13-10	Max	Duran	Las Plumas	Fabian	Ayala	Corning
+boys	132		Champ. Round 2	0	T	16-1	Kamdyn	Emmons	Hope	Fabian	Ayala	Corning
+boys	132		Champ. Round 2	0	T	17-0	Jason	Blankenship	Lassen	CASH	RODRIGUEZ	Enterprise
+boys	132		Champ. Round 2	0	F	0-3	ALEJANDRO	HAZELTON	Pleasant Valley	Osvaldo	Robles-Tovar	Enterprise
+boys	132		Champ. Round 2	0	T	18-3	CURTIS	WERT	West Valley	Rayver	Obispo	Sheldon
+boys	132		Champ. Round 2	0	M	26-17	Carlos	coronel	Lindhurst	Maison	Graves	Foothill  (Palo Cedro)
+boys	132		Champ. Round 2	0	F	2-3	David	De Camp	Cosumnes Oaks	Jordan	Gonzalez	Mesa Verde
+boys	132		Champ. Round 2	0	F	1-7	Dominic	A. Trevino	Will C. Wood	Kaidin	Cook	Enterprise
+boys	132		Champ. Round 2	0	F	3-0	Jameson	Rogers	Corning	Jesse	Lopez	Lassen
+boys	132		Champ. Round 1	0	T	16-1	Kamdyn	Emmons	Hope	Owen	Vasquez	Willows
+boys	132		Champ. Round 1	0	F	9-2	Osvaldo	Robles-Tovar	Enterprise	Calin	Nall	Marysville
+boys	132		Champ. Round 1	0	F	10-0	CURTIS	WERT	West Valley	Ryan	Pejsa	Las Plumas
+boys	132		Champ. Round 1	0	F	3-0	Maison	Graves	Foothill  (Palo Cedro)	Zyrus	Perez	Marysville
+boys	132		Champ. Round 1	0	F	14-8	David	De Camp	Cosumnes Oaks	Gabriel	Perez-Wayman	Chico
+boys	132		Champ. Round 1	0	T	26-11	Jesse	Lopez	Lassen	Max	Duran	Las Plumas
+boys	138		5th Place Match	1	D	16-10	Mason	Nibert	Foothill  (Palo Cedro)	Grant	Bocast	Chico
+boys	138		Consolation 1st	1	F	10-4	Angel	Gonzalez	Lindhurst	Sulaiman	Nasim	Sheldon
+boys	138		3rd Place Match	1	F	3-0	Gauge	Gregorio	Corning	Beau	Palmer	Pleasant Valley
+boys	138		Cons. Round 4	1	F	3-3	Sulaiman	Nasim	Sheldon	James	Spencer	Marysville
+boys	138		Cons. Round 4	1	M	13-2	Angel	Gonzalez	Lindhurst	Damiann	Sanchez	Oroville
+boys	138		Cons. Round 4	1	F	3-0	Beau	Palmer	Pleasant Valley	Grant	Bocast	Chico
+boys	138		Cons. Round 4	1	D	7-6	Gauge	Gregorio	Corning	Mason	Nibert	Foothill  (Palo Cedro)
+boys	138		1st Place Match	0	D	12-5	Shamsullah	Rasekh	Foothill (Sacramento)	AUSTIN	DOMKE	West Valley
+boys	138		Quarterfinal	0	F	3-0	Gauge	Gregorio	Corning	Gage	Tilton	Live Oak
+boys	138		Quarterfinal	0	T	17-1	Shamsullah	Rasekh	Foothill (Sacramento)	Beau	Palmer	Pleasant Valley
+boys	138		Quarterfinal	0	T	25-8	Grant	Bocast	Chico	Alvin	Cha	Orland
+boys	138		Quarterfinal	0	D	13-7	AUSTIN	DOMKE	West Valley	Mason	Nibert	Foothill  (Palo Cedro)
+boys	138		Semifinal	0	D	11-5	Shamsullah	Rasekh	Foothill (Sacramento)	Gauge	Gregorio	Corning
+boys	138		Semifinal	0	T	15-0	AUSTIN	DOMKE	West Valley	Grant	Bocast	Chico
+boys	138		Cons. Round 3	1	T	16-1	Sulaiman	Nasim	Sheldon	Angelo	Pannucci	Yreka
+boys	138		Cons. Round 3	1	F	10-0	James	Spencer	Marysville	BRAEDEN	KNIGHT	Las Plumas
+boys	138		Cons. Round 3	1	F	3-0	Angel	Gonzalez	Lindhurst	Lisandro	Barrientos	Cosumnes Oaks
+boys	138		Cons. Round 3	1	F	15-1	Damiann	Sanchez	Oroville	Conner	Dixon	Red Bluff
+boys	138		Cons. Round 3	1	M	12-0	Beau	Palmer	Pleasant Valley	Gage	Tilton	Live Oak
+boys	138		Cons. Round 3	1	MF	0-0	Mason	Nibert	Foothill  (Palo Cedro)	Alvin	Cha	Orland
+boys	138		Cons. Round 2	1	F	5-3	Angelo	Pannucci	Yreka	Franco	Gonzalez	Lassen
+boys	138		Cons. Round 2	1	F	9-8	James	Spencer	Marysville	Cade	Christy	Willows
+boys	138		Cons. Round 2	1	F	0-0	Angel	Gonzalez	Lindhurst	Evan	Duong	Franklin
+boys	138		Cons. Round 2	1	D	8-2	Lisandro	Barrientos	Cosumnes Oaks	Ryker	Van Horn	Pleasant Valley
+boys	138		Cons. Round 2	1	M	16-3	Damiann	Sanchez	Oroville	Adrian	Hernandez Canada	Marysville
+boys	138		Champ. Round 2	0	F	14-0	Gauge	Gregorio	Corning	Damiann	Sanchez	Oroville
+boys	138		Champ. Round 2	0	D	7-2	Gage	Tilton	Live Oak	Conner	Dixon	Red Bluff
+boys	138		Champ. Round 2	0	F	16-4	Beau	Palmer	Pleasant Valley	Lisandro	Barrientos	Cosumnes Oaks
+boys	138		Champ. Round 2	0	M	12-1	Shamsullah	Rasekh	Foothill (Sacramento)	Angel	Gonzalez	Lindhurst
+boys	138		Champ. Round 2	0	F	4-6	Grant	Bocast	Chico	Cade	Christy	Willows
+boys	138		Champ. Round 2	0	F	15-16	Alvin	Cha	Orland	BRAEDEN	KNIGHT	Las Plumas
+boys	138		Champ. Round 2	0	T	19-3	Mason	Nibert	Foothill  (Palo Cedro)	Angelo	Pannucci	Yreka
+boys	138		Champ. Round 2	0	D	8-3	AUSTIN	DOMKE	West Valley	Sulaiman	Nasim	Sheldon
+boys	138		Champ. Round 1	0	D	19-16	Conner	Dixon	Red Bluff	Franco	Gonzalez	Lassen
+boys	138		Champ. Round 1	0	F	3-0	Shamsullah	Rasekh	Foothill (Sacramento)	James	Spencer	Marysville
+boys	138		Champ. Round 1	0	F	2-3	Grant	Bocast	Chico	Evan	Duong	Franklin
+boys	138		Champ. Round 1	0	F	3-0	Alvin	Cha	Orland	Ryker	Van Horn	Pleasant Valley
+boys	138		Champ. Round 1	0	F	3-0	Sulaiman	Nasim	Sheldon	Adrian	Hernandez Canada	Marysville
+boys	144		5th Place Match	1	MF	0-0	Kyler	Coates	Redding Christian	Yousuf	Andar	Foothill (Sacramento)
+boys	144		Consolation 1st	1	D	3-0	Mason	Nelson	Pleasant Valley	BRYCE	MCCARLEY	West Valley
+boys	144		3rd Place Match	1	D	11-6	Jose	Guzman	Sheldon	Jackson	McHenry	Chico
+boys	144		Cons. Round 4	1	F	3-0	BRYCE	MCCARLEY	West Valley	Ezekiel	Betti	Lassen
+boys	144		Cons. Round 4	1	F	6-0	Mason	Nelson	Pleasant Valley	RILEY	WOLFE	Paradise
+boys	144		Cons. Round 4	1	MF	18-7	Jose	Guzman	Sheldon	Yousuf	Andar	Foothill (Sacramento)
+boys	144		Cons. Round 4	1	F	4-3	Jackson	McHenry	Chico	Kyler	Coates	Redding Christian
+boys	144		1st Place Match	0	D	8-7	CARLOS	TELLY	Las Plumas	Nathan	Solano	Franklin
+boys	144		Quarterfinal	0	F	17-3	Nathan	Solano	Franklin	Jose	Guzman	Sheldon
+boys	144		Quarterfinal	0	F	9-2	Jackson	McHenry	Chico	Sylace	Martin	Las Plumas
+boys	144		Quarterfinal	0	F	5-3	Yousuf	Andar	Foothill (Sacramento)	Kyler	Coates	Redding Christian
+boys	144		Quarterfinal	0	T	18-2	CARLOS	TELLY	Las Plumas	Zachariah	Rivera	Marysville
+boys	144		Semifinal	0	T	20-2	Nathan	Solano	Franklin	Jackson	McHenry	Chico
+boys	144		Semifinal	0	F	6-0	CARLOS	TELLY	Las Plumas	Yousuf	Andar	Foothill (Sacramento)
+boys	144		Cons. Round 3	1	F	3-0	Ezekiel	Betti	Lassen	Carter	Mader	Live Oak
+boys	144		Cons. Round 3	1	T	18-1	BRYCE	MCCARLEY	West Valley	Kalub	Reitz	Foothill  (Palo Cedro)
+boys	144		Cons. Round 3	1	F	3-0	RILEY	WOLFE	Paradise	Austin	Sommer	Lassen
+boys	144		Cons. Round 3	1	F	7-4	Mason	Nelson	Pleasant Valley	Justin	Hughbanks	Quincy
+boys	144		Cons. Round 3	1	F	10-1	Jose	Guzman	Sheldon	Sylace	Martin	Las Plumas
+boys	144		Cons. Round 3	1	F	6-0	Kyler	Coates	Redding Christian	Zachariah	Rivera	Marysville
+boys	144		Cons. Round 2	1	F	10-0	Ezekiel	Betti	Lassen	Noah	Nguyen	Cosumnes Oaks
+boys	144		Cons. Round 2	1	F	3-0	Austin	Sommer	Lassen	Michael	Danzy	Enterprise
+boys	144		Cons. Round 2	1	F	3-0	Mason	Nelson	Pleasant Valley	Zachary	Millay	Quincy
+boys	144		Champ. Round 2	0	F	0-3	Nathan	Solano	Franklin	Mason	Nelson	Pleasant Valley
+boys	144		Champ. Round 2	0	F	7-0	Jose	Guzman	Sheldon	Justin	Hughbanks	Quincy
+boys	144		Champ. Round 2	0	F	3-0	Sylace	Martin	Las Plumas	Michael	Danzy	Enterprise
+boys	144		Champ. Round 2	0	F	6-1	Jackson	McHenry	Chico	RILEY	WOLFE	Paradise
+boys	144		Champ. Round 2	0	F	9-0	Yousuf	Andar	Foothill (Sacramento)	BRYCE	MCCARLEY	West Valley
+boys	144		Champ. Round 2	0	F	3-0	Zachariah	Rivera	Marysville	Noah	Nguyen	Cosumnes Oaks
+boys	144		Champ. Round 2	0	F	11-0	CARLOS	TELLY	Las Plumas	Carter	Mader	Live Oak
+boys	144		Champ. Round 1	0	F	4-3	Jose	Guzman	Sheldon	Ezekiel	Betti	Lassen
+boys	144		Champ. Round 1	0	F	7-0	Jackson	McHenry	Chico	Kalub	Reitz	Foothill  (Palo Cedro)
+boys	144		Champ. Round 1	0	F	3-0	BRYCE	MCCARLEY	West Valley	Austin	Sommer	Lassen
+boys	144		Champ. Round 1	0	F	3-0	Carter	Mader	Live Oak	Zachary	Millay	Quincy
+boys	150		5th Place Match	1	M	8-0	Masir	Said	Franklin	Jose	Guillen	Gridley
+boys	150		Consolation 1st	1	T	18-1	Adrian	Badell	Will C. Wood	Henry	Bray	Yreka
+boys	150		3rd Place Match	1	F	6-8	RYKER	PAGENKOPP	Las Plumas	Mario	Diaz	Corning
+boys	150		Cons. Round 4	1	F	9-0	Henry	Bray	Yreka	Chidubem	Peterside	Cosumnes Oaks
+boys	150		Cons. Round 4	1	M	12-0	Adrian	Badell	Will C. Wood	Zavien	Eaves	Las Plumas
+boys	150		Cons. Round 4	1	M	14-5	Mario	Diaz	Corning	Jose	Guillen	Gridley
+boys	150		Cons. Round 4	1	F	16-4	RYKER	PAGENKOPP	Las Plumas	Masir	Said	Franklin
+boys	150		1st Place Match	0	F	3-0	Landon	Letsinger	Marysville	Thomas	Paul	Foothill  (Palo Cedro)
+boys	150		Quarterfinal	0	D	13-10	Thomas	Paul	Foothill  (Palo Cedro)	Mario	Diaz	Corning
+boys	150		Quarterfinal	0	F	4-3	RYKER	PAGENKOPP	Las Plumas	LEVI	GUILLEN	Paradise
+boys	150		Quarterfinal	0	T	16-0	Landon	Letsinger	Marysville	Masir	Said	Franklin
+boys	150		Quarterfinal	0	D	3-1	Jose	Guillen	Gridley	Shahzad	Sadat	Foothill (Sacramento)
+boys	150		Semifinal	0	T	23-8	Thomas	Paul	Foothill  (Palo Cedro)	RYKER	PAGENKOPP	Las Plumas
+boys	150		Semifinal	0	D	6-3	Landon	Letsinger	Marysville	Jose	Guillen	Gridley
+boys	150		Cons. Round 3	1	F	6-0	Chidubem	Peterside	Cosumnes Oaks	Nyrel	Sudio	Enterprise
+boys	150		Cons. Round 3	1	F	7-0	Henry	Bray	Yreka	Jeremiah	Nickerson	Quincy
+boys	150		Cons. Round 3	1	T	15-0	Zavien	Eaves	Las Plumas	Faysal	Brakat	Sheldon
+boys	150		Cons. Round 3	1	F	12-0	Adrian	Badell	Will C. Wood	Michael	Delancey	Franklin
+boys	150		Cons. Round 3	1	F	3-0	Mario	Diaz	Corning	LEVI	GUILLEN	Paradise
+boys	150		Cons. Round 3	1	D	5-3	Masir	Said	Franklin	Shahzad	Sadat	Foothill (Sacramento)
+boys	150		Cons. Round 2	1	D	6-1	Chidubem	Peterside	Cosumnes Oaks	Mason	Moreno	Red Bluff
+boys	150		Cons. Round 2	1	F	3-0	Jeremiah	Nickerson	Quincy	Gustavo	Hermoso	Red Bluff
+boys	150		Cons. Round 2	1	F	3-0	Zavien	Eaves	Las Plumas	Zachary	Contreras	Live Oak
+boys	150		Cons. Round 2	1	F	0-0	Adrian	Badell	Will C. Wood	Quincy	Herald	Chico
+boys	150		Champ. Round 2	0	F	13-4	Mario	Diaz	Corning	Adrian	Badell	Will C. Wood
+boys	150		Champ. Round 2	0	M	18-7	Thomas	Paul	Foothill  (Palo Cedro)	Michael	Delancey	Franklin
+boys	150		Champ. Round 2	0	T	21-6	RYKER	PAGENKOPP	Las Plumas	Faysal	Brakat	Sheldon
+boys	150		Champ. Round 2	0	F	7-0	LEVI	GUILLEN	Paradise	Zachary	Contreras	Live Oak
+boys	150		Champ. Round 2	0	M	13-3	Masir	Said	Franklin	Henry	Bray	Yreka
+boys	150		Champ. Round 2	0	F	8-0	Landon	Letsinger	Marysville	Jeremiah	Nickerson	Quincy
+boys	150		Champ. Round 2	0	F	13-2	Shahzad	Sadat	Foothill (Sacramento)	Nyrel	Sudio	Enterprise
+boys	150		Champ. Round 2	0	T	15-0	Jose	Guillen	Gridley	Mason	Moreno	Red Bluff
+boys	150		Champ. Round 1	0	F	3-0	Adrian	Badell	Will C. Wood	Chidubem	Peterside	Cosumnes Oaks
+boys	150		Champ. Round 1	0	F	3-0	Faysal	Brakat	Sheldon	Gustavo	Hermoso	Red Bluff
+boys	150		Champ. Round 1	0	T	17-2	Masir	Said	Franklin	Zavien	Eaves	Las Plumas
+boys	150		Champ. Round 1	0	F	6-1	Mason	Moreno	Red Bluff	Quincy	Herald	Chico
+boys	157		5th Place Match	1	M	15-4	Gauge	Stamper	Marysville	CISCO	RODRIGUEZ	Enterprise
+boys	157		Consolation 1st	1	F	9-0	Matthew	English-Reed	Will C. Wood	Adam	Maldonado	Sheldon
+boys	157		3rd Place Match	1	M	10-2	Logan	Hansen	Gridley	Chrey	Herl	Pleasant Valley
+boys	157		Cons. Round 4	1	F	9-0	Adam	Maldonado	Sheldon	Trescon	Thiele	Orland
+boys	157		Cons. Round 4	1	F	7-1	Matthew	English-Reed	Will C. Wood	Allen	McFadden	Foothill (Sacramento)
+boys	157		Cons. Round 4	1	D	11-6	Chrey	Herl	Pleasant Valley	CISCO	RODRIGUEZ	Enterprise
+boys	157		Cons. Round 4	1	F	3-0	Logan	Hansen	Gridley	Gauge	Stamper	Marysville
+boys	157		1st Place Match	0	F	7-8	robert	stahl	Mesa Verde	Charles	Rice	Red Bluff
+boys	157		Quarterfinal	0	T	20-2	robert	stahl	Mesa Verde	THOMAS	BECKMAN	West Valley
+boys	157		Quarterfinal	0	T	20-4	Gauge	Stamper	Marysville	Chrey	Herl	Pleasant Valley
+boys	157		Quarterfinal	0	F	16-8	CISCO	RODRIGUEZ	Enterprise	Logan	Hansen	Gridley
+boys	157		Quarterfinal	0	F	5-0	Charles	Rice	Red Bluff	Dominic	Campos	Pleasant Valley
+boys	157		Semifinal	0	F	3-1	robert	stahl	Mesa Verde	Gauge	Stamper	Marysville
+boys	157		Semifinal	0	F	3-0	Charles	Rice	Red Bluff	CISCO	RODRIGUEZ	Enterprise
+boys	157		Cons. Round 3	1	F	3-0	Adam	Maldonado	Sheldon	Trewitt	Bernstein	Durham
+boys	157		Cons. Round 3	1	D	16-11	Trescon	Thiele	Orland	Caleb	Gratuito	Cosumnes Oaks
+boys	157		Cons. Round 3	1	F	3-0	Matthew	English-Reed	Will C. Wood	Angel	Garcia Morales	Orland
+boys	157		Cons. Round 3	1	T	17-1	Allen	McFadden	Foothill (Sacramento)	Peyton	Guenther	Willows
+boys	157		Cons. Round 3	1	F	3-0	Chrey	Herl	Pleasant Valley	THOMAS	BECKMAN	West Valley
+boys	157		Cons. Round 3	1	F	3-3	Logan	Hansen	Gridley	Dominic	Campos	Pleasant Valley
+boys	157		Cons. Round 2	1	F	3-0	Adam	Maldonado	Sheldon	WYATT	SEABOLT	West Valley
+boys	157		Cons. Round 2	1	F	11-0	Trewitt	Bernstein	Durham	CHARLES	VANG	Las Plumas
+boys	157		Cons. Round 2	1	M	9-0	Trescon	Thiele	Orland	Ryan	Cisneros	Corning
+boys	157		Cons. Round 2	1	F	3-0	Caleb	Gratuito	Cosumnes Oaks	Jaidyn	Vineyard	Enterprise
+boys	157		Cons. Round 2	1	F	6-0	Angel	Garcia Morales	Orland	Riley	Her	Marysville
+boys	157		Cons. Round 2	1	D	7-3	Matthew	English-Reed	Will C. Wood	Jose	Guzman III	Sheldon
+boys	157		Cons. Round 2	1	F	5-1	Peyton	Guenther	Willows	GAGE	HORN	Durham
+boys	157		Cons. Round 2	1	D	7-1	Allen	McFadden	Foothill (Sacramento)	Chris	Carmona	Corning
+boys	157		Cons. Round 1	1	F	3-0	Adam	Maldonado	Sheldon	Mark	Williamson	Franklin
+boys	157		Cons. Round 1	1	F	3-0	Trewitt	Bernstein	Durham	Andrew	Villapando	Enterprise
+boys	157		Cons. Round 1	1	F	13-4	Jaidyn	Vineyard	Enterprise	Taylor	Wohn	Yreka
+boys	157		Cons. Round 1	1	T	15-0	Jose	Guzman III	Sheldon	Abram	Mannix	Yreka
+boys	157		Cons. Round 1	1	F	14-1	GAGE	HORN	Durham	Dylan	Lehman	Enterprise
+boys	157		Champ. Round 2	0	F	3-0	robert	stahl	Mesa Verde	Allen	McFadden	Foothill (Sacramento)
+boys	157		Champ. Round 2	0	F	3-0	THOMAS	BECKMAN	West Valley	Peyton	Guenther	Willows
+boys	157		Champ. Round 2	0	F	5-0	Gauge	Stamper	Marysville	Matthew	English-Reed	Will C. Wood
+boys	157		Champ. Round 2	0	M	12-2	Chrey	Herl	Pleasant Valley	Angel	Garcia Morales	Orland
+boys	157		Champ. Round 2	0	F	8-4	Logan	Hansen	Gridley	Caleb	Gratuito	Cosumnes Oaks
+boys	157		Champ. Round 2	0	F	7-1	CISCO	RODRIGUEZ	Enterprise	Trescon	Thiele	Orland
+boys	157		Champ. Round 2	0	F	5-5	Dominic	Campos	Pleasant Valley	CHARLES	VANG	Las Plumas
+boys	157		Champ. Round 2	0	F	3-0	Charles	Rice	Red Bluff	WYATT	SEABOLT	West Valley
+boys	157		Champ. Round 1	0	F	9-0	robert	stahl	Mesa Verde	Adam	Maldonado	Sheldon
+boys	157		Champ. Round 1	0	F	3-0	Allen	McFadden	Foothill (Sacramento)	Mark	Williamson	Franklin
+boys	157		Champ. Round 1	0	F	3-0	Peyton	Guenther	Willows	Andrew	Villapando	Enterprise
+boys	157		Champ. Round 1	0	T	19-2	THOMAS	BECKMAN	West Valley	Trewitt	Bernstein	Durham
+boys	157		Champ. Round 1	0	T	17-0	Gauge	Stamper	Marysville	Ryan	Cisneros	Corning
+boys	157		Champ. Round 1	0	F	11-3	Angel	Garcia Morales	Orland	Taylor	Wohn	Yreka
+boys	157		Champ. Round 1	0	F	4-0	Chrey	Herl	Pleasant Valley	Jaidyn	Vineyard	Enterprise
+boys	157		Champ. Round 1	0	F	9-1	Caleb	Gratuito	Cosumnes Oaks	Riley	Her	Marysville
+boys	157		Champ. Round 1	0	T	16-1	Trescon	Thiele	Orland	Abram	Mannix	Yreka
+boys	157		Champ. Round 1	0	T	17-1	CISCO	RODRIGUEZ	Enterprise	Jose	Guzman III	Sheldon
+boys	157		Champ. Round 1	0	F	7-3	Dominic	Campos	Pleasant Valley	GAGE	HORN	Durham
+boys	157		Champ. Round 1	0	F	9-1	CHARLES	VANG	Las Plumas	Dylan	Lehman	Enterprise
+boys	157		Champ. Round 1	0	F	7-0	WYATT	SEABOLT	West Valley	Chris	Carmona	Corning
+boys	165		5th Place Match	1	MF	0-0	Branden	Cossio	Marysville	NATHAN	COLOMBO	Las Plumas
+boys	165		Consolation 1st	1	T	17-0	Kallen	Richey	Will C. Wood	Johnny	Delgado	Gridley
+boys	165		3rd Place Match	1	M	19-10	Esiyah	K Ware	Cosumnes Oaks	Nathan	Harryman	Franklin
+boys	165		Cons. Round 4	1	M	12-4	Johnny	Delgado	Gridley	Ramses	Camarillo	Marysville
+boys	165		Cons. Round 4	1	F	3-0	Kallen	Richey	Will C. Wood	Elijah	Bonnifet	Gridley
+boys	165		Cons. Round 4	1	F	15-2	Esiyah	K Ware	Cosumnes Oaks	Branden	Cossio	Marysville
+boys	165		Cons. Round 4	1	T	17-1	Nathan	Harryman	Franklin	NATHAN	COLOMBO	Las Plumas
+boys	165		1st Place Match	0	F	3-0	Amun	Wedderburn	Sheldon	Aiken	Nguyen	Sheldon
+boys	165		Quarterfinal	0	F	14-1	NATHAN	COLOMBO	Las Plumas	Kaiden	Kemp	Pleasant Valley
+boys	165		Quarterfinal	0	F	10-1	Amun	Wedderburn	Sheldon	Branden	Cossio	Marysville
+boys	165		Quarterfinal	0	D	7-6	Aiken	Nguyen	Sheldon	Nathan	Harryman	Franklin
+boys	165		Quarterfinal	0	F	8-2	Esiyah	K Ware	Cosumnes Oaks	Cade	Dugo	Willows
+boys	165		Semifinal	0	T	18-1	Amun	Wedderburn	Sheldon	NATHAN	COLOMBO	Las Plumas
+boys	165		Semifinal	0	F	3-0	Aiken	Nguyen	Sheldon	Esiyah	K Ware	Cosumnes Oaks
+boys	165		Cons. Round 3	1	F	4-3	Ramses	Camarillo	Marysville	BOSTON	DRAPER	Las Plumas
+boys	165		Cons. Round 3	1	M	16-6	Johnny	Delgado	Gridley	Joseph	Mannix	Yreka
+boys	165		Cons. Round 3	1	F	9-5	Kallen	Richey	Will C. Wood	Aiden	Forbes	Willows
+boys	165		Cons. Round 3	1	F	6-0	Elijah	Bonnifet	Gridley	Qaden	Sanchez	Willows
+boys	165		Cons. Round 3	1	F	5-0	Branden	Cossio	Marysville	Kaiden	Kemp	Pleasant Valley
+boys	165		Cons. Round 3	1	T	15-0	Nathan	Harryman	Franklin	Cade	Dugo	Willows
+boys	165		Cons. Round 2	1	F	3-0	Ramses	Camarillo	Marysville	Valentine	Cabrera-Guevara	Yreka
+boys	165		Cons. Round 2	1	F	3-0	Johnny	Delgado	Gridley	RYAN	LANZINGER	Oroville
+boys	165		Cons. Round 2	1	F	6-0	Aiden	Forbes	Willows	Carson	Greenaway	Lassen
+boys	165		Cons. Round 2	1	F	9-0	Kallen	Richey	Will C. Wood	Dustin	Feehan	Enterprise
+boys	165		Cons. Round 2	1	F	3-0	Elijah	Bonnifet	Gridley	Adain	Quinton	Enterprise
+boys	165		Champ. Round 2	0	F	10-2	NATHAN	COLOMBO	Las Plumas	Elijah	Bonnifet	Gridley
+boys	165		Champ. Round 2	0	F	7-0	Kaiden	Kemp	Pleasant Valley	Qaden	Sanchez	Willows
+boys	165		Champ. Round 2	0	F	3-0	Branden	Cossio	Marysville	Dustin	Feehan	Enterprise
+boys	165		Champ. Round 2	0	F	0-0	Amun	Wedderburn	Sheldon	Carson	Greenaway	Lassen
+boys	165		Champ. Round 2	0	T	15-0	Nathan	Harryman	Franklin	Johnny	Delgado	Gridley
+boys	165		Champ. Round 2	0	F	10-0	Aiken	Nguyen	Sheldon	Joseph	Mannix	Yreka
+boys	165		Champ. Round 2	0	F	1-7	Cade	Dugo	Willows	BOSTON	DRAPER	Las Plumas
+boys	165		Champ. Round 2	0	F	17-6	Esiyah	K Ware	Cosumnes Oaks	Ramses	Camarillo	Marysville
+boys	165		Champ. Round 1	0	F	3-0	Elijah	Bonnifet	Gridley	Valentine	Cabrera-Guevara	Yreka
+boys	165		Champ. Round 1	0	F	3-0	Amun	Wedderburn	Sheldon	RYAN	LANZINGER	Oroville
+boys	165		Champ. Round 1	0	T	16-0	Nathan	Harryman	Franklin	Aiden	Forbes	Willows
+boys	165		Champ. Round 1	0	F	4-4	Aiken	Nguyen	Sheldon	Kallen	Richey	Will C. Wood
+boys	165		Champ. Round 1	0	F	7-0	Esiyah	K Ware	Cosumnes Oaks	Adain	Quinton	Enterprise
+boys	175		1st Place Match	0	M	10-1	Noeah	Merrill	Foothill  (Palo Cedro)	Jacob	Boakye-Donkor	Cosumnes Oaks
+boys	175		3rd Place Match	1	F	0-0	James	Harryman	Franklin	Vincent	Maumoynier	Lassen
+boys	175		5th Place Match	1	F	0-0	Ryan	Herring	Live Oak	Jordyn	Oakes	Corning
+boys	175		Cons. Semi	1	F	0-0	James	Harryman	Franklin	Ryan	Herring	Live Oak
+boys	175		Cons. Semi	1	F	3-0	Vincent	Maumoynier	Lassen	Jordyn	Oakes	Corning
+boys	175		Cons. Round 3	1	F	10-0	James	Harryman	Franklin	Mathew	Rivera	Corning
+boys	175		Cons. Round 3	1	F	11-5	Vincent	Maumoynier	Lassen	Ethan	Gold	Will C. Wood
+boys	175		Semifinal	0	D	7-4	Noeah	Merrill	Foothill  (Palo Cedro)	Ryan	Herring	Live Oak
+boys	175		Semifinal	0	F	3-3	Jacob	Boakye-Donkor	Cosumnes Oaks	Jordyn	Oakes	Corning
+boys	175		Cons. Round 1	1	F	3-0	Mathew	Rivera	Corning	Collin	Garman	Willows
+boys	175		Cons. Round 1	1	D	5-4	ELIJAH	LLAMAS	Las Plumas	Demetri	Wright	Foothill (Sacramento)
+boys	175		Cons. Round 1	1	F	3-0	Fernando	Rodriguez	Marysville	Will	Wilcox	Quincy
+boys	175		Quarterfinal	0	M	8-0	Ryan	Herring	Live Oak	Vincent	Maumoynier	Lassen
+boys	175		Quarterfinal	0	T	21-6	Noeah	Merrill	Foothill  (Palo Cedro)	Ganon	Jackson	Marysville
+boys	175		Quarterfinal	0	D	6-1	Jacob	Boakye-Donkor	Cosumnes Oaks	James	Harryman	Franklin
+boys	175		Quarterfinal	0	F	14-11	Jordyn	Oakes	Corning	SILAS	MIX	Las Plumas
+boys	175		Champ. Round 1	0	F	6-0	Ryan	Herring	Live Oak	Mathew	Rivera	Corning
+boys	175		Champ. Round 1	0	F	0-3	Vincent	Maumoynier	Lassen	Collin	Garman	Willows
+boys	175		Champ. Round 1	0	F	6-5	Ganon	Jackson	Marysville	ELIJAH	LLAMAS	Las Plumas
+boys	175		Champ. Round 1	0	F	13-2	Noeah	Merrill	Foothill  (Palo Cedro)	Demetri	Wright	Foothill (Sacramento)
+boys	175		Champ. Round 1	0	F	17-4	Jacob	Boakye-Donkor	Cosumnes Oaks	Ethan	Gold	Will C. Wood
+boys	175		Champ. Round 1	0	F	3-1	SILAS	MIX	Las Plumas	Fernando	Rodriguez	Marysville
+boys	175		Champ. Round 1	0	F	3-0	Jordyn	Oakes	Corning	Will	Wilcox	Quincy
+boys	175		Cons. Round 2	1	T	18-2	Mathew	Rivera	Corning	SILAS	MIX	Las Plumas
+boys	175		Cons. Round 2	1	F	3-0	James	Harryman	Franklin	ELIJAH	LLAMAS	Las Plumas
+boys	175		Cons. Round 2	1	F	8-7	Ethan	Gold	Will C. Wood	Ganon	Jackson	Marysville
+boys	175		Cons. Round 2	1	F	10-0	Vincent	Maumoynier	Lassen	Fernando	Rodriguez	Marysville
+boys	190		5th Place Match	1	MF	0-0	ZACHARY	RUFF	Las Plumas	James	Hogan	Foothill (Sacramento)
+boys	190		Consolation 1st	1	F	5-3	Austin	Curl	Red Bluff	Dilshan	Gill	Cosumnes Oaks
+boys	190		3rd Place Match	1	F	3-0	JANAKA	FRUTOS	Paradise	RONAELE	RODRIGUEZ	West Valley
+boys	190		Cons. Round 4	1	F	8-6	Austin	Curl	Red Bluff	Jesse	Moore	Marysville
+boys	190		Cons. Round 4	1	F	3-0	Dilshan	Gill	Cosumnes Oaks	Calvin	Disterheft	Lassen
+boys	190		Cons. Round 4	1	F	3-0	JANAKA	FRUTOS	Paradise	James	Hogan	Foothill (Sacramento)
+boys	190		Cons. Round 4	1	F	2-7	RONAELE	RODRIGUEZ	West Valley	ZACHARY	RUFF	Las Plumas
+boys	190		1st Place Match	0	M	18-5	Dario	Renteria-Quezada	Willows	Lincoln	Den Boer	Pleasant Valley
+boys	190		Quarterfinal	0	F	6-2	Dario	Renteria-Quezada	Willows	Tristin	Middleton	Red Bluff
+boys	190		Quarterfinal	0	F	3-0	ZACHARY	RUFF	Las Plumas	James	Hogan	Foothill (Sacramento)
+boys	190		Quarterfinal	0	F	12-5	Lincoln	Den Boer	Pleasant Valley	RONAELE	RODRIGUEZ	West Valley
+boys	190		Quarterfinal	0	F	3-0	JANAKA	FRUTOS	Paradise	Caden	Callison	Yreka
+boys	190		Semifinal	0	F	15-8	Dario	Renteria-Quezada	Willows	ZACHARY	RUFF	Las Plumas
+boys	190		Semifinal	0	D	12-7	Lincoln	Den Boer	Pleasant Valley	JANAKA	FRUTOS	Paradise
+boys	190		Cons. Round 3	1	F	3-0	Austin	Curl	Red Bluff	Marshall	Palmer	Pleasant Valley
+boys	190		Cons. Round 3	1	F	3-0	Jesse	Moore	Marysville	Eli	Hoang	Marysville
+boys	190		Cons. Round 3	1	F	3-0	Dilshan	Gill	Cosumnes Oaks	Edge	Arroyo	Franklin
+boys	190		Cons. Round 3	1	F	3-1	Calvin	Disterheft	Lassen	Daniel	Araiza-Kleier	Yreka
+boys	190		Cons. Round 3	1	F	6-0	James	Hogan	Foothill (Sacramento)	Tristin	Middleton	Red Bluff
+boys	190		Cons. Round 3	1	T	15-0	RONAELE	RODRIGUEZ	West Valley	Caden	Callison	Yreka
+boys	190		Cons. Round 2	1	F	3-0	Marshall	Palmer	Pleasant Valley	Anthony	Xiong	Willows
+boys	190		Cons. Round 2	1	F	6-12	Eli	Hoang	Marysville	Brian	Soto Alvarado	Corning
+boys	190		Cons. Round 2	1	F	3-0	Jesse	Moore	Marysville	Kallen	Montgomery	Enterprise
+boys	190		Cons. Round 2	1	F	10-1	Dilshan	Gill	Cosumnes Oaks	Andres	Perez	Will C. Wood
+boys	190		Cons. Round 2	1	F	10-0	Edge	Arroyo	Franklin	Austin	Guenther	Willows
+boys	190		Cons. Round 2	1	F	6-3	Calvin	Disterheft	Lassen	Valentino	Hernandez	Gridley
+boys	190		Champ. Round 2	0	T	18-2	Dario	Renteria-Quezada	Willows	Valentino	Hernandez	Gridley
+boys	190		Champ. Round 2	0	F	3-0	Tristin	Middleton	Red Bluff	Daniel	Araiza-Kleier	Yreka
+boys	190		Champ. Round 2	0	F	3-0	James	Hogan	Foothill (Sacramento)	Edge	Arroyo	Franklin
+boys	190		Champ. Round 2	0	T	18-1	ZACHARY	RUFF	Las Plumas	Andres	Perez	Will C. Wood
+boys	190		Champ. Round 2	0	F	3-0	RONAELE	RODRIGUEZ	West Valley	Kallen	Montgomery	Enterprise
+boys	190		Champ. Round 2	0	F	3-0	Lincoln	Den Boer	Pleasant Valley	Eli	Hoang	Marysville
+boys	190		Champ. Round 2	0	F	5-3	Caden	Callison	Yreka	Anthony	Xiong	Willows
+boys	190		Champ. Round 2	0	F	3-0	JANAKA	FRUTOS	Paradise	Austin	Curl	Red Bluff
+boys	190		Champ. Round 1	0	F	3-0	Tristin	Middleton	Red Bluff	Marshall	Palmer	Pleasant Valley
+boys	190		Champ. Round 1	0	F	6-1	James	Hogan	Foothill (Sacramento)	Brian	Soto Alvarado	Corning
+boys	190		Champ. Round 1	0	F	7-0	ZACHARY	RUFF	Las Plumas	Jesse	Moore	Marysville
+boys	190		Champ. Round 1	0	F	7-3	RONAELE	RODRIGUEZ	West Valley	Dilshan	Gill	Cosumnes Oaks
+boys	190		Champ. Round 1	0	F	3-0	Lincoln	Den Boer	Pleasant Valley	Austin	Guenther	Willows
+boys	190		Champ. Round 1	0	F	3-0	Austin	Curl	Red Bluff	Calvin	Disterheft	Lassen
+boys	215		5th Place Match	1	F	13-2	Ryan	Diller	Oroville	Kennedy	Wang	Cosumnes Oaks
+boys	215		Consolation 1st	1	MF	0-0	Jason	Franklin	Yreka	Noah	Hurtado	Yreka
+boys	215		3rd Place Match	1	F	12-3	Mateo	Crespo	Will C. Wood	CAYDEN	MALLINGER	Pleasant Valley
+boys	215		Cons. Round 4	1	T	18-1	Jason	Franklin	Yreka	ERINE	SIMMONS	West Valley
+boys	215		Cons. Round 4	1	T	16-0	Noah	Hurtado	Yreka	Josiah	Soto	Corning
+boys	215		Cons. Round 4	1	F	3-0	Mateo	Crespo	Will C. Wood	Ryan	Diller	Oroville
+boys	215		Cons. Round 4	1	F	3-0	CAYDEN	MALLINGER	Pleasant Valley	Kennedy	Wang	Cosumnes Oaks
+boys	215		1st Place Match	0	T	20-3	Aj	Eden	Red Bluff	Ramuel	Callego	Corning
+boys	215		Quarterfinal	0	INJ	6-0	Ramuel	Callego	Corning	Wyatt	Oilar	Marysville
+boys	215		Quarterfinal	0	F	13-3	CAYDEN	MALLINGER	Pleasant Valley	Ryan	Diller	Oroville
+boys	215		Quarterfinal	0	F	5-0	Mateo	Crespo	Will C. Wood	CONNOR	SAFLEY	Las Plumas
+boys	215		Quarterfinal	0	F	6-0	Aj	Eden	Red Bluff	Kennedy	Wang	Cosumnes Oaks
+boys	215		Semifinal	0	T	15-0	Ramuel	Callego	Corning	CAYDEN	MALLINGER	Pleasant Valley
+boys	215		Semifinal	0	D	12-7	Aj	Eden	Red Bluff	Mateo	Crespo	Will C. Wood
+boys	215		Cons. Round 3	1	F	0-0	Jason	Franklin	Yreka	Jason	Moss	Enterprise
+boys	215		Cons. Round 3	1	F	8-0	ERINE	SIMMONS	West Valley	Sean	Rempel	Marysville
+boys	215		Cons. Round 3	1	F	6-2	Josiah	Soto	Corning	Makai	Matsuoka	Enterprise
+boys	215		Cons. Round 3	1	F	9-3	Noah	Hurtado	Yreka	Alikhan	`Ali` Kumarovich Sulawnov	Quincy
+boys	215		Cons. Round 3	1	MF	0-0	Ryan	Diller	Oroville	Wyatt	Oilar	Marysville
+boys	215		Cons. Round 3	1	F	15-11	Kennedy	Wang	Cosumnes Oaks	CONNOR	SAFLEY	Las Plumas
+boys	215		Cons. Round 2	1	F	4-11	Jason	Moss	Enterprise	Roberto	Avila	Live Oak
+boys	215		Cons. Round 2	1	F	4-4	ERINE	SIMMONS	West Valley	Hunter	Rohrbach	Enterprise
+boys	215		Cons. Round 2	1	F	3-0	Josiah	Soto	Corning	Arturo	Bermundez	Gridley
+boys	215		Cons. Round 2	1	F	3-1	Noah	Hurtado	Yreka	Tyler	Snell	Corning
+boys	215		Champ. Round 2	0	M	13-3	Ramuel	Callego	Corning	Noah	Hurtado	Yreka
+boys	215		Champ. Round 2	0	F	6-0	Wyatt	Oilar	Marysville	Alikhan	`Ali` Kumarovich Sulawnov	Quincy
+boys	215		Champ. Round 2	0	F	0-0	Ryan	Diller	Oroville	Josiah	Soto	Corning
+boys	215		Champ. Round 2	0	F	7-0	CAYDEN	MALLINGER	Pleasant Valley	Makai	Matsuoka	Enterprise
+boys	215		Champ. Round 2	0	F	3-0	Mateo	Crespo	Will C. Wood	Hunter	Rohrbach	Enterprise
+boys	215		Champ. Round 2	0	F	5-0	CONNOR	SAFLEY	Las Plumas	Sean	Rempel	Marysville
+boys	215		Champ. Round 2	0	F	3-0	Kennedy	Wang	Cosumnes Oaks	Roberto	Avila	Live Oak
+boys	215		Champ. Round 2	0	F	21-5	Aj	Eden	Red Bluff	Jason	Franklin	Yreka
+boys	215		Champ. Round 1	0	F	3-0	Wyatt	Oilar	Marysville	Jason	Moss	Enterprise
+boys	215		Champ. Round 1	0	F	3-0	CAYDEN	MALLINGER	Pleasant Valley	ERINE	SIMMONS	West Valley
+boys	215		Champ. Round 1	0	F	3-0	CONNOR	SAFLEY	Las Plumas	Arturo	Bermundez	Gridley
+boys	215		Champ. Round 1	0	F	9-0	Aj	Eden	Red Bluff	Tyler	Snell	Corning
+boys	285		1st Place Match	0	F	14-7	Miguel	Reyes III	Marysville	Demetrius	Sanchez	Corning
+boys	285		3rd Place Match	1	D	8-1	Dominic	Taylor	Foothill  (Palo Cedro)	Antonio	Gonzalez	Foothill (Sacramento)
+boys	285		5th Place Match	1	D	7-1	CONNER	FRYER	Las Plumas	JJ	Rubio	Corning
+boys	285		Cons. Semi	1	D	6-6	Antonio	Gonzalez	Foothill (Sacramento)	JJ	Rubio	Corning
+boys	285		Cons. Semi	1	D	7-0	Dominic	Taylor	Foothill  (Palo Cedro)	CONNER	FRYER	Las Plumas
+boys	285		Cons. Round 3	1	T	17-0	JJ	Rubio	Corning	Carson	Alvarez	Enterprise
+boys	285		Cons. Round 3	1	F	7-0	Dominic	Taylor	Foothill  (Palo Cedro)	Axel	Bibriesca	Willows
+boys	285		Semifinal	0	F	7-3	Demetrius	Sanchez	Corning	Antonio	Gonzalez	Foothill (Sacramento)
+boys	285		Semifinal	0	F	11-5	Miguel	Reyes III	Marysville	CONNER	FRYER	Las Plumas
+boys	285		Cons. Round 1	1	F	10-0	Samuel	Knowles	Marysville	Pedro	Alonzo	Willows
+boys	285		Cons. Round 1	1	F	11-0	Jonathan	Garcia-Alvarado	Durham	Gabril	Agoo	Will C. Wood
+boys	285		Cons. Round 1	1	F	3-0	Axel	Bibriesca	Willows	Sergio	Garcia	Gridley
+boys	285		Cons. Round 1	1	F	9-0	Merrill	Pruett	Orland	Aaden	Austin	Live Oak
+boys	285		Quarterfinal	0	F	3-0	Demetrius	Sanchez	Corning	Dominic	Taylor	Foothill  (Palo Cedro)
+boys	285		Quarterfinal	0	F	3-0	Antonio	Gonzalez	Foothill (Sacramento)	Hunter	Middleton	Red Bluff
+boys	285		Quarterfinal	0	F	7-0	Miguel	Reyes III	Marysville	JJ	Rubio	Corning
+boys	285		Quarterfinal	0	F	3-0	CONNER	FRYER	Las Plumas	Carson	Alvarez	Enterprise
+boys	285		Champ. Round 1	0	F	3-0	Demetrius	Sanchez	Corning	Pedro	Alonzo	Willows
+boys	285		Champ. Round 1	0	F	3-0	Dominic	Taylor	Foothill  (Palo Cedro)	Samuel	Knowles	Marysville
+boys	285		Champ. Round 1	0	F	5-1	Antonio	Gonzalez	Foothill (Sacramento)	Jonathan	Garcia-Alvarado	Durham
+boys	285		Champ. Round 1	0	D	17-15	Hunter	Middleton	Red Bluff	Gabril	Agoo	Will C. Wood
+boys	285		Champ. Round 1	0	F	3-0	JJ	Rubio	Corning	Axel	Bibriesca	Willows
+boys	285		Champ. Round 1	0	F	0-3	Miguel	Reyes III	Marysville	Sergio	Garcia	Gridley
+boys	285		Champ. Round 1	0	F	0-3	Carson	Alvarez	Enterprise	Merrill	Pruett	Orland
+boys	285		Champ. Round 1	0	F	3-0	CONNER	FRYER	Las Plumas	Aaden	Austin	Live Oak
+boys	285		Cons. Round 2	1	F	10-0	Carson	Alvarez	Enterprise	Samuel	Knowles	Marysville
+boys	285		Cons. Round 2	1	F	3-0	JJ	Rubio	Corning	Jonathan	Garcia-Alvarado	Durham
+boys	285		Cons. Round 2	1	F	4-0	Axel	Bibriesca	Willows	Hunter	Middleton	Red Bluff
+boys	285		Cons. Round 2	1	F	10-0	Dominic	Taylor	Foothill  (Palo Cedro)	Merrill	Pruett	Orland
+girls	100		3rd Place Match	1	F	3-3	Kaylee	Raker	Corning	Brianna	Estonilo	Franklin
+girls	100		5th Place Match	1	F	16-2	RyLeigh	Bratcher	Quincy	JOZIE	POST	Las Plumas
+girls	100		Cons. Semi	1	F	7-11	Kaylee	Raker	Corning	JOZIE	POST	Las Plumas
+girls	100		Cons. Semi	1	F	1-0	Brianna	Estonilo	Franklin	RyLeigh	Bratcher	Quincy
+girls	100		Cons. Round 3	1	F	6-2	JOZIE	POST	Las Plumas	Mallory	Cisneros	Corning
+girls	100		Cons. Round 3	1	D	9-6	Brianna	Estonilo	Franklin	Baylie	Bettencourt	Paradise
+girls	100		Cons. Round 2	1	F	6-1	JOZIE	POST	Las Plumas	Miracle	Johnson	Corning
+girls	100		Cons. Round 2	1	MF	0-0	Baylie	Bettencourt	Paradise	Kaydence	Chen	Cosumnes Oaks
+girls	100		1st Place Match	0	T	17-2	Hallie	A Hy	Cosumnes Oaks	Gloria	Bull	Lassen
+girls	100		Semifinal	0	M	16-5	Hallie	A Hy	Cosumnes Oaks	Kaylee	Raker	Corning
+girls	100		Semifinal	0	F	4-7	Gloria	Bull	Lassen	RyLeigh	Bratcher	Quincy
+girls	100		Quarterfinal	0	F	4-3	Hallie	A Hy	Cosumnes Oaks	Baylie	Bettencourt	Paradise
+girls	100		Quarterfinal	0	F	0-4	Kaylee	Raker	Corning	Brianna	Estonilo	Franklin
+girls	100		Quarterfinal	0	F	2-3	Gloria	Bull	Lassen	Mallory	Cisneros	Corning
+girls	100		Quarterfinal	0	F	2-3	RyLeigh	Bratcher	Quincy	JOZIE	POST	Las Plumas
+girls	100		Champ. Round 1	0	F	6-0	Hallie	A Hy	Cosumnes Oaks	Miracle	Johnson	Corning
+girls	100		Champ. Round 1	0	F	3-0	RyLeigh	Bratcher	Quincy	Kaydence	Chen	Cosumnes Oaks
+girls	110		3rd Place Match	1	F	3-7	Bailey	Franco	Will C. Wood	Maddie	Christensen	Lassen
+girls	110		5th Place Match	1	F	3-0	Jiamei	Yu	Cosumnes Oaks	Camryn	Moss	Paradise
+girls	110		Cons. Semi	1	F	11-5	Maddie	Christensen	Lassen	Jiamei	Yu	Cosumnes Oaks
+girls	110		Cons. Semi	1	F	3-0	Bailey	Franco	Will C. Wood	Camryn	Moss	Paradise
+girls	110		Cons. Round 3	1	F	3-0	Jiamei	Yu	Cosumnes Oaks	Emily	Rodriguez	Yuba City
+girls	110		Cons. Round 3	1	T	18-0	Camryn	Moss	Paradise	Hailey	Hager	Willows
+girls	110		Cons. Round 2	1	F	3-0	Jiamei	Yu	Cosumnes Oaks	Luke	Spratt	Enterprise
+girls	110		Cons. Round 2	1	F	14-1	Emily	Rodriguez	Yuba City	Amanda	Tran	Franklin
+girls	110		Cons. Round 2	1	F	3-0	Camryn	Moss	Paradise	Jahniya	Gibbs	Live Oak
+girls	110		Cons. Round 2	1	F	5-1	Hailey	Hager	Willows	COURTNEY	MAYS	Las Plumas
+girls	110		1st Place Match	0	F	3-0	Kilai	Snodgrass	Evergreen	Trinity	Kolu	Durham
+girls	110		Cons. Round 1	1	F	15-1	Hailey	Hager	Willows	Nehara	Chandler	Enterprise
+girls	110		Semifinal	0	F	3-8	Trinity	Kolu	Durham	Maddie	Christensen	Lassen
+girls	110		Semifinal	0	F	3-0	Kilai	Snodgrass	Evergreen	Bailey	Franco	Will C. Wood
+girls	110		Quarterfinal	0	F	3-0	Trinity	Kolu	Durham	COURTNEY	MAYS	Las Plumas
+girls	110		Quarterfinal	0	F	3-0	Maddie	Christensen	Lassen	Camryn	Moss	Paradise
+girls	110		Quarterfinal	0	F	3-0	Bailey	Franco	Will C. Wood	Emily	Rodriguez	Yuba City
+girls	110		Quarterfinal	0	F	3-0	Kilai	Snodgrass	Evergreen	Jiamei	Yu	Cosumnes Oaks
+girls	110		Champ. Round 1	0	F	3-0	Trinity	Kolu	Durham	Luke	Spratt	Enterprise
+girls	110		Champ. Round 1	0	F	5-0	Camryn	Moss	Paradise	Amanda	Tran	Franklin
+girls	110		Champ. Round 1	0	F	5-0	Bailey	Franco	Will C. Wood	Jahniya	Gibbs	Live Oak
+girls	110		Champ. Round 1	0	F	6-4	Jiamei	Yu	Cosumnes Oaks	Hailey	Hager	Willows
+girls	110		Champ. Round 1	0	F	11-1	Kilai	Snodgrass	Evergreen	Neharn	Chandler	Enterprise
+girls	120		Consolation 1st	1	F	18-10	Courtney	Graham	Red Bluff	Addison	Harkema	Lassen
+girls	120		5th Place Match	1	F	5-0	Kayla	Troberg	Red Bluff	Regan	Troberg	Red Bluff
+girls	120		1st Place Match	0	F	5-0	LILAH	CARDOZA	Durham	Abigail	Brown	Yuba City
+girls	120		Cons. Round 4	1	T	22-6	Addison	Harkema	Lassen	Faith	Barriga	Corning
+girls	120		Cons. Round 4	1	M	14-4	Courtney	Graham	Red Bluff	Riley	Guerrero	Orland
+girls	120		Cons. Round 4	1	F	3-0	Jaslene	Rodriguez-Patino	Franklin	Regan	Troberg	Red Bluff
+girls	120		Cons. Round 4	1	F	7-9	Corina	Mader	Live Oak	Kayla	Troberg	Red Bluff
+girls	120		3rd Place Match	1	F	4-0	Jaslene	Rodriguez-Patino	Franklin	Corina	Mader	Live Oak
+girls	120		Cons. Round 3	1	F	7-0	Faith	Barriga	Corning	Elise	Chen	Cosumnes Oaks
+girls	120		Cons. Round 3	1	F	3-0	Addison	Harkema	Lassen	Lexie	Shinar	Yreka
+girls	120		Cons. Round 3	1	F	6-1	Riley	Guerrero	Orland	SERENITY	ROULLETT	Las Plumas
+girls	120		Cons. Round 3	1	F	5-2	Courtney	Graham	Red Bluff	KAYLEEN	ROMERO	Corning
+girls	120		Cons. Round 3	1	F	0-0	Regan	Troberg	Red Bluff	Athena	Trapp	Foothill (Palo Cedro)
+girls	120		Cons. Round 3	1	T	17-2	Kayla	Troberg	Red Bluff	Taylor	Brewer	Foothill (Palo Cedro)
+girls	120		Semifinal	0	F	12-7	Abigail	Brown	Yuba City	Corina	Mader	Live Oak
+girls	120		Semifinal	0	F	3-0	LILAH	CARDOZA	Durham	Jaslene	Rodriguez-Patino	Franklin
+girls	120		Quarterfinal	0	F	13-1	Corina	Mader	Live Oak	Athena	Trapp	Foothill (Palo Cedro)
+girls	120		Quarterfinal	0	F	14-1	Abigail	Brown	Yuba City	Regan	Troberg	Red Bluff
+girls	120		Quarterfinal	0	F	11-0	Jaslene	Rodriguez-Patino	Franklin	Kayla	Troberg	Red Bluff
+girls	120		Quarterfinal	0	F	3-0	LILAH	CARDOZA	Durham	Taylor	Brewer	Foothill (Palo Cedro)
+girls	120		Cons. Round 2	1	F	6-0	SERENITY	ROULLETT	Las Plumas	LAYLA	SCHWAB	Paradise
+girls	120		Champ. Round 2	0	F	3-0	Corina	Mader	Live Oak	KAYLEEN	ROMERO	Corning
+girls	120		Champ. Round 2	0	D	13-11	Athena	Trapp	Foothill (Palo Cedro)	Courtney	Graham	Red Bluff
+girls	120		Champ. Round 2	0	F	0-11	Regan	Troberg	Red Bluff	Riley	Guerrero	Orland
+girls	120		Champ. Round 2	0	F	3-0	Abigail	Brown	Yuba City	SERENITY	ROULLETT	Las Plumas
+girls	120		Champ. Round 2	0	F	0-4	Kayla	Troberg	Red Bluff	Lexie	Shinar	Yreka
+girls	120		Champ. Round 2	0	F	3-0	Jaslene	Rodriguez-Patino	Franklin	Addison	Harkema	Lassen
+girls	120		Champ. Round 2	0	F	3-0	Taylor	Brewer	Foothill (Palo Cedro)	Elise	Chen	Cosumnes Oaks
+girls	120		Champ. Round 2	0	F	3-0	LILAH	CARDOZA	Durham	Faith	Barriga	Corning
+girls	120		Champ. Round 1	0	F	3-4	Lexie	Shinar	Yreka	LAYLA	SCHWAB	Paradise
+girls	125		3rd Place Match	1	F	3-0	Faith	Raji	Will C. Wood	Lillyin	Taylor	Foothill (Palo Cedro)
+girls	125		5th Place Match	1	F	3-3	Nayeli	Hernandez	Yuba City	Gianna	Ott	Franklin
+girls	125		Cons. Semi	1	F	4-0	Lillyin	Taylor	Foothill (Palo Cedro)	Gianna	Ott	Franklin
+girls	125		Cons. Semi	1	T	16-0	Faith	Raji	Will C. Wood	Nayeli	Hernandez	Yuba City
+girls	125		Cons. Round 3	1	M	10-2	Gianna	Ott	Franklin	Leah	Kendall	Cosumnes Oaks
+girls	125		Cons. Round 3	1	F	10-1	Nayeli	Hernandez	Yuba City	Trinity	Muller	Foothill (Palo Cedro)
+girls	125		Cons. Round 2	1	F	7-0	Leah	Kendall	Cosumnes Oaks	Ayla	Davis-Ladd	Yreka
+girls	125		Cons. Round 2	1	F	5-3	Gianna	Ott	Franklin	Giana	Martinez	Red Bluff
+girls	125		Cons. Round 2	1	F	16-2	Nayeli	Hernandez	Yuba City	Cecilia	May	Corning
+girls	125		Cons. Round 2	1	F	15-8	Trinity	Muller	Foothill (Palo Cedro)	Natallie	Bentley	Corning
+girls	125		1st Place Match	0	F	3-0	Hazel	Hy	Cosumnes Oaks	Madison	Bailey	Red Bluff
+girls	125		Cons. Round 1	1	F	3-0	Gianna	Ott	Franklin	Emelia	Hohie	Marysville
+girls	125		Semifinal	0	F	3-0	Madison	Bailey	Red Bluff	Lillyin	Taylor	Foothill (Palo Cedro)
+girls	125		Semifinal	0	D	9-5	Hazel	Hy	Cosumnes Oaks	Faith	Raji	Will C. Wood
+girls	125		Quarterfinal	0	F	4-0	Madison	Bailey	Red Bluff	Natallie	Bentley	Corning
+girls	125		Quarterfinal	0	F	6-11	Lillyin	Taylor	Foothill (Palo Cedro)	Nayeli	Hernandez	Yuba City
+girls	125		Quarterfinal	0	F	8-2	Faith	Raji	Will C. Wood	Giana	Martinez	Red Bluff
+girls	125		Quarterfinal	0	F	3-0	Hazel	Hy	Cosumnes Oaks	Ayla	Davis-Ladd	Yreka
+girls	125		Champ. Round 1	0	F	3-0	Madison	Bailey	Red Bluff	Leah	Kendall	Cosumnes Oaks
+girls	125		Champ. Round 1	0	F	4-9	Lillyin	Taylor	Foothill (Palo Cedro)	Gianna	Ott	Franklin
+girls	125		Champ. Round 1	0	F	3-0	Nayeli	Hernandez	Yuba City	Emelia	Hohie	Marysville
+girls	125		Champ. Round 1	0	M	14-6	Giana	Martinez	Red Bluff	Cecilia	May	Corning
+girls	125		Champ. Round 1	0	T	15-0	Hazel	Hy	Cosumnes Oaks	Trinity	Muller	Foothill (Palo Cedro)
+girls	130		3rd Place Match	1	D	6-4	MICAH	ABSHIER	Durham	Arielle	McGrew	Franklin
+girls	130		5th Place Match	1	F	3-0	Morgan	Rogers	Chico	Chloe	Warner	Pleasant Valley
+girls	130		Cons. Semi	1	F	0-0	MICAH	ABSHIER	Durham	Morgan	Rogers	Chico
+girls	130		Cons. Semi	1	F	3-0	Arielle	McGrew	Franklin	Chloe	Warner	Pleasant Valley
+girls	130		Cons. Round 3	1	F	3-6	Morgan	Rogers	Chico	Alyssa	Hammond	Corning
+girls	130		Cons. Round 3	1	F	3-0	Arielle	McGrew	Franklin	Trinity	Lazzarino	Paradise
+girls	130		Cons. Round 2	1	F	1-3	Alyssa	Hammond	Corning	Delilah	Delgado	Lassen
+girls	130		Cons. Round 2	1	F	6-0	Morgan	Rogers	Chico	Amelia	Navarro	Quincy
+girls	130		Cons. Round 2	1	D	6-0	Arielle	McGrew	Franklin	Janiya	Nelson	Cosumnes Oaks
+girls	130		Cons. Round 2	1	F	9-2	Trinity	Lazzarino	Paradise	Jazmine	Mack-Rodriguez	Pleasant Valley
+girls	130		1st Place Match	0	F	3-0	Amaya	Glotch	Will C. Wood	Pixie	Newton	Yuba City
+girls	130		Semifinal	0	F	3-0	Amaya	Glotch	Will C. Wood	MICAH	ABSHIER	Durham
+girls	130		Semifinal	0	F	3-0	Pixie	Newton	Yuba City	Chloe	Warner	Pleasant Valley
+girls	130		Quarterfinal	0	F	3-0	Amaya	Glotch	Will C. Wood	Jazmine	Mack-Rodriguez	Pleasant Valley
+girls	130		Quarterfinal	0	D	4-3	MICAH	ABSHIER	Durham	Arielle	McGrew	Franklin
+girls	130		Quarterfinal	0	F	10-4	Chloe	Warner	Pleasant Valley	Morgan	Rogers	Chico
+girls	130		Quarterfinal	0	F	3-0	Pixie	Newton	Yuba City	Alyssa	Hammond	Corning
+girls	130		Champ. Round 1	0	F	3-0	Amaya	Glotch	Will C. Wood	Delilah	Delgado	Lassen
+girls	130		Champ. Round 1	0	F	3-0	Arielle	McGrew	Franklin	Amelia	Navarro	Quincy
+girls	130		Champ. Round 1	0	F	4-12	Morgan	Rogers	Chico	Janiya	Nelson	Cosumnes Oaks
+girls	130		Champ. Round 1	0	F	3-0	Pixie	Newton	Yuba City	Trinity	Lazzarino	Paradise
+girls	145		3rd Place Match	1	F	2-5	Oliviah	Jurado	Live Oak	Gabriela	Hootman	Paradise
+girls	145		5th Place Match	1	F	3-0	Amelia	Pigott	Foothill (Palo Cedro)	Eliana	Lucatero	Corning
+girls	145		Cons. Semi	1	F	3-4	Oliviah	Jurado	Live Oak	Eliana	Lucatero	Corning
+girls	145		Cons. Semi	1	F	3-0	Gabriela	Hootman	Paradise	Amelia	Pigott	Foothill (Palo Cedro)
+girls	145		Cons. Round 3	1	F	3-0	Eliana	Lucatero	Corning	Haylie	Damewood	Enterprise
+girls	145		Cons. Round 3	1	M	13-1	Gabriela	Hootman	Paradise	Rebecca	Orth	Willows
+girls	145		Cons. Round 2	1	F	3-0	Eliana	Lucatero	Corning	Analeah	Potter	Lassen
+girls	145		1st Place Match	0	F	9-0	Samone	Sandoval	Chico	Avigail	Rivera	Yuba City
+girls	145		Semifinal	0	D	12-8	Avigail	Rivera	Yuba City	Oliviah	Jurado	Live Oak
+girls	145		Semifinal	0	F	10-1	Samone	Sandoval	Chico	Amelia	Pigott	Foothill (Palo Cedro)
+girls	145		Quarterfinal	0	F	14-0	Avigail	Rivera	Yuba City	Rebecca	Orth	Willows
+girls	145		Quarterfinal	0	D	7-2	Oliviah	Jurado	Live Oak	Gabriela	Hootman	Paradise
+girls	145		Quarterfinal	0	F	3-0	Amelia	Pigott	Foothill (Palo Cedro)	Eliana	Lucatero	Corning
+girls	145		Quarterfinal	0	T	19-4	Samone	Sandoval	Chico	Haylie	Damewood	Enterprise
+girls	145		Champ. Round 1	0	F	3-0	Oliviah	Jurado	Live Oak	Analeah	Potter	Lassen
+girls	155		3rd Place Match	1	F	2-5	Cashayla	Jackson	Will C. Wood	Alexia	Valero	Corning
+girls	155		5th Place Match	1	D	8-6	MARIAH	ANDERSON	Las Plumas	Nylah	Bell	Franklin
+girls	155		Cons. Semi	1	F	4-3	Cashayla	Jackson	Will C. Wood	MARIAH	ANDERSON	Las Plumas
+girls	155		Cons. Semi	1	T	15-0	Alexia	Valero	Corning	Nylah	Bell	Franklin
+girls	155		Cons. Round 3	1	F	8-4	Cashayla	Jackson	Will C. Wood	Everleigh	Clark	Foothill (Palo Cedro)
+girls	155		Cons. Round 3	1	D	13-12	Nylah	Bell	Franklin	Andrea	Martinez	Will C. Wood
+girls	155		Cons. Round 2	1	F	3-0	Cashayla	Jackson	Will C. Wood	Abigail	Kaylor	Durham
+girls	155		Cons. Round 2	1	F	3-0	Everleigh	Clark	Foothill (Palo Cedro)	Sophia	Nunez	Corning
+girls	155		Cons. Round 2	1	F	3-0	Andrea	Martinez	Will C. Wood	AYLA	THAO	Las Plumas
+girls	155		Cons. Round 2	1	D	10-3	Nylah	Bell	Franklin	Essence	Williams	Live Oak
+girls	155		1st Place Match	0	F	3-0	Abigail	English-Reed	Will C. Wood	KENDALL	SCHMID	Durham
+girls	155		Cons. Round 1	1	F	7-0	Abigail	Kaylor	Durham	Charlie	Wooten	Marysville
+girls	155		Cons. Round 1	1	T	24-7	AYLA	THAO	Las Plumas	Lily	Regnier	Paradise
+girls	155		Semifinal	0	F	7-0	Abigail	English-Reed	Will C. Wood	MARIAH	ANDERSON	Las Plumas
+girls	155		Semifinal	0	F	3-0	KENDALL	SCHMID	Durham	Alexia	Valero	Corning
+girls	155		Quarterfinal	0	F	3-0	Abigail	English-Reed	Will C. Wood	Nylah	Bell	Franklin
+girls	155		Quarterfinal	0	F	3-0	MARIAH	ANDERSON	Las Plumas	Andrea	Martinez	Will C. Wood
+girls	155		Quarterfinal	0	M	13-4	Alexia	Valero	Corning	Everleigh	Clark	Foothill (Palo Cedro)
+girls	155		Quarterfinal	0	F	3-0	KENDALL	SCHMID	Durham	Cashayla	Jackson	Will C. Wood
+girls	155		Champ. Round 1	0	T	15-0	Abigail	English-Reed	Will C. Wood	Abigail	Kaylor	Durham
+girls	155		Champ. Round 1	0	F	3-0	Nylah	Bell	Franklin	Charlie	Wooten	Marysville
+girls	155		Champ. Round 1	0	F	6-1	Andrea	Martinez	Will C. Wood	Sophia	Nunez	Corning
+girls	155		Champ. Round 1	0	F	3-0	Alexia	Valero	Corning	AYLA	THAO	Las Plumas
+girls	155		Champ. Round 1	0	F	0-3	Everleigh	Clark	Foothill (Palo Cedro)	Lily	Regnier	Paradise
+girls	155		Champ. Round 1	0	F	9-3	Cashayla	Jackson	Will C. Wood	Essence	Williams	Live Oak
+girls	190		3rd Place Match	1	F	0-0	JERSEY	HUYNH	Enterprise	CHLOE	COX	Durham
+girls	190		5th Place Match	1	MF	0-0	Angelia	Jara	Cosumnes Oaks	Emmi	Phipps	Chico
+girls	190		Cons. Semi	1	F	3-0	CHLOE	COX	Durham	Angelia	Jara	Cosumnes Oaks
+girls	190		Cons. Semi	1	F	3-0	JERSEY	HUYNH	Enterprise	Emmi	Phipps	Chico
+girls	190		Cons. Round 3	1	F	3-0	Angelia	Jara	Cosumnes Oaks	Karina	Murillo	Corning
+girls	190		Cons. Round 3	1	FF	0-0	Emmi	Phipps	Chico	Aeris	Versaw	Yreka
+girls	190		Cons. Round 2	1	M	14-3	Angelia	Jara	Cosumnes Oaks	Evelyn	Conrado	Cosumnes Oaks
+girls	190		Cons. Round 2	1	F	3-0	Emmi	Phipps	Chico	Emilia	Hannan	Oroville
+girls	190		1st Place Match	0	MF	0-0	Sophie	Allen	Corning	Autumn	Seda	Will C. Wood
+girls	190		Semifinal	0	F	6-0	Sophie	Allen	Corning	CHLOE	COX	Durham
+girls	190		Semifinal	0	D	9-8	Autumn	Seda	Will C. Wood	JERSEY	HUYNH	Enterprise
+girls	190		Quarterfinal	0	F	3-0	CHLOE	COX	Durham	Emmi	Phipps	Chico
+girls	190		Quarterfinal	0	F	4-0	Sophie	Allen	Corning	Aeris	Versaw	Yreka
+girls	190		Quarterfinal	0	M	17-9	Autumn	Seda	Will C. Wood	Angelia	Jara	Cosumnes Oaks
+girls	190		Quarterfinal	0	F	8-0	JERSEY	HUYNH	Enterprise	Karina	Murillo	Corning
+girls	190		Champ. Round 1	0	F	3-0	Sophie	Allen	Corning	Evelyn	Conrado	Cosumnes Oaks
+girls	190		Champ. Round 1	0	F	3-0	Karina	Murillo	Corning	Emilia	Hannan	Oroville
+girls	235		3rd Place Match	1	F	2-0	AVA	HULTZ	Las Plumas	Mallory	Bush	Lassen
+girls	235		5th Place Match	1	F	3-0	Aubreyanna	Smith	Red Bluff	Angel	Diaz	Corning
+girls	235		Cons. Semi	1	F	3-0	AVA	HULTZ	Las Plumas	Angel	Diaz	Corning
+girls	235		Cons. Semi	1	F	0-0	Mallory	Bush	Lassen	Aubreyanna	Smith	Red Bluff
+girls	235		Cons. Round 3	1	F	10-9	Angel	Diaz	Corning	MATTIELYNN	GONZALEZ-ODOM	Las Plumas
+girls	235		Cons. Round 3	1	F	3-0	Mallory	Bush	Lassen	Yuridia	Aguilar Garcia	Yuba City
+girls	235		Cons. Round 2	1	F	3-0	Angel	Diaz	Corning	Lorel-Lei	Skipper	Oroville
+girls	235		1st Place Match	0	F	3-0	Marley	Smith	Lassen	Dayanna	Aguilar-Bermúdez	Will C. Wood
+girls	235		Semifinal	0	F	2-3	Dayanna	Aguilar-Bermúdez	Will C. Wood	AVA	HULTZ	Las Plumas
+girls	235		Semifinal	0	F	3-0	Marley	Smith	Lassen	Aubreyanna	Smith	Red Bluff
+girls	235		Quarterfinal	0	F	3-0	AVA	HULTZ	Las Plumas	Yuridia	Aguilar Garcia	Yuba City
+girls	235		Quarterfinal	0	F	2-0	Dayanna	Aguilar-Bermúdez	Will C. Wood	Mallory	Bush	Lassen
+girls	235		Quarterfinal	0	F	0-3	Aubreyanna	Smith	Red Bluff	Lorel-Lei	Skipper	Oroville
+girls	235		Quarterfinal	0	T	22-5	Marley	Smith	Lassen	MATTIELYNN	GONZALEZ-ODOM	Las Plumas
+girls	235		Champ. Round 1	0	F	3-0	Mallory	Bush	Lassen	Angel	Diaz	Corning

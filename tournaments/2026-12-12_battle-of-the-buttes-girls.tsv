@@ -1,0 +1,297 @@
+# event: Battle of The Buttes - Girls Division (River Valley High School, Yuba City)
+# date: 2026-12-12
+# source: flowrestling event-hub 16407540, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	65	Quarterfinal	0	F	12-6	Andrea	Sanchez	River City	Jayla	Jennings	Oak Ridge
+girls	100	66	Quarterfinal	0	T	18-2	LUNA	CUEVA	West Valley  (Cottonwood)	Caitlyn	Mallot	Ponderosa
+girls	100	67	Quarterfinal	0	F	3-0	Mickaela	Eichen	Del Campo	Lydia	Glass	Yuba City
+girls	100	120	Semifinal	0	F	9-2	Gia	Machado	Will C. Wood	Andrea	Sanchez	River City
+girls	100	121	Semifinal	0	T	17-1	LUNA	CUEVA	West Valley  (Cottonwood)	Mickaela	Eichen	Del Campo
+girls	100	148	Cons. Round 3	1	F	5-10	Caitlyn	Mallot	Ponderosa	Lydia	Glass	Yuba City
+girls	100	193	Cons. Round 4	1	F	3-0	Mickaela	Eichen	Del Campo	Jayla	Jennings	Oak Ridge
+girls	100	194	Cons. Round 4	1	D	9-6	Caitlyn	Mallot	Ponderosa	Andrea	Sanchez	River City
+girls	100	251	5th Place Match	1	T	18-1	Andrea	Sanchez	River City	Jayla	Jennings	Oak Ridge
+girls	100	265	3rd Place Match	1	F	4-8	Mickaela	Eichen	Del Campo	Caitlyn	Mallot	Ponderosa
+girls	100	279	1st Place Match	0	F	5-1	Gia	Machado	Will C. Wood	LUNA	CUEVA	West Valley  (Cottonwood)
+girls	105	3	Champ. Round 2	0	F	3-0	Addison	Armitage	Del Campo	COURTNEY	MAYS	Las Plumas
+girls	105	4	Champ. Round 2	0	F	3-7	Alyssa	Cabera	River City	Emily	Rodriguez	Yuba City
+girls	105	5	Champ. Round 2	0	F	12-2	Greer	Mayer	Lower Lake	Sabre	Crosswhite	El Dorado HS (Placerville)
+girls	105	6	Champ. Round 2	0	F	3-0	Pacifica	Layus	River City	Casie	Valle	Esparto
+girls	105	7	Champ. Round 2	0	F	3-0	Kennedy	Abbott	Whitney	Chloe	Do	Inderkum
+girls	105	68	Quarterfinal	0	M	11-3	TATUM	WAGNER	Durham	Addison	Armitage	Del Campo
+girls	105	69	Quarterfinal	0	T	17-0	Greer	Mayer	Lower Lake	Alyssa	Cabera	River City
+girls	105	70	Quarterfinal	0	F	3-1	BROOKELYNN	SHAW	West Valley  (Cottonwood)	Pacifica	Layus	River City
+girls	105	71	Quarterfinal	0	M	14-2	Paris	Ly	Rio Linda	Kennedy	Abbott	Whitney
+girls	105	122	Semifinal	0	T	17-2	Greer	Mayer	Lower Lake	TATUM	WAGNER	Durham
+girls	105	123	Semifinal	0	F	10-0	BROOKELYNN	SHAW	West Valley  (Cottonwood)	Paris	Ly	Rio Linda
+girls	105	149	Cons. Round 3	1	F	3-0	Addison	Armitage	Del Campo	Alyssa	Cabera	River City
+girls	105	150	Cons. Round 3	1	F	3-0	Kennedy	Abbott	Whitney	Pacifica	Layus	River City
+girls	105	151	Cons. Round 3	1	F	4-0	Emily	Rodriguez	Yuba City	Sabre	Crosswhite	El Dorado HS (Placerville)
+girls	105	195	Cons. Round 4	1	FF	0-0	Addison	Armitage	Del Campo	Paris	Ly	Rio Linda
+girls	105	196	Cons. Round 4	1	F	3-0	TATUM	WAGNER	Durham	Kennedy	Abbott	Whitney
+girls	105	197	Cons. Round 4	1	F	3-0	Chloe	Do	Inderkum	Casie	Valle	Esparto
+girls	105	198	Cons. Round 4	1	F	3-0	Emily	Rodriguez	Yuba City	COURTNEY	MAYS	Las Plumas
+girls	105	240	Consolation 1st	1	F	5-3	Emily	Rodriguez	Yuba City	Chloe	Do	Inderkum
+girls	105	252	5th Place Match	1	FF	0-0	Kennedy	Abbott	Whitney	Paris	Ly	Rio Linda
+girls	105	266	3rd Place Match	1	D	8-6	TATUM	WAGNER	Durham	Addison	Armitage	Del Campo
+girls	105	280	1st Place Match	0	F	7-0	Greer	Mayer	Lower Lake	BROOKELYNN	SHAW	West Valley  (Cottonwood)
+girls	110	8	Champ. Round 2	0	F	3-1	Trinity	Kolu	Durham	Samantha	Stout	Whitney
+girls	110	9	Champ. Round 2	0	F	3-0	Bailey	Franco	Will C. Wood	Leah	Rodriguez	Roseville
+girls	110	10	Champ. Round 2	0	FF	0-0	Valentina	Cheng	Oak Ridge	Brooklyn	Garbin	Pleasant Valley
+girls	110	11	Champ. Round 2	0	F	3-0	Guneet	Kaur	Whitney	Madison	Jones	Wheatland High School
+girls	110	12	Champ. Round 2	0	F	3-0	Nehara	Chandler	Enterprise	Sadie	Powell	Will C. Wood
+girls	110	13	Champ. Round 2	0	F	17-2	Keira	Rowan	Del Campo	Jahniya	Gibbs	Live Oak
+girls	110	72	Quarterfinal	0	F	11-2	Aisha	Khan	Live Oak	Evelyn	Montiel	Marysville High
+girls	110	73	Quarterfinal	0	F	3-0	Trinity	Kolu	Durham	Bailey	Franco	Will C. Wood
+girls	110	74	Quarterfinal	0	F	7-0	Valentina	Cheng	Oak Ridge	Guneet	Kaur	Whitney
+girls	110	75	Quarterfinal	0	F	3-0	Keira	Rowan	Del Campo	Nehara	Chandler	Enterprise
+girls	110	124	Semifinal	0	F	1-6	Aisha	Khan	Live Oak	Trinity	Kolu	Durham
+girls	110	125	Semifinal	0	F	15-1	Keira	Rowan	Del Campo	Valentina	Cheng	Oak Ridge
+girls	110	152	Cons. Round 3	1	D	14-11	Bailey	Franco	Will C. Wood	Evelyn	Montiel	Marysville High
+girls	110	153	Cons. Round 3	1	F	3-0	Nehara	Chandler	Enterprise	Guneet	Kaur	Whitney
+girls	110	154	Cons. Round 3	1	F	3-0	Jahniya	Gibbs	Live Oak	Sadie	Powell	Will C. Wood
+girls	110	155	Cons. Round 3	1	F	3-0	Brooklyn	Garbin	Pleasant Valley	Madison	Jones	Wheatland High School
+girls	110	156	Cons. Round 3	1	D	12-9	Samantha	Stout	Whitney	Leah	Rodriguez	Roseville
+girls	110	199	Cons. Round 4	1	D	8-4	Bailey	Franco	Will C. Wood	Valentina	Cheng	Oak Ridge
+girls	110	200	Cons. Round 4	1	F	3-0	Trinity	Kolu	Durham	Nehara	Chandler	Enterprise
+girls	110	201	Cons. Round 4	1	F	3-1	Brooklyn	Garbin	Pleasant Valley	Jahniya	Gibbs	Live Oak
+girls	110	241	Consolation 1st	1	F	3-0	Brooklyn	Garbin	Pleasant Valley	Samantha	Stout	Whitney
+girls	110	253	5th Place Match	1	F	4-6	Valentina	Cheng	Oak Ridge	Nehara	Chandler	Enterprise
+girls	110	267	3rd Place Match	1	F	3-0	Trinity	Kolu	Durham	Bailey	Franco	Will C. Wood
+girls	110	281	1st Place Match	0	F	3-0	Keira	Rowan	Del Campo	Aisha	Khan	Live Oak
+girls	115	1	Champ. Round 1	0	F	3-0	allyson	Juarez	River City	Madisynn	Dosier	Will C. Wood
+girls	115	14	Champ. Round 2	0	F	7-0	Makynlee	Cova	Wheatland High School	allyson	Juarez	River City
+girls	115	15	Champ. Round 2	0	F	3-0	Michelle	Mobley	Oak Ridge	Kayla	Troberg	Red Bluff
+girls	115	16	Champ. Round 2	0	F	3-0	Abigail	Brown	Yuba City	Lily	Phyapakdy	Hiram Johnson
+girls	115	17	Champ. Round 2	0	F	3-0	BLAKE	ARELLANO	West Valley  (Cottonwood)	Ayla	Takahashi	Whitney
+girls	115	18	Champ. Round 2	0	F	3-0	Evelyn	Jones	El Dorado HS (Placerville)	SERENITY	ROULLETT	Las Plumas
+girls	115	19	Champ. Round 2	0	F	3-0	Crystal	Pepper	Lower Lake	Madison	Khuu	River City
+girls	115	20	Champ. Round 2	0	F	9-0	Izabella	Dominguez	Marysville High	Adriana	De La Cerda	Live Oak
+girls	115	21	Champ. Round 2	0	F	6-0	Jaslene	Rodriguez-Patino	Franklin  (Elk Grove)	Klarissa	Thomas	Rio Linda
+girls	115	76	Quarterfinal	0	F	6-0	Makynlee	Cova	Wheatland High School	Michelle	Mobley	Oak Ridge
+girls	115	77	Quarterfinal	0	F	3-0	BLAKE	ARELLANO	West Valley  (Cottonwood)	Abigail	Brown	Yuba City
+girls	115	78	Quarterfinal	0	F	6-1	Evelyn	Jones	El Dorado HS (Placerville)	Crystal	Pepper	Lower Lake
+girls	115	79	Quarterfinal	0	F	3-0	Jaslene	Rodriguez-Patino	Franklin  (Elk Grove)	Izabella	Dominguez	Marysville High
+girls	115	80	Cons. Round 2	1	F	3-0	Klarissa	Thomas	Rio Linda	Madisynn	Dosier	Will C. Wood
+girls	115	126	Semifinal	0	M	19-9	Makynlee	Cova	Wheatland High School	BLAKE	ARELLANO	West Valley  (Cottonwood)
+girls	115	127	Semifinal	0	T	15-0	Evelyn	Jones	El Dorado HS (Placerville)	Jaslene	Rodriguez-Patino	Franklin  (Elk Grove)
+girls	115	157	Cons. Round 3	1	F	3-0	Abigail	Brown	Yuba City	Michelle	Mobley	Oak Ridge
+girls	115	158	Cons. Round 3	1	F	3-0	Crystal	Pepper	Lower Lake	Izabella	Dominguez	Marysville High
+girls	115	159	Cons. Round 3	1	F	3-0	Klarissa	Thomas	Rio Linda	Adriana	De La Cerda	Live Oak
+girls	115	160	Cons. Round 3	1	F	11-4	Madison	Khuu	River City	SERENITY	ROULLETT	Las Plumas
+girls	115	161	Cons. Round 3	1	F	6-3	Ayla	Takahashi	Whitney	Lily	Phyapakdy	Hiram Johnson
+girls	115	162	Cons. Round 3	1	F	6-0	Kayla	Troberg	Red Bluff	allyson	Juarez	River City
+girls	115	202	Cons. Round 4	1	F	5-0	Abigail	Brown	Yuba City	Jaslene	Rodriguez-Patino	Franklin  (Elk Grove)
+girls	115	203	Cons. Round 4	1	F	2-3	Crystal	Pepper	Lower Lake	BLAKE	ARELLANO	West Valley  (Cottonwood)
+girls	115	204	Cons. Round 4	1	F	7-3	Madison	Khuu	River City	Klarissa	Thomas	Rio Linda
+girls	115	205	Cons. Round 4	1	T	16-1	Kayla	Troberg	Red Bluff	Ayla	Takahashi	Whitney
+girls	115	242	Consolation 1st	1	F	6-3	Kayla	Troberg	Red Bluff	Madison	Khuu	River City
+girls	115	254	5th Place Match	1	F	7-0	BLAKE	ARELLANO	West Valley  (Cottonwood)	Jaslene	Rodriguez-Patino	Franklin  (Elk Grove)
+girls	115	268	3rd Place Match	1	F	1-11	Crystal	Pepper	Lower Lake	Abigail	Brown	Yuba City
+girls	115	282	1st Place Match	0	T	15-0	Makynlee	Cova	Wheatland High School	Evelyn	Jones	El Dorado HS (Placerville)
+girls	120	22	Champ. Round 2	0	D	15-12	Nayeli	Hernandez	Yuba City	Liliana	Cortes	Clear Lake
+girls	120	23	Champ. Round 2	0	F	7-1	Malea	Kibbe	River Valley	Courtney	Graham	Red Bluff
+girls	120	24	Champ. Round 2	0	F	9-2	Charlotte	Beyer	River City	Corree	Dobyns	Wheatland High School
+girls	120	25	Champ. Round 2	0	F	3-0	Faith	Raji	Will C. Wood	Gianna	Ott	Franklin  (Elk Grove)
+girls	120	26	Champ. Round 2	0	F	3-0	Meadow	Ernest	Pleasant Valley	Ellie	Rounds	Wheatland High School
+girls	120	27	Champ. Round 2	0	F	3-0	Kayla	Seidel	Del Campo	FALLON	LANCE	Las Plumas
+girls	120	28	Champ. Round 2	0	F	3-0	Kitty	Coca	Roseville	Han	Son	Hiram Johnson
+girls	120	81	Quarterfinal	0	F	11-6	Corina	Mader	Live Oak	Nayeli	Hernandez	Yuba City
+girls	120	82	Quarterfinal	0	F	3-0	Charlotte	Beyer	River City	Malea	Kibbe	River Valley
+girls	120	83	Quarterfinal	0	F	11-0	Faith	Raji	Will C. Wood	Meadow	Ernest	Pleasant Valley
+girls	120	84	Quarterfinal	0	F	3-0	Kitty	Coca	Roseville	Kayla	Seidel	Del Campo
+girls	120	128	Semifinal	0	F	6-0	Charlotte	Beyer	River City	Corina	Mader	Live Oak
+girls	120	129	Semifinal	0	D	7-0	Kitty	Coca	Roseville	Faith	Raji	Will C. Wood
+girls	120	163	Cons. Round 3	1	F	3-0	Malea	Kibbe	River Valley	Nayeli	Hernandez	Yuba City
+girls	120	164	Cons. Round 3	1	F	6-1	Kayla	Seidel	Del Campo	Meadow	Ernest	Pleasant Valley
+girls	120	165	Cons. Round 3	1	F	7-0	Han	Son	Hiram Johnson	FALLON	LANCE	Las Plumas
+girls	120	166	Cons. Round 3	1	F	3-0	Gianna	Ott	Franklin  (Elk Grove)	Ellie	Rounds	Wheatland High School
+girls	120	167	Cons. Round 3	1	F	4-10	Courtney	Graham	Red Bluff	Corree	Dobyns	Wheatland High School
+girls	120	206	Cons. Round 4	1	F	6-6	Faith	Raji	Will C. Wood	Malea	Kibbe	River Valley
+girls	120	207	Cons. Round 4	1	M	12-0	Corina	Mader	Live Oak	Kayla	Seidel	Del Campo
+girls	120	208	Cons. Round 4	1	F	10-4	Gianna	Ott	Franklin  (Elk Grove)	Han	Son	Hiram Johnson
+girls	120	209	Cons. Round 4	1	F	0-3	Liliana	Cortes	Clear Lake	Courtney	Graham	Red Bluff
+girls	120	243	Consolation 1st	1	F	3-0	Gianna	Ott	Franklin  (Elk Grove)	Liliana	Cortes	Clear Lake
+girls	120	255	5th Place Match	1	MF	0-0	Kayla	Seidel	Del Campo	Malea	Kibbe	River Valley
+girls	120	269	3rd Place Match	1	F	3-0	Faith	Raji	Will C. Wood	Corina	Mader	Live Oak
+girls	120	283	1st Place Match	0	D	7-1	Kitty	Coca	Roseville	Charlotte	Beyer	River City
+girls	125	29	Champ. Round 2	0	F	9-2	Valeria	Ortega	Clear Lake	Audrey	Greco	Del Campo
+girls	125	30	Champ. Round 2	0	F	11-0	Khloe	Beall	River Valley	Gia	Michel	Hiram Johnson
+girls	125	31	Champ. Round 2	0	F	3-0	Chloe	Warner	Pleasant Valley	Paola	Vazquez	Wheatland High School
+girls	125	32	Champ. Round 2	0	F	16-10	Mya	Mitchell	Wheatland High School	Giuliana	Diaz	Inderkum
+girls	125	33	Champ. Round 2	0	D	7-4	Mishy	Akpawu	Whitney	Giana	Martinez	Red Bluff
+girls	125	85	Quarterfinal	0	F	3-0	Novha	Jackson	Yuba City	Valeria	Ortega	Clear Lake
+girls	125	86	Quarterfinal	0	F	3-0	Chloe	Warner	Pleasant Valley	Khloe	Beall	River Valley
+girls	125	87	Quarterfinal	0	F	3-0	Kierra	Thomas	Rio Linda	Mya	Mitchell	Wheatland High School
+girls	125	88	Quarterfinal	0	F	2-0	MICAH	ABSHIER	Durham	Mishy	Akpawu	Whitney
+girls	125	130	Semifinal	0	M	15-1	Novha	Jackson	Yuba City	Chloe	Warner	Pleasant Valley
+girls	125	131	Semifinal	0	F	2-0	Kierra	Thomas	Rio Linda	MICAH	ABSHIER	Durham
+girls	125	168	Cons. Round 3	1	F	8-4	Valeria	Ortega	Clear Lake	Khloe	Beall	River Valley
+girls	125	169	Cons. Round 3	1	F	5-3	Mishy	Akpawu	Whitney	Mya	Mitchell	Wheatland High School
+girls	125	170	Cons. Round 3	1	F	7-3	Gia	Michel	Hiram Johnson	Paola	Vazquez	Wheatland High School
+girls	125	210	Cons. Round 4	1	T	17-2	MICAH	ABSHIER	Durham	Valeria	Ortega	Clear Lake
+girls	125	211	Cons. Round 4	1	F	0-3	Chloe	Warner	Pleasant Valley	Mishy	Akpawu	Whitney
+girls	125	212	Cons. Round 4	1	F	3-0	Giana	Martinez	Red Bluff	Giuliana	Diaz	Inderkum
+girls	125	213	Cons. Round 4	1	F	3-0	Audrey	Greco	Del Campo	Gia	Michel	Hiram Johnson
+girls	125	244	Consolation 1st	1	F	10-2	Giana	Martinez	Red Bluff	Audrey	Greco	Del Campo
+girls	125	256	5th Place Match	1	M	9-1	Mishy	Akpawu	Whitney	Valeria	Ortega	Clear Lake
+girls	125	270	3rd Place Match	1	F	2-2	Chloe	Warner	Pleasant Valley	MICAH	ABSHIER	Durham
+girls	125	284	1st Place Match	0	F	3-0	Novha	Jackson	Yuba City	Kierra	Thomas	Rio Linda
+girls	130	2	Champ. Round 1	0	F	2-3	Wendy	Thao	Luther Burbank Senior	Grayson	Wenzel	River City
+girls	130	34	Champ. Round 2	0	F	3-0	Nachara	Jackson	Yuba City	Wendy	Thao	Luther Burbank Senior
+girls	130	35	Champ. Round 2	0	F	7-1	Maycee	Brenner	El Dorado HS (Placerville)	Lily	Paniagua-Enriquez	Whitney
+girls	130	36	Champ. Round 2	0	F	3-0	Kailaya	Philpot	Lower Lake	Maryam	Brim	Inderkum
+girls	130	37	Champ. Round 2	0	F	3-0	Amaya	Glotch	Will C. Wood	Shayla	Lowder	Wheatland High School
+girls	130	38	Champ. Round 2	0	T	19-2	Malayna	Ceballos	Gridley	Aria	Green	Inderkum
+girls	130	39	Champ. Round 2	0	F	6-1	Gwendylyn	Chan	Wheatland High School	Emily	Garcia Nunez	Luther Burbank Senior
+girls	130	40	Champ. Round 2	0	F	14-4	Barbara	Torres	Yuba City	Kairi	Bryant	Lower Lake
+girls	130	41	Champ. Round 2	0	F	7-0	KIERA	KOESTER	Durham	Sawyer	Hodson	Oak Ridge
+girls	130	89	Quarterfinal	0	F	3-0	Nachara	Jackson	Yuba City	Maycee	Brenner	El Dorado HS (Placerville)
+girls	130	90	Quarterfinal	0	F	3-0	Kailaya	Philpot	Lower Lake	Amaya	Glotch	Will C. Wood
+girls	130	91	Quarterfinal	0	F	3-0	Gwendylyn	Chan	Wheatland High School	Malayna	Ceballos	Gridley
+girls	130	92	Quarterfinal	0	F	7-0	KIERA	KOESTER	Durham	Barbara	Torres	Yuba City
+girls	130	93	Cons. Round 2	1	F	3-0	Sawyer	Hodson	Oak Ridge	Grayson	Wenzel	River City
+girls	130	132	Semifinal	0	D	8-1	Nachara	Jackson	Yuba City	Kailaya	Philpot	Lower Lake
+girls	130	133	Semifinal	0	F	9-0	KIERA	KOESTER	Durham	Gwendylyn	Chan	Wheatland High School
+girls	130	171	Cons. Round 3	1	F	3-0	Amaya	Glotch	Will C. Wood	Maycee	Brenner	El Dorado HS (Placerville)
+girls	130	172	Cons. Round 3	1	F	6-0	Malayna	Ceballos	Gridley	Barbara	Torres	Yuba City
+girls	130	173	Cons. Round 3	1	D	9-8	Kairi	Bryant	Lower Lake	Sawyer	Hodson	Oak Ridge
+girls	130	174	Cons. Round 3	1	F	3-0	Aria	Green	Inderkum	Emily	Garcia Nunez	Luther Burbank Senior
+girls	130	175	Cons. Round 3	1	F	3-0	Maryam	Brim	Inderkum	Shayla	Lowder	Wheatland High School
+girls	130	176	Cons. Round 3	1	F	0-0	Lily	Paniagua-Enriquez	Whitney	Wendy	Thao	Luther Burbank Senior
+girls	130	214	Cons. Round 4	1	F	9-1	Amaya	Glotch	Will C. Wood	Gwendylyn	Chan	Wheatland High School
+girls	130	215	Cons. Round 4	1	F	6-7	Kailaya	Philpot	Lower Lake	Malayna	Ceballos	Gridley
+girls	130	216	Cons. Round 4	1	F	3-0	Aria	Green	Inderkum	Kairi	Bryant	Lower Lake
+girls	130	217	Cons. Round 4	1	F	0-3	Lily	Paniagua-Enriquez	Whitney	Maryam	Brim	Inderkum
+girls	130	245	Consolation 1st	1	F	4-0	Aria	Green	Inderkum	Lily	Paniagua-Enriquez	Whitney
+girls	130	257	5th Place Match	1	T	15-0	Malayna	Ceballos	Gridley	Gwendylyn	Chan	Wheatland High School
+girls	130	271	3rd Place Match	1	F	3-0	Kailaya	Philpot	Lower Lake	Amaya	Glotch	Will C. Wood
+girls	130	285	1st Place Match	0	D	9-2	Nachara	Jackson	Yuba City	KIERA	KOESTER	Durham
+girls	135	42	Champ. Round 2	0	F	3-0	ashton	alaways	Durham	Nakaiyah	Patton	Luther Burbank Senior
+girls	135	43	Champ. Round 2	0	F	3-0	Aiyana	Perez	Yuba City	Savannah	Hirzel	Whitney
+girls	135	44	Champ. Round 2	0	F	5-0	Nyasha	Jackson	Will C. Wood	Jetty	Wilkison	El Dorado HS (Placerville)
+girls	135	45	Champ. Round 2	0	F	7-1	Babette	Crutti	Ponderosa	Fikir	Bayysa	Inderkum
+girls	135	46	Champ. Round 2	0	F	3-0	Cailin	Wollman	Yuba City	Bella	Hamblin	Sheldon
+girls	135	94	Quarterfinal	0	F	6-1	Kara	Lowe	Inderkum	ashton	alaways	Durham
+girls	135	95	Quarterfinal	0	F	6-1	Nyasha	Jackson	Will C. Wood	Aiyana	Perez	Yuba City
+girls	135	96	Quarterfinal	0	D	14-10	Babette	Crutti	Ponderosa	ALEE	O`REAR	Durham
+girls	135	97	Quarterfinal	0	F	3-0	Cailin	Wollman	Yuba City	Sophia	Hutchinson	Live Oak
+girls	135	134	Semifinal	0	M	12-4	Kara	Lowe	Inderkum	Nyasha	Jackson	Will C. Wood
+girls	135	135	Semifinal	0	F	3-0	Babette	Crutti	Ponderosa	Cailin	Wollman	Yuba City
+girls	135	177	Cons. Round 3	1	F	3-0	Aiyana	Perez	Yuba City	ashton	alaways	Durham
+girls	135	178	Cons. Round 3	1	F	3-0	ALEE	O`REAR	Durham	Sophia	Hutchinson	Live Oak
+girls	135	179	Cons. Round 3	1	F	6-3	Jetty	Wilkison	El Dorado HS (Placerville)	Savannah	Hirzel	Whitney
+girls	135	218	Cons. Round 4	1	F	2-1	Aiyana	Perez	Yuba City	Cailin	Wollman	Yuba City
+girls	135	219	Cons. Round 4	1	F	12-0	Nyasha	Jackson	Will C. Wood	ALEE	O`REAR	Durham
+girls	135	220	Cons. Round 4	1	MF	0-0	Fikir	Bayysa	Inderkum	Bella	Hamblin	Sheldon
+girls	135	221	Cons. Round 4	1	F	6-0	Jetty	Wilkison	El Dorado HS (Placerville)	Nakaiyah	Patton	Luther Burbank Senior
+girls	135	246	Consolation 1st	1	F	14-1	Jetty	Wilkison	El Dorado HS (Placerville)	Fikir	Bayysa	Inderkum
+girls	135	258	5th Place Match	1	M	15-7	Cailin	Wollman	Yuba City	ALEE	O`REAR	Durham
+girls	135	272	3rd Place Match	1	F	0-0	Aiyana	Perez	Yuba City	Nyasha	Jackson	Will C. Wood
+girls	135	286	1st Place Match	0	F	3-0	Kara	Lowe	Inderkum	Babette	Crutti	Ponderosa
+girls	140	47	Champ. Round 2	0	F	0-0	Sky	Martinez	Marysville High	Angelina	Lopez	Luther Burbank Senior
+girls	140	48	Champ. Round 2	0	D	10-3	Maddison	Novak	Sutter	Peighton	Oliva	Yuba City
+girls	140	49	Champ. Round 2	0	F	10-3	Cashayla	Jackson	Will C. Wood	Oliviah	Jurado	Live Oak
+girls	140	50	Champ. Round 2	0	F	3-0	SCARLETT	ARELLANO	West Valley  (Cottonwood)	Aniya	Myer	Lower Lake
+girls	140	51	Champ. Round 2	0	F	9-0	Avigail	Rivera	Yuba City	Sophia	Sphar	Del Campo
+girls	140	52	Champ. Round 2	0	F	3-0	Allegra	Kelley	Inderkum	Jordan	Corazon	Lindhurst
+girls	140	98	Quarterfinal	0	F	7-1	Alexis	Mariscal	Sheldon	Sky	Martinez	Marysville High
+girls	140	99	Quarterfinal	0	D	15-10	Cashayla	Jackson	Will C. Wood	Maddison	Novak	Sutter
+girls	140	100	Quarterfinal	0	M	12-0	SCARLETT	ARELLANO	West Valley  (Cottonwood)	Avigail	Rivera	Yuba City
+girls	140	101	Quarterfinal	0	F	0-0	Emma	Waggoner	Durham	Allegra	Kelley	Inderkum
+girls	140	136	Semifinal	0	F	7-0	Alexis	Mariscal	Sheldon	Cashayla	Jackson	Will C. Wood
+girls	140	137	Semifinal	0	T	17-0	SCARLETT	ARELLANO	West Valley  (Cottonwood)	Emma	Waggoner	Durham
+girls	140	180	Cons. Round 3	1	F	3-0	Maddison	Novak	Sutter	Sky	Martinez	Marysville High
+girls	140	181	Cons. Round 3	1	D	7-0	Allegra	Kelley	Inderkum	Avigail	Rivera	Yuba City
+girls	140	182	Cons. Round 3	1	D	3-0	Sophia	Sphar	Del Campo	Aniya	Myer	Lower Lake
+girls	140	183	Cons. Round 3	1	F	7-7	Peighton	Oliva	Yuba City	Oliviah	Jurado	Live Oak
+girls	140	222	Cons. Round 4	1	F	0-0	Emma	Waggoner	Durham	Maddison	Novak	Sutter
+girls	140	223	Cons. Round 4	1	F	3-0	Allegra	Kelley	Inderkum	Cashayla	Jackson	Will C. Wood
+girls	140	224	Cons. Round 4	1	F	3-0	Sophia	Sphar	Del Campo	Jordan	Corazon	Lindhurst
+girls	140	225	Cons. Round 4	1	F	4-3	Peighton	Oliva	Yuba City	Angelina	Lopez	Luther Burbank Senior
+girls	140	247	Consolation 1st	1	F	4-0	Peighton	Oliva	Yuba City	Sophia	Sphar	Del Campo
+girls	140	259	5th Place Match	1	F	8-3	Maddison	Novak	Sutter	Cashayla	Jackson	Will C. Wood
+girls	140	273	3rd Place Match	1	M	11-0	Allegra	Kelley	Inderkum	Emma	Waggoner	Durham
+girls	140	287	1st Place Match	0	F	13-2	Alexis	Mariscal	Sheldon	SCARLETT	ARELLANO	West Valley  (Cottonwood)
+girls	145	53	Champ. Round 2	0	F	3-1	Carolina	Vera	Hiram Johnson	Charlie	Wooten	Marysville High
+girls	145	54	Champ. Round 2	0	F	7-0	Sensamia	Guzman	Wheatland High School	Aislinn	De Paz	Del Campo
+girls	145	55	Champ. Round 2	0	T	21-5	AYLA	THAO	Las Plumas	Haylie	Damewood	Enterprise
+girls	145	56	Champ. Round 2	0	F	3-0	Andrea	Martinez	Will C. Wood	Janae	Conn	Hiram Johnson
+girls	145	57	Champ. Round 2	0	F	3-0	Delanie	Cloyd	Gridley	Natalia	Hurtado-Bejarano	Del Campo
+girls	145	102	Quarterfinal	0	F	6-1	Kaylee	Parker	Pleasant Valley	Carolina	Vera	Hiram Johnson
+girls	145	103	Quarterfinal	0	F	7-0	Sensamia	Guzman	Wheatland High School	AYLA	THAO	Las Plumas
+girls	145	104	Quarterfinal	0	F	3-0	Taylor	Breckenridge	Esparto	Andrea	Martinez	Will C. Wood
+girls	145	105	Quarterfinal	0	F	9-3	Brandy	Jenkins	Roseville	Delanie	Cloyd	Gridley
+girls	145	138	Semifinal	0	F	7-0	Sensamia	Guzman	Wheatland High School	Kaylee	Parker	Pleasant Valley
+girls	145	139	Semifinal	0	MF	0-0	Taylor	Breckenridge	Esparto	Brandy	Jenkins	Roseville
+girls	145	184	Cons. Round 3	1	F	7-6	Carolina	Vera	Hiram Johnson	AYLA	THAO	Las Plumas
+girls	145	185	Cons. Round 3	1	F	7-0	Delanie	Cloyd	Gridley	Andrea	Martinez	Will C. Wood
+girls	145	186	Cons. Round 3	1	F	6-0	Aislinn	De Paz	Del Campo	Haylie	Damewood	Enterprise
+girls	145	226	Cons. Round 4	1	MF	0-0	Carolina	Vera	Hiram Johnson	Brandy	Jenkins	Roseville
+girls	145	227	Cons. Round 4	1	F	5-0	Delanie	Cloyd	Gridley	Kaylee	Parker	Pleasant Valley
+girls	145	228	Cons. Round 4	1	F	10-0	Natalia	Hurtado-Bejarano	Del Campo	Janae	Conn	Hiram Johnson
+girls	145	229	Cons. Round 4	1	D	6-1	Aislinn	De Paz	Del Campo	Charlie	Wooten	Marysville High
+girls	145	248	Consolation 1st	1	F	12-4	Natalia	Hurtado-Bejarano	Del Campo	Aislinn	De Paz	Del Campo
+girls	145	260	5th Place Match	1	MF	0-0	Kaylee	Parker	Pleasant Valley	Brandy	Jenkins	Roseville
+girls	145	274	3rd Place Match	1	F	7-0	Delanie	Cloyd	Gridley	Carolina	Vera	Hiram Johnson
+girls	145	288	1st Place Match	0	F	3-0	Taylor	Breckenridge	Esparto	Sensamia	Guzman	Wheatland High School
+girls	155	58	Champ. Round 2	0	F	0-7	Abigail	Kaylor	Durham	Ariel	Perez	Clear Lake
+girls	155	59	Champ. Round 2	0	F	3-0	Shayla	McGrath	Lower Lake	Kyleigh	Lucero	Wheatland High School
+girls	155	60	Champ. Round 2	0	F	3-0	Nylah	Bell	Franklin  (Elk Grove)	Mya	Castro	Luther Burbank Senior
+girls	155	106	Quarterfinal	0	F	14-0	Abigail	English-Reed	Will C. Wood	Abigail	Kaylor	Durham
+girls	155	107	Quarterfinal	0	F	6-3	Emely	Media estrada	Luther Burbank Senior	Alexis	Attaway	Lindhurst
+girls	155	108	Quarterfinal	0	F	11-4	Shayla	McGrath	Lower Lake	Essence	Williams	Live Oak
+girls	155	109	Quarterfinal	0	F	2-3	Rosie	Fristoe	River City	Nylah	Bell	Franklin  (Elk Grove)
+girls	155	140	Semifinal	0	F	3-0	Abigail	English-Reed	Will C. Wood	Emely	Media estrada	Luther Burbank Senior
+girls	155	141	Semifinal	0	D	9-3	Shayla	McGrath	Lower Lake	Rosie	Fristoe	River City
+girls	155	187	Cons. Round 3	1	F	3-0	Abigail	Kaylor	Durham	Alexis	Attaway	Lindhurst
+girls	155	188	Cons. Round 3	1	F	3-0	Nylah	Bell	Franklin  (Elk Grove)	Essence	Williams	Live Oak
+girls	155	230	Cons. Round 4	1	F	2-0	Rosie	Fristoe	River City	Abigail	Kaylor	Durham
+girls	155	231	Cons. Round 4	1	F	3-0	Nylah	Bell	Franklin  (Elk Grove)	Emely	Media estrada	Luther Burbank Senior
+girls	155	249	Consolation 1st	1	F	3-0	Kyleigh	Lucero	Wheatland High School	Mya	Castro	Luther Burbank Senior
+girls	155	261	5th Place Match	1	FF	0-0	Abigail	Kaylor	Durham	Emely	Media estrada	Luther Burbank Senior
+girls	155	275	3rd Place Match	1	F	4-0	Rosie	Fristoe	River City	Nylah	Bell	Franklin  (Elk Grove)
+girls	155	289	1st Place Match	0	F	7-5	Abigail	English-Reed	Will C. Wood	Shayla	McGrath	Lower Lake
+girls	170	61	Champ. Round 2	0	F	8-4	Layla	Saldana	Rio Linda	Mylie	Fryer	Sutter
+girls	170	62	Champ. Round 2	0	F	9-1	Ema	Vasquez	Clear Lake	Crystal	Nelson	Hiram Johnson
+girls	170	63	Champ. Round 2	0	F	6-0	Yuriko	Luke	Hiram Johnson	Allison	Gonzalez	Wheatland High School
+girls	170	64	Champ. Round 2	0	F	0-0	Madison	Fischer	Whitney	Lily	Smith	East Nicolaus
+girls	170	110	Quarterfinal	0	F	6-1	JERSEY	HUYNH	Enterprise	Layla	Saldana	Rio Linda
+girls	170	111	Quarterfinal	0	F	3-0	Ema	Vasquez	Clear Lake	Liliana	Flores	Luther Burbank Senior
+girls	170	112	Quarterfinal	0	F	3-0	Josylyn	Glass	Sheldon	Yuriko	Luke	Hiram Johnson
+girls	170	113	Quarterfinal	0	F	3-0	KENDALL	SCHMID	Durham	Madison	Fischer	Whitney
+girls	170	142	Semifinal	0	T	17-0	JERSEY	HUYNH	Enterprise	Ema	Vasquez	Clear Lake
+girls	170	143	Semifinal	0	F	16-6	Josylyn	Glass	Sheldon	KENDALL	SCHMID	Durham
+girls	170	189	Cons. Round 3	1	F	6-0	Layla	Saldana	Rio Linda	Liliana	Flores	Luther Burbank Senior
+girls	170	190	Cons. Round 3	1	F	3-0	Madison	Fischer	Whitney	Yuriko	Luke	Hiram Johnson
+girls	170	232	Cons. Round 4	1	F	3-0	KENDALL	SCHMID	Durham	Layla	Saldana	Rio Linda
+girls	170	233	Cons. Round 4	1	F	0-0	Madison	Fischer	Whitney	Ema	Vasquez	Clear Lake
+girls	170	234	Cons. Round 4	1	F	5-0	Lily	Smith	East Nicolaus	Allison	Gonzalez	Wheatland High School
+girls	170	235	Cons. Round 4	1	F	3-0	Mylie	Fryer	Sutter	Crystal	Nelson	Hiram Johnson
+girls	170	250	Consolation 1st	1	F	3-0	Lily	Smith	East Nicolaus	Mylie	Fryer	Sutter
+girls	170	262	5th Place Match	1	F	3-1	Ema	Vasquez	Clear Lake	Layla	Saldana	Rio Linda
+girls	170	276	3rd Place Match	1	F	7-0	KENDALL	SCHMID	Durham	Madison	Fischer	Whitney
+girls	170	290	1st Place Match	0	F	6-0	Josylyn	Glass	Sheldon	JERSEY	HUYNH	Enterprise
+girls	190	114	Quarterfinal	0	F	3-0	Heaven	Charleston	Inderkum	Lailla	Arroyo Mendoza	Lindhurst
+girls	190	115	Quarterfinal	0	F	10-4	Aubreyanna	Smith	Red Bluff	Nevaeh	Reno	Luther Burbank Senior
+girls	190	116	Quarterfinal	0	F	3-0	Hollister	Bridges	Del Campo	SOFIA	SANCHEZ	Las Plumas
+girls	190	144	Semifinal	0	F	9-6	CHLOE	COX	Durham	Heaven	Charleston	Inderkum
+girls	190	145	Semifinal	0	F	3-0	Hollister	Bridges	Del Campo	Aubreyanna	Smith	Red Bluff
+girls	190	191	Cons. Round 3	1	F	10-0	Nevaeh	Reno	Luther Burbank Senior	SOFIA	SANCHEZ	Las Plumas
+girls	190	236	Cons. Round 4	1	F	3-0	Aubreyanna	Smith	Red Bluff	Lailla	Arroyo Mendoza	Lindhurst
+girls	190	237	Cons. Round 4	1	F	3-0	Heaven	Charleston	Inderkum	Nevaeh	Reno	Luther Burbank Senior
+girls	190	277	3rd Place Match	1	F	3-0	Heaven	Charleston	Inderkum	Aubreyanna	Smith	Red Bluff
+girls	190	291	1st Place Match	0	F	2-5	CHLOE	COX	Durham	Hollister	Bridges	Del Campo
+girls	235	117	Quarterfinal	0	F	3-0	Keyanna	Fuentes	Esparto	Crystal	Luevano	Luther Burbank Senior
+girls	235	118	Quarterfinal	0	F	3-0	Naliah	Bremmer	Sutter	Allison	Albarran	Whitney
+girls	235	119	Quarterfinal	0	F	3-0	Dayanna	Aguilar-Bermúdez	Will C. Wood	Rose	Ortiz	Inderkum
+girls	235	146	Semifinal	0	F	10-1	Nancy	Hernandez	Hiram Johnson	Keyanna	Fuentes	Esparto
+girls	235	147	Semifinal	0	F	2-0	Dayanna	Aguilar-Bermúdez	Will C. Wood	Naliah	Bremmer	Sutter
+girls	235	192	Cons. Round 3	1	F	2-0	Rose	Ortiz	Inderkum	Allison	Albarran	Whitney
+girls	235	238	Cons. Round 4	1	F	6-0	Naliah	Bremmer	Sutter	Crystal	Luevano	Luther Burbank Senior
+girls	235	239	Cons. Round 4	1	F	14-3	Rose	Ortiz	Inderkum	Keyanna	Fuentes	Esparto
+girls	235	264	5th Place Match	1	FF	0-0	Keyanna	Fuentes	Esparto	Crystal	Luevano	Luther Burbank Senior
+girls	235	278	3rd Place Match	1	F	6-0	Naliah	Bremmer	Sutter	Rose	Ortiz	Inderkum
+girls	235	292	1st Place Match	0	F	3-0	Nancy	Hernandez	Hiram Johnson	Dayanna	Aguilar-Bermúdez	Will C. Wood

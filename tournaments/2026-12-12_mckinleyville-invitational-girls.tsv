@@ -1,0 +1,54 @@
+# event: 2026 McKinleyville Invitational Girls (1300 Murray Rd, McKinleyville)
+# date: 2026-12-12
+# source: flowrestling event-hub 16350799, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	120		Cons. Round 3	1	F	9-1	Charlotte	Luker	Eureka Senior	Song	Reid	Eureka Senior
+girls	120		Cons. Round 3	1	F	8-0	Kelsey	McMahan	South Fork	Darcey	McCovey	Arcata
+girls	120		Cons. Round 2	1	F	6-1	Kelsey	McMahan	South Fork	Jadin	Little-Kane	Hoopa Valley
+girls	120		3rd Place Match	1	F	0-3	Kelsey	McMahan	South Fork	Sydney	Paul	Eureka Senior
+girls	120		1st Place Match	0	F	3-0	Taylor	Bell	Arcata	Anysi	Her	Eureka Senior
+girls	120		Semifinal	0	F	3-0	Anysi	Her	Eureka Senior	Sydney	Paul	Eureka Senior
+girls	120		Semifinal	0	F	7-0	Taylor	Bell	Arcata	Madeline	Gonsalves	Eureka Senior
+girls	120		Cons. Semi	1	F	7-3	Sydney	Paul	Eureka Senior	Charlotte	Luker	Eureka Senior
+girls	120		Cons. Semi	1	F	2-10	Kelsey	McMahan	South Fork	Madeline	Gonsalves	Eureka Senior
+girls	120		Quarterfinal	0	T	18-2	Anysi	Her	Eureka Senior	Kelsey	McMahan	South Fork
+girls	120		Quarterfinal	0	F	3-0	Sydney	Paul	Eureka Senior	Darcey	McCovey	Arcata
+girls	120		Quarterfinal	0	F	3-0	Madeline	Gonsalves	Eureka Senior	Song	Reid	Eureka Senior
+girls	120		Quarterfinal	0	F	11-0	Taylor	Bell	Arcata	Charlotte	Luker	Eureka Senior
+girls	120		Champ. Round 1	0	F	3-1	Charlotte	Luker	Eureka Senior	Jadin	Little-Kane	Hoopa Valley
+girls	125		Round 2	0	F	3-0	Jenna	Arachi	Eureka Senior	Eden	Arreguin	South Fork
+girls	125		Round 3	0	F	3-0	Jenna	Arachi	Eureka Senior	Sophia	Spetzler	Arcata
+girls	125		Round 1	0	F	14-7	Sophia	Spetzler	Arcata	Eden	Arreguin	South Fork
+girls	130		Round 2	0	F	2-3	Stormy	Thomas	Eureka Senior	Morgan	Gomes	Hoopa Valley
+girls	130		Round 2	0	F	3-0	India	Croy	Arcata	Maple	Burns	South Fork
+girls	130		Round 3	0	F	3-0	Morgan	Gomes	Hoopa Valley	Maple	Burns	South Fork
+girls	130		Round 3	0	F	8-3	India	Croy	Arcata	Stormy	Thomas	Eureka Senior
+girls	130		Round 1	0	F	5-2	Stormy	Thomas	Eureka Senior	Maple	Burns	South Fork
+girls	130		Round 1	0	F	3-0	India	Croy	Arcata	Morgan	Gomes	Hoopa Valley
+girls	135		Round 2	0	F	3-1	Jone-Deh	Hostler	Hoopa Valley	Sophia	Fernandez	Eureka Senior
+girls	135		Round 2	0	F	6-0	Alexandria	Stapleton	Arcata	Alejandra	Escareno-Villagrana	Eureka Senior
+girls	135		Round 3	0	FF	0-0	Jone-Deh	Hostler	Hoopa Valley	Alejandra	Escareno-Villagrana	Eureka Senior
+girls	135		Round 3	0	F	3-0	Alexandria	Stapleton	Arcata	Sophia	Fernandez	Eureka Senior
+girls	135		Round 1	0	D	12-9	Sophia	Fernandez	Eureka Senior	Alejandra	Escareno-Villagrana	Eureka Senior
+girls	135		Round 1	0	F	10-1	Alexandria	Stapleton	Arcata	Jone-Deh	Hostler	Hoopa Valley
+girls	145		Round 2	0	F	2-3	Faith	Her	Eureka Senior	Teresa	Russell	South Fork
+girls	145		Round 3	0	F	7-0	Faith	Her	Eureka Senior	Amira	Ameduri	Arcata
+girls	145		Round 1	0	F	6-0	Amira	Ameduri	Arcata	Teresa	Russell	South Fork
+girls	155		Cons. Round 3	1	MF	0-0	Marina	Dodge	South Fork	Natalia	Dimmick	Eureka Senior
+girls	155		3rd Place Match	1	F	4-0	Sonja	Vevoda-Wahlig	Arcata	Harper	Hickox	Eureka Senior
+girls	155		1st Place Match	0	F	4-0	Melody	Arquelles-Diaz	Arcata	Kaitlyn	Amis	St Bernard
+girls	155		Semifinal	0	F	6-0	Kaitlyn	Amis	St Bernard	Sonja	Vevoda-Wahlig	Arcata
+girls	155		Semifinal	0	F	0-2	Melody	Arquelles-Diaz	Arcata	Hazel	Mattingly	Arcata
+girls	155		Cons. Semi	1	F	3-0	Sonja	Vevoda-Wahlig	Arcata	Marina	Dodge	South Fork
+girls	155		Cons. Semi	1	MF	0-0	Harper	Hickox	Eureka Senior	Hazel	Mattingly	Arcata
+girls	155		Quarterfinal	0	F	3-0	Kaitlyn	Amis	St Bernard	Harper	Hickox	Eureka Senior
+girls	155		Quarterfinal	0	F	6-5	Hazel	Mattingly	Arcata	Natalia	Dimmick	Eureka Senior
+girls	155		Quarterfinal	0	F	3-0	Melody	Arquelles-Diaz	Arcata	Marina	Dodge	South Fork
+girls	235		Round 2	0	F	3-0	Ada	Alexander	Eureka Senior	Chloey	Thiessen	South Fork
+girls	235		Round 2	0	F	3-0	Bella	Knoefler	Arcata	Elody	Odle	Eureka Senior
+girls	235		Round 3	0	F	6-6	Elody	Odle	Eureka Senior	Chloey	Thiessen	South Fork
+girls	235		Round 3	0	F	3-0	Bella	Knoefler	Arcata	Ada	Alexander	Eureka Senior
+girls	235		Round 1	0	F	6-0	Ada	Alexander	Eureka Senior	Elody	Odle	Eureka Senior
+girls	235		Round 1	0	F	4-0	Bella	Knoefler	Arcata	Chloey	Thiessen	South Fork

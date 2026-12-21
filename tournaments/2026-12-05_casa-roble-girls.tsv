@@ -1,0 +1,125 @@
+# event: The Casa Roble Invite (Casa Roble Fundamental High School, Orangevale)
+# date: 2026-12-05
+# source: flowrestling event-hub 16419662, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100		Round 3	0	T	20-5	Isabela	Fernandez	Elk Grove Senior	Natalie	Huang	Monterey Trail
+girls	100		Round 3	0	F	3-0	Slyvia	Le	Monterey Trail	Maxene	Dela Cruz	Cordova
+girls	100		Round 2	0	F	7-0	Isabela	Fernandez	Elk Grove Senior	Maxene	Dela Cruz	Cordova
+girls	100		Round 2	0	F	7-1	Slyvia	Le	Monterey Trail	Natalie	Huang	Monterey Trail
+girls	100		Round 1	0	F	3-3	Natalie	Huang	Monterey Trail	Maxene	Dela Cruz	Cordova
+girls	100		Round 1	0	T	17-0	Isabela	Fernandez	Elk Grove Senior	Slyvia	Le	Monterey Trail
+girls	105		1st Place Match	0	D	9-3	Anevay	Gomez	Monterey Trail	Paris	Ly	Rio Linda
+girls	105		Cons. Semi	1	F	3-0	Valerie	Baeza	Elk Grove Senior	Sabre	Crosswhite	El Dorado HS (Placerville)
+girls	105		Cons. Semi	1	FF	0-0	Merlina	Pantaleon Tomas	Liberty Ranch	Lorrie	Garcia	Cordova
+girls	105		3rd Place Match	1	F	2-5	Valerie	Baeza	Elk Grove Senior	Merlina	Pantaleon Tomas	Liberty Ranch
+girls	105		Semifinal	0	F	3-2	Anevay	Gomez	Monterey Trail	Merlina	Pantaleon Tomas	Liberty Ranch
+girls	105		Semifinal	0	M	11-0	Paris	Ly	Rio Linda	Valerie	Baeza	Elk Grove Senior
+girls	105		Quarterfinal	0	F	14-2	Merlina	Pantaleon Tomas	Liberty Ranch	Sabre	Crosswhite	El Dorado HS (Placerville)
+girls	105		Quarterfinal	0	F	3-0	Valerie	Baeza	Elk Grove Senior	Lorrie	Garcia	Cordova
+girls	110		1st Place Match	0	F	3-0	Jennifer	Wells	Elk Grove Senior	Ray	Abdulshukur	Monterey Trail
+girls	110		Cons. Semi	1	T	17-2	Amaya	Noble	JFK-Sacramento	Daisy	Jimenez Hernandez	Cordova
+girls	110		Cons. Semi	1	F	3-0	Olivia	Moralez	Cordova	Amalia	Fielden	Bella Vista
+girls	110		3rd Place Match	1	F	4-3	Olivia	Moralez	Cordova	Amaya	Noble	JFK-Sacramento
+girls	110		Semifinal	0	F	3-0	Jennifer	Wells	Elk Grove Senior	Olivia	Moralez	Cordova
+girls	110		Semifinal	0	F	3-0	Ray	Abdulshukur	Monterey Trail	Daisy	Jimenez Hernandez	Cordova
+girls	110		Quarterfinal	0	M	13-3	Jennifer	Wells	Elk Grove Senior	Amaya	Noble	JFK-Sacramento
+girls	110		Quarterfinal	0	F	2-3	Daisy	Jimenez Hernandez	Cordova	Amalia	Fielden	Bella Vista
+girls	115		3rd Place Match	1	F	3-0	Taylor	Bentley	Galt	Elanna	Snipe	JFK-Sacramento
+girls	115		Cons. Semi	1	M	21-7	Elanna	Snipe	JFK-Sacramento	Elisabeth	Patino	Liberty Ranch
+girls	115		Cons. Semi	1	F	0-7	Taylor	Bentley	Galt	Zoe	Pille	Casa Roble
+girls	115		1st Place Match	0	F	5-0	Evelyn	Jones	El Dorado HS (Placerville)	Jordyn	Asuncion	Galt
+girls	115		Cons. Round 3	1	D	10-9	Elanna	Snipe	JFK-Sacramento	Melanie	Cortes	Valley High
+girls	115		Cons. Round 3	1	F	3-0	Zoe	Pille	Casa Roble	Paloma	Diaz Del Castillo	Cordova
+girls	115		Cons. Round 2	1	F	3-0	Elanna	Snipe	JFK-Sacramento	Brielle	Manica	Valley High
+girls	115		Cons. Round 2	1	F	2-3	Melanie	Cortes	Valley High	Isabella	Saldivar	Elk Grove Senior
+girls	115		Cons. Round 2	1	F	3-0	Zoe	Pille	Casa Roble	Heather	Hite	San Juan
+girls	115		Cons. Round 2	1	M	13-2	Paloma	Diaz Del Castillo	Cordova	Katie	Baxter	Elk Grove Senior
+girls	115		Semifinal	0	F	3-0	Jordyn	Asuncion	Galt	Elisabeth	Patino	Liberty Ranch
+girls	115		Semifinal	0	F	6-0	Evelyn	Jones	El Dorado HS (Placerville)	Taylor	Bentley	Galt
+girls	115		Quarterfinal	0	F	7-0	Jordyn	Asuncion	Galt	Paloma	Diaz Del Castillo	Cordova
+girls	115		Quarterfinal	0	F	6-2	Elisabeth	Patino	Liberty Ranch	Heather	Hite	San Juan
+girls	115		Quarterfinal	0	F	3-0	Evelyn	Jones	El Dorado HS (Placerville)	Melanie	Cortes	Valley High
+girls	115		Quarterfinal	0	F	3-3	Taylor	Bentley	Galt	Elanna	Snipe	JFK-Sacramento
+girls	115		Champ. Round 1	0	F	10-0	Jordyn	Asuncion	Galt	Brielle	Manica	Valley High
+girls	115		Champ. Round 1	0	F	7-13	Elisabeth	Patino	Liberty Ranch	Isabella	Saldivar	Elk Grove Senior
+girls	115		Champ. Round 1	0	F	13-2	Evelyn	Jones	El Dorado HS (Placerville)	Zoe	Pille	Casa Roble
+girls	115		Champ. Round 1	0	F	7-0	Taylor	Bentley	Galt	Katie	Baxter	Elk Grove Senior
+girls	120		Round 3	0	F	6-4	Cali	Puryear	Casa Roble	Tavia	Ndubuisi	Cordova
+girls	120		Round 3	0	T	19-3	Savina	Villa	Elk Grove Senior	Margareth	Cacnio	Galt
+girls	120		Round 2	0	T	22-5	Savina	Villa	Elk Grove Senior	Tavia	Ndubuisi	Cordova
+girls	120		Round 2	0	F	3-0	Margareth	Cacnio	Galt	Cali	Puryear	Casa Roble
+girls	120		Round 1	0	F	7-0	Savina	Villa	Elk Grove Senior	Cali	Puryear	Casa Roble
+girls	120		Round 1	0	F	3-0	Margareth	Cacnio	Galt	Tavia	Ndubuisi	Cordova
+girls	125		3rd Place Match	1	F	17-9	Kenzie	Simpson	Bella Vista	Jacqueline	Dahl	Galt
+girls	125		Cons. Semi	1	F	3-0	Jacqueline	Dahl	Galt	Noelle	Watson	Cordova
+girls	125		Cons. Semi	1	F	7-2	Kenzie	Simpson	Bella Vista	Symphony	Smith	JFK-Sacramento
+girls	125		1st Place Match	0	F	3-0	Kierra	Thomas	Rio Linda	Catherine	Amador	Bella Vista
+girls	125		Cons. Round 3	1	F	5-3	Noelle	Watson	Cordova	Nia	Bare	Bella Vista
+girls	125		Cons. Round 3	1	F	8-1	Kenzie	Simpson	Bella Vista	Lesley	Huung	Monterey Trail
+girls	125		Cons. Round 2	1	D	9-5	Kenzie	Simpson	Bella Vista	Lily	Benevent	Casa Roble
+girls	125		Semifinal	0	F	14-7	Catherine	Amador	Bella Vista	Jacqueline	Dahl	Galt
+girls	125		Semifinal	0	F	3-0	Kierra	Thomas	Rio Linda	Symphony	Smith	JFK-Sacramento
+girls	125		Quarterfinal	0	F	5-14	Jacqueline	Dahl	Galt	Lily	Benevent	Casa Roble
+girls	125		Quarterfinal	0	F	10-0	Catherine	Amador	Bella Vista	Lesley	Huung	Monterey Trail
+girls	125		Quarterfinal	0	F	14-7	Symphony	Smith	JFK-Sacramento	Noelle	Watson	Cordova
+girls	125		Champ. Round 1	0	F	3-0	Lily	Benevent	Casa Roble	Nia	Bare	Bella Vista
+girls	125		Champ. Round 1	0	F	7-4	Kierra	Thomas	Rio Linda	Kenzie	Simpson	Bella Vista
+girls	130		Round 3	0	F	3-0	Cash	Stroder	Rio Americano	Maycee	Brenner	El Dorado HS (Placerville)
+girls	130		Round 3	0	F	3-0	Sophia	Flores	Valley High	Cirayah	Allen	Cordova
+girls	130		Round 2	0	F	7-0	Cash	Stroder	Rio Americano	Sophia	Flores	Valley High
+girls	130		Round 2	0	F	3-3	Maycee	Brenner	El Dorado HS (Placerville)	Cirayah	Allen	Cordova
+girls	130		Round 1	0	F	5-5	Sophia	Flores	Valley High	Maycee	Brenner	El Dorado HS (Placerville)
+girls	130		Round 1	0	F	0-0	Cash	Stroder	Rio Americano	Cirayah	Allen	Cordova
+girls	135		Round 5	0	F	3-0	Cora	Wadlington	Casa Roble	Jetty	Wilkison	El Dorado HS (Placerville)
+girls	135		Round 5	0	F	18-3	Lilly	Crouchley	Bella Vista	August	Johnson	Rio Linda
+girls	135		Round 4	0	F	3-0	Caelyn	De Vera	Monterey Trail	Lilly	Crouchley	Bella Vista
+girls	135		Round 4	0	F	5-4	Jetty	Wilkison	El Dorado HS (Placerville)	August	Johnson	Rio Linda
+girls	135		Round 3	0	T	15-0	Caelyn	De Vera	Monterey Trail	Jetty	Wilkison	El Dorado HS (Placerville)
+girls	135		Round 3	0	F	3-0	Cora	Wadlington	Casa Roble	August	Johnson	Rio Linda
+girls	135		Round 2	0	F	3-0	Cora	Wadlington	Casa Roble	Lilly	Crouchley	Bella Vista
+girls	135		Round 2	0	F	6-0	Caelyn	De Vera	Monterey Trail	August	Johnson	Rio Linda
+girls	135		Round 1	0	F	3-3	Caelyn	De Vera	Monterey Trail	Cora	Wadlington	Casa Roble
+girls	135		Round 1	0	M	19-10	Lilly	Crouchley	Bella Vista	Jetty	Wilkison	El Dorado HS (Placerville)
+girls	140		1st Place Match	0	F	10-13	Erika	Rihanat-Folorunsho	Cordova	Chloe	Pedersen	Casa Roble
+girls	140		Cons. Semi	1	F	6-0	Ayleen	Zavala Lopez	Monterey Trail	Samyra	Garrett	Valley High
+girls	140		Cons. Semi	1	F	6-0	Ismelda	Lopez-Neil	Rio Linda	Brynn	Perovich	Bella Vista
+girls	140		3rd Place Match	1	F	3-0	Ayleen	Zavala Lopez	Monterey Trail	Ismelda	Lopez-Neil	Rio Linda
+girls	140		Semifinal	0	F	3-0	Chloe	Pedersen	Casa Roble	Ismelda	Lopez-Neil	Rio Linda
+girls	140		Semifinal	0	F	3-0	Erika	Rihanat-Folorunsho	Cordova	Samyra	Garrett	Valley High
+girls	140		Quarterfinal	0	F	7-2	Chloe	Pedersen	Casa Roble	Ayleen	Zavala Lopez	Monterey Trail
+girls	140		Quarterfinal	0	F	7-1	Samyra	Garrett	Valley High	Brynn	Perovich	Bella Vista
+girls	145		1st Place Match	0	F	3-0	Marharyta	Artshuk	Bella Vista	Saide	Mejia	Galt
+girls	145		Cons. Semi	1	F	3-0	Jayden	McCullar	Cordova	Liana	Manukyan	Bella Vista
+girls	145		Cons. Semi	1	F	3-3	Haylie	Bloom	Bella Vista	Roxanne	Alvarez	Bella Vista
+girls	145		3rd Place Match	1	F	3-0	Jayden	McCullar	Cordova	Haylie	Bloom	Bella Vista
+girls	145		Cons. Round 1	1	F	3-0	Jayden	McCullar	Cordova	Josephine	Reimer	Casa Roble
+girls	145		Semifinal	0	F	7-0	Marharyta	Artshuk	Bella Vista	Haylie	Bloom	Bella Vista
+girls	145		Semifinal	0	F	0-7	Saide	Mejia	Galt	Liana	Manukyan	Bella Vista
+girls	145		Quarterfinal	0	F	5-9	Marharyta	Artshuk	Bella Vista	Jayden	McCullar	Cordova
+girls	145		Quarterfinal	0	F	0-3	Haylie	Bloom	Bella Vista	Josephine	Reimer	Casa Roble
+girls	145		Quarterfinal	0	F	6-1	Saide	Mejia	Galt	Roxanne	Alvarez	Bella Vista
+girls	155		1st Place Match	0	F	7-0	Maria	Alves	Bella Vista	Agnes	Morsay	Monterey Trail
+girls	155		Cons. Semi	1	F	2-3	Lauren	Mosley	Cordova	Hannah	Lane	Cordova
+girls	155		Cons. Semi	1	F	0-0	Hoa	Le	Galt	Nadia	Garcia	Valley High
+girls	155		3rd Place Match	1	F	7-0	Hoa	Le	Galt	Lauren	Mosley	Cordova
+girls	155		Cons. Round 1	1	F	3-2	Hannah	Lane	Cordova	Briana	Echeverria	Valley High
+girls	155		Semifinal	0	F	7-0	Maria	Alves	Bella Vista	Hoa	Le	Galt
+girls	155		Semifinal	0	F	3-0	Agnes	Morsay	Monterey Trail	Lauren	Mosley	Cordova
+girls	155		Quarterfinal	0	F	3-0	Hoa	Le	Galt	Hannah	Lane	Cordova
+girls	155		Quarterfinal	0	F	11-0	Maria	Alves	Bella Vista	Briana	Echeverria	Valley High
+girls	155		Quarterfinal	0	F	6-1	Agnes	Morsay	Monterey Trail	Nadia	Garcia	Valley High
+girls	170		1st Place Match	0	F	13-0	Emma	McLain	Liberty Ranch	Layla	Saldana	Rio Linda
+girls	170		Cons. Semi	1	D	7-2	Nadia	Huddle	Casa Roble	Sophia	Duarte	Elk Grove Senior
+girls	170		Cons. Semi	1	F	6-3	Remy	Green	Liberty Ranch	Lily	Her	Monterey Trail
+girls	170		3rd Place Match	1	F	3-0	Nadia	Huddle	Casa Roble	Remy	Green	Liberty Ranch
+girls	170		Semifinal	0	F	3-0	Emma	McLain	Liberty Ranch	Lily	Her	Monterey Trail
+girls	170		Semifinal	0	F	6-2	Layla	Saldana	Rio Linda	Nadia	Huddle	Casa Roble
+girls	170		Quarterfinal	0	M	8-0	Emma	McLain	Liberty Ranch	Sophia	Duarte	Elk Grove Senior
+girls	170		Quarterfinal	0	F	3-1	Layla	Saldana	Rio Linda	Remy	Green	Liberty Ranch
+girls	190		Round 3	0	F	7-0	Urim	Ouza	Bella Vista	Zoey	Wooler	Bella Vista
+girls	190		Round 2	0	F	7-0	Zoey	Wooler	Bella Vista	Isabel	Rodríguez	Rio Linda
+girls	190		Round 1	0	F	3-0	Urim	Ouza	Bella Vista	Isabel	Rodríguez	Rio Linda
+girls	235		Round 2	0	F	3-0	Presley	Koehn	Casa Roble	Soleil	Masarweh	El Dorado HS (Placerville)
+girls	235		Round 1	0	F	7-0	Presley	Koehn	Casa Roble	Soleil	Masarweh	El Dorado HS (Placerville)

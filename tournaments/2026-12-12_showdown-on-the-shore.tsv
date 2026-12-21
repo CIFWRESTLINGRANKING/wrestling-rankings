@@ -1,0 +1,315 @@
+# event: 2026 Showdown on the Shore (Hueneme High School, Oxnard)
+# date: 2026-12-12
+# source: flowrestling event-hub 16354975, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	1	Champ. Round 1	0	F	6-2	Ryder	Kirk	Ventura	Isabella	Macaraig	Thousand Oaks
+girls	100	2	Champ. Round 1	0	T	15-0	Annyssa	Morales-Cervantez	Camarillo	Sanjh	Dhiman	El Camino Real
+girls	100	3	Champ. Round 1	0	F	3-0	Delilah	Sanchez	Canoga Park	Abigail	Goble	Newbury Park
+girls	100	4	Champ. Round 1	0	M	12-0	Ingrid	Vargas	San Marcos (Santa Barbara)	Nikki	Trujillo	Burbank
+girls	100	5	Champ. Round 1	0	F	4-7	Elizabeth	Gonzalez	Oxnard	Isabella	Trejo Dominguez	Pacifica
+girls	100	62	Quarterfinal	0	F	3-0	Sophia	Andreeva	Valencia	Ryder	Kirk	Ventura
+girls	100	63	Quarterfinal	0	F	10-10	Annyssa	Morales-Cervantez	Camarillo	Delilah	Sanchez	Canoga Park
+girls	100	64	Quarterfinal	0	F	6-0	Elana	Soltero	Righetti	Ingrid	Vargas	San Marcos (Santa Barbara)
+girls	100	65	Quarterfinal	0	F	13-0	Gracie	Sanchez	Granada Hills Charter	Elizabeth	Gonzalez	Oxnard
+girls	100	66	Cons. Round 1	1	F	0-3	Sanjh	Dhiman	El Camino Real	Abigail	Goble	Newbury Park
+girls	100	138	Cons. Round 2	1	F	10-2	Elizabeth	Gonzalez	Oxnard	Isabella	Macaraig	Thousand Oaks
+girls	100	139	Cons. Round 2	1	M	17-3	Ingrid	Vargas	San Marcos (Santa Barbara)	Sanjh	Dhiman	El Camino Real
+girls	100	140	Cons. Round 2	1	T	16-1	Delilah	Sanchez	Canoga Park	Nikki	Trujillo	Burbank
+girls	100	141	Cons. Round 2	1	F	6-1	Isabella	Trejo Dominguez	Pacifica	Ryder	Kirk	Ventura
+girls	100	185	Semifinal	0	F	3-0	Sophia	Andreeva	Valencia	Annyssa	Morales-Cervantez	Camarillo
+girls	100	186	Semifinal	0	F	5-0	Elana	Soltero	Righetti	Gracie	Sanchez	Granada Hills Charter
+girls	100	187	Cons. Round 3	1	F	10-0	Ingrid	Vargas	San Marcos (Santa Barbara)	Elizabeth	Gonzalez	Oxnard
+girls	100	188	Cons. Round 3	1	T	15-0	Isabella	Trejo Dominguez	Pacifica	Delilah	Sanchez	Canoga Park
+girls	100	241	Cons. Semi	1	INJ	0-0	Ingrid	Vargas	San Marcos (Santa Barbara)	Annyssa	Morales-Cervantez	Camarillo
+girls	100	242	Cons. Semi	1	F	3-0	Gracie	Sanchez	Granada Hills Charter	Isabella	Trejo Dominguez	Pacifica
+girls	100	265	1st Place Match	0	D	8-4	Elana	Soltero	Righetti	Sophia	Andreeva	Valencia
+girls	100	266	3rd Place Match	1	D	5-0	Ingrid	Vargas	San Marcos (Santa Barbara)	Gracie	Sanchez	Granada Hills Charter
+girls	100	267	5th Place Match	1	INJ	0-0	Isabella	Trejo Dominguez	Pacifica	Annyssa	Morales-Cervantez	Camarillo
+girls	105	6	Champ. Round 1	0	F	3-0	Katerina	Onofriichuk	Burbank	Emily	White	Royal
+girls	105	7	Champ. Round 1	0	F	0-3	Tracy	Ogbodu	El Camino Real	Emily	Gallegos	Pacifica
+girls	105	8	Champ. Round 1	0	F	3-0	Selene	Lapiad	Rio Mesa	Magaby	Lopez	Oxnard
+girls	105	9	Champ. Round 1	0	F	3-0	Sherlyn	Xahiuentitla	Channel Islands	Maya	White	Newbury Park
+girls	105	67	Quarterfinal	0	F	13-0	Valeria	Miranda	Canoga Park	Katerina	Onofriichuk	Burbank
+girls	105	68	Quarterfinal	0	F	3-0	Tracy	Ogbodu	El Camino Real	Mia	Datu	Thousand Oaks
+girls	105	69	Quarterfinal	0	F	3-0	Rosa	Suarez-Rodriguez	Righetti	Selene	Lapiad	Rio Mesa
+girls	105	70	Quarterfinal	0	F	3-0	Paige	Peters	Ventura	Sherlyn	Xahiuentitla	Channel Islands
+girls	105	142	Cons. Round 2	1	F	10-0	Sherlyn	Xahiuentitla	Channel Islands	Emily	White	Royal
+girls	105	143	Cons. Round 2	1	M	9-0	Selene	Lapiad	Rio Mesa	Emily	Gallegos	Pacifica
+girls	105	144	Cons. Round 2	1	F	3-0	Mia	Datu	Thousand Oaks	Magaby	Lopez	Oxnard
+girls	105	145	Cons. Round 2	1	M	11-1	Katerina	Onofriichuk	Burbank	Maya	White	Newbury Park
+girls	105	189	Semifinal	0	F	9-2	Valeria	Miranda	Canoga Park	Tracy	Ogbodu	El Camino Real
+girls	105	190	Semifinal	0	F	3-0	Paige	Peters	Ventura	Rosa	Suarez-Rodriguez	Righetti
+girls	105	191	Cons. Round 3	1	F	13-0	Selene	Lapiad	Rio Mesa	Sherlyn	Xahiuentitla	Channel Islands
+girls	105	192	Cons. Round 3	1	M	13-3	Katerina	Onofriichuk	Burbank	Mia	Datu	Thousand Oaks
+girls	105	243	Cons. Semi	1	F	12-3	Selene	Lapiad	Rio Mesa	Tracy	Ogbodu	El Camino Real
+girls	105	244	Cons. Semi	1	F	3-0	Rosa	Suarez-Rodriguez	Righetti	Katerina	Onofriichuk	Burbank
+girls	105	268	1st Place Match	0	F	3-0	Valeria	Miranda	Canoga Park	Paige	Peters	Ventura
+girls	105	269	3rd Place Match	1	D	7-2	Selene	Lapiad	Rio Mesa	Rosa	Suarez-Rodriguez	Righetti
+girls	105	270	5th Place Match	1	D	7-6	Katerina	Onofriichuk	Burbank	Tracy	Ogbodu	El Camino Real
+girls	110	10	Champ. Round 1	0	F	3-0	Elizabeth	Vargas	Dos Pueblos	Zoey	Friedman	Camarillo
+girls	110	11	Champ. Round 1	0	D	13-12	Akasha	Thornton	Buena	Xochitl	Hernandez	Oxnard
+girls	110	12	Champ. Round 1	0	F	3-0	Eva	Benson	Ventura	Allison	Hernandez	Thousand Oaks
+girls	110	13	Champ. Round 1	0	F	9-1	Savannah	Ruiz-Heller	Simi Valley	Zoey	Rosal	El Camino Real
+girls	110	14	Champ. Round 1	0	T	15-0	Giselle	Flores	Del Sol	Gabriela	Cervantes	Pacifica
+girls	110	15	Champ. Round 1	0	F	8-2	Yuridia	Torralba	Rio Mesa	Alana	Crispino	Agoura
+girls	110	16	Champ. Round 1	0	F	13-5	Isabella	Munguia	Righetti	Leah	Ingersoll	Newbury Park
+girls	110	71	Quarterfinal	0	F	3-0	MaryJane	Duty	Lebanon	Elizabeth	Vargas	Dos Pueblos
+girls	110	72	Quarterfinal	0	F	0-3	Eva	Benson	Ventura	Akasha	Thornton	Buena
+girls	110	73	Quarterfinal	0	F	8-1	Savannah	Ruiz-Heller	Simi Valley	Giselle	Flores	Del Sol
+girls	110	74	Quarterfinal	0	F	3-0	Isabella	Munguia	Righetti	Yuridia	Torralba	Rio Mesa
+girls	110	75	Cons. Round 1	1	F	3-0	Xochitl	Hernandez	Oxnard	Allison	Hernandez	Thousand Oaks
+girls	110	76	Cons. Round 1	1	F	13-0	Zoey	Rosal	El Camino Real	Gabriela	Cervantes	Pacifica
+girls	110	77	Cons. Round 1	1	F	3-0	Leah	Ingersoll	Newbury Park	Alana	Crispino	Agoura
+girls	110	146	Cons. Round 2	1	FF	0-0	Yuridia	Torralba	Rio Mesa	Zoey	Friedman	Camarillo
+girls	110	147	Cons. Round 2	1	F	6-1	Xochitl	Hernandez	Oxnard	Giselle	Flores	Del Sol
+girls	110	148	Cons. Round 2	1	F	3-2	Akasha	Thornton	Buena	Zoey	Rosal	El Camino Real
+girls	110	149	Cons. Round 2	1	F	2-3	Leah	Ingersoll	Newbury Park	Elizabeth	Vargas	Dos Pueblos
+girls	110	193	Semifinal	0	F	6-0	MaryJane	Duty	Lebanon	Eva	Benson	Ventura
+girls	110	194	Semifinal	0	F	13-6	Isabella	Munguia	Righetti	Savannah	Ruiz-Heller	Simi Valley
+girls	110	195	Cons. Round 3	1	F	9-3	Xochitl	Hernandez	Oxnard	Yuridia	Torralba	Rio Mesa
+girls	110	196	Cons. Round 3	1	F	5-0	Leah	Ingersoll	Newbury Park	Akasha	Thornton	Buena
+girls	110	245	Cons. Semi	1	D	9-6	Eva	Benson	Ventura	Xochitl	Hernandez	Oxnard
+girls	110	246	Cons. Semi	1	F	7-0	Savannah	Ruiz-Heller	Simi Valley	Leah	Ingersoll	Newbury Park
+girls	110	271	1st Place Match	0	F	3-0	MaryJane	Duty	Lebanon	Isabella	Munguia	Righetti
+girls	110	272	3rd Place Match	1	T	15-0	Savannah	Ruiz-Heller	Simi Valley	Eva	Benson	Ventura
+girls	110	273	5th Place Match	1	F	3-0	Leah	Ingersoll	Newbury Park	Xochitl	Hernandez	Oxnard
+girls	115	17	Champ. Round 1	0	T	18-2	Aaliyah	Schaefer	Ventura	Jaylene	Giles	Oxnard
+girls	115	18	Champ. Round 1	0	F	5-0	Melody	Hernandez	Pacifica	Harper	Swanson	Lebanon
+girls	115	78	Champ. Round 2	0	F	3-0	Michelle	Gutierrez	Sylmar	Aaliyah	Schaefer	Ventura
+girls	115	79	Champ. Round 2	0	F	3-0	Arcelia	Hernandez	Canoga Park	Destiny	Mendez	Franklin
+girls	115	80	Champ. Round 2	0	F	3-0	Alexandria	Munguia	Righetti	Abigail	Arellano	Rio Mesa
+girls	115	81	Champ. Round 2	0	F	8-0	Aaliyah	Maestas	Pacifica	Karina	Perino	Simi Valley
+girls	115	82	Champ. Round 2	0	F	3-0	Maia	Timchak	Agoura	Juliet	Mandap	Newbury Park
+girls	115	83	Champ. Round 2	0	F	3-0	Sophia	Flores	Buena	Johanna	Figueroa	Del Sol
+girls	115	84	Champ. Round 2	0	T	18-0	Austin	Desai	Burbank	Subuan	Oyekunle	Del Sol
+girls	115	85	Champ. Round 2	0	F	11-2	Kaori	Gonzalez	El Camino Real	Melody	Hernandez	Pacifica
+girls	115	150	Quarterfinal	0	F	14-8	Arcelia	Hernandez	Canoga Park	Michelle	Gutierrez	Sylmar
+girls	115	151	Quarterfinal	0	D	8-3	Aaliyah	Maestas	Pacifica	Alexandria	Munguia	Righetti
+girls	115	152	Quarterfinal	0	F	5-0	Sophia	Flores	Buena	Maia	Timchak	Agoura
+girls	115	153	Quarterfinal	0	F	12-4	Kaori	Gonzalez	El Camino Real	Austin	Desai	Burbank
+girls	115	154	Cons. Round 1	1	F	3-0	Melody	Hernandez	Pacifica	Jaylene	Giles	Oxnard
+girls	115	155	Cons. Round 1	1	M	10-0	Harper	Swanson	Lebanon	Aaliyah	Schaefer	Ventura
+girls	115	197	Semifinal	0	M	15-6	Aaliyah	Maestas	Pacifica	Arcelia	Hernandez	Canoga Park
+girls	115	198	Semifinal	0	F	3-0	Sophia	Flores	Buena	Kaori	Gonzalez	El Camino Real
+girls	115	199	Cons. Round 2	1	INJ	0-0	Alexandria	Munguia	Righetti	Michelle	Gutierrez	Sylmar
+girls	115	200	Cons. Round 2	1	F	13-2	Austin	Desai	Burbank	Maia	Timchak	Agoura
+girls	115	201	Cons. Round 2	1	F	9-3	Melody	Hernandez	Pacifica	Subuan	Oyekunle	Del Sol
+girls	115	202	Cons. Round 2	1	INJ	0-0	Juliet	Mandap	Newbury Park	Johanna	Figueroa	Del Sol
+girls	115	203	Cons. Round 2	1	F	7-0	Abigail	Arellano	Rio Mesa	Karina	Perino	Simi Valley
+girls	115	204	Cons. Round 2	1	F	3-0	Harper	Swanson	Lebanon	Destiny	Mendez	Franklin
+girls	115	274	1st Place Match	0	T	15-0	Sophia	Flores	Buena	Aaliyah	Maestas	Pacifica
+girls	115	275	3rd Place Match	1	INJ	0-0	Kaori	Gonzalez	El Camino Real	Arcelia	Hernandez	Canoga Park
+girls	115	276	5th Place Match	1	M	10-2	Alexandria	Munguia	Righetti	Austin	Desai	Burbank
+girls	115	277	7th Place Match	1	INJ	0-0	Maia	Timchak	Agoura	Michelle	Gutierrez	Sylmar
+girls	115	278	Consolation 1st	1	F	6-0	Melody	Hernandez	Pacifica	Juliet	Mandap	Newbury Park
+girls	115	279	Consolation 1st	1	F	7-0	Abigail	Arellano	Rio Mesa	Harper	Swanson	Lebanon
+girls	120	19	Champ. Round 1	0	F	7-0	Mia	Rubio	Royal	Nathalie	Guerrero	Franklin
+girls	120	20	Champ. Round 1	0	F	14-0	Sandra	Alnaddaf	Oxnard	Ajala	Fox-Kovach	Dos Pueblos
+girls	120	21	Champ. Round 1	0	F	15-0	Sarai	Dominquez	Pacifica	Destiny	Corona	Santa Paula
+girls	120	22	Champ. Round 1	0	F	3-0	Stephanie	Parra	Knight	Tania	Salazar	Valencia
+girls	120	23	Champ. Round 1	0	F	3-0	Naomi	Bonilla	Fillmore	Victoria	Taggart	Lebanon
+girls	120	24	Champ. Round 1	0	F	3-0	Alexis	Espinoza	Ventura	Maria	Gonzalez	Rio Mesa
+girls	120	25	Champ. Round 1	0	F	4-0	Gina	Alessi	Camarillo	Alyssa	Alcala	Simi Valley
+girls	120	26	Champ. Round 1	0	F	6-1	Jaylene	Bedran	El Camino Real	Julianna	Castillo	Thousand Oaks
+girls	120	86	Quarterfinal	0	F	3-0	Mia	Rubio	Royal	Sandra	Alnaddaf	Oxnard
+girls	120	87	Quarterfinal	0	T	18-0	Stephanie	Parra	Knight	Sarai	Dominquez	Pacifica
+girls	120	88	Quarterfinal	0	D	5-3	Alexis	Espinoza	Ventura	Naomi	Bonilla	Fillmore
+girls	120	89	Quarterfinal	0	D	15-8	Gina	Alessi	Camarillo	Jaylene	Bedran	El Camino Real
+girls	120	90	Cons. Round 1	1	F	2-3	Nathalie	Guerrero	Franklin	Ajala	Fox-Kovach	Dos Pueblos
+girls	120	91	Cons. Round 1	1	F	8-0	Tania	Salazar	Valencia	Destiny	Corona	Santa Paula
+girls	120	92	Cons. Round 1	1	INJ	0-0	Victoria	Taggart	Lebanon	Maria	Gonzalez	Rio Mesa
+girls	120	93	Cons. Round 1	1	F	2-12	Julianna	Castillo	Thousand Oaks	Alyssa	Alcala	Simi Valley
+girls	120	156	Cons. Round 2	1	INJ	0-0	Nathalie	Guerrero	Franklin	Jaylene	Bedran	El Camino Real
+girls	120	157	Cons. Round 2	1	MF	5-0	Tania	Salazar	Valencia	Naomi	Bonilla	Fillmore
+girls	120	158	Cons. Round 2	1	F	3-0	Sarai	Dominquez	Pacifica	Victoria	Taggart	Lebanon
+girls	120	159	Cons. Round 2	1	F	4-0	Sandra	Alnaddaf	Oxnard	Julianna	Castillo	Thousand Oaks
+girls	120	205	Semifinal	0	M	11-2	Mia	Rubio	Royal	Stephanie	Parra	Knight
+girls	120	206	Semifinal	0	D	12-8	Gina	Alessi	Camarillo	Alexis	Espinoza	Ventura
+girls	120	207	Cons. Round 3	1	F	10-0	Tania	Salazar	Valencia	Nathalie	Guerrero	Franklin
+girls	120	208	Cons. Round 3	1	F	0-4	Sarai	Dominquez	Pacifica	Sandra	Alnaddaf	Oxnard
+girls	120	247	Cons. Semi	1	F	0-0	Stephanie	Parra	Knight	Tania	Salazar	Valencia
+girls	120	248	Cons. Semi	1	F	3-7	Alexis	Espinoza	Ventura	Sarai	Dominquez	Pacifica
+girls	120	280	1st Place Match	0	M	15-7	Mia	Rubio	Royal	Gina	Alessi	Camarillo
+girls	120	281	3rd Place Match	1	D	8-4	Alexis	Espinoza	Ventura	Stephanie	Parra	Knight
+girls	120	282	5th Place Match	1	F	9-1	Sarai	Dominquez	Pacifica	Tania	Salazar	Valencia
+girls	125	27	Champ. Round 1	0	F	7-6	Charlie	Castillo	Santa Paula	Anayely	Ortiz	Hueneme
+girls	125	28	Champ. Round 1	0	F	3-0	Arianna	Hernandez	Sylmar	Aislinn	Ivette Bello	San Marcos (Santa Barbara)
+girls	125	29	Champ. Round 1	0	F	2-7	Meah	Martinez	Ventura	Sabrina	Borgia	Dos Pueblos
+girls	125	30	Champ. Round 1	0	F	6-0	Sam	Flores	Righetti	Citlali	Morales	Del Sol
+girls	125	31	Champ. Round 1	0	F	2-3	Yulianna	Segura	Franklin	Zoe	Moreno	Pacifica
+girls	125	32	Champ. Round 1	0	F	7-0	Sinned	Arguelles	Burbank	Keira	Des Forges	Camarillo
+girls	125	94	Quarterfinal	0	F	3-0	Juliet	Martin	Newbury Park	Charlie	Castillo	Santa Paula
+girls	125	95	Quarterfinal	0	F	15-4	Meah	Martinez	Ventura	Arianna	Hernandez	Sylmar
+girls	125	96	Quarterfinal	0	F	15-3	Sam	Flores	Righetti	Yulianna	Segura	Franklin
+girls	125	97	Quarterfinal	0	F	8-0	Alexia	Hernandez	Rio Mesa	Sinned	Arguelles	Burbank
+girls	125	98	Cons. Round 1	1	F	3-0	Sabrina	Borgia	Dos Pueblos	Aislinn	Ivette Bello	San Marcos (Santa Barbara)
+girls	125	99	Cons. Round 1	1	F	3-0	Zoe	Moreno	Pacifica	Citlali	Morales	Del Sol
+girls	125	160	Cons. Round 2	1	F	11-5	Sinned	Arguelles	Burbank	Anayely	Ortiz	Hueneme
+girls	125	161	Cons. Round 2	1	F	0-3	Sabrina	Borgia	Dos Pueblos	Yulianna	Segura	Franklin
+girls	125	162	Cons. Round 2	1	F	3-0	Arianna	Hernandez	Sylmar	Zoe	Moreno	Pacifica
+girls	125	163	Cons. Round 2	1	F	6-0	Charlie	Castillo	Santa Paula	Keira	Des Forges	Camarillo
+girls	125	209	Semifinal	0	F	7-0	Juliet	Martin	Newbury Park	Meah	Martinez	Ventura
+girls	125	210	Semifinal	0	T	17-1	Alexia	Hernandez	Rio Mesa	Sam	Flores	Righetti
+girls	125	211	Cons. Round 3	1	F	5-3	Sinned	Arguelles	Burbank	Sabrina	Borgia	Dos Pueblos
+girls	125	212	Cons. Round 3	1	INJ	0-0	Charlie	Castillo	Santa Paula	Arianna	Hernandez	Sylmar
+girls	125	249	Cons. Semi	1	F	3-0	Meah	Martinez	Ventura	Sinned	Arguelles	Burbank
+girls	125	250	Cons. Semi	1	F	5-0	Sam	Flores	Righetti	Charlie	Castillo	Santa Paula
+girls	125	283	1st Place Match	0	M	14-0	Alexia	Hernandez	Rio Mesa	Juliet	Martin	Newbury Park
+girls	125	284	3rd Place Match	1	F	5-0	Sam	Flores	Righetti	Meah	Martinez	Ventura
+girls	125	285	5th Place Match	1	F	4-0	Sinned	Arguelles	Burbank	Charlie	Castillo	Santa Paula
+girls	130	33	Champ. Round 1	0	D	15-9	Morgan	Burlson	Thousand Oaks	Jennifer	Lopez Vaca	Knight
+girls	130	100	Quarterfinal	0	F	3-0	Lluvia	Vilchis	Franklin	Morgan	Burlson	Thousand Oaks
+girls	130	101	Quarterfinal	0	D	8-2	Penlope	Haselip	Lebanon	Amarpreet	Gharu	Oxnard
+girls	130	102	Quarterfinal	0	F	2-3	Taylor	McMahon	Ventura	Mia	Munoz	Rio Mesa
+girls	130	103	Quarterfinal	0	F	3-0	Eneani	Gomez	Pacifica	Jakelin	Vazquez	San Marcos (Santa Barbara)
+girls	130	164	Cons. Round 2	1	F	7-0	Jennifer	Lopez Vaca	Knight	Jakelin	Vazquez	San Marcos (Santa Barbara)
+girls	130	213	Semifinal	0	M	10-2	Lluvia	Vilchis	Franklin	Penlope	Haselip	Lebanon
+girls	130	214	Semifinal	0	F	3-0	Eneani	Gomez	Pacifica	Taylor	McMahon	Ventura
+girls	130	215	Cons. Round 3	1	D	9-7	Mia	Munoz	Rio Mesa	Jennifer	Lopez Vaca	Knight
+girls	130	216	Cons. Round 3	1	F	3-0	Amarpreet	Gharu	Oxnard	Morgan	Burlson	Thousand Oaks
+girls	130	251	Cons. Semi	1	D	8-1	Penlope	Haselip	Lebanon	Mia	Munoz	Rio Mesa
+girls	130	252	Cons. Semi	1	F	6-0	Amarpreet	Gharu	Oxnard	Taylor	McMahon	Ventura
+girls	130	286	1st Place Match	0	F	7-0	Lluvia	Vilchis	Franklin	Eneani	Gomez	Pacifica
+girls	130	287	3rd Place Match	1	D	5-3	Amarpreet	Gharu	Oxnard	Penlope	Haselip	Lebanon
+girls	130	288	5th Place Match	1	INJ	0-0	Taylor	McMahon	Ventura	Mia	Munoz	Rio Mesa
+girls	135	34	Champ. Round 1	0	F	5-1	Ilinca	Nedelcu	Agoura	Ariana	Ramos	Thousand Oaks
+girls	135	35	Champ. Round 1	0	F	3-0	Lesly	Lopez	Pacifica	Brooke	Curly	West Ranch
+girls	135	36	Champ. Round 1	0	F	3-0	Devina	Moroyoqui	Oxnard	Layah	Kelly	Knight
+girls	135	37	Champ. Round 1	0	F	2-3	Elisa	Velasquez	Camarillo	Taylor	Dovidio	Newbury Park
+girls	135	104	Quarterfinal	0	F	10-0	Ilinca	Nedelcu	Agoura	Emma	Bolch	Palisades
+girls	135	105	Quarterfinal	0	F	3-0	Natalia	Mancilla	Santa Paula	Lesly	Lopez	Pacifica
+girls	135	106	Quarterfinal	0	F	11-4	Devina	Moroyoqui	Oxnard	Marbella	Nunez	Royal
+girls	135	107	Quarterfinal	0	D	4-3	Elisa	Velasquez	Camarillo	Mylie	Cabrera	Ventura
+girls	135	165	Cons. Round 2	1	F	3-0	Mylie	Cabrera	Ventura	Ariana	Ramos	Thousand Oaks
+girls	135	166	Cons. Round 2	1	F	10-0	Marbella	Nunez	Royal	Brooke	Curly	West Ranch
+girls	135	167	Cons. Round 2	1	F	2-7	Layah	Kelly	Knight	Lesly	Lopez	Pacifica
+girls	135	168	Cons. Round 2	1	T	17-0	Taylor	Dovidio	Newbury Park	Emma	Bolch	Palisades
+girls	135	217	Semifinal	0	F	14-0	Ilinca	Nedelcu	Agoura	Natalia	Mancilla	Santa Paula
+girls	135	218	Semifinal	0	D	17-15	Elisa	Velasquez	Camarillo	Devina	Moroyoqui	Oxnard
+girls	135	219	Cons. Round 3	1	D	6-3	Marbella	Nunez	Royal	Mylie	Cabrera	Ventura
+girls	135	220	Cons. Round 3	1	F	3-0	Taylor	Dovidio	Newbury Park	Layah	Kelly	Knight
+girls	135	253	Cons. Semi	1	F	10-3	Marbella	Nunez	Royal	Natalia	Mancilla	Santa Paula
+girls	135	254	Cons. Semi	1	F	3-0	Devina	Moroyoqui	Oxnard	Taylor	Dovidio	Newbury Park
+girls	135	289	1st Place Match	0	M	9-0	Ilinca	Nedelcu	Agoura	Elisa	Velasquez	Camarillo
+girls	135	290	3rd Place Match	1	F	11-0	Devina	Moroyoqui	Oxnard	Marbella	Nunez	Royal
+girls	135	291	5th Place Match	1	MF	0-0	Natalia	Mancilla	Santa Paula	Taylor	Dovidio	Newbury Park
+girls	140	38	Champ. Round 1	0	F	6-1	Bonou	Jafarpour	Camarillo	Harper	McCormick	Dos Pueblos
+girls	140	39	Champ. Round 1	0	F	5-4	Hayden	Fry	Arroyo Grande	Maylah	Gaspar	Sylmar
+girls	140	40	Champ. Round 1	0	F	17-6	Chelsie	Ramos	Ventura	Audrey	Risher	Canyon
+girls	140	41	Champ. Round 1	0	F	5-9	Sofia	Townsley	Palisades	Sofia	Bonilla	Knight
+girls	140	42	Champ. Round 1	0	T	20-2	Alyse	Wright	Newbury Park	Priscilla	Salazar	Santa Paula
+girls	140	43	Champ. Round 1	0	F	3-0	Victoria	Martinez	Pacifica	Yanna	Bautista	Hueneme
+girls	140	108	Quarterfinal	0	F	3-0	Anika	Bittner	Rio Mesa	Bonou	Jafarpour	Camarillo
+girls	140	109	Quarterfinal	0	F	7-0	Chelsie	Ramos	Ventura	Hayden	Fry	Arroyo Grande
+girls	140	110	Quarterfinal	0	F	3-0	Sofia	Townsley	Palisades	Alyse	Wright	Newbury Park
+girls	140	111	Quarterfinal	0	F	11-0	Marisol	Gomez	Sylmar	Victoria	Martinez	Pacifica
+girls	140	112	Cons. Round 1	1	F	3-1	Audrey	Risher	Canyon	Maylah	Gaspar	Sylmar
+girls	140	113	Cons. Round 1	1	F	3-4	Priscilla	Salazar	Santa Paula	Sofia	Bonilla	Knight
+girls	140	169	Cons. Round 2	1	F	4-3	Harper	McCormick	Dos Pueblos	Victoria	Martinez	Pacifica
+girls	140	170	Cons. Round 2	1	F	8-0	Audrey	Risher	Canyon	Alyse	Wright	Newbury Park
+girls	140	171	Cons. Round 2	1	F	3-0	Hayden	Fry	Arroyo Grande	Priscilla	Salazar	Santa Paula
+girls	140	172	Cons. Round 2	1	F	3-0	Bonou	Jafarpour	Camarillo	Yanna	Bautista	Hueneme
+girls	140	221	Semifinal	0	F	3-0	Anika	Bittner	Rio Mesa	Chelsie	Ramos	Ventura
+girls	140	222	Semifinal	0	F	0-0	Marisol	Gomez	Sylmar	Sofia	Townsley	Palisades
+girls	140	223	Cons. Round 3	1	F	3-3	Audrey	Risher	Canyon	Harper	McCormick	Dos Pueblos
+girls	140	224	Cons. Round 3	1	F	3-0	Bonou	Jafarpour	Camarillo	Hayden	Fry	Arroyo Grande
+girls	140	255	Cons. Semi	1	D	7-6	Chelsie	Ramos	Ventura	Audrey	Risher	Canyon
+girls	140	256	Cons. Semi	1	F	0-3	Sofia	Townsley	Palisades	Bonou	Jafarpour	Camarillo
+girls	140	292	1st Place Match	0	F	3-0	Anika	Bittner	Rio Mesa	Marisol	Gomez	Sylmar
+girls	140	293	3rd Place Match	1	T	15-0	Sofia	Townsley	Palisades	Chelsie	Ramos	Ventura
+girls	140	294	5th Place Match	1	F	7-4	Audrey	Risher	Canyon	Bonou	Jafarpour	Camarillo
+girls	145	44	Champ. Round 1	0	F	17-1	Ava	Farrell	Valencia	Lauren	McIntire	Newbury Park
+girls	145	114	Quarterfinal	0	F	3-0	Celeste	Hindley	Buena	Ava	Farrell	Valencia
+girls	145	115	Quarterfinal	0	T	19-4	Ayleen	Pacheco	Hueneme	Juliet	De Santos	Arroyo Grande
+girls	145	116	Quarterfinal	0	F	3-0	Mariela	Avina Rameriz	Rio Mesa	Aria	Gonzales	Arroyo Grande
+girls	145	117	Quarterfinal	0	F	3-0	Milly	Grubb	Ventura	Yvette	Diaz	Santa Paula
+girls	145	173	Cons. Round 2	1	F	6-0	Lauren	McIntire	Newbury Park	Yvette	Diaz	Santa Paula
+girls	145	225	Semifinal	0	F	2-3	Celeste	Hindley	Buena	Ayleen	Pacheco	Hueneme
+girls	145	226	Semifinal	0	M	11-3	Mariela	Avina Rameriz	Rio Mesa	Milly	Grubb	Ventura
+girls	145	227	Cons. Round 3	1	F	3-0	Lauren	McIntire	Newbury Park	Aria	Gonzales	Arroyo Grande
+girls	145	228	Cons. Round 3	1	F	6-4	Juliet	De Santos	Arroyo Grande	Ava	Farrell	Valencia
+girls	145	257	Cons. Semi	1	F	5-0	Ayleen	Pacheco	Hueneme	Lauren	McIntire	Newbury Park
+girls	145	258	Cons. Semi	1	F	3-0	Milly	Grubb	Ventura	Juliet	De Santos	Arroyo Grande
+girls	145	295	1st Place Match	0	D	6-1	Celeste	Hindley	Buena	Mariela	Avina Rameriz	Rio Mesa
+girls	145	296	3rd Place Match	1	F	9-2	Milly	Grubb	Ventura	Ayleen	Pacheco	Hueneme
+girls	145	297	5th Place Match	1	F	3-0	Lauren	McIntire	Newbury Park	Juliet	De Santos	Arroyo Grande
+girls	155	45	Champ. Round 1	0	F	6-2	Edith	Rivera	Granada Hills Charter	Preslei	Ruiz	Newbury Park
+girls	155	46	Champ. Round 1	0	F	10-1	Destiny	Orozco	Hueneme	Lo	Reigelman	Ventura
+girls	155	47	Champ. Round 1	0	F	5-2	Kenley	Mortensen	Lebanon	Bahar	Singh	Calabasas
+girls	155	48	Champ. Round 1	0	F	3-0	Trinity	Khanna	Simi Valley	Edith	Garcia	Rio Mesa
+girls	155	49	Champ. Round 1	0	F	7-0	Jacqueline	Parra	Knight	Sofia	Buenrostro	Palisades
+girls	155	50	Champ. Round 1	0	F	3-0	Jennifer	Salcedo	Dos Pueblos	Ashley	Cervantes	Thousand Oaks
+girls	155	51	Champ. Round 1	0	F	10-2	Ahtziri	Padua	Santa Paula	Priscilla	Pamintuan	Royal
+girls	155	52	Champ. Round 1	0	F	11-0	Cici	Ricks	Buena	Sierra	Pedregon	Sylmar
+girls	155	118	Quarterfinal	0	F	3-0	Edith	Rivera	Granada Hills Charter	Destiny	Orozco	Hueneme
+girls	155	119	Quarterfinal	0	F	2-3	Trinity	Khanna	Simi Valley	Kenley	Mortensen	Lebanon
+girls	155	120	Quarterfinal	0	F	6-0	Jacqueline	Parra	Knight	Jennifer	Salcedo	Dos Pueblos
+girls	155	121	Quarterfinal	0	F	5-0	Cici	Ricks	Buena	Ahtziri	Padua	Santa Paula
+girls	155	122	Cons. Round 1	1	F	3-0	Preslei	Ruiz	Newbury Park	Lo	Reigelman	Ventura
+girls	155	123	Cons. Round 1	1	F	7-0	Bahar	Singh	Calabasas	Edith	Garcia	Rio Mesa
+girls	155	124	Cons. Round 1	1	F	8-1	Sofia	Buenrostro	Palisades	Ashley	Cervantes	Thousand Oaks
+girls	155	125	Cons. Round 1	1	F	6-9	Sierra	Pedregon	Sylmar	Priscilla	Pamintuan	Royal
+girls	155	174	Cons. Round 2	1	F	3-0	Preslei	Ruiz	Newbury Park	Ahtziri	Padua	Santa Paula
+girls	155	175	Cons. Round 2	1	F	8-5	Jennifer	Salcedo	Dos Pueblos	Bahar	Singh	Calabasas
+girls	155	176	Cons. Round 2	1	F	14-0	Kenley	Mortensen	Lebanon	Sofia	Buenrostro	Palisades
+girls	155	177	Cons. Round 2	1	F	3-0	Destiny	Orozco	Hueneme	Sierra	Pedregon	Sylmar
+girls	155	229	Semifinal	0	F	17-3	Trinity	Khanna	Simi Valley	Edith	Rivera	Granada Hills Charter
+girls	155	230	Semifinal	0	D	10-3	Jacqueline	Parra	Knight	Cici	Ricks	Buena
+girls	155	231	Cons. Round 3	1	F	3-0	Jennifer	Salcedo	Dos Pueblos	Preslei	Ruiz	Newbury Park
+girls	155	232	Cons. Round 3	1	F	10-0	Kenley	Mortensen	Lebanon	Destiny	Orozco	Hueneme
+girls	155	259	Cons. Semi	1	F	14-5	Jennifer	Salcedo	Dos Pueblos	Edith	Rivera	Granada Hills Charter
+girls	155	260	Cons. Semi	1	F	7-0	Cici	Ricks	Buena	Kenley	Mortensen	Lebanon
+girls	155	298	1st Place Match	0	F	11-9	Trinity	Khanna	Simi Valley	Jacqueline	Parra	Knight
+girls	155	299	3rd Place Match	1	F	5-0	Jennifer	Salcedo	Dos Pueblos	Cici	Ricks	Buena
+girls	155	300	5th Place Match	1	F	10-3	Edith	Rivera	Granada Hills Charter	Kenley	Mortensen	Lebanon
+girls	170	53	Champ. Round 1	0	F	5-3	Ireland	Skadron-Willmon	El Camino Real	Natalia	Copti	Thousand Oaks
+girls	170	54	Champ. Round 1	0	F	3-0	Keala	Porras	Arroyo Grande	Keren	Gonzalez	Rio Mesa
+girls	170	55	Champ. Round 1	0	F	3-0	Maya	Magana	Granada Hills Charter	Laura	Perez Valdes	Oxnard
+girls	170	56	Champ. Round 1	0	F	3-0	Kendra	Sullivan	Buena	Mariah	Lopez	Del Sol
+girls	170	57	Champ. Round 1	0	F	5-0	Adilene	Chavez-Abrajan	Dos Pueblos	Kenzie	Troxler	Simi Valley
+girls	170	58	Champ. Round 1	0	F	6-1	Sulay	Cornejo	Righetti	Sophia	Summerlin	Lebanon
+girls	170	126	Quarterfinal	0	F	3-0	Samya	Bazile	Pacifica	Ireland	Skadron-Willmon	El Camino Real
+girls	170	127	Quarterfinal	0	F	12-1	Maya	Magana	Granada Hills Charter	Keala	Porras	Arroyo Grande
+girls	170	128	Quarterfinal	0	F	2-5	Kendra	Sullivan	Buena	Adilene	Chavez-Abrajan	Dos Pueblos
+girls	170	129	Quarterfinal	0	D	17-14	Jacqueline	Amaya	Franklin	Sulay	Cornejo	Righetti
+girls	170	130	Cons. Round 1	1	F	3-0	Laura	Perez Valdes	Oxnard	Keren	Gonzalez	Rio Mesa
+girls	170	131	Cons. Round 1	1	F	8-2	Kenzie	Troxler	Simi Valley	Mariah	Lopez	Del Sol
+girls	170	178	Cons. Round 2	1	INJ	0-0	Sulay	Cornejo	Righetti	Natalia	Copti	Thousand Oaks
+girls	170	179	Cons. Round 2	1	F	3-3	Laura	Perez Valdes	Oxnard	Adilene	Chavez-Abrajan	Dos Pueblos
+girls	170	180	Cons. Round 2	1	F	6-0	Keala	Porras	Arroyo Grande	Kenzie	Troxler	Simi Valley
+girls	170	181	Cons. Round 2	1	F	3-0	Ireland	Skadron-Willmon	El Camino Real	Sophia	Summerlin	Lebanon
+girls	170	233	Semifinal	0	F	15-2	Samya	Bazile	Pacifica	Maya	Magana	Granada Hills Charter
+girls	170	234	Semifinal	0	F	3-0	Jacqueline	Amaya	Franklin	Kendra	Sullivan	Buena
+girls	170	235	Cons. Round 3	1	F	11-2	Sulay	Cornejo	Righetti	Laura	Perez Valdes	Oxnard
+girls	170	236	Cons. Round 3	1	F	3-0	Keala	Porras	Arroyo Grande	Ireland	Skadron-Willmon	El Camino Real
+girls	170	261	Cons. Semi	1	F	10-5	Maya	Magana	Granada Hills Charter	Sulay	Cornejo	Righetti
+girls	170	262	Cons. Semi	1	F	3-0	Kendra	Sullivan	Buena	Keala	Porras	Arroyo Grande
+girls	170	301	1st Place Match	0	T	19-2	Samya	Bazile	Pacifica	Jacqueline	Amaya	Franklin
+girls	170	302	3rd Place Match	1	MF	0-0	Maya	Magana	Granada Hills Charter	Kendra	Sullivan	Buena
+girls	170	303	5th Place Match	1	F	12-2	Sulay	Cornejo	Righetti	Keala	Porras	Arroyo Grande
+girls	190	59	Champ. Round 1	0	F	3-0	Katerina	Tauanuu	Camarillo	Jessica	Quiroz	Channel Islands
+girls	190	132	Quarterfinal	0	F	3-0	Ashley	Magdaleno	Pacifica	Katerina	Tauanuu	Camarillo
+girls	190	133	Quarterfinal	0	F	3-5	Evangeline	Graves	Lebanon	Julia	Nava	Hueneme
+girls	190	134	Quarterfinal	0	D	8-7	Michelle	Rodriguez	Rio Mesa	Graesyn	Lee	Ventura
+girls	190	135	Quarterfinal	0	M	18-5	Arielle	Sofer	Royal	Amelia	Verceles	Granada Hills Charter
+girls	190	182	Cons. Round 2	1	M	26-14	Jessica	Quiroz	Channel Islands	Amelia	Verceles	Granada Hills Charter
+girls	190	237	Semifinal	0	F	5-6	Ashley	Magdaleno	Pacifica	Evangeline	Graves	Lebanon
+girls	190	238	Semifinal	0	F	7-0	Michelle	Rodriguez	Rio Mesa	Arielle	Sofer	Royal
+girls	190	239	Cons. Round 3	1	F	3-0	Graesyn	Lee	Ventura	Jessica	Quiroz	Channel Islands
+girls	190	240	Cons. Round 3	1	D	10-4	Katerina	Tauanuu	Camarillo	Julia	Nava	Hueneme
+girls	190	263	Cons. Semi	1	F	3-0	Graesyn	Lee	Ventura	Evangeline	Graves	Lebanon
+girls	190	264	Cons. Semi	1	D	7-5	Arielle	Sofer	Royal	Katerina	Tauanuu	Camarillo
+girls	190	304	1st Place Match	0	F	9-2	Michelle	Rodriguez	Rio Mesa	Ashley	Magdaleno	Pacifica
+girls	190	305	3rd Place Match	1	F	3-0	Arielle	Sofer	Royal	Graesyn	Lee	Ventura
+girls	190	306	5th Place Match	1	D	9-4	Evangeline	Graves	Lebanon	Katerina	Tauanuu	Camarillo
+girls	235	60	Quarterfinal	0	F	3-0	Ashley	Chutuk	Thousand Oaks	Somaya	Singleton	Sylmar
+girls	235	61	Quarterfinal	0	F	3-3	Annalise	Egami	Valencia	Yanely	Teodoro	Rio Mesa
+girls	235	136	Semifinal	0	F	3-0	Jenae	Laupola	Oxnard	Ashley	Chutuk	Thousand Oaks
+girls	235	137	Semifinal	0	F	2-3	Annalise	Egami	Valencia	Alize	Hernandez	Ventura
+girls	235	183	Cons. Semi	1	F	3-0	Alize	Hernandez	Ventura	Somaya	Singleton	Sylmar
+girls	235	184	Cons. Semi	1	F	3-0	Ashley	Chutuk	Thousand Oaks	Yanely	Teodoro	Rio Mesa
+girls	235	307	1st Place Match	0	F	3-0	Annalise	Egami	Valencia	Jenae	Laupola	Oxnard
+girls	235	308	3rd Place Match	1	F	7-0	Alize	Hernandez	Ventura	Ashley	Chutuk	Thousand Oaks
+girls	235	309	5th Place Match	1	F	3-0	Somaya	Singleton	Sylmar	Yanely	Teodoro	Rio Mesa

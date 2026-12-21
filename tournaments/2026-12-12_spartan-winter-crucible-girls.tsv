@@ -1,0 +1,15 @@
+# event: Spartan Winter Crucible (Gonzales High School, Gonzales)
+# date: 2026-12-12
+# source: flowrestling event-hub 16459318, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	114	Round 1	0	F	9-2	Amy	Jimenez	North Monterey County Hs	Kelli	Pineda	Monterey
+girls	100	115	Round 1	0	F	3-0	Peyton	Clark	Pacific Grove	Maria	Jeronimo Aguilar	Seaside
+girls	100	243	Round 2	0	F	3-0	Amy	Jimenez	North Monterey County Hs	Maria	Jeronimo Aguilar	Seaside
+girls	100	244	Round 2	0	F	3-0	Peyton	Clark	Pacific Grove	Kelli	Pineda	Monterey
+girls	100	375	Round 3	0	F	4-3	Peyton	Clark	Pacific Grove	Amy	Jimenez	North Monterey County Hs
+girls	100	376	Round 3	0	F	3-0	Kelli	Pineda	Monterey	Maria	Jeronimo Aguilar	Seaside
+girls	235	119	Round 1	0	F	3-0	Addison	Booten Branagan	Monterey	Rizpah	Monu	Pacific Grove
+girls	235	248	Round 2	0	F	5-1	Rizpah	Monu	Pacific Grove	Lilia	Garcia	Monterey
+girls	235	284	Round 3	0	F	3-0	Addison	Booten Branagan	Monterey	Lilia	Garcia	Monterey

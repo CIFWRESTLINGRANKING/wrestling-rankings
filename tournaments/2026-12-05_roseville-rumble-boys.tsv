@@ -1,0 +1,451 @@
+# event: Roseville Rumble Boys (Roseville High School, Roseville)
+# date: 2026-12-05
+# source: flowrestling event-hub 16048302, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	FF	0-0	Nathan	Androlowics	WEST CAMPUS	Luis	Batista	Woodland
+boys	106	2	Champ. Round 1	0	F	5-3	Sean	Rhoda	WEST CAMPUS	Boss	Alliot	ROSEVILLE
+boys	106	3	Champ. Round 1	0	F	6-11	Ahmad	Tawheed Shams	ENCINA	Mauricio	Mejia	MNT HOUSE
+boys	106	4	Champ. Round 1	0	F	2-2	Gavin	Juntilla	LINCOLN STOCK.	Muajhnoo	Yang	GRANT
+boys	106	141	Quarterfinal	0	F	5-0	Sean	Rhoda	WEST CAMPUS	Nathan	Androlowics	WEST CAMPUS
+boys	106	142	Quarterfinal	0	F	4-3	Ahmad	Tawheed Shams	ENCINA	Gavin	Juntilla	LINCOLN STOCK.
+boys	106	143	Quarterfinal	0	F	12-9	Aaron	Cao	FRANKLIN	Jeremiah	Pamaran	WILL C WOOD
+boys	106	144	Cons. Round 1	1	FF	0-0	Boss	Alliot	ROSEVILLE	Luis	Batista	Woodland
+boys	106	145	Cons. Round 1	1	F	10-2	Mauricio	Mejia	MNT HOUSE	Muajhnoo	Yang	GRANT
+boys	106	243	Cons. Round 2	1	T	19-4	Gavin	Juntilla	LINCOLN STOCK.	Boss	Alliot	ROSEVILLE
+boys	106	244	Cons. Round 2	1	F	7-0	Mauricio	Mejia	MNT HOUSE	Nathan	Androlowics	WEST CAMPUS
+boys	106	332	Semifinal	0	F	13-1	Urijah	Benson	ANTELOPE	Sean	Rhoda	WEST CAMPUS
+boys	106	333	Semifinal	0	F	16-2	Ahmad	Tawheed Shams	ENCINA	Aaron	Cao	FRANKLIN
+boys	106	334	Cons. Round 3	1	M	13-5	Gavin	Juntilla	LINCOLN STOCK.	Jeremiah	Pamaran	WILL C WOOD
+boys	106	388	Cons. Semi	1	F	8-3	Mauricio	Mejia	MNT HOUSE	Aaron	Cao	FRANKLIN
+boys	106	433	1st Place Match	0	T	17-1	Urijah	Benson	ANTELOPE	Ahmad	Tawheed Shams	ENCINA
+boys	106	434	3rd Place Match	1	F	7-1	Mauricio	Mejia	MNT HOUSE	Sean	Rhoda	WEST CAMPUS
+boys	106	435	5th Place Match	1	FF	0-0	Aaron	Cao	FRANKLIN	Gavin	Juntilla	LINCOLN STOCK.
+boys	113	5	Champ. Round 1	0	F	13-2	Francisco	Lopez	WILL C WOOD	Enzo	Schaubach-Marquez	WEST CAMPUS
+boys	113	6	Champ. Round 1	0	FF	0-0	Dillan	Sampson	WILL C WOOD	Paul	Harris	CLEAR LAKE
+boys	113	7	Champ. Round 1	0	D	7-1	Aaron	Nguyen	FRANKLIN	Gavin	Xiong	GRANT
+boys	113	8	Champ. Round 1	0	D	10-5	Micah	Roschmann	ROSEVILLE	Kyle	Benson II	ANTELOPE
+boys	113	9	Champ. Round 1	0	M	17-7	Shah	Jahan Akrami	ENCINA	Tri	Ho	KIMBALL
+boys	113	10	Champ. Round 1	0	F	13-2	Wyatt	Quentmeyer	NEVADA UNION	Aaron	Chavez	FRANKLIN
+boys	113	146	Quarterfinal	0	F	11-1	Ian	Stewart	EAST NIC	Francisco	Lopez	WILL C WOOD
+boys	113	147	Quarterfinal	0	F	3-0	Dillan	Sampson	WILL C WOOD	Aaron	Nguyen	FRANKLIN
+boys	113	148	Quarterfinal	0	INJ	3-0	Micah	Roschmann	ROSEVILLE	Shah	Jahan Akrami	ENCINA
+boys	113	149	Quarterfinal	0	F	10-0	Miko	McFarland	HIRAM JONSON	Wyatt	Quentmeyer	NEVADA UNION
+boys	113	150	Cons. Round 1	1	FF	0-0	Gavin	Xiong	GRANT	Paul	Harris	CLEAR LAKE
+boys	113	151	Cons. Round 1	1	T	17-1	Kyle	Benson II	ANTELOPE	Tri	Ho	KIMBALL
+boys	113	245	Cons. Round 2	1	F	3-0	Wyatt	Quentmeyer	NEVADA UNION	Enzo	Schaubach-Marquez	WEST CAMPUS
+boys	113	246	Cons. Round 2	1	FF	0-0	Gavin	Xiong	GRANT	Shah	Jahan Akrami	ENCINA
+boys	113	247	Cons. Round 2	1	FF	0-0	Kyle	Benson II	ANTELOPE	Aaron	Nguyen	FRANKLIN
+boys	113	248	Cons. Round 2	1	F	0-0	Francisco	Lopez	WILL C WOOD	Aaron	Chavez	FRANKLIN
+boys	113	335	Semifinal	0	T	16-1	Ian	Stewart	EAST NIC	Dillan	Sampson	WILL C WOOD
+boys	113	336	Semifinal	0	F	10-1	Micah	Roschmann	ROSEVILLE	Miko	McFarland	HIRAM JONSON
+boys	113	337	Cons. Round 3	1	F	3-0	Wyatt	Quentmeyer	NEVADA UNION	Gavin	Xiong	GRANT
+boys	113	338	Cons. Round 3	1	F	3-0	Kyle	Benson II	ANTELOPE	Francisco	Lopez	WILL C WOOD
+boys	113	389	Cons. Semi	1	D	24-18	Wyatt	Quentmeyer	NEVADA UNION	Dillan	Sampson	WILL C WOOD
+boys	113	390	Cons. Semi	1	F	6-5	Kyle	Benson II	ANTELOPE	Miko	McFarland	HIRAM JONSON
+boys	113	436	1st Place Match	0	D	5-0	Ian	Stewart	EAST NIC	Micah	Roschmann	ROSEVILLE
+boys	113	437	3rd Place Match	1	F	3-2	Kyle	Benson II	ANTELOPE	Wyatt	Quentmeyer	NEVADA UNION
+boys	113	438	5th Place Match	1	F	19-8	Miko	McFarland	HIRAM JONSON	Dillan	Sampson	WILL C WOOD
+boys	120	29	Champ. Round 1	0	M	16-7	Rayhan	McGee-Rahman	RIVER CITY	Axl	Alliot	ROSEVILLE
+boys	120	71	Champ. Round 2	0	F	10-1	Rayhan	McGee-Rahman	RIVER CITY	Gabriel	Huizar	MNT HOUSE
+boys	120	72	Champ. Round 2	0	F	11-10	Alham	omari	ENCINA	Ali	ahmad Nazari	ENCINA
+boys	120	73	Champ. Round 2	0	M	16-5	CHENU	YANG	OROVILLE	Liam	Padilla	JESUIT
+boys	120	74	Champ. Round 2	0	F	7-0	Cash	Sparks	ANTELOPE	Cam	Ersen	MCLATCHY
+boys	120	75	Champ. Round 2	0	T	19-3	Omar	Safi	ROSEVILLE	Levi	Judd	OROVILLE
+boys	120	76	Champ. Round 2	0	F	11-2	Ikram	Shafiq	WEST CAMPUS	Joaquin	Montantes	LINCOLN STOCK.
+boys	120	77	Champ. Round 2	0	F	3-0	TRENTON	VANNUCCI	PARADISE	Cesar	Cruchley	JESUIT
+boys	120	78	Champ. Round 2	0	F	12-1	Giovanni	Martinez	FRANKLIN	Usman	Safi	ROSEVILLE
+boys	120	170	Quarterfinal	0	F	2-7	Alham	omari	ENCINA	Rayhan	McGee-Rahman	RIVER CITY
+boys	120	171	Quarterfinal	0	F	3-0	Cash	Sparks	ANTELOPE	CHENU	YANG	OROVILLE
+boys	120	172	Quarterfinal	0	T	16-0	Omar	Safi	ROSEVILLE	Ikram	Shafiq	WEST CAMPUS
+boys	120	173	Quarterfinal	0	M	8-0	TRENTON	VANNUCCI	PARADISE	Giovanni	Martinez	FRANKLIN
+boys	120	174	Cons. Round 2	1	T	15-0	Usman	Safi	ROSEVILLE	Axl	Alliot	ROSEVILLE
+boys	120	261	Semifinal	0	F	12-6	Cash	Sparks	ANTELOPE	Alham	omari	ENCINA
+boys	120	262	Semifinal	0	F	2-3	TRENTON	VANNUCCI	PARADISE	Omar	Safi	ROSEVILLE
+boys	120	263	Cons. Round 3	1	F	15-7	Rayhan	McGee-Rahman	RIVER CITY	CHENU	YANG	OROVILLE
+boys	120	264	Cons. Round 3	1	F	3-0	Giovanni	Martinez	FRANKLIN	Ikram	Shafiq	WEST CAMPUS
+boys	120	265	Cons. Round 3	1	F	3-0	Usman	Safi	ROSEVILLE	Cesar	Cruchley	JESUIT
+boys	120	266	Cons. Round 3	1	F	3-0	Levi	Judd	OROVILLE	Joaquin	Montantes	LINCOLN STOCK.
+boys	120	267	Cons. Round 3	1	D	6-3	Liam	Padilla	JESUIT	Cam	Ersen	MCLATCHY
+boys	120	268	Cons. Round 3	1	F	6-0	Gabriel	Huizar	MNT HOUSE	Ali	ahmad Nazari	ENCINA
+boys	120	351	Cons. Round 4	1	M	14-5	Omar	Safi	ROSEVILLE	Rayhan	McGee-Rahman	RIVER CITY
+boys	120	352	Cons. Round 4	1	F	5-0	Giovanni	Martinez	FRANKLIN	Alham	omari	ENCINA
+boys	120	353	Cons. Round 4	1	F	11-0	Usman	Safi	ROSEVILLE	Levi	Judd	OROVILLE
+boys	120	354	Cons. Round 4	1	F	10-0	Gabriel	Huizar	MNT HOUSE	Liam	Padilla	JESUIT
+boys	120	397	1st Place Match	0	D	4-0	TRENTON	VANNUCCI	PARADISE	Cash	Sparks	ANTELOPE
+boys	120	398	3rd Place Match	1	D	6-3	Omar	Safi	ROSEVILLE	Giovanni	Martinez	FRANKLIN
+boys	120	399	5th Place Match	1	M	17-7	Rayhan	McGee-Rahman	RIVER CITY	Alham	omari	ENCINA
+boys	120	400	Consolation 1st	1	F	12-3	Gabriel	Huizar	MNT HOUSE	Usman	Safi	ROSEVILLE
+boys	126	30	Champ. Round 1	0	T	20-3	Gabriel	Solorio	MCLATCHY	Noah	Negron	DIXON
+boys	126	31	Champ. Round 1	0	FF	0-0	Jabir	Mashriqi	RIVER CITY	Anthony	Cochran	LINCOLN STOCK.
+boys	126	32	Champ. Round 1	0	FF	0-0	MODASIR	MALIKZADA	ENCINA	Ibragim	Takhirov	ROSEVILLE
+boys	126	79	Champ. Round 2	0	F	17-12	Gabriel	Solorio	MCLATCHY	Aiden	Odor	OROVILLE
+boys	126	80	Champ. Round 2	0	F	3-0	amadeus	yang	WEST CAMPUS	Iori	Yang	GRANT
+boys	126	81	Champ. Round 2	0	FF	0-0	Lorenzo	Beltran	GRANT	Eddie	Meders	CLEAR LAKE
+boys	126	82	Champ. Round 2	0	T	16-1	Santiago	Medina	DIXON	Charlie	Van Riper	Delta
+boys	126	83	Champ. Round 2	0	T	18-1	Jabir	Mashriqi	RIVER CITY	Austin	Leach	WILL C WOOD
+boys	126	84	Champ. Round 2	0	FF	0-0	Ethan	Temple	WOODCREEK	Solomon	Alex	CLEAR LAKE
+boys	126	85	Champ. Round 2	0	T	15-0	Belal	Naseri	Del Campo	Liyum	Velazquez	ANTELOPE
+boys	126	86	Champ. Round 2	0	M	19-11	MODASIR	MALIKZADA	ENCINA	Jordan	Kumar	FRANKLIN
+boys	126	175	Quarterfinal	0	F	7-0	Gabriel	Solorio	MCLATCHY	amadeus	yang	WEST CAMPUS
+boys	126	176	Quarterfinal	0	M	13-1	Santiago	Medina	DIXON	Lorenzo	Beltran	GRANT
+boys	126	177	Quarterfinal	0	T	17-2	Jabir	Mashriqi	RIVER CITY	Ethan	Temple	WOODCREEK
+boys	126	178	Quarterfinal	0	F	3-0	Belal	Naseri	Del Campo	MODASIR	MALIKZADA	ENCINA
+boys	126	179	Cons. Round 2	1	F	10-6	Noah	Negron	DIXON	Jordan	Kumar	FRANKLIN
+boys	126	180	Cons. Round 2	1	FF	0-0	Charlie	Van Riper	Delta	Anthony	Cochran	LINCOLN STOCK.
+boys	126	181	Cons. Round 2	1	FF	0-0	Aiden	Odor	OROVILLE	Ibragim	Takhirov	ROSEVILLE
+boys	126	269	Semifinal	0	F	4-3	Santiago	Medina	DIXON	Gabriel	Solorio	MCLATCHY
+boys	126	270	Semifinal	0	F	9-3	Jabir	Mashriqi	RIVER CITY	Belal	Naseri	Del Campo
+boys	126	271	Cons. Round 3	1	F	3-0	amadeus	yang	WEST CAMPUS	Lorenzo	Beltran	GRANT
+boys	126	272	Cons. Round 3	1	F	10-0	Ethan	Temple	WOODCREEK	MODASIR	MALIKZADA	ENCINA
+boys	126	273	Cons. Round 3	1	F	8-3	Noah	Negron	DIXON	Liyum	Velazquez	ANTELOPE
+boys	126	274	Cons. Round 3	1	FF	0-0	Austin	Leach	WILL C WOOD	Solomon	Alex	CLEAR LAKE
+boys	126	275	Cons. Round 3	1	FF	0-0	Charlie	Van Riper	Delta	Eddie	Meders	CLEAR LAKE
+boys	126	276	Cons. Round 3	1	F	12-0	Aiden	Odor	OROVILLE	Iori	Yang	GRANT
+boys	126	355	Cons. Round 4	1	F	6-0	Belal	Naseri	Del Campo	amadeus	yang	WEST CAMPUS
+boys	126	356	Cons. Round 4	1	M	15-7	Gabriel	Solorio	MCLATCHY	Ethan	Temple	WOODCREEK
+boys	126	357	Cons. Round 4	1	F	11-4	Austin	Leach	WILL C WOOD	Noah	Negron	DIXON
+boys	126	358	Cons. Round 4	1	T	15-0	Aiden	Odor	OROVILLE	Charlie	Van Riper	Delta
+boys	126	401	1st Place Match	0	T	18-1	Jabir	Mashriqi	RIVER CITY	Santiago	Medina	DIXON
+boys	126	402	3rd Place Match	1	D	8-7	Gabriel	Solorio	MCLATCHY	Belal	Naseri	Del Campo
+boys	126	403	5th Place Match	1	F	3-3	Ethan	Temple	WOODCREEK	amadeus	yang	WEST CAMPUS
+boys	126	404	Consolation 1st	1	F	13-10	Austin	Leach	WILL C WOOD	Aiden	Odor	OROVILLE
+boys	132	33	Champ. Round 1	0	F	11-13	Henry	Moland	LINCOLN STOCK.	Anthony	Phengdy-Mcdonald	LINCOLN STOCK.
+boys	132	34	Champ. Round 1	0	F	3-0	Colt	Breckenridge	Esparto	Luis	Leal	Delta
+boys	132	35	Champ. Round 1	0	FF	0-0	Nathaniel	Carter	RIVER CITY	Patrick	Burke	LINCOLN STOCK.
+boys	132	36	Champ. Round 1	0	F	10-0	Andrew	Ersen	MCLATCHY	Daimyan	Renteria	LINCOLN STOCK.
+boys	132	87	Champ. Round 2	0	M	23-15	Zachariah	Koh	FRANKLIN	Henry	Moland	LINCOLN STOCK.
+boys	132	88	Champ. Round 2	0	F	3-0	Trey	Morris	EAST NIC	Alex	Ngo	KIMBALL
+boys	132	89	Champ. Round 2	0	F	13-6	George	Hornung	CLEAR LAKE	Nicholas	Orlando II	WOODCREEK
+boys	132	90	Champ. Round 2	0	FF	0-0	Colt	Breckenridge	Esparto	Thiago	Villegas	OROVILLE
+boys	132	91	Champ. Round 2	0	F	3-0	Joel	Lacsina	MNT HOUSE	Nathaniel	Carter	RIVER CITY
+boys	132	92	Champ. Round 2	0	F	3-0	Samuel	Hesch	Del Campo	omid	jalili	ENCINA
+boys	132	93	Champ. Round 2	0	F	13-4	Dominic	A. Trevino	WILL C WOOD	Cole	Schell	WEST CAMPUS
+boys	132	94	Champ. Round 2	0	F	6-1	Andrew	Ersen	MCLATCHY	Noah	Velazquez	ANTELOPE
+boys	132	182	Quarterfinal	0	F	9-10	Zachariah	Koh	FRANKLIN	Trey	Morris	EAST NIC
+boys	132	183	Quarterfinal	0	T	25-10	George	Hornung	CLEAR LAKE	Colt	Breckenridge	Esparto
+boys	132	184	Quarterfinal	0	T	17-2	Samuel	Hesch	Del Campo	Joel	Lacsina	MNT HOUSE
+boys	132	185	Quarterfinal	0	D	15-10	Andrew	Ersen	MCLATCHY	Dominic	A. Trevino	WILL C WOOD
+boys	132	186	Cons. Round 2	1	F	10-3	Noah	Velazquez	ANTELOPE	Anthony	Phengdy-Mcdonald	LINCOLN STOCK.
+boys	132	187	Cons. Round 2	1	F	7-0	Nathaniel	Carter	RIVER CITY	Luis	Leal	Delta
+boys	132	188	Cons. Round 2	1	FF	0-0	Thiago	Villegas	OROVILLE	Patrick	Burke	LINCOLN STOCK.
+boys	132	189	Cons. Round 2	1	F	3-0	Henry	Moland	LINCOLN STOCK.	Daimyan	Renteria	LINCOLN STOCK.
+boys	132	277	Semifinal	0	D	8-7	Zachariah	Koh	FRANKLIN	George	Hornung	CLEAR LAKE
+boys	132	278	Semifinal	0	M	17-8	Samuel	Hesch	Del Campo	Andrew	Ersen	MCLATCHY
+boys	132	279	Cons. Round 3	1	F	4-7	Colt	Breckenridge	Esparto	Trey	Morris	EAST NIC
+boys	132	280	Cons. Round 3	1	F	2-10	Dominic	A. Trevino	WILL C WOOD	Joel	Lacsina	MNT HOUSE
+boys	132	281	Cons. Round 3	1	F	0-3	Noah	Velazquez	ANTELOPE	Cole	Schell	WEST CAMPUS
+boys	132	282	Cons. Round 3	1	F	3-0	Nathaniel	Carter	RIVER CITY	omid	jalili	ENCINA
+boys	132	283	Cons. Round 3	1	FF	0-0	Nicholas	Orlando II	WOODCREEK	Thiago	Villegas	OROVILLE
+boys	132	284	Cons. Round 3	1	F	9-0	Henry	Moland	LINCOLN STOCK.	Alex	Ngo	KIMBALL
+boys	132	359	Cons. Round 4	1	F	3-0	Colt	Breckenridge	Esparto	Andrew	Ersen	MCLATCHY
+boys	132	360	Cons. Round 4	1	F	16-2	George	Hornung	CLEAR LAKE	Dominic	A. Trevino	WILL C WOOD
+boys	132	361	Cons. Round 4	1	F	3-0	Nathaniel	Carter	RIVER CITY	Noah	Velazquez	ANTELOPE
+boys	132	362	Cons. Round 4	1	F	7-0	Nicholas	Orlando II	WOODCREEK	Henry	Moland	LINCOLN STOCK.
+boys	132	405	1st Place Match	0	F	10-2	Samuel	Hesch	Del Campo	Zachariah	Koh	FRANKLIN
+boys	132	406	3rd Place Match	1	F	14-6	George	Hornung	CLEAR LAKE	Colt	Breckenridge	Esparto
+boys	132	407	5th Place Match	1	F	5-9	Dominic	A. Trevino	WILL C WOOD	Andrew	Ersen	MCLATCHY
+boys	132	408	Consolation 1st	1	F	3-0	Nicholas	Orlando II	WOODCREEK	Nathaniel	Carter	RIVER CITY
+boys	138	11	Champ. Round 1	0	F	3-0	Colden	Winters	EAST NIC	Sebastian	Ensiso	Woodland
+boys	138	12	Champ. Round 1	0	FF	0-0	Tristen	Boylan	WILL C WOOD	Quesmatullah	Karimi	GRANT
+boys	138	13	Champ. Round 1	0	F	6-0	Joseph	Mincks	Delta	Isaiah	Croy	WEST CAMPUS
+boys	138	14	Champ. Round 1	0	F	5-9	Mathus	McEachron	ROSEVILLE	Gobin	Bal	FRANKLIN
+boys	138	15	Champ. Round 1	0	F	0-0	Alexander	Lopez	JESUIT	Leonardo	Escobar	KIMBALL
+boys	138	16	Champ. Round 1	0	F	6-1	Jackson	Johnston	Del Campo	Joel	Rascon	CLEAR LAKE
+boys	138	152	Quarterfinal	0	F	10-1	Tristen	Boylan	WILL C WOOD	Colden	Winters	EAST NIC
+boys	138	153	Quarterfinal	0	FF	0-0	Joseph	Mincks	Delta	Damiaan	Sanchez	OROVILLE
+boys	138	154	Quarterfinal	0	F	2-0	Mathus	McEachron	ROSEVILLE	Alexander	Lopez	JESUIT
+boys	138	155	Quarterfinal	0	T	23-7	Nathan	Warshaw	ANTELOPE	Jackson	Johnston	Del Campo
+boys	138	156	Cons. Round 1	1	FF	0-0	Sebastian	Ensiso	Woodland	Quesmatullah	Karimi	GRANT
+boys	138	157	Cons. Round 1	1	F	6-1	Gobin	Bal	FRANKLIN	Leonardo	Escobar	KIMBALL
+boys	138	249	Cons. Round 2	1	T	22-5	Jackson	Johnston	Del Campo	Sebastian	Ensiso	Woodland
+boys	138	250	Cons. Round 2	1	F	7-0	Alexander	Lopez	JESUIT	Isaiah	Croy	WEST CAMPUS
+boys	138	251	Cons. Round 2	1	FF	0-0	Gobin	Bal	FRANKLIN	Damiaan	Sanchez	OROVILLE
+boys	138	252	Cons. Round 2	1	FF	0-0	Colden	Winters	EAST NIC	Joel	Rascon	CLEAR LAKE
+boys	138	339	Semifinal	0	F	10-16	Joseph	Mincks	Delta	Tristen	Boylan	WILL C WOOD
+boys	138	340	Semifinal	0	M	17-5	Nathan	Warshaw	ANTELOPE	Mathus	McEachron	ROSEVILLE
+boys	138	341	Cons. Round 3	1	F	20-8	Jackson	Johnston	Del Campo	Alexander	Lopez	JESUIT
+boys	138	342	Cons. Round 3	1	F	11-3	Colden	Winters	EAST NIC	Gobin	Bal	FRANKLIN
+boys	138	391	Cons. Semi	1	F	3-0	Tristen	Boylan	WILL C WOOD	Jackson	Johnston	Del Campo
+boys	138	392	Cons. Semi	1	F	3-0	Colden	Winters	EAST NIC	Mathus	McEachron	ROSEVILLE
+boys	138	439	1st Place Match	0	F	7-0	Joseph	Mincks	Delta	Nathan	Warshaw	ANTELOPE
+boys	138	440	3rd Place Match	1	D	12-8	Colden	Winters	EAST NIC	Tristen	Boylan	WILL C WOOD
+boys	138	441	5th Place Match	1	F	3-9	Mathus	McEachron	ROSEVILLE	Jackson	Johnston	Del Campo
+boys	144	37	Champ. Round 1	0	F	6-2	Elijah	Santos	LINCOLN STOCK.	Yanis	Maandi	Del Campo
+boys	144	38	Champ. Round 1	0	F	5-6	Peter	Stempniak	Del Campo	Diego	Carrillo	WOODCREEK
+boys	144	39	Champ. Round 1	0	M	11-2	Timothy	Becker	NEVADA UNION	Muhammad	Abdullah	GRANT
+boys	144	40	Champ. Round 1	0	F	7-0	Jackson	Shaw	WOODCREEK	Sergio	Gomez	Esparto
+boys	144	41	Champ. Round 1	0	M	10-0	Davis	Haddix	MCLATCHY	Alexander	Xiong	LINCOLN STOCK.
+boys	144	42	Champ. Round 1	0	D	10-3	Joshua	Manibo	LINCOLN STOCK.	ROBERT	peters	PARADISE
+boys	144	43	Champ. Round 1	0	F	6-1	Kaleb	Mincks	Delta	Gabe	Dunning	ROSEVILLE
+boys	144	44	Champ. Round 1	0	F	6-3	Matiullah	Rahmat	RIVER CITY	Campbell	McDowell	JESUIT
+boys	144	45	Champ. Round 1	0	F	8-0	Raymond	Bragg	LINCOLN STOCK.	Xavier	Zahn	KIMBALL
+boys	144	95	Champ. Round 2	0	FF	0-0	Elijah	Santos	LINCOLN STOCK.	Draven	Mcclenahan	Woodland
+boys	144	96	Champ. Round 2	0	F	7-1	Peter	Stempniak	Del Campo	Timothy	Becker	NEVADA UNION
+boys	144	97	Champ. Round 2	0	F	6-1	Nicolas	Miller	Woodland	Jackson	Shaw	WOODCREEK
+boys	144	98	Champ. Round 2	0	FF	0-0	Davis	Haddix	MCLATCHY	Adrian	Badell	WILL C WOOD
+boys	144	99	Champ. Round 2	0	F	3-0	Nathan	Solano	FRANKLIN	Joshua	Manibo	LINCOLN STOCK.
+boys	144	100	Champ. Round 2	0	F	6-0	Matiullah	Rahmat	RIVER CITY	Joseph	Byers	MNT HOUSE
+boys	144	101	Champ. Round 2	0	D	7-6	Daniel	Lovio	ANTELOPE	Raymond	Bragg	LINCOLN STOCK.
+boys	144	102	Cons. Round 1	1	F	6-2	Diego	Carrillo	WOODCREEK	Muhammad	Abdullah	GRANT
+boys	144	190	Quarterfinal	0	F	11-2	Elijah	Santos	LINCOLN STOCK.	Peter	Stempniak	Del Campo
+boys	144	191	Quarterfinal	0	D	11-4	Davis	Haddix	MCLATCHY	Nicolas	Miller	Woodland
+boys	144	192	Quarterfinal	0	F	3-0	Nathan	Solano	FRANKLIN	Kaleb	Mincks	Delta
+boys	144	193	Quarterfinal	0	F	14-4	Daniel	Lovio	ANTELOPE	Matiullah	Rahmat	RIVER CITY
+boys	144	194	Cons. Round 2	1	FF	0-0	Raymond	Bragg	LINCOLN STOCK.	Yanis	Maandi	Del Campo
+boys	144	195	Cons. Round 2	1	F	3-0	Diego	Carrillo	WOODCREEK	Joseph	Byers	MNT HOUSE
+boys	144	196	Cons. Round 2	1	D	4-2	Joshua	Manibo	LINCOLN STOCK.	Alexander	Xiong	LINCOLN STOCK.
+boys	144	197	Cons. Round 2	1	FF	0-0	ROBERT	peters	PARADISE	Adrian	Badell	WILL C WOOD
+boys	144	198	Cons. Round 2	1	F	9-3	Gabe	Dunning	ROSEVILLE	Jackson	Shaw	WOODCREEK
+boys	144	199	Cons. Round 2	1	M	15-5	Campbell	McDowell	JESUIT	Timothy	Becker	NEVADA UNION
+boys	144	200	Cons. Round 2	1	FF	0-0	Xavier	Zahn	KIMBALL	Draven	Mcclenahan	Woodland
+boys	144	285	Semifinal	0	M	19-8	Elijah	Santos	LINCOLN STOCK.	Davis	Haddix	MCLATCHY
+boys	144	286	Semifinal	0	T	19-0	Nathan	Solano	FRANKLIN	Daniel	Lovio	ANTELOPE
+boys	144	287	Cons. Round 3	1	D	7-6	Peter	Stempniak	Del Campo	Nicolas	Miller	Woodland
+boys	144	288	Cons. Round 3	1	D	12-7	Matiullah	Rahmat	RIVER CITY	Kaleb	Mincks	Delta
+boys	144	289	Cons. Round 3	1	F	11-0	Diego	Carrillo	WOODCREEK	Raymond	Bragg	LINCOLN STOCK.
+boys	144	290	Cons. Round 3	1	F	12-3	Joshua	Manibo	LINCOLN STOCK.	Sergio	Gomez	Esparto
+boys	144	291	Cons. Round 3	1	INJ	3-1	Gabe	Dunning	ROSEVILLE	ROBERT	peters	PARADISE
+boys	144	292	Cons. Round 3	1	F	9-4	Campbell	McDowell	JESUIT	Xavier	Zahn	KIMBALL
+boys	144	363	Cons. Round 4	1	F	7-0	Daniel	Lovio	ANTELOPE	Peter	Stempniak	Del Campo
+boys	144	364	Cons. Round 4	1	M	13-0	Matiullah	Rahmat	RIVER CITY	Davis	Haddix	MCLATCHY
+boys	144	365	Cons. Round 4	1	F	6-0	Diego	Carrillo	WOODCREEK	Joshua	Manibo	LINCOLN STOCK.
+boys	144	366	Cons. Round 4	1	F	9-3	Campbell	McDowell	JESUIT	Gabe	Dunning	ROSEVILLE
+boys	144	409	1st Place Match	0	FF	0-0	Nathan	Solano	FRANKLIN	Elijah	Santos	LINCOLN STOCK.
+boys	144	410	3rd Place Match	1	F	7-0	Daniel	Lovio	ANTELOPE	Matiullah	Rahmat	RIVER CITY
+boys	144	411	5th Place Match	1	D	6-0	Davis	Haddix	MCLATCHY	Peter	Stempniak	Del Campo
+boys	144	412	Consolation 1st	1	F	7-6	Diego	Carrillo	WOODCREEK	Campbell	McDowell	JESUIT
+boys	150	46	Champ. Round 1	0	F	3-0	Steven	Georgoulias	JESUIT	Aries	Paris	Esparto
+boys	150	47	Champ. Round 1	0	F	7-0	Gabriel	Mata	WOODCREEK	muhammad	yousuf rasouly	ENCINA
+boys	150	48	Champ. Round 1	0	F	3-3	Gabriel	Belmar	MCLATCHY	Saul	Rascon	CLEAR LAKE
+boys	150	49	Champ. Round 1	0	FF	0-0	LEVI	GUILLEN	PARADISE	Armando	Alvarez	CLEAR LAKE
+boys	150	50	Champ. Round 1	0	FF	0-0	Forrest	C. Hoermann	RIVER CITY	Isaiah	Adams	GRANT
+boys	150	51	Champ. Round 1	0	F	3-0	Jackson	Shirey	Del Campo	Gabriel	Pacheco	WEST CAMPUS
+boys	150	52	Champ. Round 1	0	F	3-0	Preston	Silva	LINCOLN STOCK.	Isaac	Montaño	GRANT
+boys	150	53	Champ. Round 1	0	F	7-0	Peyton	Elliot	DIXON	Anthony	Granados	Woodland
+boys	150	103	Champ. Round 2	0	F	3-0	Darren	Elkins	Del Campo	Steven	Georgoulias	JESUIT
+boys	150	104	Champ. Round 2	0	F	5-3	Gabriel	Mata	WOODCREEK	Masir	Said	FRANKLIN
+boys	150	105	Champ. Round 2	0	F	7-6	Tyson	Nguyen	MNT HOUSE	Gabriel	Belmar	MCLATCHY
+boys	150	106	Champ. Round 2	0	F	3-0	LEVI	GUILLEN	PARADISE	Tyson	Martin	Woodland
+boys	150	107	Champ. Round 2	0	F	2-3	Forrest	C. Hoermann	RIVER CITY	Michael	Delancey	FRANKLIN
+boys	150	108	Champ. Round 2	0	F	0-0	Will	Bramhill	EAST NIC	Jackson	Shirey	Del Campo
+boys	150	109	Champ. Round 2	0	F	3-8	Preston	Silva	LINCOLN STOCK.	Peyton	Elliot	DIXON
+boys	150	110	Cons. Round 1	1	F	9-3	Isaac	Montaño	GRANT	Anthony	Granados	Woodland
+boys	150	201	Quarterfinal	0	F	3-0	Darren	Elkins	Del Campo	Eleazar	Robles	WEST CAMPUS
+boys	150	202	Quarterfinal	0	D	11-7	Tyson	Nguyen	MNT HOUSE	Gabriel	Mata	WOODCREEK
+boys	150	203	Quarterfinal	0	F	8-1	LEVI	GUILLEN	PARADISE	Forrest	C. Hoermann	RIVER CITY
+boys	150	204	Quarterfinal	0	F	3-0	Will	Bramhill	EAST NIC	Preston	Silva	LINCOLN STOCK.
+boys	150	205	Cons. Round 2	1	F	3-0	Peyton	Elliot	DIXON	Aries	Paris	Esparto
+boys	150	206	Cons. Round 2	1	F	3-0	Michael	Delancey	FRANKLIN	muhammad	yousuf rasouly	ENCINA
+boys	150	207	Cons. Round 2	1	D	13-12	Saul	Rascon	CLEAR LAKE	Tyson	Martin	Woodland
+boys	150	208	Cons. Round 2	1	FF	0-0	Gabriel	Belmar	MCLATCHY	Armando	Alvarez	CLEAR LAKE
+boys	150	209	Cons. Round 2	1	FF	0-0	Masir	Said	FRANKLIN	Isaiah	Adams	GRANT
+boys	150	210	Cons. Round 2	1	F	3-0	Isaac	Montaño	GRANT	Steven	Georgoulias	JESUIT
+boys	150	293	Semifinal	0	F	3-0	Darren	Elkins	Del Campo	Tyson	Nguyen	MNT HOUSE
+boys	150	294	Semifinal	0	F	1-6	Will	Bramhill	EAST NIC	LEVI	GUILLEN	PARADISE
+boys	150	295	Cons. Round 3	1	F	3-0	Gabriel	Mata	WOODCREEK	Eleazar	Robles	WEST CAMPUS
+boys	150	296	Cons. Round 3	1	F	3-0	Forrest	C. Hoermann	RIVER CITY	Preston	Silva	LINCOLN STOCK.
+boys	150	297	Cons. Round 3	1	D	12-5	Peyton	Elliot	DIXON	Jackson	Shirey	Del Campo
+boys	150	298	Cons. Round 3	1	D	9-7	Michael	Delancey	FRANKLIN	Saul	Rascon	CLEAR LAKE
+boys	150	299	Cons. Round 3	1	M	9-0	Masir	Said	FRANKLIN	Gabriel	Belmar	MCLATCHY
+boys	150	300	Cons. Round 3	1	F	5-1	Isaac	Montaño	GRANT	Gabriel	Pacheco	WEST CAMPUS
+boys	150	367	Cons. Round 4	1	D	9-6	Gabriel	Mata	WOODCREEK	LEVI	GUILLEN	PARADISE
+boys	150	368	Cons. Round 4	1	D	11-8	Forrest	C. Hoermann	RIVER CITY	Tyson	Nguyen	MNT HOUSE
+boys	150	369	Cons. Round 4	1	F	3-0	Peyton	Elliot	DIXON	Michael	Delancey	FRANKLIN
+boys	150	370	Cons. Round 4	1	F	3-0	Masir	Said	FRANKLIN	Isaac	Montaño	GRANT
+boys	150	413	1st Place Match	0	F	8-4	Darren	Elkins	Del Campo	Will	Bramhill	EAST NIC
+boys	150	414	3rd Place Match	1	F	2-3	Forrest	C. Hoermann	RIVER CITY	Gabriel	Mata	WOODCREEK
+boys	150	415	5th Place Match	1	T	21-3	Tyson	Nguyen	MNT HOUSE	LEVI	GUILLEN	PARADISE
+boys	150	416	Consolation 1st	1	D	5-0	Masir	Said	FRANKLIN	Peyton	Elliot	DIXON
+boys	157	54	Champ. Round 1	0	D	11-5	Abraham	Garcia	LINCOLN STOCK.	Mason	Rabago	LINCOLN STOCK.
+boys	157	55	Champ. Round 1	0	F	6-4	Creshun	Hunter	HIRAM JONSON	Gabe	Chung	ROSEVILLE
+boys	157	56	Champ. Round 1	0	FF	0-0	Nicholas	Klotz	ROSEVILLE	Ahmad	Shahed Sayeedi	ENCINA
+boys	157	57	Champ. Round 1	0	FF	0-0	Thane	Hultin	MCLATCHY	Justin	Saez	CLEAR LAKE
+boys	157	58	Champ. Round 1	0	M	18-4	Austin	Guerrero	NEVADA UNION	Kai`lo	Justo	WOODCREEK
+boys	157	59	Champ. Round 1	0	F	14-1	Liam	Marquez-Carrasco	WOODCREEK	Evance	Pineda	Delta
+boys	157	111	Champ. Round 2	0	F	3-1	Axel	Laredo	GRANT	Abraham	Garcia	LINCOLN STOCK.
+boys	157	112	Champ. Round 2	0	F	13-0	Creshun	Hunter	HIRAM JONSON	Brandon	Edwards	FRANKLIN
+boys	157	113	Champ. Round 2	0	F	9-11	Helmer	De Oliveira	ANTELOPE	Nicholas	Klotz	ROSEVILLE
+boys	157	114	Champ. Round 2	0	FF	0-0	Thane	Hultin	MCLATCHY	Matthew	English-Reed	WILL C WOOD
+boys	157	115	Champ. Round 2	0	F	3-0	Austin	Guerrero	NEVADA UNION	Andrew	Collins	FRANKLIN
+boys	157	116	Champ. Round 2	0	F	15-4	Kimo	Agoo	WILL C WOOD	Santino	michell	WEST CAMPUS
+boys	157	211	Quarterfinal	0	F	15-1	Skylor	Verdone	NEVADA UNION	Axel	Laredo	GRANT
+boys	157	212	Quarterfinal	0	D	11-6	Creshun	Hunter	HIRAM JONSON	Helmer	De Oliveira	ANTELOPE
+boys	157	213	Quarterfinal	0	F	16-3	Austin	Guerrero	NEVADA UNION	Thane	Hultin	MCLATCHY
+boys	157	214	Quarterfinal	0	T	16-0	Liam	Marquez-Carrasco	WOODCREEK	Kimo	Agoo	WILL C WOOD
+boys	157	215	Cons. Round 2	1	INJ	0-0	Gabe	Chung	ROSEVILLE	Andrew	Collins	FRANKLIN
+boys	157	216	Cons. Round 2	1	FF	0-0	Matthew	English-Reed	WILL C WOOD	Ahmad	Shahed Sayeedi	ENCINA
+boys	157	217	Cons. Round 2	1	FF	0-0	Nicholas	Klotz	ROSEVILLE	Justin	Saez	CLEAR LAKE
+boys	157	218	Cons. Round 2	1	F	6-0	Kai`lo	Justo	WOODCREEK	Brandon	Edwards	FRANKLIN
+boys	157	219	Cons. Round 2	1	F	3-0	Abraham	Garcia	LINCOLN STOCK.	Evance	Pineda	Delta
+boys	157	301	Semifinal	0	F	3-0	Skylor	Verdone	NEVADA UNION	Creshun	Hunter	HIRAM JONSON
+boys	157	302	Semifinal	0	F	3-0	Austin	Guerrero	NEVADA UNION	Liam	Marquez-Carrasco	WOODCREEK
+boys	157	303	Cons. Round 3	1	F	14-1	Axel	Laredo	GRANT	Helmer	De Oliveira	ANTELOPE
+boys	157	304	Cons. Round 3	1	F	3-0	Thane	Hultin	MCLATCHY	Kimo	Agoo	WILL C WOOD
+boys	157	305	Cons. Round 3	1	F	9-8	Mason	Rabago	LINCOLN STOCK.	Santino	michell	WEST CAMPUS
+boys	157	306	Cons. Round 3	1	FF	0-0	Gabe	Chung	ROSEVILLE	Matthew	English-Reed	WILL C WOOD
+boys	157	307	Cons. Round 3	1	FF	0-0	Kai`lo	Justo	WOODCREEK	Nicholas	Klotz	ROSEVILLE
+boys	157	371	Cons. Round 4	1	F	3-0	Axel	Laredo	GRANT	Liam	Marquez-Carrasco	WOODCREEK
+boys	157	372	Cons. Round 4	1	D	6-3	Thane	Hultin	MCLATCHY	Creshun	Hunter	HIRAM JONSON
+boys	157	373	Cons. Round 4	1	FF	0-0	Gabe	Chung	ROSEVILLE	Mason	Rabago	LINCOLN STOCK.
+boys	157	374	Cons. Round 4	1	FF	0-0	Kai`lo	Justo	WOODCREEK	Abraham	Garcia	LINCOLN STOCK.
+boys	157	417	1st Place Match	0	T	19-3	Skylor	Verdone	NEVADA UNION	Austin	Guerrero	NEVADA UNION
+boys	157	418	3rd Place Match	1	F	3-0	Axel	Laredo	GRANT	Thane	Hultin	MCLATCHY
+boys	157	419	5th Place Match	1	M	11-1	Liam	Marquez-Carrasco	WOODCREEK	Creshun	Hunter	HIRAM JONSON
+boys	157	420	Consolation 1st	1	D	3-0	Kai`lo	Justo	WOODCREEK	Gabe	Chung	ROSEVILLE
+boys	165	60	Champ. Round 1	0	F	9-2	Musawer	Safari	ENCINA	Gabriel	Jackson	JESUIT
+boys	165	61	Champ. Round 1	0	F	3-0	Niko	Dockery	WOODCREEK	Dominic	Guerra	WILL C WOOD
+boys	165	62	Champ. Round 1	0	F	11-2	Diesel	Foster	WOODCREEK	Wyatt	Campa	HIRAM JONSON
+boys	165	63	Champ. Round 1	0	F	3-1	Jacob	Lerma	JESUIT	Haydar	Ghazawi	Del Campo
+boys	165	64	Champ. Round 1	0	FF	0-0	Oscar	Thomas	NEVADA UNION	Tristen	Hinkle	OROVILLE
+boys	165	65	Champ. Round 1	0	F	5-0	Nathan	Welch	RIVER CITY	Gavin	Ottinger	EAST NIC
+boys	165	66	Champ. Round 1	0	F	11-2	Ethan	Ackenheil	Delta	Leroy	Wiles	CLEAR LAKE
+boys	165	117	Champ. Round 2	0	F	6-1	Musawer	Safari	ENCINA	Marcus	Earnest	DIXON
+boys	165	118	Champ. Round 2	0	F	0-0	Rasool	Mohammad	KIMBALL	Rodrigo	Espino	WEST CAMPUS
+boys	165	119	Champ. Round 2	0	F	3-0	Niko	Dockery	WOODCREEK	Kyson	Williams	EAST NIC
+boys	165	120	Champ. Round 2	0	D	13-7	Nathan	Harryman	FRANKLIN	Diesel	Foster	WOODCREEK
+boys	165	121	Champ. Round 2	0	F	13-8	Kallen	Richey	WILL C WOOD	Jacob	Lerma	JESUIT
+boys	165	122	Champ. Round 2	0	FF	0-0	Oscar	Thomas	NEVADA UNION	Andrew	Gnoss	Woodland
+boys	165	123	Champ. Round 2	0	F	3-0	Nathan	Welch	RIVER CITY	Amogh	Sure	MNT HOUSE
+boys	165	124	Champ. Round 2	0	FF	0-0	Ethan	Ackenheil	Delta	Brenton	Young	Woodland
+boys	165	220	Quarterfinal	0	D	8-6	Musawer	Safari	ENCINA	Rasool	Mohammad	KIMBALL
+boys	165	221	Quarterfinal	0	M	13-2	Niko	Dockery	WOODCREEK	Nathan	Harryman	FRANKLIN
+boys	165	222	Quarterfinal	0	F	5-0	Kallen	Richey	WILL C WOOD	Oscar	Thomas	NEVADA UNION
+boys	165	223	Quarterfinal	0	F	3-0	Ethan	Ackenheil	Delta	Nathan	Welch	RIVER CITY
+boys	165	224	Cons. Round 2	1	FF	0-0	Gabriel	Jackson	JESUIT	Brenton	Young	Woodland
+boys	165	225	Cons. Round 2	1	FF	0-0	Dominic	Guerra	WILL C WOOD	Andrew	Gnoss	Woodland
+boys	165	226	Cons. Round 2	1	T	17-1	Jacob	Lerma	JESUIT	Wyatt	Campa	HIRAM JONSON
+boys	165	227	Cons. Round 2	1	F	3-0	Diesel	Foster	WOODCREEK	Haydar	Ghazawi	Del Campo
+boys	165	228	Cons. Round 2	1	FF	0-0	Kyson	Williams	EAST NIC	Tristen	Hinkle	OROVILLE
+boys	165	229	Cons. Round 2	1	F	9-2	Gavin	Ottinger	EAST NIC	Rodrigo	Espino	WEST CAMPUS
+boys	165	230	Cons. Round 2	1	F	2-7	Leroy	Wiles	CLEAR LAKE	Marcus	Earnest	DIXON
+boys	165	308	Semifinal	0	T	15-0	Niko	Dockery	WOODCREEK	Musawer	Safari	ENCINA
+boys	165	309	Semifinal	0	F	6-3	Kallen	Richey	WILL C WOOD	Ethan	Ackenheil	Delta
+boys	165	310	Cons. Round 3	1	FF	0-0	Nathan	Harryman	FRANKLIN	Rasool	Mohammad	KIMBALL
+boys	165	311	Cons. Round 3	1	F	9-6	Nathan	Welch	RIVER CITY	Oscar	Thomas	NEVADA UNION
+boys	165	312	Cons. Round 3	1	F	7-0	Gabriel	Jackson	JESUIT	Amogh	Sure	MNT HOUSE
+boys	165	313	Cons. Round 3	1	F	3-0	Jacob	Lerma	JESUIT	Dominic	Guerra	WILL C WOOD
+boys	165	314	Cons. Round 3	1	F	10-1	Diesel	Foster	WOODCREEK	Kyson	Williams	EAST NIC
+boys	165	315	Cons. Round 3	1	F	2-4	Leroy	Wiles	CLEAR LAKE	Gavin	Ottinger	EAST NIC
+boys	165	375	Cons. Round 4	1	F	11-0	Nathan	Harryman	FRANKLIN	Ethan	Ackenheil	Delta
+boys	165	376	Cons. Round 4	1	F	14-3	Musawer	Safari	ENCINA	Nathan	Welch	RIVER CITY
+boys	165	377	Cons. Round 4	1	F	9-0	Jacob	Lerma	JESUIT	Gabriel	Jackson	JESUIT
+boys	165	378	Cons. Round 4	1	F	3-0	Diesel	Foster	WOODCREEK	Leroy	Wiles	CLEAR LAKE
+boys	165	421	1st Place Match	0	F	15-2	Niko	Dockery	WOODCREEK	Kallen	Richey	WILL C WOOD
+boys	165	422	3rd Place Match	1	F	9-0	Nathan	Harryman	FRANKLIN	Musawer	Safari	ENCINA
+boys	165	423	5th Place Match	1	F	2-7	Ethan	Ackenheil	Delta	Nathan	Welch	RIVER CITY
+boys	165	424	Consolation 1st	1	F	3-3	Diesel	Foster	WOODCREEK	Jacob	Lerma	JESUIT
+boys	175	67	Champ. Round 1	0	F	9-2	Derek	Ajtzip	ROSEVILLE	Colin	Ostrom	NEVADA UNION
+boys	175	68	Champ. Round 1	0	F	7-0	Arseniy	Snezhko	RIVER CITY	Andres	Galindo	WOODCREEK
+boys	175	125	Champ. Round 2	0	T	19-1	James	Harryman	FRANKLIN	Derek	Ajtzip	ROSEVILLE
+boys	175	126	Champ. Round 2	0	FF	0-0	Bredan	McDonald	GRANT	Benjamin	Howe	OROVILLE
+boys	175	127	Champ. Round 2	0	F	3-0	Nicolas	Lerma	JESUIT	Dylan	Wray	MNT HOUSE
+boys	175	128	Champ. Round 2	0	FF	0-0	Wyatt	Whitney	Delta	John	O`Toole	Woodland
+boys	175	129	Champ. Round 2	0	F	3-0	Ricardo	Salamanca	ANTELOPE	Carter	Sprinkle	LINCOLN STOCK.
+boys	175	130	Champ. Round 2	0	D	11-4	Jorge	Urtado	Del Campo	Nathan	Perez	ENCINA
+boys	175	131	Champ. Round 2	0	FF	0-0	Dominic	Herrera	KIMBALL	Tiago	Rodriguez	GRANT
+boys	175	132	Champ. Round 2	0	FF	0-0	Arseniy	Snezhko	RIVER CITY	Ethan	Gold	WILL C WOOD
+boys	175	231	Quarterfinal	0	T	15-0	James	Harryman	FRANKLIN	Bredan	McDonald	GRANT
+boys	175	232	Quarterfinal	0	M	14-6	Wyatt	Whitney	Delta	Nicolas	Lerma	JESUIT
+boys	175	233	Quarterfinal	0	D	10-7	Jorge	Urtado	Del Campo	Ricardo	Salamanca	ANTELOPE
+boys	175	234	Quarterfinal	0	F	0-7	Dominic	Herrera	KIMBALL	Arseniy	Snezhko	RIVER CITY
+boys	175	235	Cons. Round 2	1	FF	0-0	Colin	Ostrom	NEVADA UNION	Ethan	Gold	WILL C WOOD
+boys	175	236	Cons. Round 2	1	F	3-1	Derek	Ajtzip	ROSEVILLE	Andres	Galindo	WOODCREEK
+boys	175	316	Semifinal	0	F	0-0	James	Harryman	FRANKLIN	Wyatt	Whitney	Delta
+boys	175	317	Semifinal	0	D	11-8	Jorge	Urtado	Del Campo	Dominic	Herrera	KIMBALL
+boys	175	318	Cons. Round 3	1	F	6-6	Nicolas	Lerma	JESUIT	Bredan	McDonald	GRANT
+boys	175	319	Cons. Round 3	1	T	15-0	Ricardo	Salamanca	ANTELOPE	Arseniy	Snezhko	RIVER CITY
+boys	175	320	Cons. Round 3	1	FF	0-0	Colin	Ostrom	NEVADA UNION	Tiago	Rodriguez	GRANT
+boys	175	321	Cons. Round 3	1	T	19-4	Nathan	Perez	ENCINA	Carter	Sprinkle	LINCOLN STOCK.
+boys	175	322	Cons. Round 3	1	F	3-0	Dylan	Wray	MNT HOUSE	John	O`Toole	Woodland
+boys	175	323	Cons. Round 3	1	FF	0-0	Derek	Ajtzip	ROSEVILLE	Benjamin	Howe	OROVILLE
+boys	175	379	Cons. Round 4	1	D	8-3	Dominic	Herrera	KIMBALL	Nicolas	Lerma	JESUIT
+boys	175	380	Cons. Round 4	1	F	10-1	Ricardo	Salamanca	ANTELOPE	Wyatt	Whitney	Delta
+boys	175	381	Cons. Round 4	1	F	3-0	Nathan	Perez	ENCINA	Colin	Ostrom	NEVADA UNION
+boys	175	382	Cons. Round 4	1	M	15-4	Derek	Ajtzip	ROSEVILLE	Dylan	Wray	MNT HOUSE
+boys	175	425	1st Place Match	0	D	13-12	James	Harryman	FRANKLIN	Jorge	Urtado	Del Campo
+boys	175	426	3rd Place Match	1	F	6-0	Ricardo	Salamanca	ANTELOPE	Dominic	Herrera	KIMBALL
+boys	175	427	5th Place Match	1	FF	0-0	Wyatt	Whitney	Delta	Nicolas	Lerma	JESUIT
+boys	175	428	Consolation 1st	1	T	19-4	Nathan	Perez	ENCINA	Derek	Ajtzip	ROSEVILLE
+boys	190	17	Champ. Round 1	0	F	10-0	Lorenzo	Nunez	LINCOLN STOCK.	Aniken	Lor	LINCOLN STOCK.
+boys	190	18	Champ. Round 1	0	F	4-0	Steven	J. Escobar	RIVER CITY	Jacob	Pearson	NEVADA UNION
+boys	190	19	Champ. Round 1	0	D	7-4	Jorge	Aguilar	DIXON	Billy	Mankewich	RIVER CITY
+boys	190	20	Champ. Round 1	0	F	6-0	James	Miller	MNT HOUSE	Adriel	Velazquez	ENCINA
+boys	190	21	Champ. Round 1	0	F	5-0	Che	Cruchley	JESUIT	Juanito	Savioso	LINCOLN STOCK.
+boys	190	158	Quarterfinal	0	F	3-0	Lorenzo	Nunez	LINCOLN STOCK.	Aadit	Shrestha	FRANKLIN
+boys	190	159	Quarterfinal	0	D	7-4	Steven	J. Escobar	RIVER CITY	Jorge	Aguilar	DIXON
+boys	190	160	Quarterfinal	0	T	18-0	James	Miller	MNT HOUSE	Zackariah	Luzier	Del Campo
+boys	190	161	Quarterfinal	0	T	17-1	Che	Cruchley	JESUIT	Andres	Perez	WILL C WOOD
+boys	190	162	Cons. Round 1	1	T	17-2	Billy	Mankewich	RIVER CITY	Jacob	Pearson	NEVADA UNION
+boys	190	253	Cons. Round 2	1	T	18-2	Aniken	Lor	LINCOLN STOCK.	Andres	Perez	WILL C WOOD
+boys	190	254	Cons. Round 2	1	T	17-2	Billy	Mankewich	RIVER CITY	Zackariah	Luzier	Del Campo
+boys	190	255	Cons. Round 2	1	M	14-5	Adriel	Velazquez	ENCINA	Jorge	Aguilar	DIXON
+boys	190	256	Cons. Round 2	1	M	13-4	Aadit	Shrestha	FRANKLIN	Juanito	Savioso	LINCOLN STOCK.
+boys	190	343	Semifinal	0	F	2-3	Steven	J. Escobar	RIVER CITY	Lorenzo	Nunez	LINCOLN STOCK.
+boys	190	344	Semifinal	0	F	7-0	James	Miller	MNT HOUSE	Che	Cruchley	JESUIT
+boys	190	345	Cons. Round 3	1	F	3-0	Billy	Mankewich	RIVER CITY	Aniken	Lor	LINCOLN STOCK.
+boys	190	346	Cons. Round 3	1	F	1-3	Adriel	Velazquez	ENCINA	Aadit	Shrestha	FRANKLIN
+boys	190	393	Cons. Semi	1	FF	0-0	Billy	Mankewich	RIVER CITY	Lorenzo	Nunez	LINCOLN STOCK.
+boys	190	394	Cons. Semi	1	F	3-0	Adriel	Velazquez	ENCINA	Che	Cruchley	JESUIT
+boys	190	442	1st Place Match	0	F	6-0	James	Miller	MNT HOUSE	Steven	J. Escobar	RIVER CITY
+boys	190	443	3rd Place Match	1	T	23-8	Adriel	Velazquez	ENCINA	Billy	Mankewich	RIVER CITY
+boys	190	444	5th Place Match	1	FF	0-0	Che	Cruchley	JESUIT	Lorenzo	Nunez	LINCOLN STOCK.
+boys	215	22	Champ. Round 1	0	FF	0-0	Liam	Lofton	Delta	Michael	Leyva	LINCOLN STOCK.
+boys	215	23	Champ. Round 1	0	FF	0-0	Jonah	Cavero	LINCOLN STOCK.	William	Greene	CLEAR LAKE
+boys	215	24	Champ. Round 1	0	FF	0-0	Keven	Avalos	GRANT	Riley	Gloege	DIXON
+boys	215	25	Champ. Round 1	0	F	12-4	Mateo	Crespo	WILL C WOOD	Maezyn	McEachron	ROSEVILLE
+boys	215	27	Champ. Round 1	0	FF	0-0	Colorado	Schutz	JESUIT	Cameron	Howell	LINCOLN STOCK.
+boys	215	28	Champ. Round 1	0	F	11-0	Alex	Mulyar	ANTELOPE	Chris	Vidrio-Perez	RIVER CITY
+boys	215	163	Quarterfinal	0	F	3-0	Ishaan	Singh	MNT HOUSE	Liam	Lofton	Delta
+boys	215	164	Quarterfinal	0	F	9-6	Keven	Avalos	GRANT	Jonah	Cavero	LINCOLN STOCK.
+boys	215	165	Quarterfinal	0	FF	0-0	Mateo	Crespo	WILL C WOOD	Forfeit		
+boys	215	166	Quarterfinal	0	F	5-0	Alex	Mulyar	ANTELOPE	Colorado	Schutz	JESUIT
+boys	215	167	Cons. Round 1	1	FF	0-0	William	Greene	CLEAR LAKE	Riley	Gloege	DIXON
+boys	215	168	Cons. Round 1	1	FF	0-0	Maezyn	McEachron	ROSEVILLE	Forfeit		
+boys	215	169	Cons. Round 1	1	FF	0-0	Chris	Vidrio-Perez	RIVER CITY	Cameron	Howell	LINCOLN STOCK.
+boys	215	257	Cons. Round 2	1	FF	0-0	Colorado	Schutz	JESUIT	Michael	Leyva	LINCOLN STOCK.
+boys	215	258	Cons. Round 2	1	FF	0-0	William	Greene	CLEAR LAKE	Forfeit		
+boys	215	259	Cons. Round 2	1	F	4-2	Maezyn	McEachron	ROSEVILLE	Jonah	Cavero	LINCOLN STOCK.
+boys	215	260	Cons. Round 2	1	D	9-3	Chris	Vidrio-Perez	RIVER CITY	Liam	Lofton	Delta
+boys	215	347	Semifinal	0	D	9-4	Ishaan	Singh	MNT HOUSE	Keven	Avalos	GRANT
+boys	215	348	Semifinal	0	F	5-4	Mateo	Crespo	WILL C WOOD	Alex	Mulyar	ANTELOPE
+boys	215	349	Cons. Round 3	1	FF	0-0	Colorado	Schutz	JESUIT	William	Greene	CLEAR LAKE
+boys	215	350	Cons. Round 3	1	F	4-3	Maezyn	McEachron	ROSEVILLE	Chris	Vidrio-Perez	RIVER CITY
+boys	215	395	Cons. Semi	1	F	4-7	Keven	Avalos	GRANT	Colorado	Schutz	JESUIT
+boys	215	396	Cons. Semi	1	M	14-1	Alex	Mulyar	ANTELOPE	Maezyn	McEachron	ROSEVILLE
+boys	215	445	1st Place Match	0	F	2-3	Mateo	Crespo	WILL C WOOD	Ishaan	Singh	MNT HOUSE
+boys	215	446	3rd Place Match	1	F	3-0	Alex	Mulyar	ANTELOPE	Keven	Avalos	GRANT
+boys	215	447	5th Place Match	1	F	4-3	Maezyn	McEachron	ROSEVILLE	Colorado	Schutz	JESUIT
+boys	285	69	Champ. Round 1	0	F	7-0	Mahkii	McEachron	ROSEVILLE	JAY	SIPA	PARADISE
+boys	285	70	Champ. Round 1	0	F	5-4	Hiwad	Jawed	ENCINA	Roman	Olozo	GRANT
+boys	285	133	Champ. Round 2	0	D	9-4	Griffin	Dunn	MNT HOUSE	Mahkii	McEachron	ROSEVILLE
+boys	285	134	Champ. Round 2	0	FF	0-0	Abriam	Lomboy	NEVADA UNION	Jesus	Rodriguez	CLEAR LAKE
+boys	285	135	Champ. Round 2	0	FF	0-0	Mathias	Padilla	Del Campo	Juan	Roa-Palencia	WEST CAMPUS
+boys	285	136	Champ. Round 2	0	F	7-1	Tomas	Eggers	WEST CAMPUS	Antonio	Felix- Torres	LINCOLN STOCK.
+boys	285	137	Champ. Round 2	0	F	3-0	Gabril	Agoo	WILL C WOOD	Diego	Montelongo	LINCOLN STOCK.
+boys	285	138	Champ. Round 2	0	F	3-0	Jonathan	Arroyo	KIMBALL	Lawrence	Pineda	Delta
+boys	285	139	Champ. Round 2	0	FF	0-0	Jason	Dominic Solano	JESUIT	James	Weeks	OROVILLE
+boys	285	140	Champ. Round 2	0	F	3-0	Hiwad	Jawed	ENCINA	Waseem	Faizi	FRANKLIN
+boys	285	237	Quarterfinal	0	F	3-0	Griffin	Dunn	MNT HOUSE	Abriam	Lomboy	NEVADA UNION
+boys	285	238	Quarterfinal	0	D	1-0	Mathias	Padilla	Del Campo	Tomas	Eggers	WEST CAMPUS
+boys	285	239	Quarterfinal	0	F	5-2	Gabril	Agoo	WILL C WOOD	Jonathan	Arroyo	KIMBALL
+boys	285	240	Quarterfinal	0	F	6-0	Jason	Dominic Solano	JESUIT	Hiwad	Jawed	ENCINA
+boys	285	241	Cons. Round 2	1	F	9-0	JAY	SIPA	PARADISE	Waseem	Faizi	FRANKLIN
+boys	285	242	Cons. Round 2	1	F	3-2	Mahkii	McEachron	ROSEVILLE	Roman	Olozo	GRANT
+boys	285	324	Semifinal	0	F	3-0	Griffin	Dunn	MNT HOUSE	Mathias	Padilla	Del Campo
+boys	285	325	Semifinal	0	F	2-3	Jason	Dominic Solano	JESUIT	Gabril	Agoo	WILL C WOOD
+boys	285	326	Cons. Round 3	1	F	5-0	Tomas	Eggers	WEST CAMPUS	Abriam	Lomboy	NEVADA UNION
+boys	285	327	Cons. Round 3	1	F	12-0	Jonathan	Arroyo	KIMBALL	Hiwad	Jawed	ENCINA
+boys	285	328	Cons. Round 3	1	FF	0-0	JAY	SIPA	PARADISE	James	Weeks	OROVILLE
+boys	285	329	Cons. Round 3	1	D	9-7	Diego	Montelongo	LINCOLN STOCK.	Lawrence	Pineda	Delta
+boys	285	330	Cons. Round 3	1	FF	0-0	Antonio	Felix- Torres	LINCOLN STOCK.	Juan	Roa-Palencia	WEST CAMPUS
+boys	285	331	Cons. Round 3	1	FF	0-0	Mahkii	McEachron	ROSEVILLE	Jesus	Rodriguez	CLEAR LAKE
+boys	285	383	Cons. Round 4	1	M	12-2	Tomas	Eggers	WEST CAMPUS	Gabril	Agoo	WILL C WOOD
+boys	285	384	Cons. Round 4	1	D	3-0	Mathias	Padilla	Del Campo	Jonathan	Arroyo	KIMBALL
+boys	285	385	Cons. Round 4	1	FF	0-0	JAY	SIPA	PARADISE	Diego	Montelongo	LINCOLN STOCK.
+boys	285	386	Cons. Round 4	1	FF	0-0	Mahkii	McEachron	ROSEVILLE	Antonio	Felix- Torres	LINCOLN STOCK.
+boys	285	429	1st Place Match	0	F	3-0	Griffin	Dunn	MNT HOUSE	Jason	Dominic Solano	JESUIT
+boys	285	430	3rd Place Match	1	D	3-2	Mathias	Padilla	Del Campo	Tomas	Eggers	WEST CAMPUS
+boys	285	431	5th Place Match	1	F	6-6	Jonathan	Arroyo	KIMBALL	Gabril	Agoo	WILL C WOOD
+boys	285	432	Consolation 1st	1	F	6-6	Mahkii	McEachron	ROSEVILLE	JAY	SIPA	PARADISE

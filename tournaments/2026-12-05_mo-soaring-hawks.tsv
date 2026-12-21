@@ -1,0 +1,412 @@
+# event: MO Soaring Hawks Invite 2026 (Mission Oak High School, Tulare)
+# date: 2026-12-05
+# source: flowrestling event-hub 16100925, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	63	Quarterfinal	0	F	3-0	Travis	Diaz	Tulare Union HS	Blake	Monaghan	Mission Oak HS
+boys	106	64	Quarterfinal	0	F	11-4	Noah	Garcia	Tulare Western HS	Santiago	Arroyo	Mt. Whitney High School
+boys	106	65	Quarterfinal	0	F	13-1	Leo	Yang	Clovis South	Aiden	Cannon	Granite Hills HS
+boys	106	178	Semifinal	0	F	16-6	Travis	Diaz	Tulare Union HS	Noah	Allred	Exeter Union High School
+boys	106	179	Semifinal	0	M	12-4	Leo	Yang	Clovis South	Noah	Garcia	Tulare Western HS
+boys	106	180	Cons. Round 1	1	F	12-4	Aiden	Cannon	Granite Hills HS	Santiago	Arroyo	Mt. Whitney High School
+boys	106	302	Cons. Semi	1	D	8-7	Noah	Garcia	Tulare Western HS	Blake	Monaghan	Mission Oak HS
+boys	106	303	Cons. Semi	1	T	18-2	Aiden	Cannon	Granite Hills HS	Noah	Allred	Exeter Union High School
+boys	106	362	1st Place Match	0	D	7-2	Leo	Yang	Clovis South	Travis	Diaz	Tulare Union HS
+boys	106	363	3rd Place Match	1	F	3-0	Noah	Garcia	Tulare Western HS	Aiden	Cannon	Granite Hills HS
+boys	113	8	Champ. Round 1	0	F	3-0	Samuel	Villarreal	Mt. Whitney High School	Andrew	Mendez	Dinuba HS
+boys	113	110	Quarterfinal	0	F	3-0	Samuel	Villarreal	Mt. Whitney High School	Jonah	Allred	Exeter Union High School
+boys	113	111	Quarterfinal	0	M	16-8	Elias	Miranda	Hoover HS	Baron	Shouse	Exeter Union High School
+boys	113	112	Quarterfinal	0	D	2-1	Mathew	Sotelo	Tulare Western HS	Nicholas	Renteria	Exeter Union High School
+boys	113	113	Quarterfinal	0	F	7-4	Mateo	Gonzalez	Tulare Western HS	Nikko	Mendez	Mission Oak HS
+boys	113	203	Cons. Round 2	1	F	9-2	Nikko	Mendez	Mission Oak HS	Andrew	Mendez	Dinuba HS
+boys	113	262	Semifinal	0	M	13-2	Elias	Miranda	Hoover HS	Samuel	Villarreal	Mt. Whitney High School
+boys	113	263	Semifinal	0	F	3-0	Mateo	Gonzalez	Tulare Western HS	Mathew	Sotelo	Tulare Western HS
+boys	113	264	Cons. Round 3	1	D	5-3	Nikko	Mendez	Mission Oak HS	Nicholas	Renteria	Exeter Union High School
+boys	113	265	Cons. Round 3	1	F	3-0	Baron	Shouse	Exeter Union High School	Jonah	Allred	Exeter Union High School
+boys	113	325	Cons. Semi	1	F	6-0	Samuel	Villarreal	Mt. Whitney High School	Nikko	Mendez	Mission Oak HS
+boys	113	326	Cons. Semi	1	F	7-1	Baron	Shouse	Exeter Union High School	Mathew	Sotelo	Tulare Western HS
+boys	113	380	1st Place Match	0	F	3-0	Elias	Miranda	Hoover HS	Mateo	Gonzalez	Tulare Western HS
+boys	113	381	3rd Place Match	1	F	6-3	Samuel	Villarreal	Mt. Whitney High School	Baron	Shouse	Exeter Union High School
+boys	120	1	Champ. Round 1	0	F	9-0	Martin	Barajas	Mission Oak HS	Giovanni	Rivera	Dinuba HS
+boys	120	2	Champ. Round 1	0	D	5-3	Nicholas	Diaz	Redwood High School	Nathaniel	Cobarruvias	Exeter Union High School
+boys	120	3	Champ. Round 1	0	T	17-1	Adrian	Rodriguez	Clovis South	Nitin	Kumar	Hoover HS
+boys	120	4	Champ. Round 1	0	F	3-0	Jared	Smiley	Tulare Western HS	Noah	Redondo	Mission Oak HS
+boys	120	5	Champ. Round 1	0	T	18-3	Josiah	Vaca	Redwood High School	Max	Rodriguez	Dinuba HS
+boys	120	6	Champ. Round 1	0	F	9-1	Dylan	Peou	Mission Oak HS	XANDER	CRAMER	Sierra HS
+boys	120	94	Champ. Round 2	0	F	13-1	Martin	Barajas	Mission Oak HS	Julius	Robles	Strathmore HS
+boys	120	95	Champ. Round 2	0	F	13-3	Zackariah	Alvarado	Mt. Whitney High School	Robert	Marquez	Lemoore HS
+boys	120	96	Champ. Round 2	0	D	7-0	Nico	Garcia	Tulare Western HS	Nicholas	Diaz	Redwood High School
+boys	120	97	Champ. Round 2	0	T	16-0	Adrian	Rodriguez	Clovis South	Daniel	Victoriano	Dinuba HS
+boys	120	98	Champ. Round 2	0	D	11-4	Jared	Smiley	Tulare Western HS	Andrew	Alcaraz	Hoover HS
+boys	120	99	Champ. Round 2	0	F	14-2	Josiah	Vaca	Redwood High School	Jefferson	Marty	Clovis South
+boys	120	100	Champ. Round 2	0	F	9-2	Alan	Castaneda	Mt. Whitney High School	Isaiah	Garcia	Dinuba HS
+boys	120	101	Champ. Round 2	0	F	4-7	Jozius	Gonzalez	Granite Hills HS	Dylan	Peou	Mission Oak HS
+boys	120	171	Cons. Round 2	1	F	3-0	Dylan	Peou	Mission Oak HS	Giovanni	Rivera	Dinuba HS
+boys	120	172	Cons. Round 2	1	T	17-2	Nathaniel	Cobarruvias	Exeter Union High School	Jefferson	Marty	Clovis South
+boys	120	173	Cons. Round 2	1	F	7-1	Andrew	Alcaraz	Hoover HS	Nitin	Kumar	Hoover HS
+boys	120	174	Cons. Round 2	1	FF	0-0	Noah	Redondo	Mission Oak HS	Daniel	Victoriano	Dinuba HS
+boys	120	175	Cons. Round 2	1	F	3-0	Nicholas	Diaz	Redwood High School	Max	Rodriguez	Dinuba HS
+boys	120	176	Cons. Round 2	1	F	3-3	Julius	Robles	Strathmore HS	XANDER	CRAMER	Sierra HS
+boys	120	246	Quarterfinal	0	D	4-3	Zackariah	Alvarado	Mt. Whitney High School	Martin	Barajas	Mission Oak HS
+boys	120	247	Quarterfinal	0	M	12-1	Adrian	Rodriguez	Clovis South	Nico	Garcia	Tulare Western HS
+boys	120	248	Quarterfinal	0	F	16-7	Josiah	Vaca	Redwood High School	Jared	Smiley	Tulare Western HS
+boys	120	249	Quarterfinal	0	D	9-5	Jozius	Gonzalez	Granite Hills HS	Alan	Castaneda	Mt. Whitney High School
+boys	120	250	Cons. Round 3	1	D	9-6	Isaiah	Garcia	Dinuba HS	Dylan	Peou	Mission Oak HS
+boys	120	251	Cons. Round 3	1	F	3-0	Andrew	Alcaraz	Hoover HS	Nathaniel	Cobarruvias	Exeter Union High School
+boys	120	252	Cons. Round 3	1	T	16-0	Nicholas	Diaz	Redwood High School	Noah	Redondo	Mission Oak HS
+boys	120	253	Cons. Round 3	1	F	7-8	Robert	Marquez	Lemoore HS	Julius	Robles	Strathmore HS
+boys	120	317	Cons. Round 4	1	D	9-7	Nico	Garcia	Tulare Western HS	Isaiah	Garcia	Dinuba HS
+boys	120	318	Cons. Round 4	1	T	16-1	Andrew	Alcaraz	Hoover HS	Martin	Barajas	Mission Oak HS
+boys	120	319	Cons. Round 4	1	M	14-6	Nicholas	Diaz	Redwood High School	Alan	Castaneda	Mt. Whitney High School
+boys	120	320	Cons. Round 4	1	M	11-3	Jared	Smiley	Tulare Western HS	Robert	Marquez	Lemoore HS
+boys	120	354	Semifinal	0	M	11-0	Adrian	Rodriguez	Clovis South	Zackariah	Alvarado	Mt. Whitney High School
+boys	120	355	Semifinal	0	T	17-1	Josiah	Vaca	Redwood High School	Jozius	Gonzalez	Granite Hills HS
+boys	120	356	Cons. Round 5	1	F	7-0	Andrew	Alcaraz	Hoover HS	Nico	Garcia	Tulare Western HS
+boys	120	357	Cons. Round 5	1	F	0-0	Jared	Smiley	Tulare Western HS	Nicholas	Diaz	Redwood High School
+boys	120	391	Cons. Semi	1	F	3-0	Zackariah	Alvarado	Mt. Whitney High School	Jared	Smiley	Tulare Western HS
+boys	120	400	Cons. Semi	1	F	3-1	Andrew	Alcaraz	Hoover HS	Jozius	Gonzalez	Granite Hills HS
+boys	120	404	1st Place Match	0	D	8-2	Adrian	Rodriguez	Clovis South	Josiah	Vaca	Redwood High School
+boys	120	405	3rd Place Match	1	F	3-9	Zackariah	Alvarado	Mt. Whitney High School	Andrew	Alcaraz	Hoover HS
+boys	126	9	Champ. Round 1	0	F	7-0	Allen	Cassaday	Strathmore HS	Kane	Mendoza	Tulare Western HS
+boys	126	10	Champ. Round 1	0	F	5-0	Salmeron	Castro	Mt. Whitney High School	Juan	Garcia	Granite Hills HS
+boys	126	11	Champ. Round 1	0	F	5-5	Andrew	Ramirez	Mission Oak HS	Chris	Her	Hoover HS
+boys	126	12	Champ. Round 1	0	M	14-1	Xavier	Torres	Exeter Union High School	Matthew	Garza	Tulare Western HS
+boys	126	13	Champ. Round 1	0	F	11-0	Mason	Moua	Clovis South	Gabriel	Puente	Dinuba HS
+boys	126	14	Champ. Round 1	0	F	14-3	Kevin	Camarillo	Redwood High School	Aiden	Jimenez	Dinuba HS
+boys	126	114	Quarterfinal	0	F	5-0	Allen	Cassaday	Strathmore HS	Daniel	Hernandez	Dinuba HS
+boys	126	115	Quarterfinal	0	T	18-3	Salmeron	Castro	Mt. Whitney High School	Andrew	Ramirez	Mission Oak HS
+boys	126	116	Quarterfinal	0	M	16-2	Mason	Moua	Clovis South	Xavier	Torres	Exeter Union High School
+boys	126	117	Quarterfinal	0	T	18-2	Kevin	Camarillo	Redwood High School	Roman	Solez	Tulare Western HS
+boys	126	118	Cons. Round 1	1	M	13-0	Juan	Garcia	Granite Hills HS	Chris	Her	Hoover HS
+boys	126	119	Cons. Round 1	1	F	3-0	Matthew	Garza	Tulare Western HS	Gabriel	Puente	Dinuba HS
+boys	126	204	Cons. Round 2	1	D	7-5	Roman	Solez	Tulare Western HS	Kane	Mendoza	Tulare Western HS
+boys	126	205	Cons. Round 2	1	D	2-1	Xavier	Torres	Exeter Union High School	Juan	Garcia	Granite Hills HS
+boys	126	206	Cons. Round 2	1	D	13-9	Andrew	Ramirez	Mission Oak HS	Matthew	Garza	Tulare Western HS
+boys	126	207	Cons. Round 2	1	F	4-5	Daniel	Hernandez	Dinuba HS	Aiden	Jimenez	Dinuba HS
+boys	126	266	Semifinal	0	F	10-2	Salmeron	Castro	Mt. Whitney High School	Allen	Cassaday	Strathmore HS
+boys	126	267	Semifinal	0	D	7-4	Kevin	Camarillo	Redwood High School	Mason	Moua	Clovis South
+boys	126	268	Cons. Round 3	1	M	9-1	Roman	Solez	Tulare Western HS	Xavier	Torres	Exeter Union High School
+boys	126	269	Cons. Round 3	1	D	7-5	Daniel	Hernandez	Dinuba HS	Andrew	Ramirez	Mission Oak HS
+boys	126	327	Cons. Semi	1	D	9-2	Allen	Cassaday	Strathmore HS	Roman	Solez	Tulare Western HS
+boys	126	328	Cons. Semi	1	F	8-0	Mason	Moua	Clovis South	Daniel	Hernandez	Dinuba HS
+boys	126	382	1st Place Match	0	M	13-1	Kevin	Camarillo	Redwood High School	Salmeron	Castro	Mt. Whitney High School
+boys	126	383	3rd Place Match	1	F	7-0	Mason	Moua	Clovis South	Allen	Cassaday	Strathmore HS
+boys	132	15	Champ. Round 1	0	F	12-6	Lopez	Agustin	Strathmore HS	Jack	Fisher	Mt. Whitney High School
+boys	132	16	Champ. Round 1	0	F	3-0	Carlos	Gomez Flores	Tulare Union HS	Jonathan	Rivera	Dinuba HS
+boys	132	17	Champ. Round 1	0	D	11-7	Marcos	Perez	Clovis South	Levi	Montgomery	Redwood High School
+boys	132	18	Champ. Round 1	0	D	9-3	Juan	Mejia	Exeter Union High School	Alberto	Garza	Tulare Western HS
+boys	132	19	Champ. Round 1	0	F	5-0	GRIFFIN	LUSBY	Sierra HS	Sebastian	Torres	Mission Oak HS
+boys	132	20	Champ. Round 1	0	F	3-0	Isiah	Tamez	Dinuba HS	Joshua	Gutierrez	Mt. Whitney High School
+boys	132	21	Champ. Round 1	0	T	17-2	Max	Flores	Redwood High School	Alejandro	Segura	Tulare Union HS
+boys	132	22	Champ. Round 1	0	F	3-0	Arnoldo	Valle	Strathmore HS	Miguel	Gutierrez	Dinuba HS
+boys	132	120	Quarterfinal	0	D	7-0	Lopez	Agustin	Strathmore HS	Carlos	Gomez Flores	Tulare Union HS
+boys	132	121	Quarterfinal	0	D	12-11	Juan	Mejia	Exeter Union High School	Marcos	Perez	Clovis South
+boys	132	122	Quarterfinal	0	F	3-0	Isiah	Tamez	Dinuba HS	GRIFFIN	LUSBY	Sierra HS
+boys	132	123	Quarterfinal	0	F	16-3	Max	Flores	Redwood High School	Arnoldo	Valle	Strathmore HS
+boys	132	124	Cons. Round 1	1	F	3-0	Jack	Fisher	Mt. Whitney High School	Jonathan	Rivera	Dinuba HS
+boys	132	125	Cons. Round 1	1	F	8-9	Alberto	Garza	Tulare Western HS	Levi	Montgomery	Redwood High School
+boys	132	126	Cons. Round 1	1	D	6-3	Joshua	Gutierrez	Mt. Whitney High School	Sebastian	Torres	Mission Oak HS
+boys	132	127	Cons. Round 1	1	F	3-3	Miguel	Gutierrez	Dinuba HS	Alejandro	Segura	Tulare Union HS
+boys	132	208	Cons. Round 2	1	F	7-6	Arnoldo	Valle	Strathmore HS	Jack	Fisher	Mt. Whitney High School
+boys	132	209	Cons. Round 2	1	F	15-8	GRIFFIN	LUSBY	Sierra HS	Alberto	Garza	Tulare Western HS
+boys	132	210	Cons. Round 2	1	D	12-6	Marcos	Perez	Clovis South	Joshua	Gutierrez	Mt. Whitney High School
+boys	132	211	Cons. Round 2	1	F	3-0	Carlos	Gomez Flores	Tulare Union HS	Miguel	Gutierrez	Dinuba HS
+boys	132	270	Semifinal	0	T	18-3	Lopez	Agustin	Strathmore HS	Juan	Mejia	Exeter Union High School
+boys	132	271	Semifinal	0	F	12-0	Max	Flores	Redwood High School	Isiah	Tamez	Dinuba HS
+boys	132	272	Cons. Round 3	1	M	11-3	Arnoldo	Valle	Strathmore HS	GRIFFIN	LUSBY	Sierra HS
+boys	132	273	Cons. Round 3	1	F	3-0	Marcos	Perez	Clovis South	Carlos	Gomez Flores	Tulare Union HS
+boys	132	329	Cons. Semi	1	M	15-1	Arnoldo	Valle	Strathmore HS	Juan	Mejia	Exeter Union High School
+boys	132	330	Cons. Semi	1	F	3-0	Isiah	Tamez	Dinuba HS	Marcos	Perez	Clovis South
+boys	132	384	1st Place Match	0	M	18-6	Max	Flores	Redwood High School	Lopez	Agustin	Strathmore HS
+boys	132	385	3rd Place Match	1	F	8-0	Isiah	Tamez	Dinuba HS	Arnoldo	Valle	Strathmore HS
+boys	138	7	Champ. Round 1	0	F	13-13	Jaden	Medina	Mission Oak HS	Ethan	Payan	Mt. Whitney High School
+boys	138	102	Champ. Round 2	0	F	6-13	Ricardo	Olmos	Strathmore HS	Jaden	Medina	Mission Oak HS
+boys	138	103	Champ. Round 2	0	F	10-1	Joshua	Villareal	Mt. Whitney High School	Isaiah	Phillips	Mission Oak HS
+boys	138	104	Champ. Round 2	0	FF	0-0	Jose	Cruz-Ambriz	Mission Oak HS	Anthony	Frausto	Dinuba HS
+boys	138	105	Champ. Round 2	0	F	4-3	Daniel	Jimenez	Hoover HS	Miguel	Lopez III	Exeter Union High School
+boys	138	106	Champ. Round 2	0	F	3-0	Noel	Garcia	Exeter Union High School	Josemanuel	Olvera	Mission Oak HS
+boys	138	107	Champ. Round 2	0	F	3-1	Andrew	Munoz	Exeter Union High School	Alejandro	(DJ) Melo-Sanchez	Granite Hills HS
+boys	138	108	Champ. Round 2	0	F	12-13	Mathew	Alford	Tulare Western HS	Eden	Pineda	Tulare Western HS
+boys	138	109	Champ. Round 2	0	D	5-4	Aaron	Reyes	Redwood High School	Riley	Araki	Mission Oak HS
+boys	138	177	Cons. Round 2	1	F	3-0	Riley	Araki	Mission Oak HS	Ethan	Payan	Mt. Whitney High School
+boys	138	254	Quarterfinal	0	D	8-5	Joshua	Villareal	Mt. Whitney High School	Ricardo	Olmos	Strathmore HS
+boys	138	255	Quarterfinal	0	MF	3-0	Daniel	Jimenez	Hoover HS	Jose	Cruz-Ambriz	Mission Oak HS
+boys	138	256	Quarterfinal	0	F	10-7	Andrew	Munoz	Exeter Union High School	Noel	Garcia	Exeter Union High School
+boys	138	257	Quarterfinal	0	T	15-0	Aaron	Reyes	Redwood High School	Mathew	Alford	Tulare Western HS
+boys	138	258	Cons. Round 3	1	F	3-0	Riley	Araki	Mission Oak HS	Eden	Pineda	Tulare Western HS
+boys	138	259	Cons. Round 3	1	D	14-12	Alejandro	(DJ) Melo-Sanchez	Granite Hills HS	Josemanuel	Olvera	Mission Oak HS
+boys	138	261	Cons. Round 3	1	F	3-0	Jaden	Medina	Mission Oak HS	Isaiah	Phillips	Mission Oak HS
+boys	138	321	Cons. Round 4	1	MF	0-0	Riley	Araki	Mission Oak HS	Jose	Cruz-Ambriz	Mission Oak HS
+boys	138	322	Cons. Round 4	1	F	3-0	Ricardo	Olmos	Strathmore HS	Alejandro	(DJ) Melo-Sanchez	Granite Hills HS
+boys	138	323	Cons. Round 4	1	F	7-0	Miguel	Lopez III	Exeter Union High School	Mathew	Alford	Tulare Western HS
+boys	138	324	Cons. Round 4	1	F	3-0	Jaden	Medina	Mission Oak HS	Noel	Garcia	Exeter Union High School
+boys	138	358	Semifinal	0	D	8-6	Joshua	Villareal	Mt. Whitney High School	Daniel	Jimenez	Hoover HS
+boys	138	359	Semifinal	0	F	6-1	Andrew	Munoz	Exeter Union High School	Aaron	Reyes	Redwood High School
+boys	138	360	Cons. Round 5	1	D	6-3	Riley	Araki	Mission Oak HS	Ricardo	Olmos	Strathmore HS
+boys	138	361	Cons. Round 5	1	F	2-7	Miguel	Lopez III	Exeter Union High School	Jaden	Medina	Mission Oak HS
+boys	138	393	Cons. Semi	1	M	13-4	Aaron	Reyes	Redwood High School	Riley	Araki	Mission Oak HS
+boys	138	394	Cons. Semi	1	F	3-0	Daniel	Jimenez	Hoover HS	Miguel	Lopez III	Exeter Union High School
+boys	138	406	1st Place Match	0	F	8-1	Andrew	Munoz	Exeter Union High School	Joshua	Villareal	Mt. Whitney High School
+boys	138	407	3rd Place Match	1	D	5-0	Daniel	Jimenez	Hoover HS	Aaron	Reyes	Redwood High School
+boys	144	23	Champ. Round 1	0	F	3-1	Hector	Ibarra	Strathmore HS	Dominic	Leal	Mission Oak HS
+boys	144	24	Champ. Round 1	0	F	18-4	Luciano	Rodriguez	Dinuba HS	Mateo	Jimenez	Tulare Union HS
+boys	144	25	Champ. Round 1	0	D	9-8	Michael	Gonzalez	Mission Oak HS	Jesus	Zavala	Tulare Western HS
+boys	144	26	Champ. Round 1	0	T	24-7	Ian	Negrete	Redwood High School	Romeo	Leiva	Tulare Western HS
+boys	144	27	Champ. Round 1	0	F	11-0	Anthony	Padilla	Dinuba HS	Mason	Townsend	Mission Oak HS
+boys	144	28	Champ. Round 1	0	F	4-3	Maximus	Miranda	Tulare Union HS	Uriah	Archuleta	Mission Oak HS
+boys	144	29	Champ. Round 1	0	F	12-3	Andrew	Alonzo	Hoover HS	Joseph	Alvarado	Strathmore HS
+boys	144	128	Quarterfinal	0	D	9-8	Nathan	Gay	Lemoore HS	Hector	Ibarra	Strathmore HS
+boys	144	129	Quarterfinal	0	D	18-16	Michael	Gonzalez	Mission Oak HS	Luciano	Rodriguez	Dinuba HS
+boys	144	130	Quarterfinal	0	F	12-5	Ian	Negrete	Redwood High School	Anthony	Padilla	Dinuba HS
+boys	144	131	Quarterfinal	0	F	7-6	Andrew	Alonzo	Hoover HS	Maximus	Miranda	Tulare Union HS
+boys	144	132	Cons. Round 1	1	F	3-0	Jesus	Zavala	Tulare Western HS	Mateo	Jimenez	Tulare Union HS
+boys	144	133	Cons. Round 1	1	F	3-0	Romeo	Leiva	Tulare Western HS	Mason	Townsend	Mission Oak HS
+boys	144	134	Cons. Round 1	1	F	3-0	Uriah	Archuleta	Mission Oak HS	Joseph	Alvarado	Strathmore HS
+boys	144	212	Cons. Round 2	1	F	3-0	Maximus	Miranda	Tulare Union HS	Dominic	Leal	Mission Oak HS
+boys	144	213	Cons. Round 2	1	F	3-0	Anthony	Padilla	Dinuba HS	Jesus	Zavala	Tulare Western HS
+boys	144	214	Cons. Round 2	1	F	11-2	Luciano	Rodriguez	Dinuba HS	Romeo	Leiva	Tulare Western HS
+boys	144	215	Cons. Round 2	1	F	6-1	Uriah	Archuleta	Mission Oak HS	Hector	Ibarra	Strathmore HS
+boys	144	274	Semifinal	0	F	11-0	Nathan	Gay	Lemoore HS	Michael	Gonzalez	Mission Oak HS
+boys	144	275	Semifinal	0	F	3-1	Andrew	Alonzo	Hoover HS	Ian	Negrete	Redwood High School
+boys	144	276	Cons. Round 3	1	F	2-3	Anthony	Padilla	Dinuba HS	Maximus	Miranda	Tulare Union HS
+boys	144	277	Cons. Round 3	1	F	0-8	Uriah	Archuleta	Mission Oak HS	Luciano	Rodriguez	Dinuba HS
+boys	144	331	Cons. Semi	1	F	3-0	Anthony	Padilla	Dinuba HS	Michael	Gonzalez	Mission Oak HS
+boys	144	332	Cons. Semi	1	M	12-2	Ian	Negrete	Redwood High School	Uriah	Archuleta	Mission Oak HS
+boys	144	386	1st Place Match	0	T	17-1	Andrew	Alonzo	Hoover HS	Nathan	Gay	Lemoore HS
+boys	144	387	3rd Place Match	1	F	14-1	Anthony	Padilla	Dinuba HS	Ian	Negrete	Redwood High School
+boys	150	30	Champ. Round 1	0	F	4-0	Josiah	Archuleta	Mission Oak HS	Andrew	Magana	Dinuba HS
+boys	150	31	Champ. Round 1	0	F	9-3	Max	Castillo	Mission Oak HS	Eyery	Pulido Castellanos	Tulare Union HS
+boys	150	32	Champ. Round 1	0	D	9-3	Antonio	Hernandez	Tulare Western HS	Mason	Darby	Lemoore HS
+boys	150	33	Champ. Round 1	0	FF	0-0	Anthony	Gamboa	Redwood High School	Kevin	Rodriguez	Tulare Union HS
+boys	150	34	Champ. Round 1	0	F	3-0	Isaac	Qualls	Mt. Whitney High School	Ford	Hesse	Lemoore HS
+boys	150	35	Champ. Round 1	0	F	9-4	Isaac	Valdovinos	Dinuba HS	Maxwell	Taylor	Lemoore HS
+boys	150	36	Champ. Round 1	0	F	3-0	Brian	Jones	Hoover HS	Blake	Sills	Mission Oak HS
+boys	150	135	Quarterfinal	0	F	12-0	Isaiah	Aguilar	Hoover HS	Josiah	Archuleta	Mission Oak HS
+boys	150	136	Quarterfinal	0	M	14-6	Max	Castillo	Mission Oak HS	Antonio	Hernandez	Tulare Western HS
+boys	150	137	Quarterfinal	0	M	15-1	Anthony	Gamboa	Redwood High School	Isaac	Qualls	Mt. Whitney High School
+boys	150	138	Quarterfinal	0	F	4-3	Brian	Jones	Hoover HS	Isaac	Valdovinos	Dinuba HS
+boys	150	139	Cons. Round 1	1	D	7-5	Eyery	Pulido Castellanos	Tulare Union HS	Mason	Darby	Lemoore HS
+boys	150	140	Cons. Round 1	1	FF	0-0	Ford	Hesse	Lemoore HS	Kevin	Rodriguez	Tulare Union HS
+boys	150	141	Cons. Round 1	1	F	9-1	Maxwell	Taylor	Lemoore HS	Blake	Sills	Mission Oak HS
+boys	150	217	Cons. Round 2	1	F	3-0	Isaac	Qualls	Mt. Whitney High School	Eyery	Pulido Castellanos	Tulare Union HS
+boys	150	218	Cons. Round 2	1	F	6-2	Antonio	Hernandez	Tulare Western HS	Ford	Hesse	Lemoore HS
+boys	150	219	Cons. Round 2	1	F	3-0	Maxwell	Taylor	Lemoore HS	Josiah	Archuleta	Mission Oak HS
+boys	150	278	Semifinal	0	F	3-0	Isaiah	Aguilar	Hoover HS	Max	Castillo	Mission Oak HS
+boys	150	279	Semifinal	0	T	16-1	Anthony	Gamboa	Redwood High School	Brian	Jones	Hoover HS
+boys	150	280	Cons. Round 3	1	F	10-0	Isaac	Qualls	Mt. Whitney High School	Isaac	Valdovinos	Dinuba HS
+boys	150	281	Cons. Round 3	1	F	3-2	Antonio	Hernandez	Tulare Western HS	Maxwell	Taylor	Lemoore HS
+boys	150	333	Cons. Semi	1	F	3-0	Isaac	Qualls	Mt. Whitney High School	Max	Castillo	Mission Oak HS
+boys	150	334	Cons. Semi	1	F	15-4	Brian	Jones	Hoover HS	Antonio	Hernandez	Tulare Western HS
+boys	150	388	1st Place Match	0	F	5-0	Anthony	Gamboa	Redwood High School	Isaiah	Aguilar	Hoover HS
+boys	150	389	3rd Place Match	1	F	1-3	Brian	Jones	Hoover HS	Isaac	Qualls	Mt. Whitney High School
+boys	157	106	Champ. Round 2	0	F	5-8	Rinaldo	Luna	Hoover HS	Ivan	Castro	Mission Oak HS
+boys	157	107	Champ. Round 2	0	T	17-2	Alonzo	Alvarado	Strathmore HS	Jose	Arroyo	Lemoore HS
+boys	157	108	Champ. Round 2	0	F	9-3	Victor	Santiesteban	Granite Hills HS	RAY	TAYLOR	Sierra HS
+boys	157	109	Champ. Round 2	0	F	7-0	Xavier	Vazquez	Granite Hills HS	David	Escobar	Mt. Whitney High School
+boys	157	110	Champ. Round 2	0	F	2-3	Timothy	Yates	Exeter Union High School	Jose	Gallegos	Tulare Western HS
+boys	157	111	Champ. Round 2	0	F	6-2	Jacob	Garcia	Hoover HS	Jackson	Hefflefinger	Redwood High School
+boys	157	256	Quarterfinal	0	F	12-0	Rinaldo	Luna	Hoover HS	Jaydin	Huerta	Mt. Whitney High School
+boys	157	257	Quarterfinal	0	F	2-3	Victor	Santiesteban	Granite Hills HS	Alonzo	Alvarado	Strathmore HS
+boys	157	258	Quarterfinal	0	F	3-0	Xavier	Vazquez	Granite Hills HS	Timothy	Yates	Exeter Union High School
+boys	157	259	Quarterfinal	0	F	8-0	Jacob	Garcia	Hoover HS	Jose	Ledesma	Dinuba HS
+boys	157	260	Cons. Round 3	1	F	3-0	Jose	Gallegos	Tulare Western HS	David	Escobar	Mt. Whitney High School
+boys	157	261	Cons. Round 3	1	T	19-3	RAY	TAYLOR	Sierra HS	Jose	Arroyo	Lemoore HS
+boys	157	321	Cons. Round 4	1	F	3-0	Jackson	Hefflefinger	Redwood High School	Alonzo	Alvarado	Strathmore HS
+boys	157	322	Cons. Round 4	1	F	11-1	Jaydin	Huerta	Mt. Whitney High School	Jose	Gallegos	Tulare Western HS
+boys	157	323	Cons. Round 4	1	F	3-0	RAY	TAYLOR	Sierra HS	Jose	Ledesma	Dinuba HS
+boys	157	324	Cons. Round 4	1	F	7-0	Ivan	Castro	Mission Oak HS	Timothy	Yates	Exeter Union High School
+boys	157	360	Semifinal	0	D	12-10	Victor	Santiesteban	Granite Hills HS	Rinaldo	Luna	Hoover HS
+boys	157	361	Semifinal	0	F	6-0	Jacob	Garcia	Hoover HS	Xavier	Vazquez	Granite Hills HS
+boys	157	362	Cons. Round 5	1	F	9-2	Jackson	Hefflefinger	Redwood High School	Jaydin	Huerta	Mt. Whitney High School
+boys	157	363	Cons. Round 5	1	MF	0-0	RAY	TAYLOR	Sierra HS	Ivan	Castro	Mission Oak HS
+boys	157	404	Cons. Semi	1	T	17-0	Jackson	Hefflefinger	Redwood High School	Xavier	Vazquez	Granite Hills HS
+boys	157	405	Cons. Semi	1	F	10-9	RAY	TAYLOR	Sierra HS	Rinaldo	Luna	Hoover HS
+boys	157	410	1st Place Match	0	F	10-1	Jacob	Garcia	Hoover HS	Victor	Santiesteban	Granite Hills HS
+boys	157	411	3rd Place Match	1	F	14-8	RAY	TAYLOR	Sierra HS	Jackson	Hefflefinger	Redwood High School
+boys	165	66	Quarterfinal	0	D	9-6	BEN	BEATTY	Sierra HS	Adrian	Gutierrez	Mt. Whitney High School
+boys	165	67	Quarterfinal	0	F	3-1	Massimo	Cervantes	Tulare Union HS	Jimmy	Trejo	Hoover HS
+boys	165	68	Quarterfinal	0	F	8-4	Christopher	Rosales	Tulare Union HS	Brenden	Soto	Exeter Union High School
+boys	165	69	Quarterfinal	0	F	3-0	DAVID	GALVEZ	Sierra HS	Yeshua	Silva	Redwood High School
+boys	165	181	Semifinal	0	D	4-0	BEN	BEATTY	Sierra HS	Massimo	Cervantes	Tulare Union HS
+boys	165	182	Semifinal	0	FF	0-0	Christopher	Rosales	Tulare Union HS	DAVID	GALVEZ	Sierra HS
+boys	165	183	Cons. Round 1	1	D	6-3	Adrian	Gutierrez	Mt. Whitney High School	Jimmy	Trejo	Hoover HS
+boys	165	184	Cons. Round 1	1	F	3-0	Yeshua	Silva	Redwood High School	Brenden	Soto	Exeter Union High School
+boys	165	304	Cons. Semi	1	FF	0-0	Adrian	Gutierrez	Mt. Whitney High School	DAVID	GALVEZ	Sierra HS
+boys	165	305	Cons. Semi	1	F	9-0	Yeshua	Silva	Redwood High School	Massimo	Cervantes	Tulare Union HS
+boys	165	364	1st Place Match	0	F	3-0	BEN	BEATTY	Sierra HS	Christopher	Rosales	Tulare Union HS
+boys	165	365	3rd Place Match	1	D	9-4	Adrian	Gutierrez	Mt. Whitney High School	Yeshua	Silva	Redwood High School
+boys	175	42	Champ. Round 1	0	F	10-0	Samuel	Hoehn	Redwood High School	Ruben	Rodriguez	Mission Oak HS
+boys	175	43	Champ. Round 1	0	T	17-2	Owen	Campos	Lemoore HS	Nathan	Lambert	Mt. Whitney High School
+boys	175	44	Champ. Round 1	0	F	3-0	Joseph	Rivera	Hoover HS	Gabriel	Grimaldo Bedolla	Granite Hills HS
+boys	175	45	Champ. Round 1	0	F	3-0	Carlos	Hernandez	Strathmore HS	Josh	Boyd	Hoover HS
+boys	175	46	Champ. Round 1	0	F	5-2	Jace	P. Flores	Mission Oak HS	Rylan	Garcia	Lemoore HS
+boys	175	47	Champ. Round 1	0	F	3-0	Antonio	Gomez	Dinuba HS	Sergio	Albarran	Hoover HS
+boys	175	48	Champ. Round 1	0	T	17-1	Braylon	Goodin	Strathmore HS	Riley	Miguel	Tulare Union HS
+boys	175	147	Quarterfinal	0	F	3-0	Samuel	Hoehn	Redwood High School	WYATT	STRUCK	Sierra HS
+boys	175	148	Quarterfinal	0	F	3-0	Owen	Campos	Lemoore HS	Joseph	Rivera	Hoover HS
+boys	175	149	Quarterfinal	0	F	3-0	Carlos	Hernandez	Strathmore HS	Jace	P. Flores	Mission Oak HS
+boys	175	150	Quarterfinal	0	T	17-2	Braylon	Goodin	Strathmore HS	Antonio	Gomez	Dinuba HS
+boys	175	151	Cons. Round 1	1	F	2-0	Nathan	Lambert	Mt. Whitney High School	Gabriel	Grimaldo Bedolla	Granite Hills HS
+boys	175	152	Cons. Round 1	1	FF	0-0	Rylan	Garcia	Lemoore HS	Josh	Boyd	Hoover HS
+boys	175	153	Cons. Round 1	1	D	6-0	Sergio	Albarran	Hoover HS	Riley	Miguel	Tulare Union HS
+boys	175	224	Cons. Round 2	1	F	6-0	Ruben	Rodriguez	Mission Oak HS	Antonio	Gomez	Dinuba HS
+boys	175	225	Cons. Round 2	1	F	6-0	Jace	P. Flores	Mission Oak HS	Nathan	Lambert	Mt. Whitney High School
+boys	175	226	Cons. Round 2	1	F	3-0	Joseph	Rivera	Hoover HS	Rylan	Garcia	Lemoore HS
+boys	175	227	Cons. Round 2	1	F	3-0	WYATT	STRUCK	Sierra HS	Sergio	Albarran	Hoover HS
+boys	175	286	Semifinal	0	D	2-1	Owen	Campos	Lemoore HS	Samuel	Hoehn	Redwood High School
+boys	175	287	Semifinal	0	M	19-8	Braylon	Goodin	Strathmore HS	Carlos	Hernandez	Strathmore HS
+boys	175	288	Cons. Round 3	1	F	3-1	Ruben	Rodriguez	Mission Oak HS	Jace	P. Flores	Mission Oak HS
+boys	175	289	Cons. Round 3	1	F	3-0	Joseph	Rivera	Hoover HS	WYATT	STRUCK	Sierra HS
+boys	175	337	Cons. Semi	1	F	6-0	Samuel	Hoehn	Redwood High School	Ruben	Rodriguez	Mission Oak HS
+boys	175	338	Cons. Semi	1	T	17-0	Joseph	Rivera	Hoover HS	Carlos	Hernandez	Strathmore HS
+boys	175	392	1st Place Match	0	F	10-2	Owen	Campos	Lemoore HS	Braylon	Goodin	Strathmore HS
+boys	175	393	3rd Place Match	1	F	0-0	Samuel	Hoehn	Redwood High School	Joseph	Rivera	Hoover HS
+boys	190	49	Champ. Round 1	0	F	2-3	Hugo	Sanchez	Mission Oak HS	Michael	Cannon	Granite Hills HS
+boys	190	154	Quarterfinal	0	T	19-4	Hugo	Sanchez	Mission Oak HS	Michael	Young	Clovis South
+boys	190	155	Quarterfinal	0	DQ	6-8	Angel	Iniguez	Tulare Western HS	Jose	Cervantes	Dinuba HS
+boys	190	156	Quarterfinal	0	F	11-4	Oscar	Pasillas	Tulare Union HS	Gabriel	Ruiz	Lemoore HS
+boys	190	157	Quarterfinal	0	F	0-4	Peng-Xu	Her	Clovis South	Cameron	Twing	Lemoore HS
+boys	190	228	Cons. Round 2	1	F	3-0	Michael	Cannon	Granite Hills HS	Cameron	Twing	Lemoore HS
+boys	190	290	Semifinal	0	F	6-1	Hugo	Sanchez	Mission Oak HS	Angel	Iniguez	Tulare Western HS
+boys	190	291	Semifinal	0	F	8-0	Oscar	Pasillas	Tulare Union HS	Peng-Xu	Her	Clovis South
+boys	190	292	Cons. Round 3	1	INJ	1-0	Michael	Cannon	Granite Hills HS	Gabriel	Ruiz	Lemoore HS
+boys	190	293	Cons. Round 3	1	F	3-4	Jose	Cervantes	Dinuba HS	Michael	Young	Clovis South
+boys	190	339	Cons. Semi	1	F	7-1	Michael	Cannon	Granite Hills HS	Angel	Iniguez	Tulare Western HS
+boys	190	340	Cons. Semi	1	F	6-0	Jose	Cervantes	Dinuba HS	Peng-Xu	Her	Clovis South
+boys	190	394	1st Place Match	0	F	5-0	Hugo	Sanchez	Mission Oak HS	Oscar	Pasillas	Tulare Union HS
+boys	190	395	3rd Place Match	1	D	5-2	Jose	Cervantes	Dinuba HS	Michael	Cannon	Granite Hills HS
+boys	215	50	Champ. Round 1	0	F	3-0	Joseph	Castro	Hoover HS	Arian	Garcia	Tulare Western HS
+boys	215	51	Champ. Round 1	0	F	9-3	REECE	MULLET	Sierra HS	Gavin	Godoy	Dinuba HS
+boys	215	52	Champ. Round 1	0	F	3-0	Heratio	Marshall	Tulare Union HS	Jax	Carrillo	Exeter Union High School
+boys	215	53	Champ. Round 1	0	D	7-3	John	Suarez	Exeter Union High School	Jose	Pasillas	Tulare Union HS
+boys	215	54	Champ. Round 1	0	F	5-3	Liam	Owens	Strathmore HS	Eduardo	Ramirez Torres	Granite Hills HS
+boys	215	55	Champ. Round 1	0	F	4-0	Samuel	Herrera	Tulare Western HS	Isaiah	Terra	Tulare Union HS
+boys	215	56	Champ. Round 1	0	F	3-0	Jaxson	Moya	Exeter Union High School	Angel	Sanchez	Mission Oak HS
+boys	215	158	Quarterfinal	0	F	5-0	Joseph	Castro	Hoover HS	Ayden	Simon	Mission Oak HS
+boys	215	159	Quarterfinal	0	D	16-9	Heratio	Marshall	Tulare Union HS	REECE	MULLET	Sierra HS
+boys	215	160	Quarterfinal	0	D	5-4	John	Suarez	Exeter Union High School	Liam	Owens	Strathmore HS
+boys	215	161	Quarterfinal	0	F	5-9	Jaxson	Moya	Exeter Union High School	Samuel	Herrera	Tulare Western HS
+boys	215	162	Cons. Round 1	1	D	11-6	Gavin	Godoy	Dinuba HS	Jax	Carrillo	Exeter Union High School
+boys	215	163	Cons. Round 1	1	F	2-2	Jose	Pasillas	Tulare Union HS	Eduardo	Ramirez Torres	Granite Hills HS
+boys	215	164	Cons. Round 1	1	F	5-1	Angel	Sanchez	Mission Oak HS	Isaiah	Terra	Tulare Union HS
+boys	215	229	Cons. Round 2	1	F	11-0	Samuel	Herrera	Tulare Western HS	Arian	Garcia	Tulare Western HS
+boys	215	230	Cons. Round 2	1	F	3-0	Gavin	Godoy	Dinuba HS	Liam	Owens	Strathmore HS
+boys	215	231	Cons. Round 2	1	F	3-0	REECE	MULLET	Sierra HS	Jose	Pasillas	Tulare Union HS
+boys	215	232	Cons. Round 2	1	D	6-1	Angel	Sanchez	Mission Oak HS	Ayden	Simon	Mission Oak HS
+boys	215	294	Semifinal	0	F	3-0	Joseph	Castro	Hoover HS	Heratio	Marshall	Tulare Union HS
+boys	215	295	Semifinal	0	F	0-0	Jaxson	Moya	Exeter Union High School	John	Suarez	Exeter Union High School
+boys	215	296	Cons. Round 3	1	F	1-9	Samuel	Herrera	Tulare Western HS	Gavin	Godoy	Dinuba HS
+boys	215	297	Cons. Round 3	1	F	0-0	REECE	MULLET	Sierra HS	Angel	Sanchez	Mission Oak HS
+boys	215	341	Cons. Semi	1	F	3-0	Samuel	Herrera	Tulare Western HS	Heratio	Marshall	Tulare Union HS
+boys	215	342	Cons. Semi	1	F	0-0	REECE	MULLET	Sierra HS	John	Suarez	Exeter Union High School
+boys	215	396	1st Place Match	0	F	3-6	Joseph	Castro	Hoover HS	Jaxson	Moya	Exeter Union High School
+boys	215	397	3rd Place Match	1	F	3-0	REECE	MULLET	Sierra HS	Samuel	Herrera	Tulare Western HS
+boys	285	57	Champ. Round 1	0	F	3-0	Mateo	Diaz	Mission Oak HS	Cade	Mustin	Mt. Whitney High School
+boys	285	58	Champ. Round 1	0	F	3-0	Jeremiah	Silva	Hoover HS	Naji	Alazzam	Granite Hills HS
+boys	285	59	Champ. Round 1	0	D	4-1	Rigo	Moya	Mission Oak HS	Rafael	Sanchez Rivera	Tulare Union HS
+boys	285	60	Champ. Round 1	0	F	8-0	Isaiah	Gonzalez	Dinuba HS	Ivian	Maciel	Exeter Union High School
+boys	285	61	Champ. Round 1	0	F	3-0	Daniel	Valle	Hoover HS	Jesse	Aguirre	Tulare Union HS
+boys	285	62	Champ. Round 1	0	D	9-6	Bryan	Espinoza	Strathmore HS	Aaron	Mathis	Mission Oak HS
+boys	285	165	Quarterfinal	0	D	4-0	Mateo	Diaz	Mission Oak HS	Fidencio	Govea Casanova	Tulare Union HS
+boys	285	166	Quarterfinal	0	F	3-0	Jeremiah	Silva	Hoover HS	Rigo	Moya	Mission Oak HS
+boys	285	167	Quarterfinal	0	D	3-0	Isaiah	Gonzalez	Dinuba HS	Daniel	Valle	Hoover HS
+boys	285	168	Quarterfinal	0	F	3-0	Bryan	Espinoza	Strathmore HS	Davian	Sanchez	Mt. Whitney High School
+boys	285	169	Cons. Round 1	1	F	2-3	Rafael	Sanchez Rivera	Tulare Union HS	Naji	Alazzam	Granite Hills HS
+boys	285	170	Cons. Round 1	1	F	3-0	Ivian	Maciel	Exeter Union High School	Jesse	Aguirre	Tulare Union HS
+boys	285	233	Cons. Round 2	1	D	5-4	Davian	Sanchez	Mt. Whitney High School	Cade	Mustin	Mt. Whitney High School
+boys	285	234	Cons. Round 2	1	F	7-0	Daniel	Valle	Hoover HS	Rafael	Sanchez Rivera	Tulare Union HS
+boys	285	235	Cons. Round 2	1	F	9-0	Ivian	Maciel	Exeter Union High School	Rigo	Moya	Mission Oak HS
+boys	285	236	Cons. Round 2	1	D	4-0	Aaron	Mathis	Mission Oak HS	Fidencio	Govea Casanova	Tulare Union HS
+boys	285	298	Semifinal	0	F	3-6	Mateo	Diaz	Mission Oak HS	Jeremiah	Silva	Hoover HS
+boys	285	299	Semifinal	0	F	3-1	Isaiah	Gonzalez	Dinuba HS	Bryan	Espinoza	Strathmore HS
+boys	285	300	Cons. Round 3	1	F	3-0	Daniel	Valle	Hoover HS	Davian	Sanchez	Mt. Whitney High School
+boys	285	301	Cons. Round 3	1	F	7-0	Ivian	Maciel	Exeter Union High School	Aaron	Mathis	Mission Oak HS
+boys	285	343	Cons. Semi	1	F	3-0	Daniel	Valle	Hoover HS	Jeremiah	Silva	Hoover HS
+boys	285	344	Cons. Semi	1	M	12-1	Ivian	Maciel	Exeter Union High School	Bryan	Espinoza	Strathmore HS
+boys	285	398	1st Place Match	0	F	3-0	Isaiah	Gonzalez	Dinuba HS	Mateo	Diaz	Mission Oak HS
+boys	285	399	3rd Place Match	1	M	9-0	Daniel	Valle	Hoover HS	Ivian	Maciel	Exeter Union High School
+girls	100	85	Round 1	0	F	5-2	Star	Miranda	Mt. Whitney	Stacy	Montoya	Shafter
+girls	100	86	Round 1	0	D	10-4	Vicenta	Ramirez	Exeter	Kalani	Maciel	Tulare Western
+girls	100	211	Round 2	0	F	11-10	Vicenta	Ramirez	Exeter	Stacy	Montoya	Shafter
+girls	100	212	Round 2	0	F	6-0	Star	Miranda	Mt. Whitney	Kalani	Maciel	Tulare Western
+girls	100	270	Round 3	0	F	17-14	Kalani	Maciel	Tulare Western	Stacy	Montoya	Shafter
+girls	100	270	Round 3	0	T	17-0	Star	Miranda	Mt. Whitney	Vicenta	Ramirez	Exeter
+girls	105	87	Round 1	0	F	3-0	Olivia	Ruelas	Shafter	Melanie	Rivera	Exeter
+girls	105	210	Round 2	0	F	3-0	Olivia	Ruelas	Shafter	LEXI	FRENCH	Sierra
+girls	105	269	Round 3	0	F	3-0	Melanie	Rivera	Exeter	LEXI	FRENCH	Sierra
+girls	110	70	Quarterfinal	0	F	3-0	LILLIE	MAIN	Sierra	Xian	Lopez	Shafter
+girls	110	185	Semifinal	0	F	8-7	LILLIE	MAIN	Sierra	LAYNIE	MAIN	Sierra
+girls	110	186	Semifinal	0	F	6-0	Zoe	Gonzalez	Tulare Western	Desiree	See	Mission Oak
+girls	110	306	Cons. Semi	1	F	3-0	Xian	Lopez	Shafter	Desiree	See	Mission Oak
+girls	110	366	1st Place Match	0	F	3-0	LILLIE	MAIN	Sierra	Zoe	Gonzalez	Tulare Western
+girls	110	367	3rd Place Match	1	F	0-0	LAYNIE	MAIN	Sierra	Xian	Lopez	Shafter
+girls	115	71	Quarterfinal	0	F	14-0	Madison	Sandoval	Shafter	TAYLOR	MCKINNEY	Sierra
+girls	115	72	Quarterfinal	0	F	9-4	Presley	Blevins	Hoover	Eustolia	Trujillo	Tulare Western
+girls	115	187	Semifinal	0	F	3-0	Kamila	Ramirez	Shafter	Madison	Sandoval	Shafter
+girls	115	188	Semifinal	0	F	3-0	Presley	Blevins	Hoover	Danna	Delgado	Tulare Western
+girls	115	307	Cons. Semi	1	F	3-0	Danna	Delgado	Tulare Western	TAYLOR	MCKINNEY	Sierra
+girls	115	308	Cons. Semi	1	F	4-0	Eustolia	Trujillo	Tulare Western	Madison	Sandoval	Shafter
+girls	115	368	1st Place Match	0	F	3-0	Presley	Blevins	Hoover	Kamila	Ramirez	Shafter
+girls	115	369	3rd Place Match	1	F	5-8	Danna	Delgado	Tulare Western	Eustolia	Trujillo	Tulare Western
+girls	120	73	Quarterfinal	0	F	14-3	Jocelyn	Alarcon	Strathmore	Jessabella	Gonzalez	Shafter
+girls	120	74	Quarterfinal	0	F	2-3	Bella	Ruelas	Shafter	Gracie	White	Mission Oak
+girls	120	75	Quarterfinal	0	F	12-3	Mariah	Hernandez	Tulare Western	Cristal	Torres	Shafter
+girls	120	76	Quarterfinal	0	F	1-6	VIOLET	GOMEZ	Sierra	Giselle	Padilla	Mission Oak
+girls	120	189	Semifinal	0	F	2-3	Jocelyn	Alarcon	Strathmore	Bella	Ruelas	Shafter
+girls	120	190	Semifinal	0	F	5-1	VIOLET	GOMEZ	Sierra	Mariah	Hernandez	Tulare Western
+girls	120	191	Cons. Round 1	1	F	2-3	Jessabella	Gonzalez	Shafter	Gracie	White	Mission Oak
+girls	120	192	Cons. Round 1	1	F	10-2	Giselle	Padilla	Mission Oak	Cristal	Torres	Shafter
+girls	120	309	Cons. Semi	1	F	3-0	Mariah	Hernandez	Tulare Western	Jessabella	Gonzalez	Shafter
+girls	120	310	Cons. Semi	1	F	7-0	Giselle	Padilla	Mission Oak	Bella	Ruelas	Shafter
+girls	120	370	1st Place Match	0	M	10-0	VIOLET	GOMEZ	Sierra	Jocelyn	Alarcon	Strathmore
+girls	120	371	3rd Place Match	1	F	11-7	Mariah	Hernandez	Tulare Western	Giselle	Padilla	Mission Oak
+girls	125	93	Round 1	0	F	3-4	Jasmariah	Stephens	Mission Oak	Ryley	Lawson	Strathmore
+girls	125	208	Round 2	0	F	0-0	Jasmariah	Stephens	Mission Oak	Ryley	Lawson	Strathmore
+girls	130	77	Quarterfinal	0	F	3-0	Renae	Payne	Mission Oak	Marly	Frieson	Mission Oak
+girls	130	193	Semifinal	0	F	6-3	Renae	Payne	Mission Oak	Sophia	Lopez	Hoover
+girls	130	194	Semifinal	0	F	10-2	Isaebella	Gutierrez	Clovis South	Hiedi	Castillo	Tulare Western
+girls	130	311	Cons. Semi	1	F	3-0	Hiedi	Castillo	Tulare Western	Marly	Frieson	Mission Oak
+girls	130	372	1st Place Match	0	F	3-0	Renae	Payne	Mission Oak	Isaebella	Gutierrez	Clovis South
+girls	130	373	3rd Place Match	1	F	3-0	Sophia	Lopez	Hoover	Hiedi	Castillo	Tulare Western
+girls	135	88	Round 1	0	F	3-0	Elena	Garcia	Shafter	Karina	Sanchez	Mt. Whitney
+girls	135	89	Round 1	0	F	10-0	Kindle	Birdwell	Strathmore	Sophia	Gutierrez	Shafter
+girls	135	205	Round 2	0	F	6-0	Elena	Garcia	Shafter	Kindle	Birdwell	Strathmore
+girls	135	206	Round 2	0	F	6-1	Sophia	Gutierrez	Shafter	Karina	Sanchez	Mt. Whitney
+girls	135	265	Round 3	0	F	3-0	Elena	Garcia	Shafter	Sophia	Gutierrez	Shafter
+girls	135	266	Round 3	0	INJ	1-3	Karina	Sanchez	Mt. Whitney	Kindle	Birdwell	Strathmore
+girls	140	78	Quarterfinal	0	F	4-0	VANESSAH	RAMIREZ	Sierra	Fernanda	Vale	Shafter
+girls	140	195	Semifinal	0	F	9-7	Alessia	Gonzalez	Shafter	VANESSAH	RAMIREZ	Sierra
+girls	140	196	Semifinal	0	F	0-3	Carolina	Hernandez	Shafter	Violeta	Abarca	Shafter
+girls	140	312	Cons. Semi	1	F	12-5	Violeta	Abarca	Shafter	Fernanda	Vale	Shafter
+girls	140	374	1st Place Match	0	F	10-3	Alessia	Gonzalez	Shafter	Carolina	Hernandez	Shafter
+girls	140	375	3rd Place Match	1	F	3-0	VANESSAH	RAMIREZ	Sierra	Violeta	Abarca	Shafter
+girls	155	79	Quarterfinal	0	F	3-0	Geneaja	Hayes	Hoover	Camila	Melendez	Mission Oak
+girls	155	80	Quarterfinal	0	F	3-0	Leia	Adams	Clovis South	Paola	Garcia	Shafter
+girls	155	202	Semifinal	0	T	17-0	Geneaja	Hayes	Hoover	Maria	Linan	Mission Oak
+girls	155	203	Semifinal	0	F	6-0	Leia	Adams	Clovis South	Genesis	Duran	Tulare Western
+girls	155	240	Cons. Semi	1	T	16-0	Genesis	Duran	Tulare Western	Camila	Melendez	Mission Oak
+girls	155	241	Cons. Semi	1	F	3-3	Maria	Linan	Mission Oak	Paola	Garcia	Shafter
+girls	155	376	1st Place Match	0	F	3-0	Leia	Adams	Clovis South	Geneaja	Hayes	Hoover
+girls	155	377	3rd Place Match	1	F	10-0	Genesis	Duran	Tulare Western	Maria	Linan	Mission Oak
+girls	170	90	Round 1	0	F	3-0	Harper	Mendonsa	Mission Oak	Yuleni	Montoya	Hoover
+girls	170	91	Round 1	0	F	0-0	Jayden	Lombera	Clovis South	Angelica	Gaona	Mission Oak
+girls	170	150	Round 2	0	F	5-0	Jayden	Lombera	Clovis South	Harper	Mendonsa	Mission Oak
+girls	170	155	Round 2	0	F	3-0	Angelica	Gaona	Mission Oak	Yuleni	Montoya	Hoover
+girls	170	200	Round 3	0	F	3-0	Angelica	Gaona	Mission Oak	Harper	Mendonsa	Mission Oak
+girls	170	201	Round 3	0	F	3-0	Jayden	Lombera	Clovis South	Yuleni	Montoya	Hoover
+girls	190	87	Round 1	0	F	3-0	Alyssa	Nieto	Hoover	Aubrianna	Ibarra	Mission Oak
+girls	190	88	Round 1	0	F	7-0	Yvonne	Medina	Tulare Western	Sarahi	Tapia	Shafter
+girls	190	238	Round 2	0	F	3-0	Alyssa	Nieto	Hoover	Sarahi	Tapia	Shafter
+girls	190	239	Round 2	0	F	3-0	Yvonne	Medina	Tulare Western	Aubrianna	Ibarra	Mission Oak
+girls	190	351	Round 3	0	F	3-0	Alyssa	Nieto	Hoover	Yvonne	Medina	Tulare Western
+girls	190	352	Round 3	0	F	3-4	Aubrianna	Ibarra	Mission Oak	Sarahi	Tapia	Shafter
+girls	235	82	Quarterfinal	0	F	0-3	Mia	Rivera	Hoover	Milagros	Nava	Shafter
+girls	235	83	Quarterfinal	0	F	0-3	Jazmine	Beltran	Shafter	Alexandra	Menchaca	Tulare Western
+girls	235	84	Quarterfinal	0	INJ	0-0	Ryanne	Lisk	Hoover	Isabella	Reyes	Shafter
+girls	235	200	Semifinal	0	F	2-3	Mia	Rivera	Hoover	Nicole	Perez	Shafter
+girls	235	201	Semifinal	0	F	3-0	Jazmine	Beltran	Shafter	Ryanne	Lisk	Hoover
+girls	235	315	Cons. Semi	1	FF	0-0	Ryanne	Lisk	Hoover	Milagros	Nava	Shafter
+girls	235	316	Cons. Semi	1	F	8-3	Nicole	Perez	Shafter	Alexandra	Menchaca	Tulare Western
+girls	235	378	1st Place Match	0	F	0-3	Mia	Rivera	Hoover	Jazmine	Beltran	Shafter
+girls	235	379	3rd Place Match	1	F	0-3	Nicole	Perez	Shafter	Ryanne	Lisk	Hoover

@@ -1,0 +1,349 @@
+# event: 59th HMB Peninsula Wrestling Tournament (Half Moon Bay, Half Moon Bay)
+# date: 2026-12-05
+# source: flowrestling event-hub 16145545, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106		5th Place Match	1	F	5-3	Enzo	Lometti	Abraham Lincoln (SF)	Mateo	Daniel Hollero	Westmoor
+boys	106		1st Place Match	0	D	13-11	Uriah	Hov	Arroyo	Joshua	Navarez	Santa Teresa
+boys	106		3rd Place Match	1	F	3-0	Jorge	Arceo-Lopez	Menlo-Atherton	Gabriel	Visaya	College Park
+boys	106		Cons. Semi	1	F	13-3	Gabriel	Visaya	College Park	Enzo	Lometti	Abraham Lincoln (SF)
+boys	106		Cons. Semi	1	T	16-0	Jorge	Arceo-Lopez	Menlo-Atherton	Mateo	Daniel Hollero	Westmoor
+boys	106		Semifinal	0	F	1-10	Uriah	Hov	Arroyo	Jorge	Arceo-Lopez	Menlo-Atherton
+boys	106		Semifinal	0	D	18-15	Joshua	Navarez	Santa Teresa	Enzo	Lometti	Abraham Lincoln (SF)
+boys	106		Quarterfinal	0	F	13-2	Uriah	Hov	Arroyo	Gabriel	Visaya	College Park
+boys	106		Quarterfinal	0	F	11-0	Joshua	Navarez	Santa Teresa	Mateo	Daniel Hollero	Westmoor
+boys	113		5th Place Match	1	F	7-0	Vidal	Morales Rodriguez	Menlo-Atherton	Theodore	Nguyen	Archbishop Mitty
+boys	113		1st Place Match	0	F	7-0	Oronald	Lee	Arroyo	Jaedin	Chin	El Camino
+boys	113		3rd Place Match	1	D	14-9	Kade	Garcia	Santa Teresa	Jacob	Gonzales	College Park
+boys	113		Cons. Semi	1	M	16-2	Kade	Garcia	Santa Teresa	Vidal	Morales Rodriguez	Menlo-Atherton
+boys	113		Cons. Semi	1	T	21-5	Jacob	Gonzales	College Park	Theodore	Nguyen	Archbishop Mitty
+boys	113		Semifinal	0	D	7-3	Jaedin	Chin	El Camino	Jacob	Gonzales	College Park
+boys	113		Semifinal	0	F	16-3	Oronald	Lee	Arroyo	Kade	Garcia	Santa Teresa
+boys	113		Quarterfinal	0	F	3-0	Jacob	Gonzales	College Park	Vidal	Morales Rodriguez	Menlo-Atherton
+boys	113		Quarterfinal	0	F	2-3	Oronald	Lee	Arroyo	Theodore	Nguyen	Archbishop Mitty
+boys	120		1st Place Match	0	F	3-0	Michael	Marrero	San Leandro	William	Silva Martinez	Menlo-Atherton
+boys	120		Cons. Semi	1	F	3-0	Dilan	Patel	Santa Teresa	Adriel	Alejandrino	Arroyo
+boys	120		Cons. Semi	1	D	6-4	Gabriel	Saw	Abraham Lincoln (SF)	Antonio	Castro	El Camino
+boys	120		3rd Place Match	1	F	3-0	Dilan	Patel	Santa Teresa	Gabriel	Saw	Abraham Lincoln (SF)
+boys	120		5th Place Match	1	F	13-3	Adriel	Alejandrino	Arroyo	Antonio	Castro	El Camino
+boys	120		Cons. Round 3	1	F	0-3	Dilan	Patel	Santa Teresa	Christopher	Torrento	Hayward
+boys	120		Cons. Round 3	1	M	12-3	Gabriel	Saw	Abraham Lincoln (SF)	Cody	Aubin	Leigh
+boys	120		Cons. Round 2	1	F	3-0	Dilan	Patel	Santa Teresa	Julio	Sanchez	San Leandro
+boys	120		Cons. Round 2	1	F	3-0	Gabriel	Saw	Abraham Lincoln (SF)	Abner	Revueltas	Menlo-Atherton
+boys	120		Semifinal	0	F	5-4	William	Silva Martinez	Menlo-Atherton	Adriel	Alejandrino	Arroyo
+boys	120		Semifinal	0	F	6-0	Michael	Marrero	San Leandro	Antonio	Castro	El Camino
+boys	120		Quarterfinal	0	F	3-0	Adriel	Alejandrino	Arroyo	Abner	Revueltas	Menlo-Atherton
+boys	120		Quarterfinal	0	D	8-7	William	Silva Martinez	Menlo-Atherton	Cody	Aubin	Leigh
+boys	120		Quarterfinal	0	F	3-3	Antonio	Castro	El Camino	Christopher	Torrento	Hayward
+boys	120		Quarterfinal	0	F	13-0	Michael	Marrero	San Leandro	Dilan	Patel	Santa Teresa
+boys	120		Champ. Round 1	0	F	1-3	Adriel	Alejandrino	Arroyo	Julio	Sanchez	San Leandro
+boys	120		Champ. Round 1	0	T	16-1	Michael	Marrero	San Leandro	Gabriel	Saw	Abraham Lincoln (SF)
+boys	126		5th Place Match	1	D	11-9	Carson	Solbes	Scotts Valley	Camden	Wallace	Cupertino High School
+boys	126		3rd Place Match	1	F	7-1	Gio	Vignato	Scotts Valley	Kaeyo	Nadonza	El Camino
+boys	126		Consolation 1st	1	F	13-2	Daniel	Gonzalez	Arroyo	Joseph	Contreras	Hayward
+boys	126		1st Place Match	0	T	23-8	Jesse	Chavez Jr	Capuchino	Gabriel	Northrup	College Park
+boys	126		Cons. Round 4	1	F	3-0	Daniel	Gonzalez	Arroyo	Evin	Griggs	Hayward
+boys	126		Cons. Round 4	1	INJ	0-0	Joseph	Contreras	Hayward	Isaiah	Rodriguez-Downs	Leigh
+boys	126		Cons. Round 4	1	D	15-13	Kaeyo	Nadonza	El Camino	Camden	Wallace	Cupertino High School
+boys	126		Cons. Round 4	1	M	11-3	Gio	Vignato	Scotts Valley	Carson	Solbes	Scotts Valley
+boys	126		Semifinal	0	D	14-8	Gabriel	Northrup	College Park	Gio	Vignato	Scotts Valley
+boys	126		Semifinal	0	F	8-1	Jesse	Chavez Jr	Capuchino	Camden	Wallace	Cupertino High School
+boys	126		Cons. Round 2	1	F	3-0	Brian	Bui	San Leandro	Morgan	Prajapati	San Lorenzo Valley
+boys	126		Cons. Round 2	1	FF	0-0	Favio	Lozano	Everett Alvarez	Andre	Aguila	San Lorenzo Valley
+boys	126		Cons. Round 2	1	F	3-5	Julien	Bagarino	Santa Teresa	Adrian	Mora	Menlo-Atherton
+boys	126		Cons. Round 3	1	D	11-10	Evin	Griggs	Hayward	Brian	Bui	San Leandro
+boys	126		Cons. Round 3	1	F	4-2	Daniel	Gonzalez	Arroyo	Favio	Lozano	Everett Alvarez
+boys	126		Cons. Round 3	1	D	14-9	Isaiah	Rodriguez-Downs	Leigh	Abel	Guevara	Soquel
+boys	126		Cons. Round 3	1	F	10-0	Joseph	Contreras	Hayward	Julien	Bagarino	Santa Teresa
+boys	126		Cons. Round 3	1	F	3-5	Kaeyo	Nadonza	El Camino	Sid	Richards	Aptos
+boys	126		Cons. Round 3	1	T	18-0	Carson	Solbes	Scotts Valley	Matteo	Fitting	Santa Clara
+boys	126		Quarterfinal	0	F	9-2	Gio	Vignato	Scotts Valley	Sid	Richards	Aptos
+boys	126		Quarterfinal	0	F	7-0	Gabriel	Northrup	College Park	Kaeyo	Nadonza	El Camino
+boys	126		Quarterfinal	0	F	3-0	Camden	Wallace	Cupertino High School	Carson	Solbes	Scotts Valley
+boys	126		Quarterfinal	0	F	3-0	Jesse	Chavez Jr	Capuchino	Matteo	Fitting	Santa Clara
+boys	126		Champ. Round 2	0	F	10-0	Gio	Vignato	Scotts Valley	Julien	Bagarino	Santa Teresa
+boys	126		Champ. Round 2	0	D	6-0	Sid	Richards	Aptos	Joseph	Contreras	Hayward
+boys	126		Champ. Round 2	0	D	17-10	Kaeyo	Nadonza	El Camino	Isaiah	Rodriguez-Downs	Leigh
+boys	126		Champ. Round 2	0	T	19-2	Gabriel	Northrup	College Park	Abel	Guevara	Soquel
+boys	126		Champ. Round 2	0	F	13-0	Carson	Solbes	Scotts Valley	Favio	Lozano	Everett Alvarez
+boys	126		Champ. Round 2	0	F	12-5	Camden	Wallace	Cupertino High School	Daniel	Gonzalez	Arroyo
+boys	126		Champ. Round 2	0	M	10-2	Matteo	Fitting	Santa Clara	Evin	Griggs	Hayward
+boys	126		Champ. Round 2	0	F	6-0	Jesse	Chavez Jr	Capuchino	Brian	Bui	San Leandro
+boys	126		Champ. Round 1	0	F	11-0	Julien	Bagarino	Santa Teresa	Morgan	Prajapati	San Lorenzo Valley
+boys	126		Champ. Round 1	0	F	3-0	Abel	Guevara	Soquel	Andre	Aguila	San Lorenzo Valley
+boys	126		Champ. Round 1	0	F	11-0	Brian	Bui	San Leandro	Adrian	Mora	Menlo-Atherton
+boys	132		1st Place Match	0	D	9-7	Brenden	Siu	Capuchino	Roshan	Nawbatt	Santa Clara
+boys	132		Cons. Semi	1	F	11-24	James	Santos	Arroyo	Mason	Tran	Abraham Lincoln (SF)
+boys	132		Cons. Semi	1	M	9-1	Dylan	Nagaya	San Mateo	Roee	Avital	Santa Cruz
+boys	132		3rd Place Match	1	D	7-1	James	Santos	Arroyo	Dylan	Nagaya	San Mateo
+boys	132		5th Place Match	1	F	16-3	Mason	Tran	Abraham Lincoln (SF)	Roee	Avital	Santa Cruz
+boys	132		Cons. Round 3	1	F	6-1	James	Santos	Arroyo	Elijah	Chiochan-Ballard	Menlo-Atherton
+boys	132		Cons. Round 3	1	F	17-6	Roee	Avital	Santa Cruz	Devendra	Deo	Archbishop Riordan
+boys	132		Cons. Round 2	1	T	21-6	James	Santos	Arroyo	Jaron	Northcutt	Santa Teresa
+boys	132		Cons. Round 2	1	F	13-0	Elijah	Chiochan-Ballard	Menlo-Atherton	Kalel	Pech	Menlo-Atherton
+boys	132		Cons. Round 2	1	F	6-3	Devendra	Deo	Archbishop Riordan	Alexander	Alvarez	Everett Alvarez
+boys	132		Cons. Round 2	1	T	20-1	Roee	Avital	Santa Cruz	Isaac	Brown	College Park
+boys	132		Semifinal	0	T	16-1	Roshan	Nawbatt	Santa Clara	Mason	Tran	Abraham Lincoln (SF)
+boys	132		Semifinal	0	F	11-1	Brenden	Siu	Capuchino	Dylan	Nagaya	San Mateo
+boys	132		Quarterfinal	0	F	4-3	Roshan	Nawbatt	Santa Clara	Roee	Avital	Santa Cruz
+boys	132		Quarterfinal	0	F	19-7	Mason	Tran	Abraham Lincoln (SF)	Alexander	Alvarez	Everett Alvarez
+boys	132		Quarterfinal	0	T	17-2	Dylan	Nagaya	San Mateo	Elijah	Chiochan-Ballard	Menlo-Atherton
+boys	132		Quarterfinal	0	D	10-6	Brenden	Siu	Capuchino	James	Santos	Arroyo
+boys	132		Cons. Round 1	1	F	10-3	Jaron	Northcutt	Santa Teresa	Angel	Ramirez	Fremont (OAK)
+boys	132		Cons. Round 1	1	F	10-4	Kalel	Pech	Menlo-Atherton	Jostyn	Marroquin	Fremont (OAK)
+boys	132		Cons. Round 1	1	F	9-6	Devendra	Deo	Archbishop Riordan	Samrath	Judge	Westmoor
+boys	132		Cons. Round 1	1	T	16-1	Isaac	Brown	College Park	Misael	Bernal-Medina	Rancho San Juan
+boys	132		Champ. Round 1	0	T	15-0	Roshan	Nawbatt	Santa Clara	Jaron	Northcutt	Santa Teresa
+boys	132		Champ. Round 1	0	T	20-3	Roee	Avital	Santa Cruz	Angel	Ramirez	Fremont (OAK)
+boys	132		Champ. Round 1	0	F	3-0	Alexander	Alvarez	Everett Alvarez	Jostyn	Marroquin	Fremont (OAK)
+boys	132		Champ. Round 1	0	F	11-4	Mason	Tran	Abraham Lincoln (SF)	Kalel	Pech	Menlo-Atherton
+boys	132		Champ. Round 1	0	F	10-5	Elijah	Chiochan-Ballard	Menlo-Atherton	Samrath	Judge	Westmoor
+boys	132		Champ. Round 1	0	F	7-1	Dylan	Nagaya	San Mateo	Devendra	Deo	Archbishop Riordan
+boys	132		Champ. Round 1	0	F	0-0	James	Santos	Arroyo	Misael	Bernal-Medina	Rancho San Juan
+boys	132		Champ. Round 1	0	T	15-0	Brenden	Siu	Capuchino	Isaac	Brown	College Park
+boys	138		5th Place Match	1	INJ	0-0	Colton	Hand	Aptos	Ivan	Landin	Half Moon Bay
+boys	138		3rd Place Match	1	M	15-4	Romeo	Castro	El Camino	Ronin	Blackner	Capuchino
+boys	138		Consolation 1st	1	M	17-4	Michael	Ramos	Mt Eden	Joseph	Rivera	Menlo-Atherton
+boys	138		1st Place Match	0	F	9-0	Jasper	Otero	College Park	Alexander	Avila	Everett Alvarez
+boys	138		Cons. Round 4	1	F	2-6	Joseph	Rivera	Menlo-Atherton	Jayden	Poon	Cupertino High School
+boys	138		Cons. Round 4	1	F	6-0	Michael	Ramos	Mt Eden	Santino	Lopez-Leon	Soquel
+boys	138		Cons. Round 4	1	M	12-4	Ronin	Blackner	Capuchino	Colton	Hand	Aptos
+boys	138		Cons. Round 4	1	INJ	0-0	Romeo	Castro	El Camino	Ivan	Landin	Half Moon Bay
+boys	138		Semifinal	0	F	12-2	Jasper	Otero	College Park	Ivan	Landin	Half Moon Bay
+boys	138		Semifinal	0	D	11-6	Alexander	Avila	Everett Alvarez	Ronin	Blackner	Capuchino
+boys	138		Cons. Round 2	1	F	12-0	Joseph	Rivera	Menlo-Atherton	Yiu	Him Tse	San Leandro
+boys	138		Cons. Round 2	1	INJ	0-0	Michael	Ramos	Mt Eden	Sayed	Mehdi	Santa Teresa
+boys	138		Cons. Round 3	1	D	12-9	Joseph	Rivera	Menlo-Atherton	Bradley	Petterson	El Camino
+boys	138		Cons. Round 3	1	T	15-0	Jayden	Poon	Cupertino High School	Adan	Guzman	Arroyo
+boys	138		Cons. Round 3	1	F	3-1	Santino	Lopez-Leon	Soquel	Christopher	Sugyarto	Leigh
+boys	138		Cons. Round 3	1	D	8-3	Michael	Ramos	Mt Eden	Sebastian	Sanchez	Archbishop Mitty
+boys	138		Cons. Round 3	1	F	15-8	Colton	Hand	Aptos	Ethan	Beltran	Archbishop Mitty
+boys	138		Cons. Round 3	1	D	8-4	Romeo	Castro	El Camino	Liam	Hendersen	Live Oak
+boys	138		Quarterfinal	0	F	2-3	Ivan	Landin	Half Moon Bay	Colton	Hand	Aptos
+boys	138		Quarterfinal	0	F	3-0	Jasper	Otero	College Park	Ethan	Beltran	Archbishop Mitty
+boys	138		Quarterfinal	0	D	4-0	Alexander	Avila	Everett Alvarez	Romeo	Castro	El Camino
+boys	138		Quarterfinal	0	D	12-9	Ronin	Blackner	Capuchino	Liam	Hendersen	Live Oak
+boys	138		Champ. Round 2	0	T	16-0	Ivan	Landin	Half Moon Bay	Michael	Ramos	Mt Eden
+boys	138		Champ. Round 2	0	F	2-10	Colton	Hand	Aptos	Sebastian	Sanchez	Archbishop Mitty
+boys	138		Champ. Round 2	0	F	3-0	Ethan	Beltran	Archbishop Mitty	Christopher	Sugyarto	Leigh
+boys	138		Champ. Round 2	0	F	3-0	Jasper	Otero	College Park	Santino	Lopez-Leon	Soquel
+boys	138		Champ. Round 2	0	F	12-7	Alexander	Avila	Everett Alvarez	Jayden	Poon	Cupertino High School
+boys	138		Champ. Round 2	0	F	3-0	Romeo	Castro	El Camino	Adan	Guzman	Arroyo
+boys	138		Champ. Round 2	0	F	11-5	Liam	Hendersen	Live Oak	Bradley	Petterson	El Camino
+boys	138		Champ. Round 2	0	F	7-4	Ronin	Blackner	Capuchino	Joseph	Rivera	Menlo-Atherton
+boys	138		Champ. Round 1	0	T	19-3	Michael	Ramos	Mt Eden	Yiu	Him Tse	San Leandro
+boys	138		Champ. Round 1	0	F	5-5	Joseph	Rivera	Menlo-Atherton	Sayed	Mehdi	Santa Teresa
+boys	144		1st Place Match	0	F	8-1	Gabriel	Garcia-Procopio	Half Moon Bay	Michah	Nance	Castlemont
+boys	144		Cons. Semi	1	MF	0-0	Sean	Hennessey	Capuchino	Jad	Elbadawi	Santa Teresa
+boys	144		Cons. Semi	1	F	7-1	Cameron	Christensen	College Park	Lukas	Cardenas	Arroyo
+boys	144		3rd Place Match	1	M	12-2	Cameron	Christensen	College Park	Sean	Hennessey	Capuchino
+boys	144		5th Place Match	1	MF	0-0	Lukas	Cardenas	Arroyo	Jad	Elbadawi	Santa Teresa
+boys	144		Cons. Round 3	1	T	16-1	Jad	Elbadawi	Santa Teresa	Max	Hurd	Aptos
+boys	144		Cons. Round 3	1	F	11-5	Lukas	Cardenas	Arroyo	Simon	Yang	Menlo-Atherton
+boys	144		Cons. Round 2	1	F	6-0	Jad	Elbadawi	Santa Teresa	Darby	Powell	Archbishop Riordan
+boys	144		Cons. Round 2	1	F	3-0	Max	Hurd	Aptos	Jacob	Jefferson	Archbishop Mitty
+boys	144		Cons. Round 2	1	M	21-13	Lukas	Cardenas	Arroyo	Blaze	Ie	Leigh
+boys	144		Cons. Round 2	1	F	4-0	Simon	Yang	Menlo-Atherton	Alexander	Angeles-Ramirez	Rancho San Juan
+boys	144		Semifinal	0	F	7-0	Gabriel	Garcia-Procopio	Half Moon Bay	Sean	Hennessey	Capuchino
+boys	144		Semifinal	0	F	9-1	Michah	Nance	Castlemont	Cameron	Christensen	College Park
+boys	144		Quarterfinal	0	T	17-0	Gabriel	Garcia-Procopio	Half Moon Bay	Simon	Yang	Menlo-Atherton
+boys	144		Quarterfinal	0	F	17-11	Sean	Hennessey	Capuchino	Lukas	Cardenas	Arroyo
+boys	144		Quarterfinal	0	F	3-0	Cameron	Christensen	College Park	Jacob	Jefferson	Archbishop Mitty
+boys	144		Quarterfinal	0	F	8-0	Michah	Nance	Castlemont	Darby	Powell	Archbishop Riordan
+boys	144		Champ. Round 1	0	F	3-0	Simon	Yang	Menlo-Atherton	Jad	Elbadawi	Santa Teresa
+boys	144		Champ. Round 1	0	M	23-11	Lukas	Cardenas	Arroyo	Max	Hurd	Aptos
+boys	144		Champ. Round 1	0	F	13-8	Jacob	Jefferson	Archbishop Mitty	Blaze	Ie	Leigh
+boys	144		Champ. Round 1	0	F	3-0	Darby	Powell	Archbishop Riordan	Alexander	Angeles-Ramirez	Rancho San Juan
+boys	150		5th Place Match	1	F	7-1	Gabe	Naim	Santa Teresa	Akilles	Bauer	San Mateo
+boys	150		3rd Place Match	1	D	3-2	Jacob	Payne	Arroyo	Trenton	Palmer	Hayward
+boys	150		Consolation 1st	1	F	18-7	Leo	Negrte	Live Oak	Aliaslan	Kydyrkhan	Pacific Grove
+boys	150		1st Place Match	0	F	9-6	Neo	Sanchez	Rancho San Juan	Bianco	Chang	Santa Clara
+boys	150		Cons. Round 4	1	T	20-3	Leo	Negrte	Live Oak	James	Ruiz	Cupertino High School
+boys	150		Cons. Round 4	1	F	18-4	Aliaslan	Kydyrkhan	Pacific Grove	Preston	Carvalho	Aptos
+boys	150		Cons. Round 4	1	F	2-15	Jacob	Payne	Arroyo	Gabe	Naim	Santa Teresa
+boys	150		Cons. Round 4	1	D	5-4	Trenton	Palmer	Hayward	Akilles	Bauer	San Mateo
+boys	150		Semifinal	0	T	18-3	Neo	Sanchez	Rancho San Juan	Trenton	Palmer	Hayward
+boys	150		Semifinal	0	T	21-3	Bianco	Chang	Santa Clara	Jacob	Payne	Arroyo
+boys	150		Cons. Round 2	1	F	8-9	Ryoku	Everett	Archbishop Riordan	Sadiq	Briones	San Leandro
+boys	150		Cons. Round 2	1	F	0-3	Ayden	Osegueda	Capuchino	Jack	Schneider	Menlo-Atherton
+boys	150		Cons. Round 2	1	D	13-9	Jaron	Green	San Leandro	Mateo	Frances	El Camino
+boys	150		Cons. Round 2	1	T	18-3	Preston	Carvalho	Aptos	Allen	McKimmey	Arroyo
+boys	150		Cons. Round 2	1	F	5-4	Aliaslan	Kydyrkhan	Pacific Grove	Donte	Levexier	El Camino
+boys	150		Cons. Round 3	1	F	3-0	James	Ruiz	Cupertino High School	Ryoku	Everett	Archbishop Riordan
+boys	150		Cons. Round 3	1	T	18-2	Leo	Negrte	Live Oak	Ayden	Osegueda	Capuchino
+boys	150		Cons. Round 3	1	M	14-6	Preston	Carvalho	Aptos	Jaron	Green	San Leandro
+boys	150		Cons. Round 3	1	F	6-1	Aliaslan	Kydyrkhan	Pacific Grove	Naqeeb	Ahmad	Abraham Lincoln (SF)
+boys	150		Cons. Round 3	1	F	10-1	Gabe	Naim	Santa Teresa	Elyas	Oumar	San Mateo
+boys	150		Cons. Round 3	1	MF	0-0	Akilles	Bauer	San Mateo	Michael	juanga-Willis	College Park
+boys	150		Quarterfinal	0	F	3-0	Neo	Sanchez	Rancho San Juan	Elyas	Oumar	San Mateo
+boys	150		Quarterfinal	0	F	13-9	Trenton	Palmer	Hayward	Gabe	Naim	Santa Teresa
+boys	150		Quarterfinal	0	D	12-7	Jacob	Payne	Arroyo	Michael	juanga-Willis	College Park
+boys	150		Quarterfinal	0	F	9-0	Bianco	Chang	Santa Clara	Akilles	Bauer	San Mateo
+boys	150		Champ. Round 2	0	F	13-0	Neo	Sanchez	Rancho San Juan	Aliaslan	Kydyrkhan	Pacific Grove
+boys	150		Champ. Round 2	0	F	12-2	Elyas	Oumar	San Mateo	Naqeeb	Ahmad	Abraham Lincoln (SF)
+boys	150		Champ. Round 2	0	D	14-13	Trenton	Palmer	Hayward	Preston	Carvalho	Aptos
+boys	150		Champ. Round 2	0	F	3-0	Gabe	Naim	Santa Teresa	Jaron	Green	San Leandro
+boys	150		Champ. Round 2	0	F	4-15	Jacob	Payne	Arroyo	Ayden	Osegueda	Capuchino
+boys	150		Champ. Round 2	0	D	7-6	Michael	juanga-Willis	College Park	Leo	Negrte	Live Oak
+boys	150		Champ. Round 2	0	F	0-3	Akilles	Bauer	San Mateo	James	Ruiz	Cupertino High School
+boys	150		Champ. Round 2	0	T	19-3	Bianco	Chang	Santa Clara	Ryoku	Everett	Archbishop Riordan
+boys	150		Champ. Round 1	0	D	10-3	Aliaslan	Kydyrkhan	Pacific Grove	Sadiq	Briones	San Leandro
+boys	150		Champ. Round 1	0	F	12-0	Jaron	Green	San Leandro	Jack	Schneider	Menlo-Atherton
+boys	150		Champ. Round 1	0	F	14-4	Jacob	Payne	Arroyo	Mateo	Frances	El Camino
+boys	150		Champ. Round 1	0	M	18-10	Michael	juanga-Willis	College Park	Allen	McKimmey	Arroyo
+boys	150		Champ. Round 1	0	F	13-7	Ryoku	Everett	Archbishop Riordan	Donte	Levexier	El Camino
+boys	157		5th Place Match	1	F	16-6	Tyler	Schaub	Santa Teresa	Jack	Evleshin	Soquel
+boys	157		3rd Place Match	1	F	3-0	Anthony	Oda	Archbishop Riordan	Brayden	Palomo	Cupertino High School
+boys	157		Consolation 1st	1	F	3-0	Joshua	Sedeno	Westmoor	Zen	Pereira	Sequoia
+boys	157		1st Place Match	0	F	10-3	Caleb	Palmer	Hayward	Isaiah	Bautista	Half Moon Bay
+boys	157		Cons. Round 4	1	F	3-0	Joshua	Sedeno	Westmoor	Orin	Budgin	College Park
+boys	157		Cons. Round 4	1	F	4-6	Zen	Pereira	Sequoia	Andres	Macias	Soquel
+boys	157		Cons. Round 4	1	F	3-0	Anthony	Oda	Archbishop Riordan	Jack	Evleshin	Soquel
+boys	157		Cons. Round 4	1	T	18-2	Brayden	Palomo	Cupertino High School	Tyler	Schaub	Santa Teresa
+boys	157		Semifinal	0	F	9-6	Isaiah	Bautista	Half Moon Bay	Brayden	Palomo	Cupertino High School
+boys	157		Semifinal	0	M	13-2	Caleb	Palmer	Hayward	Anthony	Oda	Archbishop Riordan
+boys	157		Cons. Round 2	1	F	13-1	Zen	Pereira	Sequoia	Erick	Perez	Menlo-Atherton
+boys	157		Cons. Round 3	1	F	11-0	Orin	Budgin	College Park	Samuel	Granados	San Lorenzo Valley
+boys	157		Cons. Round 3	1	F	3-0	Joshua	Sedeno	Westmoor	Jacob	Figueroa	Archbishop Mitty
+boys	157		Cons. Round 3	1	F	15-8	Andres	Macias	Soquel	Hunter	Doss	Menlo-Atherton
+boys	157		Cons. Round 3	1	F	3-0	Zen	Pereira	Sequoia	Joshua	Salazar	Leigh
+boys	157		Cons. Round 3	1	F	14-0	Jack	Evleshin	Soquel	Dominic	Quintana	Westmoor
+boys	157		Cons. Round 3	1	D	9-8	Tyler	Schaub	Santa Teresa	Jayden	Yamsuan	Arroyo
+boys	157		Quarterfinal	0	F	10-6	Isaiah	Bautista	Half Moon Bay	Jack	Evleshin	Soquel
+boys	157		Quarterfinal	0	F	14-1	Brayden	Palomo	Cupertino High School	Dominic	Quintana	Westmoor
+boys	157		Quarterfinal	0	F	8-0	Anthony	Oda	Archbishop Riordan	Tyler	Schaub	Santa Teresa
+boys	157		Quarterfinal	0	F	19-5	Caleb	Palmer	Hayward	Jayden	Yamsuan	Arroyo
+boys	157		Champ. Round 2	0	F	7-0	Isaiah	Bautista	Half Moon Bay	Zen	Pereira	Sequoia
+boys	157		Champ. Round 2	0	F	7-7	Jack	Evleshin	Soquel	Joshua	Salazar	Leigh
+boys	157		Champ. Round 2	0	T	16-0	Brayden	Palomo	Cupertino High School	Andres	Macias	Soquel
+boys	157		Champ. Round 2	0	F	0-5	Dominic	Quintana	Westmoor	Hunter	Doss	Menlo-Atherton
+boys	157		Champ. Round 2	0	F	9-4	Tyler	Schaub	Santa Teresa	Joshua	Sedeno	Westmoor
+boys	157		Champ. Round 2	0	T	15-0	Anthony	Oda	Archbishop Riordan	Jacob	Figueroa	Archbishop Mitty
+boys	157		Champ. Round 2	0	F	0-0	Jayden	Yamsuan	Arroyo	Samuel	Granados	San Lorenzo Valley
+boys	157		Champ. Round 2	0	T	16-1	Caleb	Palmer	Hayward	Orin	Budgin	College Park
+boys	157		Champ. Round 1	0	F	5-0	Orin	Budgin	College Park	Erick	Perez	Menlo-Atherton
+boys	165		1st Place Match	0	F	7-0	Cole	Moules	Aptos	Daniel	Cassemiro	Capuchino
+boys	165		Cons. Semi	1	D	4-3	Joel	Valladares	College Park	Isaiah	Ortega	Monte Vista Christian
+boys	165		Cons. Semi	1	F	6-0	Max	Quale	Santa Cruz	Anthony	Figueroa	Abraham Lincoln (SF)
+boys	165		3rd Place Match	1	M	12-4	Joel	Valladares	College Park	Max	Quale	Santa Cruz
+boys	165		5th Place Match	1	F	10-1	Isaiah	Ortega	Monte Vista Christian	Anthony	Figueroa	Abraham Lincoln (SF)
+boys	165		Cons. Round 3	1	F	3-0	Joel	Valladares	College Park	Moises	Bautista	Menlo-Atherton
+boys	165		Cons. Round 3	1	F	10-1	Max	Quale	Santa Cruz	Mateo	Contreras Reyes	Sequoia
+boys	165		Cons. Round 2	1	F	3-0	Joel	Valladares	College Park	Young-Joon	Kim	Santa Teresa
+boys	165		Cons. Round 2	1	F	6-0	Moises	Bautista	Menlo-Atherton	Wesley	Cruz	Everett Alvarez
+boys	165		Cons. Round 2	1	F	3-0	Mateo	Contreras Reyes	Sequoia	Josh	Silverira	Aptos
+boys	165		Cons. Round 2	1	F	14-1	Max	Quale	Santa Cruz	Juaquin	Murray	Arroyo
+boys	165		Semifinal	0	D	13-7	Daniel	Cassemiro	Capuchino	Isaiah	Ortega	Monte Vista Christian
+boys	165		Semifinal	0	F	8-2	Cole	Moules	Aptos	Anthony	Figueroa	Abraham Lincoln (SF)
+boys	165		Quarterfinal	0	D	8-2	Isaiah	Ortega	Monte Vista Christian	Max	Quale	Santa Cruz
+boys	165		Quarterfinal	0	F	7-0	Daniel	Cassemiro	Capuchino	Josh	Silverira	Aptos
+boys	165		Quarterfinal	0	D	11-10	Anthony	Figueroa	Abraham Lincoln (SF)	Moises	Bautista	Menlo-Atherton
+boys	165		Quarterfinal	0	T	17-0	Cole	Moules	Aptos	Young-Joon	Kim	Santa Teresa
+boys	165		Cons. Round 1	1	F	5-4	Joel	Valladares	College Park	Herman	Viray	Cupertino High School
+boys	165		Cons. Round 1	1	F	9-3	Wesley	Cruz	Everett Alvarez	Adrian	Valencia	Mt Eden
+boys	165		Cons. Round 1	1	F	3-1	Mateo	Contreras Reyes	Sequoia	Luis	Martinez Oliviera	San Leandro
+boys	165		Champ. Round 1	0	M	13-4	Isaiah	Ortega	Monte Vista Christian	Joel	Valladares	College Park
+boys	165		Champ. Round 1	0	F	9-1	Max	Quale	Santa Cruz	Herman	Viray	Cupertino High School
+boys	165		Champ. Round 1	0	M	16-8	Josh	Silverira	Aptos	Wesley	Cruz	Everett Alvarez
+boys	165		Champ. Round 1	0	F	5-0	Daniel	Cassemiro	Capuchino	Adrian	Valencia	Mt Eden
+boys	165		Champ. Round 1	0	F	3-0	Moises	Bautista	Menlo-Atherton	Luis	Martinez Oliviera	San Leandro
+boys	165		Champ. Round 1	0	D	11-5	Anthony	Figueroa	Abraham Lincoln (SF)	Mateo	Contreras Reyes	Sequoia
+boys	165		Champ. Round 1	0	F	9-1	Young-Joon	Kim	Santa Teresa	Juaquin	Murray	Arroyo
+boys	175		5th Place Match	1	F	12-2	Owen	Hardesty	Live Oak	Devon	Takasaki	Pacific Grove
+boys	175		3rd Place Match	1	M	18-9	Jose	Vargas	Santa Teresa	Tanner	Smith	Arroyo
+boys	175		Consolation 1st	1	T	18-1	Tyler	Cruz	Capuchino	Robert	Lucero	College Park
+boys	175		1st Place Match	0	F	3-6	Valentin	Perry	Soquel	Joshua	Dickerson	Arroyo
+boys	175		Cons. Round 4	1	F	4-3	Tyler	Cruz	Capuchino	Wyatt	Knorr	San Lorenzo Valley
+boys	175		Cons. Round 4	1	F	0-5	Robert	Lucero	College Park	Keyshawn	Benson	Hayward
+boys	175		Cons. Round 4	1	T	19-2	Jose	Vargas	Santa Teresa	Devon	Takasaki	Pacific Grove
+boys	175		Cons. Round 4	1	F	5-6	Tanner	Smith	Arroyo	Owen	Hardesty	Live Oak
+boys	175		Semifinal	0	F	16-8	Valentin	Perry	Soquel	Tanner	Smith	Arroyo
+boys	175		Semifinal	0	F	10-0	Joshua	Dickerson	Arroyo	Devon	Takasaki	Pacific Grove
+boys	175		Cons. Round 2	1	F	3-3	Robert	Lucero	College Park	Derek	Medina Rodriguez	Sequoia
+boys	175		Cons. Round 3	1	T	22-3	Tyler	Cruz	Capuchino	George	Slater	San Mateo
+boys	175		Cons. Round 3	1	F	3-0	Wyatt	Knorr	San Lorenzo Valley	Elliot	Sarazin	Menlo-Atherton
+boys	175		Cons. Round 3	1	M	10-1	Keyshawn	Benson	Hayward	Nathan	Frausto Sanchez	Menlo-Atherton
+boys	175		Cons. Round 3	1	F	7-6	Robert	Lucero	College Park	Ayden	Ruy	El Camino
+boys	175		Cons. Round 3	1	F	4-7	Jose	Vargas	Santa Teresa	Toto	Najera	Aptos
+boys	175		Cons. Round 3	1	T	20-4	Owen	Hardesty	Live Oak	Aiden	Padilla	Everett Alvarez
+boys	175		Quarterfinal	0	F	13-7	Tanner	Smith	Arroyo	Toto	Najera	Aptos
+boys	175		Quarterfinal	0	D	17-11	Valentin	Perry	Soquel	Jose	Vargas	Santa Teresa
+boys	175		Quarterfinal	0	F	3-0	Devon	Takasaki	Pacific Grove	Aiden	Padilla	Everett Alvarez
+boys	175		Quarterfinal	0	F	3-7	Joshua	Dickerson	Arroyo	Owen	Hardesty	Live Oak
+boys	175		Champ. Round 2	0	F	3-0	Tanner	Smith	Arroyo	Derek	Medina Rodriguez	Sequoia
+boys	175		Champ. Round 2	0	F	3-0	Toto	Najera	Aptos	Ayden	Ruy	El Camino
+boys	175		Champ. Round 2	0	T	15-0	Jose	Vargas	Santa Teresa	Keyshawn	Benson	Hayward
+boys	175		Champ. Round 2	0	F	3-0	Valentin	Perry	Soquel	Nathan	Frausto Sanchez	Menlo-Atherton
+boys	175		Champ. Round 2	0	F	3-0	Aiden	Padilla	Everett Alvarez	Elliot	Sarazin	Menlo-Atherton
+boys	175		Champ. Round 2	0	F	6-3	Devon	Takasaki	Pacific Grove	Wyatt	Knorr	San Lorenzo Valley
+boys	175		Champ. Round 2	0	F	3-0	Owen	Hardesty	Live Oak	George	Slater	San Mateo
+boys	175		Champ. Round 2	0	F	9-3	Joshua	Dickerson	Arroyo	Tyler	Cruz	Capuchino
+boys	175		Champ. Round 1	0	D	15-11	Tyler	Cruz	Capuchino	Robert	Lucero	College Park
+boys	190		1st Place Match	0	T	17-1	Donavin	Tran	San Leandro	Josiah	Patton	Abraham Lincoln (SF)
+boys	190		Cons. Semi	1	F	7-0	Jacob	Dickerson	Arroyo	Braden	Von Muldau	College Park
+boys	190		Cons. Semi	1	F	9-1	Micah	Mohamed	Santa Cruz	Noah	Plascencia	Santa Teresa
+boys	190		3rd Place Match	1	F	12-5	Micah	Mohamed	Santa Cruz	Jacob	Dickerson	Arroyo
+boys	190		5th Place Match	1	F	4-2	Noah	Plascencia	Santa Teresa	Braden	Von Muldau	College Park
+boys	190		Cons. Round 3	1	F	15-4	Braden	Von Muldau	College Park	Chris	Paek	Cupertino High School
+boys	190		Cons. Round 3	1	F	7-0	Micah	Mohamed	Santa Cruz	Shawn	Black	Half Moon Bay
+boys	190		Cons. Round 2	1	F	0-0	Braden	Von Muldau	College Park	Josiah	Estrada	Soquel
+boys	190		Cons. Round 2	1	F	3-4	Chris	Paek	Cupertino High School	Jaz	Gonzalez	El Camino
+boys	190		Cons. Round 2	1	F	6-0	Micah	Mohamed	Santa Cruz	Ivan	Hernandez	Capuchino
+boys	190		Cons. Round 2	1	INJ	11-4	Shawn	Black	Half Moon Bay	Kevin	Jia	Archbishop Riordan
+boys	190		Semifinal	0	F	10-4	Donavin	Tran	San Leandro	Jacob	Dickerson	Arroyo
+boys	190		Semifinal	0	F	17-5	Josiah	Patton	Abraham Lincoln (SF)	Noah	Plascencia	Santa Teresa
+boys	190		Quarterfinal	0	F	3-0	Donavin	Tran	San Leandro	Kevin	Jia	Archbishop Riordan
+boys	190		Quarterfinal	0	F	2-3	Jacob	Dickerson	Arroyo	Micah	Mohamed	Santa Cruz
+boys	190		Quarterfinal	0	F	3-0	Noah	Plascencia	Santa Teresa	Chris	Paek	Cupertino High School
+boys	190		Quarterfinal	0	F	8-7	Josiah	Patton	Abraham Lincoln (SF)	Josiah	Estrada	Soquel
+boys	190		Cons. Round 1	1	F	7-0	Braden	Von Muldau	College Park	Angel	Guzman	Everett Alvarez
+boys	190		Cons. Round 1	1	F	3-0	Jaz	Gonzalez	El Camino	Aleksei	Kazantsev	Menlo-Atherton
+boys	190		Cons. Round 1	1	F	6-1	Ivan	Hernandez	Capuchino	Aldrin	Tumamak	Westmoor
+boys	190		Cons. Round 1	1	F	5-4	Shawn	Black	Half Moon Bay	Alexander	llamas	Everett Alvarez
+boys	190		Champ. Round 1	0	F	14-0	Donavin	Tran	San Leandro	Braden	Von Muldau	College Park
+boys	190		Champ. Round 1	0	F	3-0	Kevin	Jia	Archbishop Riordan	Angel	Guzman	Everett Alvarez
+boys	190		Champ. Round 1	0	F	3-0	Micah	Mohamed	Santa Cruz	Aleksei	Kazantsev	Menlo-Atherton
+boys	190		Champ. Round 1	0	T	17-1	Jacob	Dickerson	Arroyo	Jaz	Gonzalez	El Camino
+boys	190		Champ. Round 1	0	F	4-3	Noah	Plascencia	Santa Teresa	Ivan	Hernandez	Capuchino
+boys	190		Champ. Round 1	0	F	10-2	Chris	Paek	Cupertino High School	Aldrin	Tumamak	Westmoor
+boys	190		Champ. Round 1	0	F	3-0	Josiah	Estrada	Soquel	Alexander	llamas	Everett Alvarez
+boys	190		Champ. Round 1	0	F	3-0	Josiah	Patton	Abraham Lincoln (SF)	Shawn	Black	Half Moon Bay
+boys	215		1st Place Match	0	F	4-7	Jacob	Barros	College Park	Riley	Scilingo	Santa Clara
+boys	215		Cons. Semi	1	F	6-0	Coleton	LaFontaine	Scotts Valley	Zachary	Broad	Half Moon Bay
+boys	215		Cons. Semi	1	D	6-1	Milton	Cuellar	Santa Cruz	Maks	Cruz	Live Oak
+boys	215		3rd Place Match	1	M	14-5	Coleton	LaFontaine	Scotts Valley	Milton	Cuellar	Santa Cruz
+boys	215		5th Place Match	1	M	14-2	Zachary	Broad	Half Moon Bay	Maks	Cruz	Live Oak
+boys	215		Cons. Round 3	1	INJ	0-0	Zachary	Broad	Half Moon Bay	Jackson	Bates	San Lorenzo Valley
+boys	215		Cons. Round 3	1	M	15-2	Milton	Cuellar	Santa Cruz	Alan	Alarcon	Westmoor
+boys	215		Cons. Round 2	1	F	10-0	Jackson	Bates	San Lorenzo Valley	An	Nguyen	Archbishop Riordan
+boys	215		Cons. Round 2	1	F	0-3	Zachary	Broad	Half Moon Bay	Juan	Mendoza	Hayward
+boys	215		Cons. Round 2	1	F	5-4	Alan	Alarcon	Westmoor	Ben	Zuber	Santa Teresa
+boys	215		Cons. Round 2	1	F	3-0	Milton	Cuellar	Santa Cruz	Saied	Godinez	Everett Alvarez
+boys	215		Semifinal	0	F	6-2	Jacob	Barros	College Park	Coleton	LaFontaine	Scotts Valley
+boys	215		Semifinal	0	T	18-2	Riley	Scilingo	Santa Clara	Maks	Cruz	Live Oak
+boys	215		Quarterfinal	0	F	8-2	Coleton	LaFontaine	Scotts Valley	Milton	Cuellar	Santa Cruz
+boys	215		Quarterfinal	0	M	14-3	Jacob	Barros	College Park	Alan	Alarcon	Westmoor
+boys	215		Quarterfinal	0	F	4-8	Maks	Cruz	Live Oak	Juan	Mendoza	Hayward
+boys	215		Quarterfinal	0	T	17-1	Riley	Scilingo	Santa Clara	Jackson	Bates	San Lorenzo Valley
+boys	215		Cons. Round 1	1	F	3-0	Zachary	Broad	Half Moon Bay	Derek	Cervantes	Cupertino High School
+boys	215		Cons. Round 1	1	F	3-0	Ben	Zuber	Santa Teresa	Jeremiah	Reza	San Leandro
+boys	215		Champ. Round 1	0	F	7-0	Milton	Cuellar	Santa Cruz	An	Nguyen	Archbishop Riordan
+boys	215		Champ. Round 1	0	F	3-0	Alan	Alarcon	Westmoor	Derek	Cervantes	Cupertino High School
+boys	215		Champ. Round 1	0	D	10-3	Jacob	Barros	College Park	Zachary	Broad	Half Moon Bay
+boys	215		Champ. Round 1	0	F	3-2	Juan	Mendoza	Hayward	Ben	Zuber	Santa Teresa
+boys	215		Champ. Round 1	0	F	5-6	Maks	Cruz	Live Oak	Jeremiah	Reza	San Leandro
+boys	215		Champ. Round 1	0	F	3-0	Jackson	Bates	San Lorenzo Valley	Saied	Godinez	Everett Alvarez
+boys	285		5th Place Match	1	F	13-3	Tristan	Abella	Arroyo	Caleb	Leahy	Archbishop Mitty
+boys	285		1st Place Match	0	F	3-0	Manny	Mercado	Live Oak	Mario	Mora	Rancho San Juan
+boys	285		3rd Place Match	1	F	3-0	Allen	Donnelly	Sequoia	Djildas	Ouchouche	College Park
+boys	285		Cons. Round 1	1	F	6-0	Tristan	Abella	Arroyo	Frederick	Escobar	Hayward
+boys	285		Cons. Round 1	1	F	3-0	Djildas	Ouchouche	College Park	Matias	Peralta-Costa	Cupertino High School
+boys	285		Cons. Semi	1	F	2-5	Allen	Donnelly	Sequoia	Tristan	Abella	Arroyo
+boys	285		Cons. Semi	1	F	6-4	Djildas	Ouchouche	College Park	Caleb	Leahy	Archbishop Mitty
+boys	285		Semifinal	0	F	15-4	Manny	Mercado	Live Oak	Caleb	Leahy	Archbishop Mitty
+boys	285		Semifinal	0	F	3-0	Mario	Mora	Rancho San Juan	Allen	Donnelly	Sequoia
+boys	285		Quarterfinal	0	F	7-0	Caleb	Leahy	Archbishop Mitty	Tristan	Abella	Arroyo
+boys	285		Quarterfinal	0	F	7-0	Manny	Mercado	Live Oak	Frederick	Escobar	Hayward
+boys	285		Quarterfinal	0	F	3-0	Mario	Mora	Rancho San Juan	Matias	Peralta-Costa	Cupertino High School
+boys	285		Quarterfinal	0	F	0-0	Allen	Donnelly	Sequoia	Djildas	Ouchouche	College Park

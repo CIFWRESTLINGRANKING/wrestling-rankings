@@ -1,0 +1,193 @@
+# event: 3rd An Sierra Pacific Girls Invite (Sierra Pacific High School, Hanford)
+# date: 2026-11-14
+# source: flowrestling event-hub 16100721, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	28	Quarterfinal	0	F	3-0	Alyssa	Rico	Lemoore High	Lyla	Siegel	Sierra Pacific HS
+girls	100	29	Quarterfinal	0	F	6-12	Kaitlyn	Arevalo	Mission Oak HS	Melenee	Perico	Lemoore High
+girls	100	30	Quarterfinal	0	F	3-1	Katherine	Alejandres	Independence High School	Oaklynn	Dickey	Sierra Pacific HS
+girls	100	84	Semifinal	0	F	3-0	Alyssa	Rico	Lemoore High	Mia	Ramos	Golden West High School
+girls	100	85	Semifinal	0	F	11-1	Katherine	Alejandres	Independence High School	Kaitlyn	Arevalo	Mission Oak HS
+girls	100	86	Cons. Semi	1	F	3-0	Oaklynn	Dickey	Sierra Pacific HS	Melenee	Perico	Lemoore High
+girls	100	113	1st Place Match	0	F	3-0	Alyssa	Rico	Lemoore High	Katherine	Alejandres	Independence High School
+girls	100	114	3rd Place Match	1	F	14-4	Kaitlyn	Arevalo	Mission Oak HS	Mia	Ramos	Golden West High School
+girls	100	115	5th Place Match	1	F	10-1	Oaklynn	Dickey	Sierra Pacific HS	Lyla	Siegel	Sierra Pacific HS
+girls	105	27	Round 1	0	F	8-6	Jocylin	Orozco	Avenal HS	Angely	Hernandez	Mendota HS
+girls	105	82	Round 2	0	F	2-3	Jocylin	Orozco	Avenal HS	Madilyn	Alvarado	Golden West High School
+girls	105	117	Round 3	0	F	3-0	Angely	Hernandez	Mendota HS	Madilyn	Alvarado	Golden West High School
+girls	110	31	Quarterfinal	0	F	0-0	Brianna	Hawkins	Lemoore High	Samantha	Guzman	Coalinga HS
+girls	110	32	Quarterfinal	0	F	3-0	Destanie	Aguilar	Independence High School	Milagros	Hernandez Villegas	Mendota HS
+girls	110	33	Quarterfinal	0	F	7-0	Dezirae	See	Mission Oak HS	Allison	Martinez	Avenal HS
+girls	110	34	Quarterfinal	0	F	9-2	Carlie	Williams	Golden West High School	Carmina	Sanchez	Mission Oak HS
+girls	110	87	Semifinal	0	F	3-0	Brianna	Hawkins	Lemoore High	Destanie	Aguilar	Independence High School
+girls	110	88	Semifinal	0	F	3-0	Carlie	Williams	Golden West High School	Dezirae	See	Mission Oak HS
+girls	110	89	Cons. Semi	1	F	4-3	Samantha	Guzman	Coalinga HS	Milagros	Hernandez Villegas	Mendota HS
+girls	110	90	Cons. Semi	1	T	17-0	Carmina	Sanchez	Mission Oak HS	Allison	Martinez	Avenal HS
+girls	110	116	1st Place Match	0	F	3-0	Carlie	Williams	Golden West High School	Brianna	Hawkins	Lemoore High
+girls	110	117	3rd Place Match	1	F	3-0	Destanie	Aguilar	Independence High School	Dezirae	See	Mission Oak HS
+girls	110	118	5th Place Match	1	F	3-0	Samantha	Guzman	Coalinga HS	Carmina	Sanchez	Mission Oak HS
+girls	115	32	Quarterfinal	0	F	16-2	Kayliegh	Fernandez	Golden West High School	Karla	Bonilla	Mendota HS
+girls	115	33	Quarterfinal	0	F	10-3	Katelyn	Rios	Mission Oak HS	Kimberly	Barrera	Avenal HS
+girls	115	34	Quarterfinal	0	F	11-2	Presley	Blevins	Hoover HS	Isabella	Maldonado	Avenal HS
+girls	115	35	Quarterfinal	0	F	3-0	Erabella	Castro	Mission Oak HS	Jalissa	Peters	Coalinga HS
+girls	115	88	Semifinal	0	F	12-3	Kayliegh	Fernandez	Golden West High School	Katelyn	Rios	Mission Oak HS
+girls	115	89	Semifinal	0	F	7-0	Erabella	Castro	Mission Oak HS	Presley	Blevins	Hoover HS
+girls	115	90	Cons. Semi	1	F	10-2	Karla	Bonilla	Mendota HS	Kimberly	Barrera	Avenal HS
+girls	115	91	Cons. Semi	1	F	3-0	Isabella	Maldonado	Avenal HS	Jalissa	Peters	Coalinga HS
+girls	115	114	1st Place Match	0	F	6-1	Kayliegh	Fernandez	Golden West High School	Erabella	Castro	Mission Oak HS
+girls	115	115	3rd Place Match	1	F	7-0	Presley	Blevins	Hoover HS	Katelyn	Rios	Mission Oak HS
+girls	115	116	5th Place Match	1	F	2-3	Karla	Bonilla	Mendota HS	Isabella	Maldonado	Avenal HS
+girls	120	2	Champ. Round 1	0	F	10-1	Gracie	White	Mission Oak HS	Akasha	Martinez	Avenal HS
+girls	120	3	Champ. Round 1	0	F	2-3	Giselle	Padilla	Mission Oak HS	Rosalie	Alonso Armenta	Mendota HS
+girls	120	40	Quarterfinal	0	F	3-0	Natalie	Gonzalez	Golden West B	Gracie	White	Mission Oak HS
+girls	120	41	Quarterfinal	0	F	3-0	Lilly	Plummer	Golden West High School	Lyzette	Ramirez	Golden West B
+girls	120	42	Quarterfinal	0	F	3-0	Alexis	Ornelas	Independence High School	Neriya	Cummings	Lemoore High
+girls	120	43	Quarterfinal	0	F	5-6	Giselle	Padilla	Mission Oak HS	Yesenia	Lainez	Mendota HS
+girls	120	93	Cons. Round 2	1	F	5-5	Akasha	Martinez	Avenal HS	Yesenia	Lainez	Mendota HS
+girls	120	94	Cons. Round 2	1	F	4-10	Rosalie	Alonso Armenta	Mendota HS	Gracie	White	Mission Oak HS
+girls	120	125	Semifinal	0	F	8-5	Lilly	Plummer	Golden West High School	Natalie	Gonzalez	Golden West B
+girls	120	126	Semifinal	0	F	3-0	Alexis	Ornelas	Independence High School	Giselle	Padilla	Mission Oak HS
+girls	120	127	Cons. Semi	1	F	3-0	Neriya	Cummings	Lemoore High	Akasha	Martinez	Avenal HS
+girls	120	128	Cons. Semi	1	F	7-0	Rosalie	Alonso Armenta	Mendota HS	Lyzette	Ramirez	Golden West B
+girls	120	164	1st Place Match	0	F	5-0	Lilly	Plummer	Golden West High School	Alexis	Ornelas	Independence High School
+girls	120	165	3rd Place Match	1	T	17-0	Natalie	Gonzalez	Golden West B	Giselle	Padilla	Mission Oak HS
+girls	120	166	5th Place Match	1	F	7-0	Neriya	Cummings	Lemoore High	Rosalie	Alonso Armenta	Mendota HS
+girls	125	4	Champ. Round 1	0	F	7-0	Yaneli	Castelan	Coalinga HS	Maria	Canales	Mendota HS
+girls	125	5	Champ. Round 1	0	F	7-1	Kendall	Franks	Lemoore High	Jordan	Soto	Coalinga HS
+girls	125	44	Quarterfinal	0	D	9-3	Yaneli	Castelan	Coalinga HS	Erinn	Sepsey	Golden West High School
+girls	125	45	Quarterfinal	0	F	3-0	Brooklyn	Philipps	Coalinga HS	Jaelyn	Corona	Hoover HS
+girls	125	46	Quarterfinal	0	F	6-1	Angelina	Perez	Golden West B	Fatima	Tostado	Avenal HS
+girls	125	47	Quarterfinal	0	F	3-0	Kendall	Franks	Lemoore High	Everly	Bardonnex	Mission Oak HS
+girls	125	95	Cons. Round 2	1	F	3-0	Maria	Canales	Mendota HS	Everly	Bardonnex	Mission Oak HS
+girls	125	96	Cons. Round 2	1	F	6-1	Erinn	Sepsey	Golden West High School	Jordan	Soto	Coalinga HS
+girls	125	129	Semifinal	0	F	3-0	Yaneli	Castelan	Coalinga HS	Brooklyn	Philipps	Coalinga HS
+girls	125	130	Semifinal	0	F	1-0	Kendall	Franks	Lemoore High	Angelina	Perez	Golden West B
+girls	125	131	Cons. Semi	1	F	3-0	Maria	Canales	Mendota HS	Fatima	Tostado	Avenal HS
+girls	125	132	Cons. Semi	1	F	3-0	Erinn	Sepsey	Golden West High School	Jaelyn	Corona	Hoover HS
+girls	125	167	1st Place Match	0	F	3-3	Yaneli	Castelan	Coalinga HS	Kendall	Franks	Lemoore High
+girls	125	168	3rd Place Match	1	F	19-11	Brooklyn	Philipps	Coalinga HS	Angelina	Perez	Golden West B
+girls	125	169	5th Place Match	1	F	11-0	Erinn	Sepsey	Golden West High School	Maria	Canales	Mendota HS
+girls	130	6	Champ. Round 1	0	F	15-2	Natalie	Lora Diaz	Mendota HS	Jaelyn	Dominguez	Sierra Pacific HS
+girls	130	7	Champ. Round 1	0	F	3-0	Courtney	Mihalcoe	Lemoore High	Jasmine	Martinez	Orange Cove High School
+girls	130	48	Quarterfinal	0	DQ	11-4	Natalie	Lora Diaz	Mendota HS	Jasmariah	Stephens	Mission Oak HS
+girls	130	49	Quarterfinal	0	F	3-1	Cristal	Gonzalez	Avenal HS	Renae	Payne	Mission Oak HS
+girls	130	50	Quarterfinal	0	F	3-0	Olivia	Toone	Corcoran HS	Marly	Frieson	Mission Oak HS
+girls	130	51	Quarterfinal	0	F	6-0	Josie	Perez	Golden West High School	Courtney	Mihalcoe	Lemoore High
+girls	130	97	Cons. Round 2	1	F	7-0	Courtney	Mihalcoe	Lemoore High	Jaelyn	Dominguez	Sierra Pacific HS
+girls	130	98	Cons. Round 2	1	DQ	0-0	Jasmine	Martinez	Orange Cove High School	Jasmariah	Stephens	Mission Oak HS
+girls	130	133	Semifinal	0	F	2-3	Cristal	Gonzalez	Avenal HS	Natalie	Lora Diaz	Mendota HS
+girls	130	134	Semifinal	0	F	3-0	Josie	Perez	Golden West High School	Olivia	Toone	Corcoran HS
+girls	130	135	Cons. Semi	1	F	3-0	Courtney	Mihalcoe	Lemoore High	Marly	Frieson	Mission Oak HS
+girls	130	136	Cons. Semi	1	F	7-1	Renae	Payne	Mission Oak HS	Jasmine	Martinez	Orange Cove High School
+girls	130	170	1st Place Match	0	F	8-0	Josie	Perez	Golden West High School	Cristal	Gonzalez	Avenal HS
+girls	130	171	3rd Place Match	1	F	5-4	Natalie	Lora Diaz	Mendota HS	Olivia	Toone	Corcoran HS
+girls	130	172	5th Place Match	1	F	9-7	Courtney	Mihalcoe	Lemoore High	Renae	Payne	Mission Oak HS
+girls	135	8	Champ. Round 1	0	F	8-3	Stephany	Rivera	Paso Robles High School	Lillian	Quinones	Sierra Pacific HS
+girls	135	52	Quarterfinal	0	F	7-0	Stephany	Rivera	Paso Robles High School	Kylie	O`Brien	Golden West High School
+girls	135	53	Quarterfinal	0	T	16-1	Mia	Hernandez-Gonzalez	Mendota HS	Selena	Ramos	Paso Robles High School
+girls	135	54	Quarterfinal	0	F	10-1	Evelyn	Huess	Independence High School	Esmeralda	Cano	Avenal HS
+girls	135	55	Quarterfinal	0	F	3-0	Gabrielle	Payne	Mission Oak HS	Brooklyn	Quintero	Sierra Pacific HS
+girls	135	99	Cons. Round 2	1	F	0-3	Lillian	Quinones	Sierra Pacific HS	Brooklyn	Quintero	Sierra Pacific HS
+girls	135	137	Semifinal	0	F	3-0	Mia	Hernandez-Gonzalez	Mendota HS	Stephany	Rivera	Paso Robles High School
+girls	135	138	Semifinal	0	F	3-0	Gabrielle	Payne	Mission Oak HS	Evelyn	Huess	Independence High School
+girls	135	139	Cons. Semi	1	F	5-0	Lillian	Quinones	Sierra Pacific HS	Esmeralda	Cano	Avenal HS
+girls	135	140	Cons. Semi	1	F	3-0	Selena	Ramos	Paso Robles High School	Kylie	O`Brien	Golden West High School
+girls	135	173	1st Place Match	0	F	10-7	Gabrielle	Payne	Mission Oak HS	Mia	Hernandez-Gonzalez	Mendota HS
+girls	135	174	3rd Place Match	1	F	2-6	Evelyn	Huess	Independence High School	Stephany	Rivera	Paso Robles High School
+girls	135	175	5th Place Match	1	F	3-0	Lillian	Quinones	Sierra Pacific HS	Selena	Ramos	Paso Robles High School
+girls	140	9	Champ. Round 1	0	F	3-0	Taylor	Richardson	Sierra Pacific HS	Jasmine	McClain	Coalinga HS
+girls	140	56	Quarterfinal	0	F	3-0	Rebekah	Miller	Golden West High School	Taylor	Richardson	Sierra Pacific HS
+girls	140	57	Quarterfinal	0	F	8-2	Michelle	Bautista	Paso Robles High School	Khloe	De La Rosa	Independence High School
+girls	140	58	Quarterfinal	0	F	3-0	Areidy	Cuevas	Avenal HS	Adilene	Oropeza	Golden West B
+girls	140	59	Quarterfinal	0	M	13-2	Eileen	Iribe	Mission Oak HS	Nevaeh	Cervantes	Coalinga HS
+girls	140	100	Cons. Round 2	1	F	0-0	Jasmine	McClain	Coalinga HS	Nevaeh	Cervantes	Coalinga HS
+girls	140	141	Semifinal	0	F	12-2	Rebekah	Miller	Golden West High School	Michelle	Bautista	Paso Robles High School
+girls	140	142	Semifinal	0	F	7-0	Eileen	Iribe	Mission Oak HS	Areidy	Cuevas	Avenal HS
+girls	140	143	Cons. Semi	1	F	3-0	Jasmine	McClain	Coalinga HS	Adilene	Oropeza	Golden West B
+girls	140	144	Cons. Semi	1	F	3-0	Taylor	Richardson	Sierra Pacific HS	Khloe	De La Rosa	Independence High School
+girls	140	176	1st Place Match	0	F	12-3	Rebekah	Miller	Golden West High School	Eileen	Iribe	Mission Oak HS
+girls	140	177	3rd Place Match	1	F	3-0	Michelle	Bautista	Paso Robles High School	Areidy	Cuevas	Avenal HS
+girls	140	178	5th Place Match	1	F	3-1	Taylor	Richardson	Sierra Pacific HS	Jasmine	McClain	Coalinga HS
+girls	145	10	Champ. Round 1	0	F	4-0	Lorena	Gonzalez	Golden West B	Patricia	Sanchez	Mendota HS
+girls	145	60	Quarterfinal	0	F	0-3	Lorena	Gonzalez	Golden West B	Ayda	Caudillo	Independence High School
+girls	145	61	Quarterfinal	0	F	3-0	Gabriella	Miller	Golden West B	Laura	Camacho	Paso Robles High School
+girls	145	62	Quarterfinal	0	F	10-0	Loralei	Verdugo	Lemoore High	Xade	Jare Hernandez	Avenal HS
+girls	145	63	Quarterfinal	0	F	3-0	Alexa	Torres	Golden West High School	Esmeralda	Meraz	Coalinga HS
+girls	145	101	Cons. Round 2	1	F	3-0	Esmeralda	Meraz	Coalinga HS	Patricia	Sanchez	Mendota HS
+girls	145	145	Semifinal	0	M	14-1	Gabriella	Miller	Golden West B	Lorena	Gonzalez	Golden West B
+girls	145	146	Semifinal	0	F	3-0	Alexa	Torres	Golden West High School	Loralei	Verdugo	Lemoore High
+girls	145	147	Cons. Semi	1	F	3-0	Xade	Jare Hernandez	Avenal HS	Esmeralda	Meraz	Coalinga HS
+girls	145	148	Cons. Semi	1	F	5-1	Ayda	Caudillo	Independence High School	Laura	Camacho	Paso Robles High School
+girls	145	179	1st Place Match	0	F	11-0	Alexa	Torres	Golden West High School	Gabriella	Miller	Golden West B
+girls	145	180	3rd Place Match	1	F	5-4	Lorena	Gonzalez	Golden West B	Loralei	Verdugo	Lemoore High
+girls	145	181	5th Place Match	1	F	0-0	Ayda	Caudillo	Independence High School	Xade	Jare Hernandez	Avenal HS
+girls	155	11	Champ. Round 1	0	F	3-0	Arlene	Moso	Mission Oak HS	Lesly	Tostado	Avenal HS
+girls	155	12	Champ. Round 1	0	F	6-1	Genesis	Rodarte	Mendota HS	Girlany	Zapata Jarquin	Mission Oak HS
+girls	155	13	Champ. Round 1	0	F	3-0	Isabella	Rodriguez	Independence High School	Gemma	Castillo-Gonzalez	Lemoore High
+girls	155	14	Champ. Round 1	0	F	7-0	Cesia	Gomez	Mendota HS	Geneaja	Hayes	Hoover HS
+girls	155	15	Champ. Round 1	0	F	9-0	Crystal	Lopez	Coalinga HS	Camila	Melendez	Mission Oak HS
+girls	155	16	Champ. Round 1	0	F	3-0	Donna	Torres	Corcoran HS	Maria	Linan	Mission Oak HS
+girls	155	17	Champ. Round 1	0	F	3-0	Justine	Perez	Golden West High School	Vianney	Trejo	Mendota HS
+girls	155	64	Quarterfinal	0	F	6-0	Arlene	Moso	Mission Oak HS	Jayde	Dominguez	Corcoran HS
+girls	155	65	Quarterfinal	0	F	6-0	Genesis	Rodarte	Mendota HS	Isabella	Rodriguez	Independence High School
+girls	155	66	Quarterfinal	0	F	6-2	Cesia	Gomez	Mendota HS	Crystal	Lopez	Coalinga HS
+girls	155	67	Quarterfinal	0	F	3-0	Justine	Perez	Golden West High School	Donna	Torres	Corcoran HS
+girls	155	68	Cons. Round 1	1	F	4-3	Gemma	Castillo-Gonzalez	Lemoore High	Girlany	Zapata Jarquin	Mission Oak HS
+girls	155	69	Cons. Round 1	1	F	3-0	Geneaja	Hayes	Hoover HS	Camila	Melendez	Mission Oak HS
+girls	155	70	Cons. Round 1	1	F	5-5	Vianney	Trejo	Mendota HS	Maria	Linan	Mission Oak HS
+girls	155	102	Cons. Round 2	1	F	3-0	Donna	Torres	Corcoran HS	Lesly	Tostado	Avenal HS
+girls	155	103	Cons. Round 2	1	F	5-5	Crystal	Lopez	Coalinga HS	Gemma	Castillo-Gonzalez	Lemoore High
+girls	155	104	Cons. Round 2	1	F	3-0	Geneaja	Hayes	Hoover HS	Isabella	Rodriguez	Independence High School
+girls	155	105	Cons. Round 2	1	F	4-3	Jayde	Dominguez	Corcoran HS	Vianney	Trejo	Mendota HS
+girls	155	149	Semifinal	0	F	5-3	Genesis	Rodarte	Mendota HS	Arlene	Moso	Mission Oak HS
+girls	155	150	Semifinal	0	F	7-0	Justine	Perez	Golden West High School	Cesia	Gomez	Mendota HS
+girls	155	151	Cons. Semi	1	F	12-8	Donna	Torres	Corcoran HS	Crystal	Lopez	Coalinga HS
+girls	155	152	Cons. Semi	1	F	1-4	Jayde	Dominguez	Corcoran HS	Geneaja	Hayes	Hoover HS
+girls	155	182	1st Place Match	0	F	3-0	Justine	Perez	Golden West High School	Genesis	Rodarte	Mendota HS
+girls	155	183	3rd Place Match	1	INJ	0-0	Cesia	Gomez	Mendota HS	Arlene	Moso	Mission Oak HS
+girls	155	184	5th Place Match	1	F	5-4	Jayde	Dominguez	Corcoran HS	Donna	Torres	Corcoran HS
+girls	170	18	Champ. Round 1	0	F	0-0	Priscilla	Ortiz	Golden West B	Belinda	Matamoros	Golden West B
+girls	170	19	Champ. Round 1	0	F	3-0	Iris	Peralta	Coalinga HS	Destiny	Torres	Corcoran HS
+girls	170	20	Champ. Round 1	0	F	7-0	Abrianna	Centeno	Coalinga HS	Maidelyn	Romero	Mendota HS
+girls	170	21	Champ. Round 1	0	F	6-2	Nicole	Sanchez	Sierra Pacific HS	Leilani	Meija	Paso Robles High School
+girls	170	22	Champ. Round 1	0	F	3-0	Harper	Mendonsa	Mission Oak HS	Daniella	Payan	Avenal HS
+girls	170	23	Champ. Round 1	0	F	3-0	Fredicia	Onebunne	Golden West B	Ally	Brown	Mission Oak HS
+girls	170	24	Champ. Round 1	0	F	4-0	Destiny	Chavez	Golden West High School	Marissa	Miranda	Lemoore High
+girls	170	71	Quarterfinal	0	F	3-0	Harmony	Sefo	Independence High School	Priscilla	Ortiz	Golden West B
+girls	170	72	Quarterfinal	0	F	3-0	Abrianna	Centeno	Coalinga HS	Iris	Peralta	Coalinga HS
+girls	170	73	Quarterfinal	0	F	3-0	Nicole	Sanchez	Sierra Pacific HS	Harper	Mendonsa	Mission Oak HS
+girls	170	74	Quarterfinal	0	F	4-7	Destiny	Chavez	Golden West High School	Fredicia	Onebunne	Golden West B
+girls	170	75	Cons. Round 1	1	F	3-0	Destiny	Torres	Corcoran HS	Maidelyn	Romero	Mendota HS
+girls	170	76	Cons. Round 1	1	F	3-0	Leilani	Meija	Paso Robles High School	Daniella	Payan	Avenal HS
+girls	170	77	Cons. Round 1	1	F	3-0	Ally	Brown	Mission Oak HS	Marissa	Miranda	Lemoore High
+girls	170	106	Cons. Round 2	1	F	6-6	Fredicia	Onebunne	Golden West B	Belinda	Matamoros	Golden West B
+girls	170	107	Cons. Round 2	1	F	3-0	Harper	Mendonsa	Mission Oak HS	Destiny	Torres	Corcoran HS
+girls	170	108	Cons. Round 2	1	D	4-2	Iris	Peralta	Coalinga HS	Leilani	Meija	Paso Robles High School
+girls	170	109	Cons. Round 2	1	D	5-3	Ally	Brown	Mission Oak HS	Priscilla	Ortiz	Golden West B
+girls	170	153	Semifinal	0	F	3-1	Harmony	Sefo	Independence High School	Abrianna	Centeno	Coalinga HS
+girls	170	154	Semifinal	0	F	2-7	Destiny	Chavez	Golden West High School	Nicole	Sanchez	Sierra Pacific HS
+girls	170	155	Cons. Semi	1	F	3-1	Fredicia	Onebunne	Golden West B	Harper	Mendonsa	Mission Oak HS
+girls	170	156	Cons. Semi	1	F	3-1	Ally	Brown	Mission Oak HS	Iris	Peralta	Coalinga HS
+girls	170	185	1st Place Match	0	F	10-0	Harmony	Sefo	Independence High School	Destiny	Chavez	Golden West High School
+girls	170	186	3rd Place Match	1	F	2-3	Abrianna	Centeno	Coalinga HS	Nicole	Sanchez	Sierra Pacific HS
+girls	170	187	5th Place Match	1	F	2-11	Ally	Brown	Mission Oak HS	Fredicia	Onebunne	Golden West B
+girls	190	25	Champ. Round 1	0	F	12-0	Alyssa	Nieto	Hoover HS	Jayla	Virjin	Coalinga HS
+girls	190	78	Quarterfinal	0	F	3-0	Faith	Contreras	Lemoore High	Alyssa	Nieto	Hoover HS
+girls	190	79	Quarterfinal	0	F	3-5	Leanne	Zavala	Mendota HS	Giuliana	Valdez	Mission Oak HS
+girls	190	80	Quarterfinal	0	F	3-0	Silvia	Gomez	Mission Oak HS	Isabella	Romero	Golden West High School
+girls	190	81	Quarterfinal	0	F	3-0	Aalyah	Rodriguez	Orange Cove High School	Aubrianna	Ibarra	Mission Oak HS
+girls	190	110	Cons. Round 2	1	F	3-0	Jayla	Virjin	Coalinga HS	Aubrianna	Ibarra	Mission Oak HS
+girls	190	157	Semifinal	0	F	3-0	Leanne	Zavala	Mendota HS	Faith	Contreras	Lemoore High
+girls	190	158	Semifinal	0	F	10-0	Aalyah	Rodriguez	Orange Cove High School	Silvia	Gomez	Mission Oak HS
+girls	190	159	Cons. Semi	1	F	3-0	Isabella	Romero	Golden West High School	Jayla	Virjin	Coalinga HS
+girls	190	160	Cons. Semi	1	INJ	0-0	Alyssa	Nieto	Hoover HS	Giuliana	Valdez	Mission Oak HS
+girls	190	188	1st Place Match	0	F	5-2	Leanne	Zavala	Mendota HS	Aalyah	Rodriguez	Orange Cove High School
+girls	190	189	3rd Place Match	1	F	3-0	Faith	Contreras	Lemoore High	Silvia	Gomez	Mission Oak HS
+girls	190	190	5th Place Match	1	F	3-0	Alyssa	Nieto	Hoover HS	Isabella	Romero	Golden West High School
+girls	235	28	Round 1	0	F	3-0	Mia	Rivera	Hoover HS	Adileny	Quinteros	Mendota HS
+girls	235	29	Round 1	0	F	3-0	Cassie	Carrillo	Corcoran HS	Ryanne	Lisk`	Hoover HS
+girls	235	84	Round 2	0	F	3-0	Mia	Rivera	Hoover HS	Cassie	Carrillo	Corcoran HS
+girls	235	85	Round 2	0	F	0-0	Adileny	Quinteros	Mendota HS	Ryanne	Lisk`	Hoover HS
+girls	235	119	Round 3	0	F	3-0	Mia	Rivera	Hoover HS	Ryanne	Lisk`	Hoover HS
+girls	235	120	Round 3	0	F	2-5	Cassie	Carrillo	Corcoran HS	Adileny	Quinteros	Mendota HS

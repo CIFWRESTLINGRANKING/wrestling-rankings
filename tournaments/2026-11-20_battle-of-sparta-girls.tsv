@@ -1,0 +1,215 @@
+# event: Battle of Sparta (South High School, Bakersfield)
+# date: 2026-11-20
+# source: flowrestling event-hub 16381109, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+girls	100	18	Round 1	0	F	6-0	Lynnette	Burgos	Stockdale	Shila	Banda	Foothill High (Bakersfield)
+girls	100	19	Round 1	0	F	16-3	Antoinette	Acevedo	Tehachapi	Bella	Webb	Independence  (Bakersfield)
+girls	100	20	Round 1	0	F	3-1	Violet	Vega	Foothill High (Bakersfield)	Juliet	Calderon	Mira Monte
+girls	100	39	Round 2	0	M	8-0	Scarlett	Arismendez	Frontier	Shila	Banda	Foothill High (Bakersfield)
+girls	100	40	Round 2	0	F	3-0	Antoinette	Acevedo	Tehachapi	Violet	Vega	Foothill High (Bakersfield)
+girls	100	41	Round 2	0	F	3-0	Juliet	Calderon	Mira Monte	Bella	Webb	Independence  (Bakersfield)
+girls	100	74	Round 3	0	M	11-2	Lynnette	Burgos	Stockdale	Scarlett	Arismendez	Frontier
+girls	100	75	Round 3	0	F	6-1	Antoinette	Acevedo	Tehachapi	Juliet	Calderon	Mira Monte
+girls	100	76	Round 3	0	F	3-0	Violet	Vega	Foothill High (Bakersfield)	Bella	Webb	Independence  (Bakersfield)
+girls	100	115	Championship Bracket	0	T	17-0	Lynnette	Burgos	Stockdale	Violet	Vega	Foothill High (Bakersfield)
+girls	100	116	Championship Bracket	0	F	12-5	Antoinette	Acevedo	Tehachapi	Scarlett	Arismendez	Frontier
+girls	100	117	Consolation Bracket	1	F	3-0	Shila	Banda	Foothill High (Bakersfield)	Bella	Webb	Independence  (Bakersfield)
+girls	100	183	1st Place Match	0	F	2-3	Antoinette	Acevedo	Tehachapi	Lynnette	Burgos	Stockdale
+girls	100	184	3rd Place Match	1	F	7-0	Violet	Vega	Foothill High (Bakersfield)	Scarlett	Arismendez	Frontier
+girls	100	185	5th Place Match	1	F	4-3	Shila	Banda	Foothill High (Bakersfield)	Juliet	Calderon	Mira Monte
+girls	105	77	Round 3	0	F	10-8	Lacey	Traylor	West (Bakersfield)	Leilah	D Garcia	Mc Farland
+girls	105	78	Round 3	0	F	18-4	Aubrey	Brambila-Osornia	Stockdale	Marley	Haney	Tehachapi
+girls	105	119	Championship Bracket	0	T	21-6	Lacey	Traylor	West (Bakersfield)	Marley	Haney	Tehachapi
+girls	105	120	Championship Bracket	0	F	12-2	Aubrey	Brambila-Osornia	Stockdale	Leilah	D Garcia	Mc Farland
+girls	105	187	1st Place Match	0	F	15-4	Aubrey	Brambila-Osornia	Stockdale	Lacey	Traylor	West (Bakersfield)
+girls	105	188	3rd Place Match	1	M	12-0	Leilah	D Garcia	Mc Farland	Marley	Haney	Tehachapi
+girls	110	4	Round 1	0	F	7-0	Victoria	Contreas	West (Bakersfield)	Jamie	Mendez	South
+girls	110	5	Round 1	0	F	3-0	Allison	Leung	Mc Farland	Ximena	Sanchez	West (Bakersfield)
+girls	110	6	Round 1	0	F	3-0	Genevive	Williams	Bakersfield	Emalina	Rodriguez	South
+girls	110	7	Round 1	0	F	3-0	Jazmine	Renteria	Stockdale	Ximena	Contreras	Ridgeview
+girls	110	8	Round 1	0	F	7-6	Rylee	Drew	Bakersfield Christian	Aylin	Lara	West (Bakersfield)
+girls	110	57	Round 2	0	F	3-0	Natalia	Santana	Mira Monte	Jamie	Mendez	South
+girls	110	58	Round 2	0	F	3-0	Allison	Leung	Mc Farland	Serenity	Sanchez	Ridgeview
+girls	110	59	Round 2	0	F	3-0	Victoria	Pinedo	Frontier	Genevive	Williams	Bakersfield
+girls	110	60	Round 2	0	M	20-10	Aylin	Lara	West (Bakersfield)	Jazmine	Renteria	Stockdale
+girls	110	61	Round 2	0	F	6-5	Rylee	Drew	Bakersfield Christian	Ximena	Contreras	Ridgeview
+girls	110	98	Round 3	0	F	3-0	Natalia	Santana	Mira Monte	Victoria	Contreas	West (Bakersfield)
+girls	110	99	Round 3	0	F	7-0	Ximena	Sanchez	West (Bakersfield)	Serenity	Sanchez	Ridgeview
+girls	110	100	Round 3	0	F	11-0	Victoria	Pinedo	Frontier	Emalina	Rodriguez	South
+girls	110	101	Round 3	0	F	8-0	Jazmine	Renteria	Stockdale	Rylee	Drew	Bakersfield Christian
+girls	110	102	Round 3	0	F	7-0	Aylin	Lara	West (Bakersfield)	Ximena	Contreras	Ridgeview
+girls	110	155	Championship Bracket	0	F	4-10	Jazmine	Renteria	Stockdale	Natalia	Santana	Mira Monte
+girls	110	156	Championship Bracket	0	F	6-6	Allison	Leung	Mc Farland	Victoria	Pinedo	Frontier
+girls	110	157	Consolation Bracket	1	F	14-6	Rylee	Drew	Bakersfield Christian	Victoria	Contreas	West (Bakersfield)
+girls	110	158	Consolation Bracket	1	F	3-0	Genevive	Williams	Bakersfield	Ximena	Sanchez	West (Bakersfield)
+girls	110	159	Consolation Bracket	1	F	3-0	Aylin	Lara	West (Bakersfield)	Jamie	Mendez	South
+girls	110	160	Consolation Bracket	1	F	1-10	Serenity	Sanchez	Ridgeview	Emalina	Rodriguez	South
+girls	110	223	1st Place Match	0	F	8-3	Jazmine	Renteria	Stockdale	Allison	Leung	Mc Farland
+girls	110	224	3rd Place Match	1	F	3-0	Victoria	Pinedo	Frontier	Natalia	Santana	Mira Monte
+girls	110	225	5th Place Match	1	F	3-0	Rylee	Drew	Bakersfield Christian	Genevive	Williams	Bakersfield
+girls	110	226	7th Place Match	1	M	11-2	Victoria	Contreas	West (Bakersfield)	Ximena	Sanchez	West (Bakersfield)
+girls	110	227	9th Place Match	0	F	9-0	Aylin	Lara	West (Bakersfield)	Serenity	Sanchez	Ridgeview
+girls	110	228	11th Place Match	0	F	8-10	Emalina	Rodriguez	South	Jamie	Mendez	South
+girls	115	21	Round 1	0	F	3-0	Melanie	Madera	Ridgeview	Regan	Fernandez	Independence  (Bakersfield)
+girls	115	22	Round 1	0	F	3-0	Natalia	Martinez	Bakersfield Christian	Valeria	Nuno	Mira Monte
+girls	115	23	Round 1	0	F	7-0	Genesis	Mendoza	Frontier	Jissella	Leyvas	West (Bakersfield)
+girls	115	24	Round 1	0	F	6-1	Elizabeth	Parks	Tehachapi	Abagail	Banuelos	Foothill High (Bakersfield)
+girls	115	42	Round 2	0	F	11-12	Regan	Fernandez	Independence  (Bakersfield)	Valeria	Nuno	Mira Monte
+girls	115	43	Round 2	0	F	3-0	Natalia	Martinez	Bakersfield Christian	Melanie	Madera	Ridgeview
+girls	115	44	Round 2	0	F	10-2	Abagail	Banuelos	Foothill High (Bakersfield)	Jissella	Leyvas	West (Bakersfield)
+girls	115	45	Round 2	0	F	3-0	Genesis	Mendoza	Frontier	Elizabeth	Parks	Tehachapi
+girls	115	79	Round 3	0	F	15-3	Natalia	Martinez	Bakersfield Christian	Regan	Fernandez	Independence  (Bakersfield)
+girls	115	80	Round 3	0	F	9-5	Valeria	Nuno	Mira Monte	Melanie	Madera	Ridgeview
+girls	115	81	Round 3	0	F	10-1	Elizabeth	Parks	Tehachapi	Jissella	Leyvas	West (Bakersfield)
+girls	115	82	Round 3	0	F	6-1	Genesis	Mendoza	Frontier	Abagail	Banuelos	Foothill High (Bakersfield)
+girls	115	123	Championship Bracket	0	F	7-0	Natalia	Martinez	Bakersfield Christian	Elizabeth	Parks	Tehachapi
+girls	115	124	Championship Bracket	0	F	3-0	Genesis	Mendoza	Frontier	Melanie	Madera	Ridgeview
+girls	115	125	Consolation Bracket	1	F	5-0	Valeria	Nuno	Mira Monte	Jissella	Leyvas	West (Bakersfield)
+girls	115	126	Consolation Bracket	1	FF	0-0	Regan	Fernandez	Independence  (Bakersfield)	Abagail	Banuelos	Foothill High (Bakersfield)
+girls	115	191	1st Place Match	0	F	3-0	Natalia	Martinez	Bakersfield Christian	Genesis	Mendoza	Frontier
+girls	115	192	3rd Place Match	1	F	13-4	Elizabeth	Parks	Tehachapi	Melanie	Madera	Ridgeview
+girls	115	193	5th Place Match	1	F	6-3	Valeria	Nuno	Mira Monte	Regan	Fernandez	Independence  (Bakersfield)
+girls	115	194	7th Place Match	1	FF	0-0	Jissella	Leyvas	West (Bakersfield)	Abagail	Banuelos	Foothill High (Bakersfield)
+girls	120	25	Round 1	0	F	3-0	Maria	Jose Calderon	Frontier	Egla	Diaz	West (Bakersfield)
+girls	120	26	Round 1	0	F	9-7	Crystal	Ruiz	Foothill High (Bakersfield)	Camila	Soto	Independence  (Bakersfield)
+girls	120	27	Round 1	0	F	3-0	Nathaly	Navarro	Lindsay	Aaliyah	Escobar Saucedo	Stockdale
+girls	120	46	Round 2	0	F	3-0	Trinity	Cordray	Foothill High (Bakersfield)	Egla	Diaz	West (Bakersfield)
+girls	120	47	Round 2	0	F	3-0	Crystal	Ruiz	Foothill High (Bakersfield)	Aaliyah	Escobar Saucedo	Stockdale
+girls	120	48	Round 2	0	F	10-1	Nathaly	Navarro	Lindsay	Camila	Soto	Independence  (Bakersfield)
+girls	120	83	Round 3	0	F	3-0	Maria	Jose Calderon	Frontier	Trinity	Cordray	Foothill High (Bakersfield)
+girls	120	84	Round 3	0	F	15-3	Crystal	Ruiz	Foothill High (Bakersfield)	Nathaly	Navarro	Lindsay
+girls	120	85	Round 3	0	F	3-0	Camila	Soto	Independence  (Bakersfield)	Aaliyah	Escobar Saucedo	Stockdale
+girls	120	127	Championship Bracket	0	FF	0-0	Maria	Jose Calderon	Frontier	Nathaly	Navarro	Lindsay
+girls	120	128	Championship Bracket	0	F	3-0	Crystal	Ruiz	Foothill High (Bakersfield)	Trinity	Cordray	Foothill High (Bakersfield)
+girls	120	129	Consolation Bracket	1	F	7-0	Aaliyah	Escobar Saucedo	Stockdale	Egla	Diaz	West (Bakersfield)
+girls	120	195	1st Place Match	0	F	7-0	Crystal	Ruiz	Foothill High (Bakersfield)	Maria	Jose Calderon	Frontier
+girls	120	196	3rd Place Match	1	MF	0-0	Trinity	Cordray	Foothill High (Bakersfield)	Nathaly	Navarro	Lindsay
+girls	120	197	5th Place Match	1	F	7-0	Camila	Soto	Independence  (Bakersfield)	Aaliyah	Escobar Saucedo	Stockdale
+girls	125	1	Round 1	0	FF	0-0	Jacqueline	Corrales	Mc Farland	Valeria	Flores Martinez	Bakersfield
+girls	125	2	Round 1	0	M	14-2	Isabel	Smith	Bakersfield Christian	Genesis	Gomez	Bakersfield
+girls	125	3	Round 1	0	F	3-0	Karina	Rubalcava	Tehachapi	Itzel	Lopez	Ridgeview
+girls	125	36	Round 2	0	F	2-0	Zoey	Anderson	Stockdale	Nahomi	Amaya	Foothill High (Bakersfield)
+girls	125	37	Round 2	0	F	6-0	Elizabeth	Bagby	Independence  (Bakersfield)	Genesis	Gomez	Bakersfield
+girls	125	38	Round 2	0	F	3-0	Karina	Rubalcava	Tehachapi	Isabel	Smith	Bakersfield Christian
+girls	125	71	Round 3	0	FF	0-0	Nahomi	Amaya	Foothill High (Bakersfield)	Valeria	Flores Martinez	Bakersfield
+girls	125	72	Round 3	0	D	8-7	Karina	Rubalcava	Tehachapi	Elizabeth	Bagby	Independence  (Bakersfield)
+girls	125	73	Round 3	0	F	3-0	Isabel	Smith	Bakersfield Christian	Itzel	Lopez	Ridgeview
+girls	125	112	Round 4	0	F	6-2	Zoey	Anderson	Stockdale	Jacqueline	Corrales	Mc Farland
+girls	125	113	Round 4	0	F	3-0	Genesis	Gomez	Bakersfield	Itzel	Lopez	Ridgeview
+girls	125	114	Round 4	0	D	7-6	Elizabeth	Bagby	Independence  (Bakersfield)	Isabel	Smith	Bakersfield Christian
+girls	125	179	Round 5	0	FF	0-0	Zoey	Anderson	Stockdale	Valeria	Flores Martinez	Bakersfield
+girls	125	180	Round 5	0	F	3-0	Nahomi	Amaya	Foothill High (Bakersfield)	Jacqueline	Corrales	Mc Farland
+girls	125	181	Round 5	0	FF	0-0	Genesis	Gomez	Bakersfield	Karina	Rubalcava	Tehachapi
+girls	125	182	Round 5	0	F	3-0	Elizabeth	Bagby	Independence  (Bakersfield)	Itzel	Lopez	Ridgeview
+girls	125	247	1st Place Match	0	MF	0-0	Zoey	Anderson	Stockdale	Karina	Rubalcava	Tehachapi
+girls	125	248	3rd Place Match	1	F	3-0	Nahomi	Amaya	Foothill High (Bakersfield)	Elizabeth	Bagby	Independence  (Bakersfield)
+girls	125	249	5th Place Match	1	F	2-4	Jacqueline	Corrales	Mc Farland	Isabel	Smith	Bakersfield Christian
+girls	125	250	7th Place Match	1	FF	0-0	Genesis	Gomez	Bakersfield	Valeria	Flores Martinez	Bakersfield
+girls	130	86	Round 3	0	F	6-1	Elaine	Romero	West (Bakersfield)	Neftali	Rosas	Bakersfield
+girls	130	87	Round 3	0	F	3-0	Abigayle	Cook	Tehachapi	Brooke	Bentley	Frontier
+girls	130	131	Championship Bracket	0	F	5-0	Elaine	Romero	West (Bakersfield)	Brooke	Bentley	Frontier
+girls	130	132	Championship Bracket	0	F	7-0	Abigayle	Cook	Tehachapi	Neftali	Rosas	Bakersfield
+girls	130	199	1st Place Match	0	F	3-0	Abigayle	Cook	Tehachapi	Elaine	Romero	West (Bakersfield)
+girls	130	200	3rd Place Match	1	FF	0-0	Neftali	Rosas	Bakersfield	Brooke	Bentley	Frontier
+girls	135	28	Round 1	0	F	3-0	Aliyah	Alday	Stockdale	Guadalupe	Bautista	Foothill High (Bakersfield)
+girls	135	29	Round 1	0	F	3-0	Arianna	Arredondo	Ridgeview	Karoline	Vargas	South
+girls	135	49	Round 2	0	F	7-0	Chayse	Pratt	Bakersfield Christian	Guadalupe	Bautista	Foothill High (Bakersfield)
+girls	135	50	Round 2	0	F	2-3	Cynthia	Avila	Lindsay	Karoline	Vargas	South
+girls	135	88	Round 3	0	D	19-16	Chayse	Pratt	Bakersfield Christian	Aliyah	Alday	Stockdale
+girls	135	89	Round 3	0	F	3-0	Arianna	Arredondo	Ridgeview	Cynthia	Avila	Lindsay
+girls	135	135	Championship Bracket	0	F	3-0	Chayse	Pratt	Bakersfield Christian	Cynthia	Avila	Lindsay
+girls	135	136	Championship Bracket	0	F	5-2	Arianna	Arredondo	Ridgeview	Aliyah	Alday	Stockdale
+girls	135	203	1st Place Match	0	F	7-0	Chayse	Pratt	Bakersfield Christian	Arianna	Arredondo	Ridgeview
+girls	135	204	3rd Place Match	1	F	7-0	Aliyah	Alday	Stockdale	Cynthia	Avila	Lindsay
+girls	135	205	5th Place Match	1	F	2-3	Guadalupe	Bautista	Foothill High (Bakersfield)	Karoline	Vargas	South
+girls	140	30	Round 1	0	F	13-1	Elizabeth	Coates	Tehachapi	Anali	Cardenas	South
+girls	140	31	Round 1	0	F	8-0	Evolete	Vazquez	Foothill High (Bakersfield)	Paola	Hernandez	Ridgeview
+girls	140	51	Round 2	0	T	17-1	Elizabeth	Coates	Tehachapi	Isabella	Puentes	Foothill High (Bakersfield)
+girls	140	52	Round 2	0	F	1-6	Evolete	Vazquez	Foothill High (Bakersfield)	Anastasia	Colindre	Tehachapi
+girls	140	90	Round 3	0	F	4-6	Isabella	Puentes	Foothill High (Bakersfield)	Anali	Cardenas	South
+girls	140	91	Round 3	0	F	3-1	Anastasia	Colindre	Tehachapi	Paola	Hernandez	Ridgeview
+girls	140	139	Championship Bracket	0	T	20-4	Elizabeth	Coates	Tehachapi	Anastasia	Colindre	Tehachapi
+girls	140	140	Championship Bracket	0	F	3-0	Isabella	Puentes	Foothill High (Bakersfield)	Evolete	Vazquez	Foothill High (Bakersfield)
+girls	140	207	1st Place Match	0	F	6-1	Elizabeth	Coates	Tehachapi	Isabella	Puentes	Foothill High (Bakersfield)
+girls	140	208	3rd Place Match	1	F	9-11	Evolete	Vazquez	Foothill High (Bakersfield)	Anastasia	Colindre	Tehachapi
+girls	140	209	5th Place Match	1	F	2-3	Anali	Cardenas	South	Paola	Hernandez	Ridgeview
+girls	145	9	Round 1	0	T	16-0	Princess	Amezcua	Tehachapi	Daniela	Canizalez	West (Bakersfield)
+girls	145	10	Round 1	0	F	2-3	Analia	Gutierrez	Ridgeview	Evangeline	Estrada	Independence  (Bakersfield)
+girls	145	11	Round 1	0	F	3-0	Alizeah	Perez	Mc Farland	Chelsea	Galindo	Tehachapi
+girls	145	12	Round 1	0	F	2-3	Aurelia	Cook	Tehachapi	Khloe	DeLaRosa	Independence  (Bakersfield)
+girls	145	62	Round 2	0	F	5-0	Daniela	Canizalez	West (Bakersfield)	Kisha	Magana	Mira Monte
+girls	145	63	Round 2	0	F	5-5	Analia	Gutierrez	Ridgeview	Vivian	Flores	South
+girls	145	64	Round 2	0	F	8-3	Alizeah	Perez	Mc Farland	Audrey	Terrell	Frontier
+girls	145	65	Round 2	0	T	19-0	Aurelia	Cook	Tehachapi	Narely	Flores	Ridgeview
+girls	145	103	Round 3	0	T	15-0	Princess	Amezcua	Tehachapi	Kisha	Magana	Mira Monte
+girls	145	104	Round 3	0	F	7-0	Vivian	Flores	South	Evangeline	Estrada	Independence  (Bakersfield)
+girls	145	105	Round 3	0	F	11-4	Chelsea	Galindo	Tehachapi	Audrey	Terrell	Frontier
+girls	145	106	Round 3	0	F	2-3	Narely	Flores	Ridgeview	Khloe	DeLaRosa	Independence  (Bakersfield)
+girls	145	163	Championship Bracket	0	F	2-3	Princess	Amezcua	Tehachapi	Aurelia	Cook	Tehachapi
+girls	145	164	Championship Bracket	0	F	3-0	Alizeah	Perez	Mc Farland	Analia	Gutierrez	Ridgeview
+girls	145	165	Consolation Bracket	1	F	8-0	Daniela	Canizalez	West (Bakersfield)	Narely	Flores	Ridgeview
+girls	145	166	Consolation Bracket	1	F	11-12	Chelsea	Galindo	Tehachapi	Vivian	Flores	South
+girls	145	167	Consolation Bracket	1	F	9-2	Khloe	DeLaRosa	Independence  (Bakersfield)	Kisha	Magana	Mira Monte
+girls	145	168	Consolation Bracket	1	F	3-0	Evangeline	Estrada	Independence  (Bakersfield)	Audrey	Terrell	Frontier
+girls	145	231	1st Place Match	0	T	17-1	Princess	Amezcua	Tehachapi	Alizeah	Perez	Mc Farland
+girls	145	232	3rd Place Match	1	F	2-3	Aurelia	Cook	Tehachapi	Analia	Gutierrez	Ridgeview
+girls	145	233	5th Place Match	1	F	3-0	Daniela	Canizalez	West (Bakersfield)	Chelsea	Galindo	Tehachapi
+girls	145	234	7th Place Match	1	F	3-0	Narely	Flores	Ridgeview	Vivian	Flores	South
+girls	145	235	9th Place Match	0	F	6-1	Khloe	DeLaRosa	Independence  (Bakersfield)	Evangeline	Estrada	Independence  (Bakersfield)
+girls	145	236	11th Place Match	0	F	7-0	Kisha	Magana	Mira Monte	Audrey	Terrell	Frontier
+girls	155	13	Round 1	0	F	3-0	Adriana	Membreno	Independence  (Bakersfield)	Linei	Dabrowski	Bakersfield
+girls	155	14	Round 1	0	F	14-0	Leah	C Garcia	Mc Farland	Jessica	Daigle	Frontier
+girls	155	15	Round 1	0	T	16-0	Joy	Clancy	Tehachapi	Leena	Quezada	Foothill High (Bakersfield)
+girls	155	16	Round 1	0	F	11-5	Livier	Calvillo	Mc Farland	Sofia	Alvarez	Ridgeview
+girls	155	17	Round 1	0	F	4-7	Jaymee	Patino	Foothill High (Bakersfield)	Nisyla	Wilson	Bakersfield
+girls	155	66	Round 2	0	F	7-1	Adriana	Membreno	Independence  (Bakersfield)	Kendall	Calton	Frontier
+girls	155	67	Round 2	0	F	3-0	Ryleigh	Davis	South	Jessica	Daigle	Frontier
+girls	155	68	Round 2	0	F	11-0	Joy	Clancy	Tehachapi	Jalyssa	Castaneda	Bakersfield
+girls	155	69	Round 2	0	F	3-0	Livier	Calvillo	Mc Farland	Nisyla	Wilson	Bakersfield
+girls	155	70	Round 2	0	F	12-1	Jaymee	Patino	Foothill High (Bakersfield)	Sofia	Alvarez	Ridgeview
+girls	155	107	Round 3	0	F	7-0	Linei	Dabrowski	Bakersfield	Kendall	Calton	Frontier
+girls	155	108	Round 3	0	F	6-0	Ryleigh	Davis	South	Leah	C Garcia	Mc Farland
+girls	155	109	Round 3	0	F	3-0	Leena	Quezada	Foothill High (Bakersfield)	Jalyssa	Castaneda	Bakersfield
+girls	155	110	Round 3	0	F	3-0	Jaymee	Patino	Foothill High (Bakersfield)	Livier	Calvillo	Mc Farland
+girls	155	111	Round 3	0	F	13-0	Nisyla	Wilson	Bakersfield	Sofia	Alvarez	Ridgeview
+girls	155	171	Championship Bracket	0	F	7-0	Jaymee	Patino	Foothill High (Bakersfield)	Adriana	Membreno	Independence  (Bakersfield)
+girls	155	172	Championship Bracket	0	F	15-1	Joy	Clancy	Tehachapi	Ryleigh	Davis	South
+girls	155	173	Consolation Bracket	1	F	6-1	Linei	Dabrowski	Bakersfield	Livier	Calvillo	Mc Farland
+girls	155	174	Consolation Bracket	1	F	6-0	Leena	Quezada	Foothill High (Bakersfield)	Leah	C Garcia	Mc Farland
+girls	155	175	Consolation Bracket	1	F	3-0	Nisyla	Wilson	Bakersfield	Kendall	Calton	Frontier
+girls	155	176	Consolation Bracket	1	F	3-0	Jalyssa	Castaneda	Bakersfield	Jessica	Daigle	Frontier
+girls	155	239	1st Place Match	0	F	3-0	Joy	Clancy	Tehachapi	Jaymee	Patino	Foothill High (Bakersfield)
+girls	155	240	3rd Place Match	1	F	3-0	Ryleigh	Davis	South	Adriana	Membreno	Independence  (Bakersfield)
+girls	155	241	5th Place Match	1	F	3-1	Leena	Quezada	Foothill High (Bakersfield)	Linei	Dabrowski	Bakersfield
+girls	155	242	7th Place Match	1	F	9-10	Livier	Calvillo	Mc Farland	Leah	C Garcia	Mc Farland
+girls	155	243	9th Place Match	0	D	7-5	Jalyssa	Castaneda	Bakersfield	Nisyla	Wilson	Bakersfield
+girls	155	244	11th Place Match	0	F	3-0	Kendall	Calton	Frontier	Jessica	Daigle	Frontier
+girls	170	32	Round 1	0	F	3-0	Eva	Records	Bakersfield	Brianna	Cabanas	Mc Farland
+girls	170	33	Round 1	0	F	0-0	Aaliyah	Flores	Bakersfield	Nazeli	Cameron	Frontier
+girls	170	53	Round 2	0	F	3-0	Emma	Gutierrez	Lindsay	Brianna	Cabanas	Mc Farland
+girls	170	54	Round 2	0	F	3-0	Samantha	Perez	Lindsay	Nazeli	Cameron	Frontier
+girls	170	92	Round 3	0	F	11-2	Emma	Gutierrez	Lindsay	Eva	Records	Bakersfield
+girls	170	93	Round 3	0	F	6-3	Samantha	Perez	Lindsay	Aaliyah	Flores	Bakersfield
+girls	170	143	Championship Bracket	0	F	6-1	Emma	Gutierrez	Lindsay	Aaliyah	Flores	Bakersfield
+girls	170	144	Championship Bracket	0	F	3-0	Samantha	Perez	Lindsay	Eva	Records	Bakersfield
+girls	170	211	1st Place Match	0	F	11-2	Emma	Gutierrez	Lindsay	Samantha	Perez	Lindsay
+girls	170	212	3rd Place Match	1	F	3-0	Aaliyah	Flores	Bakersfield	Eva	Records	Bakersfield
+girls	170	213	5th Place Match	1	F	3-0	Nazeli	Cameron	Frontier	Brianna	Cabanas	Mc Farland
+girls	190	34	Round 1	0	F	4-7	Isabela	Ambriz Jimenez	Bakersfield	Rosalie	Romero	West (Bakersfield)
+girls	190	55	Round 2	0	F	3-0	Isabela	Ambriz Jimenez	Bakersfield	Daisy	Vasquez	Mc Farland
+girls	190	94	Round 3	0	F	3-0	Rosalie	Romero	West (Bakersfield)	Daisy	Vasquez	Mc Farland
+girls	190	95	Round 3	0	F	3-0	Angelina	Miranda	Frontier	Emily	Ramirez	Independence  (Bakersfield)
+girls	190	147	Championship Bracket	0	F	3-0	Isabela	Ambriz Jimenez	Bakersfield	Emily	Ramirez	Independence  (Bakersfield)
+girls	190	148	Championship Bracket	0	F	7-1	Angelina	Miranda	Frontier	Rosalie	Romero	West (Bakersfield)
+girls	190	215	1st Place Match	0	F	2-3	Angelina	Miranda	Frontier	Isabela	Ambriz Jimenez	Bakersfield
+girls	190	216	3rd Place Match	1	M	17-4	Rosalie	Romero	West (Bakersfield)	Emily	Ramirez	Independence  (Bakersfield)
+girls	235	35	Round 1	0	F	7-0	Stacy	Ramirez	Independence  (Bakersfield)	Adilene	Flores	Frontier
+girls	235	56	Round 2	0	F	3-0	Alexis	Soto	Lindsay	Adilene	Flores	Frontier
+girls	235	96	Round 3	0	F	3-0	Alexis	Soto	Lindsay	Stacy	Ramirez	Independence  (Bakersfield)
+girls	235	97	Round 3	0	F	3-0	Kelsi	Westerby	Tehachapi	Reese	Shaddy	Independence  (Bakersfield)
+girls	235	151	Championship Bracket	0	F	3-1	Alexis	Soto	Lindsay	Reese	Shaddy	Independence  (Bakersfield)
+girls	235	152	Championship Bracket	0	F	2-5	Kelsi	Westerby	Tehachapi	Stacy	Ramirez	Independence  (Bakersfield)
+girls	235	219	1st Place Match	0	F	6-6	Kelsi	Westerby	Tehachapi	Alexis	Soto	Lindsay
+girls	235	220	3rd Place Match	1	F	3-0	Stacy	Ramirez	Independence  (Bakersfield)	Reese	Shaddy	Independence  (Bakersfield)

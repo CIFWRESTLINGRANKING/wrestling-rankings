@@ -1,0 +1,661 @@
+# event: MO Superscramble 2026 (Mission Oak High School, Tulare)
+# date: 2026-11-21
+# source: flowrestling event-hub 16100885, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	115	Quarterfinal	0	F	7-5	Kieran	Zulik	Immanuel High School	Matthew	Fitzsimmons	Liberty High School
+boys	106	116	Quarterfinal	0	F	3-0	Jason	Frias	Delano High School	Iker	Gonzalez	Roosevelt High School
+boys	106	117	Quarterfinal	0	F	3-0	Joshua	Xiong	Justin Garza HS	Samuel	Villarreal	Mt. Whitney High School
+boys	106	309	Semifinal	0	M	11-0	Kieran	Zulik	Immanuel High School	Jason	Frias	Delano High School
+boys	106	310	Semifinal	0	F	6-0	Joshua	Xiong	Justin Garza HS	Dorian	Herrera	Hanford West High School
+boys	106	311	Cons. Round 1	1	F	3-0	Matthew	Fitzsimmons	Liberty High School	Iker	Gonzalez	Roosevelt High School
+boys	106	509	Cons. Semi	1	T	15-0	Matthew	Fitzsimmons	Liberty High School	Dorian	Herrera	Hanford West High School
+boys	106	510	Cons. Semi	1	F	4-6	Jason	Frias	Delano High School	Samuel	Villarreal	Mt. Whitney High School
+boys	106	581	1st Place Match	0	F	2-0	Kieran	Zulik	Immanuel High School	Joshua	Xiong	Justin Garza HS
+boys	106	582	3rd Place Match	1	F	0-3	Matthew	Fitzsimmons	Liberty High School	Jason	Frias	Delano High School
+boys	113	27	Champ. Round 1	0	F	21-9	Ethan	Villanueva	Summit High School	Manuel	Quintero	Edison High School
+boys	113	28	Champ. Round 1	0	F	3-0	Pablo	Rivera	Edison High School	Jasiah	Rincon	Central East High School
+boys	113	29	Champ. Round 1	0	D	10-5	Damian	Mendoza	East Bakersfield High School	Elijah	Cruz	Woodlake High School
+boys	113	30	Champ. Round 1	0	F	16-3	Hunter	Higgins	Chowchilla High School	Kiernan	McInerney	Fowler High School
+boys	113	31	Champ. Round 1	0	T	21-4	Matthew	Benavides	Mission Oak High School	Brayan	Santos Garcia	Fowler High School
+boys	113	32	Champ. Round 1	0	F	6-5	Matthew	Vinet	Mt. Whitney High School	Conner	Tye	Liberty High School
+boys	113	184	Quarterfinal	0	F	3-0	Ethan	Villanueva	Summit High School	Iverson	Raya	Independence High School
+boys	113	185	Quarterfinal	0	F	7-1	Pablo	Rivera	Edison High School	Damian	Mendoza	East Bakersfield High School
+boys	113	186	Quarterfinal	0	F	3-0	Hunter	Higgins	Chowchilla High School	Sterling	Jones	Independence High School
+boys	113	187	Quarterfinal	0	F	3-0	Matthew	Vinet	Mt. Whitney High School	Matthew	Benavides	Mission Oak High School
+boys	113	188	Cons. Round 1	1	M	17-3	Elijah	Cruz	Woodlake High School	Jasiah	Rincon	Central East High School
+boys	113	189	Cons. Round 1	1	F	3-0	Conner	Tye	Liberty High School	Brayan	Santos Garcia	Fowler High School
+boys	113	315	Cons. Round 2	1	F	7-0	Manuel	Quintero	Edison High School	Matthew	Benavides	Mission Oak High School
+boys	113	316	Cons. Round 2	1	D	11-6	Sterling	Jones	Independence High School	Elijah	Cruz	Woodlake High School
+boys	113	317	Cons. Round 2	1	F	3-0	Damian	Mendoza	East Bakersfield High School	Kiernan	McInerney	Fowler High School
+boys	113	318	Cons. Round 2	1	F	3-0	Conner	Tye	Liberty High School	Iverson	Raya	Independence High School
+boys	113	437	Semifinal	0	F	6-11	Pablo	Rivera	Edison High School	Ethan	Villanueva	Summit High School
+boys	113	438	Semifinal	0	F	13-4	Hunter	Higgins	Chowchilla High School	Matthew	Vinet	Mt. Whitney High School
+boys	113	439	Cons. Round 3	1	T	17-2	Sterling	Jones	Independence High School	Manuel	Quintero	Edison High School
+boys	113	440	Cons. Round 3	1	D	10-3	Damian	Mendoza	East Bakersfield High School	Conner	Tye	Liberty High School
+boys	113	545	Cons. Semi	1	MF	0-0	Sterling	Jones	Independence High School	Ethan	Villanueva	Summit High School
+boys	113	546	Cons. Semi	1	F	10-1	Damian	Mendoza	East Bakersfield High School	Matthew	Vinet	Mt. Whitney High School
+boys	113	617	1st Place Match	0	F	6-0	Pablo	Rivera	Edison High School	Hunter	Higgins	Chowchilla High School
+boys	113	618	3rd Place Match	1	T	17-1	Damian	Mendoza	East Bakersfield High School	Sterling	Jones	Independence High School
+boys	120	1	Champ. Round 1	0	T	16-0	Sonny	Lopez	Washington Union High School	Jorge	DerMinasian	Roosevelt High School
+boys	120	2	Champ. Round 1	0	F	7-0	Misael	Gonzalez	Justin Garza HS	Daniel	Victoriano	Dinuba High School
+boys	120	121	Champ. Round 2	0	D	13-7	Caden	Lopez	Woodlake High School	Sonny	Lopez	Washington Union High School
+boys	120	122	Champ. Round 2	0	M	13-2	Faustino	Sanchez	Mission Oak High School	Nick	Diaz	Redwood High School
+boys	120	123	Champ. Round 2	0	DQ	0-0	Henrix	Couret	Edison High School	Jose	Macias	Delano High School
+boys	120	124	Champ. Round 2	0	F	6-0	Christopher	Madero	Central East High School	Adrian	Medina	Corcoran High School
+boys	120	125	Champ. Round 2	0	T	17-1	Brandon	Gomes	Mission Oak High School	Misael	Gonzalez	Justin Garza HS
+boys	120	126	Champ. Round 2	0	T	16-0	Mason	Gonzalez	East Bakersfield High School	Josiah	Vaca	Redwood High School
+boys	120	127	Champ. Round 2	0	T	17-2	Joaquin	Hobbs	Central East High School	Kevin	Martinez-Ramirez	Chowchilla High School
+boys	120	128	Champ. Round 2	0	M	14-2	Zackariah	Alvarado	Mt. Whitney High School	Issac	Arana-Casillas	Liberty High School
+boys	120	285	Cons. Round 2	1	F	5-2	Jorge	DerMinasian	Roosevelt High School	Issac	Arana-Casillas	Liberty High School
+boys	120	286	Cons. Round 2	1	F	5-4	Adrian	Medina	Corcoran High School	Daniel	Victoriano	Dinuba High School
+boys	120	374	Quarterfinal	0	M	16-5	Caden	Lopez	Woodlake High School	Faustino	Sanchez	Mission Oak High School
+boys	120	375	Quarterfinal	0	F	10-6	Henrix	Couret	Edison High School	Christopher	Madero	Central East High School
+boys	120	376	Quarterfinal	0	M	15-4	Mason	Gonzalez	East Bakersfield High School	Brandon	Gomes	Mission Oak High School
+boys	120	377	Quarterfinal	0	F	6-0	Joaquin	Hobbs	Central East High School	Zackariah	Alvarado	Mt. Whitney High School
+boys	120	378	Cons. Round 3	1	M	17-5	Kevin	Martinez-Ramirez	Chowchilla High School	Jorge	DerMinasian	Roosevelt High School
+boys	120	379	Cons. Round 3	1	F	6-0	Josiah	Vaca	Redwood High School	Misael	Gonzalez	Justin Garza HS
+boys	120	380	Cons. Round 3	1	F	7-3	Jose	Macias	Delano High School	Adrian	Medina	Corcoran High School
+boys	120	381	Cons. Round 3	1	F	6-0	Sonny	Lopez	Washington Union High School	Nick	Diaz	Redwood High School
+boys	120	513	Cons. Round 4	1	F	13-5	Kevin	Martinez-Ramirez	Chowchilla High School	Christopher	Madero	Central East High School
+boys	120	514	Cons. Round 4	1	F	8-14	Faustino	Sanchez	Mission Oak High School	Josiah	Vaca	Redwood High School
+boys	120	515	Cons. Round 4	1	F	4-3	Jose	Macias	Delano High School	Zackariah	Alvarado	Mt. Whitney High School
+boys	120	516	Cons. Round 4	1	F	13-1	Sonny	Lopez	Washington Union High School	Brandon	Gomes	Mission Oak High School
+boys	120	585	Semifinal	0	F	3-0	Caden	Lopez	Woodlake High School	Henrix	Couret	Edison High School
+boys	120	586	Semifinal	0	F	9-1	Joaquin	Hobbs	Central East High School	Mason	Gonzalez	East Bakersfield High School
+boys	120	587	Cons. Round 5	1	F	9-4	Kevin	Martinez-Ramirez	Chowchilla High School	Faustino	Sanchez	Mission Oak High School
+boys	120	588	Cons. Round 5	1	T	16-0	Sonny	Lopez	Washington Union High School	Jose	Macias	Delano High School
+boys	120	653	Cons. Semi	1	T	16-1	Mason	Gonzalez	East Bakersfield High School	Kevin	Martinez-Ramirez	Chowchilla High School
+boys	120	654	Cons. Semi	1	M	11-2	Henrix	Couret	Edison High School	Sonny	Lopez	Washington Union High School
+boys	120	669	1st Place Match	0	F	4-8	Caden	Lopez	Woodlake High School	Joaquin	Hobbs	Central East High School
+boys	120	670	3rd Place Match	1	D	7-0	Mason	Gonzalez	East Bakersfield High School	Henrix	Couret	Edison High School
+boys	126	33	Champ. Round 1	0	F	14-2	Liam	Howard	Mt. Whitney High School	Allen	Cassaday	Strathmore High School
+boys	126	34	Champ. Round 1	0	F	3-0	Cruz	Corral	Liberty High School	Uriel	Calderon	Dinuba High School
+boys	126	35	Champ. Round 1	0	F	6-0	Kevin	Camarillo	Redwood High School	Andrew	Her	Fowler High School
+boys	126	36	Champ. Round 1	0	F	15-9	Emir	Barajas	Woodlake High School	Salmeron	Castro	Mt. Whitney High School
+boys	126	37	Champ. Round 1	0	D	11-7	Julian	Flores IV	Hanford West High School	Dominick	Morales	East Bakersfield High School
+boys	126	38	Champ. Round 1	0	T	20-2	Andrew	Sandoval	Woodlake High School	Mason	Flores	Edison High School
+boys	126	39	Champ. Round 1	0	F	8-2	Linkin	Vasquez	Redwood High School	Jose	Angel Ferrer Juarez	Chowchilla High School
+boys	126	40	Champ. Round 1	0	F	7-0	Christopher/Mason	Sizemore	Justin Garza HS	Jaxson	Adam	North Bakersfield High School
+boys	126	190	Quarterfinal	0	F	6-0	Liam	Howard	Mt. Whitney High School	Cruz	Corral	Liberty High School
+boys	126	191	Quarterfinal	0	D	14-12	Kevin	Camarillo	Redwood High School	Emir	Barajas	Woodlake High School
+boys	126	192	Quarterfinal	0	T	17-2	Andrew	Sandoval	Woodlake High School	Julian	Flores IV	Hanford West High School
+boys	126	193	Quarterfinal	0	D	7-2	Christopher/Mason	Sizemore	Justin Garza HS	Linkin	Vasquez	Redwood High School
+boys	126	194	Cons. Round 1	1	F	2-3	Uriel	Calderon	Dinuba High School	Allen	Cassaday	Strathmore High School
+boys	126	195	Cons. Round 1	1	T	18-2	Salmeron	Castro	Mt. Whitney High School	Andrew	Her	Fowler High School
+boys	126	196	Cons. Round 1	1	F	12-4	Dominick	Morales	East Bakersfield High School	Mason	Flores	Edison High School
+boys	126	197	Cons. Round 1	1	F	2-5	Jaxson	Adam	North Bakersfield High School	Jose	Angel Ferrer Juarez	Chowchilla High School
+boys	126	319	Cons. Round 2	1	F	6-0	Linkin	Vasquez	Redwood High School	Uriel	Calderon	Dinuba High School
+boys	126	320	Cons. Round 2	1	D	6-3	Julian	Flores IV	Hanford West High School	Salmeron	Castro	Mt. Whitney High School
+boys	126	321	Cons. Round 2	1	D	6-0	Emir	Barajas	Woodlake High School	Dominick	Morales	East Bakersfield High School
+boys	126	322	Cons. Round 2	1	D	11-7	Jaxson	Adam	North Bakersfield High School	Cruz	Corral	Liberty High School
+boys	126	441	Semifinal	0	D	12-8	Liam	Howard	Mt. Whitney High School	Kevin	Camarillo	Redwood High School
+boys	126	442	Semifinal	0	M	13-0	Christopher/Mason	Sizemore	Justin Garza HS	Andrew	Sandoval	Woodlake High School
+boys	126	443	Cons. Round 3	1	D	8-4	Julian	Flores IV	Hanford West High School	Linkin	Vasquez	Redwood High School
+boys	126	444	Cons. Round 3	1	F	3-0	Emir	Barajas	Woodlake High School	Jaxson	Adam	North Bakersfield High School
+boys	126	547	Cons. Semi	1	F	11-3	Julian	Flores IV	Hanford West High School	Kevin	Camarillo	Redwood High School
+boys	126	548	Cons. Semi	1	INJ	0-0	Emir	Barajas	Woodlake High School	Andrew	Sandoval	Woodlake High School
+boys	126	619	1st Place Match	0	D	10-8	Christopher/Mason	Sizemore	Justin Garza HS	Liam	Howard	Mt. Whitney High School
+boys	126	620	3rd Place Match	1	FF	0-0	Julian	Flores IV	Hanford West High School	Emir	Barajas	Woodlake High School
+boys	132	3	Champ. Round 1	0	F	0-0	Jaden	Medina	Mission Oak High School	Aden	Lopez	Delano High School
+boys	132	4	Champ. Round 1	0	F	9-0	Alessandro	Barrios	Redwood High School	Agustin	Lopez	Strathmore High School
+boys	132	5	Champ. Round 1	0	M	17-3	Hisael	Enriquez	Edison High School	Guillermo	Duenas	Mission Oak High School
+boys	132	129	Champ. Round 2	0	D	11-9	Steven	Torres	Chowchilla High School	Gavin	Olivas	Mt. Whitney High School
+boys	132	130	Champ. Round 2	0	T	16-1	Evan	Ruiz	Central East High School	Jaden	Medina	Mission Oak High School
+boys	132	131	Champ. Round 2	0	T	15-0	Francisco	Beltran	Independence High School	Brayan	Encarnacion	East Bakersfield High School
+boys	132	132	Champ. Round 2	0	F	7-2	Logan	Pina	Roosevelt High School	Crispin	Lopez	Coalinga High School
+boys	132	133	Champ. Round 2	0	F	10-4	Alessandro	Barrios	Redwood High School	Jairo	Chun	Mission Oak High School
+boys	132	134	Champ. Round 2	0	F	13-1	Max	Flores	Redwood High School	Javier	Martinez	Fowler High School
+boys	132	135	Champ. Round 2	0	F	14-3	Collin	McLarty	Liberty High School	Arnoldo	Valle	Strathmore High School
+boys	132	288	Cons. Round 2	1	F	3-0	Crispin	Lopez	Coalinga High School	Agustin	Lopez	Strathmore High School
+boys	132	289	Cons. Round 2	1	F	5-2	Guillermo	Duenas	Mission Oak High School	Jaden	Medina	Mission Oak High School
+boys	132	382	Quarterfinal	0	T	20-5	Steven	Torres	Chowchilla High School	Evan	Ruiz	Central East High School
+boys	132	383	Quarterfinal	0	T	16-0	Francisco	Beltran	Independence High School	Logan	Pina	Roosevelt High School
+boys	132	384	Quarterfinal	0	D	12-10	Max	Flores	Redwood High School	Alessandro	Barrios	Redwood High School
+boys	132	385	Quarterfinal	0	T	17-2	Collin	McLarty	Liberty High School	Hisael	Enriquez	Edison High School
+boys	132	386	Cons. Round 3	1	DQ	4-0	Arnoldo	Valle	Strathmore High School	Aden	Lopez	Delano High School
+boys	132	387	Cons. Round 3	1	T	15-0	Jairo	Chun	Mission Oak High School	Javier	Martinez	Fowler High School
+boys	132	388	Cons. Round 3	1	F	7-0	Crispin	Lopez	Coalinga High School	Brayan	Encarnacion	East Bakersfield High School
+boys	132	389	Cons. Round 3	1	F	3-0	Gavin	Olivas	Mt. Whitney High School	Guillermo	Duenas	Mission Oak High School
+boys	132	517	Cons. Round 4	1	F	3-0	Logan	Pina	Roosevelt High School	Arnoldo	Valle	Strathmore High School
+boys	132	518	Cons. Round 4	1	F	0-3	Evan	Ruiz	Central East High School	Jairo	Chun	Mission Oak High School
+boys	132	519	Cons. Round 4	1	M	12-2	Hisael	Enriquez	Edison High School	Crispin	Lopez	Coalinga High School
+boys	132	520	Cons. Round 4	1	D	11-5	Alessandro	Barrios	Redwood High School	Gavin	Olivas	Mt. Whitney High School
+boys	132	589	Semifinal	0	F	2-9	Francisco	Beltran	Independence High School	Steven	Torres	Chowchilla High School
+boys	132	590	Semifinal	0	F	13-3	Collin	McLarty	Liberty High School	Max	Flores	Redwood High School
+boys	132	591	Cons. Round 5	1	M	15-5	Evan	Ruiz	Central East High School	Logan	Pina	Roosevelt High School
+boys	132	592	Cons. Round 5	1	F	8-0	Alessandro	Barrios	Redwood High School	Hisael	Enriquez	Edison High School
+boys	132	655	Cons. Semi	1	F	13-0	Evan	Ruiz	Central East High School	Max	Flores	Redwood High School
+boys	132	656	Cons. Semi	1	D	8-3	Alessandro	Barrios	Redwood High School	Steven	Torres	Chowchilla High School
+boys	132	671	1st Place Match	0	D	14-8	Francisco	Beltran	Independence High School	Collin	McLarty	Liberty High School
+boys	132	672	3rd Place Match	1	T	15-0	Evan	Ruiz	Central East High School	Alessandro	Barrios	Redwood High School
+boys	138	6	Champ. Round 1	0	T	16-1	Tommy	Magallanes	Justin Garza HS	Ricky	Olmos	Strathmore High School
+boys	138	7	Champ. Round 1	0	F	3-0	Quinten	Romero	Corcoran High School	Angel	Landa-Huerta	Avenal High School
+boys	138	8	Champ. Round 1	0	F	13-1	Giovanni	Hernandez	Liberty High School	Donovan	De La Cerda	Edison High School
+boys	138	9	Champ. Round 1	0	F	3-0	Silas	Preciado	Edison High School	Joshua	Villareal	Mt. Whitney High School
+boys	138	10	Champ. Round 1	0	D	13-10	Aaron	Reyes	Redwood High School	Andrew	Polanco	Fowler High School
+boys	138	11	Champ. Round 1	0	F	8-13	Aven	Gamboa	Justin Garza HS	Jose	Rodriguez	Avenal High School
+boys	138	12	Champ. Round 1	0	F	3-0	Rudy	Romero	Hanford West High School	Sebastian	Manuele	Liberty High School
+boys	138	136	Champ. Round 2	0	FF	0-0	Matthew	Rodriguez	Washington Union High School	Quinten	Romero	Corcoran High School
+boys	138	137	Champ. Round 2	0	F	6-3	Giovanni	Hernandez	Liberty High School	Riley	Araki	Mission Oak High School
+boys	138	138	Champ. Round 2	0	F	6-0	Silas	Preciado	Edison High School	Daniel	Soto	East Bakersfield High School
+boys	138	139	Champ. Round 2	0	T	16-1	Arrian	Murillo	Central East High School	Giovani	Garzon	Mt. Whitney High School
+boys	138	140	Champ. Round 2	0	F	3-0	Aaron	Reyes	Redwood High School	Anthony	Padilla	Dinuba High School
+boys	138	141	Champ. Round 2	0	T	15-0	Kane	Diaz	Dinuba High School	Aven	Gamboa	Justin Garza HS
+boys	138	142	Champ. Round 2	0	F	5-2	Rudy	Romero	Hanford West High School	Marcos	Lopez	Independence High School
+boys	138	290	Cons. Round 2	1	F	2-3	Marcos	Lopez	Independence High School	Ricky	Olmos	Strathmore High School
+boys	138	291	Cons. Round 2	1	F	3-0	Aven	Gamboa	Justin Garza HS	Angel	Landa-Huerta	Avenal High School
+boys	138	292	Cons. Round 2	1	F	5-3	Donovan	De La Cerda	Edison High School	Anthony	Padilla	Dinuba High School
+boys	138	293	Cons. Round 2	1	F	21-8	Giovani	Garzon	Mt. Whitney High School	Joshua	Villareal	Mt. Whitney High School
+boys	138	294	Cons. Round 2	1	F	3-0	Riley	Araki	Mission Oak High School	Andrew	Polanco	Fowler High School
+boys	138	295	Cons. Round 2	1	FF	0-0	Jose	Rodriguez	Avenal High School	Quinten	Romero	Corcoran High School
+boys	138	390	Quarterfinal	0	F	15-1	Tommy	Magallanes	Justin Garza HS	Matthew	Rodriguez	Washington Union High School
+boys	138	391	Quarterfinal	0	D	20-15	Silas	Preciado	Edison High School	Giovanni	Hernandez	Liberty High School
+boys	138	392	Quarterfinal	0	T	19-2	Arrian	Murillo	Central East High School	Aaron	Reyes	Redwood High School
+boys	138	393	Quarterfinal	0	T	17-2	Rudy	Romero	Hanford West High School	Kane	Diaz	Dinuba High School
+boys	138	394	Cons. Round 3	1	F	4-5	Aven	Gamboa	Justin Garza HS	Marcos	Lopez	Independence High School
+boys	138	395	Cons. Round 3	1	F	12-10	Giovani	Garzon	Mt. Whitney High School	Donovan	De La Cerda	Edison High School
+boys	138	396	Cons. Round 3	1	F	5-4	Daniel	Soto	East Bakersfield High School	Riley	Araki	Mission Oak High School
+boys	138	397	Cons. Round 3	1	F	9-2	Sebastian	Manuele	Liberty High School	Jose	Rodriguez	Avenal High School
+boys	138	521	Cons. Round 4	1	F	3-0	Giovanni	Hernandez	Liberty High School	Aven	Gamboa	Justin Garza HS
+boys	138	522	Cons. Round 4	1	F	3-0	Giovani	Garzon	Mt. Whitney High School	Matthew	Rodriguez	Washington Union High School
+boys	138	523	Cons. Round 4	1	F	6-3	Kane	Diaz	Dinuba High School	Daniel	Soto	East Bakersfield High School
+boys	138	524	Cons. Round 4	1	D	11-8	Aaron	Reyes	Redwood High School	Sebastian	Manuele	Liberty High School
+boys	138	593	Semifinal	0	M	16-3	Tommy	Magallanes	Justin Garza HS	Silas	Preciado	Edison High School
+boys	138	594	Semifinal	0	F	9-3	Arrian	Murillo	Central East High School	Rudy	Romero	Hanford West High School
+boys	138	595	Cons. Round 5	1	T	20-4	Giovanni	Hernandez	Liberty High School	Giovani	Garzon	Mt. Whitney High School
+boys	138	596	Cons. Round 5	1	F	13-2	Kane	Diaz	Dinuba High School	Aaron	Reyes	Redwood High School
+boys	138	657	Cons. Semi	1	F	9-11	Giovanni	Hernandez	Liberty High School	Rudy	Romero	Hanford West High School
+boys	138	658	Cons. Semi	1	F	6-0	Silas	Preciado	Edison High School	Kane	Diaz	Dinuba High School
+boys	138	673	1st Place Match	0	F	8-0	Tommy	Magallanes	Justin Garza HS	Arrian	Murillo	Central East High School
+boys	138	674	3rd Place Match	1	FF	0-0	Silas	Preciado	Edison High School	Giovanni	Hernandez	Liberty High School
+boys	144	41	Champ. Round 1	0	F	0-3	Ezekiel	Bayardo	Immanuel High School	Victor	Gonzalez	East Bakersfield High School
+boys	144	42	Champ. Round 1	0	F	8-1	Jonathan	Clark	North Bakersfield High School	Jaime	Manuel	Avenal High School
+boys	144	43	Champ. Round 1	0	F	5-3	Alejandro	Munoz	Liberty High School	Ian	Negrete	Redwood High School
+boys	144	44	Champ. Round 1	0	F	15-8	Alexander	Valdez	Delano High School	Luciano	Rodriguez	Dinuba High School
+boys	144	45	Champ. Round 1	0	T	18-2	Al	Romero	Summit High School	Adrian	Gallegos	Fowler High School
+boys	144	198	Quarterfinal	0	T	17-2	Ezekiel	Bayardo	Immanuel High School	Jesus	Campana	Avenal High School
+boys	144	199	Quarterfinal	0	F	3-0	Alejandro	Munoz	Liberty High School	Jonathan	Clark	North Bakersfield High School
+boys	144	200	Quarterfinal	0	F	5-3	Alexander	Valdez	Delano High School	Hector	Ibarra	Strathmore High School
+boys	144	201	Quarterfinal	0	F	5-0	Al	Romero	Summit High School	Elijah	Buentello	Liberty High School
+boys	144	202	Cons. Round 1	1	F	3-0	Ian	Negrete	Redwood High School	Jaime	Manuel	Avenal High School
+boys	144	323	Cons. Round 2	1	M	13-2	Victor	Gonzalez	East Bakersfield High School	Elijah	Buentello	Liberty High School
+boys	144	324	Cons. Round 2	1	F	7-1	Ian	Negrete	Redwood High School	Hector	Ibarra	Strathmore High School
+boys	144	325	Cons. Round 2	1	F	10-0	Jonathan	Clark	North Bakersfield High School	Luciano	Rodriguez	Dinuba High School
+boys	144	326	Cons. Round 2	1	F	6-0	Adrian	Gallegos	Fowler High School	Jesus	Campana	Avenal High School
+boys	144	445	Semifinal	0	F	10-0	Ezekiel	Bayardo	Immanuel High School	Alejandro	Munoz	Liberty High School
+boys	144	446	Semifinal	0	T	23-2	Al	Romero	Summit High School	Alexander	Valdez	Delano High School
+boys	144	447	Cons. Round 3	1	F	9-0	Victor	Gonzalez	East Bakersfield High School	Ian	Negrete	Redwood High School
+boys	144	448	Cons. Round 3	1	F	5-3	Jonathan	Clark	North Bakersfield High School	Adrian	Gallegos	Fowler High School
+boys	144	549	Cons. Semi	1	F	9-2	Victor	Gonzalez	East Bakersfield High School	Alejandro	Munoz	Liberty High School
+boys	144	550	Cons. Semi	1	F	4-9	Alexander	Valdez	Delano High School	Jonathan	Clark	North Bakersfield High School
+boys	144	621	1st Place Match	0	M	17-8	Al	Romero	Summit High School	Ezekiel	Bayardo	Immanuel High School
+boys	144	622	3rd Place Match	1	F	5-9	Alexander	Valdez	Delano High School	Victor	Gonzalez	East Bakersfield High School
+boys	150	13	Champ. Round 1	0	F	3-0	Dylan	Costa	Mission Oak High School	Antonio	Vasquez	Fowler High School
+boys	150	143	Champ. Round 2	0	T	15-0	Ozzy	Silveira	Chowchilla High School	Jess	Cendana	Delano High School
+boys	150	144	Champ. Round 2	0	F	17-7	Dominique	Coronado	Roosevelt High School	armaanpreet	Singh	Justin Garza HS
+boys	150	145	Champ. Round 2	0	F	5-3	Jonathan	Hernandez	Liberty High School	Collin	Cha	Roosevelt High School
+boys	150	146	Champ. Round 2	0	F	13-1	Josiah	Luna	Summit High School	Ozzy	DeLaRosa	Independence High School
+boys	150	147	Champ. Round 2	0	F	7-0	Sebastien	Muralles	Independence High School	Brian	Carmona	Dinuba High School
+boys	150	148	Champ. Round 2	0	DQ	8-14	Jacob	Perales	Chowchilla High School	Dylan	Costa	Mission Oak High School
+boys	150	149	Champ. Round 2	0	F	3-0	Dante	Villanueva	Liberty High School	Dominic	Ramos	Independence High School
+boys	150	150	Champ. Round 2	0	T	16-1	Von	Winters	Redwood High School	Isaac	Qualls	Mt. Whitney High School
+boys	150	297	Cons. Round 2	1	F	5-0	Collin	Cha	Roosevelt High School	Antonio	Vasquez	Fowler High School
+boys	150	398	Quarterfinal	0	T	17-1	Ozzy	Silveira	Chowchilla High School	Dominique	Coronado	Roosevelt High School
+boys	150	399	Quarterfinal	0	F	8-3	Josiah	Luna	Summit High School	Jonathan	Hernandez	Liberty High School
+boys	150	400	Quarterfinal	0	T	17-2	Sebastien	Muralles	Independence High School	Jacob	Perales	Chowchilla High School
+boys	150	401	Quarterfinal	0	M	18-9	Dante	Villanueva	Liberty High School	Von	Winters	Redwood High School
+boys	150	402	Cons. Round 3	1	F	6-0	Dominic	Ramos	Independence High School	Isaac	Qualls	Mt. Whitney High School
+boys	150	403	Cons. Round 3	1	F	4-0	Dylan	Costa	Mission Oak High School	Brian	Carmona	Dinuba High School
+boys	150	404	Cons. Round 3	1	D	17-14	Collin	Cha	Roosevelt High School	Ozzy	DeLaRosa	Independence High School
+boys	150	405	Cons. Round 3	1	D	17-12	Jess	Cendana	Delano High School	armaanpreet	Singh	Justin Garza HS
+boys	150	525	Cons. Round 4	1	F	8-0	Dominic	Ramos	Independence High School	Jonathan	Hernandez	Liberty High School
+boys	150	526	Cons. Round 4	1	F	3-0	Dylan	Costa	Mission Oak High School	Dominique	Coronado	Roosevelt High School
+boys	150	527	Cons. Round 4	1	F	11-2	Von	Winters	Redwood High School	Collin	Cha	Roosevelt High School
+boys	150	528	Cons. Round 4	1	D	12-10	Jacob	Perales	Chowchilla High School	Jess	Cendana	Delano High School
+boys	150	597	Semifinal	0	F	2-3	Ozzy	Silveira	Chowchilla High School	Josiah	Luna	Summit High School
+boys	150	598	Semifinal	0	T	19-3	Dante	Villanueva	Liberty High School	Sebastien	Muralles	Independence High School
+boys	150	599	Cons. Round 5	1	D	9-4	Dominic	Ramos	Independence High School	Dylan	Costa	Mission Oak High School
+boys	150	600	Cons. Round 5	1	T	17-2	Von	Winters	Redwood High School	Jacob	Perales	Chowchilla High School
+boys	150	659	Cons. Semi	1	F	0-3	Dominic	Ramos	Independence High School	Sebastien	Muralles	Independence High School
+boys	150	660	Cons. Semi	1	F	4-3	Josiah	Luna	Summit High School	Von	Winters	Redwood High School
+boys	150	675	1st Place Match	0	F	14-0	Ozzy	Silveira	Chowchilla High School	Dante	Villanueva	Liberty High School
+boys	150	676	3rd Place Match	1	D	4-1	Josiah	Luna	Summit High School	Dominic	Ramos	Independence High School
+boys	157	46	Champ. Round 1	0	F	6-1	Matthew	Munoz	Tulare Union High School	Raul	Montepeque	Coalinga High School
+boys	157	47	Champ. Round 1	0	F	9-2	Nathaniel	Lopez	Mt. Whitney High School	Isaias	Ruiz	Redwood High School
+boys	157	48	Champ. Round 1	0	F	9-6	Christopher	Gomez	Liberty High School	Levi	Arzola	Mission Oak High School
+boys	157	49	Champ. Round 1	0	F	11-7	Marcos	Nunez	Coalinga High School	Sammy	McMullen	Summit High School
+boys	157	50	Champ. Round 1	0	F	13-3	Levi	Peña	Washington Union High School	Daylen	Patterson	Justin Garza HS
+boys	157	203	Quarterfinal	0	F	3-1	Matthew	Munoz	Tulare Union High School	Adam	Lopez	Delano High School
+boys	157	204	Quarterfinal	0	M	24-14	Nathaniel	Lopez	Mt. Whitney High School	Christopher	Gomez	Liberty High School
+boys	157	205	Quarterfinal	0	F	13-4	Marcos	Nunez	Coalinga High School	Levi	Peña	Washington Union High School
+boys	157	206	Quarterfinal	0	F	10-2	Jackson	Hefflefinger	Redwood High School	Jewed	Oliver	Independence High School
+boys	157	207	Cons. Round 1	1	F	4-0	Levi	Arzola	Mission Oak High School	Isaias	Ruiz	Redwood High School
+boys	157	208	Cons. Round 1	1	D	7-4	Daylen	Patterson	Justin Garza HS	Sammy	McMullen	Summit High School
+boys	157	327	Cons. Round 2	1	F	5-2	Jewed	Oliver	Independence High School	Raul	Montepeque	Coalinga High School
+boys	157	328	Cons. Round 2	1	T	17-0	Levi	Peña	Washington Union High School	Levi	Arzola	Mission Oak High School
+boys	157	329	Cons. Round 2	1	D	9-4	Daylen	Patterson	Justin Garza HS	Christopher	Gomez	Liberty High School
+boys	157	449	Semifinal	0	F	3-6	Nathaniel	Lopez	Mt. Whitney High School	Matthew	Munoz	Tulare Union High School
+boys	157	450	Semifinal	0	F	6-4	Marcos	Nunez	Coalinga High School	Jackson	Hefflefinger	Redwood High School
+boys	157	451	Cons. Round 3	1	F	7-0	Levi	Peña	Washington Union High School	Jewed	Oliver	Independence High School
+boys	157	452	Cons. Round 3	1	F	6-0	Daylen	Patterson	Justin Garza HS	Adam	Lopez	Delano High School
+boys	157	551	Cons. Semi	1	F	4-4	Levi	Peña	Washington Union High School	Matthew	Munoz	Tulare Union High School
+boys	157	552	Cons. Semi	1	D	9-8	Jackson	Hefflefinger	Redwood High School	Daylen	Patterson	Justin Garza HS
+boys	157	623	1st Place Match	0	F	3-0	Marcos	Nunez	Coalinga High School	Nathaniel	Lopez	Mt. Whitney High School
+boys	157	624	3rd Place Match	1	F	10-0	Jackson	Hefflefinger	Redwood High School	Levi	Peña	Washington Union High School
+boys	165	52	Champ. Round 1	0	F	15-4	Liam	Womack	Tulare Union High School	Vadhir	Rios	Delano High School
+boys	165	209	Quarterfinal	0	F	3-0	Trenell	Emerson	Edison High School	Jeremiah	Luna	Hanford West High School
+boys	165	210	Quarterfinal	0	D	12-5	Trent	Lathrop	Chowchilla High School	Hunter	Thompson	Summit High School
+boys	165	211	Quarterfinal	0	F	6-0	Liam	Womack	Tulare Union High School	Eduardo	Saballos	Corcoran High School
+boys	165	212	Quarterfinal	0	F	1-0	Vicente	Guardado	Mt. Whitney High School	Yeshua	Silva	Redwood High School
+boys	165	330	Cons. Round 2	1	D	16-3	Hunter	Thompson	Summit High School	Vadhir	Rios	Delano High School
+boys	165	453	Semifinal	0	F	8-9	Trent	Lathrop	Chowchilla High School	Trenell	Emerson	Edison High School
+boys	165	454	Semifinal	0	D	24-20	Liam	Womack	Tulare Union High School	Vicente	Guardado	Mt. Whitney High School
+boys	165	455	Cons. Round 3	1	F	9-3	Yeshua	Silva	Redwood High School	Eduardo	Saballos	Corcoran High School
+boys	165	456	Cons. Round 3	1	D	5-3	Hunter	Thompson	Summit High School	Jeremiah	Luna	Hanford West High School
+boys	165	553	Cons. Semi	1	M	10-2	Trenell	Emerson	Edison High School	Yeshua	Silva	Redwood High School
+boys	165	554	Cons. Semi	1	F	11-0	Vicente	Guardado	Mt. Whitney High School	Hunter	Thompson	Summit High School
+boys	165	625	1st Place Match	0	F	16-3	Liam	Womack	Tulare Union High School	Trent	Lathrop	Chowchilla High School
+boys	165	626	3rd Place Match	1	INJ	0-0	Vicente	Guardado	Mt. Whitney High School	Trenell	Emerson	Edison High School
+boys	175	53	Champ. Round 1	0	F	8-0	Julio	Garza	Coalinga High School	David	Granados	Avenal High School
+boys	175	54	Champ. Round 1	0	F	3-0	Sam	Hoehn	Redwood High School	Angel	Almanza	Edison High School
+boys	175	55	Champ. Round 1	0	F	8-4	Daniel	Balladarez	Edison High School	Logan	Buell	Mt. Whitney High School
+boys	175	214	Quarterfinal	0	F	7-1	Isaac	Ramirez	Independence High School	Julio	Garza	Coalinga High School
+boys	175	215	Quarterfinal	0	M	15-7	Sam	Hoehn	Redwood High School	Jackson	Parrish	Liberty High School
+boys	175	216	Quarterfinal	0	F	3-1	Alexander	Beltran	Independence High School	Jacob	Her	Fowler High School
+boys	175	217	Quarterfinal	0	INJ	10-2	Seth	Henson	Mission Oak High School	Daniel	Balladarez	Edison High School
+boys	175	331	Cons. Round 2	1	FF	0-0	David	Granados	Avenal High School	Daniel	Balladarez	Edison High School
+boys	175	332	Cons. Round 2	1	F	12-2	Jacob	Her	Fowler High School	Angel	Almanza	Edison High School
+boys	175	333	Cons. Round 2	1	MF	3-1	Julio	Garza	Coalinga High School	Logan	Buell	Mt. Whitney High School
+boys	175	457	Semifinal	0	F	3-1	Isaac	Ramirez	Independence High School	Sam	Hoehn	Redwood High School
+boys	175	458	Semifinal	0	F	3-0	Seth	Henson	Mission Oak High School	Alexander	Beltran	Independence High School
+boys	175	459	Cons. Round 3	1	FF	0-0	Jacob	Her	Fowler High School	David	Granados	Avenal High School
+boys	175	460	Cons. Round 3	1	F	15-2	Jackson	Parrish	Liberty High School	Julio	Garza	Coalinga High School
+boys	175	555	Cons. Semi	1	F	8-3	Sam	Hoehn	Redwood High School	Jacob	Her	Fowler High School
+boys	175	556	Cons. Semi	1	D	8-3	Alexander	Beltran	Independence High School	Jackson	Parrish	Liberty High School
+boys	175	627	1st Place Match	0	F	12-8	Seth	Henson	Mission Oak High School	Isaac	Ramirez	Independence High School
+boys	175	628	3rd Place Match	1	D	4-2	Sam	Hoehn	Redwood High School	Alexander	Beltran	Independence High School
+boys	190	57	Champ. Round 1	0	F	3-0	Esteban	Carranza	Corcoran High School	Fred	Ammerman	North Bakersfield High School
+boys	190	58	Champ. Round 1	0	F	5-0	Marcel	Lopez	Mt. Whitney High School	Carlos	Hernandez	Strathmore High School
+boys	190	59	Champ. Round 1	0	F	2-9	Jayden	Jenkins	Chowchilla High School	Jeremiah	Espino	Mission Oak High School
+boys	190	60	Champ. Round 1	0	F	3-0	Uryjah	Ochoa	Independence High School	Jacob	Xiong	Roosevelt High School
+boys	190	61	Champ. Round 1	0	F	3-0	Connor	Sicks	Tulare Union High School	Adrian	Flores	Delano High School
+boys	190	62	Champ. Round 1	0	F	14-1	Lucas	Mord	Liberty High School	Freddy	Rojas	Summit High School
+boys	190	218	Quarterfinal	0	F	3-0	Esteban	Carranza	Corcoran High School	Arturo	Centeno	Coalinga High School
+boys	190	219	Quarterfinal	0	F	3-0	Haig	Yergat	Immanuel High School	Marcel	Lopez	Mt. Whitney High School
+boys	190	220	Quarterfinal	0	F	9-10	Jayden	Jenkins	Chowchilla High School	Uryjah	Ochoa	Independence High School
+boys	190	221	Quarterfinal	0	F	4-3	Connor	Sicks	Tulare Union High School	Lucas	Mord	Liberty High School
+boys	190	223	Cons. Round 1	1	F	6-0	Jeremiah	Espino	Mission Oak High School	Jacob	Xiong	Roosevelt High School
+boys	190	224	Cons. Round 1	1	F	3-0	Freddy	Rojas	Summit High School	Adrian	Flores	Delano High School
+boys	190	334	Cons. Round 2	1	F	6-2	Fred	Ammerman	North Bakersfield High School	Lucas	Mord	Liberty High School
+boys	190	335	Cons. Round 2	1	F	10-0	Uryjah	Ochoa	Independence High School	Carlos	Hernandez	Strathmore High School
+boys	190	336	Cons. Round 2	1	F	6-8	Jeremiah	Espino	Mission Oak High School	Marcel	Lopez	Mt. Whitney High School
+boys	190	337	Cons. Round 2	1	F	3-0	Arturo	Centeno	Coalinga High School	Freddy	Rojas	Summit High School
+boys	190	461	Semifinal	0	F	3-0	Haig	Yergat	Immanuel High School	Esteban	Carranza	Corcoran High School
+boys	190	462	Semifinal	0	F	3-0	Connor	Sicks	Tulare Union High School	Jayden	Jenkins	Chowchilla High School
+boys	190	463	Cons. Round 3	1	F	0-0	Uryjah	Ochoa	Independence High School	Fred	Ammerman	North Bakersfield High School
+boys	190	464	Cons. Round 3	1	D	8-3	Arturo	Centeno	Coalinga High School	Jeremiah	Espino	Mission Oak High School
+boys	190	557	Cons. Semi	1	F	3-4	Uryjah	Ochoa	Independence High School	Esteban	Carranza	Corcoran High School
+boys	190	558	Cons. Semi	1	F	20-11	Jayden	Jenkins	Chowchilla High School	Arturo	Centeno	Coalinga High School
+boys	190	629	1st Place Match	0	F	6-4	Connor	Sicks	Tulare Union High School	Haig	Yergat	Immanuel High School
+boys	190	630	3rd Place Match	1	F	3-0	Uryjah	Ochoa	Independence High School	Jayden	Jenkins	Chowchilla High School
+boys	215	14	Champ. Round 1	0	F	2-1	Issak	Pelayo	North Bakersfield High School	Miguel	Maduena	Corcoran High School
+boys	215	136	Champ. Round 2	0	D	13-7	Pete	Quijada	Liberty High School	David	Chavez	Washington Union High School
+boys	215	137	Champ. Round 2	0	F	8-11	Bernardino	Renteria	Central East High School	Beau	Castillo	Woodlake High School
+boys	215	138	Champ. Round 2	0	D	4-0	Issak	Pelayo	North Bakersfield High School	Saul	Martinez	Edison High School
+boys	215	139	Champ. Round 2	0	F	3-1	justice	davis	North Bakersfield High School	Gerardo	Alcala	Avenal High School
+boys	215	140	Champ. Round 2	0	F	3-0	Lorenzo	Coffee	Hanford West High School	Dereck	Herrera	Central East High School
+boys	215	141	Champ. Round 2	0	F	5-6	Keegan	Johnson	Liberty High School	David	Orozco	Fowler High School
+boys	215	142	Champ. Round 2	0	T	17-1	Falcon	Briggs	Mt. Whitney High School	Lorenzo	Escobedo	East Bakersfield High School
+boys	215	143	Champ. Round 2	0	D	9-8	Mason	Saephan	Mission Oak High School	Raymond	Celedon Garcia	Roosevelt High School
+boys	215	276	Cons. Round 2	1	F	16-5	Miguel	Maduena	Corcoran High School	David	Orozco	Fowler High School
+boys	215	376	Quarterfinal	0	F	14-0	Pete	Quijada	Liberty High School	Bernardino	Renteria	Central East High School
+boys	215	377	Quarterfinal	0	D	7-6	Issak	Pelayo	North Bakersfield High School	justice	davis	North Bakersfield High School
+boys	215	378	Quarterfinal	0	F	3-0	Lorenzo	Coffee	Hanford West High School	Keegan	Johnson	Liberty High School
+boys	215	379	Quarterfinal	0	F	13-2	Falcon	Briggs	Mt. Whitney High School	Mason	Saephan	Mission Oak High School
+boys	215	380	Cons. Round 3	1	F	0-3	Lorenzo	Escobedo	East Bakersfield High School	Raymond	Celedon Garcia	Roosevelt High School
+boys	215	381	Cons. Round 3	1	F	3-0	Dereck	Herrera	Central East High School	Miguel	Maduena	Corcoran High School
+boys	215	382	Cons. Round 3	1	FF	0-0	Gerardo	Alcala	Avenal High School	Saul	Martinez	Edison High School
+boys	215	383	Cons. Round 3	1	D	11-8	David	Chavez	Washington Union High School	Beau	Castillo	Woodlake High School
+boys	215	502	Cons. Round 4	1	T	18-3	justice	davis	North Bakersfield High School	Lorenzo	Escobedo	East Bakersfield High School
+boys	215	503	Cons. Round 4	1	M	13-5	Dereck	Herrera	Central East High School	Bernardino	Renteria	Central East High School
+boys	215	504	Cons. Round 4	1	F	3-1	Mason	Saephan	Mission Oak High School	Gerardo	Alcala	Avenal High School
+boys	215	505	Cons. Round 4	1	F	3-0	David	Chavez	Washington Union High School	Keegan	Johnson	Liberty High School
+boys	215	576	Semifinal	0	F	8-0	Pete	Quijada	Liberty High School	Issak	Pelayo	North Bakersfield High School
+boys	215	577	Semifinal	0	F	5-4	Falcon	Briggs	Mt. Whitney High School	Lorenzo	Coffee	Hanford West High School
+boys	215	578	Cons. Round 5	1	F	14-1	Dereck	Herrera	Central East High School	justice	davis	North Bakersfield High School
+boys	215	579	Cons. Round 5	1	F	4-0	David	Chavez	Washington Union High School	Mason	Saephan	Mission Oak High School
+boys	215	638	Cons. Semi	1	F	9-5	Dereck	Herrera	Central East High School	Lorenzo	Coffee	Hanford West High School
+boys	215	639	Cons. Semi	1	F	3-0	David	Chavez	Washington Union High School	Issak	Pelayo	North Bakersfield High School
+boys	215	656	1st Place Match	0	F	4-1	Pete	Quijada	Liberty High School	Falcon	Briggs	Mt. Whitney High School
+boys	215	657	3rd Place Match	1	F	6-3	David	Chavez	Washington Union High School	Dereck	Herrera	Central East High School
+boys	285	14	Champ. Round 1	0	F	3-0	Ajai	Garcia	Hanford West High School	Xander	Aquino	Chowchilla High School
+boys	285	15	Champ. Round 1	0	FF	0-0	Michael	Springstead	Liberty High School	Aaroen	Cox	Mission Oak High School
+boys	285	16	Champ. Round 1	0	F	5-1	Aidan	Franco	Central East High School	Cade	Mustin	Mt. Whitney High School
+boys	285	17	Champ. Round 1	0	F	3-0	Jayziah	Sandoval	Corcoran High School	Bryan	Espinoza	Strathmore High School
+boys	285	151	Champ. Round 2	0	D	8-5	Alejandro	Moreno	Edison High School	Alan	Padilla	Mission Oak High School
+boys	285	152	Champ. Round 2	0	D	4-0	Bentley	Rivas	Mt. Whitney High School	Nathaniel	Fontes	Washington Union High School
+boys	285	153	Champ. Round 2	0	F	9-1	Warren	Oetting	North Bakersfield High School	Ajai	Garcia	Hanford West High School
+boys	285	155	Champ. Round 2	0	D	8-1	Donovan	Cruz Martinez	Roosevelt High School	Michael	Springstead	Liberty High School
+boys	285	156	Champ. Round 2	0	F	12-3	Aidan	Franco	Central East High School	Jayziah	Sandoval	Corcoran High School
+boys	285	157	Champ. Round 2	0	F	7-0	Josue	Rincon	Woodlake High School	Charles	Thornburgh	Independence High School
+boys	285	158	Cons. Round 1	1	D	7-0	Bryan	Espinoza	Strathmore High School	Cade	Mustin	Mt. Whitney High School
+boys	285	298	Cons. Round 2	1	F	2-0	Michael	Springstead	Liberty High School	Xander	Aquino	Chowchilla High School
+boys	285	299	Cons. Round 2	1	FF	0-0	Ajai	Garcia	Hanford West High School	Aaroen	Cox	Mission Oak High School
+boys	285	300	Cons. Round 2	1	M	10-1	Bryan	Espinoza	Strathmore High School	Nathaniel	Fontes	Washington Union High School
+boys	285	406	Quarterfinal	0	F	8-7	Alejandro	Moreno	Edison High School	Bentley	Rivas	Mt. Whitney High School
+boys	285	407	Quarterfinal	0	F	0-0	Warren	Oetting	North Bakersfield High School	Sebastian	Bilyeu	Independence High School
+boys	285	408	Quarterfinal	0	F	6-8	Bobby	Neal	Fowler High School	Donovan	Cruz Martinez	Roosevelt High School
+boys	285	409	Quarterfinal	0	F	3-3	Aidan	Franco	Central East High School	Josue	Rincon	Woodlake High School
+boys	285	410	Cons. Round 3	1	F	0-0	Charles	Thornburgh	Independence High School	Jayziah	Sandoval	Corcoran High School
+boys	285	412	Cons. Round 3	1	F	5-1	Alan	Padilla	Mission Oak High School	Bryan	Espinoza	Strathmore High School
+boys	285	529	Cons. Round 4	1	INJ	3-0	Charles	Thornburgh	Independence High School	Sebastian	Bilyeu	Independence High School
+boys	285	530	Cons. Round 4	1	F	0-0	Bentley	Rivas	Mt. Whitney High School	Michael	Springstead	Liberty High School
+boys	285	531	Cons. Round 4	1	F	10-0	Josue	Rincon	Woodlake High School	Ajai	Garcia	Hanford West High School
+boys	285	532	Cons. Round 4	1	MF	0-0	Alan	Padilla	Mission Oak High School	Donovan	Cruz Martinez	Roosevelt High School
+boys	285	601	Semifinal	0	FF	0-0	Warren	Oetting	North Bakersfield High School	Alejandro	Moreno	Edison High School
+boys	285	602	Semifinal	0	F	3-0	Aidan	Franco	Central East High School	Bobby	Neal	Fowler High School
+boys	285	603	Cons. Round 5	1	M	10-2	Bentley	Rivas	Mt. Whitney High School	Charles	Thornburgh	Independence High School
+boys	285	604	Cons. Round 5	1	F	3-0	Josue	Rincon	Woodlake High School	Alan	Padilla	Mission Oak High School
+boys	285	661	Cons. Semi	1	F	0-3	Bobby	Neal	Fowler High School	Bentley	Rivas	Mt. Whitney High School
+boys	285	662	Cons. Semi	1	FF	0-0	Josue	Rincon	Woodlake High School	Alejandro	Moreno	Edison High School
+boys	285	677	1st Place Match	0	D	5-1	Warren	Oetting	North Bakersfield High School	Aidan	Franco	Central East High School
+boys	285	678	3rd Place Match	1	F	3-0	Josue	Rincon	Woodlake High School	Bobby	Neal	Fowler High School
+girls	100	159	Champ. Round 2	0	D	5-3	Angelly	Perez	Granite Hills HS	Aubrey	Aguilar	East Bakersfield
+girls	100	160	Champ. Round 2	0	F	7-0	Blanca	Antonio-Guzman	Mt. Whitney HS	Tucker	Kellis	Parlier HS
+girls	100	161	Champ. Round 2	0	F	3-0	Jubilee	Huynh	Justin Garza HS	Emily	Portillo	East Bakersfield
+girls	100	163	Champ. Round 2	0	F	2-4	Ava	Villa	Tulare Union	Dana	Vargas	East Bakersfield
+girls	100	164	Champ. Round 2	0	F	11-4	Flora	Urue	Woodlake	Alyson	Xiong	Justin Garza HS
+girls	100	165	Champ. Round 2	0	F	3-0	Azalea	DerMinasian	Roosevelt HS	Serena	Gomez	East Bakersfield
+girls	100	166	Champ. Round 2	0	F	9-2	Kaileen	Robles	Tulare Union	Star	Miranda	Mt. Whitney HS
+girls	100	413	Quarterfinal	0	D	8-2	Angelly	Perez	Granite Hills HS	Blanca	Antonio-Guzman	Mt. Whitney HS
+girls	100	414	Quarterfinal	0	F	3-0	Jubilee	Huynh	Justin Garza HS	Jaylyn	Lopez	Delhi HS
+girls	100	415	Quarterfinal	0	F	3-0	Flora	Urue	Woodlake	Ava	Villa	Tulare Union
+girls	100	416	Quarterfinal	0	F	3-0	Azalea	DerMinasian	Roosevelt HS	Kaileen	Robles	Tulare Union
+girls	100	417	Cons. Round 3	1	FF	0-0	Star	Miranda	Mt. Whitney HS	Serena	Gomez	East Bakersfield
+girls	100	418	Cons. Round 3	1	T	22-6	Alyson	Xiong	Justin Garza HS	Dana	Vargas	East Bakersfield
+girls	100	420	Cons. Round 3	1	T	19-3	Aubrey	Aguilar	East Bakersfield	Tucker	Kellis	Parlier HS
+girls	100	533	Cons. Round 4	1	F	8-18	Star	Miranda	Mt. Whitney HS	Jaylyn	Lopez	Delhi HS
+girls	100	534	Cons. Round 4	1	D	5-0	Alyson	Xiong	Justin Garza HS	Blanca	Antonio-Guzman	Mt. Whitney HS
+girls	100	535	Cons. Round 4	1	F	13-4	Kaileen	Robles	Tulare Union	Emily	Portillo	East Bakersfield
+girls	100	536	Cons. Round 4	1	F	10-0	Aubrey	Aguilar	East Bakersfield	Ava	Villa	Tulare Union
+girls	100	605	Semifinal	0	F	3-0	Angelly	Perez	Granite Hills HS	Jubilee	Huynh	Justin Garza HS
+girls	100	606	Semifinal	0	T	20-3	Flora	Urue	Woodlake	Azalea	DerMinasian	Roosevelt HS
+girls	100	607	Cons. Round 5	1	F	12-3	Alyson	Xiong	Justin Garza HS	Star	Miranda	Mt. Whitney HS
+girls	100	608	Cons. Round 5	1	INJ	12-2	Aubrey	Aguilar	East Bakersfield	Kaileen	Robles	Tulare Union
+girls	100	663	Cons. Semi	1	F	3-0	Azalea	DerMinasian	Roosevelt HS	Alyson	Xiong	Justin Garza HS
+girls	100	664	Cons. Semi	1	F	9-1	Aubrey	Aguilar	East Bakersfield	Jubilee	Huynh	Justin Garza HS
+girls	100	679	1st Place Match	0	D	9-2	Flora	Urue	Woodlake	Angelly	Perez	Granite Hills HS
+girls	100	680	3rd Place Match	1	M	16-2	Aubrey	Aguilar	East Bakersfield	Azalea	DerMinasian	Roosevelt HS
+girls	105	72	Champ. Round 1	0	F	3-0	Alyssa	Robles	Liberty HS	Sophie	Gomez	Kingsburg HS
+girls	105	73	Champ. Round 1	0	F	0-3	Kayla	Barron	Delano HS	Amirrah	Johnson	North HS
+girls	105	233	Quarterfinal	0	F	3-1	Charlotte	Werner	Corcoran HS	Jazmyn	Stimson	Justin Garza HS
+girls	105	234	Quarterfinal	0	F	3-0	Alyssa	Robles	Liberty HS	Xophia	Tovar	Fowler HS
+girls	105	235	Quarterfinal	0	F	7-0	Sophia	Robles	Justin Garza HS	Kaitlyn	Arevalo	Mission Oak
+girls	105	236	Quarterfinal	0	F	3-0	Kayla	Barron	Delano HS	Delynn	Ngo	Liberty HS
+girls	105	343	Cons. Round 2	1	F	3-4	Kaitlyn	Arevalo	Mission Oak	Sophie	Gomez	Kingsburg HS
+girls	105	344	Cons. Round 2	1	T	17-1	Amirrah	Johnson	North HS	Jazmyn	Stimson	Justin Garza HS
+girls	105	469	Semifinal	0	F	4-3	Alyssa	Robles	Liberty HS	Charlotte	Werner	Corcoran HS
+girls	105	470	Semifinal	0	F	10-0	Sophia	Robles	Justin Garza HS	Kayla	Barron	Delano HS
+girls	105	471	Cons. Round 3	1	M	8-0	Kaitlyn	Arevalo	Mission Oak	Delynn	Ngo	Liberty HS
+girls	105	472	Cons. Round 3	1	F	7-0	Amirrah	Johnson	North HS	Xophia	Tovar	Fowler HS
+girls	105	561	Cons. Semi	1	F	5-5	Kaitlyn	Arevalo	Mission Oak	Charlotte	Werner	Corcoran HS
+girls	105	562	Cons. Semi	1	F	6-1	Amirrah	Johnson	North HS	Kayla	Barron	Delano HS
+girls	105	633	1st Place Match	0	F	3-0	Sophia	Robles	Justin Garza HS	Alyssa	Robles	Liberty HS
+girls	105	634	3rd Place Match	1	F	13-9	Amirrah	Johnson	North HS	Kaitlyn	Arevalo	Mission Oak
+girls	110	19	Champ. Round 1	0	F	15-3	Dezir	Juaregui	Roosevelt HS	Annalee	Avina	Mt. Whitney HS
+girls	110	20	Champ. Round 1	0	F	16-2	Barbara	Velazquez	Woodlake	Hannah	Cooks	Atascadero
+girls	110	167	Champ. Round 2	0	F	8-3	Charlie	Kuntz	Liberty HS	Dezir	Juaregui	Roosevelt HS
+girls	110	168	Champ. Round 2	0	F	2-3	Jizelle	Roman	Avenal HS	Bella	Mancha	Delano HS
+girls	110	169	Champ. Round 2	0	F	3-1	Yesenia	Navarro	East Bakersfield	Kimberly	Barrera	Avenal HS
+girls	110	170	Champ. Round 2	0	F	3-0	Destiny	Morales	Dinuba HS	Dani	Martin	East Bakersfield
+girls	110	171	Champ. Round 2	0	F	12-9	Carmina	Sanchez	Mission Oak	Bethany	Placencia	Delhi HS
+girls	110	172	Champ. Round 2	0	F	13-9	Samantha	Guzman	Coalinga HS	Isabella	Mandonado	Avenal HS
+girls	110	173	Champ. Round 2	0	F	7-0	Alina	Espinola	Chowchilla High School	Tania	Cabrera	Delhi HS
+girls	110	174	Champ. Round 2	0	F	6-0	Barbara	Velazquez	Woodlake	Natalie	Campos	East Bakersfield
+girls	110	302	Cons. Round 2	1	F	7-1	Annalee	Avina	Mt. Whitney HS	Natalie	Campos	East Bakersfield
+girls	110	303	Cons. Round 2	1	F	10-7	Dezir	Juaregui	Roosevelt HS	Hannah	Cooks	Atascadero
+girls	110	421	Quarterfinal	0	F	3-0	Charlie	Kuntz	Liberty HS	Jizelle	Roman	Avenal HS
+girls	110	422	Quarterfinal	0	F	9-3	Destiny	Morales	Dinuba HS	Yesenia	Navarro	East Bakersfield
+girls	110	423	Quarterfinal	0	F	7-1	Samantha	Guzman	Coalinga HS	Carmina	Sanchez	Mission Oak
+girls	110	424	Quarterfinal	0	F	14-0	Barbara	Velazquez	Woodlake	Alina	Espinola	Chowchilla High School
+girls	110	425	Cons. Round 3	1	F	8-0	Annalee	Avina	Mt. Whitney HS	Tania	Cabrera	Delhi HS
+girls	110	426	Cons. Round 3	1	F	9-1	Isabella	Mandonado	Avenal HS	Bethany	Placencia	Delhi HS
+girls	110	427	Cons. Round 3	1	MF	0-0	Dani	Martin	East Bakersfield	Kimberly	Barrera	Avenal HS
+girls	110	428	Cons. Round 3	1	F	6-1	Dezir	Juaregui	Roosevelt HS	Bella	Mancha	Delano HS
+girls	110	537	Cons. Round 4	1	F	3-12	Annalee	Avina	Mt. Whitney HS	Yesenia	Navarro	East Bakersfield
+girls	110	538	Cons. Round 4	1	D	15-10	Isabella	Mandonado	Avenal HS	Jizelle	Roman	Avenal HS
+girls	110	539	Cons. Round 4	1	F	0-0	Alina	Espinola	Chowchilla High School	Dani	Martin	East Bakersfield
+girls	110	540	Cons. Round 4	1	F	3-0	Dezir	Juaregui	Roosevelt HS	Carmina	Sanchez	Mission Oak
+girls	110	609	Semifinal	0	F	3-0	Charlie	Kuntz	Liberty HS	Destiny	Morales	Dinuba HS
+girls	110	610	Semifinal	0	F	3-0	Barbara	Velazquez	Woodlake	Samantha	Guzman	Coalinga HS
+girls	110	611	Cons. Round 5	1	F	3-2	Annalee	Avina	Mt. Whitney HS	Isabella	Mandonado	Avenal HS
+girls	110	612	Cons. Round 5	1	F	11-5	Dezir	Juaregui	Roosevelt HS	Alina	Espinola	Chowchilla High School
+girls	110	665	Cons. Semi	1	F	13-2	Samantha	Guzman	Coalinga HS	Annalee	Avina	Mt. Whitney HS
+girls	110	681	1st Place Match	0	F	1-3	Charlie	Kuntz	Liberty HS	Barbara	Velazquez	Woodlake
+girls	110	682	3rd Place Match	1	F	3-0	Destiny	Morales	Dinuba HS	Samantha	Guzman	Coalinga HS
+girls	115	63	Champ. Round 1	0	F	3-0	Stephanie	Cervantes	Delano HS	Julissa	Peters	Coalinga HS
+girls	115	74	Champ. Round 1	0	F	7-0	Jillian	Morris	Mt. Whitney HS	Paris	Lefay	Justin Garza HS
+girls	115	75	Champ. Round 1	0	FF	0-0	Kaitlyn	Rios	Mission Oak	Lilly	Ramirez	Edison HS
+girls	115	76	Champ. Round 1	0	F	6-1	Elizabeth	Gomez	Chowchilla High School	Andrea	Morales	Edison HS
+girls	115	77	Champ. Round 1	0	F	3-1	Angelina	Avina	Liberty HS	Valerie	Hubbard	Atascadero
+girls	115	78	Champ. Round 1	0	M	17-4	Elizabeth	Carrillo	Central East	Emery	Gill	Liberty HS
+girls	115	222	Cons. Round 1	1	F	11-10	Paris	Lefay	Justin Garza HS	Julissa	Peters	Coalinga HS
+girls	115	237	Quarterfinal	0	D	8-5	Stephanie	Cervantes	Delano HS	Jillian	Morris	Mt. Whitney HS
+girls	115	238	Quarterfinal	0	F	3-0	Kaitlyn	Rios	Mission Oak	Grace	Cunninghame	North HS
+girls	115	239	Quarterfinal	0	T	20-5	Elizabeth	Gomez	Chowchilla High School	Angelina	Avina	Liberty HS
+girls	115	240	Quarterfinal	0	F	3-0	Elizabeth	Carrillo	Central East	Lesley	Cervantes	Delano HS
+girls	115	241	Cons. Round 1	1	F	3-0	Andrea	Morales	Edison HS	Valerie	Hubbard	Atascadero
+girls	115	345	Cons. Round 2	1	F	12-2	Lesley	Cervantes	Delano HS	Paris	Lefay	Justin Garza HS
+girls	115	346	Cons. Round 2	1	FF	0-0	Angelina	Avina	Liberty HS	Lilly	Ramirez	Edison HS
+girls	115	347	Cons. Round 2	1	F	0-0	Andrea	Morales	Edison HS	Grace	Cunninghame	North HS
+girls	115	348	Cons. Round 2	1	F	17-3	Jillian	Morris	Mt. Whitney HS	Emery	Gill	Liberty HS
+girls	115	473	Semifinal	0	F	3-0	Stephanie	Cervantes	Delano HS	Kaitlyn	Rios	Mission Oak
+girls	115	474	Semifinal	0	M	9-1	Elizabeth	Gomez	Chowchilla High School	Elizabeth	Carrillo	Central East
+girls	115	475	Cons. Round 3	1	F	8-7	Lesley	Cervantes	Delano HS	Angelina	Avina	Liberty HS
+girls	115	476	Cons. Round 3	1	F	3-0	Jillian	Morris	Mt. Whitney HS	Andrea	Morales	Edison HS
+girls	115	563	Cons. Semi	1	F	7-0	Lesley	Cervantes	Delano HS	Kaitlyn	Rios	Mission Oak
+girls	115	564	Cons. Semi	1	F	3-0	Jillian	Morris	Mt. Whitney HS	Elizabeth	Carrillo	Central East
+girls	115	635	1st Place Match	0	D	10-4	Elizabeth	Gomez	Chowchilla High School	Stephanie	Cervantes	Delano HS
+girls	115	636	3rd Place Match	1	D	12-6	Jillian	Morris	Mt. Whitney HS	Lesley	Cervantes	Delano HS
+girls	120	80	Champ. Round 1	0	F	3-0	Jocelyn	Rivas	Chowchilla High School	Giselle	Padilla	Mission Oak
+girls	120	82	Champ. Round 1	0	F	3-0	Shy	Rodeen	Liberty HS	Damaryee	Garcia	Delano HS
+girls	120	83	Champ. Round 1	0	F	7-3	Aislin	Perez	Delano HS	Valerie	Gallardo	East Bakersfield
+girls	120	242	Quarterfinal	0	F	6-0	Scarlett	Doyle	Liberty HS	Mallory	Bordan	Atascadero
+girls	120	243	Quarterfinal	0	F	3-0	Jocelyn	Rivas	Chowchilla High School	Chitvir	Kaur	Liberty HS
+girls	120	244	Quarterfinal	0	F	14-0	Shy	Rodeen	Liberty HS	Miriam	Herevia	Dinuba HS
+girls	120	245	Quarterfinal	0	F	0-0	Janelle	Valencia	Woodlake	Aislin	Perez	Delano HS
+girls	120	350	Cons. Round 2	1	F	0-0	Miriam	Herevia	Dinuba HS	Giselle	Padilla	Mission Oak
+girls	120	351	Cons. Round 2	1	F	6-1	Damaryee	Garcia	Delano HS	Chitvir	Kaur	Liberty HS
+girls	120	352	Cons. Round 2	1	F	0-0	Mallory	Bordan	Atascadero	Valerie	Gallardo	East Bakersfield
+girls	120	477	Semifinal	0	F	9-1	Scarlett	Doyle	Liberty HS	Jocelyn	Rivas	Chowchilla High School
+girls	120	478	Semifinal	0	F	3-0	Janelle	Valencia	Woodlake	Shy	Rodeen	Liberty HS
+girls	120	479	Cons. Round 3	1	F	3-0	Miriam	Herevia	Dinuba HS	Aislin	Perez	Delano HS
+girls	120	480	Cons. Round 3	1	F	6-0	Mallory	Bordan	Atascadero	Damaryee	Garcia	Delano HS
+girls	120	565	Cons. Semi	1	INJ	0-0	Jocelyn	Rivas	Chowchilla High School	Miriam	Herevia	Dinuba HS
+girls	120	566	Cons. Semi	1	F	9-2	Mallory	Bordan	Atascadero	Shy	Rodeen	Liberty HS
+girls	120	637	1st Place Match	0	F	5-0	Scarlett	Doyle	Liberty HS	Janelle	Valencia	Woodlake
+girls	120	638	3rd Place Match	1	D	14-11	Mallory	Bordan	Atascadero	Jocelyn	Rivas	Chowchilla High School
+girls	125	21	Champ. Round 1	0	F	3-0	Nahela	Jameleddin	Corcoran HS	Sofia	Aguilar	Fowler HS
+girls	125	23	Champ. Round 1	0	F	10-6	Penelope	Dean	Liberty HS	Savanna	Venegas	Roosevelt HS
+girls	125	24	Champ. Round 1	0	F	11-1	Audrey	Reta	Mt. Whitney HS	Belen	Noemi Villanueva Torres	North HS
+girls	125	25	Champ. Round 1	0	F	3-0	Miley	Sanchez	Edison HS	Jocelyn	Alarcon	Strathmore HS
+girls	125	26	Champ. Round 1	0	T	16-0	Yaneli	Castelan	Coalinga HS	Renae	Payne	Mission Oak
+girls	125	175	Champ. Round 2	0	M	16-5	Cierrah	Star Pascual-Ayala	Edison HS	Nahela	Jameleddin	Corcoran HS
+girls	125	176	Champ. Round 2	0	F	3-6	Liliana	Perez	Granite Hills HS	Marley	Frieson	Mission Oak
+girls	125	177	Champ. Round 2	0	FF	0-0	Shayla	Suarez	Dinuba HS	April	Ojeda	Delano HS
+girls	125	178	Champ. Round 2	0	F	3-0	Amelia	Strambi	Kingsburg HS	Penelope	Dean	Liberty HS
+girls	125	179	Champ. Round 2	0	F	6-2	Audrey	Reta	Mt. Whitney HS	Briana	Mayoral	Fowler HS
+girls	125	180	Champ. Round 2	0	F	6-1	Adilene	Moreno	Mt. Whitney HS	Dulce	Miranda	Delano HS
+girls	125	181	Champ. Round 2	0	F	6-1	Brooklyn	Philipps	Coalinga HS	Everly	Bardonnex	Mission Oak
+girls	125	182	Champ. Round 2	0	F	13-1	Yaneli	Castelan	Coalinga HS	Miley	Sanchez	Edison HS
+girls	125	183	Cons. Round 1	1	F	3-0	Renae	Payne	Mission Oak	Jocelyn	Alarcon	Strathmore HS
+girls	125	304	Cons. Round 2	1	F	3-0	Miley	Sanchez	Edison HS	Sofia	Aguilar	Fowler HS
+girls	125	306	Cons. Round 2	1	F	3-0	Savanna	Venegas	Roosevelt HS	Briana	Mayoral	Fowler HS
+girls	125	307	Cons. Round 2	1	F	5-0	Penelope	Dean	Liberty HS	Belen	Noemi Villanueva Torres	North HS
+girls	125	308	Cons. Round 2	1	F	3-0	Nahela	Jameleddin	Corcoran HS	Renae	Payne	Mission Oak
+girls	125	429	Quarterfinal	0	F	3-0	Cierrah	Star Pascual-Ayala	Edison HS	Liliana	Perez	Granite Hills HS
+girls	125	430	Quarterfinal	0	F	3-0	Amelia	Strambi	Kingsburg HS	Shayla	Suarez	Dinuba HS
+girls	125	431	Quarterfinal	0	D	10-7	Adilene	Moreno	Mt. Whitney HS	Audrey	Reta	Mt. Whitney HS
+girls	125	432	Quarterfinal	0	F	3-0	Yaneli	Castelan	Coalinga HS	Brooklyn	Philipps	Coalinga HS
+girls	125	433	Cons. Round 3	1	F	3-0	Miley	Sanchez	Edison HS	Everly	Bardonnex	Mission Oak
+girls	125	434	Cons. Round 3	1	F	13-2	Dulce	Miranda	Delano HS	Savanna	Venegas	Roosevelt HS
+girls	125	435	Cons. Round 3	1	FF	0-0	Penelope	Dean	Liberty HS	April	Ojeda	Delano HS
+girls	125	436	Cons. Round 3	1	F	3-0	Nahela	Jameleddin	Corcoran HS	Marley	Frieson	Mission Oak
+girls	125	541	Cons. Round 4	1	F	3-0	Miley	Sanchez	Edison HS	Shayla	Suarez	Dinuba HS
+girls	125	542	Cons. Round 4	1	F	5-0	Dulce	Miranda	Delano HS	Liliana	Perez	Granite Hills HS
+girls	125	543	Cons. Round 4	1	F	6-0	Penelope	Dean	Liberty HS	Brooklyn	Philipps	Coalinga HS
+girls	125	544	Cons. Round 4	1	F	7-0	Nahela	Jameleddin	Corcoran HS	Audrey	Reta	Mt. Whitney HS
+girls	125	613	Semifinal	0	D	9-6	Amelia	Strambi	Kingsburg HS	Cierrah	Star Pascual-Ayala	Edison HS
+girls	125	614	Semifinal	0	F	7-0	Yaneli	Castelan	Coalinga HS	Adilene	Moreno	Mt. Whitney HS
+girls	125	615	Cons. Round 5	1	F	3-0	Miley	Sanchez	Edison HS	Dulce	Miranda	Delano HS
+girls	125	616	Cons. Round 5	1	F	3-0	Nahela	Jameleddin	Corcoran HS	Penelope	Dean	Liberty HS
+girls	125	667	Cons. Semi	1	FF	0-0	Adilene	Moreno	Mt. Whitney HS	Miley	Sanchez	Edison HS
+girls	125	683	1st Place Match	0	F	9-2	Yaneli	Castelan	Coalinga HS	Amelia	Strambi	Kingsburg HS
+girls	125	684	3rd Place Match	1	F	3-0	Cierrah	Star Pascual-Ayala	Edison HS	Adilene	Moreno	Mt. Whitney HS
+girls	130	84	Champ. Round 1	0	F	3-0	Mila	Melgoza	Liberty HS	Mileydi	Rodriguez Zarate	Justin Garza HS
+girls	130	85	Champ. Round 1	0	F	3-0	Ryley	Lawson	Strathmore HS	Mila	Lopez	Fowler HS
+girls	130	86	Champ. Round 1	0	F	5-0	Gabrielle	Payne	Mission Oak	Karla	Juarez	East Bakersfield
+girls	130	88	Champ. Round 1	0	F	3-0	Aubrey	Flores	Mission Oak	Emmyrie	Padilla	Mt. Whitney HS
+girls	130	89	Champ. Round 1	0	F	8-1	Cristal	Gonzalez	Avenal HS	Emzlee	Cabera	Tulare Union
+girls	130	247	Quarterfinal	0	F	9-2	Mila	Melgoza	Liberty HS	Ryley	Lawson	Strathmore HS
+girls	130	248	Quarterfinal	0	F	3-0	Gabrielle	Payne	Mission Oak	Julianna	Eckert	Central East
+girls	130	249	Quarterfinal	0	F	3-0	Aubrey	Flores	Mission Oak	Xochild	Ortega	Fowler HS
+girls	130	250	Quarterfinal	0	F	4-3	Cristal	Gonzalez	Avenal HS	Sophia	Vera	Liberty HS
+girls	130	251	Cons. Round 1	1	F	3-0	Mileydi	Rodriguez Zarate	Justin Garza HS	Mila	Lopez	Fowler HS
+girls	130	353	Cons. Round 2	1	F	3-0	Mileydi	Rodriguez Zarate	Justin Garza HS	Sophia	Vera	Liberty HS
+girls	130	354	Cons. Round 2	1	F	3-0	Karla	Juarez	East Bakersfield	Xochild	Ortega	Fowler HS
+girls	130	355	Cons. Round 2	1	F	3-0	Julianna	Eckert	Central East	Emmyrie	Padilla	Mt. Whitney HS
+girls	130	356	Cons. Round 2	1	F	3-0	Emzlee	Cabera	Tulare Union	Ryley	Lawson	Strathmore HS
+girls	130	481	Semifinal	0	M	10-2	Mila	Melgoza	Liberty HS	Gabrielle	Payne	Mission Oak
+girls	130	482	Semifinal	0	F	7-0	Cristal	Gonzalez	Avenal HS	Aubrey	Flores	Mission Oak
+girls	130	483	Cons. Round 3	1	F	1-6	Karla	Juarez	East Bakersfield	Mileydi	Rodriguez Zarate	Justin Garza HS
+girls	130	484	Cons. Round 3	1	F	5-3	Julianna	Eckert	Central East	Emzlee	Cabera	Tulare Union
+girls	130	567	Cons. Semi	1	F	12-0	Gabrielle	Payne	Mission Oak	Karla	Juarez	East Bakersfield
+girls	130	568	Cons. Semi	1	F	0-3	Julianna	Eckert	Central East	Aubrey	Flores	Mission Oak
+girls	130	639	1st Place Match	0	F	2-1	Mila	Melgoza	Liberty HS	Cristal	Gonzalez	Avenal HS
+girls	130	640	3rd Place Match	1	F	3-0	Gabrielle	Payne	Mission Oak	Julianna	Eckert	Central East
+girls	135	90	Champ. Round 1	0	FF	0-0	Jaymee	Delsid	Kingsburg HS	Itzel	Gallegos Torres	Edison HS
+girls	135	91	Champ. Round 1	0	F	7-0	Addisyn	Masullo	Atascadero	Karina	Lugo	Mt. Whitney HS
+girls	135	92	Champ. Round 1	0	FF	0-0	Analeah	Macias	Parlier HS	Audrienna	Pascual-Ayala	Edison HS
+girls	135	93	Champ. Round 1	0	F	3-0	Olivia	Watts	Liberty HS	Esemeralda	Cano	Avenal HS
+girls	135	254	Quarterfinal	0	F	5-0	Jasell	Hernandez	Mt. Whitney HS	Jaymee	Delsid	Kingsburg HS
+girls	135	255	Quarterfinal	0	F	7-0	Addisyn	Masullo	Atascadero	Analeah	Macias	Parlier HS
+girls	135	256	Quarterfinal	0	F	3-0	Olivia	Watts	Liberty HS	Madison	Cook-Sotelo	Justin Garza HS
+girls	135	257	Cons. Round 1	1	FF	0-0	Karina	Lugo	Mt. Whitney HS	Audrienna	Pascual-Ayala	Edison HS
+girls	135	357	Cons. Round 2	1	FF	0-0	Analeah	Macias	Parlier HS	Itzel	Gallegos Torres	Edison HS
+girls	135	358	Cons. Round 2	1	F	3-0	Jaymee	Delsid	Kingsburg HS	Karina	Lugo	Mt. Whitney HS
+girls	135	359	Cons. Round 2	1	F	3-0	Galilea	Vargas	Delhi HS	Esemeralda	Cano	Avenal HS
+girls	135	485	Semifinal	0	T	21-4	Jasell	Hernandez	Mt. Whitney HS	Calysta	Irving	Hanford West HS
+girls	135	486	Semifinal	0	F	10-1	Addisyn	Masullo	Atascadero	Olivia	Watts	Liberty HS
+girls	135	487	Cons. Round 3	1	F	6-0	Madison	Cook-Sotelo	Justin Garza HS	Analeah	Macias	Parlier HS
+girls	135	488	Cons. Round 3	1	F	5-2	Jaymee	Delsid	Kingsburg HS	Galilea	Vargas	Delhi HS
+girls	135	569	Cons. Semi	1	F	3-1	Calysta	Irving	Hanford West HS	Madison	Cook-Sotelo	Justin Garza HS
+girls	135	570	Cons. Semi	1	F	3-0	Olivia	Watts	Liberty HS	Jaymee	Delsid	Kingsburg HS
+girls	135	641	1st Place Match	0	M	16-5	Addisyn	Masullo	Atascadero	Jasell	Hernandez	Mt. Whitney HS
+girls	135	642	3rd Place Match	1	F	9-4	Olivia	Watts	Liberty HS	Calysta	Irving	Hanford West HS
+girls	140	94	Champ. Round 1	0	F	2-3	Alizza	Jimenez	Liberty HS	Farrah	Mayo	Tulare Union
+girls	140	95	Champ. Round 1	0	F	3-0	Eileen	Iribe	Mission Oak	Karina	Sanchez	Mt. Whitney HS
+girls	140	96	Champ. Round 1	0	F	4-3	Genavvi	Gonzalez	East Bakersfield	Annabelle	Perez	Tulare Union
+girls	140	97	Champ. Round 1	0	F	3-0	Karla	Garcia	Granite Hills HS	Areidy	Cuevas	Avenal HS
+girls	140	98	Champ. Round 1	0	F	3-0	Justine	Jaime	Atascadero	Jasmine	McClain	Coalinga HS
+girls	140	99	Champ. Round 1	0	F	8-0	Kindle	Birdwell	Strathmore HS	Vela	Avina	Tulare Union
+girls	140	100	Champ. Round 1	0	F	3-0	Nevaeh	Cervantes	Coalinga HS	London	Lefay	Justin Garza HS
+girls	140	258	Quarterfinal	0	F	3-0	Alizza	Jimenez	Liberty HS	Saidi	Garcia	Delano HS
+girls	140	259	Quarterfinal	0	F	6-1	Genavvi	Gonzalez	East Bakersfield	Eileen	Iribe	Mission Oak
+girls	140	260	Quarterfinal	0	F	7-1	Justine	Jaime	Atascadero	Karla	Garcia	Granite Hills HS
+girls	140	261	Quarterfinal	0	F	9-5	Nevaeh	Cervantes	Coalinga HS	Kindle	Birdwell	Strathmore HS
+girls	140	262	Cons. Round 1	1	F	7-0	Annabelle	Perez	Tulare Union	Karina	Sanchez	Mt. Whitney HS
+girls	140	263	Cons. Round 1	1	F	6-0	Jasmine	McClain	Coalinga HS	Areidy	Cuevas	Avenal HS
+girls	140	264	Cons. Round 1	1	F	3-0	London	Lefay	Justin Garza HS	Vela	Avina	Tulare Union
+girls	140	360	Cons. Round 2	1	F	3-0	Farrah	Mayo	Tulare Union	Kindle	Birdwell	Strathmore HS
+girls	140	361	Cons. Round 2	1	F	6-1	Annabelle	Perez	Tulare Union	Karla	Garcia	Granite Hills HS
+girls	140	362	Cons. Round 2	1	F	6-6	Eileen	Iribe	Mission Oak	Jasmine	McClain	Coalinga HS
+girls	140	363	Cons. Round 2	1	F	3-0	Saidi	Garcia	Delano HS	London	Lefay	Justin Garza HS
+girls	140	489	Semifinal	0	F	6-3	Alizza	Jimenez	Liberty HS	Genavvi	Gonzalez	East Bakersfield
+girls	140	490	Semifinal	0	F	3-0	Justine	Jaime	Atascadero	Nevaeh	Cervantes	Coalinga HS
+girls	140	491	Cons. Round 3	1	F	3-0	Farrah	Mayo	Tulare Union	Annabelle	Perez	Tulare Union
+girls	140	492	Cons. Round 3	1	F	3-0	Saidi	Garcia	Delano HS	Eileen	Iribe	Mission Oak
+girls	140	571	Cons. Semi	1	F	8-15	Farrah	Mayo	Tulare Union	Genavvi	Gonzalez	East Bakersfield
+girls	140	572	Cons. Semi	1	F	8-7	Nevaeh	Cervantes	Coalinga HS	Saidi	Garcia	Delano HS
+girls	140	643	1st Place Match	0	F	0-3	Alizza	Jimenez	Liberty HS	Justine	Jaime	Atascadero
+girls	140	644	3rd Place Match	1	F	0-0	Nevaeh	Cervantes	Coalinga HS	Farrah	Mayo	Tulare Union
+girls	145	101	Champ. Round 1	0	F	3-0	Paisley	Blanquett	Liberty HS	Maria	Diaz	East Bakersfield
+girls	145	102	Champ. Round 1	0	F	10-4	Alani	Naranjo	Delhi HS	Shirley	Oliveras	Roosevelt HS
+girls	145	265	Quarterfinal	0	F	3-0	Paisley	Blanquett	Liberty HS	Alani	Naranjo	Delhi HS
+girls	145	266	Quarterfinal	0	F	4-7	Naomi	Rivera	Delhi HS	Arlene	Moso	Mission Oak
+girls	145	267	Quarterfinal	0	F	3-0	Skyler	Anderson	Mission Oak	Julianna	Gonzalez	Delhi HS
+girls	145	268	Quarterfinal	0	F	0-0	Joy	Velaquez	Liberty HS	Gyselle	Gonzalez	Delano HS
+girls	145	270	Cons. Round 1	1	F	3-0	Shirley	Oliveras	Roosevelt HS	Maria	Diaz	East Bakersfield
+girls	145	364	Cons. Round 2	1	F	4-3	Gyselle	Gonzalez	Delano HS	Shirley	Oliveras	Roosevelt HS
+girls	145	493	Semifinal	0	F	5-2	Paisley	Blanquett	Liberty HS	Naomi	Rivera	Delhi HS
+girls	145	494	Semifinal	0	F	10-3	Joy	Velaquez	Liberty HS	Skyler	Anderson	Mission Oak
+girls	145	495	Cons. Round 3	1	F	2-3	Gyselle	Gonzalez	Delano HS	Julianna	Gonzalez	Delhi HS
+girls	145	496	Cons. Round 3	1	FF	0-0	Arlene	Moso	Mission Oak	Alani	Naranjo	Delhi HS
+girls	145	573	Cons. Semi	1	F	8-3	Naomi	Rivera	Delhi HS	Gyselle	Gonzalez	Delano HS
+girls	145	574	Cons. Semi	1	F	3-1	Skyler	Anderson	Mission Oak	Arlene	Moso	Mission Oak
+girls	145	645	1st Place Match	0	F	3-0	Paisley	Blanquett	Liberty HS	Joy	Velaquez	Liberty HS
+girls	145	646	3rd Place Match	1	F	6-6	Skyler	Anderson	Mission Oak	Naomi	Rivera	Delhi HS
+girls	155	103	Champ. Round 1	0	F	3-3	Donna	Torres	Corcoran HS	Christy	Capilla	Central East
+girls	155	104	Champ. Round 1	0	F	6-14	Violet	Sinnock	Liberty HS	Faleonovalola	Afutiti-Laumau	Mt. Whitney HS
+girls	155	105	Champ. Round 1	0	F	2-0	Prisma	Pacheco	Mission Oak	Fernanda	Salazar	Liberty HS
+girls	155	107	Champ. Round 1	0	F	3-0	Amaya	Musquez	North HS	Camila	Melendez	Mission Oak
+girls	155	108	Champ. Round 1	0	F	5-0	Caliyah	Gray	Roosevelt HS	Maria	Linan	Mission Oak
+girls	155	109	Champ. Round 1	0	F	7-4	Jayde	Dominguez	Corcoran HS	Martinez	Alondra	Strathmore HS
+girls	155	269	Quarterfinal	0	F	4-7	Donna	Torres	Corcoran HS	Violet	Sinnock	Liberty HS
+girls	155	270	Quarterfinal	0	T	23-5	Prisma	Pacheco	Mission Oak	Iris	Peralta	Coalinga HS
+girls	155	271	Quarterfinal	0	F	3-0	Amaya	Musquez	North HS	Lesly	Tostado	Avenal HS
+girls	155	272	Quarterfinal	0	F	3-0	Jayde	Dominguez	Corcoran HS	Caliyah	Gray	Roosevelt HS
+girls	155	273	Cons. Round 1	1	F	9-7	Christy	Capilla	Central East	Faleonovalola	Afutiti-Laumau	Mt. Whitney HS
+girls	155	275	Cons. Round 1	1	F	3-0	Martinez	Alondra	Strathmore HS	Maria	Linan	Mission Oak
+girls	155	366	Cons. Round 2	1	F	3-0	Caliyah	Gray	Roosevelt HS	Christy	Capilla	Central East
+girls	155	367	Cons. Round 2	1	F	6-0	Fernanda	Salazar	Liberty HS	Lesly	Tostado	Avenal HS
+girls	155	368	Cons. Round 2	1	F	7-0	Iris	Peralta	Coalinga HS	Camila	Melendez	Mission Oak
+girls	155	369	Cons. Round 2	1	F	10-4	Martinez	Alondra	Strathmore HS	Violet	Sinnock	Liberty HS
+girls	155	497	Semifinal	0	F	3-0	Prisma	Pacheco	Mission Oak	Donna	Torres	Corcoran HS
+girls	155	498	Semifinal	0	M	14-4	Amaya	Musquez	North HS	Jayde	Dominguez	Corcoran HS
+girls	155	499	Cons. Round 3	1	F	3-0	Caliyah	Gray	Roosevelt HS	Fernanda	Salazar	Liberty HS
+girls	155	500	Cons. Round 3	1	F	2-3	Martinez	Alondra	Strathmore HS	Iris	Peralta	Coalinga HS
+girls	155	575	Cons. Semi	1	F	3-0	Donna	Torres	Corcoran HS	Caliyah	Gray	Roosevelt HS
+girls	155	576	Cons. Semi	1	F	3-0	Martinez	Alondra	Strathmore HS	Jayde	Dominguez	Corcoran HS
+girls	155	647	1st Place Match	0	T	16-1	Amaya	Musquez	North HS	Prisma	Pacheco	Mission Oak
+girls	155	648	3rd Place Match	1	D	7-4	Martinez	Alondra	Strathmore HS	Donna	Torres	Corcoran HS
+girls	170	110	Champ. Round 1	0	F	5-6	Rivers	Vanity	Edison HS	Meng	Xu	Liberty HS
+girls	170	112	Champ. Round 1	0	F	2-6	Jasmine	Aguilar	Roosevelt HS	Serenity	Veracruz	Mission Oak
+girls	170	113	Champ. Round 1	0	F	3-0	Angelica	Gaona	Mission Oak	Aryel	Harris	East Bakersfield
+girls	170	114	Champ. Round 1	0	F	0-0	Ally	Brown	Mission Oak	Jasmine	Castanada	Justin Garza HS
+girls	170	276	Quarterfinal	0	F	3-0	Rivers	Vanity	Edison HS	Harper	Mendonsa	Mission Oak
+girls	170	278	Quarterfinal	0	F	7-0	Angelica	Gaona	Mission Oak	Lore	Ortega	Roosevelt HS
+girls	170	371	Cons. Round 2	1	F	4-0	Lore	Ortega	Roosevelt HS	Serenity	Veracruz	Mission Oak
+girls	170	373	Cons. Round 2	1	F	3-0	Harper	Mendonsa	Mission Oak	Jasmine	Castanada	Justin Garza HS
+girls	170	501	Semifinal	0	F	5-0	Rivers	Vanity	Edison HS	Jasmine	Aguilar	Roosevelt HS
+girls	170	502	Semifinal	0	F	3-0	Angelica	Gaona	Mission Oak	Ally	Brown	Mission Oak
+girls	170	503	Cons. Round 3	1	F	7-0	Meng	Xu	Liberty HS	Lore	Ortega	Roosevelt HS
+girls	170	504	Cons. Round 3	1	F	12-0	Harper	Mendonsa	Mission Oak	Aryel	Harris	East Bakersfield
+girls	170	577	Cons. Semi	1	MF	0-0	Meng	Xu	Liberty HS	Jasmine	Aguilar	Roosevelt HS
+girls	170	578	Cons. Semi	1	F	3-1	Ally	Brown	Mission Oak	Harper	Mendonsa	Mission Oak
+girls	170	649	1st Place Match	0	F	2-7	Angelica	Gaona	Mission Oak	Rivers	Vanity	Edison HS
+girls	170	650	3rd Place Match	1	M	14-1	Meng	Xu	Liberty HS	Ally	Brown	Mission Oak
+girls	190	98	Champ. Round 1	0	F	3-0	Unika	Hernandez	Fowler HS	Skyaila	Brannon	Coalinga HS
+girls	190	258	Quarterfinal	0	F	10-0	Silvia	Gomez	Mission Oak	Bethany	Briseno	Parlier HS
+girls	190	259	Quarterfinal	0	FF	0-0	Jillian	Uzzi	Atascadero	Jayla	Virjin	Coalinga HS
+girls	190	260	Quarterfinal	0	F	4-4	Unika	Hernandez	Fowler HS	Valerie	Cerda	Corcoran HS
+girls	190	261	Quarterfinal	0	FF	0-0	Aubrianna	Ibarra	Mission Oak	Jaylene	Loza	Liberty High School
+girls	190	341	Cons. Round 2	1	FF	0-0	Skyaila	Brannon	Coalinga HS	Jayla	Virjin	Coalinga HS
+girls	190	476	Semifinal	0	F	6-0	Silvia	Gomez	Mission Oak	Jillian	Uzzi	Atascadero
+girls	190	477	Semifinal	0	F	3-0	Unika	Hernandez	Fowler HS	Aubrianna	Ibarra	Mission Oak
+girls	190	478	Cons. Round 3	1	F	0-2	Jaylene	Loza	Liberty High School	Valerie	Cerda	Corcoran HS
+girls	190	479	Cons. Round 3	1	F	3-0	Bethany	Briseno	Parlier HS	Skyaila	Brannon	Coalinga HS
+girls	190	552	Cons. Semi	1	F	7-0	Jillian	Uzzi	Atascadero	Jaylene	Loza	Liberty High School
+girls	190	553	Cons. Semi	1	F	6-1	Bethany	Briseno	Parlier HS	Aubrianna	Ibarra	Mission Oak
+girls	190	626	1st Place Match	0	F	7-0	Silvia	Gomez	Mission Oak	Unika	Hernandez	Fowler HS
+girls	190	627	3rd Place Match	1	F	3-0	Bethany	Briseno	Parlier HS	Jillian	Uzzi	Atascadero
+girls	235	118	Quarterfinal	0	D	7-3	Sadie	Lopez	Mt. Whitney HS	Ruby	Valencia	Delhi HS
+girls	235	119	Quarterfinal	0	F	3-0	Emma	Coots	Liberty HS	Abigail	Johns	North HS
+girls	235	312	Semifinal	0	F	4-0	Sadie	Lopez	Mt. Whitney HS	Cassie	Carrillo	Corcoran HS
+girls	235	313	Semifinal	0	F	6-2	Emma	Coots	Liberty HS	Emily	Cano	Parlier HS
+girls	235	511	Cons. Semi	1	F	2-0	Ruby	Valencia	Delhi HS	Emily	Cano	Parlier HS
+girls	235	512	Cons. Semi	1	F	3-0	Abigail	Johns	North HS	Cassie	Carrillo	Corcoran HS
+girls	235	583	1st Place Match	0	F	6-0	Sadie	Lopez	Mt. Whitney HS	Emma	Coots	Liberty HS
+girls	235	584	3rd Place Match	1	F	3-3	Ruby	Valencia	Delhi HS	Abigail	Johns	North HS

@@ -1,0 +1,520 @@
+# event: BOYS 52nd Annual Green and Gold (San Marin High School, Novato)
+# date: 2026-12-12
+# source: flowrestling event-hub 16214969, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+# note: classes ran 1 lb over (growth allowance); mapped to the standard class
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106		1st Place Match	0	D	9-4	Andres	Yebra	Middletown	Gianni	Interdonato	Concord
+boys	106		3rd Place Match	1	D	4-3	Uriah	Hov	Arroyo  (San Lorenzo)	Urijah	Benson	Antelope
+boys	106		5th Place Match	1	D	10-8	Enzo	Lometti	Abraham Lincoln (San Fran)	Gabriel	Visaya	College Park
+boys	106		Cons. Round 4	1	F	2-12	Kai	Sooy	Middletown	Gavin	Joves	Heritage  (Brentwood)
+boys	106		Cons. Round 4	1	T	16-1	Uriah	Hov	Arroyo  (San Lorenzo)	Gabriel	Visaya	College Park
+boys	106		Cons. Round 4	1	T	17-0	Urijah	Benson	Antelope	Enzo	Lometti	Abraham Lincoln (San Fran)
+boys	106		Semifinal	0	F	13-1	Gianni	Interdonato	Concord	Enzo	Lometti	Abraham Lincoln (San Fran)
+boys	106		Semifinal	0	D	15-10	Andres	Yebra	Middletown	Uriah	Hov	Arroyo  (San Lorenzo)
+boys	106		Quarterfinal	0	F	3-0	Gianni	Interdonato	Concord	Ayden	Villarreal	Napa
+boys	106		Quarterfinal	0	F	10-17	Enzo	Lometti	Abraham Lincoln (San Fran)	Gabriel	Visaya	College Park
+boys	106		Quarterfinal	0	D	5-1	Andres	Yebra	Middletown	Ethan	Hieserich	Cloverdale
+boys	106		Quarterfinal	0	D	10-6	Uriah	Hov	Arroyo  (San Lorenzo)	Urijah	Benson	Antelope
+boys	106		Cons. Round 3	1	F	2-6	Kai	Sooy	Middletown	Carter	Pearce	San Marin
+boys	106		Cons. Round 3	1	F	5-1	Gabriel	Visaya	College Park	Ayden	Villarreal	Napa
+boys	106		Cons. Round 3	1	D	6-3	Urijah	Benson	Antelope	Ethan	Hieserich	Cloverdale
+boys	106		Champ. Round 2	0	F	13-1	Andres	Yebra	Middletown	Kai	Sooy	Middletown
+boys	106		Champ. Round 2	0	F	7-0	Ethan	Hieserich	Cloverdale	Carter	Pearce	San Marin
+boys	106		Champ. Round 2	0	F	3-0	Urijah	Benson	Antelope	Gavin	Joves	Heritage  (Brentwood)
+boys	113		1st Place Match	0	F	18-4	Kyle	Benson II	Antelope	Jacob	Gonzales	College Park
+boys	113		Consolation 1st	1	T	20-4	Colby	Ung	Mills	Casey	Cerletti	Napa
+boys	113		3rd Place Match	1	M	14-2	Braylen	Lua	Ukiah	Troy	Dalton	Montgomery  Santa Rosa
+boys	113		5th Place Match	1	T	19-4	Julian	Medrano Rodriguez	Healdsburg	Colbin	Gonzalez-Matthews	George Washington
+boys	113		Cons. Round 4	1	F	9-1	Colby	Ung	Mills	Zachary	Briggs	Abraham Lincoln (San Fran)
+boys	113		Cons. Round 4	1	F	7-0	Braylen	Lua	Ukiah	Julian	Medrano Rodriguez	Healdsburg
+boys	113		Cons. Round 4	1	F	7-0	Troy	Dalton	Montgomery  Santa Rosa	Colbin	Gonzalez-Matthews	George Washington
+boys	113		Semifinal	0	F	10-0	Jacob	Gonzales	College Park	Colbin	Gonzalez-Matthews	George Washington
+boys	113		Semifinal	0	M	10-1	Kyle	Benson II	Antelope	Braylen	Lua	Ukiah
+boys	113		Quarterfinal	0	T	18-3	Jacob	Gonzales	College Park	Julian	Medrano Rodriguez	Healdsburg
+boys	113		Quarterfinal	0	F	3-0	Colbin	Gonzalez-Matthews	George Washington	Micah	Reef	Heritage  (Brentwood)
+boys	113		Quarterfinal	0	F	7-0	Braylen	Lua	Ukiah	Vogen	Bicomong	Heritage  (Brentwood)
+boys	113		Quarterfinal	0	F	7-0	Kyle	Benson II	Antelope	Troy	Dalton	Montgomery  Santa Rosa
+boys	113		Cons. Round 3	1	F	2-3	Julian	Medrano Rodriguez	Healdsburg	Micah	Reef	Heritage  (Brentwood)
+boys	113		Cons. Round 3	1	F	17-5	Troy	Dalton	Montgomery  Santa Rosa	Vogen	Bicomong	Heritage  (Brentwood)
+boys	113		Champ. Round 2	0	F	3-1	Julian	Medrano Rodriguez	Healdsburg	Zachary	Briggs	Abraham Lincoln (San Fran)
+boys	113		Champ. Round 2	0	F	8-0	Colbin	Gonzalez-Matthews	George Washington	Colby	Ung	Mills
+boys	113		Champ. Round 2	0	F	3-0	Troy	Dalton	Montgomery  Santa Rosa	Casey	Cerletti	Napa
+boys	120		1st Place Match	0	M	17-4	Emilio	Nava	Windsor	Xavier	Yebra	Middletown
+boys	120		Consolation 1st	1	F	1-7	Adrian	Carmona	Alhambra  (Martinez)	Elias	Asprer	Novato
+boys	120		3rd Place Match	1	D	8-7	Cash	Sparks	Antelope	YahShuah	Tuliao	Sacred Heart Cathedral Prep
+boys	120		5th Place Match	1	F	0-0	Rylan	Lancin	George Washington	Oronald	Lee	Arroyo  (San Lorenzo)
+boys	120		Cons. Round 4	1	F	9-0	Adrian	Carmona	Alhambra  (Martinez)	Oliver	Ward	Northgate
+boys	120		Cons. Round 4	1	F	18-13	Elias	Asprer	Novato	Matthew	Nakasu	Mills
+boys	120		Cons. Round 4	1	D	10-3	YahShuah	Tuliao	Sacred Heart Cathedral Prep	Oronald	Lee	Arroyo  (San Lorenzo)
+boys	120		Cons. Round 4	1	F	3-1	Cash	Sparks	Antelope	Rylan	Lancin	George Washington
+boys	120		Semifinal	0	M	14-0	Emilio	Nava	Windsor	Cash	Sparks	Antelope
+boys	120		Semifinal	0	F	8-1	Xavier	Yebra	Middletown	YahShuah	Tuliao	Sacred Heart Cathedral Prep
+boys	120		Cons. Round 2	1	D	12-9	Thomas	Sumerlin	Concord	Duke	Zak	Alhambra  (Martinez)
+boys	120		Cons. Round 2	1	F	7-0	Elias	Asprer	Novato	Anzo	Shih	San Marin
+boys	120		Cons. Round 2	1	M	28-18	Matthew	Nakasu	Mills	Carlos	Mendoza	College Park
+boys	120		Cons. Round 1	1	M	11-3	Duke	Zak	Alhambra  (Martinez)	Adriel	Alejandrino	Arroyo  (San Lorenzo)
+boys	120		Quarterfinal	0	F	15-0	Cash	Sparks	Antelope	Oronald	Lee	Arroyo  (San Lorenzo)
+boys	120		Quarterfinal	0	M	16-4	Emilio	Nava	Windsor	Joshua	Scrivrner	Armijo
+boys	120		Quarterfinal	0	D	9-3	YahShuah	Tuliao	Sacred Heart Cathedral Prep	Peter	Christos	Analy
+boys	120		Quarterfinal	0	D	11-5	Xavier	Yebra	Middletown	Rylan	Lancin	George Washington
+boys	120		Cons. Round 3	1	F	7-5	Adrian	Carmona	Alhambra  (Martinez)	Thomas	Sumerlin	Concord
+boys	120		Cons. Round 3	1	F	14-11	Elias	Asprer	Novato	Ezra	Velazquez	Ygnacio Valley
+boys	120		Cons. Round 3	1	D	11-8	Oronald	Lee	Arroyo  (San Lorenzo)	Joshua	Scrivrner	Armijo
+boys	120		Cons. Round 3	1	M	8-0	Rylan	Lancin	George Washington	Peter	Christos	Analy
+boys	120		Champ. Round 2	0	T	17-1	Oronald	Lee	Arroyo  (San Lorenzo)	Matthew	Nakasu	Mills
+boys	120		Champ. Round 2	0	T	15-0	Joshua	Scrivrner	Armijo	Anzo	Shih	San Marin
+boys	120		Champ. Round 2	0	F	3-0	Emilio	Nava	Windsor	Ezra	Velazquez	Ygnacio Valley
+boys	120		Champ. Round 2	0	F	3-0	YahShuah	Tuliao	Sacred Heart Cathedral Prep	Oliver	Ward	Northgate
+boys	120		Champ. Round 2	0	T	16-0	Xavier	Yebra	Middletown	Thomas	Sumerlin	Concord
+boys	120		Champ. Round 2	0	F	3-0	Rylan	Lancin	George Washington	Adrian	Carmona	Alhambra  (Martinez)
+boys	120		Champ. Round 1	0	F	4-9	Matthew	Nakasu	Mills	Adriel	Alejandrino	Arroyo  (San Lorenzo)
+boys	120		Champ. Round 1	0	F	7-2	Oronald	Lee	Arroyo  (San Lorenzo)	Duke	Zak	Alhambra  (Martinez)
+boys	120		Champ. Round 1	0	T	17-1	Peter	Christos	Analy	Elias	Asprer	Novato
+boys	120		Champ. Round 1	0	F	3-0	Xavier	Yebra	Middletown	Carlos	Mendoza	College Park
+boys	126		1st Place Match	0	M	15-4	Roman	Frye	Windsor	Gabriel	Northrup	College Park
+boys	126		Consolation 1st	1	F	9-0	Michael	Fernandez-Petersen	Cloverdale	Hayden	Reynosa	Ukiah
+boys	126		3rd Place Match	1	INJ	0-0	Spencer	Sisneros	San Marin	Nick	Adams	Windsor
+boys	126		5th Place Match	1	F	2-0	Josue	Campos	Abraham Lincoln (San Fran)	Aidan	Gibson	Vintage
+boys	126		Cons. Round 4	1	F	13-0	Michael	Fernandez-Petersen	Cloverdale	Deegan	Sinan	Napa
+boys	126		Cons. Round 4	1	D	10-5	Hayden	Reynosa	Ukiah	Jaiden	Brown	Concord
+boys	126		Cons. Round 4	1	F	4-3	Spencer	Sisneros	San Marin	Josue	Campos	Abraham Lincoln (San Fran)
+boys	126		Cons. Round 4	1	F	3-0	Nick	Adams	Windsor	Aidan	Gibson	Vintage
+boys	126		Semifinal	0	F	6-8	Gabriel	Northrup	College Park	Nick	Adams	Windsor
+boys	126		Semifinal	0	M	16-6	Roman	Frye	Windsor	Spencer	Sisneros	San Marin
+boys	126		Cons. Round 2	1	F	12-0	Michael	Fernandez-Petersen	Cloverdale	Bradyn	Roberts	Santa Rosa
+boys	126		Cons. Round 2	1	F	10-0	Caleb	Eckalbar	Northgate	Darlinson	Sanchez	Burton High School
+boys	126		Cons. Round 2	1	F	6-1	Deegan	Sinan	Napa	Lucas	Litvinov	Antelope
+boys	126		Cons. Round 2	1	F	8-2	Dante	Jimenez Camarena	Ygnacio Valley	Oliver	Brennan	Novato
+boys	126		Cons. Round 1	1	F	7-0	Michael	Fernandez-Petersen	Cloverdale	Anderson	Alonso Romero	Archie Williams High School
+boys	126		Cons. Round 1	1	F	4-3	Darlinson	Sanchez	Burton High School	Andrew	Yip	Mills
+boys	126		Cons. Round 1	1	F	9-1	Oliver	Brennan	Novato	Roy	Wong	Burton High School
+boys	126		Quarterfinal	0	D	11-7	Gabriel	Northrup	College Park	Josue	Campos	Abraham Lincoln (San Fran)
+boys	126		Quarterfinal	0	M	15-6	Nick	Adams	Windsor	Gerardo	Rodriguez	Middletown
+boys	126		Quarterfinal	0	F	9-2	Spencer	Sisneros	San Marin	Aidan	Gibson	Vintage
+boys	126		Quarterfinal	0	T	19-4	Roman	Frye	Windsor	Daniel	Gonzalez	Arroyo  (San Lorenzo)
+boys	126		Cons. Round 3	1	F	3-0	Michael	Fernandez-Petersen	Cloverdale	Atsuhiro	Tonaka	Analy
+boys	126		Cons. Round 3	1	F	3-0	Deegan	Sinan	Napa	Caleb	Eckalbar	Northgate
+boys	126		Cons. Round 3	1	F	17-2	Jaiden	Brown	Concord	Dante	Jimenez Camarena	Ygnacio Valley
+boys	126		Cons. Round 3	1	F	6-0	Hayden	Reynosa	Ukiah	Eduardo	Sanchez	Rancho Cotate
+boys	126		Cons. Round 3	1	M	15-4	Josue	Campos	Abraham Lincoln (San Fran)	Gerardo	Rodriguez	Middletown
+boys	126		Cons. Round 3	1	F	0-0	Aidan	Gibson	Vintage	Daniel	Gonzalez	Arroyo  (San Lorenzo)
+boys	126		Champ. Round 2	0	F	3-0	Gabriel	Northrup	College Park	Eduardo	Sanchez	Rancho Cotate
+boys	126		Champ. Round 2	0	F	3-0	Josue	Campos	Abraham Lincoln (San Fran)	Hayden	Reynosa	Ukiah
+boys	126		Champ. Round 2	0	F	3-0	Nick	Adams	Windsor	Dante	Jimenez Camarena	Ygnacio Valley
+boys	126		Champ. Round 2	0	D	11-6	Gerardo	Rodriguez	Middletown	Jaiden	Brown	Concord
+boys	126		Champ. Round 2	0	F	7-0	Aidan	Gibson	Vintage	Lucas	Litvinov	Antelope
+boys	126		Champ. Round 2	0	F	13-4	Spencer	Sisneros	San Marin	Caleb	Eckalbar	Northgate
+boys	126		Champ. Round 2	0	T	20-5	Daniel	Gonzalez	Arroyo  (San Lorenzo)	Bradyn	Roberts	Santa Rosa
+boys	126		Champ. Round 2	0	F	16-2	Roman	Frye	Windsor	Atsuhiro	Tonaka	Analy
+boys	126		Champ. Round 1	0	F	13-2	Hayden	Reynosa	Ukiah	Anderson	Alonso Romero	Archie Williams High School
+boys	126		Champ. Round 1	0	F	6-4	Josue	Campos	Abraham Lincoln (San Fran)	Michael	Fernandez-Petersen	Cloverdale
+boys	126		Champ. Round 1	0	F	11-0	Nick	Adams	Windsor	Andrew	Yip	Mills
+boys	126		Champ. Round 1	0	M	17-5	Dante	Jimenez Camarena	Ygnacio Valley	Darlinson	Sanchez	Burton High School
+boys	126		Champ. Round 1	0	T	18-0	Jaiden	Brown	Concord	Deegan	Sinan	Napa
+boys	126		Champ. Round 1	0	F	15-2	Caleb	Eckalbar	Northgate	Roy	Wong	Burton High School
+boys	126		Champ. Round 1	0	F	10-0	Spencer	Sisneros	San Marin	Oliver	Brennan	Novato
+boys	132		1st Place Match	0	D	7-0	Leesayo	Sanchez	Windsor	Haris	Nurakhunov	Northgate
+boys	132		Consolation 1st	1	D	6-2	Fabricio	Palafox	Napa	Sean	Katsumi	Napa
+boys	132		3rd Place Match	1	F	10-0	Brooks	Clancy	Heritage  (Brentwood)	Nathan	Warshaw	Antelope
+boys	132		5th Place Match	1	F	2-6	Noah	Gutierrez	Rancho Cotate	Titan	Estep	Windsor
+boys	132		Cons. Round 4	1	T	18-3	Fabricio	Palafox	Napa	Dylan	Morris	Ukiah
+boys	132		Cons. Round 4	1	F	6-0	Sean	Katsumi	Napa	Mason	Tran	Abraham Lincoln (San Fran)
+boys	132		Cons. Round 4	1	D	15-8	Nathan	Warshaw	Antelope	Noah	Gutierrez	Rancho Cotate
+boys	132		Cons. Round 4	1	F	8-1	Brooks	Clancy	Heritage  (Brentwood)	Titan	Estep	Windsor
+boys	132		Semifinal	0	F	3-0	Haris	Nurakhunov	Northgate	Titan	Estep	Windsor
+boys	132		Semifinal	0	F	4-0	Leesayo	Sanchez	Windsor	Noah	Gutierrez	Rancho Cotate
+boys	132		Cons. Round 2	1	F	3-0	Sova	Meyer	Analy	Alec	Turner	Novato
+boys	132		Cons. Round 2	1	F	16-2	Dylan	Morris	Ukiah	Aiden	McGinn	College Park
+boys	132		Cons. Round 2	1	F	11-0	Fabricio	Palafox	Napa	Dominic	Greco	San Marin
+boys	132		Cons. Round 2	1	F	3-0	Sean	Katsumi	Napa	Cyrus	Vasseghi	San Marin
+boys	132		Cons. Round 2	1	T	25-8	Mason	Tran	Abraham Lincoln (San Fran)	Ernesto	Lopez	Oakland Military Institute
+boys	132		Quarterfinal	0	T	19-3	Haris	Nurakhunov	Northgate	Javlonbek	A	Mills
+boys	132		Quarterfinal	0	D	6-2	Titan	Estep	Windsor	Nathan	Warshaw	Antelope
+boys	132		Quarterfinal	0	D	16-11	Noah	Gutierrez	Rancho Cotate	James	Santos	Arroyo  (San Lorenzo)
+boys	132		Quarterfinal	0	T	19-3	Leesayo	Sanchez	Windsor	Brooks	Clancy	Heritage  (Brentwood)
+boys	132		Cons. Round 3	1	F	10-1	Dylan	Morris	Ukiah	Sova	Meyer	Analy
+boys	132		Cons. Round 3	1	F	6-2	Fabricio	Palafox	Napa	Giacomo	Archini	Sacred Heart Cathedral Prep
+boys	132		Cons. Round 3	1	T	15-0	Sean	Katsumi	Napa	Pierce	Bennett	Granada
+boys	132		Cons. Round 3	1	D	18-13	Mason	Tran	Abraham Lincoln (San Fran)	Chase	Burritt	Vanden
+boys	132		Cons. Round 3	1	D	6-3	Nathan	Warshaw	Antelope	Javlonbek	A	Mills
+boys	132		Cons. Round 3	1	F	8-0	Brooks	Clancy	Heritage  (Brentwood)	James	Santos	Arroyo  (San Lorenzo)
+boys	132		Champ. Round 2	0	F	3-0	Haris	Nurakhunov	Northgate	Chase	Burritt	Vanden
+boys	132		Champ. Round 2	0	T	19-4	Javlonbek	A	Mills	Mason	Tran	Abraham Lincoln (San Fran)
+boys	132		Champ. Round 2	0	F	12-3	Nathan	Warshaw	Antelope	Sean	Katsumi	Napa
+boys	132		Champ. Round 2	0	F	7-0	Titan	Estep	Windsor	Pierce	Bennett	Granada
+boys	132		Champ. Round 2	0	D	19-12	James	Santos	Arroyo  (San Lorenzo)	Giacomo	Archini	Sacred Heart Cathedral Prep
+boys	132		Champ. Round 2	0	F	16-5	Noah	Gutierrez	Rancho Cotate	Fabricio	Palafox	Napa
+boys	132		Champ. Round 2	0	F	12-2	Brooks	Clancy	Heritage  (Brentwood)	Aiden	McGinn	College Park
+boys	132		Champ. Round 2	0	F	16-3	Leesayo	Sanchez	Windsor	Sova	Meyer	Analy
+boys	132		Champ. Round 1	0	F	3-0	Chase	Burritt	Vanden	Alec	Turner	Novato
+boys	132		Champ. Round 1	0	F	12-4	Javlonbek	A	Mills	Dylan	Morris	Ukiah
+boys	132		Champ. Round 1	0	T	15-0	Sean	Katsumi	Napa	Dominic	Greco	San Marin
+boys	132		Champ. Round 1	0	F	6-3	Fabricio	Palafox	Napa	Cyrus	Vasseghi	San Marin
+boys	132		Champ. Round 1	0	T	17-2	Aiden	McGinn	College Park	Ernesto	Lopez	Oakland Military Institute
+boys	138		1st Place Match	0	F	7-0	Jasper	Otero	College Park	Daniel	Monge-Ascencio	Ygnacio Valley
+boys	138		Consolation 1st	1	F	9-0	Kadin	Puccetti	Rancho Cotate	Adan	Guzman	Arroyo  (San Lorenzo)
+boys	138		3rd Place Match	1	F	12-3	Jose	Mendoza	Napa	Brodie	Clancy	Heritage  (Brentwood)
+boys	138		5th Place Match	1	D	10-8	Daniel	Lovio	Antelope	Bryan	Juarez	Ygnacio Valley
+boys	138		Cons. Round 4	1	F	3-4	Adan	Guzman	Arroyo  (San Lorenzo)	Phoenix	Green	Analy
+boys	138		Cons. Round 4	1	F	3-0	Kadin	Puccetti	Rancho Cotate	Jose	Llamas	Napa
+boys	138		Cons. Round 4	1	D	13-9	Brodie	Clancy	Heritage  (Brentwood)	Daniel	Lovio	Antelope
+boys	138		Cons. Round 4	1	T	17-1	Jose	Mendoza	Napa	Bryan	Juarez	Ygnacio Valley
+boys	138		Semifinal	0	D	4-3	Jasper	Otero	College Park	Jose	Mendoza	Napa
+boys	138		Semifinal	0	F	13-2	Daniel	Monge-Ascencio	Ygnacio Valley	Daniel	Lovio	Antelope
+boys	138		Cons. Round 2	1	F	10-0	AJ	Paz	Analy	Vincent	Oregon Hernandez	Cardinal Newman
+boys	138		Cons. Round 2	1	T	19-1	Carlos	Reyes	Ukiah	Max	Pretto	RA SOTA
+boys	138		Cons. Round 2	1	T	16-1	Jose	Llamas	Napa	Maxwell	Waller	St Helena
+boys	138		Quarterfinal	0	T	18-0	Jasper	Otero	College Park	Caleb	Weightman	Vintage
+boys	138		Quarterfinal	0	F	7-0	Jose	Mendoza	Napa	Brodie	Clancy	Heritage  (Brentwood)
+boys	138		Quarterfinal	0	M	10-1	Daniel	Lovio	Antelope	Bryan	Juarez	Ygnacio Valley
+boys	138		Quarterfinal	0	F	3-0	Daniel	Monge-Ascencio	Ygnacio Valley	Jordan	Bermudez	Vintage
+boys	138		Cons. Round 3	1	F	5-1	Phoenix	Green	Analy	AJ	Paz	Analy
+boys	138		Cons. Round 3	1	F	5-4	Adan	Guzman	Arroyo  (San Lorenzo)	Hubert	Perez	Abraham Lincoln (San Fran)
+boys	138		Cons. Round 3	1	F	8-0	Kadin	Puccetti	Rancho Cotate	Kristopher	Villareal	Granada
+boys	138		Cons. Round 3	1	F	9-4	Jose	Llamas	Napa	Carlos	Reyes	Ukiah
+boys	138		Cons. Round 3	1	F	5-3	Brodie	Clancy	Heritage  (Brentwood)	Caleb	Weightman	Vintage
+boys	138		Cons. Round 3	1	F	3-0	Bryan	Juarez	Ygnacio Valley	Jordan	Bermudez	Vintage
+boys	138		Champ. Round 2	0	F	3-0	Jasper	Otero	College Park	Maxwell	Waller	St Helena
+boys	138		Champ. Round 2	0	D	14-7	Caleb	Weightman	Vintage	Carlos	Reyes	Ukiah
+boys	138		Champ. Round 2	0	F	6-0	Brodie	Clancy	Heritage  (Brentwood)	Kristopher	Villareal	Granada
+boys	138		Champ. Round 2	0	F	16-9	Jose	Mendoza	Napa	Kadin	Puccetti	Rancho Cotate
+boys	138		Champ. Round 2	0	F	6-3	Daniel	Lovio	Antelope	Adan	Guzman	Arroyo  (San Lorenzo)
+boys	138		Champ. Round 2	0	F	6-1	Bryan	Juarez	Ygnacio Valley	Hubert	Perez	Abraham Lincoln (San Fran)
+boys	138		Champ. Round 2	0	F	5-0	Jordan	Bermudez	Vintage	Vincent	Oregon Hernandez	Cardinal Newman
+boys	138		Champ. Round 2	0	T	16-1	Daniel	Monge-Ascencio	Ygnacio Valley	Phoenix	Green	Analy
+boys	138		Champ. Round 1	0	F	6-1	Carlos	Reyes	Ukiah	AJ	Paz	Analy
+boys	138		Champ. Round 1	0	F	3-0	Jordan	Bermudez	Vintage	Max	Pretto	RA SOTA
+boys	138		Champ. Round 1	0	F	15-12	Phoenix	Green	Analy	Jose	Llamas	Napa
+boys	144		1st Place Match	0	D	10-6	Harrison	Koseba	Windsor	Tavyn	Crawford	Elisie Allen
+boys	144		Consolation 1st	1	F	6-11	Damian	Lanuza	Napa	Gabe	Aparico	Granada
+boys	144		3rd Place Match	1	F	2-3	Camren	Christensen	College Park	Logan	Yuen	George Washington
+boys	144		5th Place Match	1	M	12-2	Kashmir	Govinda	Ukiah	Ari	Stein	Terra Linda
+boys	144		Cons. Round 4	1	F	11-2	Gabe	Aparico	Granada	Jonathan	Seymour	Concord
+boys	144		Cons. Round 4	1	F	4-1	Damian	Lanuza	Napa	Iverson	Trejo	Newark Memorial
+boys	144		Cons. Round 4	1	F	0-0	Logan	Yuen	George Washington	Kashmir	Govinda	Ukiah
+boys	144		Cons. Round 4	1	F	6-0	Camren	Christensen	College Park	Ari	Stein	Terra Linda
+boys	144		Semifinal	0	F	3-0	Harrison	Koseba	Windsor	Ari	Stein	Terra Linda
+boys	144		Semifinal	0	F	10-14	Tavyn	Crawford	Elisie Allen	Kashmir	Govinda	Ukiah
+boys	144		Cons. Round 2	1	D	4-0	Thomas	Woon	Newark Memorial	Joshua	Wilson	Santa Rosa
+boys	144		Cons. Round 2	1	F	4-4	Gabe	Aparico	Granada	Joseph	Educy	Archie Williams High School
+boys	144		Cons. Round 2	1	F	5-3	Joseph	Martinez	Rancho Cotate	Kody	Kong	San Marin
+boys	144		Cons. Round 2	1	F	1-6	Jonathan	Seymour	Concord	William	Wang	Northgate
+boys	144		Cons. Round 2	1	D	5-4	Iverson	Trejo	Newark Memorial	Ahmed	Abdellatif	Heritage  (Brentwood)
+boys	144		Cons. Round 2	1	T	16-0	Isaac	Cruz	Napa	Lucien	Jambois	St Helena
+boys	144		Cons. Round 2	1	D	7-1	Marcus	Witzman	Windsor	Esteban	Muniz	Middletown
+boys	144		Cons. Round 2	1	F	7-0	Damian	Lanuza	Napa	Chase	Nguyen	George Washington
+boys	144		Cons. Round 1	1	T	16-1	Joshua	Wilson	Santa Rosa	Benjamin	Ortiz	Middletown
+boys	144		Cons. Round 1	1	F	9-4	Gabe	Aparico	Granada	Dustin	Thurber	Analy
+boys	144		Cons. Round 1	1	D	12-5	Kody	Kong	San Marin	Akbar	Anvarkhujaev	Granada
+boys	144		Cons. Round 1	1	F	3-0	William	Wang	Northgate	Peter	Herdell	St Helena
+boys	144		Cons. Round 1	1	F	11-0	Iverson	Trejo	Newark Memorial	Jack	Griffith	Alhambra  (Martinez)
+boys	144		Cons. Round 1	1	F	9-1	Isaac	Cruz	Napa	William	Valladolid	Northgate
+boys	144		Cons. Round 1	1	F	6-0	Marcus	Witzman	Windsor	Jesus	Mendieta Alvarado	Novato
+boys	144		Cons. Round 1	1	F	17-2	Chase	Nguyen	George Washington	Ahmad	Ibrahimi	Antelope
+boys	144		Quarterfinal	0	F	3-0	Harrison	Koseba	Windsor	Logan	Yuen	George Washington
+boys	144		Quarterfinal	0	F	10-1	Ari	Stein	Terra Linda	Lukas	Cardenas	Arroyo  (San Lorenzo)
+boys	144		Quarterfinal	0	F	0-8	Tavyn	Crawford	Elisie Allen	Camren	Christensen	College Park
+boys	144		Quarterfinal	0	D	7-4	Kashmir	Govinda	Ukiah	Gavin	Dalton	Montgomery  Santa Rosa
+boys	144		Cons. Round 3	1	M	15-6	Gabe	Aparico	Granada	Thomas	Woon	Newark Memorial
+boys	144		Cons. Round 3	1	F	3-0	Jonathan	Seymour	Concord	Joseph	Martinez	Rancho Cotate
+boys	144		Cons. Round 3	1	D	8-7	Iverson	Trejo	Newark Memorial	Isaac	Cruz	Napa
+boys	144		Cons. Round 3	1	F	7-0	Damian	Lanuza	Napa	Marcus	Witzman	Windsor
+boys	144		Cons. Round 3	1	F	5-0	Logan	Yuen	George Washington	Lukas	Cardenas	Arroyo  (San Lorenzo)
+boys	144		Cons. Round 3	1	D	6-2	Camren	Christensen	College Park	Gavin	Dalton	Montgomery  Santa Rosa
+boys	144		Champ. Round 2	0	D	9-2	Logan	Yuen	George Washington	Damian	Lanuza	Napa
+boys	144		Champ. Round 2	0	T	15-0	Harrison	Koseba	Windsor	Esteban	Muniz	Middletown
+boys	144		Champ. Round 2	0	F	3-0	Ari	Stein	Terra Linda	Lucien	Jambois	St Helena
+boys	144		Champ. Round 2	0	F	4-9	Lukas	Cardenas	Arroyo  (San Lorenzo)	Ahmed	Abdellatif	Heritage  (Brentwood)
+boys	144		Champ. Round 2	0	F	5-9	Tavyn	Crawford	Elisie Allen	Jonathan	Seymour	Concord
+boys	144		Champ. Round 2	0	F	3-0	Camren	Christensen	College Park	Joseph	Martinez	Rancho Cotate
+boys	144		Champ. Round 2	0	D	10-3	Kashmir	Govinda	Ukiah	Joseph	Educy	Archie Williams High School
+boys	144		Champ. Round 2	0	D	8-2	Gavin	Dalton	Montgomery  Santa Rosa	Thomas	Woon	Newark Memorial
+boys	144		Champ. Round 1	0	F	3-0	Damian	Lanuza	Napa	Benjamin	Ortiz	Middletown
+boys	144		Champ. Round 1	0	T	18-2	Logan	Yuen	George Washington	Joshua	Wilson	Santa Rosa
+boys	144		Champ. Round 1	0	D	11-9	Esteban	Muniz	Middletown	Gabe	Aparico	Granada
+boys	144		Champ. Round 1	0	T	18-2	Harrison	Koseba	Windsor	Dustin	Thurber	Analy
+boys	144		Champ. Round 1	0	F	7-5	Ari	Stein	Terra Linda	Kody	Kong	San Marin
+boys	144		Champ. Round 1	0	F	3-0	Lucien	Jambois	St Helena	Akbar	Anvarkhujaev	Granada
+boys	144		Champ. Round 1	0	F	3-0	Ahmed	Abdellatif	Heritage  (Brentwood)	Peter	Herdell	St Helena
+boys	144		Champ. Round 1	0	F	10-8	Lukas	Cardenas	Arroyo  (San Lorenzo)	William	Wang	Northgate
+boys	144		Champ. Round 1	0	F	2-7	Tavyn	Crawford	Elisie Allen	Iverson	Trejo	Newark Memorial
+boys	144		Champ. Round 1	0	F	3-0	Jonathan	Seymour	Concord	Jack	Griffith	Alhambra  (Martinez)
+boys	144		Champ. Round 1	0	M	14-3	Joseph	Martinez	Rancho Cotate	William	Valladolid	Northgate
+boys	144		Champ. Round 1	0	F	3-0	Camren	Christensen	College Park	Isaac	Cruz	Napa
+boys	144		Champ. Round 1	0	T	17-2	Joseph	Educy	Archie Williams High School	Marcus	Witzman	Windsor
+boys	144		Champ. Round 1	0	T	20-4	Kashmir	Govinda	Ukiah	Jesus	Mendieta Alvarado	Novato
+boys	144		Champ. Round 1	0	D	9-8	Thomas	Woon	Newark Memorial	Chase	Nguyen	George Washington
+boys	144		Champ. Round 1	0	F	6-1	Gavin	Dalton	Montgomery  Santa Rosa	Ahmad	Ibrahimi	Antelope
+boys	150		1st Place Match	0	F	7-3	Osiris	Dossey	Heritage  (Brentwood)	Wallace	Hardin	St Helena
+boys	150		Consolation 1st	1	M	12-4	Gabriel	Ochoa	Sacred Heart Cathedral Prep	Alexander	Torres	Elisie Allen
+boys	150		3rd Place Match	1	D	12-11	Isaac	White	Granada	Carlos	Rosales	Ukiah
+boys	150		5th Place Match	1	D	7-6	Jacob	Payne	Arroyo  (San Lorenzo)	Antonio	Peloquin	Concord
+boys	150		Cons. Round 4	1	F	6-1	Alexander	Torres	Elisie Allen	Evan	Bates	Northgate
+boys	150		Cons. Round 4	1	F	12-4	Gabriel	Ochoa	Sacred Heart Cathedral Prep	Raiden	Yuen	George Washington
+boys	150		Cons. Round 4	1	D	8-4	Carlos	Rosales	Ukiah	Antonio	Peloquin	Concord
+boys	150		Cons. Round 4	1	F	10-0	Isaac	White	Granada	Jacob	Payne	Arroyo  (San Lorenzo)
+boys	150		Semifinal	0	T	19-4	Wallace	Hardin	St Helena	Isaac	White	Granada
+boys	150		Semifinal	0	F	9-0	Osiris	Dossey	Heritage  (Brentwood)	Antonio	Peloquin	Concord
+boys	150		Cons. Round 2	1	F	16-3	Alexander	Torres	Elisie Allen	Henry	Roberson Gonzales	Napa
+boys	150		Cons. Round 2	1	T	17-1	Alan	Mendieta	Vintage	Wyatt	Stepkowski	Granada
+boys	150		Cons. Round 2	1	F	9-4	William	Lyon	Santa Rosa	Kai	Probst	Terra Linda
+boys	150		Cons. Round 2	1	F	0-11	Evan	Bates	Northgate	Daniel	Mijares	Napa
+boys	150		Cons. Round 2	1	F	9-1	Raiden	Yuen	George Washington	Rayner	de Oliveira	Antelope
+boys	150		Cons. Round 2	1	F	8-4	Allen	McKimmey	Arroyo  (San Lorenzo)	Devin	Gonzalez	Granada
+boys	150		Cons. Round 2	1	F	7-0	Victor	DeBoer-Alford	Concord	Ramon	Ruiz	Analy
+boys	150		Cons. Round 2	1	F	3-0	Gabriel	Ochoa	Sacred Heart Cathedral Prep	Grant	Hosking	Vanden
+boys	150		Cons. Round 1	1	F	0-0	Alexander	Torres	Elisie Allen	Sebastian	McLean	San Marin
+boys	150		Cons. Round 1	1	T	15-0	William	Lyon	Santa Rosa	Muhammad	Diaz	Newark Memorial
+boys	150		Cons. Round 1	1	F	10-0	Daniel	Mijares	Napa	Nicholas	Guerra	Elisie Allen
+boys	150		Cons. Round 1	1	F	3-0	Rayner	de Oliveira	Antelope	Henry	Perez	Piner
+boys	150		Cons. Round 1	1	D	13-6	Devin	Gonzalez	Granada	William	Ray	St Helena
+boys	150		Cons. Round 1	1	F	7-3	Ramon	Ruiz	Analy	Walker	Stringfellow	Analy
+boys	150		Quarterfinal	0	F	3-0	Wallace	Hardin	St Helena	Dakota	Vatalaro	Healdsburg
+boys	150		Quarterfinal	0	D	6-5	Isaac	White	Granada	Carlos	Rosales	Ukiah
+boys	150		Quarterfinal	0	F	7-6	Antonio	Peloquin	Concord	Jacob	Payne	Arroyo  (San Lorenzo)
+boys	150		Quarterfinal	0	F	10-1	Osiris	Dossey	Heritage  (Brentwood)	Leonidas	Dawson	Concord
+boys	150		Cons. Round 3	1	F	8-5	Alexander	Torres	Elisie Allen	Alan	Mendieta	Vintage
+boys	150		Cons. Round 3	1	F	3-0	Evan	Bates	Northgate	William	Lyon	Santa Rosa
+boys	150		Cons. Round 3	1	T	16-0	Raiden	Yuen	George Washington	Allen	McKimmey	Arroyo  (San Lorenzo)
+boys	150		Cons. Round 3	1	F	8-2	Gabriel	Ochoa	Sacred Heart Cathedral Prep	Victor	DeBoer-Alford	Concord
+boys	150		Cons. Round 3	1	F	6-2	Carlos	Rosales	Ukiah	Dakota	Vatalaro	Healdsburg
+boys	150		Cons. Round 3	1	M	16-7	Jacob	Payne	Arroyo  (San Lorenzo)	Leonidas	Dawson	Concord
+boys	150		Champ. Round 2	0	F	8-0	Wallace	Hardin	St Helena	Gabriel	Ochoa	Sacred Heart Cathedral Prep
+boys	150		Champ. Round 2	0	F	7-0	Dakota	Vatalaro	Healdsburg	Victor	DeBoer-Alford	Concord
+boys	150		Champ. Round 2	0	T	15-0	Isaac	White	Granada	Allen	McKimmey	Arroyo  (San Lorenzo)
+boys	150		Champ. Round 2	0	D	19-13	Carlos	Rosales	Ukiah	Raiden	Yuen	George Washington
+boys	150		Champ. Round 2	0	F	3-0	Jacob	Payne	Arroyo  (San Lorenzo)	Evan	Bates	Northgate
+boys	150		Champ. Round 2	0	F	6-1	Antonio	Peloquin	Concord	Kai	Probst	Terra Linda
+boys	150		Champ. Round 2	0	F	14-9	Leonidas	Dawson	Concord	Alan	Mendieta	Vintage
+boys	150		Champ. Round 2	0	T	15-0	Osiris	Dossey	Heritage  (Brentwood)	Henry	Roberson Gonzales	Napa
+boys	150		Champ. Round 1	0	F	3-0	Wallace	Hardin	St Helena	Alexander	Torres	Elisie Allen
+boys	150		Champ. Round 1	0	F	3-0	Gabriel	Ochoa	Sacred Heart Cathedral Prep	Sebastian	McLean	San Marin
+boys	150		Champ. Round 1	0	F	6-0	Victor	DeBoer-Alford	Concord	Wyatt	Stepkowski	Granada
+boys	150		Champ. Round 1	0	F	11-0	Allen	McKimmey	Arroyo  (San Lorenzo)	Muhammad	Diaz	Newark Memorial
+boys	150		Champ. Round 1	0	T	17-1	Isaac	White	Granada	William	Lyon	Santa Rosa
+boys	150		Champ. Round 1	0	F	10-3	Raiden	Yuen	George Washington	Daniel	Mijares	Napa
+boys	150		Champ. Round 1	0	F	3-0	Carlos	Rosales	Ukiah	Nicholas	Guerra	Elisie Allen
+boys	150		Champ. Round 1	0	F	3-0	Jacob	Payne	Arroyo  (San Lorenzo)	Rayner	de Oliveira	Antelope
+boys	150		Champ. Round 1	0	F	3-0	Evan	Bates	Northgate	Henry	Perez	Piner
+boys	150		Champ. Round 1	0	F	4-3	Kai	Probst	Terra Linda	Devin	Gonzalez	Granada
+boys	150		Champ. Round 1	0	F	3-0	Antonio	Peloquin	Concord	William	Ray	St Helena
+boys	150		Champ. Round 1	0	F	3-0	Leonidas	Dawson	Concord	Walker	Stringfellow	Analy
+boys	150		Champ. Round 1	0	F	5-1	Alan	Mendieta	Vintage	Ramon	Ruiz	Analy
+boys	150		Champ. Round 1	0	F	6-1	Osiris	Dossey	Heritage  (Brentwood)	Grant	Hosking	Vanden
+boys	157		1st Place Match	0	F	14-1	Alexander	Escobar	Concord	Jesus	Garcia	Ukiah
+boys	157		Consolation 1st	1	F	3-0	Lucas	Ayson	Northgate	Anthony	Glenk	Vanden
+boys	157		3rd Place Match	1	F	6-0	Joel	Valladares	College Park	Blake	Nelson	Ukiah
+boys	157		5th Place Match	1	T	17-0	Logan	Largusa	Newark Memorial	Bilegt	Tuvshinjargal	George Washington
+boys	157		Cons. Round 4	1	T	15-0	Anthony	Glenk	Vanden	DaeVion	McGehee	Abraham Lincoln (San Fran)
+boys	157		Cons. Round 4	1	F	10-0	Lucas	Ayson	Northgate	Helmer	de Oliveira	Antelope
+boys	157		Cons. Round 4	1	F	10-0	Blake	Nelson	Ukiah	Logan	Largusa	Newark Memorial
+boys	157		Cons. Round 4	1	F	6-1	Joel	Valladares	College Park	Bilegt	Tuvshinjargal	George Washington
+boys	157		Semifinal	0	M	17-6	Jesus	Garcia	Ukiah	Joel	Valladares	College Park
+boys	157		Semifinal	0	F	13-1	Alexander	Escobar	Concord	Blake	Nelson	Ukiah
+boys	157		Cons. Round 2	1	F	10-0	Keith	Ho	George Washington	Justin	Beucler	Alhambra  (Martinez)
+boys	157		Cons. Round 2	1	MF	0-0	DaeVion	McGehee	Abraham Lincoln (San Fran)	Isaid	Segouia	Oakland Military Institute
+boys	157		Cons. Round 2	1	F	10-2	Sebastian	Lechadores	Sacred Heart Cathedral Prep	Isaac	Lieu	Analy
+boys	157		Cons. Round 2	1	D	6-4	Helmer	de Oliveira	Antelope	Luke	Mace	Middletown
+boys	157		Cons. Round 2	1	F	3-0	Cesar	Llamas	Napa	Jesus	Vazquez Torres	Elisie Allen
+boys	157		Cons. Round 2	1	T	16-0	Lucas	Ayson	Northgate	Isaac	Kiptum	Archie Williams High School
+boys	157		Cons. Round 1	1	D	9-5	DaeVion	McGehee	Abraham Lincoln (San Fran)	Gabriel	Cabal	Newark Memorial
+boys	157		Cons. Round 1	1	D	7-1	Helmer	de Oliveira	Antelope	Eli	Chommanard	Sacred Heart Cathedral Prep
+boys	157		Quarterfinal	0	F	6-1	Joel	Valladares	College Park	Logan	Largusa	Newark Memorial
+boys	157		Quarterfinal	0	F	3-0	Jesus	Garcia	Ukiah	Jayden	Yamsuan	Arroyo  (San Lorenzo)
+boys	157		Quarterfinal	0	F	3-0	Blake	Nelson	Ukiah	Kylan	Sommer	Terra Linda
+boys	157		Quarterfinal	0	F	7-0	Alexander	Escobar	Concord	Bilegt	Tuvshinjargal	George Washington
+boys	157		Cons. Round 3	1	F	3-0	Anthony	Glenk	Vanden	Keith	Ho	George Washington
+boys	157		Cons. Round 3	1	F	3-0	DaeVion	McGehee	Abraham Lincoln (San Fran)	Liam	Link	Analy
+boys	157		Cons. Round 3	1	M	9-0	Helmer	de Oliveira	Antelope	Sebastian	Lechadores	Sacred Heart Cathedral Prep
+boys	157		Cons. Round 3	1	D	9-3	Lucas	Ayson	Northgate	Cesar	Llamas	Napa
+boys	157		Cons. Round 3	1	M	17-5	Logan	Largusa	Newark Memorial	Jayden	Yamsuan	Arroyo  (San Lorenzo)
+boys	157		Cons. Round 3	1	D	9-7	Bilegt	Tuvshinjargal	George Washington	Kylan	Sommer	Terra Linda
+boys	157		Champ. Round 2	0	F	16-6	Joel	Valladares	College Park	Lucas	Ayson	Northgate
+boys	157		Champ. Round 2	0	M	17-7	Logan	Largusa	Newark Memorial	Cesar	Llamas	Napa
+boys	157		Champ. Round 2	0	F	2-3	Jayden	Yamsuan	Arroyo  (San Lorenzo)	Luke	Mace	Middletown
+boys	157		Champ. Round 2	0	F	3-0	Jesus	Garcia	Ukiah	Sebastian	Lechadores	Sacred Heart Cathedral Prep
+boys	157		Champ. Round 2	0	D	5-3	Blake	Nelson	Ukiah	Isaid	Segouia	Oakland Military Institute
+boys	157		Champ. Round 2	0	F	3-0	Bilegt	Tuvshinjargal	George Washington	Justin	Beucler	Alhambra  (Martinez)
+boys	157		Champ. Round 2	0	F	11-0	Alexander	Escobar	Concord	Anthony	Glenk	Vanden
+boys	157		Champ. Round 1	0	T	19-1	Cesar	Llamas	Napa	Keith	Ho	George Washington
+boys	157		Champ. Round 1	0	F	13-1	Luke	Mace	Middletown	DaeVion	McGehee	Abraham Lincoln (San Fran)
+boys	157		Champ. Round 1	0	F	8-1	Jayden	Yamsuan	Arroyo  (San Lorenzo)	Gabriel	Cabal	Newark Memorial
+boys	157		Champ. Round 1	0	F	8-2	Sebastian	Lechadores	Sacred Heart Cathedral Prep	Liam	Link	Analy
+boys	157		Champ. Round 1	0	F	6-4	Kylan	Sommer	Terra Linda	Isaac	Lieu	Analy
+boys	157		Champ. Round 1	0	M	21-7	Blake	Nelson	Ukiah	Eli	Chommanard	Sacred Heart Cathedral Prep
+boys	157		Champ. Round 1	0	D	7-6	Isaid	Segouia	Oakland Military Institute	Helmer	de Oliveira	Antelope
+boys	157		Champ. Round 1	0	F	0-3	Bilegt	Tuvshinjargal	George Washington	Jesus	Vazquez Torres	Elisie Allen
+boys	157		Champ. Round 1	0	T	18-0	Anthony	Glenk	Vanden	Isaac	Kiptum	Archie Williams High School
+boys	165		1st Place Match	0	D	11-4	Caden	Keith	Heritage  (Brentwood)	Rex	Bencivenga	Cardinal Newman
+boys	165		Consolation 1st	1	F	11-1	Mykyta	Sorochenko	George Washington	Diego	Rivera	Napa
+boys	165		3rd Place Match	1	D	6-5	Angel	Guzman Rodriguez	Concord	Orin	Budgin	College Park
+boys	165		5th Place Match	1	F	9-0	Jack	Postel	Analy	Chase	Vatalaro	Healdsburg
+boys	165		Cons. Round 4	1	T	16-0	Mykyta	Sorochenko	George Washington	Dominic	Wells	Granada
+boys	165		Cons. Round 4	1	F	3-0	Diego	Rivera	Napa	Owen	Andre	Northgate
+boys	165		Cons. Round 4	1	F	6-0	Orin	Budgin	College Park	Jack	Postel	Analy
+boys	165		Cons. Round 4	1	D	6-2	Angel	Guzman Rodriguez	Concord	Chase	Vatalaro	Healdsburg
+boys	165		Semifinal	0	F	4-0	Rex	Bencivenga	Cardinal Newman	Angel	Guzman Rodriguez	Concord
+boys	165		Semifinal	0	F	5-0	Caden	Keith	Heritage  (Brentwood)	Jack	Postel	Analy
+boys	165		Cons. Round 2	1	F	7-10	Dylan	Caviness	Middletown	Nicholas	Martinezmoles	Antelope
+boys	165		Cons. Round 2	1	F	10-0	Mykyta	Sorochenko	George Washington	Jauquin	Murray	Arroyo  (San Lorenzo)
+boys	165		Cons. Round 2	1	M	17-7	Johnny	Chavez	Montgomery  Santa Rosa	Lincoln	Pelm	Analy
+boys	165		Quarterfinal	0	F	10-0	Rex	Bencivenga	Cardinal Newman	Orin	Budgin	College Park
+boys	165		Quarterfinal	0	INJ	9-2	Angel	Guzman Rodriguez	Concord	Alex	Maier	Ukiah
+boys	165		Quarterfinal	0	F	11-1	Jack	Postel	Analy	Grayson	Wentworth	Northgate
+boys	165		Quarterfinal	0	F	6-0	Caden	Keith	Heritage  (Brentwood)	Chase	Vatalaro	Healdsburg
+boys	165		Cons. Round 3	1	F	3-0	Dominic	Wells	Granada	Hussein	Alazzani	Oakland Military Institute
+boys	165		Cons. Round 3	1	T	15-0	Mykyta	Sorochenko	George Washington	Dylan	Caviness	Middletown
+boys	165		Cons. Round 3	1	MF	0-0	Owen	Andre	Northgate	Johnny	Chavez	Montgomery  Santa Rosa
+boys	165		Cons. Round 3	1	T	15-0	Diego	Rivera	Napa	Alan	Cigarroa	Napa
+boys	165		Cons. Round 3	1	INJ	0-0	Orin	Budgin	College Park	Alex	Maier	Ukiah
+boys	165		Cons. Round 3	1	D	3-0	Chase	Vatalaro	Healdsburg	Grayson	Wentworth	Northgate
+boys	165		Champ. Round 2	0	F	3-0	Rex	Bencivenga	Cardinal Newman	Diego	Rivera	Napa
+boys	165		Champ. Round 2	0	F	10-0	Orin	Budgin	College Park	Alan	Cigarroa	Napa
+boys	165		Champ. Round 2	0	T	21-1	Alex	Maier	Ukiah	Owen	Andre	Northgate
+boys	165		Champ. Round 2	0	D	7-2	Angel	Guzman Rodriguez	Concord	Lincoln	Pelm	Analy
+boys	165		Champ. Round 2	0	D	9-8	Jack	Postel	Analy	Mykyta	Sorochenko	George Washington
+boys	165		Champ. Round 2	0	F	7-1	Grayson	Wentworth	Northgate	Dylan	Caviness	Middletown
+boys	165		Champ. Round 2	0	T	15-0	Chase	Vatalaro	Healdsburg	Hussein	Alazzani	Oakland Military Institute
+boys	165		Champ. Round 1	0	F	3-0	Diego	Rivera	Napa	Dominic	Wells	Granada
+boys	165		Champ. Round 1	0	F	6-3	Owen	Andre	Northgate	Nicholas	Martinezmoles	Antelope
+boys	165		Champ. Round 1	0	F	5-6	Lincoln	Pelm	Analy	Jauquin	Murray	Arroyo  (San Lorenzo)
+boys	165		Champ. Round 1	0	M	12-2	Mykyta	Sorochenko	George Washington	Johnny	Chavez	Montgomery  Santa Rosa
+boys	175		1st Place Match	0	F	2-0	Joshua	Dickerson	Arroyo  (San Lorenzo)	Ricardo	Salamanca	Antelope
+boys	175		Consolation 1st	1	T	18-0	Tysin	Costella	Vintage	Jack	Bailey	Alhambra  (Martinez)
+boys	175		3rd Place Match	1	T	21-2	John	Benitez	Rancho Cotate	Robert	Lucero	College Park
+boys	175		5th Place Match	1	F	3-0	Tanner	Smith	Arroyo  (San Lorenzo)	Josue	Gutierrez	Middletown
+boys	175		Cons. Round 4	1	D	10-8	Jack	Bailey	Alhambra  (Martinez)	Mario	Situ	Abraham Lincoln (San Fran)
+boys	175		Cons. Round 4	1	F	7-0	Tysin	Costella	Vintage	Michael	Marquez	Heritage  (Brentwood)
+boys	175		Cons. Round 4	1	F	3-0	John	Benitez	Rancho Cotate	Josue	Gutierrez	Middletown
+boys	175		Cons. Round 4	1	D	11-4	Robert	Lucero	College Park	Tanner	Smith	Arroyo  (San Lorenzo)
+boys	175		Semifinal	0	T	19-1	Ricardo	Salamanca	Antelope	Tanner	Smith	Arroyo  (San Lorenzo)
+boys	175		Semifinal	0	D	5-1	Joshua	Dickerson	Arroyo  (San Lorenzo)	John	Benitez	Rancho Cotate
+boys	175		Cons. Round 2	1	F	5-0	Michael	Vincent	San Marin	Giovanni	Mitchell	Analy
+boys	175		Cons. Round 2	1	F	7-0	Mario	Situ	Abraham Lincoln (San Fran)	Allen	Pacio	Elisie Allen
+boys	175		Cons. Round 2	1	D	3-0	Jack	Bailey	Alhambra  (Martinez)	Viggo	Anderson	St Helena
+boys	175		Cons. Round 2	1	M	11-3	Caleb	Harriman	Montgomery  Santa Rosa	Oscar	Escobar	Heritage  (Brentwood)
+boys	175		Cons. Round 2	1	D	11-8	Tysin	Costella	Vintage	Andres	Suarez Soto	Piner
+boys	175		Cons. Round 2	1	F	3-4	Michael	Marquez	Heritage  (Brentwood)	Angel	Marquez	Healdsburg
+boys	175		Quarterfinal	0	F	7-0	Ricardo	Salamanca	Antelope	Josue	Gutierrez	Middletown
+boys	175		Quarterfinal	0	M	14-0	Tanner	Smith	Arroyo  (San Lorenzo)	Jeremiah	Reedy	Ukiah
+boys	175		Quarterfinal	0	F	3-0	John	Benitez	Rancho Cotate	Robert	Lucero	College Park
+boys	175		Quarterfinal	0	F	3-0	Joshua	Dickerson	Arroyo  (San Lorenzo)	Nicolas	Arnold	San Marin
+boys	175		Cons. Round 3	1	F	3-0	Mario	Situ	Abraham Lincoln (San Fran)	Michael	Vincent	San Marin
+boys	175		Cons. Round 3	1	D	3-0	Jack	Bailey	Alhambra  (Martinez)	Jake	Berg	Analy
+boys	175		Cons. Round 3	1	F	13-0	Tysin	Costella	Vintage	Caleb	Harriman	Montgomery  Santa Rosa
+boys	175		Cons. Round 3	1	F	19-5	Michael	Marquez	Heritage  (Brentwood)	Nick	Ketcham	Windsor
+boys	175		Cons. Round 3	1	INJ	6-2	Josue	Gutierrez	Middletown	Jeremiah	Reedy	Ukiah
+boys	175		Cons. Round 3	1	F	3-0	Robert	Lucero	College Park	Nicolas	Arnold	San Marin
+boys	175		Champ. Round 2	0	F	7-0	Ricardo	Salamanca	Antelope	Michael	Marquez	Heritage  (Brentwood)
+boys	175		Champ. Round 2	0	F	9-2	Josue	Gutierrez	Middletown	Nick	Ketcham	Windsor
+boys	175		Champ. Round 2	0	F	3-0	Jeremiah	Reedy	Ukiah	Tysin	Costella	Vintage
+boys	175		Champ. Round 2	0	F	22-10	Tanner	Smith	Arroyo  (San Lorenzo)	Oscar	Escobar	Heritage  (Brentwood)
+boys	175		Champ. Round 2	0	M	13-4	Robert	Lucero	College Park	Jack	Bailey	Alhambra  (Martinez)
+boys	175		Champ. Round 2	0	F	3-0	Nicolas	Arnold	San Marin	Allen	Pacio	Elisie Allen
+boys	175		Champ. Round 2	0	F	10-1	Joshua	Dickerson	Arroyo  (San Lorenzo)	Michael	Vincent	San Marin
+boys	175		Champ. Round 1	0	F	3-0	Michael	Marquez	Heritage  (Brentwood)	Giovanni	Mitchell	Analy
+boys	175		Champ. Round 1	0	F	5-4	Josue	Gutierrez	Middletown	Mario	Situ	Abraham Lincoln (San Fran)
+boys	175		Champ. Round 1	0	F	3-0	Jeremiah	Reedy	Ukiah	Jake	Berg	Analy
+boys	175		Champ. Round 1	0	M	15-1	Oscar	Escobar	Heritage  (Brentwood)	Viggo	Anderson	St Helena
+boys	175		Champ. Round 1	0	D	9-6	Jack	Bailey	Alhambra  (Martinez)	Caleb	Harriman	Montgomery  Santa Rosa
+boys	175		Champ. Round 1	0	F	18-5	John	Benitez	Rancho Cotate	Andres	Suarez Soto	Piner
+boys	175		Champ. Round 1	0	F	4-9	Michael	Vincent	San Marin	Angel	Marquez	Healdsburg
+boys	190		1st Place Match	0	T	19-4	Jacob	Walker	Piner	Josiah	Patton	Abraham Lincoln (San Fran)
+boys	190		Consolation 1st	1	F	13-0	Nikolai	Bruce	San Rafael	Henry	Hirsch	Archie Williams High School
+boys	190		3rd Place Match	1	F	3-0	Caden	Burritt	Vanden	Jesse	Clendenen	Windsor
+boys	190		5th Place Match	1	INJ	0-0	Jacob	Dickerson	Arroyo  (San Lorenzo)	Kiran	Toy	Archie Williams High School
+boys	190		Cons. Round 4	1	F	3-0	Henry	Hirsch	Archie Williams High School	Braden	von Muldau	College Park
+boys	190		Cons. Round 4	1	F	8-8	Nikolai	Bruce	San Rafael	Ryan	Payne	Arroyo  (San Lorenzo)
+boys	190		Cons. Round 4	1	F	6-0	Caden	Burritt	Vanden	Jacob	Dickerson	Arroyo  (San Lorenzo)
+boys	190		Cons. Round 4	1	MF	0-0	Jesse	Clendenen	Windsor	Kiran	Toy	Archie Williams High School
+boys	190		Semifinal	0	F	13-2	Josiah	Patton	Abraham Lincoln (San Fran)	Jesse	Clendenen	Windsor
+boys	190		Semifinal	0	T	24-8	Jacob	Walker	Piner	Caden	Burritt	Vanden
+boys	190		Cons. Round 2	1	F	4-4	Henry	Hirsch	Archie Williams High School	Pedro	Melero	Newark Memorial
+boys	190		Cons. Round 2	1	F	5-0	Landon	DeMarta	Cloverdale	Gilly	Swid	Analy
+boys	190		Quarterfinal	0	F	10-3	Jesse	Clendenen	Windsor	Donald	Cifuentes	Terra Linda
+boys	190		Quarterfinal	0	F	17-5	Josiah	Patton	Abraham Lincoln (San Fran)	Jacob	Dickerson	Arroyo  (San Lorenzo)
+boys	190		Quarterfinal	0	T	17-1	Caden	Burritt	Vanden	Kiran	Toy	Archie Williams High School
+boys	190		Cons. Round 3	1	F	6-0	Braden	von Muldau	College Park	Landon	DeMarta	Cloverdale
+boys	190		Cons. Round 3	1	F	2-6	Nikolai	Bruce	San Rafael	Joseph	Hoskins	St Helena
+boys	190		Cons. Round 3	1	MF	0-0	Jacob	Dickerson	Arroyo  (San Lorenzo)	Donald	Cifuentes	Terra Linda
+boys	190		Champ. Round 2	0	F	8-3	Jacob	Dickerson	Arroyo  (San Lorenzo)	Nikolai	Bruce	San Rafael
+boys	190		Champ. Round 2	0	F	5-4	Josiah	Patton	Abraham Lincoln (San Fran)	Joseph	Hoskins	St Helena
+boys	190		Champ. Round 2	0	F	3-0	Caden	Burritt	Vanden	Landon	DeMarta	Cloverdale
+boys	190		Champ. Round 2	0	F	3-0	Jacob	Walker	Piner	Pedro	Melero	Newark Memorial
+boys	190		Champ. Round 1	0	F	3-0	Jesse	Clendenen	Windsor	Henry	Hirsch	Archie Williams High School
+boys	190		Champ. Round 1	0	F	9-1	Nikolai	Bruce	San Rafael	Braden	von Muldau	College Park
+boys	190		Champ. Round 1	0	F	3-0	Joseph	Hoskins	St Helena	Gilly	Swid	Analy
+boys	190		Champ. Round 1	0	M	18-10	Pedro	Melero	Newark Memorial	Ryan	Payne	Arroyo  (San Lorenzo)
+boys	215		1st Place Match	0	M	14-6	Wali	Salemi	Newark Memorial	Jacob	Barros	College Park
+boys	215		Consolation 1st	1	FF	0-0	Henry	Abundes	St Helena	Grant	Huss	Vintage
+boys	215		3rd Place Match	1	F	5-3	Luka	Gorenec	Windsor	Landon	Pearce	San Marin
+boys	215		5th Place Match	1	D	4-2	Alex	Mulyar	Antelope	Fabian	Ortiz	Healdsburg
+boys	215		Cons. Round 4	1	F	13-0	Grant	Huss	Vintage	Gabriel	Klein	Analy
+boys	215		Cons. Round 4	1	T	16-0	Henry	Abundes	St Helena	Giovanni	Best	Rancho Cotate
+boys	215		Cons. Round 4	1	F	0-0	Luka	Gorenec	Windsor	Fabian	Ortiz	Healdsburg
+boys	215		Cons. Round 4	1	F	3-0	Landon	Pearce	San Marin	Alex	Mulyar	Antelope
+boys	215		Semifinal	0	F	3-0	Wali	Salemi	Newark Memorial	Alex	Mulyar	Antelope
+boys	215		Semifinal	0	D	6-3	Jacob	Barros	College Park	Luka	Gorenec	Windsor
+boys	215		Cons. Round 2	1	F	3-1	Gabriel	Klein	Analy	Cruz	Chavez	Napa
+boys	215		Cons. Round 2	1	F	8-1	Ricardo	Diaz Torres	Healdsburg	Carrick	Zhou	Abraham Lincoln (San Fran)
+boys	215		Cons. Round 2	1	MF	0-0	Juan	Navarro	Napa	Logan	Marshall	Vanden
+boys	215		Cons. Round 2	1	F	9-4	Adonias	Velasquez	Elisie Allen	Joshua	Young	Heritage  (Brentwood)
+boys	215		Cons. Round 2	1	T	16-0	Kairos	Evans	Armijo	Gabe	Lucas	Piner
+boys	215		Quarterfinal	0	M	10-1	Alex	Mulyar	Antelope	Martice	Lohner	Santa Rosa
+boys	215		Quarterfinal	0	F	3-0	Wali	Salemi	Newark Memorial	Fabian	Ortiz	Healdsburg
+boys	215		Quarterfinal	0	D	6-4	Luka	Gorenec	Windsor	Landon	Pearce	San Marin
+boys	215		Quarterfinal	0	F	8-5	Jacob	Barros	College Park	Sergio	Dominguez	Ukiah
+boys	215		Cons. Round 3	1	T	15-0	Gabriel	Klein	Analy	Ricardo	Diaz Torres	Healdsburg
+boys	215		Cons. Round 3	1	F	10-0	Grant	Huss	Vintage	Juan	Navarro	Napa
+boys	215		Cons. Round 3	1	F	3-0	Henry	Abundes	St Helena	Adonias	Velasquez	Elisie Allen
+boys	215		Cons. Round 3	1	F	3-0	Giovanni	Best	Rancho Cotate	Kairos	Evans	Armijo
+boys	215		Cons. Round 3	1	F	0-0	Fabian	Ortiz	Healdsburg	Martice	Lohner	Santa Rosa
+boys	215		Cons. Round 3	1	F	2-3	Landon	Pearce	San Marin	Sergio	Dominguez	Ukiah
+boys	215		Champ. Round 2	0	F	6-0	Alex	Mulyar	Antelope	Giovanni	Best	Rancho Cotate
+boys	215		Champ. Round 2	0	F	10-2	Martice	Lohner	Santa Rosa	Kairos	Evans	Armijo
+boys	215		Champ. Round 2	0	F	3-0	Fabian	Ortiz	Healdsburg	Joshua	Young	Heritage  (Brentwood)
+boys	215		Champ. Round 2	0	F	10-1	Wali	Salemi	Newark Memorial	Henry	Abundes	St Helena
+boys	215		Champ. Round 2	0	MF	0-0	Landon	Pearce	San Marin	Logan	Marshall	Vanden
+boys	215		Champ. Round 2	0	D	11-4	Luka	Gorenec	Windsor	Grant	Huss	Vintage
+boys	215		Champ. Round 2	0	F	6-2	Sergio	Dominguez	Ukiah	Carrick	Zhou	Abraham Lincoln (San Fran)
+boys	215		Champ. Round 2	0	F	14-1	Jacob	Barros	College Park	Gabriel	Klein	Analy
+boys	215		Champ. Round 1	0	F	2-3	Giovanni	Best	Rancho Cotate	Cruz	Chavez	Napa
+boys	215		Champ. Round 1	0	D	9-7	Kairos	Evans	Armijo	Ricardo	Diaz Torres	Healdsburg
+boys	215		Champ. Round 1	0	F	3-0	Henry	Abundes	St Helena	Juan	Navarro	Napa
+boys	215		Champ. Round 1	0	F	2-9	Logan	Marshall	Vanden	Jackson	Roach	Montgomery  Santa Rosa
+boys	215		Champ. Round 1	0	F	3-0	Grant	Huss	Vintage	Adonias	Velasquez	Elisie Allen
+boys	215		Champ. Round 1	0	D	13-6	Carrick	Zhou	Abraham Lincoln (San Fran)	Gabe	Lucas	Piner
+boys	285		1st Place Match	0	F	10-1	Callon	Lopez	Rancho Cotate	Legend	Ledesma	Piner
+boys	285		Consolation 1st	1	D	11-6	Kahlil	Mcburnie	Vanden	Joshua	Hagle	Analy
+boys	285		3rd Place Match	1	F	13-1	Dean	Tahsler	Napa	Tristan	Abella	Arroyo  (San Lorenzo)
+boys	285		5th Place Match	1	INJ	0-0	Jack	Clark	Antelope	David	Coronado	San Marin
+boys	285		Cons. Round 4	1	F	14-2	Kahlil	Mcburnie	Vanden	Jaylen	Jade Robinson	Newark Memorial
+boys	285		Cons. Round 4	1	F	6-1	Joshua	Hagle	Analy	Carlos	Rodriguez	Armijo
+boys	285		Cons. Round 4	1	F	14-2	Dean	Tahsler	Napa	David	Coronado	San Marin
+boys	285		Cons. Round 4	1	F	3-8	Tristan	Abella	Arroyo  (San Lorenzo)	Jack	Clark	Antelope
+boys	285		Semifinal	0	F	3-0	Legend	Ledesma	Piner	Jack	Clark	Antelope
+boys	285		Semifinal	0	T	21-3	Callon	Lopez	Rancho Cotate	David	Coronado	San Marin
+boys	285		Cons. Round 2	1	F	3-0	Troy	Barrow	Piner	Valentin	Rodriguez	Oakland Military Institute
+boys	285		Cons. Round 2	1	F	2-3	Ian	Flores	Ygnacio Valley	Alexander	Alvarado	Cloverdale
+boys	285		Quarterfinal	0	F	3-0	Legend	Ledesma	Piner	Dean	Tahsler	Napa
+boys	285		Quarterfinal	0	F	3-0	Jack	Clark	Antelope	Rider	Chernila	Windsor
+boys	285		Quarterfinal	0	F	9-2	David	Coronado	San Marin	Tristan	Abella	Arroyo  (San Lorenzo)
+boys	285		Quarterfinal	0	F	3-0	Callon	Lopez	Rancho Cotate	Djildas	Ouchouche	College Park
+boys	285		Cons. Round 3	1	F	7-0	Jaylen	Jade Robinson	Newark Memorial	Troy	Barrow	Piner
+boys	285		Cons. Round 3	1	M	15-7	Kahlil	Mcburnie	Vanden	Ian	Flores	Ygnacio Valley
+boys	285		Cons. Round 3	1	F	0-0	Carlos	Rodriguez	Armijo	Isaac	Le	Burton High School
+boys	285		Cons. Round 3	1	F	3-0	Joshua	Hagle	Analy	Aaron	Cadena	Elisie Allen
+boys	285		Cons. Round 3	1	D	7-1	Dean	Tahsler	Napa	Rider	Chernila	Windsor
+boys	285		Cons. Round 3	1	F	0-0	Tristan	Abella	Arroyo  (San Lorenzo)	Djildas	Ouchouche	College Park
+boys	285		Champ. Round 2	0	F	10-0	Dean	Tahsler	Napa	Aaron	Cadena	Elisie Allen
+boys	285		Champ. Round 2	0	F	3-0	Legend	Ledesma	Piner	Joshua	Hagle	Analy
+boys	285		Champ. Round 2	0	F	3-0	Rider	Chernila	Windsor	Carlos	Rodriguez	Armijo
+boys	285		Champ. Round 2	0	F	5-0	Jack	Clark	Antelope	Isaac	Le	Burton High School
+boys	285		Champ. Round 2	0	D	18-17	David	Coronado	San Marin	Kahlil	Mcburnie	Vanden
+boys	285		Champ. Round 2	0	F	7-0	Tristan	Abella	Arroyo  (San Lorenzo)	Ian	Flores	Ygnacio Valley
+boys	285		Champ. Round 2	0	F	5-0	Djildas	Ouchouche	College Park	Troy	Barrow	Piner
+boys	285		Champ. Round 2	0	F	10-1	Callon	Lopez	Rancho Cotate	Jaylen	Jade Robinson	Newark Memorial
+boys	285		Champ. Round 1	0	F	3-0	Legend	Ledesma	Piner	Valentin	Rodriguez	Oakland Military Institute
+boys	285		Champ. Round 1	0	F	6-3	Carlos	Rodriguez	Armijo	Alexander	Alvarado	Cloverdale

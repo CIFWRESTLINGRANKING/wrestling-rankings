@@ -1,0 +1,314 @@
+# event: 2026 McKinleyville Invitational (1300 Murray Rd, McKinleyville)
+# date: 2026-12-12
+# source: flowrestling event-hub 16347228, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106		1st Place Match	0	T	18-3	Mason	Filstrup	West Park High School	Blaine	Martin	Arcata
+boys	106		3rd Place Match	1	D	6-5	Deegan	Mack	Ukiah	Mohammad	Zargari	Foothill  (Sacramento)
+boys	106		Cons. Semi	1	D	7-2	Mohammad	Zargari	Foothill  (Sacramento)	Walthari	Bertolino	Willits
+boys	106		Cons. Semi	1	F	14-1	Deegan	Mack	Ukiah	WESLEY	PHILLIPS	Del Norte  (Cresent City)
+boys	106		Semifinal	0	F	3-0	Blaine	Martin	Arcata	Deegan	Mack	Ukiah
+boys	106		Semifinal	0	F	6-0	Mason	Filstrup	West Park High School	Mohammad	Zargari	Foothill  (Sacramento)
+boys	106		Quarterfinal	0	F	3-0	Deegan	Mack	Ukiah	Walthari	Bertolino	Willits
+boys	106		Quarterfinal	0	F	3-0	Mohammad	Zargari	Foothill  (Sacramento)	WESLEY	PHILLIPS	Del Norte  (Cresent City)
+boys	113		1st Place Match	0	D	10-7	Nathan	Owens	West Park High School	Vladimir	Bertolino	Willits
+boys	113		3rd Place Match	1	F	9-3	Bentley	Cormany	Corning Union	Roman	Guerrero-Stephenson	Fortuna
+boys	113		Cons. Semi	1	F	18-5	Bentley	Cormany	Corning Union	Jaylon	Bean	Fortuna
+boys	113		Cons. Semi	1	F	11-4	Roman	Guerrero-Stephenson	Fortuna	Alberto	Franco	Foothill  (Sacramento)
+boys	113		Semifinal	0	F	15-1	Nathan	Owens	West Park High School	Alberto	Franco	Foothill  (Sacramento)
+boys	113		Semifinal	0	F	7-4	Vladimir	Bertolino	Willits	Bentley	Cormany	Corning Union
+boys	113		Quarterfinal	0	F	2-6	Alberto	Franco	Foothill  (Sacramento)	Jaylon	Bean	Fortuna
+boys	113		Quarterfinal	0	F	2-5	Bentley	Cormany	Corning Union	Roman	Guerrero-Stephenson	Fortuna
+boys	120		1st Place Match	0	F	0-0	Daniel	Woods	Mc Kinleyville	Brayden	Lorenzi	Ukiah
+boys	120		3rd Place Match	1	D	8-4	Vladislav	Akopian	West Park High School	Kingston	Lee	Arcata
+boys	120		Cons. Semi	1	M	11-0	Vladislav	Akopian	West Park High School	Muzaker	Jalandari	Foothill  (Sacramento)
+boys	120		Cons. Semi	1	F	5-0	Kingston	Lee	Arcata	Draven	Cowger	Corning Union
+boys	120		Cons. Quarter	1	F	8-0	Muzaker	Jalandari	Foothill  (Sacramento)	JAYDEN	WALKINGTON	Del Norte  (Cresent City)
+boys	120		Cons. Quarter	1	T	15-0	Kingston	Lee	Arcata	Kai	Kennedy	Eureka Senior
+boys	120		Semifinal	0	D	9-7	Daniel	Woods	Mc Kinleyville	Draven	Cowger	Corning Union
+boys	120		Semifinal	0	D	8-5	Brayden	Lorenzi	Ukiah	Vladislav	Akopian	West Park High School
+boys	120		Quarterfinal	0	F	3-0	Draven	Cowger	Corning Union	JAYDEN	WALKINGTON	Del Norte  (Cresent City)
+boys	120		Quarterfinal	0	F	3-0	Daniel	Woods	Mc Kinleyville	Ezekiel	Villamil	West Park High School
+boys	120		Quarterfinal	0	F	13-1	Brayden	Lorenzi	Ukiah	Alan	Garcia-Gonzalez	Fortuna
+boys	120		Quarterfinal	0	T	17-1	Vladislav	Akopian	West Park High School	Kingston	Lee	Arcata
+boys	120		Cons. Round 3	1	F	6-0	Muzaker	Jalandari	Foothill  (Sacramento)	Ezekiel	Villamil	West Park High School
+boys	120		Cons. Round 3	1	T	21-3	Kai	Kennedy	Eureka Senior	Alan	Garcia-Gonzalez	Fortuna
+boys	120		Round 2	0	F	6-4	JAYDEN	WALKINGTON	Del Norte  (Cresent City)	Kai	Kennedy	Eureka Senior
+boys	120		Round 2	0	F	3-3	Vladislav	Akopian	West Park High School	Muzaker	Jalandari	Foothill  (Sacramento)
+boys	126		1st Place Match	0	D	7-4	Logan	Hunter	Eureka Senior	Mattaniah	Dare	Fortuna
+boys	126		3rd Place Match	1	F	3-0	Luke	Bradley	West Park High School	Cameron	Reed	West Park High School
+boys	126		Cons. Semi	1	F	13-0	Luke	Bradley	West Park High School	Brian	Bakewell	Willits
+boys	126		Cons. Semi	1	F	13-0	Cameron	Reed	West Park High School	Ramon	Joel	Corning Union
+boys	126		Cons. Quarter	1	F	7-0	Brian	Bakewell	Willits	Aiden	McCallo	Fortuna
+boys	126		Cons. Quarter	1	T	19-1	Cameron	Reed	West Park High School	Mateo	Cruz	Fortuna
+boys	126		Semifinal	0	D	5-3	Mattaniah	Dare	Fortuna	Ramon	Joel	Corning Union
+boys	126		Semifinal	0	F	7-0	Logan	Hunter	Eureka Senior	Luke	Bradley	West Park High School
+boys	126		Quarterfinal	0	F	5-0	Mattaniah	Dare	Fortuna	Ollie	Goldstein	Arcata
+boys	126		Quarterfinal	0	F	3-0	Ramon	Joel	Corning Union	Sebastian	Harnden	Arcata
+boys	126		Quarterfinal	0	F	9-4	Luke	Bradley	West Park High School	Mateo	Cruz	Fortuna
+boys	126		Quarterfinal	0	F	13-2	Logan	Hunter	Eureka Senior	Cameron	Reed	West Park High School
+boys	126		Cons. Round 2	1	F	3-0	Brian	Bakewell	Willits	Phelan	Bruce	South Fork
+boys	126		Cons. Round 3	1	F	7-0	Brian	Bakewell	Willits	Ollie	Goldstein	Arcata
+boys	126		Cons. Round 3	1	D	15-14	Aiden	McCallo	Fortuna	Sebastian	Harnden	Arcata
+boys	126		Cons. Round 3	1	F	3-0	Mateo	Cruz	Fortuna	Michael	Bott-Thurston	Fortuna
+boys	126		Cons. Round 3	1	F	8-0	Cameron	Reed	West Park High School	Timothy	Abeyta	Fortuna
+boys	126		Round 2	0	F	8-3	Ollie	Goldstein	Arcata	Michael	Bott-Thurston	Fortuna
+boys	126		Round 2	0	M	15-6	Sebastian	Harnden	Arcata	Timothy	Abeyta	Fortuna
+boys	126		Round 2	0	F	3-3	Mateo	Cruz	Fortuna	Brian	Bakewell	Willits
+boys	126		Round 2	0	F	3-0	Luke	Bradley	West Park High School	Phelan	Bruce	South Fork
+boys	126		Round 2	0	F	12-0	Cameron	Reed	West Park High School	Aiden	McCallo	Fortuna
+boys	132		1st Place Match	0	M	13-5	Shamsullah	Rasekh	Foothill  (Sacramento)	Jamison	Glavin	West Park High School
+boys	132		3rd Place Match	1	D	6-3	Aiden	Punihaole-Figueroa	Willits	COLTON	MAGANA	Del Norte  (Cresent City)
+boys	132		Cons. Semi	1	F	5-0	Aiden	Punihaole-Figueroa	Willits	Jameson	Rogers	Corning Union
+boys	132		Cons. Semi	1	T	15-0	COLTON	MAGANA	Del Norte  (Cresent City)	Brooks	Todd	Ukiah
+boys	132		Cons. Quarter	1	D	9-3	Aiden	Punihaole-Figueroa	Willits	Thoren	Weeks	Fortuna
+boys	132		Cons. Quarter	1	D	8-5	Brooks	Todd	Ukiah	Jack	Fisher	Eureka Senior
+boys	132		Semifinal	0	D	14-10	Shamsullah	Rasekh	Foothill  (Sacramento)	COLTON	MAGANA	Del Norte  (Cresent City)
+boys	132		Semifinal	0	F	3-0	Jamison	Glavin	West Park High School	Jameson	Rogers	Corning Union
+boys	132		Quarterfinal	0	M	9-0	Shamsullah	Rasekh	Foothill  (Sacramento)	Thoren	Weeks	Fortuna
+boys	132		Quarterfinal	0	D	6-4	COLTON	MAGANA	Del Norte  (Cresent City)	Aiden	Punihaole-Figueroa	Willits
+boys	132		Quarterfinal	0	F	3-0	Jamison	Glavin	West Park High School	Brooks	Todd	Ukiah
+boys	132		Quarterfinal	0	F	0-0	Jameson	Rogers	Corning Union	Caleb	Thompson	Ukiah
+boys	132		Cons. Round 3	1	M	12-4	Thoren	Weeks	Fortuna	Jaxon	Sovereign	Fortuna
+boys	132		Cons. Round 3	1	T	21-6	Aiden	Punihaole-Figueroa	Willits	Ari	Reissner	Arcata
+boys	132		Cons. Round 3	1	M	17-5	Brooks	Todd	Ukiah	Dorian	Mendez	Fortuna
+boys	132		Cons. Round 3	1	F	3-4	Jack	Fisher	Eureka Senior	Caleb	Thompson	Ukiah
+boys	132		Round 2	0	T	18-1	Thoren	Weeks	Fortuna	Dorian	Mendez	Fortuna
+boys	132		Round 2	0	F	7-0	COLTON	MAGANA	Del Norte  (Cresent City)	Jack	Fisher	Eureka Senior
+boys	132		Round 2	0	F	4-11	Brooks	Todd	Ukiah	Jaxon	Sovereign	Fortuna
+boys	132		Round 2	0	F	18-8	Caleb	Thompson	Ukiah	Ari	Reissner	Arcata
+boys	138		1st Place Match	0	F	6-3	Grogorio	Gauge	Corning Union	CJ	NORRIS	Del Norte  (Cresent City)
+boys	138		3rd Place Match	1	T	23-8	Brason	Hunter	Eureka Senior	Krystopher	Rosales-Ramirez	West Park High School
+boys	138		Cons. Semi	1	F	12-0	Krystopher	Rosales-Ramirez	West Park High School	Connor	Heering	Foothill  (Sacramento)
+boys	138		Cons. Semi	1	M	17-3	Brason	Hunter	Eureka Senior	Colton	Smith	Arcata
+boys	138		Cons. Quarter	1	T	17-0	Krystopher	Rosales-Ramirez	West Park High School	Cody	Wheeler	South Fork
+boys	138		Cons. Quarter	1	F	3-0	Colton	Smith	Arcata	Ibrahim	Hamra	Foothill  (Sacramento)
+boys	138		Semifinal	0	T	16-1	CJ	NORRIS	Del Norte  (Cresent City)	Brason	Hunter	Eureka Senior
+boys	138		Semifinal	0	F	3-0	Grogorio	Gauge	Corning Union	Connor	Heering	Foothill  (Sacramento)
+boys	138		Quarterfinal	0	F	6-1	CJ	NORRIS	Del Norte  (Cresent City)	Raymond	Forsyth	West Park High School
+boys	138		Quarterfinal	0	F	22-9	Brason	Hunter	Eureka Senior	Owen	Smith	Hoopa Valley
+boys	138		Quarterfinal	0	T	18-3	Connor	Heering	Foothill  (Sacramento)	Ibrahim	Hamra	Foothill  (Sacramento)
+boys	138		Quarterfinal	0	F	3-0	Grogorio	Gauge	Corning Union	Michael	Stauffacher	Fortuna
+boys	138		Cons. Round 2	1	F	6-1	Cody	Wheeler	South Fork	Elijah	Susmilch	Fortuna
+boys	138		Cons. Round 2	1	F	9-0	Krystopher	Rosales-Ramirez	West Park High School	Sol	Ruiz	Arcata
+boys	138		Cons. Round 2	1	T	21-5	Yoshi	Hatch	South Fork	Jayce	Conley	Fortuna
+boys	138		Cons. Round 2	1	F	6-3	Colton	Smith	Arcata	Gabriel	Perez	Eureka Senior
+boys	138		Cons. Round 1	1	F	5-3	Colton	Smith	Arcata	Jesse	Roberts	Hoopa Valley
+boys	138		Cons. Round 3	1	F	10-0	Cody	Wheeler	South Fork	Raymond	Forsyth	West Park High School
+boys	138		Cons. Round 3	1	F	5-0	Krystopher	Rosales-Ramirez	West Park High School	Owen	Smith	Hoopa Valley
+boys	138		Cons. Round 3	1	F	10-2	Ibrahim	Hamra	Foothill  (Sacramento)	Yoshi	Hatch	South Fork
+boys	138		Cons. Round 3	1	F	3-0	Colton	Smith	Arcata	Michael	Stauffacher	Fortuna
+boys	138		Round 2	0	T	19-4	CJ	NORRIS	Del Norte  (Cresent City)	Jayce	Conley	Fortuna
+boys	138		Round 2	0	F	5-6	Raymond	Forsyth	West Park High School	Yoshi	Hatch	South Fork
+boys	138		Round 2	0	F	16-2	Owen	Smith	Hoopa Valley	Gabriel	Perez	Eureka Senior
+boys	138		Round 2	0	T	15-0	Brason	Hunter	Eureka Senior	Jesse	Roberts	Hoopa Valley
+boys	138		Round 2	0	F	9-5	Ibrahim	Hamra	Foothill  (Sacramento)	Cody	Wheeler	South Fork
+boys	138		Round 2	0	F	3-0	Connor	Heering	Foothill  (Sacramento)	Elijah	Susmilch	Fortuna
+boys	138		Round 2	0	F	8-3	Michael	Stauffacher	Fortuna	Sol	Ruiz	Arcata
+boys	138		Round 2	0	T	16-0	Grogorio	Gauge	Corning Union	Krystopher	Rosales-Ramirez	West Park High School
+boys	138		Round 1	0	T	16-0	Krystopher	Rosales-Ramirez	West Park High School	Colton	Smith	Arcata
+boys	144		1st Place Match	0	F	7-0	Leland	Lake	Arcata	Shahzad	Sadat	Foothill  (Sacramento)
+boys	144		3rd Place Match	1	M	13-2	Luceous	Weeks	Fortuna	Nathan	Cohen	Ukiah
+boys	144		Cons. Semi	1	D	9-8	Nathan	Cohen	Ukiah	Chris	Carmona	Corning Union
+boys	144		Cons. Semi	1	D	9-3	Luceous	Weeks	Fortuna	Mason	Town	Fortuna
+boys	144		Cons. Quarter	1	F	0-0	Chris	Carmona	Corning Union	WYCLEEFF	PEREA HERNANDEZ	Del Norte  (Cresent City)
+boys	144		Cons. Quarter	1	F	3-0	Mason	Town	Fortuna	Apollo	Nahmias	West Park High School
+boys	144		Semifinal	0	D	2-0	Shahzad	Sadat	Foothill  (Sacramento)	Luceous	Weeks	Fortuna
+boys	144		Semifinal	0	F	3-0	Leland	Lake	Arcata	Nathan	Cohen	Ukiah
+boys	144		Quarterfinal	0	D	12-6	Luceous	Weeks	Fortuna	Chris	Carmona	Corning Union
+boys	144		Quarterfinal	0	F	5-0	Shahzad	Sadat	Foothill  (Sacramento)	WYCLEEFF	PEREA HERNANDEZ	Del Norte  (Cresent City)
+boys	144		Quarterfinal	0	F	8-3	Nathan	Cohen	Ukiah	Apollo	Nahmias	West Park High School
+boys	144		Quarterfinal	0	F	6-3	Leland	Lake	Arcata	Mason	Town	Fortuna
+boys	144		Cons. Round 2	1	F	2-3	Carlito	Torres	Fortuna	Justin	Chheng	Eureka Senior
+boys	144		Cons. Round 2	1	F	3-0	Gustavo	Dornelles	Eureka Senior	GEORGE	CLARK	Del Norte  (Cresent City)
+boys	144		Cons. Round 3	1	F	7-4	Chris	Carmona	Corning Union	Carlito	Torres	Fortuna
+boys	144		Cons. Round 3	1	F	9-3	WYCLEEFF	PEREA HERNANDEZ	Del Norte  (Cresent City)	Devin	Russell-Younger	Arcata
+boys	144		Cons. Round 3	1	F	3-4	Apollo	Nahmias	West Park High School	Owen	Gabbert	Eureka Senior
+boys	144		Cons. Round 3	1	T	15-0	Mason	Town	Fortuna	Gustavo	Dornelles	Eureka Senior
+boys	144		Round 2	0	F	6-0	Chris	Carmona	Corning Union	Owen	Gabbert	Eureka Senior
+boys	144		Round 2	0	F	3-11	WYCLEEFF	PEREA HERNANDEZ	Del Norte  (Cresent City)	Gustavo	Dornelles	Eureka Senior
+boys	144		Round 2	0	F	6-1	Shahzad	Sadat	Foothill  (Sacramento)	GEORGE	CLARK	Del Norte  (Cresent City)
+boys	144		Round 2	0	F	3-0	Apollo	Nahmias	West Park High School	Justin	Chheng	Eureka Senior
+boys	144		Round 2	0	D	13-8	Nathan	Cohen	Ukiah	Carlito	Torres	Fortuna
+boys	144		Round 2	0	F	3-1	Mason	Town	Fortuna	Devin	Russell-Younger	Arcata
+boys	150		1st Place Match	0	F	13-6	Jordan	Johnson	Mc Kinleyville	Brett	Coleman	Fortuna
+boys	150		3rd Place Match	1	D	3-2	Uriah	Horner	West Park High School	Allen	McFadden	Foothill  (Sacramento)
+boys	150		Cons. Semi	1	D	6-1	Allen	McFadden	Foothill  (Sacramento)	Saul	Sanchez	Corning Union
+boys	150		Cons. Semi	1	D	8-6	Uriah	Horner	West Park High School	LUCAS	FOX	Del Norte  (Cresent City)
+boys	150		Cons. Quarter	1	D	5-4	Allen	McFadden	Foothill  (Sacramento)	Blake	Anthony	Ukiah
+boys	150		Cons. Quarter	1	F	6-6	LUCAS	FOX	Del Norte  (Cresent City)	Hunter	Gregory	West Park High School
+boys	150		Semifinal	0	M	18-10	Jordan	Johnson	Mc Kinleyville	Uriah	Horner	West Park High School
+boys	150		Semifinal	0	F	3-0	Brett	Coleman	Fortuna	Saul	Sanchez	Corning Union
+boys	150		Quarterfinal	0	F	6-1	Uriah	Horner	West Park High School	Dominic	Caruso	Arcata
+boys	150		Quarterfinal	0	F	3-0	Jordan	Johnson	Mc Kinleyville	Sawyer	McMahan	South Fork
+boys	150		Quarterfinal	0	F	3-0	Saul	Sanchez	Corning Union	Tristan	Lara	Mc Kinleyville
+boys	150		Quarterfinal	0	F	3-0	Brett	Coleman	Fortuna	Rory	McEuen-Vader	Eureka Senior
+boys	150		Cons. Round 2	1	F	3-0	Anthony	Blake	Ukiah	James	Turner	Mc Kinleyville
+boys	150		Cons. Round 2	1	F	3-0	Allen	McFadden	Foothill  (Sacramento)	Logan	Olufsen	Eureka Senior
+boys	150		Cons. Round 2	1	F	10-0	LUCAS	FOX	Del Norte  (Cresent City)	Frank	Masten	Hoopa Valley
+boys	150		Cons. Round 2	1	F	13-0	Hunter	Gregory	West Park High School	DAWSON	WEBER	Del Norte  (Cresent City)
+boys	150		Cons. Round 1	1	F	3-0	Blake	Anthony	Ukiah	Maddox	Boham	St Bernard
+boys	150		Cons. Round 1	1	T	15-0	Hunter	Gregory	West Park High School	Atreyu	Thompson	Fortuna
+boys	150		Cons. Round 3	1	F	10-0	Blake	Anthony	Ukiah	Dominic	Caruso	Arcata
+boys	150		Cons. Round 3	1	M	19-5	Allen	McFadden	Foothill  (Sacramento)	Sawyer	McMahan	South Fork
+boys	150		Cons. Round 3	1	F	17-3	LUCAS	FOX	Del Norte  (Cresent City)	Tristan	Lara	Mc Kinleyville
+boys	150		Cons. Round 3	1	F	3-0	Hunter	Gregory	West Park High School	Rory	McEuen-Vader	Eureka Senior
+boys	150		Round 2	0	D	12-7	Uriah	Horner	West Park High School	LUCAS	FOX	Del Norte  (Cresent City)
+boys	150		Round 2	0	F	3-0	Dominic	Caruso	Arcata	Frank	Masten	Hoopa Valley
+boys	150		Round 2	0	F	8-4	Sawyer	McMahan	South Fork	DAWSON	WEBER	Del Norte  (Cresent City)
+boys	150		Round 2	0	F	7-0	Jordan	Johnson	Mc Kinleyville	Hunter	Gregory	West Park High School
+boys	150		Round 2	0	F	9-6	Saul	Sanchez	Corning Union	Blake	Anthony	Ukiah
+boys	150		Round 2	0	T	17-2	Tristan	Lara	Mc Kinleyville	James	Turner	Mc Kinleyville
+boys	150		Round 2	0	F	6-0	Rory	McEuen-Vader	Eureka Senior	Logan	Olufsen	Eureka Senior
+boys	150		Round 2	0	F	13-11	Brett	Coleman	Fortuna	Allen	McFadden	Foothill  (Sacramento)
+boys	150		Round 1	0	T	17-0	Uriah	Horner	West Park High School	Maddox	Boham	St Bernard
+boys	150		Round 1	0	F	0-0	Allen	McFadden	Foothill  (Sacramento)	Atreyu	Thompson	Fortuna
+boys	157		1st Place Match	0	F	8-0	GUSTAVO	VENEGAS-OCHOA	Del Norte  (Cresent City)	Royce	Melvin	Arcata
+boys	157		3rd Place Match	1	F	3-0	Abdul	Mosawer Hakimi	Foothill  (Sacramento)	Martin	Leal	Corning Union
+boys	157		Cons. Semi	1	M	14-1	Abdul	Mosawer Hakimi	Foothill  (Sacramento)	Riley	Chairez	Fortuna
+boys	157		Cons. Semi	1	D	10-4	Martin	Leal	Corning Union	Zack	Overmyer	West Park High School
+boys	157		Cons. Quarter	1	F	3-0	Riley	Chairez	Fortuna	Jaxson	Hatfield	West Park High School
+boys	157		Cons. Quarter	1	FF	0-0	Martin	Leal	Corning Union	Dakota	Bestul	St Bernard
+boys	157		Semifinal	0	D	8-1	GUSTAVO	VENEGAS-OCHOA	Del Norte  (Cresent City)	Zack	Overmyer	West Park High School
+boys	157		Semifinal	0	D	18-11	Royce	Melvin	Arcata	Abdul	Mosawer Hakimi	Foothill  (Sacramento)
+boys	157		Quarterfinal	0	F	8-0	GUSTAVO	VENEGAS-OCHOA	Del Norte  (Cresent City)	Brent	Morales	Ukiah
+boys	157		Quarterfinal	0	F	3-0	Zack	Overmyer	West Park High School	Riley	Chairez	Fortuna
+boys	157		Quarterfinal	0	INJ	6-0	Abdul	Mosawer Hakimi	Foothill  (Sacramento)	Dakota	Bestul	St Bernard
+boys	157		Quarterfinal	0	F	10-1	Royce	Melvin	Arcata	Martin	Leal	Corning Union
+boys	157		Cons. Round 2	1	F	3-0	Jaxson	Hatfield	West Park High School	LANDON	HILL	Del Norte  (Cresent City)
+boys	157		Cons. Round 2	1	D	3-0	SALVADOR	VENEGAS-OCHOA	Del Norte  (Cresent City)	Logan	Combs	Fortuna
+boys	157		Cons. Round 2	1	F	7-9	JAXSON	MEYER-ZLOKOVICH	Del Norte  (Cresent City)	Ziah	Kobley	Eureka Senior
+boys	157		Cons. Round 3	1	D	9-3	Jaxson	Hatfield	West Park High School	Brent	Morales	Ukiah
+boys	157		Cons. Round 3	1	F	11-4	Riley	Chairez	Fortuna	SALVADOR	VENEGAS-OCHOA	Del Norte  (Cresent City)
+boys	157		Cons. Round 3	1	M	15-2	Martin	Leal	Corning Union	JAXSON	MEYER-ZLOKOVICH	Del Norte  (Cresent City)
+boys	157		Round 2	0	F	3-0	Riley	Chairez	Fortuna	Ziah	Kobley	Eureka Senior
+boys	157		Round 2	0	F	10-0	Zack	Overmyer	West Park High School	JAXSON	MEYER-ZLOKOVICH	Del Norte  (Cresent City)
+boys	157		Round 2	0	F	13-2	Dakota	Bestul	St Bernard	LANDON	HILL	Del Norte  (Cresent City)
+boys	157		Round 2	0	F	22-6	Abdul	Mosawer Hakimi	Foothill  (Sacramento)	Jaxson	Hatfield	West Park High School
+boys	157		Round 2	0	T	20-4	Royce	Melvin	Arcata	Logan	Combs	Fortuna
+boys	157		Round 2	0	M	14-0	Martin	Leal	Corning Union	SALVADOR	VENEGAS-OCHOA	Del Norte  (Cresent City)
+boys	165		1st Place Match	0	F	3-0	CHEY	GENSAW	Del Norte  (Cresent City)	Kal-el	Pugh	West Park High School
+boys	165		3rd Place Match	1	D	9-6	Mohammad	Hamra	Foothill  (Sacramento)	Brian	Bowles	Willits
+boys	165		Cons. Semi	1	F	7-1	Mohammad	Hamra	Foothill  (Sacramento)	Christian	Montiel	Ukiah
+boys	165		Cons. Semi	1	T	17-1	Brian	Bowles	Willits	Bowdy	Hicks	Mc Kinleyville
+boys	165		Cons. Quarter	1	D	5-4	Christian	Montiel	Ukiah	KAYLEB	CARROLL	Del Norte  (Cresent City)
+boys	165		Cons. Quarter	1	F	8-5	Bowdy	Hicks	Mc Kinleyville	Kai	Cavness	Eureka Senior
+boys	165		Semifinal	0	D	7-6	Kal-el	Pugh	West Park High School	Brian	Bowles	Willits
+boys	165		Semifinal	0	F	16-6	CHEY	GENSAW	Del Norte  (Cresent City)	Mohammad	Hamra	Foothill  (Sacramento)
+boys	165		Quarterfinal	0	T	18-1	Brian	Bowles	Willits	Christian	Montiel	Ukiah
+boys	165		Quarterfinal	0	M	11-3	Kal-el	Pugh	West Park High School	KAYLEB	CARROLL	Del Norte  (Cresent City)
+boys	165		Quarterfinal	0	F	6-1	Mohammad	Hamra	Foothill  (Sacramento)	Kai	Cavness	Eureka Senior
+boys	165		Quarterfinal	0	T	23-5	CHEY	GENSAW	Del Norte  (Cresent City)	Richard	Young	Fortuna
+boys	165		Cons. Round 2	1	M	10-0	Mason	Ruiz	Mc Kinleyville	Cesar	Fausto	Ukiah
+boys	165		Cons. Round 2	1	M	15-6	Deacon	Linder	Corning Union	Carsen	Lynch	Foothill  (Sacramento)
+boys	165		Cons. Round 2	1	F	15-1	Coltyn	Rasella	Mc Kinleyville	Malachi	Costa	Mc Kinleyville
+boys	165		Cons. Round 2	1	T	22-6	Bowdy	Hicks	Mc Kinleyville	Francisco	Ramirez	West Park High School
+boys	165		Cons. Round 1	1	F	3-0	Cesar	Fausto	Ukiah	Devilin	Walsh	Eureka Senior
+boys	165		Cons. Round 1	1	F	12-2	Mason	Ruiz	Mc Kinleyville	Jaxon	Smith	Ferndale
+boys	165		Cons. Round 1	1	F	7-0	Carsen	Lynch	Foothill  (Sacramento)	Elijah	Easley	Mc Kinleyville
+boys	165		Cons. Round 1	1	F	9-0	Deacon	Linder	Corning Union	Wiley	Snyder-Mathews	Arcata
+boys	165		Cons. Round 1	1	F	5-1	Coltyn	Rasella	Mc Kinleyville	Cash	Jones	Arcata
+boys	165		Cons. Round 1	1	F	11-12	Malachi	Costa	Mc Kinleyville	Uriah	Spence	Mc Kinleyville
+boys	165		Cons. Round 1	1	F	10-0	Bowdy	Hicks	Mc Kinleyville	COOPER	PRATT	Del Norte  (Cresent City)
+boys	165		Cons. Round 3	1	D	7-2	Christian	Montiel	Ukiah	Mason	Ruiz	Mc Kinleyville
+boys	165		Cons. Round 3	1	D	10-7	KAYLEB	CARROLL	Del Norte  (Cresent City)	Deacon	Linder	Corning Union
+boys	165		Cons. Round 3	1	F	6-0	Kai	Cavness	Eureka Senior	Coltyn	Rasella	Mc Kinleyville
+boys	165		Cons. Round 3	1	D	9-8	Bowdy	Hicks	Mc Kinleyville	Richard	Young	Fortuna
+boys	165		Round 2	0	F	15-1	Brian	Bowles	Willits	Coltyn	Rasella	Mc Kinleyville
+boys	165		Round 2	0	F	3-0	Christian	Montiel	Ukiah	Malachi	Costa	Mc Kinleyville
+boys	165		Round 2	0	D	11-7	KAYLEB	CARROLL	Del Norte  (Cresent City)	Francisco	Ramirez	West Park High School
+boys	165		Round 2	0	M	16-4	Kal-el	Pugh	West Park High School	Bowdy	Hicks	Mc Kinleyville
+boys	165		Round 2	0	F	3-0	Mohammad	Hamra	Foothill  (Sacramento)	Cesar	Fausto	Ukiah
+boys	165		Round 2	0	F	11-4	Kai	Cavness	Eureka Senior	Mason	Ruiz	Mc Kinleyville
+boys	165		Round 2	0	F	8-5	Richard	Young	Fortuna	Elijah	Easley	Mc Kinleyville
+boys	165		Round 2	0	T	18-3	CHEY	GENSAW	Del Norte  (Cresent City)	Deacon	Linder	Corning Union
+boys	165		Round 1	0	F	6-1	Coltyn	Rasella	Mc Kinleyville	Devilin	Walsh	Eureka Senior
+boys	165		Round 1	0	T	19-1	Christian	Montiel	Ukiah	Jaxon	Smith	Ferndale
+boys	165		Round 1	0	F	3-0	KAYLEB	CARROLL	Del Norte  (Cresent City)	Carsen	Lynch	Foothill  (Sacramento)
+boys	165		Round 1	0	F	15-2	Bowdy	Hicks	Mc Kinleyville	Wiley	Snyder-Mathews	Arcata
+boys	165		Round 1	0	F	3-0	Cesar	Fausto	Ukiah	Cash	Jones	Arcata
+boys	165		Round 1	0	T	16-1	Mason	Ruiz	Mc Kinleyville	Uriah	Spence	Mc Kinleyville
+boys	165		Round 1	0	D	11-9	Deacon	Linder	Corning Union	COOPER	PRATT	Del Norte  (Cresent City)
+boys	175		1st Place Match	0	D	5-4	Griffin	Bevans	West Park High School	Francisco	Mendez	Mc Kinleyville
+boys	175		3rd Place Match	1	F	3-0	Brady	Rains	Arcata	EDWARD	NORRIS	Del Norte  (Cresent City)
+boys	175		Cons. Semi	1	F	11-3	EDWARD	NORRIS	Del Norte  (Cresent City)	Kaden	Shaw	Ukiah
+boys	175		Cons. Semi	1	T	18-0	Brady	Rains	Arcata	Demetri	Wright	Foothill  (Sacramento)
+boys	175		Cons. Quarter	1	F	3-0	Kaden	Shaw	Ukiah	Cruz	Chavez	Mc Kinleyville
+boys	175		Cons. Quarter	1	D	4-1	Demetri	Wright	Foothill  (Sacramento)	Dante	Orduno	Corning Union
+boys	175		Semifinal	0	F	0-3	Griffin	Bevans	West Park High School	Brady	Rains	Arcata
+boys	175		Semifinal	0	F	14-4	Francisco	Mendez	Mc Kinleyville	EDWARD	NORRIS	Del Norte  (Cresent City)
+boys	175		Quarterfinal	0	F	1-5	Griffin	Bevans	West Park High School	Cruz	Chavez	Mc Kinleyville
+boys	175		Quarterfinal	0	T	15-0	Brady	Rains	Arcata	Kaden	Shaw	Ukiah
+boys	175		Quarterfinal	0	F	6-1	EDWARD	NORRIS	Del Norte  (Cresent City)	STUART	MCCONNELL	Del Norte  (Cresent City)
+boys	175		Quarterfinal	0	T	19-3	Francisco	Mendez	Mc Kinleyville	Demetri	Wright	Foothill  (Sacramento)
+boys	175		Cons. Round 2	1	F	19-9	Jackson	Davis	Fortuna	Austin	Leal	Mc Kinleyville
+boys	175		Cons. Round 2	1	F	3-6	Jack	Marshall	Hoopa Valley	Parker	Pollock	West Park High School
+boys	175		Cons. Round 2	1	F	9-0	Dante	Orduno	Corning Union	Hayden	Flynn	St Bernard
+boys	175		Cons. Round 2	1	F	7-0	Nikolai	Ritchley	Willits	Edward	Osorio	Eureka Senior
+boys	175		Cons. Round 1	1	FF	0-0	Nikolai	Ritchley	Willits	NUREMIR	MEDETBEKOV	Del Norte  (Cresent City)
+boys	175		Cons. Round 3	1	F	6-2	Cruz	Chavez	Mc Kinleyville	Jackson	Davis	Fortuna
+boys	175		Cons. Round 3	1	F	6-2	Kaden	Shaw	Ukiah	Jack	Marshall	Hoopa Valley
+boys	175		Cons. Round 3	1	F	11-0	Dante	Orduno	Corning Union	STUART	MCCONNELL	Del Norte  (Cresent City)
+boys	175		Cons. Round 3	1	F	12-11	Demetri	Wright	Foothill  (Sacramento)	Nikolai	Ritchley	Willits
+boys	175		Round 2	0	F	3-0	Griffin	Bevans	West Park High School	Dante	Orduno	Corning Union
+boys	175		Round 2	0	F	18-4	Cruz	Chavez	Mc Kinleyville	Hayden	Flynn	St Bernard
+boys	175		Round 2	0	F	3-0	Kaden	Shaw	Ukiah	Edward	Osorio	Eureka Senior
+boys	175		Round 2	0	T	17-2	Brady	Rains	Arcata	Nikolai	Ritchley	Willits
+boys	175		Round 2	0	F	9-1	EDWARD	NORRIS	Del Norte  (Cresent City)	Jackson	Davis	Fortuna
+boys	175		Round 2	0	T	15-0	STUART	MCCONNELL	Del Norte  (Cresent City)	Austin	Leal	Mc Kinleyville
+boys	175		Round 2	0	F	3-1	Demetri	Wright	Foothill  (Sacramento)	Parker	Pollock	West Park High School
+boys	175		Round 2	0	T	16-1	Francisco	Mendez	Mc Kinleyville	Jack	Marshall	Hoopa Valley
+boys	175		Round 1	0	FF	0-0	Jack	Marshall	Hoopa Valley	NUREMIR	MEDETBEKOV	Del Norte  (Cresent City)
+boys	190		1st Place Match	0	D	6-2	Colin	Coscolluela	West Park High School	Devin	Lauer	West Park High School
+boys	190		3rd Place Match	1	F	11-1	KYSEN	NEWTON	Del Norte  (Cresent City)	Cord	Phenicie	Ukiah
+boys	190		Cons. Semi	1	MF	0-0	Cord	Phenicie	Ukiah	Bernardo	Sanchez	Corning Union
+boys	190		Cons. Semi	1	F	12-0	KYSEN	NEWTON	Del Norte  (Cresent City)	James	Hogan	Foothill  (Sacramento)
+boys	190		Cons. Quarter	1	F	10-0	Cord	Phenicie	Ukiah	Dairon	Barajas-Salgado	Eureka Senior
+boys	190		Cons. Quarter	1	F	12-0	KYSEN	NEWTON	Del Norte  (Cresent City)	Edwardo	Perez-Martinez	St Bernard
+boys	190		Semifinal	0	M	13-2	Colin	Coscolluela	West Park High School	James	Hogan	Foothill  (Sacramento)
+boys	190		Semifinal	0	F	7-0	Devin	Lauer	West Park High School	Bernardo	Sanchez	Corning Union
+boys	190		Quarterfinal	0	F	11-0	James	Hogan	Foothill  (Sacramento)	Dairon	Barajas-Salgado	Eureka Senior
+boys	190		Quarterfinal	0	F	15-0	Colin	Coscolluela	West Park High School	Iziah	Folsom	Willits
+boys	190		Quarterfinal	0	F	7-0	Devin	Lauer	West Park High School	Edwardo	Perez-Martinez	St Bernard
+boys	190		Quarterfinal	0	F	3-0	Bernardo	Sanchez	Corning Union	KYSEN	NEWTON	Del Norte  (Cresent City)
+boys	190		Cons. Round 3	1	D	10-6	Cord	Phenicie	Ukiah	Iziah	Folsom	Willits
+boys	190		Round 2	0	F	3-0	Bernardo	Sanchez	Corning Union	Cord	Phenicie	Ukiah
+boys	215		1st Place Match	0	F	3-0	Josh	Wyatt	Foothill  (Sacramento)	Nevan	Rosa	Eureka Senior
+boys	215		3rd Place Match	1	D	7-4	Johnny	Farinha	West Park High School	Zain	Marshall	Willits
+boys	215		Cons. Semi	1	F	11-0	Johnny	Farinha	West Park High School	Ruben	Peredia	Ferndale
+boys	215		Cons. Semi	1	F	10-1	Zain	Marshall	Willits	Uriah	Trevino	Willits
+boys	215		Cons. Quarter	1	F	3-0	Ruben	Peredia	Ferndale	Drake	Horn	Mc Kinleyville
+boys	215		Cons. Quarter	1	F	7-0	Uriah	Trevino	Willits	Mason	Goff	Fortuna
+boys	215		Semifinal	0	F	6-2	Nevan	Rosa	Eureka Senior	Zain	Marshall	Willits
+boys	215		Semifinal	0	F	10-2	Josh	Wyatt	Foothill  (Sacramento)	Johnny	Farinha	West Park High School
+boys	215		Quarterfinal	0	F	6-1	Nevan	Rosa	Eureka Senior	Ruben	Peredia	Ferndale
+boys	215		Quarterfinal	0	F	15-0	Zain	Marshall	Willits	Tyler	Snell	Corning Union
+boys	215		Quarterfinal	0	F	3-0	Johnny	Farinha	West Park High School	David	Burns	Fortuna
+boys	215		Quarterfinal	0	F	3-0	Josh	Wyatt	Foothill  (Sacramento)	Uriah	Trevino	Willits
+boys	215		Cons. Round 3	1	M	10-0	Drake	Horn	Mc Kinleyville	Tyler	Snell	Corning Union
+boys	215		Cons. Round 3	1	F	3-0	Mason	Goff	Fortuna	David	Burns	Fortuna
+boys	215		Round 2	0	F	3-0	Ruben	Peredia	Ferndale	Mason	Goff	Fortuna
+boys	215		Round 2	0	F	13-0	Uriah	Trevino	Willits	Drake	Horn	Mc Kinleyville
+boys	285		1st Place Match	0	D	6-4	Angel	Zaragoza	Ferndale	JJ	Rubio	Corning Union
+boys	285		3rd Place Match	1	F	4-4	Rano	Thomas	Willits	Diego	Salazar	West Park High School
+boys	285		Cons. Semi	1	F	8-0	Rano	Thomas	Willits	Hon	Ayres	West Park High School
+boys	285		Cons. Semi	1	F	10-0	Diego	Salazar	West Park High School	Dustin	Barber	St Bernard
+boys	285		Cons. Quarter	1	D	6-2	Hon	Ayres	West Park High School	Antonio	Gonzalez	Foothill  (Sacramento)
+boys	285		Cons. Quarter	1	F	3-0	Dustin	Barber	St Bernard	Carter	Ruiz	Arcata
+boys	285		Semifinal	0	F	1-0	JJ	Rubio	Corning Union	Diego	Salazar	West Park High School
+boys	285		Semifinal	0	M	12-4	Angel	Zaragoza	Ferndale	Rano	Thomas	Willits
+boys	285		Quarterfinal	0	M	10-1	Diego	Salazar	West Park High School	RICARDO	BORGES	Del Norte  (Cresent City)
+boys	285		Quarterfinal	0	D	4-1	JJ	Rubio	Corning Union	Antonio	Gonzalez	Foothill  (Sacramento)
+boys	285		Quarterfinal	0	F	6-0	Angel	Zaragoza	Ferndale	Carter	Ruiz	Arcata
+boys	285		Quarterfinal	0	F	4-6	Rano	Thomas	Willits	Dustin	Barber	St Bernard
+boys	285		Cons. Round 2	1	F	3-0	Hon	Ayres	West Park High School	Jose	Bautista-Cabrera	Fortuna
+boys	285		Cons. Round 3	1	F	4-2	Hon	Ayres	West Park High School	RICARDO	BORGES	Del Norte  (Cresent City)
+boys	285		Cons. Round 3	1	F	3-0	Antonio	Gonzalez	Foothill  (Sacramento)	Wyatt	Hanson	Foothill  (Sacramento)
+boys	285		Cons. Round 3	1	F	8-0	Carter	Ruiz	Arcata	Timber	Chivrell	Mc Kinleyville
+boys	285		Cons. Round 3	1	F	14-2	Dustin	Barber	St Bernard	Jonathan	Glass	Fortuna
+boys	285		Round 2	0	F	3-0	RICARDO	BORGES	Del Norte  (Cresent City)	Timber	Chivrell	Mc Kinleyville
+boys	285		Round 2	0	T	18-3	JJ	Rubio	Corning Union	Jonathan	Glass	Fortuna
+boys	285		Round 2	0	F	3-0	Carter	Ruiz	Arcata	Hon	Ayres	West Park High School
+boys	285		Round 2	0	F	3-0	Angel	Zaragoza	Ferndale	Jose	Bautista-Cabrera	Fortuna
+boys	285		Round 2	0	F	3-0	Dustin	Barber	St Bernard	Wyatt	Hanson	Foothill  (Sacramento)

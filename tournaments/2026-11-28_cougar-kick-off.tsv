@@ -1,0 +1,405 @@
+# event: Cougar Kick Off 2026 (Rohnert Park, Rohnert Park)
+# date: 2026-11-28
+# source: flowrestling event-hub 16411801, scraped 2026-12-21
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106		3rd Place Match	1	MF	4-3	Eduardo	Martinez	Casa Grande	Eli	Hov	Arroyo
+boys	106		1st Place Match	0	D	13-11	Santino	Molina	Windsor	Milo	Osmun	San Marin
+boys	106		Cons. Semi	1	T	15-0	Eli	Hov	Arroyo	Isaiah	Aboytes	Ukiah
+boys	106		Cons. Semi	1	F	9-3	Eduardo	Martinez	Casa Grande	Mason	Hildreth	Ukiah
+boys	106		Cons. Round 1	1	D	11-8	Isaiah	Aboytes	Ukiah	Maxwell	Leinbach	San Rafael
+boys	106		Semifinal	0	D	14-12	Santino	Molina	Windsor	Eduardo	Martinez	Casa Grande
+boys	106		Semifinal	0	F	3-0	Milo	Osmun	San Marin	Eli	Hov	Arroyo
+boys	106		Quarterfinal	0	D	6-3	Eduardo	Martinez	Casa Grande	Maxwell	Leinbach	San Rafael
+boys	106		Quarterfinal	0	D	22-15	Santino	Molina	Windsor	Isaiah	Aboytes	Ukiah
+boys	106		Quarterfinal	0	F	3-0	Milo	Osmun	San Marin	Mason	Hildreth	Ukiah
+boys	113		3rd Place Match	1	F	3-0	Jax	Uhl	Vintage	Joby	Wu	Arroyo
+boys	113		1st Place Match	0	M	15-7	Jonathan	Lavanh	El Cerrito	Bairon	Hernandez	Mt. Diablo
+boys	113		Cons. Semi	1	F	7-0	Jax	Uhl	Vintage	Maximiliano	Mendez	rancho Cotate
+boys	113		Semifinal	0	F	7-1	Jonathan	Lavanh	El Cerrito	Jax	Uhl	Vintage
+boys	113		Semifinal	0	F	5-0	Bairon	Hernandez	Mt. Diablo	Joby	Wu	Arroyo
+boys	113		Quarterfinal	0	F	3-0	Joby	Wu	Arroyo	Maximiliano	Mendez	rancho Cotate
+boys	120		Round 3	0	F	9-1	Andrew	Whitacre	Casa Grande	Indy	Sehhat	Novato
+boys	120		Round 2	0	F	6-0	Julian	Medrano Rodriguez	Healdsburg	Indy	Sehhat	Novato
+boys	120		Round 3	0	F	4-3	Max	Garcia	Campolindo	Ezra	Lunden	Creedo High School
+boys	120		Round 2	0	T	16-0	Elijah	Eberly	San Ramon Valley	Ezra	Lunden	Creedo High School
+boys	120		Round 1	0	F	4-7	Elijah	Eberly	San Ramon Valley	Max	Garcia	Campolindo
+boys	120		Round 1	0	T	17-1	Andrew	Whitacre	Casa Grande	Julian	Medrano Rodriguez	Healdsburg
+boys	126		3rd Place Match	1	F	3-0	Elias	Asprer	Novato	Santino	Bianco	San Ramon Valley
+boys	126		3rd Place Match	1	F	4-3	Carson	Young	San Ramon Valley	Ahmi	Casmey	Casa Grande
+boys	126		1st Place Match	0	D	11-7	Brayden	Lorenzi	Ukiah	Bentley	Nethercott	Santa Rosa
+boys	126		1st Place Match	0	D	9-7	Sebastian	Quinor	San Ramon Valley	Bradyn	Roberts	Santa Rosa
+boys	126		Cons. Semi	1	INJ	3-0	Elias	Asprer	Novato	Avi	Weinzveg	Healdsburg
+boys	126		Cons. Semi	1	D	7-5	Santino	Bianco	San Ramon Valley	Jacob	Beltran	Healdsburg
+boys	126		Cons. Semi	1	F	18-6	Carson	Young	San Ramon Valley	Haruhi	Otake	Ukiah
+boys	126		Cons. Semi	1	F	9-1	Ahmi	Casmey	Casa Grande	Nelson	Nguyen	Arroyo
+boys	126		Cons. Round 1	1	F	4-3	Avi	Weinzveg	Healdsburg	Leone	Alvarado	Ygnacio Valley High School
+boys	126		Cons. Round 1	1	F	11-13	Jacob	Beltran	Healdsburg	Adriel	Alejandrino	Arroyo
+boys	126		Cons. Round 1	1	T	18-3	Nelson	Nguyen	Arroyo	Jackson	Mezzanatto	Healdsburg
+boys	126		Semifinal	0	F	8-3	Bentley	Nethercott	Santa Rosa	Santino	Bianco	San Ramon Valley
+boys	126		Semifinal	0	F	7-8	Brayden	Lorenzi	Ukiah	Elias	Asprer	Novato
+boys	126		Semifinal	0	F	7-0	Sebastian	Quinor	San Ramon Valley	Ahmi	Casmey	Casa Grande
+boys	126		Semifinal	0	F	0-3	Bradyn	Roberts	Santa Rosa	Carson	Young	San Ramon Valley
+boys	126		Quarterfinal	0	F	7-2	Santino	Bianco	San Ramon Valley	Leone	Alvarado	Ygnacio Valley High School
+boys	126		Quarterfinal	0	F	6-1	Bentley	Nethercott	Santa Rosa	Avi	Weinzveg	Healdsburg
+boys	126		Quarterfinal	0	MF	8-5	Brayden	Lorenzi	Ukiah	Jacob	Beltran	Healdsburg
+boys	126		Quarterfinal	0	D	10-4	Elias	Asprer	Novato	Adriel	Alejandrino	Arroyo
+boys	126		Quarterfinal	0	F	3-0	Ahmi	Casmey	Casa Grande	Haruhi	Otake	Ukiah
+boys	126		Quarterfinal	0	F	2-3	Bradyn	Roberts	Santa Rosa	Nelson	Nguyen	Arroyo
+boys	126		Quarterfinal	0	T	15-0	Carson	Young	San Ramon Valley	Jackson	Mezzanatto	Healdsburg
+boys	132		3rd Place Match	1	F	7-0	Eliazar	Berhane	Casa Grande	Westley	Rosenfeld	Creedo High School
+boys	132		1st Place Match	0	F	14-4	Dylan	Morris	Ukiah	Samuel	Connor	San Ramon Valley
+boys	132		Cons. Semi	1	F	3-0	Westley	Rosenfeld	Creedo High School	James	Garretson	rancho Cotate
+boys	132		Cons. Semi	1	F	9-1	Eliazar	Berhane	Casa Grande	Samir	Boutennara	San Marin
+boys	132		Cons. Round 1	1	F	3-0	Samir	Boutennara	San Marin	Copeland	Bietz	Creedo High School
+boys	132		Semifinal	0	D	7-1	Dylan	Morris	Ukiah	Eliazar	Berhane	Casa Grande
+boys	132		Semifinal	0	F	3-0	Samuel	Connor	San Ramon Valley	James	Garretson	rancho Cotate
+boys	132		Quarterfinal	0	F	13-0	Eliazar	Berhane	Casa Grande	Westley	Rosenfeld	Creedo High School
+boys	132		Quarterfinal	0	F	12-9	James	Garretson	rancho Cotate	Copeland	Bietz	Creedo High School
+boys	132		Quarterfinal	0	F	7-7	Samuel	Connor	San Ramon Valley	Samir	Boutennara	San Marin
+boys	138		1st Place Match	0	D	12-8	Mason	McGrath	San Ramon Valley	Lex	Johnson	Sonoma Valley
+boys	138		1st Place Match	0	F	8-1	Bryan	Juarez	Ygnacio Valley High School	Xon	Burris	San Ramon Valley
+boys	138		3rd Place Match	1	F	3-0	Harrison	Gardner	Casa Grande	Carlos	Barajas	Arroyo
+boys	138		3rd Place Match	1	F	3-0	Brooks	Todd	Ukiah	Collin	Rice	Vintage
+boys	138		Cons. Semi	1	F	3-0	Harrison	Gardner	Casa Grande	Ben	Carroll	Windsor
+boys	138		Cons. Semi	1	D	9-6	Carlos	Barajas	Arroyo	Christian	Mallan	Windsor
+boys	138		Cons. Semi	1	F	3-0	Brooks	Todd	Ukiah	Zachary	Much	Creedo High School
+boys	138		Cons. Semi	1	F	0-9	Collin	Rice	Vintage	Alec	Turner	Novato
+boys	138		Cons. Round 3	1	F	3-0	Harrison	Gardner	Casa Grande	Jayden	Gonzales	Mt. Diablo
+boys	138		Cons. Round 3	1	F	3-1	Carlos	Barajas	Arroyo	Diego	Remsing	Novato
+boys	138		Cons. Round 3	1	D	9-7	Brooks	Todd	Ukiah	Mike	Chhiu	Arroyo
+boys	138		Cons. Round 3	1	FF	0-0	Alec	Turner	Novato	Yahir	Ramirez Perez	Ukiah
+boys	138		Cons. Round 2	1	D	6-5	Harrison	Gardner	Casa Grande	Maverix	Todd	Ukiah
+boys	138		Cons. Round 2	1	M	20-9	Jayden	Gonzales	Mt. Diablo	Ayden	Hebert	Santa Rosa
+boys	138		Cons. Round 2	1	FF	0-0	Diego	Remsing	Novato	Yoel	Arreguin	Ukiah
+boys	138		Cons. Round 2	1	F	9-2	Mike	Chhiu	Arroyo	Xander	Yamsuan	Arroyo
+boys	138		Cons. Round 2	1	D	3-1	Brooks	Todd	Ukiah	Kellen	Drury	Campolindo
+boys	138		Cons. Round 2	1	FF	0-0	Alec	Turner	Novato	Keith	Coronel	Vintage
+boys	138		Semifinal	0	F	3-0	Mason	McGrath	San Ramon Valley	Ben	Carroll	Windsor
+boys	138		Semifinal	0	M	24-12	Lex	Johnson	Sonoma Valley	Christian	Mallan	Windsor
+boys	138		Semifinal	0	F	3-0	Bryan	Juarez	Ygnacio Valley High School	Zachary	Much	Creedo High School
+boys	138		Semifinal	0	F	7-0	Xon	Burris	San Ramon Valley	Collin	Rice	Vintage
+boys	138		Cons. Round 1	1	F	18-4	Carlos	Barajas	Arroyo	Alexander	Zuniga	Mt. Diablo
+boys	138		Quarterfinal	0	FF	0-0	Ben	Carroll	Windsor	Yoel	Arreguin	Ukiah
+boys	138		Quarterfinal	0	T	17-2	Christian	Mallan	Windsor	Ayden	Hebert	Santa Rosa
+boys	138		Quarterfinal	0	F	10-2	Lex	Johnson	Sonoma Valley	Maverix	Todd	Ukiah
+boys	138		Quarterfinal	0	MF	0-0	Bryan	Juarez	Ygnacio Valley High School	Yahir	Ramirez Perez	Ukiah
+boys	138		Quarterfinal	0	MF	0-0	Zachary	Much	Creedo High School	Keith	Coronel	Vintage
+boys	138		Quarterfinal	0	T	19-1	Xon	Burris	San Ramon Valley	Brooks	Todd	Ukiah
+boys	138		Quarterfinal	0	F	3-1	Collin	Rice	Vintage	Xander	Yamsuan	Arroyo
+boys	138		Champ. Round 1	0	F	3-0	Mason	McGrath	San Ramon Valley	Harrison	Gardner	Casa Grande
+boys	138		Champ. Round 1	0	T	23-7	Ben	Carroll	Windsor	Jayden	Gonzales	Mt. Diablo
+boys	138		Champ. Round 1	0	F	10-3	Christian	Mallan	Windsor	Diego	Remsing	Novato
+boys	138		Champ. Round 1	0	T	22-6	Lex	Johnson	Sonoma Valley	Alexander	Zuniga	Mt. Diablo
+boys	138		Champ. Round 1	0	F	6-1	Maverix	Todd	Ukiah	Carlos	Barajas	Arroyo
+boys	138		Champ. Round 1	0	F	3-0	Bryan	Juarez	Ygnacio Valley High School	Mike	Chhiu	Arroyo
+boys	138		Champ. Round 1	0	F	20-9	Zachary	Much	Creedo High School	Kellen	Drury	Campolindo
+boys	138		Champ. Round 1	0	F	3-1	Brooks	Todd	Ukiah	Alec	Turner	Novato
+boys	144		1st Place Match	0	M	15-5	Luke	Bartlett	Concord	Timothy	Perez	Vintage
+boys	144		3rd Place Match	1	F	9-1	Emilio	Alvarez Delgadillo	Casa Grande	Caleb	Camargo	El Cerrito
+boys	144		Cons. Semi	1	M	11-1	Emilio	Alvarez Delgadillo	Casa Grande	Vincent	Oregon Hernandez	Cardinal Newman
+boys	144		Cons. Semi	1	M	12-1	Caleb	Camargo	El Cerrito	Joseph	Martinez	rancho Cotate
+boys	144		Cons. Round 3	1	F	3-0	Vincent	Oregon Hernandez	Cardinal Newman	Lucas	Kessler	Creedo High School
+boys	144		Cons. Round 3	1	F	7-0	Caleb	Camargo	El Cerrito	Julian	Frey	Ukiah
+boys	144		Cons. Round 2	1	F	5-7	Lucas	Kessler	Creedo High School	Preston	Richardson	Healdsburg
+boys	144		Cons. Round 2	1	MF	0-0	Julian	Frey	Ukiah	Julian	Vega	Ukiah
+boys	144		Semifinal	0	D	3-0	Luke	Bartlett	Concord	Emilio	Alvarez Delgadillo	Casa Grande
+boys	144		Semifinal	0	F	3-0	Timothy	Perez	Vintage	Joseph	Martinez	rancho Cotate
+boys	144		Quarterfinal	0	T	16-1	Emilio	Alvarez Delgadillo	Casa Grande	Caleb	Camargo	El Cerrito
+boys	144		Quarterfinal	0	MF	0-0	Luke	Bartlett	Concord	Julian	Vega	Ukiah
+boys	144		Quarterfinal	0	F	4-3	Timothy	Perez	Vintage	Vincent	Oregon Hernandez	Cardinal Newman
+boys	144		Quarterfinal	0	F	3-0	Joseph	Martinez	rancho Cotate	Lucas	Kessler	Creedo High School
+boys	144		Champ. Round 1	0	F	5-0	Caleb	Camargo	El Cerrito	Preston	Richardson	Healdsburg
+boys	144		Champ. Round 1	0	F	10-1	Timothy	Perez	Vintage	Julian	Frey	Ukiah
+boys	150		1st Place Match	0	F	8-2	Luke	Haynie	San Ramon Valley	Blake	Anthony	Ukiah
+boys	150		3rd Place Match	1	F	5-6	Zachary	Benedetti	Casa Grande	Wesley	Cornell	Ukiah
+boys	150		Cons. Semi	1	F	5-1	Wesley	Cornell	Ukiah	Messi	Quach	Arroyo
+boys	150		Cons. Semi	1	F	2-3	Zachary	Benedetti	Casa Grande	Mathias	Villaneuva	Vallejo
+boys	150		Cons. Round 3	1	F	2-3	Messi	Quach	Arroyo	Marion	Jennings	Creedo High School
+boys	150		Cons. Round 3	1	D	9-3	Mathias	Villaneuva	Vallejo	Mason	Bogner	Ukiah
+boys	150		Cons. Round 2	1	F	5-12	Messi	Quach	Arroyo	Nolan	Hill	Sonoma Valley
+boys	150		Cons. Round 2	1	F	3-0	Mathias	Villaneuva	Vallejo	Ethan	Lee	Sonoma Valley
+boys	150		Semifinal	0	M	16-2	Luke	Haynie	San Ramon Valley	Wesley	Cornell	Ukiah
+boys	150		Semifinal	0	M	14-2	Blake	Anthony	Ukiah	Zachary	Benedetti	Casa Grande
+boys	150		3rd Place Match	1	MF	0-0	Abubakir	Rezaee	Mt. Diablo	Dakota	Lantz	Windsor
+boys	150		1st Place Match	0	F	11-0	Nathan	Cohen	Ukiah	Rowdy	Peysson	Casa Grande
+boys	150		Quarterfinal	0	F	3-0	Wesley	Cornell	Ukiah	Mathias	Villaneuva	Vallejo
+boys	150		Quarterfinal	0	M	12-1	Luke	Haynie	San Ramon Valley	Mason	Bogner	Ukiah
+boys	150		Quarterfinal	0	F	9-2	Zachary	Benedetti	Casa Grande	Messi	Quach	Arroyo
+boys	150		Semifinal	0	F	3-0	Nathan	Cohen	Ukiah	Abubakir	Rezaee	Mt. Diablo
+boys	150		Semifinal	0	MF	0-0	Rowdy	Peysson	Casa Grande	Dakota	Lantz	Windsor
+boys	150		Champ. Round 1	0	T	16-0	Mathias	Villaneuva	Vallejo	Nolan	Hill	Sonoma Valley
+boys	150		Champ. Round 1	0	F	2-3	Mason	Bogner	Ukiah	Marion	Jennings	Creedo High School
+boys	150		Champ. Round 1	0	F	3-0	Messi	Quach	Arroyo	Ethan	Lee	Sonoma Valley
+boys	157		1st Place Match	0	F	10-4	Deus	Abuyen	Casa Grande	Dylan	Sacheli	Windsor
+boys	157		3rd Place Match	1	F	5-7	Stephen	Jay Cristobal	El Cerrito	Nicolas	Solis Bonfiglio	Sonoma Valley
+boys	157		Cons. Semi	1	F	9-2	Nicolas	Solis Bonfiglio	Sonoma Valley	Angel	Valenzuela	Vallejo
+boys	157		Cons. Semi	1	F	6-2	Stephen	Jay Cristobal	El Cerrito	Ismael	Saber	Arroyo
+boys	157		Cons. Round 3	1	F	11-0	Angel	Valenzuela	Vallejo	Henry	Perez	Piner
+boys	157		Cons. Round 3	1	D	23-19	Ismael	Saber	Arroyo	Mason	Gottlieb	Arroyo
+boys	157		Cons. Round 2	1	F	10-2	Angel	Valenzuela	Vallejo	Ryan	Asnault	San Marin
+boys	157		Cons. Round 2	1	F	11-0	Ismael	Saber	Arroyo	Habib	Azimi	Mt. Diablo
+boys	157		Cons. Round 2	1	F	9-3	Mason	Gottlieb	Arroyo	Kody	Piceno	Ukiah
+boys	157		Semifinal	0	M	15-6	Dylan	Sacheli	Windsor	Nicolas	Solis Bonfiglio	Sonoma Valley
+boys	157		Semifinal	0	F	11-2	Deus	Abuyen	Casa Grande	Stephen	Jay Cristobal	El Cerrito
+boys	157		3rd Place Match	1	F	3-0	Abdul	Azimi	Mt. Diablo	Aaron	Caplan	San Ramon Valley
+boys	157		1st Place Match	0	F	3-3	Kai	Platt	Santa Rosa	Christian	Hernandez	Ygnacio Valley High School
+boys	157		Cons. Semi	1	F	3-0	Abdul	Azimi	Mt. Diablo	Sullivan	Flanagan	Mt. Diablo
+boys	157		Cons. Semi	1	F	2-13	Aaron	Caplan	San Ramon Valley	Angel	Cortez	Vintage
+boys	157		Quarterfinal	0	F	9-3	Nicolas	Solis Bonfiglio	Sonoma Valley	Mason	Gottlieb	Arroyo
+boys	157		Quarterfinal	0	F	3-0	Dylan	Sacheli	Windsor	Habib	Azimi	Mt. Diablo
+boys	157		Quarterfinal	0	F	3-0	Deus	Abuyen	Casa Grande	Henry	Perez	Piner
+boys	157		Quarterfinal	0	F	6-3	Stephen	Jay Cristobal	El Cerrito	Angel	Valenzuela	Vallejo
+boys	157		Cons. Round 1	1	F	3-0	Abdul	Azimi	Mt. Diablo	Mihai	Zumstein	rancho Cotate
+boys	157		Semifinal	0	F	3-0	Kai	Platt	Santa Rosa	Aaron	Caplan	San Ramon Valley
+boys	157		Semifinal	0	F	11-0	Christian	Hernandez	Ygnacio Valley High School	Sullivan	Flanagan	Mt. Diablo
+boys	157		Champ. Round 1	0	F	14-0	Nicolas	Solis Bonfiglio	Sonoma Valley	Ryan	Asnault	San Marin
+boys	157		Champ. Round 1	0	F	12-1	Deus	Abuyen	Casa Grande	Ismael	Saber	Arroyo
+boys	157		Champ. Round 1	0	F	4-3	Angel	Valenzuela	Vallejo	Kody	Piceno	Ukiah
+boys	157		Quarterfinal	0	M	16-8	Kai	Platt	Santa Rosa	Abdul	Azimi	Mt. Diablo
+boys	157		Quarterfinal	0	F	3-0	Aaron	Caplan	San Ramon Valley	Mihai	Zumstein	rancho Cotate
+boys	157		Quarterfinal	0	F	2-3	Sullivan	Flanagan	Mt. Diablo	Angel	Cortez	Vintage
+boys	165		1st Place Match	0	F	3-0	Brian	Barbosa	Piner	Cesar	Fausto	Ukiah
+boys	165		1st Place Match	0	T	17-0	Rex	Bencivenga	Cardinal Newman	Rilan	Lyons Sanchez	Casa Grande
+boys	165		3rd Place Match	1	M	11-0	Christian	Montiel	Ukiah	Victor	DeBoer-Alford	Concord
+boys	165		3rd Place Match	1	F	11-1	Kasey	Land	Ukiah	Kauam	Nunes	El Cerrito
+boys	165		Cons. Semi	1	F	5-5	Christian	Montiel	Ukiah	Jack	Holthouse	Vintage
+boys	165		Cons. Semi	1	T	16-1	Victor	DeBoer-Alford	Concord	Jack	McCarthy	San Rafael
+boys	165		Cons. Semi	1	FF	0-0	Kauam	Nunes	El Cerrito	Dominic	Bitler	Windsor
+boys	165		Cons. Semi	1	F	6-6	Kasey	Land	Ukiah	Ryker	McGee	Concord
+boys	165		Cons. Round 3	1	F	3-1	Jack	Holthouse	Vintage	Juaquin	Ramirez	Windsor
+boys	165		Cons. Round 3	1	F	7-0	Victor	DeBoer-Alford	Concord	Sammy	Volpentest	Campolindo
+boys	165		Cons. Round 3	1	F	6-1	Dominic	Bitler	Windsor	Cesar	Cruz	Casa Grande
+boys	165		Cons. Round 3	1	F	3-0	Ryker	McGee	Concord	Giamanni	Zazueta	Ukiah
+boys	165		Cons. Round 2	1	F	3-0	Jack	Holthouse	Vintage	Anthony	Sanchez	Elsie Allan
+boys	165		Cons. Round 2	1	F	7-7	Sammy	Volpentest	Campolindo	Alako	Wofford	Creedo High School
+boys	165		Cons. Round 2	1	D	11-7	Ryker	McGee	Concord	William	Frias Grove	rancho Cotate
+boys	165		Semifinal	0	D	13-12	Brian	Barbosa	Piner	Christian	Montiel	Ukiah
+boys	165		Semifinal	0	F	7-0	Cesar	Fausto	Ukiah	Jack	McCarthy	San Rafael
+boys	165		Semifinal	0	F	10-1	Rilan	Lyons Sanchez	Casa Grande	Kauam	Nunes	El Cerrito
+boys	165		Semifinal	0	F	7-0	Rex	Bencivenga	Cardinal Newman	Kasey	Land	Ukiah
+boys	165		Cons. Round 1	1	F	7-2	Jack	Holthouse	Vintage	Rocky	Williams	Sonoma Valley
+boys	165		Quarterfinal	0	T	19-4	Brian	Barbosa	Piner	Victor	DeBoer-Alford	Concord
+boys	165		Quarterfinal	0	F	3-0	Christian	Montiel	Ukiah	Sammy	Volpentest	Campolindo
+boys	165		Quarterfinal	0	F	3-0	Cesar	Fausto	Ukiah	Anthony	Sanchez	Elsie Allan
+boys	165		Quarterfinal	0	F	3-0	Kauam	Nunes	El Cerrito	Giamanni	Zazueta	Ukiah
+boys	165		Quarterfinal	0	F	8-5	Rilan	Lyons Sanchez	Casa Grande	Ryker	McGee	Concord
+boys	165		Quarterfinal	0	F	3-0	Kasey	Land	Ukiah	Cesar	Cruz	Casa Grande
+boys	165		Quarterfinal	0	F	3-0	Rex	Bencivenga	Cardinal Newman	Dominic	Bitler	Windsor
+boys	165		Champ. Round 1	0	T	18-3	Brian	Barbosa	Piner	Juaquin	Ramirez	Windsor
+boys	165		Champ. Round 1	0	F	6-5	Sammy	Volpentest	Campolindo	Rocky	Williams	Sonoma Valley
+boys	165		Champ. Round 1	0	T	18-2	Christian	Montiel	Ukiah	Jack	Holthouse	Vintage
+boys	165		Champ. Round 1	0	T	17-1	Cesar	Fausto	Ukiah	Alako	Wofford	Creedo High School
+boys	165		Champ. Round 1	0	F	8-6	Cesar	Cruz	Casa Grande	William	Frias Grove	rancho Cotate
+boys	175		1st Place Match	0	F	8-2	Nehemiah	Roberts	rancho Cotate	Talon	Jones	Creedo High School
+boys	175		3rd Place Match	1	F	3-0	Gage	Thompson	San Marin	Aj	Osburn	Ukiah
+boys	175		Cons. Semi	1	MF	0-0	Aj	Osburn	Ukiah	Simon	Kassis	Casa Grande
+boys	175		Cons. Semi	1	F	3-1	Gage	Thompson	San Marin	Diego	Chi Hernandez	Novato
+boys	175		Cons. Round 3	1	F	7-6	Aj	Osburn	Ukiah	Kevin	Camacho	Vallejo
+boys	175		Cons. Round 3	1	M	13-1	Gage	Thompson	San Marin	Luis	Arias-Gonzalez	Sonoma Valley
+boys	175		Cons. Round 2	1	F	3-4	Aj	Osburn	Ukiah	Raymond	Lopez Cuevas	Santa Rosa
+boys	175		Cons. Round 2	1	F	6-1	Gage	Thompson	San Marin	Marco	Gonzalez	Mt. Diablo
+boys	175		Cons. Round 2	1	MF	0-0	Luis	Arias-Gonzalez	Sonoma Valley	Manuel	Chavez-Lach	Sonoma Valley
+boys	175		Semifinal	0	F	11-1	Talon	Jones	Creedo High School	Simon	Kassis	Casa Grande
+boys	175		Semifinal	0	T	16-0	Nehemiah	Roberts	rancho Cotate	Diego	Chi Hernandez	Novato
+boys	175		3rd Place Match	1	M	10-1	Bryan	Estrada	Casa Grande	Aaron	Fajardo	Windsor
+boys	175		1st Place Match	0	T	19-4	Angel	Marquez	Healdsburg	Ryan	Payne	Arroyo
+boys	175		Cons. Semi	1	MF	0-0	Aaron	Fajardo	Windsor	Micah	Benard	El Cerrito
+boys	175		Cons. Semi	1	M	15-6	Bryan	Estrada	Casa Grande	Heric	Ramirez	Ukiah
+boys	175		Quarterfinal	0	F	3-0	Talon	Jones	Creedo High School	Luis	Arias-Gonzalez	Sonoma Valley
+boys	175		Quarterfinal	0	M	14-0	Simon	Kassis	Casa Grande	Gage	Thompson	San Marin
+boys	175		Quarterfinal	0	F	7-9	Diego	Chi Hernandez	Novato	Raymond	Lopez Cuevas	Santa Rosa
+boys	175		Quarterfinal	0	D	16-13	Nehemiah	Roberts	rancho Cotate	Kevin	Camacho	Vallejo
+boys	175		Semifinal	0	F	3-0	Ryan	Payne	Arroyo	Heric	Ramirez	Ukiah
+boys	175		Semifinal	0	MF	0-0	Angel	Marquez	Healdsburg	Micah	Benard	El Cerrito
+boys	175		Champ. Round 1	0	M	17-3	Gage	Thompson	San Marin	Aj	Osburn	Ukiah
+boys	175		Champ. Round 1	0	M	10-1	Diego	Chi Hernandez	Novato	Marco	Gonzalez	Mt. Diablo
+boys	175		Champ. Round 1	0	F	6-1	Kevin	Camacho	Vallejo	Manuel	Chavez-Lach	Sonoma Valley
+boys	175		Quarterfinal	0	D	9-2	Ryan	Payne	Arroyo	Aaron	Fajardo	Windsor
+boys	175		Quarterfinal	0	F	3-0	Angel	Marquez	Healdsburg	Bryan	Estrada	Casa Grande
+boys	190		1st Place Match	0	F	3-0	Yahir	Ramirez Gonzalez	Casa Grande	Jesse	Higgins	Windsor
+boys	190		3rd Place Match	1	F	14-11	JanCarlos	Quirarte	Vintage	Daniel	Dominguez	Santa Rosa
+boys	190		Cons. Semi	1	F	11-2	JanCarlos	Quirarte	Vintage	Orion	Morales	Ukiah
+boys	190		Cons. Semi	1	D	15-11	Daniel	Dominguez	Santa Rosa	Ali	Rodriguez Lugo	Casa Grande
+boys	190		Cons. Round 3	1	F	4-0	Orion	Morales	Ukiah	Ciaran	Gwinn-Scott	El Cerrito
+boys	190		Cons. Round 3	1	F	2-3	Daniel	Dominguez	Santa Rosa	Liam	Wilson	Casa Grande
+boys	190		Cons. Round 2	1	F	3-0	Ciaran	Gwinn-Scott	El Cerrito	Brenden	Ong	rancho Cotate
+boys	190		Semifinal	0	D	5-4	Jesse	Higgins	Windsor	JanCarlos	Quirarte	Vintage
+boys	190		Semifinal	0	F	7-1	Yahir	Ramirez Gonzalez	Casa Grande	Ali	Rodriguez Lugo	Casa Grande
+boys	190		3rd Place Match	1	D	8-2	Manuel	Ruiz-Fabian	Casa Grande	Anthony	Gonzalez	Ukiah
+boys	190		1st Place Match	0	F	5-3	Ryan	Martinez	Sonoma Valley	Joshua	Utoikamanu	Mt. Diablo
+boys	190		Cons. Semi	1	F	7-0	Manuel	Ruiz-Fabian	Casa Grande	Alex	Ortiz	Casa Grande
+boys	190		Cons. Semi	1	F	3-0	Anthony	Gonzalez	Ukiah	Aiden	Miller	Arroyo
+boys	190		Quarterfinal	0	F	10-2	Jesse	Higgins	Windsor	Liam	Wilson	Casa Grande
+boys	190		Quarterfinal	0	D	16-15	JanCarlos	Quirarte	Vintage	Daniel	Dominguez	Santa Rosa
+boys	190		Quarterfinal	0	F	3-0	Yahir	Ramirez Gonzalez	Casa Grande	Ciaran	Gwinn-Scott	El Cerrito
+boys	190		Quarterfinal	0	D	7-5	Ali	Rodriguez Lugo	Casa Grande	Orion	Morales	Ukiah
+boys	190		Cons. Round 1	1	F	2-3	Anthony	Gonzalez	Ukiah	Alan	Quintero	Arroyo
+boys	190		Semifinal	0	F	6-0	Joshua	Utoikamanu	Mt. Diablo	Aiden	Miller	Arroyo
+boys	190		Semifinal	0	D	14-7	Ryan	Martinez	Sonoma Valley	Manuel	Ruiz-Fabian	Casa Grande
+boys	190		Champ. Round 1	0	F	3-0	Daniel	Dominguez	Santa Rosa	Brenden	Ong	rancho Cotate
+boys	190		Quarterfinal	0	F	7-0	Aiden	Miller	Arroyo	Alex	Ortiz	Casa Grande
+boys	190		Quarterfinal	0	F	3-0	Ryan	Martinez	Sonoma Valley	Alan	Quintero	Arroyo
+boys	190		Quarterfinal	0	F	8-0	Manuel	Ruiz-Fabian	Casa Grande	Anthony	Gonzalez	Ukiah
+boys	215		1st Place Match	0	F	6-0	Alonso	Sanchez Bliss	Concord	Luis	Escobar	Vintage
+boys	215		3rd Place Match	1	F	6-0	Pierre	Littlejohn	San Marin	Chris	Arias	Novato
+boys	215		Cons. Semi	1	F	3-0	Chris	Arias	Novato	Ricardo	Diaz Torres	Healdsburg
+boys	215		Cons. Semi	1	F	7-3	Pierre	Littlejohn	San Marin	Priestly	Platt	Santa Rosa
+boys	215		Cons. Round 3	1	M	15-1	Ricardo	Diaz Torres	Healdsburg	Henry	Huy Iam Tran	Vallejo
+boys	215		Cons. Round 3	1	M	11-1	Pierre	Littlejohn	San Marin	Thiago	Peralta	Arroyo
+boys	215		Cons. Round 2	1	F	3-0	Ricardo	Diaz Torres	Healdsburg	Jayden	Lyons Sanchez	Casa Grande
+boys	215		Cons. Round 2	1	FF	0-0	Thiago	Peralta	Arroyo	Forfeit	NA	Mt. Diablo
+boys	215		Cons. Round 2	1	F	3-0	Pierre	Littlejohn	San Marin	Julian	Romero	Sonoma Valley
+boys	215		Semifinal	0	F	3-0	Luis	Escobar	Vintage	Chris	Arias	Novato
+boys	215		Semifinal	0	F	3-0	Alonso	Sanchez Bliss	Concord	Priestly	Platt	Santa Rosa
+boys	215		3rd Place Match	1	F	3-3	Gabe	Lucas	Piner	Brayden	Manion	Ukiah
+boys	215		1st Place Match	0	F	6-1	Martice	Lohner	Santa Rosa	Henry	Rudder	Casa Grande
+boys	215		Cons. Semi	1	F	4-6	Gabe	Lucas	Piner	Niko	Brun	San Ramon Valley
+boys	215		Cons. Semi	1	F	3-0	Brayden	Manion	Ukiah	Fernando	Ramirez	Mt. Diablo
+boys	215		Quarterfinal	0	F	0-0	Chris	Arias	Novato	Pierre	Littlejohn	San Marin
+boys	215		Quarterfinal	0	F	3-0	Luis	Escobar	Vintage	Thiago	Peralta	Arroyo
+boys	215		Quarterfinal	0	F	6-0	Alonso	Sanchez Bliss	Concord	Henry	Huy Iam Tran	Vallejo
+boys	215		Quarterfinal	0	F	3-0	Priestly	Platt	Santa Rosa	Jayden	Lyons Sanchez	Casa Grande
+boys	215		Semifinal	0	D	12-10	Martice	Lohner	Santa Rosa	Brayden	Manion	Ukiah
+boys	215		Semifinal	0	F	2-3	Henry	Rudder	Casa Grande	Niko	Brun	San Ramon Valley
+boys	215		Champ. Round 1	0	D	5-0	Pierre	Littlejohn	San Marin	Ricardo	Diaz Torres	Healdsburg
+boys	215		Champ. Round 1	0	FF	0-0	Alonso	Sanchez Bliss	Concord	Forfeit	NA	Mt. Diablo
+boys	215		Champ. Round 1	0	F	3-0	Priestly	Platt	Santa Rosa	Julian	Romero	Sonoma Valley
+boys	215		Quarterfinal	0	F	3-0	Martice	Lohner	Santa Rosa	Gabe	Lucas	Piner
+boys	215		Quarterfinal	0	F	10-2	Niko	Brun	San Ramon Valley	Fernando	Ramirez	Mt. Diablo
+boys	285		3rd Place Match	1	F	8-2	Jesse	Cole	Ukiah	Christian	Deras	San Marin
+boys	285		3rd Place Match	1	F	3-0	Jackson	Mulford	San Rafael	Isaac	Gomez	Arroyo
+boys	285		1st Place Match	0	F	2-3	Tristan	Abella	Arroyo	Gabriel	Ortega	Vintage
+boys	285		1st Place Match	0	D	6-2	Troy	Barrow	Piner	Jason	De Santiago	Vintage
+boys	285		Cons. Semi	1	F	3-0	Jesse	Cole	Ukiah	Juan	De La Cruz	Sonoma Valley
+boys	285		Cons. Semi	1	F	3-0	Christian	Deras	San Marin	Karma	Dorjee	El Cerrito
+boys	285		Cons. Semi	1	F	0-7	Isaac	Gomez	Arroyo	Aaron	Cadena	Elsie Allan
+boys	285		Cons. Semi	1	F	6-0	Jackson	Mulford	San Rafael	Antonio	Gaona	San Marin
+boys	285		Cons. Round 1	1	F	0-0	Juan	De La Cruz	Sonoma Valley	Marvin	Smart	Terra Linda
+boys	285		Cons. Round 1	1	F	3-0	Karma	Dorjee	El Cerrito	Erik	Iraheta	Mt. Diablo
+boys	285		Cons. Round 1	1	F	10-1	Jackson	Mulford	San Rafael	Dominic	Portillo	Vintage
+boys	285		Semifinal	0	M	17-8	Gabriel	Ortega	Vintage	Christian	Deras	San Marin
+boys	285		Semifinal	0	F	2-3	Tristan	Abella	Arroyo	Jesse	Cole	Ukiah
+boys	285		Semifinal	0	F	6-1	Jason	De Santiago	Vintage	Antonio	Gaona	San Marin
+boys	285		Semifinal	0	F	8-12	Troy	Barrow	Piner	Isaac	Gomez	Arroyo
+boys	285		Quarterfinal	0	F	3-0	Christian	Deras	San Marin	Marvin	Smart	Terra Linda
+boys	285		Quarterfinal	0	F	6-1	Gabriel	Ortega	Vintage	Juan	De La Cruz	Sonoma Valley
+boys	285		Quarterfinal	0	F	3-0	Jesse	Cole	Ukiah	Karma	Dorjee	El Cerrito
+boys	285		Quarterfinal	0	F	3-0	Tristan	Abella	Arroyo	Erik	Iraheta	Mt. Diablo
+boys	285		Quarterfinal	0	F	3-0	Antonio	Gaona	San Marin	Aaron	Cadena	Elsie Allan
+boys	285		Quarterfinal	0	DQ	9-10	Troy	Barrow	Piner	Jackson	Mulford	San Rafael
+boys	285		Quarterfinal	0	F	0-7	Isaac	Gomez	Arroyo	Dominic	Portillo	Vintage
+girls	100		Round 2	0	F	2-3	Ariana	Jacobo	rancho Cotate	Kate	Tapia	Arroyo
+girls	100		Round 1	0	F	6-2	Ariana	Jacobo	rancho Cotate	Kate	Tapia	Arroyo
+girls	105		Round 5	0	F	6-2	Miracle	Pak	El Cerrito	Clara	Straus	San Ramon Valley
+girls	105		Round 5	0	MF	0-0	Kim-Nhi	Nguyen	Arroyo	Fatima	Bermudez Ojeda	Ygnacio Valley High School
+girls	105		Round 5	0	F	9-1	Mabel	Amarant	Creedo High School	Emma	Grillo	Novato
+girls	105		Round 3	0	F	6-0	Miracle	Pak	El Cerrito	Fatima	Bermudez Ojeda	Ygnacio Valley High School
+girls	105		Round 3	0	F	3-0	Clara	Straus	San Ramon Valley	Emma	Grillo	Novato
+girls	105		Round 3	0	T	17-1	Mabel	Amarant	Creedo High School	Kim-Nhi	Nguyen	Arroyo
+girls	105		Round 4	0	F	3-0	Clara	Straus	San Ramon Valley	Kim-Nhi	Nguyen	Arroyo
+girls	105		Round 4	0	F	3-0	Miracle	Pak	El Cerrito	Emma	Grillo	Novato
+girls	105		Round 4	0	F	4-3	Mabel	Amarant	Creedo High School	Fatima	Bermudez Ojeda	Ygnacio Valley High School
+girls	105		Round 2	0	F	3-0	Clara	Straus	San Ramon Valley	Fatima	Bermudez Ojeda	Ygnacio Valley High School
+girls	105		Round 2	0	F	17-10	Emma	Grillo	Novato	Kim-Nhi	Nguyen	Arroyo
+girls	105		Round 2	0	F	3-0	Miracle	Pak	El Cerrito	Mabel	Amarant	Creedo High School
+girls	105		Round 1	0	F	3-0	Miracle	Pak	El Cerrito	Kim-Nhi	Nguyen	Arroyo
+girls	105		Round 1	0	F	11-15	Emma	Grillo	Novato	Fatima	Bermudez Ojeda	Ygnacio Valley High School
+girls	105		Round 1	0	F	3-0	Clara	Straus	San Ramon Valley	Mabel	Amarant	Creedo High School
+girls	110		Round 3	0	F	6-1	Geneva	Nguyen	El Cerrito	Garyn	Estill	Santa Rosa
+girls	110		Round 2	0	F	11-0	Milan	Kagaon	Arroyo	Garyn	Estill	Santa Rosa
+girls	110		Round 1	0	F	9-2	Milan	Kagaon	Arroyo	Geneva	Nguyen	El Cerrito
+girls	115		Round 2	0	F	10-9	Jade	Sarkisian	rancho Cotate	Maria	Silva	Vintage
+girls	115		Round 1	0	T	28-11	Jade	Sarkisian	rancho Cotate	Maria	Silva	Vintage
+girls	120		3rd Place Match	1	F	11-2	Sally	Hernandez	Vallejo	Eyva	Rana	Arroyo
+girls	120		Cons. Round 3	1	F	14-7	Ariana	Ortiz	Vintage	Grace	Farmer	Vintage
+girls	120		Cons. Round 3	1	F	7-0	Sally	Hernandez	Vallejo	Isabella	Giri	rancho Cotate
+girls	120		Cons. Round 2	1	F	2-3	Grace	Farmer	Vintage	Khali	Alvarado	Terra Linda
+girls	120		Cons. Round 2	1	F	8-5	Ariana	Ortiz	Vintage	Triniti	(La `i) Palmer	San Ramon Valley
+girls	120		Cons. Round 2	1	F	3-0	Isabella	Giri	rancho Cotate	Chloe	Wilson	rancho Cotate
+girls	120		Cons. Round 2	1	F	3-0	Sally	Hernandez	Vallejo	Anabelen	Rodriguez	Ygnacio Valley High School
+girls	120		Cons. Semi	1	D	16-13	Eyva	Rana	Arroyo	Ariana	Ortiz	Vintage
+girls	120		Cons. Semi	1	F	15-6	Sally	Hernandez	Vallejo	Ivanna	Gonzalez-Vasquez	San Marin
+girls	120		1st Place Match	0	F	9-1	Jazlyn	Mariano	Ygnacio Valley High School	Bailey	Tselentis	Santa Rosa
+girls	120		Semifinal	0	F	10-1	Jazlyn	Mariano	Ygnacio Valley High School	Eyva	Rana	Arroyo
+girls	120		Semifinal	0	F	8-3	Bailey	Tselentis	Santa Rosa	Ivanna	Gonzalez-Vasquez	San Marin
+girls	120		Quarterfinal	0	F	5-2	Eyva	Rana	Arroyo	Sally	Hernandez	Vallejo
+girls	120		Quarterfinal	0	F	0-0	Jazlyn	Mariano	Ygnacio Valley High School	Isabella	Giri	rancho Cotate
+girls	120		Quarterfinal	0	F	6-6	Ivanna	Gonzalez-Vasquez	San Marin	Triniti	(La `i) Palmer	San Ramon Valley
+girls	120		Quarterfinal	0	F	3-0	Bailey	Tselentis	Santa Rosa	Grace	Farmer	Vintage
+girls	120		Champ. Round 1	0	F	3-0	Sally	Hernandez	Vallejo	Khali	Alvarado	Terra Linda
+girls	120		Champ. Round 1	0	F	6-0	Isabella	Giri	rancho Cotate	Ariana	Ortiz	Vintage
+girls	120		Champ. Round 1	0	D	13-11	Ivanna	Gonzalez-Vasquez	San Marin	Chloe	Wilson	rancho Cotate
+girls	120		Champ. Round 1	0	F	3-0	Grace	Farmer	Vintage	Anabelen	Rodriguez	Ygnacio Valley High School
+girls	125		3rd Place Match	1	F	3-1	Scarlet	Gregorio	rancho Cotate	Alana	Erickson	San Marin
+girls	125		Cons. Round 3	1	F	7-10	Trinidad	Garcia	Healdsburg	Alexa	Perez Avalos	rancho Cotate
+girls	125		Cons. Round 3	1	F	3-0	Scarlet	Gregorio	rancho Cotate	Kameron	Quinones	Arroyo
+girls	125		Cons. Round 2	1	F	3-0	Alexa	Perez Avalos	rancho Cotate	Izabella	Johnstone	Healdsburg
+girls	125		Cons. Round 2	1	F	3-0	Trinidad	Garcia	Healdsburg	Brenna	Beidelman	Miramonte
+girls	125		Cons. Round 2	1	FF	0-0	Kameron	Quinones	Arroyo	Yuliana	Cifuentes	Vallejo
+girls	125		Cons. Round 2	1	F	3-0	Scarlet	Gregorio	rancho Cotate	Audrey	Dunn-Leal	Mt. Diablo
+girls	125		Cons. Semi	1	F	15-6	Alana	Erickson	San Marin	Trinidad	Garcia	Healdsburg
+girls	125		Cons. Semi	1	F	6-3	Scarlet	Gregorio	rancho Cotate	charlie	Somi	Campolindo
+girls	125		1st Place Match	0	F	7-0	Jinessa	Andrews	Santa Rosa	Winter	Vargas Culbertson	Creedo High School
+girls	125		Cons. Round 1	1	F	3-1	Izabella	Johnstone	Healdsburg	Sierra	Sears	Ygnacio Valley High School
+girls	125		Semifinal	0	F	3-0	Winter	Vargas Culbertson	Creedo High School	Alana	Erickson	San Marin
+girls	125		Semifinal	0	F	5-6	Jinessa	Andrews	Santa Rosa	charlie	Somi	Campolindo
+girls	125		Quarterfinal	0	F	14-15	Alana	Erickson	San Marin	Scarlet	Gregorio	rancho Cotate
+girls	125		Quarterfinal	0	F	3-0	Winter	Vargas Culbertson	Creedo High School	Kameron	Quinones	Arroyo
+girls	125		Quarterfinal	0	F	10-1	Jinessa	Andrews	Santa Rosa	Trinidad	Garcia	Healdsburg
+girls	125		Quarterfinal	0	T	21-6	charlie	Somi	Campolindo	Alexa	Perez Avalos	rancho Cotate
+girls	125		Champ. Round 1	0	F	3-0	Alana	Erickson	San Marin	Izabella	Johnstone	Healdsburg
+girls	125		Champ. Round 1	0	F	13-2	Scarlet	Gregorio	rancho Cotate	Sierra	Sears	Ygnacio Valley High School
+girls	125		Champ. Round 1	0	F	3-0	Winter	Vargas Culbertson	Creedo High School	Brenna	Beidelman	Miramonte
+girls	125		Champ. Round 1	0	FF	0-0	Jinessa	Andrews	Santa Rosa	Yuliana	Cifuentes	Vallejo
+girls	125		Champ. Round 1	0	F	3-0	charlie	Somi	Campolindo	Audrey	Dunn-Leal	Mt. Diablo
+girls	130		Round 3	0	F	3-0	Lily	Pena	Mt. Diablo	Lia	Drury	Campolindo
+girls	130		Round 2	0	F	12-5	Kennedy	Ames	Vintage	Lia	Drury	Campolindo
+girls	130		Round 1	0	F	10-2	Kennedy	Ames	Vintage	Lily	Pena	Mt. Diablo
+girls	135		Round 1	0	T	19-4	Ashley	Silverman	Miramonte	Geraldine	Ubechu	Mt. Diablo
+girls	140		Round 3	0	D	9-8	Audrey	Nava	Sonoma Valley	Abigail	Stark	Vintage
+girls	140		Round 2	0	F	3-0	Audrey	Nava	Sonoma Valley	Abigail	Stark	Vintage
+girls	140		Round 1	0	F	6-6	Abigail	Stark	Vintage	Audrey	Nava	Sonoma Valley
+girls	145		Round 3	0	F	3-1	Yazmin	Mancilla	rancho Cotate	Julia	Claustro	Vintage
+girls	145		Round 3	0	FF	0-0	Yasiri	Cauich	Elsie Allan	Nichole	Battugs	El Cerrito
+girls	145		Round 2	0	INJ	0-0	Yazmin	Mancilla	rancho Cotate	Nichole	Battugs	El Cerrito
+girls	145		Round 2	0	F	2-5	Julia	Claustro	Vintage	Yasiri	Cauich	Elsie Allan
+girls	145		Round 1	0	FF	0-0	Julia	Claustro	Vintage	Nichole	Battugs	El Cerrito
+girls	145		Round 1	0	F	3-0	Yazmin	Mancilla	rancho Cotate	Yasiri	Cauich	Elsie Allan
+girls	155		1st Place Match	0	F	7-1	Leilani	Augusta	El Cerrito	Jessica	Guzman	Concord
+girls	155		3rd Place Match	1	F	14-6	Khaliun	Byambadorj	Concord	Adriana	Ramos	Healdsburg
+girls	155		Cons. Semi	1	F	3-0	Adriana	Ramos	Healdsburg	Cherub	Howard	Creedo High School
+girls	155		Cons. Semi	1	F	5-0	Khaliun	Byambadorj	Concord	Halia	Soriano-Chavez	Arroyo
+girls	155		Semifinal	0	M	9-0	Jessica	Guzman	Concord	Halia	Soriano-Chavez	Arroyo
+girls	155		Semifinal	0	F	3-0	Leilani	Augusta	El Cerrito	Adriana	Ramos	Healdsburg
+girls	155		Quarterfinal	0	F	3-0	Jessica	Guzman	Concord	Cherub	Howard	Creedo High School
+girls	155		Quarterfinal	0	F	7-0	Leilani	Augusta	El Cerrito	Khaliun	Byambadorj	Concord
+girls	170		1st Place Match	0	F	10-1	Nivelle	Roman	rancho Cotate	Mila	Garcia	Novato
+girls	170		3rd Place Match	1	F	2-3	Kat	Castillo	San Marin	Chloe	Messer	Arroyo
+girls	170		Cons. Semi	1	F	7-0	Chloe	Messer	Arroyo	Keilana	Cherry	Concord
+girls	170		Cons. Semi	1	F	10-2	Kat	Castillo	San Marin	Anna	Sharkey	Creedo High School
+girls	170		Cons. Round 1	1	FF	0-0	Anna	Sharkey	Creedo High School	Klara	Thill	Creedo High School
+girls	170		Semifinal	0	F	6-8	Mila	Garcia	Novato	Kat	Castillo	San Marin
+girls	170		Semifinal	0	F	10-0	Nivelle	Roman	rancho Cotate	Chloe	Messer	Arroyo
+girls	170		Quarterfinal	0	F	3-0	Kat	Castillo	San Marin	Keilana	Cherry	Concord
+girls	170		Quarterfinal	0	FF	0-0	Chloe	Messer	Arroyo	Klara	Thill	Creedo High School
+girls	170		Quarterfinal	0	F	3-0	Nivelle	Roman	rancho Cotate	Anna	Sharkey	Creedo High School
+girls	190		Round 3	0	F	4-2	Nathalia	Romo	San Marin	Briana	Gomez Cuellar	Novato
+girls	190		Round 2	0	F	3-0	Nathalia	Romo	San Marin	Kaliyah	Tagle	rancho Cotate
+girls	190		Round 1	0	F	6-3	Kaliyah	Tagle	rancho Cotate	Briana	Gomez Cuellar	Novato
+girls	235		Round 5	0	F	3-0	Jocelyn	Conrado-Boslar	Novato	Dahlia	Rodriguez	rancho Cotate
+girls	235		Round 5	0	F	0-3	Khalan	Daniel	Vallejo	Brianna	Villafranco	San Marin
+girls	235		Round 5	0	F	3-0	Alexa	Sanchez	rancho Cotate	Tupou	Veikoso	Arroyo
+girls	235		Round 3	0	F	3-0	Jocelyn	Conrado-Boslar	Novato	Brianna	Villafranco	San Marin
+girls	235		Round 3	0	F	3-0	Alexa	Sanchez	rancho Cotate	Dahlia	Rodriguez	rancho Cotate
+girls	235		Round 3	0	F	3-0	Tupou	Veikoso	Arroyo	Khalan	Daniel	Vallejo
+girls	235		Round 4	0	M	16-8	Khalan	Daniel	Vallejo	Dahlia	Rodriguez	rancho Cotate
+girls	235		Round 4	0	F	1-5	Jocelyn	Conrado-Boslar	Novato	Alexa	Sanchez	rancho Cotate
+girls	235		Round 4	0	F	5-0	Tupou	Veikoso	Arroyo	Brianna	Villafranco	San Marin
+girls	235		Round 2	0	F	3-0	Dahlia	Rodriguez	rancho Cotate	Brianna	Villafranco	San Marin
+girls	235		Round 2	0	F	3-3	Alexa	Sanchez	rancho Cotate	Khalan	Daniel	Vallejo
+girls	235		Round 2	0	F	3-0	Jocelyn	Conrado-Boslar	Novato	Tupou	Veikoso	Arroyo
+girls	235		Round 1	0	F	9-0	Jocelyn	Conrado-Boslar	Novato	Khalan	Daniel	Vallejo
+girls	235		Round 1	0	F	6-1	Alexa	Sanchez	rancho Cotate	Brianna	Villafranco	San Marin
+girls	235		Round 1	0	F	3-3	Dahlia	Rodriguez	rancho Cotate	Tupou	Veikoso	Arroyo
