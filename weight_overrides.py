@@ -23,6 +23,10 @@ OVERRIDES = {
     ("boys", "Tyler Sweet"): 132,   # Jeff, 2026-12-19: Clovis North, 132 this season (carank 106; won Arballo 132, CalGrappler #4 / SI #25 at 132)
     ("boys", "Jorge Rios"): 126,    # Jeff, 2026-12-19: St John Bosco, 126 (SI ranks him at 126; wrestled 132 at Cossarek and Reno)
     ("boys", "Elias Castaneda"): 138,  # Jeff, 2026-12-19: Bella Vista, 138 (wrestled 138 at Zinkin, Gilroy, Fall Classic, World Challenge; 132 at Super 32)
+    ("boys", "Wyatt Carnrite"): 126,  # Jeff, 2026-12-21: Poway, 126 (wrestled 126 at Reno; 3 classes from carank 106)
+    ("boys", "Mason McDonnell"): 190,  # Jeff, 2026-12-21: Fountain Valley, 190 (wrestled 190 at Zinkin; 3 classes from 157)
+    ("boys", "Jack Giangrasso"): 157,  # Jeff, 2026-12-21: Vacaville, 157 (wrestled 157 at Zinkin; 3 classes from 138)
+    ("boys", "Jackson Humphrey"): 150,  # Jeff, 2026-12-21: Sultana, 150 (wrestled 150 at Super 32 Greensboro; 4 classes from 126)
 }
 
 
