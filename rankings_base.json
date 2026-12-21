@@ -8,16 +8,6 @@
       "wrestlers": [
         {
           "rank": 1,
-          "name": "Luke Loren",
-          "team": "St. John Bosco",
-          "section": "SS",
-          "grade": "Fr",
-          "record": "19-3",
-          "rating": 1994,
-          "rd": 99
-        },
-        {
-          "rank": 2,
           "name": "Ivan Angulo",
           "team": "Coachella          \r\n     Valley",
           "section": "SS",
@@ -27,7 +17,7 @@
           "rd": 112
         },
         {
-          "rank": 3,
+          "rank": 2,
           "name": "Mark Ramirez",
           "team": "Palm Desert",
           "section": "SS",
@@ -37,17 +27,7 @@
           "rd": 103
         },
         {
-          "rank": 4,
-          "name": "Elham Hashimi",
-          "team": "Livermore",
-          "section": "NC",
-          "grade": "So",
-          "record": "15-4",
-          "rating": 1808,
-          "rd": 107
-        },
-        {
-          "rank": 5,
+          "rank": 3,
           "name": "Aiden Talavera",
           "team": "Reedley",
           "section": "CS",
@@ -57,7 +37,7 @@
           "rd": 89
         },
         {
-          "rank": 6,
+          "rank": 4,
           "name": "Daniel Serrano",
           "team": "Clovis East",
           "section": "CS",
@@ -67,7 +47,7 @@
           "rd": 92
         },
         {
-          "rank": 7,
+          "rank": 5,
           "name": "Frank Fuentes",
           "team": "Chavez         \r\n     Stockton",
           "section": "SJ",
@@ -77,17 +57,7 @@
           "rd": 103
         },
         {
-          "rank": 8,
-          "name": "Giovani Suarez",
-          "team": "Esperanza",
-          "section": "SS",
-          "grade": "So",
-          "record": "9-3",
-          "rating": 1775,
-          "rd": 129
-        },
-        {
-          "rank": 9,
+          "rank": 6,
           "name": "Nathiel Nava",
           "team": "Stockdale",
           "section": "CS",
@@ -97,17 +67,7 @@
           "rd": 121
         },
         {
-          "rank": 10,
-          "name": "Roman Fonseca",
-          "team": "Gilroy",
-          "section": "CC",
-          "grade": "So",
-          "record": "13-7",
-          "rating": 1713,
-          "rd": 110
-        },
-        {
-          "rank": 11,
+          "rank": 7,
           "name": "Elijah Ramirez",
           "team": "Mission Viejo",
           "section": "SS",
@@ -117,17 +77,7 @@
           "rd": 94
         },
         {
-          "rank": 12,
-          "name": "Wyatt Carnrite",
-          "team": "Poway",
-          "section": "SD",
-          "grade": "Fr",
-          "record": "10-6",
-          "rating": 1655,
-          "rd": 111
-        },
-        {
-          "rank": 13,
+          "rank": 8,
           "name": "Julian Bigueur",
           "team": "Chaparral",
           "section": "SS",
@@ -137,17 +87,7 @@
           "rd": 105
         },
         {
-          "rank": 14,
-          "name": "Aydann Correa",
-          "team": "Brawley Union",
-          "section": "SD",
-          "grade": "Fr",
-          "record": "11-11",
-          "rating": 1534,
-          "rd": 93
-        },
-        {
-          "rank": 15,
+          "rank": 9,
           "name": "Rama Valencerina",
           "team": "John F. \n\r\n  Kennedy",
           "section": "NC",
@@ -157,7 +97,7 @@
           "rd": 98
         },
         {
-          "rank": 16,
+          "rank": 10,
           "name": "Kevin Martinez",
           "team": "Western",
           "section": "SS",
@@ -167,7 +107,7 @@
           "rd": 105
         },
         {
-          "rank": 17,
+          "rank": 11,
           "name": "Ryder Bareng",
           "team": "Mar Vista",
           "section": "SD",
@@ -177,7 +117,7 @@
           "rd": 104
         },
         {
-          "rank": 18,
+          "rank": 12,
           "name": "Jayden Yacuta",
           "team": "Porterville",
           "section": "CS",
@@ -187,7 +127,7 @@
           "rd": 102
         },
         {
-          "rank": 19,
+          "rank": 13,
           "name": "Trevor Lambert",
           "team": "Temecula Valley",
           "section": "SS",
@@ -197,17 +137,7 @@
           "rd": 102
         },
         {
-          "rank": 20,
-          "name": "Jason Liau",
-          "team": "Bellarmine Prep",
-          "section": "CC",
-          "grade": "Jr",
-          "record": "5-4",
-          "rating": 1469,
-          "rd": 141
-        },
-        {
-          "rank": 21,
+          "rank": 14,
           "name": "Aiden Salindong",
           "team": "Pleasant Valley",
           "section": "NS",
@@ -217,7 +147,7 @@
           "rd": 131
         },
         {
-          "rank": 22,
+          "rank": 15,
           "name": "Adrian Vera",
           "team": "No. Bakersfield",
           "section": "CS",
@@ -227,17 +157,7 @@
           "rd": 137
         },
         {
-          "rank": 23,
-          "name": "Qusay Altowiti",
-          "team": "North         \r\n     Monterey         \r\n     County",
-          "section": "CC",
-          "grade": "Jr",
-          "record": "3-10",
-          "rating": 1369,
-          "rd": 136
-        },
-        {
-          "rank": 24,
+          "rank": 16,
           "name": "Junior Lopez",
           "team": "Banning",
           "section": "LA",
@@ -247,7 +167,7 @@
           "rd": 199
         },
         {
-          "rank": 25,
+          "rank": 17,
           "name": "Daniel Taylor",
           "team": "Foothill         \r\n     Palo Cedro",
           "section": "NC",
@@ -276,35 +196,42 @@
         },
         {
           "rank": 2,
-          "name": "Eli Mendoza",
-          "team": "Gilroy",
-          "section": "CC",
-          "grade": "So",
-          "record": "14-3",
-          "rating": 1887,
-          "rd": 96
+          "name": "Luke Loren",
+          "team": "St. John Bosco",
+          "section": "SS",
+          "grade": "Fr",
+          "record": "19-3",
+          "rating": 1994,
+          "rd": 99,
+          "origin_weight": 106,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 113"
         },
         {
           "rank": 3,
-          "name": "Thales Silva",
-          "team": "Buchanan",
-          "section": "CS",
-          "grade": "Fr",
-          "record": "17-4",
-          "rating": 1885,
-          "rd": 99,
-          "proj": true,
-          "origin_weight": 106
+          "name": "Elham Hashimi",
+          "team": "Livermore",
+          "section": "NC",
+          "grade": "So",
+          "record": "15-4",
+          "rating": 1808,
+          "rd": 107,
+          "origin_weight": 106,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 113"
         },
         {
           "rank": 4,
-          "name": "Isaiah Gonzaga",
-          "team": "Elk\r\n  Grove      \r\n    SAC\r\n  JOAQUIN",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "18-7",
-          "rating": 1765,
-          "rd": 87
+          "name": "Giovani Suarez",
+          "team": "Esperanza",
+          "section": "SS",
+          "grade": "So",
+          "record": "9-3",
+          "rating": 1775,
+          "rd": 129,
+          "origin_weight": 106,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 113"
         },
         {
           "rank": 5,
@@ -318,26 +245,6 @@
         },
         {
           "rank": 6,
-          "name": "Uriah Correa",
-          "team": "Servite",
-          "section": "SS",
-          "grade": "So",
-          "record": "13-4",
-          "rating": 1783,
-          "rd": 111
-        },
-        {
-          "rank": 7,
-          "name": "Max Murillo",
-          "team": "Esperanza",
-          "section": "SS",
-          "grade": "Jr",
-          "record": "9-3",
-          "rating": 1789,
-          "rd": 114
-        },
-        {
-          "rank": 8,
           "name": "Phillip Hernandez",
           "team": "Clovis\r\n  North",
           "section": "CS",
@@ -347,17 +254,20 @@
           "rd": 96
         },
         {
-          "rank": 9,
-          "name": "Elijah Butler",
-          "team": "Northview",
-          "section": "SS",
-          "grade": "Jr",
+          "rank": 7,
+          "name": "Roman Fonseca",
+          "team": "Gilroy",
+          "section": "CC",
+          "grade": "So",
           "record": "13-7",
-          "rating": 1723,
-          "rd": 108
+          "rating": 1713,
+          "rd": 110,
+          "origin_weight": 106,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 113"
         },
         {
-          "rank": 10,
+          "rank": 8,
           "name": "Titus Khamjoi",
           "team": "St.\r\n  Mary�s      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -367,7 +277,7 @@
           "rd": 99
         },
         {
-          "rank": 11,
+          "rank": 9,
           "name": "Eli Mayer",
           "team": "Vacaville",
           "section": "SJ",
@@ -379,7 +289,7 @@
           "origin_weight": 106
         },
         {
-          "rank": 12,
+          "rank": 10,
           "name": "Ryder Doleschal",
           "team": "Junipero\r\n  Serra",
           "section": "CC",
@@ -389,17 +299,20 @@
           "rd": 91
         },
         {
-          "rank": 13,
-          "name": "Andrew Reyes",
-          "team": "Pacifica      \r\n    Garden Grove",
-          "section": "SS",
+          "rank": 11,
+          "name": "Aydann Correa",
+          "team": "Brawley Union",
+          "section": "SD",
           "grade": "Fr",
-          "record": "13-9",
-          "rating": 1523,
-          "rd": 97
+          "record": "11-11",
+          "rating": 1534,
+          "rd": 93,
+          "origin_weight": 106,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 113"
         },
         {
-          "rank": 14,
+          "rank": 12,
           "name": "Brodie Henderson",
           "team": "Orland",
           "section": "NS",
@@ -409,7 +322,7 @@
           "rd": 163
         },
         {
-          "rank": 15,
+          "rank": 13,
           "name": "Adan Board",
           "team": "Garces\r\n        \r\n    Memorial",
           "section": "CS",
@@ -419,7 +332,7 @@
           "rd": 94
         },
         {
-          "rank": 16,
+          "rank": 14,
           "name": "Shane Ito",
           "team": "La\r\n  Costa       \r\n    Canyon      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -429,17 +342,7 @@
           "rd": 121
         },
         {
-          "rank": 17,
-          "name": "Xavier Garcia",
-          "team": "Clovis\r\n  West",
-          "section": "CS",
-          "grade": "Jr",
-          "record": "8-8",
-          "rating": 1502,
-          "rd": 114
-        },
-        {
-          "rank": 18,
+          "rank": 15,
           "name": "Kaiden Lepe",
           "team": "Walnut",
           "section": "SS",
@@ -449,7 +352,20 @@
           "rd": 122
         },
         {
-          "rank": 19,
+          "rank": 16,
+          "name": "Jason Liau",
+          "team": "Bellarmine Prep",
+          "section": "CC",
+          "grade": "Jr",
+          "record": "5-4",
+          "rating": 1469,
+          "rd": 141,
+          "origin_weight": 106,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 113"
+        },
+        {
+          "rank": 17,
           "name": "Cody Holtberg",
           "team": "St. Mary�s",
           "section": "SJ",
@@ -462,17 +378,20 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 113"
         },
         {
-          "rank": 20,
-          "name": "Reshad Ahmadi",
-          "team": "James\r\n  Logan      \r\n    NORTH\r\n  COAST",
-          "section": "NC",
-          "grade": "So",
-          "record": "5-7",
-          "rating": 1454,
-          "rd": 129
+          "rank": 18,
+          "name": "Qusay Altowiti",
+          "team": "North         \r\n     Monterey         \r\n     County",
+          "section": "CC",
+          "grade": "Jr",
+          "record": "3-10",
+          "rating": 1369,
+          "rd": 136,
+          "origin_weight": 106,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 113"
         },
         {
-          "rank": 21,
+          "rank": 19,
           "name": "Elijah Duran",
           "team": "Golden\r\n  Valley      \r\n    Bakersfield",
           "section": "CS",
@@ -482,7 +401,7 @@
           "rd": 109
         },
         {
-          "rank": 22,
+          "rank": 20,
           "name": "Elias Pedroza",
           "team": "Granite Hills",
           "section": "SD",
@@ -492,7 +411,7 @@
           "rd": 136
         },
         {
-          "rank": 23,
+          "rank": 21,
           "name": "Ryan Lancin",
           "team": "George      \r\n    Washington      \r\n    SAN\r\n  FRANCISCO",
           "section": "SF",
@@ -502,7 +421,7 @@
           "rd": 201
         },
         {
-          "rank": 24,
+          "rank": 22,
           "name": "Morgan Stevens",
           "team": "Shasta",
           "section": "NS",
@@ -544,6 +463,32 @@
         },
         {
           "rank": 3,
+          "name": "Eli Mendoza",
+          "team": "Gilroy",
+          "section": "CC",
+          "grade": "So",
+          "record": "14-3",
+          "rating": 1887,
+          "rd": 96,
+          "origin_weight": 113,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 120"
+        },
+        {
+          "rank": 4,
+          "name": "Thales Silva",
+          "team": "Buchanan",
+          "section": "CS",
+          "grade": "Fr",
+          "record": "17-4",
+          "rating": 1885,
+          "rd": 99,
+          "origin_weight": 113,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 120"
+        },
+        {
+          "rank": 5,
           "name": "Thiago Silva",
           "team": "Buchanan",
           "section": "CS",
@@ -555,17 +500,33 @@
           "origin_weight": 113
         },
         {
-          "rank": 4,
-          "name": "Eliazar Valdez",
-          "team": "Central\r\n  Catholic      \r\n    SAC\r\n  JOAQUIN",
-          "section": "SJ",
+          "rank": 6,
+          "name": "Max Murillo",
+          "team": "Esperanza",
+          "section": "SS",
           "grade": "Jr",
-          "record": "11-5",
-          "rating": 1825,
-          "rd": 111
+          "record": "9-3",
+          "rating": 1789,
+          "rd": 114,
+          "origin_weight": 113,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 120"
         },
         {
-          "rank": 5,
+          "rank": 7,
+          "name": "Uriah Correa",
+          "team": "Servite",
+          "section": "SS",
+          "grade": "So",
+          "record": "13-4",
+          "rating": 1783,
+          "rd": 111,
+          "origin_weight": 113,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 120"
+        },
+        {
+          "rank": 8,
           "name": "Benicio Thome",
           "team": "Bishop\r\n  Amat",
           "section": "SS",
@@ -575,17 +536,7 @@
           "rd": 107
         },
         {
-          "rank": 6,
-          "name": "Joey Guanella",
-          "team": "Windsor      \r\n    NORTH\r\n  COAST",
-          "section": "NC",
-          "grade": "So",
-          "record": "12-4",
-          "rating": 1754,
-          "rd": 113
-        },
-        {
-          "rank": 7,
+          "rank": 9,
           "name": "Santos Tizoc",
           "team": "Silver Creek",
           "section": "CC",
@@ -598,7 +549,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 120"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "name": "David Cash McClurg",
           "team": "Granite Hills",
           "section": "SD",
@@ -611,7 +562,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 120"
         },
         {
-          "rank": 9,
+          "rank": 11,
           "name": "Alekzander Espinoza",
           "team": "Palm\r\n  Desert",
           "section": "SS",
@@ -624,7 +575,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 120"
         },
         {
-          "rank": 10,
+          "rank": 12,
           "name": "Aiden Garcia",
           "team": "Palma",
           "section": "CC",
@@ -634,7 +585,7 @@
           "rd": 97
         },
         {
-          "rank": 11,
+          "rank": 13,
           "name": "Kayleb Chao",
           "team": "Elk\r\n  Grove      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -644,7 +595,7 @@
           "rd": 88
         },
         {
-          "rank": 12,
+          "rank": 14,
           "name": "Josiah Leyvas",
           "team": "La Serna",
           "section": "SS",
@@ -652,28 +603,6 @@
           "record": "16-10",
           "rating": 1604,
           "rd": 90
-        },
-        {
-          "rank": 13,
-          "name": "Knox Espinoza",
-          "team": "Long Beach      \r\n    Poly",
-          "section": "SS",
-          "grade": "Jr",
-          "record": "13-12",
-          "rating": 1578,
-          "rd": 96
-        },
-        {
-          "rank": 14,
-          "name": "Declan Leonard",
-          "team": "Del Oro",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "11-10",
-          "rating": 1578,
-          "rd": 94,
-          "proj": true,
-          "origin_weight": 113
         },
         {
           "rank": 15,
@@ -687,16 +616,6 @@
         },
         {
           "rank": 16,
-          "name": "Jason Lin",
-          "team": "La\r\n  Costa       \r\n    Canyon      \r\n    SAN\r\n  DIEGO",
-          "section": "SD",
-          "grade": "Jr",
-          "record": "10-6",
-          "rating": 1586,
-          "rd": 112
-        },
-        {
-          "rank": 17,
           "name": "Camm Colgate",
           "team": "Evergreen      \r\n    Institution",
           "section": "NS",
@@ -704,6 +623,19 @@
           "record": "7-3",
           "rating": 1700,
           "rd": 158
+        },
+        {
+          "rank": 17,
+          "name": "Andrew Reyes",
+          "team": "Pacifica      \r\n    Garden Grove",
+          "section": "SS",
+          "grade": "Fr",
+          "record": "13-9",
+          "rating": 1523,
+          "rd": 97,
+          "origin_weight": 113,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 120"
         },
         {
           "rank": 18,
@@ -717,6 +649,19 @@
         },
         {
           "rank": 19,
+          "name": "Xavier Garcia",
+          "team": "Clovis\r\n  West",
+          "section": "CS",
+          "grade": "Jr",
+          "record": "8-8",
+          "rating": 1502,
+          "rd": 114,
+          "origin_weight": 113,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 120"
+        },
+        {
+          "rank": 20,
           "name": "Caden Herrera",
           "team": "Bakersfield",
           "section": "CS",
@@ -726,16 +671,6 @@
           "rd": 96,
           "proj": true,
           "origin_weight": 113
-        },
-        {
-          "rank": 20,
-          "name": "Caleb Cisneros",
-          "team": "Selma",
-          "section": "CS",
-          "grade": "So",
-          "record": "11-10",
-          "rating": 1499,
-          "rd": 90
         },
         {
           "rank": 21,
@@ -801,16 +736,6 @@
         },
         {
           "rank": 27,
-          "name": "Sergio Valencia",
-          "team": "Farmersville",
-          "section": "CS",
-          "grade": "So",
-          "record": "4-5",
-          "rating": 1463,
-          "rd": 130
-        },
-        {
-          "rank": 28,
           "name": "Raymond Carbajal",
           "team": "Santa\r\n  Fe",
           "section": "SS",
@@ -820,7 +745,7 @@
           "rd": 110
         },
         {
-          "rank": 29,
+          "rank": 28,
           "name": "Andrew Sandoval",
           "team": "Woodlake\r\n  Union",
           "section": "CS",
@@ -830,7 +755,7 @@
           "rd": 113
         },
         {
-          "rank": 30,
+          "rank": 29,
           "name": "Kaden Owens",
           "team": "Foothill      \r\n    Palo\r\n  Cedro",
           "section": "NS",
@@ -847,13 +772,16 @@
       "wrestlers": [
         {
           "rank": 1,
-          "name": "Massimo Ortiz",
-          "team": "Servite",
-          "section": "SS",
+          "name": "Eliazar Valdez",
+          "team": "Central\r\n  Catholic      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
           "grade": "Jr",
-          "record": "23-7",
-          "rating": 1840,
-          "rd": 90
+          "record": "11-5",
+          "rating": 1825,
+          "rd": 111,
+          "origin_weight": 120,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 126"
         },
         {
           "rank": 2,
@@ -892,15 +820,16 @@
         },
         {
           "rank": 5,
-          "name": "Rene Cordero",
-          "team": "Poway      \r\n    SAN\r\n  DIEGO",
-          "section": "SD",
+          "name": "Isaiah Gonzaga",
+          "team": "Elk\r\n  Grove      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
           "grade": "Jr",
-          "record": "13-4",
-          "rating": 1789,
-          "rd": 113,
-          "proj": true,
-          "origin_weight": 120
+          "record": "18-7",
+          "rating": 1765,
+          "rd": 87,
+          "origin_weight": 113,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 126"
         },
         {
           "rank": 6,
@@ -924,13 +853,16 @@
         },
         {
           "rank": 8,
-          "name": "Jackson Humphrey",
-          "team": "Sultana",
+          "name": "Elijah Butler",
+          "team": "Northview",
           "section": "SS",
-          "grade": "So",
-          "record": "11-6",
-          "rating": 1726,
-          "rd": 108
+          "grade": "Jr",
+          "record": "13-7",
+          "rating": 1723,
+          "rd": 108,
+          "origin_weight": 113,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 126"
         },
         {
           "rank": 9,
@@ -944,6 +876,17 @@
         },
         {
           "rank": 10,
+          "name": "Wyatt Carnrite",
+          "team": "Poway",
+          "section": "SD",
+          "grade": "Fr",
+          "record": "10-6",
+          "rating": 1655,
+          "rd": 111,
+          "weight_source": "manual"
+        },
+        {
+          "rank": 11,
           "name": "Jesse Quiroz",
           "team": "Eleanor\r\n        \r\n    Roosevelt",
           "section": "SS",
@@ -953,7 +896,7 @@
           "rd": 93
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Maximus Torrez",
           "team": "Gilroy",
           "section": "CC",
@@ -963,37 +906,72 @@
           "rd": 98
         },
         {
-          "rank": 12,
-          "name": "Manuel Gutierrez",
-          "team": "Selma",
-          "section": "CS",
-          "grade": "Jr",
-          "record": "13-13",
-          "rating": 1624,
-          "rd": 94
-        },
-        {
           "rank": 13,
-          "name": "Elias Flores",
-          "team": "Northview",
+          "name": "Knox Espinoza",
+          "team": "Long Beach      \r\n    Poly",
           "section": "SS",
           "grade": "Jr",
-          "record": "14-9",
-          "rating": 1596,
-          "rd": 94
+          "record": "13-12",
+          "rating": 1578,
+          "rd": 96,
+          "origin_weight": 120,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 126"
         },
         {
           "rank": 14,
-          "name": "Matthew Ramos",
-          "team": "Exeter\r\n  Union",
-          "section": "CS",
-          "grade": "So",
-          "record": "6-10",
-          "rating": 1344,
-          "rd": 118
+          "name": "Declan Leonard",
+          "team": "Del Oro",
+          "section": "SJ",
+          "grade": "Jr",
+          "record": "11-10",
+          "rating": 1578,
+          "rd": 94,
+          "origin_weight": 120,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 126"
         },
         {
           "rank": 15,
+          "name": "Caleb Cisneros",
+          "team": "Selma",
+          "section": "CS",
+          "grade": "So",
+          "record": "11-10",
+          "rating": 1499,
+          "rd": 90,
+          "origin_weight": 120,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 126"
+        },
+        {
+          "rank": 16,
+          "name": "Sergio Valencia",
+          "team": "Farmersville",
+          "section": "CS",
+          "grade": "So",
+          "record": "4-5",
+          "rating": 1463,
+          "rd": 130,
+          "origin_weight": 120,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 126"
+        },
+        {
+          "rank": 17,
+          "name": "Reshad Ahmadi",
+          "team": "James\r\n  Logan      \r\n    NORTH\r\n  COAST",
+          "section": "NC",
+          "grade": "So",
+          "record": "5-7",
+          "rating": 1454,
+          "rd": 129,
+          "origin_weight": 113,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 126"
+        },
+        {
+          "rank": 18,
           "name": "Brandon Bruns",
           "team": "Christopher",
           "section": "CC",
@@ -1003,7 +981,7 @@
           "rd": 124
         },
         {
-          "rank": 16,
+          "rank": 19,
           "name": "Ezekiel Bayardo",
           "team": "Immanuel",
           "section": "CS",
@@ -1013,7 +991,7 @@
           "rd": 112
         },
         {
-          "rank": 17,
+          "rank": 20,
           "name": "Matthew Gonzales",
           "team": "San\r\n  Fernando      \r\n    LOS\r\n  ANGELES",
           "section": "LA",
@@ -1023,7 +1001,7 @@
           "rd": 234
         },
         {
-          "rank": 18,
+          "rank": 21,
           "name": "Isaac Navarro",
           "team": "Vista      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -1074,6 +1052,32 @@
         },
         {
           "rank": 4,
+          "name": "Massimo Ortiz",
+          "team": "Servite",
+          "section": "SS",
+          "grade": "Jr",
+          "record": "23-7",
+          "rating": 1840,
+          "rd": 90,
+          "origin_weight": 126,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 132"
+        },
+        {
+          "rank": 5,
+          "name": "Rene Cordero",
+          "team": "Poway      \r\n    SAN\r\n  DIEGO",
+          "section": "SD",
+          "grade": "Jr",
+          "record": "13-4",
+          "rating": 1789,
+          "rd": 113,
+          "origin_weight": 126,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 132"
+        },
+        {
+          "rank": 6,
           "name": "Tyler Sweet",
           "team": "Clovis North",
           "section": "CS",
@@ -1084,7 +1088,7 @@
           "weight_source": "manual"
         },
         {
-          "rank": 5,
+          "rank": 7,
           "name": "Marco Costa",
           "team": "Redlands      \r\n    East Valley",
           "section": "SS",
@@ -1094,7 +1098,20 @@
           "rd": 100
         },
         {
-          "rank": 6,
+          "rank": 8,
+          "name": "Joey Guanella",
+          "team": "Windsor      \r\n    NORTH\r\n  COAST",
+          "section": "NC",
+          "grade": "So",
+          "record": "12-4",
+          "rating": 1754,
+          "rd": 113,
+          "origin_weight": 120,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 132"
+        },
+        {
+          "rank": 9,
           "name": "Luke Schoch",
           "team": "Los\r\n  Gatos",
           "section": "CC",
@@ -1106,7 +1123,7 @@
           "origin_weight": 126
         },
         {
-          "rank": 7,
+          "rank": 10,
           "name": "Nate Mitchell",
           "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -1118,27 +1135,46 @@
           "origin_weight": 126
         },
         {
-          "rank": 8,
-          "name": "John Benitez",
-          "team": "Redwood      \r\n    Visalia",
+          "rank": 11,
+          "name": "Manuel Gutierrez",
+          "team": "Selma",
           "section": "CS",
           "grade": "Jr",
+          "record": "13-13",
+          "rating": 1624,
+          "rd": 94,
+          "origin_weight": 126,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 132"
+        },
+        {
+          "rank": 12,
+          "name": "Elias Flores",
+          "team": "Northview",
+          "section": "SS",
+          "grade": "Jr",
           "record": "14-9",
-          "rating": 1662,
-          "rd": 92
+          "rating": 1596,
+          "rd": 94,
+          "origin_weight": 126,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 132"
         },
         {
-          "rank": 9,
-          "name": "Joseph Albert",
-          "team": "Alvarez",
-          "section": "CC",
-          "grade": "So",
-          "record": "3-1",
-          "rating": 1770,
-          "rd": 167
+          "rank": 13,
+          "name": "Jason Lin",
+          "team": "La\r\n  Costa       \r\n    Canyon      \r\n    SAN\r\n  DIEGO",
+          "section": "SD",
+          "grade": "Jr",
+          "record": "10-6",
+          "rating": 1586,
+          "rd": 112,
+          "origin_weight": 120,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 132"
         },
         {
-          "rank": 10,
+          "rank": 14,
           "name": "Jonah Rusca",
           "team": "Reedley",
           "section": "CS",
@@ -1148,7 +1184,7 @@
           "rd": 95
         },
         {
-          "rank": 11,
+          "rank": 15,
           "name": "Cole Cronan",
           "team": "Turlock      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -1158,7 +1194,7 @@
           "rd": 93
         },
         {
-          "rank": 12,
+          "rank": 16,
           "name": "Tommy Magallanes",
           "team": "Justin\r\n  Garza",
           "section": "CS",
@@ -1168,7 +1204,7 @@
           "rd": 139
         },
         {
-          "rank": 13,
+          "rank": 17,
           "name": "Jovani Sandoval",
           "team": "Elk Grove",
           "section": "SJ",
@@ -1181,7 +1217,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 132"
         },
         {
-          "rank": 14,
+          "rank": 18,
           "name": "Jaden Garcia",
           "team": "Clovis",
           "section": "CS",
@@ -1191,7 +1227,7 @@
           "rd": 84
         },
         {
-          "rank": 15,
+          "rank": 19,
           "name": "Daniel Guerra",
           "team": "Southwest      \r\n    El\r\n  Cajon      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -1199,6 +1235,19 @@
           "record": "6-8",
           "rating": 1453,
           "rd": 117
+        },
+        {
+          "rank": 20,
+          "name": "Matthew Ramos",
+          "team": "Exeter\r\n  Union",
+          "section": "CS",
+          "grade": "So",
+          "record": "6-10",
+          "rating": 1344,
+          "rd": 118,
+          "origin_weight": 126,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 132"
         }
       ]
     },
@@ -1255,18 +1304,6 @@
         },
         {
           "rank": 5,
-          "name": "Landon Salindong",
-          "team": "Durham",
-          "section": "NS",
-          "grade": "Jr",
-          "record": "11-4",
-          "rating": 1740,
-          "rd": 117,
-          "proj": true,
-          "origin_weight": 132
-        },
-        {
-          "rank": 6,
           "name": "Vinnie Gutierrez",
           "team": "Fountain\r\n  Valley",
           "section": "SS",
@@ -1276,7 +1313,7 @@
           "rd": 89
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "Gabriel Estrada",
           "team": "Frontier",
           "section": "CS",
@@ -1286,17 +1323,7 @@
           "rd": 98
         },
         {
-          "rank": 8,
-          "name": "Jonah Guerra",
-          "team": "Montclair",
-          "section": "SS",
-          "grade": "So",
-          "record": "11-3",
-          "rating": 1761,
-          "rd": 119
-        },
-        {
-          "rank": 9,
+          "rank": 7,
           "name": "Joseph Jojo Guardado",
           "team": "Esperanza",
           "section": "SS",
@@ -1309,7 +1336,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 138"
         },
         {
-          "rank": 10,
+          "rank": 8,
           "name": "Declan Shea",
           "team": "Sutter\r\n  Union",
           "section": "SJ",
@@ -1319,7 +1346,7 @@
           "rd": 98
         },
         {
-          "rank": 11,
+          "rank": 9,
           "name": "Micah Wegman",
           "team": "Calabasas",
           "section": "SS",
@@ -1329,7 +1356,20 @@
           "rd": 117
         },
         {
-          "rank": 12,
+          "rank": 10,
+          "name": "John Benitez",
+          "team": "Redwood      \r\n    Visalia",
+          "section": "CS",
+          "grade": "Jr",
+          "record": "14-9",
+          "rating": 1662,
+          "rd": 92,
+          "origin_weight": 132,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 138"
+        },
+        {
+          "rank": 11,
           "name": "Brian Miller",
           "team": "Palo\r\n  Alto",
           "section": "CC",
@@ -1341,27 +1381,7 @@
           "origin_weight": 132
         },
         {
-          "rank": 13,
-          "name": "Liam Henson",
-          "team": "Mission\r\n  Oak",
-          "section": "CS",
-          "grade": "Jr",
-          "record": "15-8",
-          "rating": 1613,
-          "rd": 88
-        },
-        {
-          "rank": 14,
-          "name": "Anjelo Reyes",
-          "team": "Madera",
-          "section": "CS",
-          "grade": "So",
-          "record": "13-12",
-          "rating": 1620,
-          "rd": 91
-        },
-        {
-          "rank": 15,
+          "rank": 12,
           "name": "Joseph Ramirez",
           "team": "El Modena",
           "section": "SS",
@@ -1371,27 +1391,7 @@
           "rd": 90
         },
         {
-          "rank": 16,
-          "name": "Gabriel Champagne",
-          "team": "Grace Davis",
-          "section": "SJ",
-          "grade": "So",
-          "record": "7-7",
-          "rating": 1599,
-          "rd": 113
-        },
-        {
-          "rank": 17,
-          "name": "Jack Giangrasso",
-          "team": "Vacaville      \r\n    SAC\r\n  JOAQUIN",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "16-12",
-          "rating": 1567,
-          "rd": 88
-        },
-        {
-          "rank": 18,
+          "rank": 13,
           "name": "Aeden Ortega",
           "team": "El Diamante",
           "section": "CS",
@@ -1401,7 +1401,7 @@
           "rd": 96
         },
         {
-          "rank": 19,
+          "rank": 14,
           "name": "Luke Menzimer",
           "team": "La Costa      \r\n    Canyon",
           "section": "SD",
@@ -1411,29 +1411,7 @@
           "rd": 122
         },
         {
-          "rank": 20,
-          "name": "Cole Schmidt",
-          "team": "Windsor",
-          "section": "NC",
-          "grade": "So",
-          "record": "9-6",
-          "rating": 1575,
-          "rd": 113
-        },
-        {
-          "rank": 21,
-          "name": "Cruz Contreras",
-          "team": "Aptos",
-          "section": "CC",
-          "grade": "Jr",
-          "record": "11-12",
-          "rating": 1510,
-          "rd": 103,
-          "proj": true,
-          "origin_weight": 132
-        },
-        {
-          "rank": 22,
+          "rank": 15,
           "name": "Mason Blair",
           "team": "Clovis\r\n  North",
           "section": "CS",
@@ -1443,7 +1421,7 @@
           "rd": 95
         },
         {
-          "rank": 23,
+          "rank": 16,
           "name": "Theodore Young",
           "team": "Whitney",
           "section": "SJ",
@@ -1453,7 +1431,7 @@
           "rd": 126
         },
         {
-          "rank": 24,
+          "rank": 17,
           "name": "Cameron James",
           "team": "Centennial      \r\n    Corona",
           "section": "SS",
@@ -1463,7 +1441,7 @@
           "rd": 102
         },
         {
-          "rank": 25,
+          "rank": 18,
           "name": "Christian Ripa",
           "team": "Mission Vista",
           "section": "SD",
@@ -1510,6 +1488,19 @@
         },
         {
           "rank": 4,
+          "name": "Joseph Albert",
+          "team": "Alvarez",
+          "section": "CC",
+          "grade": "So",
+          "record": "3-1",
+          "rating": 1770,
+          "rd": 167,
+          "origin_weight": 132,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 144"
+        },
+        {
+          "rank": 5,
           "name": "Xander Fronhofer",
           "team": "Nordhoff",
           "section": "SS",
@@ -1519,17 +1510,33 @@
           "rd": 91
         },
         {
-          "rank": 5,
-          "name": "Jacob Fernandez",
-          "team": "Bonita",
+          "rank": 6,
+          "name": "Jonah Guerra",
+          "team": "Montclair",
           "section": "SS",
           "grade": "So",
-          "record": "13-6",
-          "rating": 1685,
-          "rd": 96
+          "record": "11-3",
+          "rating": 1761,
+          "rd": 119,
+          "origin_weight": 138,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 144"
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "name": "Landon Salindong",
+          "team": "Durham",
+          "section": "NS",
+          "grade": "Jr",
+          "record": "11-4",
+          "rating": 1740,
+          "rd": 117,
+          "origin_weight": 138,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 144"
+        },
+        {
+          "rank": 8,
           "name": "Sergio Gomez",
           "team": "St. John Bosco",
           "section": "SS",
@@ -1541,20 +1548,33 @@
           "origin_weight": 157
         },
         {
-          "rank": 7,
-          "name": "Roman Zelenka",
-          "team": "Carlsbad      \r\n    SAN\r\n  DIEGO",
-          "section": "SD",
+          "rank": 9,
+          "name": "Liam Henson",
+          "team": "Mission\r\n  Oak",
+          "section": "CS",
           "grade": "Jr",
-          "record": "13-6",
-          "rating": 1617,
-          "rd": 111,
-          "origin_weight": 132,
+          "record": "15-8",
+          "rating": 1613,
+          "rd": 88,
+          "origin_weight": 138,
           "weight_source": "cut_event",
-          "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 144"
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 144"
         },
         {
-          "rank": 8,
+          "rank": 10,
+          "name": "Cole Schmidt",
+          "team": "Windsor",
+          "section": "NC",
+          "grade": "So",
+          "record": "9-6",
+          "rating": 1575,
+          "rd": 113,
+          "origin_weight": 138,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 144"
+        },
+        {
+          "rank": 11,
           "name": "Jayden Ramirez",
           "team": "Frontier",
           "section": "CS",
@@ -1564,7 +1584,7 @@
           "rd": 77
         },
         {
-          "rank": 9,
+          "rank": 12,
           "name": "Greg Ruiz",
           "team": "Sonora      \r\n    La\r\n  Habra",
           "section": "SS",
@@ -1574,7 +1594,20 @@
           "rd": 104
         },
         {
-          "rank": 10,
+          "rank": 13,
+          "name": "Cruz Contreras",
+          "team": "Aptos",
+          "section": "CC",
+          "grade": "Jr",
+          "record": "11-12",
+          "rating": 1510,
+          "rd": 103,
+          "origin_weight": 138,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 144"
+        },
+        {
+          "rank": 14,
           "name": "Michael Coelho",
           "team": "Los\r\n  Banos      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -1584,7 +1617,7 @@
           "rd": 93
         },
         {
-          "rank": 11,
+          "rank": 15,
           "name": "Ayers Reich",
           "team": "Cathedral      \r\n    Catholic",
           "section": "SD",
@@ -1594,7 +1627,7 @@
           "rd": 150
         },
         {
-          "rank": 12,
+          "rank": 16,
           "name": "Jonah Helo Blackwell",
           "team": "Central Catholic",
           "section": "SJ",
@@ -1602,26 +1635,6 @@
           "record": "8-7",
           "rating": 1469,
           "rd": 114
-        },
-        {
-          "rank": 13,
-          "name": "Uriel Hernandez",
-          "team": "Madera South",
-          "section": "CS",
-          "grade": "Jr",
-          "record": "10-23",
-          "rating": 1361,
-          "rd": 85
-        },
-        {
-          "rank": 14,
-          "name": "Connor Miller",
-          "team": "Chico",
-          "section": "NS",
-          "grade": "Jr",
-          "record": "3-4",
-          "rating": 1444,
-          "rd": 168
         }
       ]
     },
@@ -1712,29 +1725,17 @@
         },
         {
           "rank": 8,
-          "name": "Cooper Sheesley",
-          "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
-          "section": "SJ",
-          "grade": "Jr",
-          "record": "14-5",
-          "rating": 1716,
-          "rd": 103
+          "name": "Jackson Humphrey",
+          "team": "Sultana",
+          "section": "SS",
+          "grade": "So",
+          "record": "11-6",
+          "rating": 1726,
+          "rd": 108,
+          "weight_source": "manual"
         },
         {
           "rank": 9,
-          "name": "Michael Terrell",
-          "team": "Los Gatos",
-          "section": "CC",
-          "grade": "So",
-          "record": "10-5",
-          "rating": 1713,
-          "rd": 116,
-          "origin_weight": 144,
-          "weight_source": "cut_event",
-          "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 150"
-        },
-        {
-          "rank": 10,
           "name": "Zander Schaefer",
           "team": "Clovis",
           "section": "CS",
@@ -1747,17 +1748,20 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 150"
         },
         {
-          "rank": 11,
-          "name": "Damen Vollmer",
-          "team": "Temecula\r\n        \r\n    Valley",
+          "rank": 10,
+          "name": "Jacob Fernandez",
+          "team": "Bonita",
           "section": "SS",
           "grade": "So",
-          "record": "13-10",
-          "rating": 1660,
-          "rd": 92
+          "record": "13-6",
+          "rating": 1685,
+          "rd": 96,
+          "origin_weight": 144,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 150"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Bryson Constantino",
           "team": "Frontier",
           "section": "CS",
@@ -1767,17 +1771,7 @@
           "rd": 80
         },
         {
-          "rank": 13,
-          "name": "Mateo Centeno",
-          "team": "Esperanza",
-          "section": "SS",
-          "grade": "So",
-          "record": "12-5",
-          "rating": 1694,
-          "rd": 109
-        },
-        {
-          "rank": 14,
+          "rank": 12,
           "name": "Marcello Calavitta",
           "team": "Esperanza",
           "section": "SS",
@@ -1789,7 +1783,46 @@
           "origin_weight": 138
         },
         {
+          "rank": 13,
+          "name": "Anjelo Reyes",
+          "team": "Madera",
+          "section": "CS",
+          "grade": "So",
+          "record": "13-12",
+          "rating": 1620,
+          "rd": 91,
+          "origin_weight": 138,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 150"
+        },
+        {
+          "rank": 14,
+          "name": "Roman Zelenka",
+          "team": "Carlsbad      \r\n    SAN\r\n  DIEGO",
+          "section": "SD",
+          "grade": "Jr",
+          "record": "13-6",
+          "rating": 1617,
+          "rd": 111,
+          "origin_weight": 144,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 150"
+        },
+        {
           "rank": 15,
+          "name": "Gabriel Champagne",
+          "team": "Grace Davis",
+          "section": "SJ",
+          "grade": "So",
+          "record": "7-7",
+          "rating": 1599,
+          "rd": 113,
+          "origin_weight": 138,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 150"
+        },
+        {
+          "rank": 16,
           "name": "Hunter Luna",
           "team": "St. Francis",
           "section": "CC",
@@ -1799,7 +1832,7 @@
           "rd": 97
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "David Daniels",
           "team": "Granite\r\n  Hills      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -1809,27 +1842,7 @@
           "rd": 117
         },
         {
-          "rank": 17,
-          "name": "Charlie Herrington",
-          "team": "Granada",
-          "section": "NC",
-          "grade": "Jr",
-          "record": "10-11",
-          "rating": 1507,
-          "rd": 98
-        },
-        {
           "rank": 18,
-          "name": "Levi Landeros",
-          "team": "Monache",
-          "section": "CS",
-          "grade": "So",
-          "record": "10-8",
-          "rating": 1477,
-          "rd": 95
-        },
-        {
-          "rank": 19,
           "name": "Sean Griffin",
           "team": "Central Catholic",
           "section": "SJ",
@@ -1839,17 +1852,7 @@
           "rd": 112
         },
         {
-          "rank": 20,
-          "name": "Landon Nelms",
-          "team": "Carlsbad      \r\n    SAN\r\n  DIEGO",
-          "section": "SD",
-          "grade": "Jr",
-          "record": "5-8",
-          "rating": 1393,
-          "rd": 139
-        },
-        {
-          "rank": 21,
+          "rank": 19,
           "name": "Charles Rice",
           "team": "Red Bluff",
           "section": "NS",
@@ -1895,7 +1898,7 @@
           "rd": 106,
           "origin_weight": 165,
           "weight_source": "cut_event",
-          "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 157"
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157"
         },
         {
           "rank": 4,
@@ -1920,28 +1923,58 @@
         },
         {
           "rank": 6,
-          "name": "Diego Valdiviezo",
-          "team": "Poway",
-          "section": "SD",
+          "name": "Cooper Sheesley",
+          "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
           "grade": "Jr",
-          "record": "14-7",
-          "rating": 1789,
-          "rd": 113,
-          "proj": true,
-          "origin_weight": 144
+          "record": "14-5",
+          "rating": 1716,
+          "rd": 103,
+          "origin_weight": 150,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157"
         },
         {
           "rank": 7,
-          "name": "Mason McDonnell",
-          "team": "Fountain Valley",
-          "section": "SS",
-          "grade": "Fr",
-          "record": "17-11",
-          "rating": 1673,
-          "rd": 88
+          "name": "Michael Terrell",
+          "team": "Los Gatos",
+          "section": "CC",
+          "grade": "So",
+          "record": "10-5",
+          "rating": 1713,
+          "rd": 116,
+          "origin_weight": 144,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 157"
         },
         {
           "rank": 8,
+          "name": "Mateo Centeno",
+          "team": "Esperanza",
+          "section": "SS",
+          "grade": "So",
+          "record": "12-5",
+          "rating": 1694,
+          "rd": 109,
+          "origin_weight": 150,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 157"
+        },
+        {
+          "rank": 9,
+          "name": "Damen Vollmer",
+          "team": "Temecula\r\n        \r\n    Valley",
+          "section": "SS",
+          "grade": "So",
+          "record": "13-10",
+          "rating": 1660,
+          "rd": 92,
+          "origin_weight": 150,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 157"
+        },
+        {
+          "rank": 10,
           "name": "Adam Salas",
           "team": "Los Alamitos",
           "section": "SS",
@@ -1951,7 +1984,7 @@
           "rd": 89
         },
         {
-          "rank": 9,
+          "rank": 11,
           "name": "Gage Clark",
           "team": "Highland      \r\n    North\r\n  Highlands      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -1964,17 +1997,18 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 157"
         },
         {
-          "rank": 10,
-          "name": "Chase Young",
-          "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
+          "rank": 12,
+          "name": "Jack Giangrasso",
+          "team": "Vacaville      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
-          "grade": "So",
-          "record": "14-12",
-          "rating": 1580,
-          "rd": 87
+          "grade": "Jr",
+          "record": "16-12",
+          "rating": 1567,
+          "rd": 88,
+          "weight_source": "manual"
         },
         {
-          "rank": 11,
+          "rank": 13,
           "name": "Logan Lopez",
           "team": "Clovis East",
           "section": "CS",
@@ -1984,7 +2018,7 @@
           "rd": 79
         },
         {
-          "rank": 12,
+          "rank": 14,
           "name": "Brock Kenney",
           "team": "Trabuco\r\n  Hills",
           "section": "SS",
@@ -1994,7 +2028,7 @@
           "rd": 97
         },
         {
-          "rank": 13,
+          "rank": 15,
           "name": "Jesse Cruz",
           "team": "Clovis North",
           "section": "CS",
@@ -2004,7 +2038,7 @@
           "rd": 87
         },
         {
-          "rank": 14,
+          "rank": 16,
           "name": "Paxton Palomar",
           "team": "Kingsburg",
           "section": "CS",
@@ -2014,7 +2048,20 @@
           "rd": 103
         },
         {
-          "rank": 15,
+          "rank": 17,
+          "name": "Charlie Herrington",
+          "team": "Granada",
+          "section": "NC",
+          "grade": "Jr",
+          "record": "10-11",
+          "rating": 1507,
+          "rd": 98,
+          "origin_weight": 150,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157"
+        },
+        {
+          "rank": 18,
           "name": "Wesley Hayden",
           "team": "Los Gatos",
           "section": "CC",
@@ -2027,17 +2074,33 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 157"
         },
         {
-          "rank": 16,
-          "name": "Skylar Groke",
-          "team": "La\r\n  Costa      \r\n    Canyon      \r\n    SAN\r\n  DIEGO",
-          "section": "SD",
-          "grade": "Jr",
-          "record": "7-7",
-          "rating": 1476,
-          "rd": 117
+          "rank": 19,
+          "name": "Levi Landeros",
+          "team": "Monache",
+          "section": "CS",
+          "grade": "So",
+          "record": "10-8",
+          "rating": 1477,
+          "rd": 95,
+          "origin_weight": 150,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157"
         },
         {
-          "rank": 17,
+          "rank": 20,
+          "name": "Connor Miller",
+          "team": "Chico",
+          "section": "NS",
+          "grade": "Jr",
+          "record": "3-4",
+          "rating": 1444,
+          "rd": 168,
+          "origin_weight": 144,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 157"
+        },
+        {
+          "rank": 21,
           "name": "Juan Gallardo",
           "team": "Wasco",
           "section": "CS",
@@ -2047,14 +2110,30 @@
           "rd": 93
         },
         {
-          "rank": 18,
-          "name": "Maceson Vasquez",
-          "team": "Redwood\r\n        \r\n    Visalia",
+          "rank": 22,
+          "name": "Landon Nelms",
+          "team": "Carlsbad      \r\n    SAN\r\n  DIEGO",
+          "section": "SD",
+          "grade": "Jr",
+          "record": "5-8",
+          "rating": 1393,
+          "rd": 139,
+          "origin_weight": 150,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157"
+        },
+        {
+          "rank": 23,
+          "name": "Uriel Hernandez",
+          "team": "Madera South",
           "section": "CS",
           "grade": "Jr",
-          "record": "4-10",
-          "rating": 1331,
-          "rd": 132
+          "record": "10-23",
+          "rating": 1361,
+          "rd": 85,
+          "origin_weight": 144,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 157"
         }
       ]
     },
@@ -2105,7 +2184,7 @@
           "rd": 107,
           "origin_weight": 157,
           "weight_source": "cut_event",
-          "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 165"
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 165"
         },
         {
           "rank": 5,
@@ -2119,13 +2198,16 @@
         },
         {
           "rank": 6,
-          "name": "James Emery",
-          "team": "James\r\n  Logan      \r\n    NORTH\r\n  COAST",
-          "section": "NC",
+          "name": "Diego Valdiviezo",
+          "team": "Poway",
+          "section": "SD",
           "grade": "Jr",
-          "record": "12-5",
-          "rating": 1754,
-          "rd": 111
+          "record": "14-7",
+          "rating": 1789,
+          "rd": 113,
+          "origin_weight": 157,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 165"
         },
         {
           "rank": 7,
@@ -2142,16 +2224,6 @@
         },
         {
           "rank": 8,
-          "name": "Leon Murphy",
-          "team": "Santiago      \r\n    Corona",
-          "section": "SS",
-          "grade": "Jr",
-          "record": "17-10",
-          "rating": 1700,
-          "rd": 90
-        },
-        {
-          "rank": 9,
           "name": "Keanu Garcia",
           "team": "Garces      \r\n    Memorial",
           "section": "CS",
@@ -2161,7 +2233,7 @@
           "rd": 96
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "Adrian Harris",
           "team": "Highland      \r\n    Palmdale",
           "section": "SS",
@@ -2171,7 +2243,7 @@
           "rd": 121
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "Jisias Rodriguez",
           "team": "Los\r\n  Gatos",
           "section": "CC",
@@ -2182,6 +2254,19 @@
           "origin_weight": 157,
           "weight_source": "cut_event",
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 165"
+        },
+        {
+          "rank": 11,
+          "name": "Chase Young",
+          "team": "Del\r\n  Oro      \r\n    SAC\r\n  JOAQUIN",
+          "section": "SJ",
+          "grade": "So",
+          "record": "14-12",
+          "rating": 1580,
+          "rd": 87,
+          "origin_weight": 157,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 165"
         },
         {
           "rank": 12,
@@ -2215,6 +2300,19 @@
         },
         {
           "rank": 15,
+          "name": "Skylar Groke",
+          "team": "La\r\n  Costa      \r\n    Canyon      \r\n    SAN\r\n  DIEGO",
+          "section": "SD",
+          "grade": "Jr",
+          "record": "7-7",
+          "rating": 1476,
+          "rd": 117,
+          "origin_weight": 157,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 165"
+        },
+        {
+          "rank": 16,
           "name": "Griffin Gerber",
           "team": "Oakdale",
           "section": "SJ",
@@ -2224,7 +2322,7 @@
           "rd": 84
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Francois Ngambia",
           "team": "Clovis North",
           "section": "CS",
@@ -2234,7 +2332,7 @@
           "rd": 85
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Noah Soto",
           "team": "Tulare Union",
           "section": "CS",
@@ -2244,7 +2342,7 @@
           "rd": 141
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Cole Matayoshi",
           "team": "w",
           "section": "?",
@@ -2254,7 +2352,20 @@
           "rd": 144
         },
         {
-          "rank": 19,
+          "rank": 20,
+          "name": "Maceson Vasquez",
+          "team": "Redwood\r\n        \r\n    Visalia",
+          "section": "CS",
+          "grade": "Jr",
+          "record": "4-10",
+          "rating": 1331,
+          "rd": 132,
+          "origin_weight": 157,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 165"
+        },
+        {
+          "rank": 21,
           "name": "Issac Lopez",
           "team": "North\n\r\n  Bakersfield",
           "section": "CS",
@@ -2303,6 +2414,19 @@
         },
         {
           "rank": 4,
+          "name": "James Holiday",
+          "team": "Esperanza",
+          "section": "SS",
+          "grade": "Jr",
+          "record": "17-6",
+          "rating": 1866,
+          "rd": 98,
+          "origin_weight": 190,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 175"
+        },
+        {
+          "rank": 5,
           "name": "Elijah Ornelas",
           "team": "Clovis\r\n  North",
           "section": "CS",
@@ -2312,7 +2436,7 @@
           "rd": 96
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Brayden Carson",
           "team": "Fountain Valley",
           "section": "SS",
@@ -2320,16 +2444,6 @@
           "record": "18-7",
           "rating": 1732,
           "rd": 94
-        },
-        {
-          "rank": 6,
-          "name": "Jude Holiday",
-          "team": "Esperanza",
-          "section": "SS",
-          "grade": "Jr",
-          "record": "12-6",
-          "rating": 1762,
-          "rd": 111
         },
         {
           "rank": 7,
@@ -2376,16 +2490,6 @@
         },
         {
           "rank": 11,
-          "name": "Christian Tapia",
-          "team": "Porterville",
-          "section": "CS",
-          "grade": "Jr",
-          "record": "14-11",
-          "rating": 1542,
-          "rd": 93
-        },
-        {
-          "rank": 12,
           "name": "Jayden Gonzalez",
           "team": "Shafter",
           "section": "CS",
@@ -2393,6 +2497,19 @@
           "record": "9-8",
           "rating": 1512,
           "rd": 99
+        },
+        {
+          "rank": 12,
+          "name": "Jack Latta",
+          "team": "Minaretes",
+          "section": "CS",
+          "grade": "Jr",
+          "record": "4-2",
+          "rating": 1477,
+          "rd": 162,
+          "origin_weight": 190,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 175"
         },
         {
           "rank": 13,
@@ -2462,18 +2579,32 @@
         },
         {
           "rank": 2,
-          "name": "James Holiday",
+          "name": "Jude Holiday",
           "team": "Esperanza",
           "section": "SS",
           "grade": "Jr",
-          "record": "17-6",
-          "rating": 1866,
-          "rd": 98,
-          "proj": true,
-          "origin_weight": 165
+          "record": "12-6",
+          "rating": 1762,
+          "rd": 111,
+          "origin_weight": 175,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 190"
         },
         {
           "rank": 3,
+          "name": "James Emery",
+          "team": "James\r\n  Logan      \r\n    NORTH\r\n  COAST",
+          "section": "NC",
+          "grade": "Jr",
+          "record": "12-5",
+          "rating": 1754,
+          "rd": 111,
+          "origin_weight": 165,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 190"
+        },
+        {
+          "rank": 4,
           "name": "Xander Birakos",
           "team": "Oakdale      \r\n    SAC\r\n  JOAQUIN",
           "section": "SJ",
@@ -2483,7 +2614,7 @@
           "rd": 89
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "Ari Hasani",
           "team": "Birmingham      \r\n    LOS\r\n  ANGELES",
           "section": "LA",
@@ -2493,7 +2624,31 @@
           "rd": 100
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "name": "Leon Murphy",
+          "team": "Santiago      \r\n    Corona",
+          "section": "SS",
+          "grade": "Jr",
+          "record": "17-10",
+          "rating": 1700,
+          "rd": 90,
+          "origin_weight": 165,
+          "weight_source": "cut_event",
+          "weight_reason": "Reno Tournament of Champions (Reno, NV) - HS Boys and HS Girls (2026-12-18): 190"
+        },
+        {
+          "rank": 7,
+          "name": "Mason McDonnell",
+          "team": "Fountain Valley",
+          "section": "SS",
+          "grade": "Fr",
+          "record": "17-11",
+          "rating": 1673,
+          "rd": 88,
+          "weight_source": "manual"
+        },
+        {
+          "rank": 8,
           "name": "Lucius Hayden",
           "team": "Los\r\n  Gatos",
           "section": "CC",
@@ -2506,7 +2661,7 @@
           "weight_reason": "Super 32 Challenge 2026 (Greensboro), HS Boys - every CA entrant and the weight he wrestled (2026-10-24): 190"
         },
         {
-          "rank": 6,
+          "rank": 9,
           "name": "Raiden Bishop",
           "team": "Buchanan",
           "section": "CS",
@@ -2516,7 +2671,7 @@
           "rd": 85
         },
         {
-          "rank": 7,
+          "rank": 10,
           "name": "William Schindele",
           "team": "El\r\n  Toro",
           "section": "SS",
@@ -2526,7 +2681,7 @@
           "rd": 94
         },
         {
-          "rank": 8,
+          "rank": 11,
           "name": "Ojas Shastri",
           "team": "Los\r\n  Gatos",
           "section": "CC",
@@ -2536,7 +2691,7 @@
           "rd": 109
         },
         {
-          "rank": 9,
+          "rank": 12,
           "name": "Michael Martinez",
           "team": "Carter",
           "section": "SS",
@@ -2546,7 +2701,7 @@
           "rd": 116
         },
         {
-          "rank": 10,
+          "rank": 13,
           "name": "Jovanni Mansour",
           "team": "Granite\r\n  Hills      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -2556,7 +2711,7 @@
           "rd": 111
         },
         {
-          "rank": 11,
+          "rank": 14,
           "name": "Alejandro Rodriquez",
           "team": "Bakersfield",
           "section": "CS",
@@ -2566,7 +2721,7 @@
           "rd": 88
         },
         {
-          "rank": 12,
+          "rank": 15,
           "name": "Daryn Leon",
           "team": "Brawley\r\n  Union      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -2576,17 +2731,7 @@
           "rd": 107
         },
         {
-          "rank": 13,
-          "name": "Jack Latta",
-          "team": "Minaretes",
-          "section": "CS",
-          "grade": "Jr",
-          "record": "4-2",
-          "rating": 1477,
-          "rd": 162
-        },
-        {
-          "rank": 14,
+          "rank": 16,
           "name": "Jacob Martinez",
           "team": "Palma",
           "section": "CC",
@@ -2594,16 +2739,6 @@
           "record": "8-14",
           "rating": 1283,
           "rd": 98
-        },
-        {
-          "rank": 15,
-          "name": "Odell Jones",
-          "team": "Clovis West",
-          "section": "CS",
-          "grade": "Jr",
-          "record": "3-13",
-          "rating": 1160,
-          "rd": 138
         }
       ]
     },
@@ -2703,13 +2838,16 @@
         },
         {
           "rank": 10,
-          "name": "James Hayden",
-          "team": "Bellarmine",
-          "section": "CC",
+          "name": "Christian Tapia",
+          "team": "Porterville",
+          "section": "CS",
           "grade": "Jr",
-          "record": "7-4",
-          "rating": 1557,
-          "rd": 134
+          "record": "14-11",
+          "rating": 1542,
+          "rd": 93,
+          "origin_weight": 175,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 215"
         },
         {
           "rank": 11,
@@ -2730,6 +2868,19 @@
           "record": "6-14",
           "rating": 1290,
           "rd": 119
+        },
+        {
+          "rank": 13,
+          "name": "Odell Jones",
+          "team": "Clovis West",
+          "section": "CS",
+          "grade": "Jr",
+          "record": "3-13",
+          "rating": 1160,
+          "rd": 138,
+          "origin_weight": 190,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 215"
         }
       ]
     },
@@ -2799,6 +2950,19 @@
         },
         {
           "rank": 7,
+          "name": "James Hayden",
+          "team": "Bellarmine",
+          "section": "CC",
+          "grade": "Jr",
+          "record": "7-4",
+          "rating": 1557,
+          "rd": 134,
+          "origin_weight": 215,
+          "weight_source": "cut_event",
+          "weight_reason": "Zinkin Classic (Buchanan HS, Clovis) (2026-12-18): 285"
+        },
+        {
+          "rank": 8,
           "name": "Eli Swartz",
           "team": "Central Catholic",
           "section": "SJ",
@@ -2808,7 +2972,7 @@
           "rd": 93
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Travin Shahbaz",
           "team": "Granite\r\n  Hills      \r\n    SAN\r\n  DIEGO",
           "section": "SD",
@@ -2818,7 +2982,7 @@
           "rd": 116
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Matthew Milner",
           "team": "San Luis Obispo",
           "section": "CS",
@@ -2828,7 +2992,7 @@
           "rd": 93
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Solomon Zumbardo",
           "team": "Junipero Serra",
           "section": "CC",
@@ -2838,7 +3002,7 @@
           "rd": 107
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Gabriel Attia",
           "team": "San Lorenzo       \r\n    Valley",
           "section": "CC",
@@ -2848,7 +3012,7 @@
           "rd": 104
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Lewis Fofanah-Akfar",
           "team": "Poway",
           "section": "SD",
@@ -2858,7 +3022,7 @@
           "rd": 111
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Liam Cavaness",
           "team": "Ramona",
           "section": "SD",
@@ -2868,7 +3032,7 @@
           "rd": 121
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Ricky Gaoteote",
           "team": "St. Francis",
           "section": "CC",
