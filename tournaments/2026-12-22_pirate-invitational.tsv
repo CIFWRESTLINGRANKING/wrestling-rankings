@@ -1,0 +1,472 @@
+# event: Pirate Invitational (Pittsburg High School, Pittsburg)
+# date: 2026-12-22
+# source: flowrestling event-hub 16382121, scraped 2026-12-28
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	58	Champ. Round 2	0	F	6-1	Jonathan	Escat	California  (San Ramon)	Cody	Yeager	Alhambra  (Martinez)
+boys	106	59	Champ. Round 2	0	F	3-0	Jackson	Pellett	Burlingame	Christopher	Kilcourse	Antioch Senior
+boys	106	60	Champ. Round 2	0	F	7-0	Enzo	Lometti	Abraham Lincoln (San Fran)	Noel	Lava	Lathrop
+boys	106	61	Champ. Round 2	0	T	17-0	Nathan	Cabalquinto	Jesse Bethel High School	Benjamin	Mendoza	Pinole Valley
+boys	106	158	Quarterfinal	0	F	10-1	Andres	Yebra	Middletown	Jonathan	Escat	California  (San Ramon)
+boys	106	159	Quarterfinal	0	F	3-0	Uriah	Hov	Arroyo  (San Lorenzo)	Jackson	Pellett	Burlingame
+boys	106	160	Quarterfinal	0	F	11-0	Nicholas	Steinbach	Hollister High School	Enzo	Lometti	Abraham Lincoln (San Fran)
+boys	106	161	Quarterfinal	0	F	23-10	Kai	Sooy	Middletown	Nathan	Cabalquinto	Jesse Bethel High School
+boys	106	261	Semifinal	0	F	3-0	Andres	Yebra	Middletown	Uriah	Hov	Arroyo  (San Lorenzo)
+boys	106	262	Semifinal	0	F	9-11	Nicholas	Steinbach	Hollister High School	Kai	Sooy	Middletown
+boys	106	263	Cons. Round 3	1	F	14-1	Jonathan	Escat	California  (San Ramon)	Jackson	Pellett	Burlingame
+boys	106	264	Cons. Round 3	1	F	4-3	Enzo	Lometti	Abraham Lincoln (San Fran)	Nathan	Cabalquinto	Jesse Bethel High School
+boys	106	359	Cons. Round 4	1	T	20-4	Jonathan	Escat	California  (San Ramon)	Kai	Sooy	Middletown
+boys	106	360	Cons. Round 4	1	T	16-1	Uriah	Hov	Arroyo  (San Lorenzo)	Enzo	Lometti	Abraham Lincoln (San Fran)
+boys	106	361	Cons. Round 4	1	F	6-0	Noel	Lava	Lathrop	Benjamin	Mendoza	Pinole Valley
+boys	106	362	Cons. Round 4	1	F	3-0	Cody	Yeager	Alhambra  (Martinez)	Christopher	Kilcourse	Antioch Senior
+boys	106	413	1st Place Match	0	F	3-0	Andres	Yebra	Middletown	Nicholas	Steinbach	Hollister High School
+boys	106	414	3rd Place Match	1	M	12-0	Uriah	Hov	Arroyo  (San Lorenzo)	Jonathan	Escat	California  (San Ramon)
+boys	106	415	5th Place Match	1	D	8-5	Enzo	Lometti	Abraham Lincoln (San Fran)	Kai	Sooy	Middletown
+boys	106	416	Consolation 1st	1	F	6-1	Noel	Lava	Lathrop	Cody	Yeager	Alhambra  (Martinez)
+boys	113	62	Champ. Round 2	0	F	7-0	Suhrab	Faizi	Abraham Lincoln (San Fran)	Ethan	Joe	California  (San Ramon)
+boys	113	63	Champ. Round 2	0	M	9-1	Braden	Arriola	Alhambra  (Martinez)	Jose	Vega	Linden
+boys	113	64	Champ. Round 2	0	D	13-10	Abraheem	Ismail	Deer Valley	Theo	Baier	Lathrop
+boys	113	65	Champ. Round 2	0	F	6-0	Bentley	Cormany	Corning Union	Darrion	Huff	Antioch Senior
+boys	113	66	Champ. Round 2	0	F	11-4	David	Gutierrez	Liberty	Colbin	Gonzalez-Matthews	George Washington
+boys	113	67	Champ. Round 2	0	F	9-2	Reyansh	Sardesai	Irvington	Noah	Montoya	Liberty
+boys	113	68	Champ. Round 2	0	M	10-0	Salvador	Diaz	Modesto	Brian	Martinez	Hollister High School
+boys	113	162	Quarterfinal	0	D	9-7	Suhrab	Faizi	Abraham Lincoln (San Fran)	Jaden	Antonio	Pittsburg Senior
+boys	113	163	Quarterfinal	0	D	8-3	Abraheem	Ismail	Deer Valley	Braden	Arriola	Alhambra  (Martinez)
+boys	113	164	Quarterfinal	0	F	14-8	Bentley	Cormany	Corning Union	David	Gutierrez	Liberty
+boys	113	165	Quarterfinal	0	F	3-0	Salvador	Diaz	Modesto	Reyansh	Sardesai	Irvington
+boys	113	265	Semifinal	0	F	3-0	Suhrab	Faizi	Abraham Lincoln (San Fran)	Abraheem	Ismail	Deer Valley
+boys	113	266	Semifinal	0	M	19-8	Bentley	Cormany	Corning Union	Salvador	Diaz	Modesto
+boys	113	267	Cons. Round 3	1	T	15-0	Jaden	Antonio	Pittsburg Senior	Braden	Arriola	Alhambra  (Martinez)
+boys	113	268	Cons. Round 3	1	F	5-0	David	Gutierrez	Liberty	Reyansh	Sardesai	Irvington
+boys	113	269	Cons. Round 3	1	F	10-0	Brian	Martinez	Hollister High School	Noah	Montoya	Liberty
+boys	113	270	Cons. Round 3	1	M	13-0	Darrion	Huff	Antioch Senior	Colbin	Gonzalez-Matthews	George Washington
+boys	113	271	Cons. Round 3	1	F	8-0	Theo	Baier	Lathrop	Jose	Vega	Linden
+boys	113	363	Cons. Round 4	1	D	7-4	Salvador	Diaz	Modesto	Jaden	Antonio	Pittsburg Senior
+boys	113	364	Cons. Round 4	1	F	5-3	David	Gutierrez	Liberty	Abraheem	Ismail	Deer Valley
+boys	113	365	Cons. Round 4	1	T	16-1	Brian	Martinez	Hollister High School	Darrion	Huff	Antioch Senior
+boys	113	366	Cons. Round 4	1	F	3-0	Theo	Baier	Lathrop	Ethan	Joe	California  (San Ramon)
+boys	113	417	1st Place Match	0	F	3-0	Suhrab	Faizi	Abraham Lincoln (San Fran)	Bentley	Cormany	Corning Union
+boys	113	418	3rd Place Match	1	F	6-0	Salvador	Diaz	Modesto	David	Gutierrez	Liberty
+boys	113	419	5th Place Match	1	F	3-0	Jaden	Antonio	Pittsburg Senior	Abraheem	Ismail	Deer Valley
+boys	113	420	Consolation 1st	1	D	2-0	Theo	Baier	Lathrop	Brian	Martinez	Hollister High School
+boys	120	1	Champ. Round 1	0	F	13-0	Peter	Christos	Analy	Ezekiel	Edens	Linden
+boys	120	2	Champ. Round 1	0	T	26-9	Ramon	Joel	Corning Union	Rodrigo	Sandoval	Buhach Colony
+boys	120	3	Champ. Round 1	0	F	10-0	Cody	Chau	Jesse Bethel High School	Elijah	Harper-Namomo	Modesto
+boys	120	4	Champ. Round 1	0	F	3-0	Elias	Asprer	Novato	Armaan	Singh	Irvington
+boys	120	5	Champ. Round 1	0	F	9-0	Joshua	Jones	Lathrop	Channing	Numazu	Liberty
+boys	120	6	Champ. Round 1	0	D	8-3	Carlos	Segura	Hollister High School	Brandon	Bolanos	Liberty
+boys	120	54	Quarterfinal	0	M	8-0	Rylan	Lancin	George Washington	Peter	Christos	Analy
+boys	120	55	Quarterfinal	0	F	1-0	Ramon	Joel	Corning Union	Cody	Chau	Jesse Bethel High School
+boys	120	56	Quarterfinal	0	D	14-11	Elias	Asprer	Novato	Joshua	Jones	Lathrop
+boys	120	57	Quarterfinal	0	F	13-0	Draven	Cowger	Corning Union	Carlos	Segura	Hollister High School
+boys	120	156	Cons. Round 1	1	F	14-7	Rodrigo	Sandoval	Buhach Colony	Elijah	Harper-Namomo	Modesto
+boys	120	157	Cons. Round 1	1	T	22-5	Channing	Numazu	Liberty	Armaan	Singh	Irvington
+boys	120	255	Cons. Round 2	1	F	11-0	Carlos	Segura	Hollister High School	Ezekiel	Edens	Linden
+boys	120	256	Cons. Round 2	1	F	11-0	Joshua	Jones	Lathrop	Rodrigo	Sandoval	Buhach Colony
+boys	120	257	Cons. Round 2	1	INJ	0-0	Cody	Chau	Jesse Bethel High School	Channing	Numazu	Liberty
+boys	120	258	Cons. Round 2	1	D	11-7	Brandon	Bolanos	Liberty	Peter	Christos	Analy
+boys	120	259	Semifinal	0	F	3-0	Rylan	Lancin	George Washington	Ramon	Joel	Corning Union
+boys	120	260	Semifinal	0	D	13-7	Draven	Cowger	Corning Union	Elias	Asprer	Novato
+boys	120	357	Cons. Round 3	1	D	4-3	Joshua	Jones	Lathrop	Carlos	Segura	Hollister High School
+boys	120	358	Cons. Round 3	1	D	10-6	Cody	Chau	Jesse Bethel High School	Brandon	Bolanos	Liberty
+boys	120	411	Cons. Semi	1	F	4-1	Ramon	Joel	Corning Union	Joshua	Jones	Lathrop
+boys	120	412	Cons. Semi	1	F	6-2	Elias	Asprer	Novato	Cody	Chau	Jesse Bethel High School
+boys	120	465	3rd Place Match	1	F	6-6	Ramon	Joel	Corning Union	Elias	Asprer	Novato
+boys	120	466	1st Place Match	0	T	19-1	Rylan	Lancin	George Washington	Draven	Cowger	Corning Union
+boys	126	7	Champ. Round 1	0	F	7-0	Antonio	Mabutas	Liberty	Atsuhiro	Tonaka	Analy
+boys	126	8	Champ. Round 1	0	F	0-3	Andre	Viray	Irvington	Isaiah	Zepeda	Rio Vista
+boys	126	9	Champ. Round 1	0	F	11-0	Jostyn	Marroquin	Fremont  (Oakland)	Alexander	Manglinong	Antioch Senior
+boys	126	69	Champ. Round 2	0	M	19-11	Alexis	Torres	Pittsburg Senior	Antonio	Mabutas	Liberty
+boys	126	70	Champ. Round 2	0	F	11-0	Jameson	Rogers	Corning Union	Rey	Ryuu Ramirez	Jesse Bethel High School
+boys	126	71	Champ. Round 2	0	F	12-2	Roman	Espinoza	Lathrop	Jude	Burke	Redwood Christian High School
+boys	126	72	Champ. Round 2	0	D	4-1	Josue	Campos	Abraham Lincoln (San Fran)	Jayden	Xie	Mills
+boys	126	73	Champ. Round 2	0	F	17-3	Nathan	Chow	California  (San Ramon)	Andre	Viray	Irvington
+boys	126	74	Champ. Round 2	0	F	10-3	Duke	Zak	Alhambra  (Martinez)	Daniel	Gonzalez	Arroyo  (San Lorenzo)
+boys	126	75	Champ. Round 2	0	F	6-2	Bentley	Nethercott	Santa Rosa	Fabian	Ayala	Corning Union
+boys	126	76	Champ. Round 2	0	F	3-0	ORESTES	MONTERO	Hollister High School	Jostyn	Marroquin	Fremont  (Oakland)
+boys	126	166	Quarterfinal	0	F	10-1	Jameson	Rogers	Corning Union	Alexis	Torres	Pittsburg Senior
+boys	126	167	Quarterfinal	0	D	8-3	Roman	Espinoza	Lathrop	Josue	Campos	Abraham Lincoln (San Fran)
+boys	126	168	Quarterfinal	0	T	20-4	Nathan	Chow	California  (San Ramon)	Duke	Zak	Alhambra  (Martinez)
+boys	126	169	Quarterfinal	0	F	7-0	ORESTES	MONTERO	Hollister High School	Bentley	Nethercott	Santa Rosa
+boys	126	170	Cons. Round 2	1	F	2-5	Atsuhiro	Tonaka	Analy	Jostyn	Marroquin	Fremont  (Oakland)
+boys	126	171	Cons. Round 2	1	F	3-0	Jayden	Xie	Mills	Isaiah	Zepeda	Rio Vista
+boys	126	172	Cons. Round 2	1	F	15-3	Antonio	Mabutas	Liberty	Alexander	Manglinong	Antioch Senior
+boys	126	272	Semifinal	0	F	6-7	Jameson	Rogers	Corning Union	Roman	Espinoza	Lathrop
+boys	126	273	Semifinal	0	F	9-2	Nathan	Chow	California  (San Ramon)	ORESTES	MONTERO	Hollister High School
+boys	126	274	Cons. Round 3	1	T	18-0	Josue	Campos	Abraham Lincoln (San Fran)	Alexis	Torres	Pittsburg Senior
+boys	126	275	Cons. Round 3	1	D	3-2	Bentley	Nethercott	Santa Rosa	Duke	Zak	Alhambra  (Martinez)
+boys	126	276	Cons. Round 3	1	F	9-0	Fabian	Ayala	Corning Union	Atsuhiro	Tonaka	Analy
+boys	126	277	Cons. Round 3	1	F	6-4	Daniel	Gonzalez	Arroyo  (San Lorenzo)	Andre	Viray	Irvington
+boys	126	278	Cons. Round 3	1	T	17-2	Jayden	Xie	Mills	Jude	Burke	Redwood Christian High School
+boys	126	279	Cons. Round 3	1	D	11-7	Antonio	Mabutas	Liberty	Rey	Ryuu Ramirez	Jesse Bethel High School
+boys	126	367	Cons. Round 4	1	F	6-6	ORESTES	MONTERO	Hollister High School	Josue	Campos	Abraham Lincoln (San Fran)
+boys	126	368	Cons. Round 4	1	F	7-1	Roman	Espinoza	Lathrop	Bentley	Nethercott	Santa Rosa
+boys	126	369	Cons. Round 4	1	F	13-3	Daniel	Gonzalez	Arroyo  (San Lorenzo)	Fabian	Ayala	Corning Union
+boys	126	370	Cons. Round 4	1	F	3-0	Jayden	Xie	Mills	Antonio	Mabutas	Liberty
+boys	126	421	1st Place Match	0	D	10-4	Nathan	Chow	California  (San Ramon)	Jameson	Rogers	Corning Union
+boys	126	422	3rd Place Match	1	F	13-2	Roman	Espinoza	Lathrop	ORESTES	MONTERO	Hollister High School
+boys	126	423	5th Place Match	1	MF	0-0	Josue	Campos	Abraham Lincoln (San Fran)	Bentley	Nethercott	Santa Rosa
+boys	126	424	Consolation 1st	1	F	6-0	Jayden	Xie	Mills	Daniel	Gonzalez	Arroyo  (San Lorenzo)
+boys	132	10	Champ. Round 1	0	M	14-4	Jorge	Lopez	Lathrop	Donillo	Alfaro	Westmoor
+boys	132	11	Champ. Round 1	0	F	17-7	Malik	Nelson	Oakland Tech Senior H S	Andrew	Herrera	Liberty
+boys	132	12	Champ. Round 1	0	F	3-0	Jayden	Johnson	Liberty	David	Davi	Antioch Senior
+boys	132	77	Champ. Round 2	0	T	17-1	Carson	Quesada	Hollister High School	Jorge	Lopez	Lathrop
+boys	132	78	Champ. Round 2	0	F	3-0	Markos	Procopiou	El Cerrito	Angel	Ramirez	Fremont  (Oakland)
+boys	132	79	Champ. Round 2	0	F	1-6	Nico	Pena	Buhach Colony	Garrett	Lafayette	Corning Union
+boys	132	80	Champ. Round 2	0	F	13-0	Lukas	Lucatero	Hollister High School	Malik	Nelson	Oakland Tech Senior H S
+boys	132	81	Champ. Round 2	0	F	6-3	James	Santos	Arroyo  (San Lorenzo)	Lucas	Burton	Linden
+boys	132	82	Champ. Round 2	0	F	2-3	Carmine	Sanguinetti	Linden	Jason	Riley	Pittsburg Senior
+boys	132	83	Champ. Round 2	0	F	16-2	Ashton	Wong	California  (San Ramon)	Jayden	Johnson	Liberty
+boys	132	173	Quarterfinal	0	T	19-2	Carson	Quesada	Hollister High School	Jax	Paul	Abraham Lincoln (San Fran)
+boys	132	174	Quarterfinal	0	F	4-7	Nico	Pena	Buhach Colony	Markos	Procopiou	El Cerrito
+boys	132	175	Quarterfinal	0	M	11-3	Lukas	Lucatero	Hollister High School	James	Santos	Arroyo  (San Lorenzo)
+boys	132	176	Quarterfinal	0	T	20-3	Ashton	Wong	California  (San Ramon)	Carmine	Sanguinetti	Linden
+boys	132	177	Cons. Round 2	1	F	10-3	Donillo	Alfaro	Westmoor	Jayden	Johnson	Liberty
+boys	132	178	Cons. Round 2	1	INJ	0-0	Garrett	Lafayette	Corning Union	Andrew	Herrera	Liberty
+boys	132	179	Cons. Round 2	1	F	3-0	Jorge	Lopez	Lathrop	David	Davi	Antioch Senior
+boys	132	280	Semifinal	0	F	3-0	Carson	Quesada	Hollister High School	Nico	Pena	Buhach Colony
+boys	132	281	Semifinal	0	D	9-7	Lukas	Lucatero	Hollister High School	Ashton	Wong	California  (San Ramon)
+boys	132	282	Cons. Round 3	1	F	3-0	Markos	Procopiou	El Cerrito	Jax	Paul	Abraham Lincoln (San Fran)
+boys	132	283	Cons. Round 3	1	T	19-4	James	Santos	Arroyo  (San Lorenzo)	Carmine	Sanguinetti	Linden
+boys	132	284	Cons. Round 3	1	F	7-3	Jason	Riley	Pittsburg Senior	Donillo	Alfaro	Westmoor
+boys	132	285	Cons. Round 3	1	D	13-6	Lucas	Burton	Linden	Malik	Nelson	Oakland Tech Senior H S
+boys	132	286	Cons. Round 3	1	F	6-0	Garrett	Lafayette	Corning Union	Angel	Ramirez	Fremont  (Oakland)
+boys	132	371	Cons. Round 4	1	F	13-0	Ashton	Wong	California  (San Ramon)	Markos	Procopiou	El Cerrito
+boys	132	372	Cons. Round 4	1	D	11-7	Nico	Pena	Buhach Colony	James	Santos	Arroyo  (San Lorenzo)
+boys	132	373	Cons. Round 4	1	M	13-5	Lucas	Burton	Linden	Jason	Riley	Pittsburg Senior
+boys	132	374	Cons. Round 4	1	D	4-0	Garrett	Lafayette	Corning Union	Jorge	Lopez	Lathrop
+boys	132	425	1st Place Match	0	F	8-0	Carson	Quesada	Hollister High School	Lukas	Lucatero	Hollister High School
+boys	132	426	3rd Place Match	1	F	3-0	Ashton	Wong	California  (San Ramon)	Nico	Pena	Buhach Colony
+boys	132	427	5th Place Match	1	F	7-2	James	Santos	Arroyo  (San Lorenzo)	Markos	Procopiou	El Cerrito
+boys	132	428	Consolation 1st	1	M	9-0	Garrett	Lafayette	Corning Union	Lucas	Burton	Linden
+boys	138	13	Champ. Round 1	0	F	14-1	Hanzala	Sultani	Newark Memorial	Cesar	Pastran	Liberty
+boys	138	14	Champ. Round 1	0	F	10-2	Ethan	Ackermann	California  (San Ramon)	Ryder	Roudebush	Middletown
+boys	138	15	Champ. Round 1	0	F	7-5	Kamden	Bonacci	Antioch Senior	Michael	Gunton	Rio Vista
+boys	138	16	Champ. Round 1	0	F	6-3	Liam	Hendersen	Live Oak  (Morgan Hill)	Phoenix	Green	Analy
+boys	138	17	Champ. Round 1	0	F	7-0	Jraesean	Aragona	Mills	Tristian	Rhodes	Oakland Tech Senior H S
+boys	138	18	Champ. Round 1	0	F	9-2	Anthony	Varela	Modesto	Vincent	Oregon Hernandez	Cardinal Newman
+boys	138	19	Champ. Round 1	0	FF	0-0	AJ	Paz	Analy	Sebastian	Mendoza	Live Oak  (Morgan Hill)
+boys	138	84	Champ. Round 2	0	D	7-4	Marlou	Alansalon	Jesse Bethel High School	Hanzala	Sultani	Newark Memorial
+boys	138	85	Champ. Round 2	0	F	3-0	Noah	Corona	Lathrop	Huber	Perez	Abraham Lincoln (San Fran)
+boys	138	86	Champ. Round 2	0	F	0-3	Adan	Guzman	Arroyo  (San Lorenzo)	Ethan	Ackermann	California  (San Ramon)
+boys	138	87	Champ. Round 2	0	F	3-1	Santiago	Mendoza	Pinole Valley	Kamden	Bonacci	Antioch Senior
+boys	138	88	Champ. Round 2	0	F	7-0	Grogorio	Gauge	Corning Union	Liam	Hendersen	Live Oak  (Morgan Hill)
+boys	138	89	Champ. Round 2	0	M	18-7	Chase	Nguyen	George Washington	Jraesean	Aragona	Mills
+boys	138	90	Champ. Round 2	0	T	18-2	Anthony	Varela	Modesto	Gage	Tilton	Live Oak
+boys	138	91	Champ. Round 2	0	T	19-1	Tanner	Frisco	Hollister High School	AJ	Paz	Analy
+boys	138	180	Quarterfinal	0	F	4-0	Noah	Corona	Lathrop	Marlou	Alansalon	Jesse Bethel High School
+boys	138	181	Quarterfinal	0	F	14-7	Adan	Guzman	Arroyo  (San Lorenzo)	Santiago	Mendoza	Pinole Valley
+boys	138	182	Quarterfinal	0	T	15-0	Grogorio	Gauge	Corning Union	Chase	Nguyen	George Washington
+boys	138	183	Quarterfinal	0	F	8-0	Tanner	Frisco	Hollister High School	Anthony	Varela	Modesto
+boys	138	184	Cons. Round 2	1	D	13-6	AJ	Paz	Analy	Cesar	Pastran	Liberty
+boys	138	185	Cons. Round 2	1	F	3-0	Jraesean	Aragona	Mills	Ryder	Roudebush	Middletown
+boys	138	186	Cons. Round 2	1	F	6-1	Liam	Hendersen	Live Oak  (Morgan Hill)	Michael	Gunton	Rio Vista
+boys	138	187	Cons. Round 2	1	F	3-0	Phoenix	Green	Analy	Kamden	Bonacci	Antioch Senior
+boys	138	188	Cons. Round 2	1	F	18-5	Ethan	Ackermann	California  (San Ramon)	Tristian	Rhodes	Oakland Tech Senior H S
+boys	138	189	Cons. Round 2	1	D	9-2	Huber	Perez	Abraham Lincoln (San Fran)	Vincent	Oregon Hernandez	Cardinal Newman
+boys	138	190	Cons. Round 2	1	FF	0-0	Hanzala	Sultani	Newark Memorial	Sebastian	Mendoza	Live Oak  (Morgan Hill)
+boys	138	287	Semifinal	0	T	18-1	Noah	Corona	Lathrop	Adan	Guzman	Arroyo  (San Lorenzo)
+boys	138	288	Semifinal	0	T	15-0	Tanner	Frisco	Hollister High School	Grogorio	Gauge	Corning Union
+boys	138	289	Cons. Round 3	1	T	17-1	Marlou	Alansalon	Jesse Bethel High School	Santiago	Mendoza	Pinole Valley
+boys	138	290	Cons. Round 3	1	M	12-4	Anthony	Varela	Modesto	Chase	Nguyen	George Washington
+boys	138	291	Cons. Round 3	1	D	8-7	Gage	Tilton	Live Oak	AJ	Paz	Analy
+boys	138	292	Cons. Round 3	1	F	9-0	Liam	Hendersen	Live Oak  (Morgan Hill)	Jraesean	Aragona	Mills
+boys	138	293	Cons. Round 3	1	F	10-0	Phoenix	Green	Analy	Ethan	Ackermann	California  (San Ramon)
+boys	138	294	Cons. Round 3	1	F	2-3	Hanzala	Sultani	Newark Memorial	Huber	Perez	Abraham Lincoln (San Fran)
+boys	138	375	Cons. Round 4	1	T	15-0	Grogorio	Gauge	Corning Union	Marlou	Alansalon	Jesse Bethel High School
+boys	138	376	Cons. Round 4	1	D	11-4	Adan	Guzman	Arroyo  (San Lorenzo)	Anthony	Varela	Modesto
+boys	138	377	Cons. Round 4	1	F	6-1	Liam	Hendersen	Live Oak  (Morgan Hill)	Gage	Tilton	Live Oak
+boys	138	378	Cons. Round 4	1	M	12-3	Hanzala	Sultani	Newark Memorial	Phoenix	Green	Analy
+boys	138	429	1st Place Match	0	M	10-0	Tanner	Frisco	Hollister High School	Noah	Corona	Lathrop
+boys	138	430	3rd Place Match	1	F	9-1	Grogorio	Gauge	Corning Union	Adan	Guzman	Arroyo  (San Lorenzo)
+boys	138	431	5th Place Match	1	F	4-3	Marlou	Alansalon	Jesse Bethel High School	Anthony	Varela	Modesto
+boys	138	432	Consolation 1st	1	F	9-0	Liam	Hendersen	Live Oak  (Morgan Hill)	Hanzala	Sultani	Newark Memorial
+boys	144	20	Champ. Round 1	0	F	3-0	Thomas	Woon	Newark Memorial	Mahammad	Mazhar	Irvington
+boys	144	21	Champ. Round 1	0	FF	0-0	Elijah	Simmons	Redwood Christian High School	Caiden	Robles	Rio Vista
+boys	144	22	Champ. Round 1	0	F	7-0	Landyn	Wheeler	Pittsburg Senior	Avery	Yoeun-Mon	Modesto
+boys	144	23	Champ. Round 1	0	F	3-0	Gerwin	Embuido	Abraham Lincoln (San Fran)	Maximus	Williams	Buhach Colony
+boys	144	24	Champ. Round 1	0	F	3-0	Eli	Villalobos	Lathrop	Sayed	Hamet	Irvington
+boys	144	25	Champ. Round 1	0	F	3-2	Caleb	Carmargo	El Cerrito	Lief	Redemer	Redwood Christian High School
+boys	144	26	Champ. Round 1	0	F	9-1	Leonardo	Lopez	California  (San Ramon)	Kwesi	Arkaah	Liberty
+boys	144	27	Champ. Round 1	0	F	9-1	Azariel	Ornelas	Tennyson	Carter	Mader	Live Oak
+boys	144	28	Champ. Round 1	0	F	7-0	Roddy	Harrell	Liberty	Joshua	Wilson	Santa Rosa
+boys	144	29	Champ. Round 1	0	T	18-0	Iverson	Trejo	Newark Memorial	Conner	Weden	Antioch Senior
+boys	144	92	Champ. Round 2	0	M	15-2	Devin	Garcia	Hollister High School	Thomas	Woon	Newark Memorial
+boys	144	93	Champ. Round 2	0	F	8-1	Landyn	Wheeler	Pittsburg Senior	Elijah	Simmons	Redwood Christian High School
+boys	144	94	Champ. Round 2	0	F	3-1	Gerwin	Embuido	Abraham Lincoln (San Fran)	Lucas	Cardenas	Arroyo  (San Lorenzo)
+boys	144	95	Champ. Round 2	0	D	9-4	Ari	Stein	Terra Linda	Eli	Villalobos	Lathrop
+boys	144	96	Champ. Round 2	0	F	2-8	Caleb	Carmargo	El Cerrito	Leonardo	Lopez	California  (San Ramon)
+boys	144	97	Champ. Round 2	0	F	7-0	Azariel	Ornelas	Tennyson	Nicholas	Clima	San Rafael
+boys	144	98	Champ. Round 2	0	F	3-0	Saul	Sanchez	Corning Union	Roddy	Harrell	Liberty
+boys	144	99	Champ. Round 2	0	F	0-0	Logan	Yuen	George Washington	Iverson	Trejo	Newark Memorial
+boys	144	100	Cons. Round 1	1	INJ	0-0	Avery	Yoeun-Mon	Modesto	Caiden	Robles	Rio Vista
+boys	144	101	Cons. Round 1	1	D	12-10	Kwesi	Arkaah	Liberty	Lief	Redemer	Redwood Christian High School
+boys	144	191	Quarterfinal	0	F	3-1	Devin	Garcia	Hollister High School	Landyn	Wheeler	Pittsburg Senior
+boys	144	192	Quarterfinal	0	F	10-7	Ari	Stein	Terra Linda	Gerwin	Embuido	Abraham Lincoln (San Fran)
+boys	144	193	Quarterfinal	0	F	3-0	Azariel	Ornelas	Tennyson	Caleb	Carmargo	El Cerrito
+boys	144	194	Quarterfinal	0	F	3-0	Logan	Yuen	George Washington	Saul	Sanchez	Corning Union
+boys	144	195	Cons. Round 2	1	F	8-0	Iverson	Trejo	Newark Memorial	Mahammad	Mazhar	Irvington
+boys	144	196	Cons. Round 2	1	F	6-10	Roddy	Harrell	Liberty	Avery	Yoeun-Mon	Modesto
+boys	144	197	Cons. Round 2	1	F	12-2	Maximus	Williams	Buhach Colony	Nicholas	Clima	San Rafael
+boys	144	198	Cons. Round 2	1	F	3-0	Leonardo	Lopez	California  (San Ramon)	Sayed	Hamet	Irvington
+boys	144	199	Cons. Round 2	1	F	17-3	Eli	Villalobos	Lathrop	Kwesi	Arkaah	Liberty
+boys	144	200	Cons. Round 2	1	F	3-0	Lucas	Cardenas	Arroyo  (San Lorenzo)	Carter	Mader	Live Oak
+boys	144	201	Cons. Round 2	1	M	15-5	Joshua	Wilson	Santa Rosa	Elijah	Simmons	Redwood Christian High School
+boys	144	202	Cons. Round 2	1	F	14-0	Thomas	Woon	Newark Memorial	Conner	Weden	Antioch Senior
+boys	144	295	Semifinal	0	M	13-1	Devin	Garcia	Hollister High School	Ari	Stein	Terra Linda
+boys	144	296	Semifinal	0	D	7-2	Logan	Yuen	George Washington	Azariel	Ornelas	Tennyson
+boys	144	297	Cons. Round 3	1	F	3-6	Gerwin	Embuido	Abraham Lincoln (San Fran)	Landyn	Wheeler	Pittsburg Senior
+boys	144	298	Cons. Round 3	1	F	8-0	Saul	Sanchez	Corning Union	Caleb	Carmargo	El Cerrito
+boys	144	299	Cons. Round 3	1	F	10-7	Iverson	Trejo	Newark Memorial	Roddy	Harrell	Liberty
+boys	144	300	Cons. Round 3	1	F	10-0	Leonardo	Lopez	California  (San Ramon)	Maximus	Williams	Buhach Colony
+boys	144	301	Cons. Round 3	1	D	8-4	Lucas	Cardenas	Arroyo  (San Lorenzo)	Eli	Villalobos	Lathrop
+boys	144	302	Cons. Round 3	1	D	6-0	Thomas	Woon	Newark Memorial	Joshua	Wilson	Santa Rosa
+boys	144	379	Cons. Round 4	1	D	8-2	Azariel	Ornelas	Tennyson	Gerwin	Embuido	Abraham Lincoln (San Fran)
+boys	144	380	Cons. Round 4	1	D	17-15	Saul	Sanchez	Corning Union	Ari	Stein	Terra Linda
+boys	144	381	Cons. Round 4	1	F	2-0	Iverson	Trejo	Newark Memorial	Leonardo	Lopez	California  (San Ramon)
+boys	144	382	Cons. Round 4	1	M	11-2	Lucas	Cardenas	Arroyo  (San Lorenzo)	Thomas	Woon	Newark Memorial
+boys	144	433	1st Place Match	0	M	12-1	Devin	Garcia	Hollister High School	Logan	Yuen	George Washington
+boys	144	434	3rd Place Match	1	F	3-0	Azariel	Ornelas	Tennyson	Saul	Sanchez	Corning Union
+boys	144	435	5th Place Match	1	D	10-9	Ari	Stein	Terra Linda	Gerwin	Embuido	Abraham Lincoln (San Fran)
+boys	144	436	Consolation 1st	1	F	7-2	Lucas	Cardenas	Arroyo  (San Lorenzo)	Iverson	Trejo	Newark Memorial
+boys	150	30	Champ. Round 1	0	F	3-0	Leo	Negrte	Live Oak  (Morgan Hill)	Sargun	Singh	Tennyson
+boys	150	31	Champ. Round 1	0	F	3-0	Mason	Wright	Oakland Tech Senior H S	Eaden	Moreno Ambriz	Liberty
+boys	150	32	Champ. Round 1	0	F	3-0	christiam	Torres Avendano	Mills	Giovanni	Watts	Liberty
+boys	150	33	Champ. Round 1	0	F	3-0	Chase	Tavares	Newark Memorial	Anthony	Mughar	Lathrop
+boys	150	34	Champ. Round 1	0	F	7-5	Simon	Quinonez	Modesto	Jayden	Parks	Liberty
+boys	150	35	Champ. Round 1	0	T	15-0	Ramon	Ruiz	Analy	Travis	Kimber	Rio Vista
+boys	150	102	Champ. Round 2	0	D	9-8	Leo	Negrte	Live Oak  (Morgan Hill)	Brett	Sokhom	Arroyo  (San Lorenzo)
+boys	150	103	Champ. Round 2	0	F	9-1	Dane	Oldham	Linden	Ryan	Cisneros	Corning Union
+boys	150	104	Champ. Round 2	0	F	3-0	Mason	Wright	Oakland Tech Senior H S	Zachary	Contreras	Live Oak
+boys	150	105	Champ. Round 2	0	T	18-0	Raiden	Yuen	George Washington	christiam	Torres Avendano	Mills
+boys	150	106	Champ. Round 2	0	F	0-0	Mario	Diaz	Corning Union	Chase	Tavares	Newark Memorial
+boys	150	107	Champ. Round 2	0	F	7-0	Simon	Quinonez	Modesto	Jack	Ramos	Pittsburg Senior
+boys	150	108	Champ. Round 2	0	F	3-0	Jordan	Baylor	Abraham Lincoln (San Fran)	Yusef	Safi	Coliseum College Prep academy
+boys	150	109	Champ. Round 2	0	T	15-0	Preston	Huynh	Jesse Bethel High School	Ramon	Ruiz	Analy
+boys	150	203	Quarterfinal	0	D	7-2	Leo	Negrte	Live Oak  (Morgan Hill)	Dane	Oldham	Linden
+boys	150	204	Quarterfinal	0	M	13-2	Raiden	Yuen	George Washington	Mason	Wright	Oakland Tech Senior H S
+boys	150	205	Quarterfinal	0	F	3-0	Mario	Diaz	Corning Union	Simon	Quinonez	Modesto
+boys	150	206	Quarterfinal	0	F	12-6	Jordan	Baylor	Abraham Lincoln (San Fran)	Preston	Huynh	Jesse Bethel High School
+boys	150	207	Cons. Round 2	1	M	13-1	Sargun	Singh	Tennyson	Ramon	Ruiz	Analy
+boys	150	208	Cons. Round 2	1	F	10-0	Jack	Ramos	Pittsburg Senior	Eaden	Moreno Ambriz	Liberty
+boys	150	209	Cons. Round 2	1	F	12-2	Chase	Tavares	Newark Memorial	Giovanni	Watts	Liberty
+boys	150	210	Cons. Round 2	1	F	7-3	Anthony	Mughar	Lathrop	christiam	Torres Avendano	Mills
+boys	150	211	Cons. Round 2	1	F	7-0	Jayden	Parks	Liberty	Zachary	Contreras	Live Oak
+boys	150	212	Cons. Round 2	1	T	18-2	Brett	Sokhom	Arroyo  (San Lorenzo)	Travis	Kimber	Rio Vista
+boys	150	303	Semifinal	0	M	13-4	Leo	Negrte	Live Oak  (Morgan Hill)	Raiden	Yuen	George Washington
+boys	150	304	Semifinal	0	F	3-0	Mario	Diaz	Corning Union	Jordan	Baylor	Abraham Lincoln (San Fran)
+boys	150	305	Cons. Round 3	1	D	5-0	Dane	Oldham	Linden	Mason	Wright	Oakland Tech Senior H S
+boys	150	306	Cons. Round 3	1	T	17-2	Simon	Quinonez	Modesto	Preston	Huynh	Jesse Bethel High School
+boys	150	307	Cons. Round 3	1	F	8-2	Sargun	Singh	Tennyson	Yusef	Safi	Coliseum College Prep academy
+boys	150	308	Cons. Round 3	1	F	0-0	Chase	Tavares	Newark Memorial	Jack	Ramos	Pittsburg Senior
+boys	150	309	Cons. Round 3	1	T	16-1	Jayden	Parks	Liberty	Anthony	Mughar	Lathrop
+boys	150	310	Cons. Round 3	1	F	9-2	Brett	Sokhom	Arroyo  (San Lorenzo)	Ryan	Cisneros	Corning Union
+boys	150	383	Cons. Round 4	1	F	2-7	Dane	Oldham	Linden	Jordan	Baylor	Abraham Lincoln (San Fran)
+boys	150	384	Cons. Round 4	1	D	12-7	Raiden	Yuen	George Washington	Simon	Quinonez	Modesto
+boys	150	385	Cons. Round 4	1	D	11-9	Sargun	Singh	Tennyson	Chase	Tavares	Newark Memorial
+boys	150	386	Cons. Round 4	1	T	18-1	Brett	Sokhom	Arroyo  (San Lorenzo)	Jayden	Parks	Liberty
+boys	150	437	1st Place Match	0	F	10-2	Mario	Diaz	Corning Union	Leo	Negrte	Live Oak  (Morgan Hill)
+boys	150	438	3rd Place Match	1	D	10-4	Raiden	Yuen	George Washington	Dane	Oldham	Linden
+boys	150	439	5th Place Match	1	F	3-4	Simon	Quinonez	Modesto	Jordan	Baylor	Abraham Lincoln (San Fran)
+boys	150	440	Consolation 1st	1	F	10-1	Brett	Sokhom	Arroyo  (San Lorenzo)	Sargun	Singh	Tennyson
+boys	157	36	Champ. Round 1	0	F	3-0	Jake	Berg	Analy	Jared	Hernandez	Live Oak  (Morgan Hill)
+boys	157	37	Champ. Round 1	0	F	3-0	Dean	Janzen	Pinole Valley	Jocaby	McDonald	Oakland Tech Senior H S
+boys	157	38	Champ. Round 1	0	F	1-3	Joshua	Sedeno	Westmoor	Elijorhio	Coronodo	Corning Union
+boys	157	39	Champ. Round 1	0	T	19-1	Aiden	Elizondo	Lathrop	Sayed	Hamett	Irvington
+boys	157	40	Champ. Round 1	0	F	13-7	Francisco	Alvarado	Modesto	kylan	sommer	Terra Linda
+boys	157	41	Champ. Round 1	0	F	6-0	Joshua	Cruz-Nateva	Hollister High School	Luke	Mace	Middletown
+boys	157	110	Champ. Round 2	0	T	16-1	Carlos	Sanchez	Pittsburg Senior	Jake	Berg	Analy
+boys	157	111	Champ. Round 2	0	T	16-0	Martin	Leal	Corning Union	Kauam	Nunes	El Cerrito
+boys	157	112	Champ. Round 2	0	F	14-2	DaeVion	McGehee	Abraham Lincoln (San Fran)	Dean	Janzen	Pinole Valley
+boys	157	113	Champ. Round 2	0	F	5-0	William	Lyon	Santa Rosa	Joshua	Sedeno	Westmoor
+boys	157	114	Champ. Round 2	0	T	15-0	Alexander	Yu	California  (San Ramon)	Aiden	Elizondo	Lathrop
+boys	157	115	Champ. Round 2	0	F	3-0	Jayden	Yamsuan	Arroyo  (San Lorenzo)	Justin	Beucler	Alhambra  (Martinez)
+boys	157	116	Champ. Round 2	0	F	6-1	Keith	Ho	George Washington	Francisco	Alvarado	Modesto
+boys	157	117	Champ. Round 2	0	D	9-7	Logan	Largusa	Newark Memorial	Joshua	Cruz-Nateva	Hollister High School
+boys	157	213	Quarterfinal	0	F	3-9	Martin	Leal	Corning Union	Carlos	Sanchez	Pittsburg Senior
+boys	157	214	Quarterfinal	0	F	2-6	William	Lyon	Santa Rosa	DaeVion	McGehee	Abraham Lincoln (San Fran)
+boys	157	215	Quarterfinal	0	D	5-3	Alexander	Yu	California  (San Ramon)	Jayden	Yamsuan	Arroyo  (San Lorenzo)
+boys	157	216	Quarterfinal	0	T	17-1	Logan	Largusa	Newark Memorial	Keith	Ho	George Washington
+boys	157	217	Cons. Round 2	1	D	8-1	Joshua	Cruz-Nateva	Hollister High School	Jared	Hernandez	Live Oak  (Morgan Hill)
+boys	157	218	Cons. Round 2	1	F	3-0	Justin	Beucler	Alhambra  (Martinez)	Jocaby	McDonald	Oakland Tech Senior H S
+boys	157	219	Cons. Round 2	1	F	4-3	Elijorhio	Coronodo	Corning Union	Aiden	Elizondo	Lathrop
+boys	157	220	Cons. Round 2	1	F	3-0	Joshua	Sedeno	Westmoor	Sayed	Hamett	Irvington
+boys	157	221	Cons. Round 2	1	F	6-5	kylan	sommer	Terra Linda	Kauam	Nunes	El Cerrito
+boys	157	222	Cons. Round 2	1	F	3-0	Luke	Mace	Middletown	Jake	Berg	Analy
+boys	157	311	Semifinal	0	F	7-0	Martin	Leal	Corning Union	William	Lyon	Santa Rosa
+boys	157	312	Semifinal	0	F	9-2	Alexander	Yu	California  (San Ramon)	Logan	Largusa	Newark Memorial
+boys	157	313	Cons. Round 3	1	M	12-4	Carlos	Sanchez	Pittsburg Senior	DaeVion	McGehee	Abraham Lincoln (San Fran)
+boys	157	314	Cons. Round 3	1	M	9-1	Jayden	Yamsuan	Arroyo  (San Lorenzo)	Keith	Ho	George Washington
+boys	157	315	Cons. Round 3	1	M	16-3	Joshua	Cruz-Nateva	Hollister High School	Francisco	Alvarado	Modesto
+boys	157	316	Cons. Round 3	1	T	16-1	Elijorhio	Coronodo	Corning Union	Justin	Beucler	Alhambra  (Martinez)
+boys	157	317	Cons. Round 3	1	F	10-0	Joshua	Sedeno	Westmoor	Dean	Janzen	Pinole Valley
+boys	157	318	Cons. Round 3	1	D	8-7	Luke	Mace	Middletown	kylan	sommer	Terra Linda
+boys	157	387	Cons. Round 4	1	F	6-0	Logan	Largusa	Newark Memorial	Carlos	Sanchez	Pittsburg Senior
+boys	157	388	Cons. Round 4	1	F	5-4	William	Lyon	Santa Rosa	Jayden	Yamsuan	Arroyo  (San Lorenzo)
+boys	157	389	Cons. Round 4	1	M	10-1	Joshua	Cruz-Nateva	Hollister High School	Elijorhio	Coronodo	Corning Union
+boys	157	390	Cons. Round 4	1	F	3-7	Joshua	Sedeno	Westmoor	Luke	Mace	Middletown
+boys	157	441	1st Place Match	0	D	6-3	Martin	Leal	Corning Union	Alexander	Yu	California  (San Ramon)
+boys	157	442	3rd Place Match	1	F	3-0	Logan	Largusa	Newark Memorial	William	Lyon	Santa Rosa
+boys	157	443	5th Place Match	1	INJ	0-0	Jayden	Yamsuan	Arroyo  (San Lorenzo)	Carlos	Sanchez	Pittsburg Senior
+boys	157	444	Consolation 1st	1	M	14-6	Joshua	Cruz-Nateva	Hollister High School	Joshua	Sedeno	Westmoor
+boys	165	42	Champ. Round 1	0	FF	0-0	Dylan	Caviness	Middletown	Owen	Hardesty	Live Oak  (Morgan Hill)
+boys	165	43	Champ. Round 1	0	F	7-0	Deacon	Linder	Corning Union	Angel	Franco	El Cerrito
+boys	165	44	Champ. Round 1	0	F	9-2	Jacob	Bruce	Redwood Christian High School	Joseph	Vega	Irvington
+boys	165	45	Champ. Round 1	0	T	17-1	Logan	Garthwaite	Santa Rosa	Rohan	Sharma	Tennyson
+boys	165	46	Champ. Round 1	0	F	0-0	Lincoln	Pelm	Analy	Juaquin	Murray	Arroyo  (San Lorenzo)
+boys	165	47	Champ. Round 1	0	F	9-2	Emilio	Arroyo	Lathrop	Anthony	Figueroa	Abraham Lincoln (San Fran)
+boys	165	48	Champ. Round 1	0	F	8-3	Jack	Bailey	Alhambra  (Martinez)	Ryan	(Xuan) Ouyang	California  (San Ramon)
+boys	165	49	Champ. Round 1	0	T	19-0	Jack	Postel	Analy	Quinton	Zanotto	Liberty
+boys	165	118	Champ. Round 2	0	T	16-0	Stephen	Seymour	Hollister High School	Dylan	Caviness	Middletown
+boys	165	119	Champ. Round 2	0	D	14-13	Deacon	Linder	Corning Union	Caleb	Burke	Redwood Christian High School
+boys	165	120	Champ. Round 2	0	F	3-0	Emmanuel	Vazquez	El Cerrito	Jacob	Bruce	Redwood Christian High School
+boys	165	121	Champ. Round 2	0	F	11-0	Mykyta	Sorochenko	George Washington	Logan	Garthwaite	Santa Rosa
+boys	165	122	Champ. Round 2	0	F	5-3	Joshua	Vanderporten	Burlingame	Lincoln	Pelm	Analy
+boys	165	123	Champ. Round 2	0	T	17-2	Ryan	Herring	Live Oak	Emilio	Arroyo	Lathrop
+boys	165	124	Champ. Round 2	0	T	17-1	Clayton	Garcia	Pittsburg Senior	Jack	Bailey	Alhambra  (Martinez)
+boys	165	125	Champ. Round 2	0	F	3-0	Rex	Bencivenga	Cardinal Newman	Jack	Postel	Analy
+boys	165	223	Quarterfinal	0	T	15-0	Stephen	Seymour	Hollister High School	Deacon	Linder	Corning Union
+boys	165	224	Quarterfinal	0	M	14-3	Mykyta	Sorochenko	George Washington	Emmanuel	Vazquez	El Cerrito
+boys	165	225	Quarterfinal	0	F	14-0	Ryan	Herring	Live Oak	Joshua	Vanderporten	Burlingame
+boys	165	226	Quarterfinal	0	F	6-0	Rex	Bencivenga	Cardinal Newman	Clayton	Garcia	Pittsburg Senior
+boys	165	227	Cons. Round 2	1	FF	0-0	Jack	Postel	Analy	Owen	Hardesty	Live Oak  (Morgan Hill)
+boys	165	228	Cons. Round 2	1	T	15-0	Jack	Bailey	Alhambra  (Martinez)	Angel	Franco	El Cerrito
+boys	165	229	Cons. Round 2	1	INJ	0-0	Emilio	Arroyo	Lathrop	Joseph	Vega	Irvington
+boys	165	230	Cons. Round 2	1	F	0-3	Lincoln	Pelm	Analy	Rohan	Sharma	Tennyson
+boys	165	231	Cons. Round 2	1	F	4-0	Juaquin	Murray	Arroyo  (San Lorenzo)	Logan	Garthwaite	Santa Rosa
+boys	165	232	Cons. Round 2	1	F	3-0	Anthony	Figueroa	Abraham Lincoln (San Fran)	Jacob	Bruce	Redwood Christian High School
+boys	165	233	Cons. Round 2	1	INJ	0-0	Caleb	Burke	Redwood Christian High School	Ryan	(Xuan) Ouyang	California  (San Ramon)
+boys	165	234	Cons. Round 2	1	F	6-1	Dylan	Caviness	Middletown	Quinton	Zanotto	Liberty
+boys	165	319	Semifinal	0	F	3-0	Stephen	Seymour	Hollister High School	Mykyta	Sorochenko	George Washington
+boys	165	320	Semifinal	0	D	7-0	Ryan	Herring	Live Oak	Rex	Bencivenga	Cardinal Newman
+boys	165	321	Cons. Round 3	1	T	15-0	Emmanuel	Vazquez	El Cerrito	Deacon	Linder	Corning Union
+boys	165	322	Cons. Round 3	1	F	14-3	Clayton	Garcia	Pittsburg Senior	Joshua	Vanderporten	Burlingame
+boys	165	323	Cons. Round 3	1	F	2-0	Jack	Postel	Analy	Jack	Bailey	Alhambra  (Martinez)
+boys	165	324	Cons. Round 3	1	M	10-2	Lincoln	Pelm	Analy	Emilio	Arroyo	Lathrop
+boys	165	325	Cons. Round 3	1	D	10-6	Anthony	Figueroa	Abraham Lincoln (San Fran)	Juaquin	Murray	Arroyo  (San Lorenzo)
+boys	165	326	Cons. Round 3	1	F	8-0	Caleb	Burke	Redwood Christian High School	Dylan	Caviness	Middletown
+boys	165	391	Cons. Round 4	1	F	5-0	Rex	Bencivenga	Cardinal Newman	Emmanuel	Vazquez	El Cerrito
+boys	165	392	Cons. Round 4	1	F	9-3	Mykyta	Sorochenko	George Washington	Clayton	Garcia	Pittsburg Senior
+boys	165	393	Cons. Round 4	1	T	17-2	Jack	Postel	Analy	Lincoln	Pelm	Analy
+boys	165	394	Cons. Round 4	1	F	4-5	Anthony	Figueroa	Abraham Lincoln (San Fran)	Caleb	Burke	Redwood Christian High School
+boys	165	445	1st Place Match	0	F	14-0	Stephen	Seymour	Hollister High School	Ryan	Herring	Live Oak
+boys	165	446	3rd Place Match	1	D	6-0	Rex	Bencivenga	Cardinal Newman	Mykyta	Sorochenko	George Washington
+boys	165	447	5th Place Match	1	F	7-8	Emmanuel	Vazquez	El Cerrito	Clayton	Garcia	Pittsburg Senior
+boys	165	448	Consolation 1st	1	F	7-0	Jack	Postel	Analy	Anthony	Figueroa	Abraham Lincoln (San Fran)
+boys	175	126	Champ. Round 2	0	T	16-0	Moises	Robles	Pittsburg Senior	Guillermo	Alberto Cuellar Martinez	Antioch Senior
+boys	175	127	Champ. Round 2	0	F	6-12	Jaden	Fuentes	Lathrop	Jacob	Cortes	Linden
+boys	175	128	Champ. Round 2	0	F	3-0	Josiah	Patton	Abraham Lincoln (San Fran)	Brian	Soto Alvarado	Corning Union
+boys	175	129	Champ. Round 2	0	F	3-0	Michael	Hubbard	Hollister High School	Giovanni	Mitchell	Analy
+boys	175	130	Champ. Round 2	0	F	3-0	Joshua	Dickerson	Arroyo  (San Lorenzo)	Parshant	Ladhar	Tennyson
+boys	175	131	Champ. Round 2	0	F	3-0	Tanner	Smith	Arroyo  (San Lorenzo)	Jacob	Hodgens	Antioch Senior
+boys	175	132	Champ. Round 2	0	F	9-1	Dante	Orduno	Corning Union	Manuel	Ortiz	Irvington
+boys	175	133	Champ. Round 2	0	F	6-1	Isaiah	Seufale	Jesse Bethel High School	Jake	Stewart	Antioch Senior
+boys	175	235	Quarterfinal	0	D	14-11	Moises	Robles	Pittsburg Senior	Jaden	Fuentes	Lathrop
+boys	175	236	Quarterfinal	0	M	16-4	Michael	Hubbard	Hollister High School	Josiah	Patton	Abraham Lincoln (San Fran)
+boys	175	237	Quarterfinal	0	F	6-1	Joshua	Dickerson	Arroyo  (San Lorenzo)	Tanner	Smith	Arroyo  (San Lorenzo)
+boys	175	238	Quarterfinal	0	F	17-3	Isaiah	Seufale	Jesse Bethel High School	Dante	Orduno	Corning Union
+boys	175	327	Semifinal	0	F	0-0	Michael	Hubbard	Hollister High School	Moises	Robles	Pittsburg Senior
+boys	175	328	Semifinal	0	F	6-3	Isaiah	Seufale	Jesse Bethel High School	Joshua	Dickerson	Arroyo  (San Lorenzo)
+boys	175	329	Cons. Round 3	1	M	14-5	Josiah	Patton	Abraham Lincoln (San Fran)	Jaden	Fuentes	Lathrop
+boys	175	330	Cons. Round 3	1	D	1-0	Tanner	Smith	Arroyo  (San Lorenzo)	Dante	Orduno	Corning Union
+boys	175	331	Cons. Round 3	1	M	8-0	Manuel	Ortiz	Irvington	Jake	Stewart	Antioch Senior
+boys	175	332	Cons. Round 3	1	D	10-4	Parshant	Ladhar	Tennyson	Jacob	Hodgens	Antioch Senior
+boys	175	333	Cons. Round 3	1	F	11-1	Brian	Soto Alvarado	Corning Union	Giovanni	Mitchell	Analy
+boys	175	334	Cons. Round 3	1	F	3-0	Jacob	Cortes	Linden	Guillermo	Alberto Cuellar Martinez	Antioch Senior
+boys	175	395	Cons. Round 4	1	D	9-6	Josiah	Patton	Abraham Lincoln (San Fran)	Joshua	Dickerson	Arroyo  (San Lorenzo)
+boys	175	396	Cons. Round 4	1	F	19-7	Moises	Robles	Pittsburg Senior	Tanner	Smith	Arroyo  (San Lorenzo)
+boys	175	397	Cons. Round 4	1	F	3-0	Manuel	Ortiz	Irvington	Parshant	Ladhar	Tennyson
+boys	175	398	Cons. Round 4	1	T	18-0	Jacob	Cortes	Linden	Brian	Soto Alvarado	Corning Union
+boys	175	449	1st Place Match	0	F	7-0	Michael	Hubbard	Hollister High School	Isaiah	Seufale	Jesse Bethel High School
+boys	175	450	3rd Place Match	1	T	20-4	Moises	Robles	Pittsburg Senior	Josiah	Patton	Abraham Lincoln (San Fran)
+boys	175	451	5th Place Match	1	F	3-0	Tanner	Smith	Arroyo  (San Lorenzo)	Joshua	Dickerson	Arroyo  (San Lorenzo)
+boys	175	452	Consolation 1st	1	M	14-5	Jacob	Cortes	Linden	Manuel	Ortiz	Irvington
+boys	190	50	Champ. Round 1	0	F	3-0	Diego	Mateus	Irvington	Gilly	Swid	Analy
+boys	190	51	Champ. Round 1	0	F	3-0	Carlos	Cuellar	Antioch Senior	Joseph	Middlyng	Liberty
+boys	190	52	Champ. Round 1	0	F	3-0	Michael	Rivera	Lathrop	Amir	Ibrahim	Liberty
+boys	190	53	Champ. Round 1	0	F	3-0	Pedro	Melero	Newark Memorial	Troy	Torrez	Antioch Senior
+boys	190	134	Champ. Round 2	0	F	4-1	Dolgion	Ayurzana	Burlingame	Diego	Mateus	Irvington
+boys	190	135	Champ. Round 2	0	F	7-0	Tyler	Galamay	Middletown	Mario	Situ	Abraham Lincoln (San Fran)
+boys	190	136	Champ. Round 2	0	T	19-4	Ethan	Pacas	Jesse Bethel High School	Bernardo	Sanchez	Corning Union
+boys	190	137	Champ. Round 2	0	T	18-2	Nikolai	Bruce	San Rafael	Carlos	Cuellar	Antioch Senior
+boys	190	138	Champ. Round 2	0	M	17-4	Ramuel	Callego	Corning Union	Michael	Rivera	Lathrop
+boys	190	139	Champ. Round 2	0	F	3-1	Donald	Cifuentes	Terra Linda	Fernando	Gonzalez	Linden
+boys	190	140	Champ. Round 2	0	T	15-0	Noah	Mandujano	Hollister High School	Suliasi	Maumalanga	Redwood Christian High School
+boys	190	141	Champ. Round 2	0	F	0-0	Jacob	Dickerson	Arroyo  (San Lorenzo)	Pedro	Melero	Newark Memorial
+boys	190	239	Quarterfinal	0	F	10-1	Dolgion	Ayurzana	Burlingame	Tyler	Galamay	Middletown
+boys	190	240	Quarterfinal	0	F	4-4	Nikolai	Bruce	San Rafael	Ethan	Pacas	Jesse Bethel High School
+boys	190	241	Quarterfinal	0	F	3-0	Ramuel	Callego	Corning Union	Donald	Cifuentes	Terra Linda
+boys	190	242	Quarterfinal	0	F	6-1	Noah	Mandujano	Hollister High School	Jacob	Dickerson	Arroyo  (San Lorenzo)
+boys	190	243	Cons. Round 2	1	T	15-0	Pedro	Melero	Newark Memorial	Gilly	Swid	Analy
+boys	190	244	Cons. Round 2	1	F	3-0	Michael	Rivera	Lathrop	Joseph	Middlyng	Liberty
+boys	190	245	Cons. Round 2	1	F	5-3	Carlos	Cuellar	Antioch Senior	Amir	Ibrahim	Liberty
+boys	190	246	Cons. Round 2	1	F	6-4	Troy	Torrez	Antioch Senior	Diego	Mateus	Irvington
+boys	190	335	Semifinal	0	D	7-4	Nikolai	Bruce	San Rafael	Dolgion	Ayurzana	Burlingame
+boys	190	336	Semifinal	0	F	8-3	Ramuel	Callego	Corning Union	Noah	Mandujano	Hollister High School
+boys	190	337	Cons. Round 3	1	F	5-3	Ethan	Pacas	Jesse Bethel High School	Tyler	Galamay	Middletown
+boys	190	338	Cons. Round 3	1	F	7-0	Jacob	Dickerson	Arroyo  (San Lorenzo)	Donald	Cifuentes	Terra Linda
+boys	190	339	Cons. Round 3	1	F	1-3	Suliasi	Maumalanga	Redwood Christian High School	Pedro	Melero	Newark Memorial
+boys	190	340	Cons. Round 3	1	F	8-0	Michael	Rivera	Lathrop	Fernando	Gonzalez	Linden
+boys	190	341	Cons. Round 3	1	F	3-0	Bernardo	Sanchez	Corning Union	Carlos	Cuellar	Antioch Senior
+boys	190	342	Cons. Round 3	1	F	7-3	Mario	Situ	Abraham Lincoln (San Fran)	Troy	Torrez	Antioch Senior
+boys	190	399	Cons. Round 4	1	M	13-4	Ethan	Pacas	Jesse Bethel High School	Noah	Mandujano	Hollister High School
+boys	190	400	Cons. Round 4	1	D	8-6	Dolgion	Ayurzana	Burlingame	Jacob	Dickerson	Arroyo  (San Lorenzo)
+boys	190	401	Cons. Round 4	1	M	12-1	Michael	Rivera	Lathrop	Suliasi	Maumalanga	Redwood Christian High School
+boys	190	402	Cons. Round 4	1	D	10-4	Mario	Situ	Abraham Lincoln (San Fran)	Bernardo	Sanchez	Corning Union
+boys	190	453	1st Place Match	0	F	6-1	Ramuel	Callego	Corning Union	Nikolai	Bruce	San Rafael
+boys	190	454	3rd Place Match	1	F	8-3	Ethan	Pacas	Jesse Bethel High School	Dolgion	Ayurzana	Burlingame
+boys	190	455	5th Place Match	1	D	8-7	Jacob	Dickerson	Arroyo  (San Lorenzo)	Noah	Mandujano	Hollister High School
+boys	190	456	Consolation 1st	1	F	7-0	Michael	Rivera	Lathrop	Mario	Situ	Abraham Lincoln (San Fran)
+boys	215	142	Champ. Round 2	0	F	3-0	Wali	Salemi	Newark Memorial	Alejandro	Vergel	Oakland Tech Senior H S
+boys	215	143	Champ. Round 2	0	M	17-5	Conor	Ojala	Liberty	Jace	Fletcher	Liberty
+boys	215	144	Champ. Round 2	0	F	11-3	Diego	Owens	Antioch Senior	Gabriel	Klein	Analy
+boys	215	145	Champ. Round 2	0	F	3-0	Robert	Hawthorne	Linden	Levi	Cefalu	Hollister High School
+boys	215	146	Champ. Round 2	0	F	8-1	JJ	Rubio	Corning Union	Akkash	Hari	Lathrop
+boys	215	147	Champ. Round 2	0	F	3-0	Jonah	Castro	California  (San Ramon)	Manuel	Desilva Perez	Irvington
+boys	215	148	Champ. Round 2	0	F	4-3	Alan	Alarcon	Westmoor	Juan	Roldan-Cadenas	Oakland Tech Senior H S
+boys	215	149	Champ. Round 2	0	F	3-0	Leo	Robles Lopez	Pittsburg Senior	Albert	Sandoval	Irvington
+boys	215	247	Quarterfinal	0	F	3-0	Wali	Salemi	Newark Memorial	Conor	Ojala	Liberty
+boys	215	248	Quarterfinal	0	M	9-0	Robert	Hawthorne	Linden	Diego	Owens	Antioch Senior
+boys	215	249	Quarterfinal	0	F	15-1	JJ	Rubio	Corning Union	Jonah	Castro	California  (San Ramon)
+boys	215	250	Quarterfinal	0	T	17-2	Leo	Robles Lopez	Pittsburg Senior	Alan	Alarcon	Westmoor
+boys	215	343	Semifinal	0	INJ	8-8	Robert	Hawthorne	Linden	Wali	Salemi	Newark Memorial
+boys	215	344	Semifinal	0	F	3-0	Leo	Robles Lopez	Pittsburg Senior	JJ	Rubio	Corning Union
+boys	215	345	Cons. Round 3	1	F	3-1	Diego	Owens	Antioch Senior	Conor	Ojala	Liberty
+boys	215	346	Cons. Round 3	1	F	5-3	Alan	Alarcon	Westmoor	Jonah	Castro	California  (San Ramon)
+boys	215	347	Cons. Round 3	1	F	0-5	Albert	Sandoval	Irvington	Juan	Roldan-Cadenas	Oakland Tech Senior H S
+boys	215	348	Cons. Round 3	1	F	3-0	Akkash	Hari	Lathrop	Manuel	Desilva Perez	Irvington
+boys	215	349	Cons. Round 3	1	F	4-0	Levi	Cefalu	Hollister High School	Gabriel	Klein	Analy
+boys	215	350	Cons. Round 3	1	F	3-0	Alejandro	Vergel	Oakland Tech Senior H S	Jace	Fletcher	Liberty
+boys	215	403	Cons. Round 4	1	F	3-1	JJ	Rubio	Corning Union	Diego	Owens	Antioch Senior
+boys	215	404	Cons. Round 4	1	INJ	0-0	Alan	Alarcon	Westmoor	Wali	Salemi	Newark Memorial
+boys	215	405	Cons. Round 4	1	F	0-0	Akkash	Hari	Lathrop	Albert	Sandoval	Irvington
+boys	215	406	Cons. Round 4	1	F	0-0	Levi	Cefalu	Hollister High School	Alejandro	Vergel	Oakland Tech Senior H S
+boys	215	457	1st Place Match	0	D	9-3	Leo	Robles Lopez	Pittsburg Senior	Robert	Hawthorne	Linden
+boys	215	458	3rd Place Match	1	M	8-0	JJ	Rubio	Corning Union	Alan	Alarcon	Westmoor
+boys	215	459	5th Place Match	1	MF	0-0	Diego	Owens	Antioch Senior	Wali	Salemi	Newark Memorial
+boys	215	460	Consolation 1st	1	D	8-7	Akkash	Hari	Lathrop	Levi	Cefalu	Hollister High School
+boys	285	150	Champ. Round 2	0	D	8-7	Nael	Sotello	Linden	Tristan	McCoy	Liberty
+boys	285	151	Champ. Round 2	0	F	3-0	Jaydin	Wall	Cardinal Newman	Pedro	Vasquez	Buhach Colony
+boys	285	152	Champ. Round 2	0	MF	3-0	Josiah	Brechtel	Lathrop	Manny	Mercado	Live Oak  (Morgan Hill)
+boys	285	153	Champ. Round 2	0	F	0-0	Demetrius	Sanchez	Corning Union	Matiaz	Gama	Modesto
+boys	285	154	Champ. Round 2	0	F	14-6	Aaron	Salinas	Buhach Colony	Leonardo	San Miguel	Hollister High School
+boys	285	155	Champ. Round 2	0	F	7-8	Joshua	Hagle	Analy	Jackson	Mulford	San Rafael
+boys	285	251	Quarterfinal	0	D	5-4	Nicolas	Amaya	Newark Memorial	Nael	Sotello	Linden
+boys	285	252	Quarterfinal	0	F	7-2	Jaydin	Wall	Cardinal Newman	Josiah	Brechtel	Lathrop
+boys	285	253	Quarterfinal	0	F	10-2	Aaron	Salinas	Buhach Colony	Demetrius	Sanchez	Corning Union
+boys	285	254	Quarterfinal	0	F	3-0	Joshua	Hagle	Analy	Lance	Duncan	Pittsburg Senior
+boys	285	351	Semifinal	0	D	6-2	Jaydin	Wall	Cardinal Newman	Nicolas	Amaya	Newark Memorial
+boys	285	352	Semifinal	0	F	16-7	Aaron	Salinas	Buhach Colony	Joshua	Hagle	Analy
+boys	285	353	Cons. Round 3	1	F	3-1	Josiah	Brechtel	Lathrop	Nael	Sotello	Linden
+boys	285	354	Cons. Round 3	1	D	4-0	Demetrius	Sanchez	Corning Union	Lance	Duncan	Pittsburg Senior
+boys	285	355	Cons. Round 3	1	F	3-0	Leonardo	San Miguel	Hollister High School	Matiaz	Gama	Modesto
+boys	285	356	Cons. Round 3	1	INJ	0-0	Pedro	Vasquez	Buhach Colony	Manny	Mercado	Live Oak  (Morgan Hill)
+boys	285	407	Cons. Round 4	1	M	13-1	Josiah	Brechtel	Lathrop	Joshua	Hagle	Analy
+boys	285	408	Cons. Round 4	1	D	3-2	Demetrius	Sanchez	Corning Union	Nicolas	Amaya	Newark Memorial
+boys	285	409	Cons. Round 4	1	FF	0-0	Leonardo	San Miguel	Hollister High School	Jackson	Mulford	San Rafael
+boys	285	410	Cons. Round 4	1	F	7-3	Tristan	McCoy	Liberty	Pedro	Vasquez	Buhach Colony
+boys	285	461	1st Place Match	0	F	3-0	Jaydin	Wall	Cardinal Newman	Aaron	Salinas	Buhach Colony
+boys	285	462	3rd Place Match	1	F	0-0	Josiah	Brechtel	Lathrop	Demetrius	Sanchez	Corning Union
+boys	285	463	5th Place Match	1	INJ	0-0	Nicolas	Amaya	Newark Memorial	Joshua	Hagle	Analy
+boys	285	464	Consolation 1st	1	F	3-0	Leonardo	San Miguel	Hollister High School	Tristan	McCoy	Liberty

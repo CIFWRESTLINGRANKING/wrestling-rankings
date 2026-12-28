@@ -1,0 +1,560 @@
+# event: Lakeside Holiday Invitational (Lakeside High School, Lake Elsinore)
+# date: 2026-12-22
+# source: flowrestling event-hub 16627147, scraped 2026-12-28
+# style: folkstyle
+# level: varsity
+gender	weight	match	round	cons	result	score	w_first	w_last	w_team	l_first	l_last	l_team
+boys	106	1	Champ. Round 1	0	M	12-4	Garrett	Clay	Santa Rosa Academy	Christopher	Kooner	Norte Vista
+boys	106	2	Champ. Round 1	0	F	14-2	Alexandro	Cruz-Quintero	Shadow Hills	Brandon	Taylor	Lutheran  (Orange County)
+boys	106	3	Champ. Round 1	0	F	9-7	Nathan	Foreman	Rubidoux	Rachael	Beltran	Norte Vista
+boys	106	4	Champ. Round 1	0	F	5-0	Mordread	De La Torre	Chino	Gabriel	Burton	Yucca Valley
+boys	106	78	Champ. Round 2	0	F	13-2	Derrian	Rucker	Bishop Gorman HS	Henry	Carrillo	Citrus Hill
+boys	106	79	Champ. Round 2	0	F	9-7	Garrett	Clay	Santa Rosa Academy	George	Amado	Elsinore
+boys	106	80	Champ. Round 2	0	T	15-0	Alexandro	Cruz-Quintero	Shadow Hills	Landen	Brown	Mission Hills
+boys	106	81	Champ. Round 2	0	F	7-0	Isaac	Wozniak	Norco	Aiden	Alejo	Monache
+boys	106	82	Champ. Round 2	0	F	7-0	Jesiah	Castillo	West Covina	Dylan	Guadagnolo	Liberty (Winchester)
+boys	106	83	Champ. Round 2	0	F	7-0	Nathan	Foreman	Rubidoux	Brody	Cafaro	Santa Rosa Academy
+boys	106	84	Champ. Round 2	0	F	5-2	Alio	Pernatoni	Citrus Hill	Luke	Loera	Diamond Bar
+boys	106	85	Champ. Round 2	0	F	7-3	Lathan	Briscoe	San Diego	Mordread	De La Torre	Chino
+boys	106	194	Cons. Round 2	1	F	6-4	Luke	Loera	Diamond Bar	Christopher	Kooner	Norte Vista
+boys	106	195	Cons. Round 2	1	T	16-1	Brandon	Taylor	Lutheran  (Orange County)	Brody	Cafaro	Santa Rosa Academy
+boys	106	196	Cons. Round 2	1	T	20-5	Louden	Brown	Mission Hills	Rachael	Beltran	Norte Vista
+boys	106	197	Cons. Round 2	1	F	3-0	Henry	Carrillo	Citrus Hill	Gabriel	Burton	Yucca Valley
+boys	106	264	Quarterfinal	0	F	9-2	Derrian	Rucker	Bishop Gorman HS	Garrett	Clay	Santa Rosa Academy
+boys	106	265	Quarterfinal	0	F	3-0	Isaac	Wozniak	Norco	Alexandro	Cruz-Quintero	Shadow Hills
+boys	106	266	Quarterfinal	0	F	9-0	Jesiah	Castillo	West Covina	Nathan	Foreman	Rubidoux
+boys	106	267	Quarterfinal	0	F	3-0	Alio	Pernatoni	Citrus Hill	Lathan	Briscoe	San Diego
+boys	106	268	Cons. Round 3	1	D	6-3	Mordread	De La Torre	Chino	Luke	Loera	Diamond Bar
+boys	106	269	Cons. Round 3	1	F	12-3	Dylan	Guadagnolo	Liberty (Winchester)	Brandon	Taylor	Lutheran  (Orange County)
+boys	106	270	Cons. Round 3	1	F	11-1	Aiden	Alejo	Monache	Louden	Brown	Mission Hills
+boys	106	271	Cons. Round 3	1	M	16-5	George	Amado	Elsinore	Henry	Carrillo	Citrus Hill
+boys	106	373	Cons. Round 4	1	T	15-0	Mordread	De La Torre	Chino	Nathan	Foreman	Rubidoux
+boys	106	374	Cons. Round 4	1	F	8-3	Lathan	Briscoe	San Diego	Dylan	Guadagnolo	Liberty (Winchester)
+boys	106	375	Cons. Round 4	1	D	8-6	Aiden	Alejo	Monache	Garrett	Clay	Santa Rosa Academy
+boys	106	376	Cons. Round 4	1	D	6-5	Alexandro	Cruz-Quintero	Shadow Hills	George	Amado	Elsinore
+boys	106	429	Semifinal	0	F	6-1	Isaac	Wozniak	Norco	Derrian	Rucker	Bishop Gorman HS
+boys	106	430	Semifinal	0	T	16-0	Jesiah	Castillo	West Covina	Alio	Pernatoni	Citrus Hill
+boys	106	431	Cons. Round 5	1	F	13-1	Lathan	Briscoe	San Diego	Mordread	De La Torre	Chino
+boys	106	432	Cons. Round 5	1	D	8-4	Aiden	Alejo	Monache	Alexandro	Cruz-Quintero	Shadow Hills
+boys	106	485	Cons. Semi	1	F	7-2	Derrian	Rucker	Bishop Gorman HS	Lathan	Briscoe	San Diego
+boys	106	486	Cons. Semi	1	D	6-3	Aiden	Alejo	Monache	Alio	Pernatoni	Citrus Hill
+boys	106	513	1st Place Match	0	F	12-7	Isaac	Wozniak	Norco	Jesiah	Castillo	West Covina
+boys	106	514	3rd Place Match	1	F	7-0	Derrian	Rucker	Bishop Gorman HS	Aiden	Alejo	Monache
+boys	106	515	5th Place Match	1	INJ	0-0	Alio	Pernatoni	Citrus Hill	Lathan	Briscoe	San Diego
+boys	113	5	Champ. Round 1	0	F	6-0	Dylan	Duszynski	Lutheran  (Orange County)	Jacob	Perry	Shadow Ridge
+boys	113	6	Champ. Round 1	0	T	17-1	Jacob	Rivera	Norco	Joan	Trenado	Citrus Hill
+boys	113	7	Champ. Round 1	0	F	6-5	Maddox	Delgado	Santa Rosa Academy	Christopher	Aguilar	Murrieta Mesa
+boys	113	8	Champ. Round 1	0	F	12-10	Spencer	Nollner	Carter	Jesus	DelaCruz	Liberty (Winchester)
+boys	113	9	Champ. Round 1	0	F	6-2	Elijah	Tabasa	Bishop Gorman HS	Quinn	Reyes	Elsinore
+boys	113	10	Champ. Round 1	0	F	4-3	Judah	Prehn	San Diego	Michael	Tennison	Yucca Valley
+boys	113	11	Champ. Round 1	0	F	10-0	Luke	Amaya	Monache	Terry	Shannon	Sultana High Shcool
+boys	113	12	Champ. Round 1	0	T	19-4	Nolan	Montelongo	Norte Vista	Tang	Yang	Banning
+boys	113	86	Champ. Round 2	0	T	18-3	Dylan	Duszynski	Lutheran  (Orange County)	Logan	Padilla	Lakeside
+boys	113	87	Champ. Round 2	0	F	7-8	Jacob	Rivera	Norco	Jaxon	Jacobo	Murrieta Valley
+boys	113	88	Champ. Round 2	0	F	10-3	Maddox	Delgado	Santa Rosa Academy	Aiden	Valencia	San Marcos  (San Marcos)
+boys	113	89	Champ. Round 2	0	F	3-0	Sergio	Guadarrama	Granite Hills (Porterville)	Spencer	Nollner	Carter
+boys	113	90	Champ. Round 2	0	F	7-4	Elijah	Tabasa	Bishop Gorman HS	Emiliano	Osuna	Ramona  (Riverside)
+boys	113	91	Champ. Round 2	0	F	12-0	Oscar	Mercado	Chino	Judah	Prehn	San Diego
+boys	113	92	Champ. Round 2	0	D	4-3	Luke	Amaya	Monache	Eli	Silva	Norte Vista
+boys	113	93	Champ. Round 2	0	T	19-4	Nolan	Montelongo	Norte Vista	Robby	Paulson	Mission Hills
+boys	113	198	Cons. Round 2	1	MF	0-0	Robby	Paulson	Mission Hills	Jacob	Perry	Shadow Ridge
+boys	113	199	Cons. Round 2	1	T	18-3	Eli	Silva	Norte Vista	Joan	Trenado	Citrus Hill
+boys	113	200	Cons. Round 2	1	F	2-0	Judah	Prehn	San Diego	Christopher	Aguilar	Murrieta Mesa
+boys	113	201	Cons. Round 2	1	F	3-0	Emiliano	Osuna	Ramona  (Riverside)	Jesus	DelaCruz	Liberty (Winchester)
+boys	113	202	Cons. Round 2	1	F	3-0	Quinn	Reyes	Elsinore	Spencer	Nollner	Carter
+boys	113	203	Cons. Round 2	1	F	5-7	Aiden	Valencia	San Marcos  (San Marcos)	Michael	Tennison	Yucca Valley
+boys	113	204	Cons. Round 2	1	D	7-5	Terry	Shannon	Sultana High Shcool	Jaxon	Jacobo	Murrieta Valley
+boys	113	205	Cons. Round 2	1	F	10-0	Logan	Padilla	Lakeside	Tang	Yang	Banning
+boys	113	272	Quarterfinal	0	M	25-16	Jacob	Rivera	Norco	Dylan	Duszynski	Lutheran  (Orange County)
+boys	113	273	Quarterfinal	0	M	13-2	Sergio	Guadarrama	Granite Hills (Porterville)	Maddox	Delgado	Santa Rosa Academy
+boys	113	274	Quarterfinal	0	D	14-10	Oscar	Mercado	Chino	Elijah	Tabasa	Bishop Gorman HS
+boys	113	275	Quarterfinal	0	F	3-0	Nolan	Montelongo	Norte Vista	Luke	Amaya	Monache
+boys	113	276	Cons. Round 3	1	M	12-1	Eli	Silva	Norte Vista	Robby	Paulson	Mission Hills
+boys	113	277	Cons. Round 3	1	F	6-6	Judah	Prehn	San Diego	Emiliano	Osuna	Ramona  (Riverside)
+boys	113	278	Cons. Round 3	1	F	11-3	Quinn	Reyes	Elsinore	Aiden	Valencia	San Marcos  (San Marcos)
+boys	113	279	Cons. Round 3	1	F	5-1	Logan	Padilla	Lakeside	Terry	Shannon	Sultana High Shcool
+boys	113	377	Cons. Round 4	1	T	15-0	Elijah	Tabasa	Bishop Gorman HS	Eli	Silva	Norte Vista
+boys	113	378	Cons. Round 4	1	F	22-10	Luke	Amaya	Monache	Judah	Prehn	San Diego
+boys	113	379	Cons. Round 4	1	T	17-2	Dylan	Duszynski	Lutheran  (Orange County)	Quinn	Reyes	Elsinore
+boys	113	380	Cons. Round 4	1	F	6-1	Logan	Padilla	Lakeside	Maddox	Delgado	Santa Rosa Academy
+boys	113	433	Semifinal	0	F	16-4	Sergio	Guadarrama	Granite Hills (Porterville)	Jacob	Rivera	Norco
+boys	113	434	Semifinal	0	D	7-3	Nolan	Montelongo	Norte Vista	Oscar	Mercado	Chino
+boys	113	435	Cons. Round 5	1	F	3-0	Elijah	Tabasa	Bishop Gorman HS	Luke	Amaya	Monache
+boys	113	436	Cons. Round 5	1	D	11-8	Dylan	Duszynski	Lutheran  (Orange County)	Logan	Padilla	Lakeside
+boys	113	487	Cons. Semi	1	F	3-0	Elijah	Tabasa	Bishop Gorman HS	Jacob	Rivera	Norco
+boys	113	488	Cons. Semi	1	T	15-0	Oscar	Mercado	Chino	Dylan	Duszynski	Lutheran  (Orange County)
+boys	113	516	1st Place Match	0	D	10-9	Nolan	Montelongo	Norte Vista	Sergio	Guadarrama	Granite Hills (Porterville)
+boys	113	517	3rd Place Match	1	D	3-1	Oscar	Mercado	Chino	Elijah	Tabasa	Bishop Gorman HS
+boys	113	518	5th Place Match	1	D	16-15	Dylan	Duszynski	Lutheran  (Orange County)	Jacob	Rivera	Norco
+boys	120	13	Champ. Round 1	0	T	21-4	Anthony	Rodriguez	Lakeside	Billie	Brown	Mission Hills
+boys	120	14	Champ. Round 1	0	F	3-0	Joshua	Gonzalez	Murrieta Valley	Hayden	Montano	West Covina
+boys	120	15	Champ. Round 1	0	T	15-0	Aric	Mendoza	Norte Vista	Jonnathan	Mendivil	Carter
+boys	120	16	Champ. Round 1	0	F	3-0	Jazer	Velasqez	San Marcos  (San Marcos)	Felipe	Sandoval	Rancho Mirage
+boys	120	17	Champ. Round 1	0	F	9-10	Asher	Garcia	Excelsior Charter	Liam	Beck	Yucca Valley
+boys	120	18	Champ. Round 1	0	F	11-2	Angel	Cruz- Quintero	Shadow Hills	Aymen	Al Hadrami	Monache
+boys	120	19	Champ. Round 1	0	T	15-0	Deni	Daghestani	Chino	Muizz	Qadri	Norte Vista
+boys	120	20	Champ. Round 1	0	F	3-0	Jordan	Manrique	Mission Hills	Waylon	Shroyer	Monache
+boys	120	21	Champ. Round 1	0	F	3-4	Blake	Gaines-Cleland	Excelsior Charter	Jayden	Ruiz	Citrus Hill
+boys	120	22	Champ. Round 1	0	T	18-2	Bradley	De Lisio	Bishop Gorman HS	Carter	Cafaro	Santa Rosa Academy
+boys	120	23	Champ. Round 1	0	F	15-2	Juilan	Hurtado	Ramona  (Riverside)	Liam	Marquez	Shadow Ridge
+boys	120	94	Champ. Round 2	0	T	21-6	Anthony	Rodriguez	Lakeside	Julian	Manarang	Shadow Ridge
+boys	120	95	Champ. Round 2	0	D	11-5	Joshua	Gonzalez	Murrieta Valley	Aric	Mendoza	Norte Vista
+boys	120	96	Champ. Round 2	0	F	9-0	Jazer	Velasqez	San Marcos  (San Marcos)	Asher	Garcia	Excelsior Charter
+boys	120	97	Champ. Round 2	0	F	7-0	Angel	Cruz- Quintero	Shadow Hills	Jozius	Gonzalez	Granite Hills (Porterville)
+boys	120	98	Champ. Round 2	0	F	3-0	Deni	Daghestani	Chino	Jordan	Manrique	Mission Hills
+boys	120	99	Champ. Round 2	0	T	17-2	Blake	Gaines-Cleland	Excelsior Charter	Garrett	Leonard	Banning
+boys	120	100	Champ. Round 2	0	F	12-2	Bradley	De Lisio	Bishop Gorman HS	Steven	Hernandez	Carter
+boys	120	101	Champ. Round 2	0	F	0-0	Ace	Soria	Monache	Juilan	Hurtado	Ramona  (Riverside)
+boys	120	102	Cons. Round 1	1	M	14-6	Hayden	Montano	West Covina	Jonnathan	Mendivil	Carter
+boys	120	103	Cons. Round 1	1	D	15-10	Liam	Beck	Yucca Valley	Felipe	Sandoval	Rancho Mirage
+boys	120	104	Cons. Round 1	1	F	10-0	Waylon	Shroyer	Monache	Muizz	Qadri	Norte Vista
+boys	120	206	Cons. Round 2	1	F	19-5	Juilan	Hurtado	Ramona  (Riverside)	Billie	Brown	Mission Hills
+boys	120	207	Cons. Round 2	1	F	3-15	Steven	Hernandez	Carter	Hayden	Montano	West Covina
+boys	120	208	Cons. Round 2	1	F	10-9	Liam	Beck	Yucca Valley	Garrett	Leonard	Banning
+boys	120	209	Cons. Round 2	1	D	11-7	Aymen	Al Hadrami	Monache	Jordan	Manrique	Mission Hills
+boys	120	210	Cons. Round 2	1	F	7-0	Waylon	Shroyer	Monache	Jozius	Gonzalez	Granite Hills (Porterville)
+boys	120	211	Cons. Round 2	1	F	3-0	Jayden	Ruiz	Citrus Hill	Asher	Garcia	Excelsior Charter
+boys	120	212	Cons. Round 2	1	F	14-0	Aric	Mendoza	Norte Vista	Carter	Cafaro	Santa Rosa Academy
+boys	120	213	Cons. Round 2	1	T	16-0	Julian	Manarang	Shadow Ridge	Liam	Marquez	Shadow Ridge
+boys	120	280	Quarterfinal	0	M	18-9	Anthony	Rodriguez	Lakeside	Joshua	Gonzalez	Murrieta Valley
+boys	120	281	Quarterfinal	0	D	13-6	Angel	Cruz- Quintero	Shadow Hills	Jazer	Velasqez	San Marcos  (San Marcos)
+boys	120	282	Quarterfinal	0	F	3-0	Deni	Daghestani	Chino	Blake	Gaines-Cleland	Excelsior Charter
+boys	120	283	Quarterfinal	0	F	3-0	Ace	Soria	Monache	Bradley	De Lisio	Bishop Gorman HS
+boys	120	284	Cons. Round 3	1	F	7-0	Juilan	Hurtado	Ramona  (Riverside)	Steven	Hernandez	Carter
+boys	120	285	Cons. Round 3	1	F	3-0	Aymen	Al Hadrami	Monache	Liam	Beck	Yucca Valley
+boys	120	286	Cons. Round 3	1	F	3-0	Jayden	Ruiz	Citrus Hill	Waylon	Shroyer	Monache
+boys	120	287	Cons. Round 3	1	D	8-4	Julian	Manarang	Shadow Ridge	Aric	Mendoza	Norte Vista
+boys	120	381	Cons. Round 4	1	F	7-3	Blake	Gaines-Cleland	Excelsior Charter	Juilan	Hurtado	Ramona  (Riverside)
+boys	120	382	Cons. Round 4	1	T	15-0	Bradley	De Lisio	Bishop Gorman HS	Aymen	Al Hadrami	Monache
+boys	120	383	Cons. Round 4	1	F	11-2	Joshua	Gonzalez	Murrieta Valley	Jayden	Ruiz	Citrus Hill
+boys	120	384	Cons. Round 4	1	D	15-10	Julian	Manarang	Shadow Ridge	Jazer	Velasqez	San Marcos  (San Marcos)
+boys	120	437	Semifinal	0	F	15-1	Anthony	Rodriguez	Lakeside	Angel	Cruz- Quintero	Shadow Hills
+boys	120	438	Semifinal	0	F	6-0	Deni	Daghestani	Chino	Ace	Soria	Monache
+boys	120	439	Cons. Round 5	1	T	20-3	Bradley	De Lisio	Bishop Gorman HS	Blake	Gaines-Cleland	Excelsior Charter
+boys	120	440	Cons. Round 5	1	F	7-2	Joshua	Gonzalez	Murrieta Valley	Julian	Manarang	Shadow Ridge
+boys	120	489	Cons. Semi	1	D	9-5	Angel	Cruz- Quintero	Shadow Hills	Bradley	De Lisio	Bishop Gorman HS
+boys	120	490	Cons. Semi	1	F	6-1	Joshua	Gonzalez	Murrieta Valley	Ace	Soria	Monache
+boys	120	519	1st Place Match	0	F	3-0	Anthony	Rodriguez	Lakeside	Deni	Daghestani	Chino
+boys	120	520	3rd Place Match	1	D	6-3	Angel	Cruz- Quintero	Shadow Hills	Joshua	Gonzalez	Murrieta Valley
+boys	120	521	5th Place Match	1	INJ	0-0	Bradley	De Lisio	Bishop Gorman HS	Ace	Soria	Monache
+boys	126	24	Champ. Round 1	0	F	15-1	Jordan	Duszynski	Lutheran  (Orange County)	Ryan	Nord	Santa Rosa Academy
+boys	126	25	Champ. Round 1	0	D	16-9	Avery	Arista	Lakeside	Derrick	Solano	Excelsior Charter
+boys	126	26	Champ. Round 1	0	D	9-2	Franco	Mendez	Chino	Robert	Cervantes	San Diego
+boys	126	27	Champ. Round 1	0	D	11-4	Aaden	Gapusan	Shadow Ridge	Alexander	Brown	Mission Hills
+boys	126	28	Champ. Round 1	0	F	8-1	Mason	Figueroa	Carter	Chris	Alfaro	Ripon
+boys	126	29	Champ. Round 1	0	T	18-0	Gavin	Stalsworth	Sultana High Shcool	Raiden	Lai	Shadow Ridge
+boys	126	30	Champ. Round 1	0	D	9-8	Dylan	Soules	Santa Rosa Academy	Aiden	Saucedo	San Diego
+boys	126	31	Champ. Round 1	0	D	7-2	Daniel	Lugo	Murrieta Mesa	Mariano	Ramirez	Yucca Valley
+boys	126	32	Champ. Round 1	0	T	18-1	Chris	Escutia	Mission Hills	Jayden	Silvas	Carter
+boys	126	33	Champ. Round 1	0	F	10-0	Dash	Corcuera	Liberty (Winchester)	Chris	Lopez	Monache
+boys	126	105	Champ. Round 2	0	F	0-3	Jordan	Duszynski	Lutheran  (Orange County)	Jose	Olmos	Carter
+boys	126	106	Champ. Round 2	0	D	8-5	Avery	Arista	Lakeside	Parker	Martell	Bishop Gorman HS
+boys	126	107	Champ. Round 2	0	F	3-0	Jaymien	Vergara	Ramona  (Riverside)	Franco	Mendez	Chino
+boys	126	108	Champ. Round 2	0	F	3-0	Mason	Figueroa	Carter	Aaden	Gapusan	Shadow Ridge
+boys	126	109	Champ. Round 2	0	F	7-0	Gavin	Stalsworth	Sultana High Shcool	Liam	Tucker	Elsinore
+boys	126	110	Champ. Round 2	0	F	15-1	Daniel	Lugo	Murrieta Mesa	Dylan	Soules	Santa Rosa Academy
+boys	126	111	Champ. Round 2	0	D	18-17	Daniel	Velasco	Rubidoux	Chris	Escutia	Mission Hills
+boys	126	112	Champ. Round 2	0	T	16-0	Elijah	Madera	Norco	Dash	Corcuera	Liberty (Winchester)
+boys	126	113	Cons. Round 1	1	F	3-0	Chris	Alfaro	Ripon	Alexander	Brown	Mission Hills
+boys	126	114	Cons. Round 1	1	T	17-2	Mariano	Ramirez	Yucca Valley	Aiden	Saucedo	San Diego
+boys	126	214	Cons. Round 2	1	F	15-7	Dash	Corcuera	Liberty (Winchester)	Ryan	Nord	Santa Rosa Academy
+boys	126	215	Cons. Round 2	1	F	8-7	Derrick	Solano	Excelsior Charter	Chris	Escutia	Mission Hills
+boys	126	216	Cons. Round 2	1	FF	0-0	Robert	Cervantes	San Diego	Dylan	Soules	Santa Rosa Academy
+boys	126	217	Cons. Round 2	1	F	7-3	Liam	Tucker	Elsinore	Chris	Alfaro	Ripon
+boys	126	218	Cons. Round 2	1	M	11-1	Raiden	Lai	Shadow Ridge	Aaden	Gapusan	Shadow Ridge
+boys	126	219	Cons. Round 2	1	MF	0-0	Mariano	Ramirez	Yucca Valley	Franco	Mendez	Chino
+boys	126	220	Cons. Round 2	1	F	8-0	Parker	Martell	Bishop Gorman HS	Jayden	Silvas	Carter
+boys	126	221	Cons. Round 2	1	F	7-5	Chris	Lopez	Monache	Jose	Olmos	Carter
+boys	126	288	Quarterfinal	0	M	11-1	Jordan	Duszynski	Lutheran  (Orange County)	Avery	Arista	Lakeside
+boys	126	289	Quarterfinal	0	F	3-0	Jaymien	Vergara	Ramona  (Riverside)	Mason	Figueroa	Carter
+boys	126	290	Quarterfinal	0	D	4-1	Daniel	Lugo	Murrieta Mesa	Gavin	Stalsworth	Sultana High Shcool
+boys	126	291	Quarterfinal	0	T	18-2	Elijah	Madera	Norco	Daniel	Velasco	Rubidoux
+boys	126	292	Cons. Round 3	1	F	6-1	Derrick	Solano	Excelsior Charter	Dash	Corcuera	Liberty (Winchester)
+boys	126	293	Cons. Round 3	1	F	9-1	Liam	Tucker	Elsinore	Robert	Cervantes	San Diego
+boys	126	294	Cons. Round 3	1	INJ	9-5	Mariano	Ramirez	Yucca Valley	Raiden	Lai	Shadow Ridge
+boys	126	295	Cons. Round 3	1	F	3-0	Parker	Martell	Bishop Gorman HS	Chris	Lopez	Monache
+boys	126	385	Cons. Round 4	1	T	18-0	Gavin	Stalsworth	Sultana High Shcool	Derrick	Solano	Excelsior Charter
+boys	126	386	Cons. Round 4	1	F	9-3	Liam	Tucker	Elsinore	Daniel	Velasco	Rubidoux
+boys	126	387	Cons. Round 4	1	F	6-2	Avery	Arista	Lakeside	Mariano	Ramirez	Yucca Valley
+boys	126	388	Cons. Round 4	1	M	16-5	Parker	Martell	Bishop Gorman HS	Mason	Figueroa	Carter
+boys	126	441	Semifinal	0	D	8-6	Jordan	Duszynski	Lutheran  (Orange County)	Jaymien	Vergara	Ramona  (Riverside)
+boys	126	442	Semifinal	0	D	8-4	Elijah	Madera	Norco	Daniel	Lugo	Murrieta Mesa
+boys	126	443	Cons. Round 5	1	T	16-1	Gavin	Stalsworth	Sultana High Shcool	Liam	Tucker	Elsinore
+boys	126	444	Cons. Round 5	1	M	10-2	Avery	Arista	Lakeside	Parker	Martell	Bishop Gorman HS
+boys	126	491	Cons. Semi	1	M	10-0	Gavin	Stalsworth	Sultana High Shcool	Jaymien	Vergara	Ramona  (Riverside)
+boys	126	492	Cons. Semi	1	D	6-2	Daniel	Lugo	Murrieta Mesa	Avery	Arista	Lakeside
+boys	126	522	1st Place Match	0	D	7-4	Elijah	Madera	Norco	Jordan	Duszynski	Lutheran  (Orange County)
+boys	126	523	3rd Place Match	1	D	8-2	Gavin	Stalsworth	Sultana High Shcool	Daniel	Lugo	Murrieta Mesa
+boys	126	524	5th Place Match	1	F	6-1	Jaymien	Vergara	Ramona  (Riverside)	Avery	Arista	Lakeside
+boys	132	34	Champ. Round 1	0	F	9-0	Josiah	Fernancez	Shadow Ridge	Bently	Bellissimo	Lakeside
+boys	132	35	Champ. Round 1	0	F	12-2	Landon	Phillips	Bishop Gorman HS	Adrian	Hernandez	Mission Hills
+boys	132	36	Champ. Round 1	0	F	13-1	Gibram	Barrera	Elsinore	Remy	Sterrett	Murrieta Valley
+boys	132	37	Champ. Round 1	0	F	15-10	Cristopher	Herrera	Carter	Michael	Castro	Monache
+boys	132	38	Champ. Round 1	0	M	13-2	Rilan	Marson	San Marcos  (San Marcos)	Jesse	Banda	Chino
+boys	132	39	Champ. Round 1	0	T	17-1	Aiden	Aguilar	Lutheran  (Orange County)	Michael	Decker	Banning
+boys	132	40	Champ. Round 1	0	D	13-12	Jared	Coffey	Sultana High Shcool	Vicente	Caldera	Citrus Hill
+boys	132	41	Champ. Round 1	0	F	3-0	Jayden	Rodriguez	Shadow Hills	William	Rodriguez	Carter
+boys	132	42	Champ. Round 1	0	T	20-3	Ruben	Herrera	Norte Vista	Anthony	Diaz	San Diego
+boys	132	115	Champ. Round 2	0	F	15-1	Josiah	Fernancez	Shadow Ridge	Manuel	Caldera	Citrus Hill
+boys	132	116	Champ. Round 2	0	T	19-3	Landon	Phillips	Bishop Gorman HS	Caden	Rubenaker	Ripon
+boys	132	117	Champ. Round 2	0	D	10-4	Gibram	Barrera	Elsinore	Cristopher	Herrera	Carter
+boys	132	118	Champ. Round 2	0	F	3-0	Rilan	Marson	San Marcos  (San Marcos)	Luis	Zatina	Lakeside
+boys	132	119	Champ. Round 2	0	T	22-6	Aiden	Aguilar	Lutheran  (Orange County)	Calum	Barkenhagen	Norco
+boys	132	120	Champ. Round 2	0	M	18-4	Noah	Yoo	Ramona  (Riverside)	Jared	Coffey	Sultana High Shcool
+boys	132	121	Champ. Round 2	0	T	18-3	Roc	Greer	Lakeside	Jayden	Rodriguez	Shadow Hills
+boys	132	122	Champ. Round 2	0	F	16-3	Ruben	Herrera	Norte Vista	Ethan	Briones	Liberty (Winchester)
+boys	132	123	Cons. Round 1	1	F	16-12	Michael	Castro	Monache	Remy	Sterrett	Murrieta Valley
+boys	132	222	Cons. Round 2	1	F	7-6	Bently	Bellissimo	Lakeside	Ethan	Briones	Liberty (Winchester)
+boys	132	223	Cons. Round 2	1	T	20-5	Jayden	Rodriguez	Shadow Hills	Adrian	Hernandez	Mission Hills
+boys	132	224	Cons. Round 2	1	F	5-0	Michael	Castro	Monache	Jared	Coffey	Sultana High Shcool
+boys	132	225	Cons. Round 2	1	M	10-2	Calum	Barkenhagen	Norco	Jesse	Banda	Chino
+boys	132	226	Cons. Round 2	1	FF	0-0	Michael	Decker	Banning	Luis	Zatina	Lakeside
+boys	132	227	Cons. Round 2	1	M	14-1	Cristopher	Herrera	Carter	Vicente	Caldera	Citrus Hill
+boys	132	228	Cons. Round 2	1	F	10-0	Caden	Rubenaker	Ripon	William	Rodriguez	Carter
+boys	132	229	Cons. Round 2	1	F	14-4	Manuel	Caldera	Citrus Hill	Anthony	Diaz	San Diego
+boys	132	296	Quarterfinal	0	F	4-7	Josiah	Fernancez	Shadow Ridge	Landon	Phillips	Bishop Gorman HS
+boys	132	297	Quarterfinal	0	M	10-2	Gibram	Barrera	Elsinore	Rilan	Marson	San Marcos  (San Marcos)
+boys	132	298	Quarterfinal	0	F	8-1	Aiden	Aguilar	Lutheran  (Orange County)	Noah	Yoo	Ramona  (Riverside)
+boys	132	299	Quarterfinal	0	F	3-0	Roc	Greer	Lakeside	Ruben	Herrera	Norte Vista
+boys	132	300	Cons. Round 3	1	F	8-0	Jayden	Rodriguez	Shadow Hills	Bently	Bellissimo	Lakeside
+boys	132	301	Cons. Round 3	1	M	14-5	Michael	Castro	Monache	Calum	Barkenhagen	Norco
+boys	132	302	Cons. Round 3	1	MF	0-0	Michael	Decker	Banning	Cristopher	Herrera	Carter
+boys	132	303	Cons. Round 3	1	F	6-1	Caden	Rubenaker	Ripon	Manuel	Caldera	Citrus Hill
+boys	132	389	Cons. Round 4	1	D	16-13	Noah	Yoo	Ramona  (Riverside)	Jayden	Rodriguez	Shadow Hills
+boys	132	390	Cons. Round 4	1	F	3-0	Ruben	Herrera	Norte Vista	Michael	Castro	Monache
+boys	132	391	Cons. Round 4	1	T	17-1	Landon	Phillips	Bishop Gorman HS	Michael	Decker	Banning
+boys	132	392	Cons. Round 4	1	D	15-9	Rilan	Marson	San Marcos  (San Marcos)	Caden	Rubenaker	Ripon
+boys	132	445	Semifinal	0	D	14-7	Josiah	Fernancez	Shadow Ridge	Gibram	Barrera	Elsinore
+boys	132	446	Semifinal	0	D	12-6	Aiden	Aguilar	Lutheran  (Orange County)	Roc	Greer	Lakeside
+boys	132	447	Cons. Round 5	1	T	19-3	Ruben	Herrera	Norte Vista	Noah	Yoo	Ramona  (Riverside)
+boys	132	448	Cons. Round 5	1	D	7-2	Rilan	Marson	San Marcos  (San Marcos)	Landon	Phillips	Bishop Gorman HS
+boys	132	493	Cons. Semi	1	D	6-4	Ruben	Herrera	Norte Vista	Gibram	Barrera	Elsinore
+boys	132	494	Cons. Semi	1	D	18-12	Roc	Greer	Lakeside	Rilan	Marson	San Marcos  (San Marcos)
+boys	132	525	1st Place Match	0	D	5-3	Josiah	Fernancez	Shadow Ridge	Aiden	Aguilar	Lutheran  (Orange County)
+boys	132	526	3rd Place Match	1	D	6-3	Ruben	Herrera	Norte Vista	Roc	Greer	Lakeside
+boys	132	527	5th Place Match	1	D	4-3	Gibram	Barrera	Elsinore	Rilan	Marson	San Marcos  (San Marcos)
+boys	138	43	Champ. Round 1	0	F	10-1	Maximus	Nguyen	Bishop Gorman HS	Daniel	Alvarez	Banning
+boys	138	44	Champ. Round 1	0	F	3-0	Joshua	Tubis	Chino	Jaime	Casteneda	Citrus Hill
+boys	138	45	Champ. Round 1	0	D	12-10	Damien	Pinedo	West Covina	Kaiser	Zechariahs	Monache
+boys	138	46	Champ. Round 1	0	F	8-3	Kaizen	Stirdivant	Lutheran  (Orange County)	Michael	Rodriguez	Murrieta Mesa
+boys	138	47	Champ. Round 1	0	F	7-0	Edward	Ramirez	Rancho Mirage	Anthony	Hernandez Bin	West Covina
+boys	138	48	Champ. Round 1	0	T	17-0	Michael	Castilla-Coanda	Elsinore	Alonso	Pantoja	Citrus Hill
+boys	138	49	Champ. Round 1	0	F	6-1	Ethan	Mosso	Murrieta Valley	Bradley	Wells	Murrieta Mesa
+boys	138	50	Champ. Round 1	0	F	11-2	Maddox	Hazard	Sultana High Shcool	Rick	Hutchason	Shadow Ridge
+boys	138	124	Champ. Round 2	0	F	13-2	Brycen	Dawley	Lakeside	Maximus	Nguyen	Bishop Gorman HS
+boys	138	125	Champ. Round 2	0	F	3-0	Joshua	Tubis	Chino	Yonathan	Cervantes	Norte Vista
+boys	138	126	Champ. Round 2	0	T	22-6	Damien	Pinedo	West Covina	Brayden	Flores	Santa Rosa Academy
+boys	138	127	Champ. Round 2	0	F	3-0	Kaizen	Stirdivant	Lutheran  (Orange County)	Ashton	Phillips	Yucca Valley
+boys	138	128	Champ. Round 2	0	T	23-6	Edward	Ramirez	Rancho Mirage	Alexander	Madrigal	Santa Rosa Academy
+boys	138	129	Champ. Round 2	0	T	17-0	Michael	Castilla-Coanda	Elsinore	Aiden	Gonzalez	Ramona  (Riverside)
+boys	138	130	Champ. Round 2	0	F	7-16	Ethan	Mosso	Murrieta Valley	Gavin	Fisher	San Marcos  (San Marcos)
+boys	138	131	Champ. Round 2	0	T	20-2	Maddox	Hazard	Sultana High Shcool	Ma`kyris	Jones	Banning
+boys	138	230	Cons. Round 2	1	T	17-2	Daniel	Alvarez	Banning	Ma`kyris	Jones	Banning
+boys	138	231	Cons. Round 2	1	M	14-2	Gavin	Fisher	San Marcos  (San Marcos)	Jaime	Casteneda	Citrus Hill
+boys	138	232	Cons. Round 2	1	F	13-2	Kaiser	Zechariahs	Monache	Aiden	Gonzalez	Ramona  (Riverside)
+boys	138	233	Cons. Round 2	1	T	16-0	Michael	Rodriguez	Murrieta Mesa	Alexander	Madrigal	Santa Rosa Academy
+boys	138	234	Cons. Round 2	1	F	3-0	Anthony	Hernandez Bin	West Covina	Ashton	Phillips	Yucca Valley
+boys	138	235	Cons. Round 2	1	F	4-0	Brayden	Flores	Santa Rosa Academy	Alonso	Pantoja	Citrus Hill
+boys	138	236	Cons. Round 2	1	F	0-3	Bradley	Wells	Murrieta Mesa	Yonathan	Cervantes	Norte Vista
+boys	138	237	Cons. Round 2	1	F	5-1	Rick	Hutchason	Shadow Ridge	Maximus	Nguyen	Bishop Gorman HS
+boys	138	304	Quarterfinal	0	T	16-1	Brycen	Dawley	Lakeside	Joshua	Tubis	Chino
+boys	138	305	Quarterfinal	0	MF	16-4	Kaizen	Stirdivant	Lutheran  (Orange County)	Damien	Pinedo	West Covina
+boys	138	306	Quarterfinal	0	F	7-0	Edward	Ramirez	Rancho Mirage	Michael	Castilla-Coanda	Elsinore
+boys	138	307	Quarterfinal	0	F	11-0	Maddox	Hazard	Sultana High Shcool	Ethan	Mosso	Murrieta Valley
+boys	138	308	Cons. Round 3	1	F	5-1	Gavin	Fisher	San Marcos  (San Marcos)	Daniel	Alvarez	Banning
+boys	138	309	Cons. Round 3	1	D	11-5	Michael	Rodriguez	Murrieta Mesa	Kaiser	Zechariahs	Monache
+boys	138	310	Cons. Round 3	1	T	17-2	Anthony	Hernandez Bin	West Covina	Brayden	Flores	Santa Rosa Academy
+boys	138	311	Cons. Round 3	1	T	19-4	Rick	Hutchason	Shadow Ridge	Bradley	Wells	Murrieta Mesa
+boys	138	393	Cons. Round 4	1	D	22-17	Gavin	Fisher	San Marcos  (San Marcos)	Michael	Castilla-Coanda	Elsinore
+boys	138	394	Cons. Round 4	1	M	11-1	Ethan	Mosso	Murrieta Valley	Michael	Rodriguez	Murrieta Mesa
+boys	138	395	Cons. Round 4	1	F	6-3	Joshua	Tubis	Chino	Anthony	Hernandez Bin	West Covina
+boys	138	396	Cons. Round 4	1	MF	0-0	Rick	Hutchason	Shadow Ridge	Damien	Pinedo	West Covina
+boys	138	449	Semifinal	0	F	16-3	Brycen	Dawley	Lakeside	Kaizen	Stirdivant	Lutheran  (Orange County)
+boys	138	450	Semifinal	0	F	5-7	Edward	Ramirez	Rancho Mirage	Maddox	Hazard	Sultana High Shcool
+boys	138	451	Cons. Round 5	1	MF	1-2	Ethan	Mosso	Murrieta Valley	Gavin	Fisher	San Marcos  (San Marcos)
+boys	138	452	Cons. Round 5	1	D	10-9	Rick	Hutchason	Shadow Ridge	Joshua	Tubis	Chino
+boys	138	495	Cons. Semi	1	F	7-0	Kaizen	Stirdivant	Lutheran  (Orange County)	Ethan	Mosso	Murrieta Valley
+boys	138	496	Cons. Semi	1	T	19-3	Maddox	Hazard	Sultana High Shcool	Rick	Hutchason	Shadow Ridge
+boys	138	528	1st Place Match	0	F	9-1	Brycen	Dawley	Lakeside	Edward	Ramirez	Rancho Mirage
+boys	138	529	3rd Place Match	1	F	3-0	Maddox	Hazard	Sultana High Shcool	Kaizen	Stirdivant	Lutheran  (Orange County)
+boys	138	530	5th Place Match	1	MF	0-0	Ethan	Mosso	Murrieta Valley	Rick	Hutchason	Shadow Ridge
+boys	144	51	Champ. Round 1	0	F	3-0	Cael	Humphrey	Sultana High Shcool	Jesus	Moreno	Shadow Hills
+boys	144	52	Champ. Round 1	0	D	12-10	Drayven	Diaz	Shadow Ridge	Lucas	Burgoa	Murrieta Mesa
+boys	144	53	Champ. Round 1	0	F	3-0	Alejo	Mejia Vallardares	Carter	Jacob	Vargas	Norte Vista
+boys	144	54	Champ. Round 1	0	T	15-0	Daymian	At	Chino	Daniel	Quintanna	Elsinore
+boys	144	55	Champ. Round 1	0	F	10-1	Nicolas	Martinez	Monache	Agustin	Valencia	Yucca Valley
+boys	144	56	Champ. Round 1	0	F	9-3	Bilal	Nabi	Norco	Dominic	LaParL	Murrieta Mesa
+boys	144	57	Champ. Round 1	0	F	4-3	Marcos	Penaloza	Norte Vista	Caden	Yonkers	Lutheran  (Orange County)
+boys	144	58	Champ. Round 1	0	F	8-3	Santiago	Resendez	West Covina	Aiden	Combs	Yucca Valley
+boys	144	132	Champ. Round 2	0	F	3-0	Cael	Humphrey	Sultana High Shcool	Jacob	Luviano	West Covina
+boys	144	133	Champ. Round 2	0	T	16-0	Drayven	Diaz	Shadow Ridge	Alejo	Mejia Vallardares	Carter
+boys	144	134	Champ. Round 2	0	F	17-3	Daymian	At	Chino	Brian	Huss	Murrieta Valley
+boys	144	135	Champ. Round 2	0	D	15-12	Yusuf	Naqvi	Liberty (Winchester)	Nicolas	Martinez	Monache
+boys	144	136	Champ. Round 2	0	T	16-1	Dmitry	Brooke	San Diego	Derek	Valencia	Rancho Mirage
+boys	144	137	Champ. Round 2	0	D	12-9	Wyatt	Kandt	Shadow Ridge	Bilal	Nabi	Norco
+boys	144	138	Champ. Round 2	0	F	3-0	Marcos	Penaloza	Norte Vista	Logan	Covert	San Marcos  (San Marcos)
+boys	144	139	Champ. Round 2	0	F	13-2	Ace	Dougherty	Ripon	Santiago	Resendez	West Covina
+boys	144	140	Cons. Round 1	1	F	8-0	Lucas	Burgoa	Murrieta Mesa	Jacob	Vargas	Norte Vista
+boys	144	238	Cons. Round 2	1	F	8-0	Jesus	Moreno	Shadow Hills	Santiago	Resendez	West Covina
+boys	144	239	Cons. Round 2	1	F	3-4	Lucas	Burgoa	Murrieta Mesa	Logan	Covert	San Marcos  (San Marcos)
+boys	144	240	Cons. Round 2	1	F	6-1	Bilal	Nabi	Norco	Daniel	Quintanna	Elsinore
+boys	144	241	Cons. Round 2	1	F	3-0	Derek	Valencia	Rancho Mirage	Agustin	Valencia	Yucca Valley
+boys	144	242	Cons. Round 2	1	F	13-0	Brian	Huss	Murrieta Valley	Dominic	LaParL	Murrieta Mesa
+boys	144	243	Cons. Round 2	1	F	4-4	Alejo	Mejia Vallardares	Carter	Caden	Yonkers	Lutheran  (Orange County)
+boys	144	244	Cons. Round 2	1	F	3-0	Jacob	Luviano	West Covina	Aiden	Combs	Yucca Valley
+boys	144	312	Quarterfinal	0	F	7-0	Cael	Humphrey	Sultana High Shcool	Drayven	Diaz	Shadow Ridge
+boys	144	313	Quarterfinal	0	D	11-4	Daymian	At	Chino	Yusuf	Naqvi	Liberty (Winchester)
+boys	144	314	Quarterfinal	0	F	9-9	Wyatt	Kandt	Shadow Ridge	Dmitry	Brooke	San Diego
+boys	144	315	Quarterfinal	0	T	17-2	Ace	Dougherty	Ripon	Marcos	Penaloza	Norte Vista
+boys	144	316	Cons. Round 3	1	M	10-0	Lucas	Burgoa	Murrieta Mesa	Jesus	Moreno	Shadow Hills
+boys	144	317	Cons. Round 3	1	F	9-2	Bilal	Nabi	Norco	Derek	Valencia	Rancho Mirage
+boys	144	318	Cons. Round 3	1	M	15-7	Nicolas	Martinez	Monache	Brian	Huss	Murrieta Valley
+boys	144	319	Cons. Round 3	1	T	19-3	Jacob	Luviano	West Covina	Alejo	Mejia Vallardares	Carter
+boys	144	397	Cons. Round 4	1	D	16-14	Dmitry	Brooke	San Diego	Lucas	Burgoa	Murrieta Mesa
+boys	144	398	Cons. Round 4	1	F	9-2	Bilal	Nabi	Norco	Marcos	Penaloza	Norte Vista
+boys	144	399	Cons. Round 4	1	F	2-0	Nicolas	Martinez	Monache	Drayven	Diaz	Shadow Ridge
+boys	144	400	Cons. Round 4	1	MF	0-0	Jacob	Luviano	West Covina	Yusuf	Naqvi	Liberty (Winchester)
+boys	144	453	Semifinal	0	F	3-0	Cael	Humphrey	Sultana High Shcool	Daymian	At	Chino
+boys	144	454	Semifinal	0	M	17-9	Ace	Dougherty	Ripon	Wyatt	Kandt	Shadow Ridge
+boys	144	455	Cons. Round 5	1	F	3-0	Bilal	Nabi	Norco	Dmitry	Brooke	San Diego
+boys	144	456	Cons. Round 5	1	F	11-4	Nicolas	Martinez	Monache	Jacob	Luviano	West Covina
+boys	144	497	Cons. Semi	1	D	1-0	Daymian	At	Chino	Bilal	Nabi	Norco
+boys	144	498	Cons. Semi	1	D	5-4	Wyatt	Kandt	Shadow Ridge	Nicolas	Martinez	Monache
+boys	144	531	1st Place Match	0	F	15-2	Cael	Humphrey	Sultana High Shcool	Ace	Dougherty	Ripon
+boys	144	532	3rd Place Match	1	D	4-3	Daymian	At	Chino	Wyatt	Kandt	Shadow Ridge
+boys	144	533	5th Place Match	1	M	12-3	Bilal	Nabi	Norco	Nicolas	Martinez	Monache
+boys	150	59	Champ. Round 1	0	F	19-16	Micah	Richardson	Shadow Ridge	Josh	Casiano	Ramona  (Riverside)
+boys	150	60	Champ. Round 1	0	F	5-14	Noah	Hewett	San Marcos  (San Marcos)	Mason	Leon-Guerrero	Bishop Gorman HS
+boys	150	61	Champ. Round 1	0	T	19-1	Ezra	Archuleta	Lutheran  (Orange County)	Jayden	Salgado	Banning
+boys	150	62	Champ. Round 1	0	F	12-2	Korben	Jackson-Smalley	Elsinore	Andres	Astorga	Monache
+boys	150	63	Champ. Round 1	0	T	16-0	Terrance	Hinton	Sultana High Shcool	Ayman	Jadallah	Citrus Hill
+boys	150	141	Champ. Round 2	0	F	7-0	Jackson	Humphrey	Sultana High Shcool	Bastian	Wells	Murrieta Mesa
+boys	150	142	Champ. Round 2	0	F	14-6	Micah	Richardson	Shadow Ridge	Shane	VanGinkel	Lakeside
+boys	150	143	Champ. Round 2	0	F	15-1	Kael	Rangel	Ripon	Wyatt	Fowler	Yucca Valley
+boys	150	144	Champ. Round 2	0	T	20-5	Noah	Hewett	San Marcos  (San Marcos)	Mateo	Valdorinos	Chino
+boys	150	145	Champ. Round 2	0	F	10-1	Ezra	Archuleta	Lutheran  (Orange County)	Brandon	Sandoval	Rancho Mirage
+boys	150	146	Champ. Round 2	0	D	6-3	Korben	Jackson-Smalley	Elsinore	Cade	Tiburzio	Murrieta Valley
+boys	150	147	Champ. Round 2	0	D	9-6	Ruben	Luna	Chino	Steve	Mendez	Rubidoux
+boys	150	148	Champ. Round 2	0	T	17-0	Terrance	Hinton	Sultana High Shcool	Jordan	Wright	Santa Rosa Academy
+boys	150	245	Cons. Round 2	1	M	18-6	Josh	Casiano	Ramona  (Riverside)	Steve	Mendez	Rubidoux
+boys	150	246	Cons. Round 2	1	M	12-2	Mason	Leon-Guerrero	Bishop Gorman HS	Brandon	Sandoval	Rancho Mirage
+boys	150	247	Cons. Round 2	1	F	2-0	Mateo	Valdorinos	Chino	Jayden	Salgado	Banning
+boys	150	248	Cons. Round 2	1	D	8-2	Wyatt	Fowler	Yucca Valley	Andres	Astorga	Monache
+boys	150	249	Cons. Round 2	1	F	9-3	Bastian	Wells	Murrieta Mesa	Ayman	Jadallah	Citrus Hill
+boys	150	320	Quarterfinal	0	F	17-3	Jackson	Humphrey	Sultana High Shcool	Micah	Richardson	Shadow Ridge
+boys	150	321	Quarterfinal	0	F	7-2	Noah	Hewett	San Marcos  (San Marcos)	Kael	Rangel	Ripon
+boys	150	322	Quarterfinal	0	F	6-0	Ezra	Archuleta	Lutheran  (Orange County)	Korben	Jackson-Smalley	Elsinore
+boys	150	323	Quarterfinal	0	T	19-4	Terrance	Hinton	Sultana High Shcool	Ruben	Luna	Chino
+boys	150	324	Cons. Round 3	1	T	17-2	Josh	Casiano	Ramona  (Riverside)	Jordan	Wright	Santa Rosa Academy
+boys	150	325	Cons. Round 3	1	D	7-1	Cade	Tiburzio	Murrieta Valley	Mason	Leon-Guerrero	Bishop Gorman HS
+boys	150	326	Cons. Round 3	1	F	10-0	Mateo	Valdorinos	Chino	Wyatt	Fowler	Yucca Valley
+boys	150	327	Cons. Round 3	1	F	12-1	Shane	VanGinkel	Lakeside	Bastian	Wells	Murrieta Mesa
+boys	150	401	Cons. Round 4	1	D	9-8	Josh	Casiano	Ramona  (Riverside)	Korben	Jackson-Smalley	Elsinore
+boys	150	402	Cons. Round 4	1	D	7-5	Ruben	Luna	Chino	Cade	Tiburzio	Murrieta Valley
+boys	150	403	Cons. Round 4	1	T	18-2	Micah	Richardson	Shadow Ridge	Mateo	Valdorinos	Chino
+boys	150	404	Cons. Round 4	1	M	9-0	Shane	VanGinkel	Lakeside	Kael	Rangel	Ripon
+boys	150	457	Semifinal	0	T	18-3	Jackson	Humphrey	Sultana High Shcool	Noah	Hewett	San Marcos  (San Marcos)
+boys	150	458	Semifinal	0	D	4-1	Terrance	Hinton	Sultana High Shcool	Ezra	Archuleta	Lutheran  (Orange County)
+boys	150	459	Cons. Round 5	1	M	11-3	Ruben	Luna	Chino	Josh	Casiano	Ramona  (Riverside)
+boys	150	460	Cons. Round 5	1	D	15-11	Micah	Richardson	Shadow Ridge	Shane	VanGinkel	Lakeside
+boys	150	499	Cons. Semi	1	D	4-2	Ruben	Luna	Chino	Noah	Hewett	San Marcos  (San Marcos)
+boys	150	500	Cons. Semi	1	F	3-0	Ezra	Archuleta	Lutheran  (Orange County)	Micah	Richardson	Shadow Ridge
+boys	150	534	1st Place Match	0	F	13-2	Jackson	Humphrey	Sultana High Shcool	Terrance	Hinton	Sultana High Shcool
+boys	150	535	3rd Place Match	1	M	13-4	Ezra	Archuleta	Lutheran  (Orange County)	Ruben	Luna	Chino
+boys	150	536	5th Place Match	1	D	6-2	Micah	Richardson	Shadow Ridge	Noah	Hewett	San Marcos  (San Marcos)
+boys	157	64	Champ. Round 1	0	F	1-9	Joshua	Labial	Shadow Ridge	Brody	Woody	Rancho Mirage
+boys	157	65	Champ. Round 1	0	F	5-2	Bradley	Martinez	Lakeside	Wyatt	Greenwell	Lutheran  (Orange County)
+boys	157	66	Champ. Round 1	0	F	8-0	Gabriel	Ramirez	Sultana High Shcool	Max	Navorro	Murrieta Valley
+boys	157	149	Champ. Round 2	0	F	7-0	Nathaniel	Gallegos	Sultana High Shcool	Leonardo	Mosqueda	Citrus Hill
+boys	157	150	Champ. Round 2	0	F	9-1	Joshua	Labial	Shadow Ridge	Iuliano	Fonoti	Yucca Valley
+boys	157	151	Champ. Round 2	0	F	12-3	Eric	Campanaro	Rubidoux	Jivitesh	Chaudhary	Ripon
+boys	157	152	Champ. Round 2	0	F	3-8	Kyle	Watanabe	San Marcos  (San Marcos)	Bradley	Martinez	Lakeside
+boys	157	153	Champ. Round 2	0	T	16-1	Ayden	Vergara	Ramona  (Riverside)	Francisco	Lopez	West Covina
+boys	157	154	Champ. Round 2	0	F	15-3	Emiliano	Springer	San Diego	Nathan	Smeragliulo	Liberty (Winchester)
+boys	157	155	Champ. Round 2	0	F	3-0	Bryce	Holmstrom	Shadow Ridge	Santiago	Lopez	Chino
+boys	157	156	Champ. Round 2	0	F	3-0	Gabriel	Ramirez	Sultana High Shcool	Tj	Magpantay	Murrieta Mesa
+boys	157	250	Cons. Round 2	1	F	10-0	Santiago	Lopez	Chino	Brody	Woody	Rancho Mirage
+boys	157	251	Cons. Round 2	1	F	3-0	Wyatt	Greenwell	Lutheran  (Orange County)	Francisco	Lopez	West Covina
+boys	157	252	Cons. Round 2	1	F	7-0	Max	Navorro	Murrieta Valley	Leonardo	Mosqueda	Citrus Hill
+boys	157	328	Quarterfinal	0	T	18-0	Nathaniel	Gallegos	Sultana High Shcool	Joshua	Labial	Shadow Ridge
+boys	157	329	Quarterfinal	0	F	7-1	Eric	Campanaro	Rubidoux	Kyle	Watanabe	San Marcos  (San Marcos)
+boys	157	330	Quarterfinal	0	D	9-4	Ayden	Vergara	Ramona  (Riverside)	Emiliano	Springer	San Diego
+boys	157	331	Quarterfinal	0	F	10-0	Gabriel	Ramirez	Sultana High Shcool	Bryce	Holmstrom	Shadow Ridge
+boys	157	332	Cons. Round 3	1	F	4-0	Santiago	Lopez	Chino	Tj	Magpantay	Murrieta Mesa
+boys	157	333	Cons. Round 3	1	F	13-1	Wyatt	Greenwell	Lutheran  (Orange County)	Nathan	Smeragliulo	Liberty (Winchester)
+boys	157	334	Cons. Round 3	1	F	14-9	Jivitesh	Chaudhary	Ripon	Bradley	Martinez	Lakeside
+boys	157	335	Cons. Round 3	1	F	12-8	Max	Navorro	Murrieta Valley	Iuliano	Fonoti	Yucca Valley
+boys	157	405	Cons. Round 4	1	F	3-0	Santiago	Lopez	Chino	Emiliano	Springer	San Diego
+boys	157	406	Cons. Round 4	1	D	10-9	Bryce	Holmstrom	Shadow Ridge	Wyatt	Greenwell	Lutheran  (Orange County)
+boys	157	407	Cons. Round 4	1	F	10-0	Joshua	Labial	Shadow Ridge	Jivitesh	Chaudhary	Ripon
+boys	157	408	Cons. Round 4	1	F	7-0	Kyle	Watanabe	San Marcos  (San Marcos)	Max	Navorro	Murrieta Valley
+boys	157	461	Semifinal	0	M	13-4	Nathaniel	Gallegos	Sultana High Shcool	Eric	Campanaro	Rubidoux
+boys	157	462	Semifinal	0	F	10-1	Ayden	Vergara	Ramona  (Riverside)	Gabriel	Ramirez	Sultana High Shcool
+boys	157	463	Cons. Round 5	1	T	17-2	Santiago	Lopez	Chino	Bryce	Holmstrom	Shadow Ridge
+boys	157	464	Cons. Round 5	1	D	13-9	Joshua	Labial	Shadow Ridge	Kyle	Watanabe	San Marcos  (San Marcos)
+boys	157	501	Cons. Semi	1	D	9-5	Eric	Campanaro	Rubidoux	Santiago	Lopez	Chino
+boys	157	502	Cons. Semi	1	T	21-5	Gabriel	Ramirez	Sultana High Shcool	Joshua	Labial	Shadow Ridge
+boys	157	537	1st Place Match	0	D	12-6	Ayden	Vergara	Ramona  (Riverside)	Nathaniel	Gallegos	Sultana High Shcool
+boys	157	538	3rd Place Match	1	T	19-3	Gabriel	Ramirez	Sultana High Shcool	Eric	Campanaro	Rubidoux
+boys	157	539	5th Place Match	1	F	5-3	Joshua	Labial	Shadow Ridge	Santiago	Lopez	Chino
+boys	165	67	Champ. Round 1	0	F	3-0	Dorian	Luna	Mission Hills	Benen	Camp	Lutheran  (Orange County)
+boys	165	68	Champ. Round 1	0	T	16-0	Austin	Faggionato	Lutheran  (Orange County)	Jerimiah	Johnson	Banning
+boys	165	69	Champ. Round 1	0	F	9-0	Issac	Lopez	Chino	Ashton	Utz	Yucca Valley
+boys	165	157	Champ. Round 2	0	F	9-2	Jesus	Guzman	Lakeside	Kai	Houston	Shadow Ridge
+boys	165	158	Champ. Round 2	0	F	8-0	Nicholas	Sanchez	Chino	Elijah	Ramirez	Ramona  (Riverside)
+boys	165	159	Champ. Round 2	0	F	7-0	Christopher	Minsky	Yucca Valley	Ray	Shepard	Banning
+boys	165	160	Champ. Round 2	0	D	6-4	Dorian	Luna	Mission Hills	Gabriel	Manriquez	Elsinore
+boys	165	161	Champ. Round 2	0	D	9-7	Austin	Faggionato	Lutheran  (Orange County)	Luke	Montanez	Excelsior Charter
+boys	165	162	Champ. Round 2	0	F	7-4	Steele	Mahdi	Murrieta Mesa	Isaac	Hanson	Murrieta Valley
+boys	165	163	Champ. Round 2	0	T	15-0	Issac	Lopez	Chino	Chase	Holmstrom	Shadow Ridge
+boys	165	164	Champ. Round 2	0	F	5-2	Rhider	Ramirez	San Marcos  (San Marcos)	Brayden	Guzman	Monache
+boys	165	253	Cons. Round 2	1	F	10-0	Luke	Montanez	Excelsior Charter	Benen	Camp	Lutheran  (Orange County)
+boys	165	254	Cons. Round 2	1	F	13-1	Gabriel	Manriquez	Elsinore	Jerimiah	Johnson	Banning
+boys	165	255	Cons. Round 2	1	F	11-0	Ashton	Utz	Yucca Valley	Elijah	Ramirez	Ramona  (Riverside)
+boys	165	336	Quarterfinal	0	F	15-2	Jesus	Guzman	Lakeside	Nicholas	Sanchez	Chino
+boys	165	337	Quarterfinal	0	INJ	7-7	Dorian	Luna	Mission Hills	Christopher	Minsky	Yucca Valley
+boys	165	338	Quarterfinal	0	F	9-2	Steele	Mahdi	Murrieta Mesa	Austin	Faggionato	Lutheran  (Orange County)
+boys	165	339	Quarterfinal	0	F	9-1	Issac	Lopez	Chino	Rhider	Ramirez	San Marcos  (San Marcos)
+boys	165	340	Cons. Round 3	1	T	18-0	Brayden	Guzman	Monache	Chase	Holmstrom	Shadow Ridge
+boys	165	341	Cons. Round 3	1	F	11-4	Isaac	Hanson	Murrieta Valley	Luke	Montanez	Excelsior Charter
+boys	165	342	Cons. Round 3	1	T	17-0	Gabriel	Manriquez	Elsinore	Ray	Shepard	Banning
+boys	165	343	Cons. Round 3	1	F	5-0	Kai	Houston	Shadow Ridge	Ashton	Utz	Yucca Valley
+boys	165	409	Cons. Round 4	1	F	6-10	Austin	Faggionato	Lutheran  (Orange County)	Brayden	Guzman	Monache
+boys	165	410	Cons. Round 4	1	F	6-0	Isaac	Hanson	Murrieta Valley	Rhider	Ramirez	San Marcos  (San Marcos)
+boys	165	411	Cons. Round 4	1	F	12-0	Gabriel	Manriquez	Elsinore	Nicholas	Sanchez	Chino
+boys	165	412	Cons. Round 4	1	MF	0-0	Kai	Houston	Shadow Ridge	Christopher	Minsky	Yucca Valley
+boys	165	465	Semifinal	0	T	17-2	Jesus	Guzman	Lakeside	Dorian	Luna	Mission Hills
+boys	165	466	Semifinal	0	M	11-3	Issac	Lopez	Chino	Steele	Mahdi	Murrieta Mesa
+boys	165	467	Cons. Round 5	1	F	6-0	Isaac	Hanson	Murrieta Valley	Austin	Faggionato	Lutheran  (Orange County)
+boys	165	468	Cons. Round 5	1	M	17-4	Kai	Houston	Shadow Ridge	Gabriel	Manriquez	Elsinore
+boys	165	503	Cons. Semi	1	D	10-6	Isaac	Hanson	Murrieta Valley	Dorian	Luna	Mission Hills
+boys	165	504	Cons. Semi	1	F	9-5	Steele	Mahdi	Murrieta Mesa	Kai	Houston	Shadow Ridge
+boys	165	540	1st Place Match	0	F	10-5	Jesus	Guzman	Lakeside	Issac	Lopez	Chino
+boys	165	541	3rd Place Match	1	F	13-2	Steele	Mahdi	Murrieta Mesa	Isaac	Hanson	Murrieta Valley
+boys	165	542	5th Place Match	1	MF	0-0	Dorian	Luna	Mission Hills	Kai	Houston	Shadow Ridge
+boys	175	165	Champ. Round 1	0	M	29-16	William	King	Liberty (Winchester)	Hudson	Kauffmann	Lutheran  (Orange County)
+boys	175	166	Champ. Round 1	0	F	7-0	Ashton	Lopez	Shadow Ridge	Jeremiah	Stallings	Banning
+boys	175	167	Champ. Round 1	0	F	6-1	Drake	Conrad- Perez	Rancho Mirage	Elijah	Mariscal	Santa Rosa Academy
+boys	175	168	Champ. Round 1	0	F	7-0	Ozzy	Leff	Murrieta Valley	Zachary	Palacios	Excelsior Charter
+boys	175	169	Champ. Round 1	0	F	12-0	Everett	Eltiste	Chino	Alexis	Lopez	Carter
+boys	175	170	Champ. Round 1	0	F	7-0	Lucas	Shabazz	San Diego	Daniel	Godoy	Norte Vista
+boys	175	344	Quarterfinal	0	T	21-5	Christian	Arrizon	Lakeside	William	King	Liberty (Winchester)
+boys	175	345	Quarterfinal	0	F	0-0	Ashton	Lopez	Shadow Ridge	Drake	Conrad- Perez	Rancho Mirage
+boys	175	346	Quarterfinal	0	F	7-0	Enrique	Hernandez	Elsinore	Ozzy	Leff	Murrieta Valley
+boys	175	347	Quarterfinal	0	T	19-2	Lucas	Shabazz	San Diego	Everett	Eltiste	Chino
+boys	175	348	Cons. Round 1	1	F	9-7	Elijah	Mariscal	Santa Rosa Academy	Jeremiah	Stallings	Banning
+boys	175	349	Cons. Round 1	1	F	10-12	Daniel	Godoy	Norte Vista	Alexis	Lopez	Carter
+boys	175	413	Cons. Round 2	1	T	16-0	Everett	Eltiste	Chino	Hudson	Kauffmann	Lutheran  (Orange County)
+boys	175	414	Cons. Round 2	1	F	6-0	Ozzy	Leff	Murrieta Valley	Elijah	Mariscal	Santa Rosa Academy
+boys	175	415	Cons. Round 2	1	F	7-0	Drake	Conrad- Perez	Rancho Mirage	Zachary	Palacios	Excelsior Charter
+boys	175	416	Cons. Round 2	1	F	3-0	William	King	Liberty (Winchester)	Daniel	Godoy	Norte Vista
+boys	175	469	Semifinal	0	F	13-2	Christian	Arrizon	Lakeside	Ashton	Lopez	Shadow Ridge
+boys	175	470	Semifinal	0	T	18-1	Lucas	Shabazz	San Diego	Enrique	Hernandez	Elsinore
+boys	175	471	Cons. Round 3	1	D	7-3	Everett	Eltiste	Chino	Ozzy	Leff	Murrieta Valley
+boys	175	472	Cons. Round 3	1	F	7-2	William	King	Liberty (Winchester)	Drake	Conrad- Perez	Rancho Mirage
+boys	175	505	Cons. Semi	1	D	5-4	Everett	Eltiste	Chino	Ashton	Lopez	Shadow Ridge
+boys	175	506	Cons. Semi	1	F	6-0	Enrique	Hernandez	Elsinore	William	King	Liberty (Winchester)
+boys	175	543	1st Place Match	0	D	7-3	Christian	Arrizon	Lakeside	Lucas	Shabazz	San Diego
+boys	175	544	3rd Place Match	1	F	7-0	Enrique	Hernandez	Elsinore	Everett	Eltiste	Chino
+boys	175	545	5th Place Match	1	F	11-0	Ashton	Lopez	Shadow Ridge	William	King	Liberty (Winchester)
+boys	190	70	Champ. Round 1	0	F	3-0	Orion	Curry	Sultana High Shcool	Jarett	Portero	Lutheran  (Orange County)
+boys	190	71	Champ. Round 1	0	T	19-3	Stephen	Wisniewski	Banning	Brandon	Boyadzhyan	Diamond Bar
+boys	190	72	Champ. Round 1	0	F	13-6	Aaron	Esparza	Sultana High Shcool	Marley	Myers	San Diego
+boys	190	171	Champ. Round 2	0	D	7-1	Michael	Martinez	Carter	Joshua	Torres	Murrieta Mesa
+boys	190	172	Champ. Round 2	0	F	3-0	Cody	Cummins	Murrieta Valley	Enrique	Peche	Lakeside
+boys	190	173	Champ. Round 2	0	F	10-1	Masen	Rechtsteiner	Bishop Gorman HS	Rocco	DePhillippo	Santa Rosa Academy
+boys	190	174	Champ. Round 2	0	F	3-0	Orion	Curry	Sultana High Shcool	Elijah	Valencia	Ramona  (Riverside)
+boys	190	175	Champ. Round 2	0	F	7-0	Stephen	Wisniewski	Banning	Levi	Hernandez-Galvan	Carter
+boys	190	176	Champ. Round 2	0	D	8-7	Fabian	Torres	Lakeside	Nathaniel	Garcia	Monache
+boys	190	177	Champ. Round 2	0	F	6-1	Alexander	Silvas	Carter	Fabian	Garcia	Liberty (Winchester)
+boys	190	178	Champ. Round 2	0	F	7-0	Aaron	Esparza	Sultana High Shcool	Jimi	Capers	Norte Vista
+boys	190	256	Cons. Round 2	1	T	18-0	Jarett	Portero	Lutheran  (Orange County)	Levi	Hernandez-Galvan	Carter
+boys	190	257	Cons. Round 2	1	F	14-1	Brandon	Boyadzhyan	Diamond Bar	Elijah	Valencia	Ramona  (Riverside)
+boys	190	258	Cons. Round 2	1	F	9-0	Joshua	Torres	Murrieta Mesa	Marley	Myers	San Diego
+boys	190	350	Quarterfinal	0	F	19-6	Michael	Martinez	Carter	Cody	Cummins	Murrieta Valley
+boys	190	351	Quarterfinal	0	M	16-4	Orion	Curry	Sultana High Shcool	Masen	Rechtsteiner	Bishop Gorman HS
+boys	190	352	Quarterfinal	0	T	17-1	Stephen	Wisniewski	Banning	Fabian	Torres	Lakeside
+boys	190	353	Quarterfinal	0	F	10-0	Aaron	Esparza	Sultana High Shcool	Alexander	Silvas	Carter
+boys	190	354	Cons. Round 3	1	T	17-2	Fabian	Garcia	Liberty (Winchester)	Jimi	Capers	Norte Vista
+boys	190	355	Cons. Round 3	1	F	7-0	Nathaniel	Garcia	Monache	Jarett	Portero	Lutheran  (Orange County)
+boys	190	356	Cons. Round 3	1	M	9-1	Brandon	Boyadzhyan	Diamond Bar	Rocco	DePhillippo	Santa Rosa Academy
+boys	190	357	Cons. Round 3	1	F	3-0	Joshua	Torres	Murrieta Mesa	Enrique	Peche	Lakeside
+boys	190	417	Cons. Round 4	1	D	8-5	Fabian	Torres	Lakeside	Fabian	Garcia	Liberty (Winchester)
+boys	190	418	Cons. Round 4	1	F	3-0	Nathaniel	Garcia	Monache	Alexander	Silvas	Carter
+boys	190	419	Cons. Round 4	1	F	7-0	Cody	Cummins	Murrieta Valley	Brandon	Boyadzhyan	Diamond Bar
+boys	190	420	Cons. Round 4	1	F	3-0	Joshua	Torres	Murrieta Mesa	Masen	Rechtsteiner	Bishop Gorman HS
+boys	190	473	Semifinal	0	D	14-9	Michael	Martinez	Carter	Orion	Curry	Sultana High Shcool
+boys	190	474	Semifinal	0	F	5-8	Aaron	Esparza	Sultana High Shcool	Stephen	Wisniewski	Banning
+boys	190	475	Cons. Round 5	1	T	18-2	Nathaniel	Garcia	Monache	Fabian	Torres	Lakeside
+boys	190	476	Cons. Round 5	1	F	3-0	Cody	Cummins	Murrieta Valley	Joshua	Torres	Murrieta Mesa
+boys	190	507	Cons. Semi	1	F	13-0	Orion	Curry	Sultana High Shcool	Nathaniel	Garcia	Monache
+boys	190	508	Cons. Semi	1	F	8-8	Cody	Cummins	Murrieta Valley	Stephen	Wisniewski	Banning
+boys	190	546	1st Place Match	0	D	7-5	Michael	Martinez	Carter	Aaron	Esparza	Sultana High Shcool
+boys	190	547	3rd Place Match	1	T	18-2	Orion	Curry	Sultana High Shcool	Cody	Cummins	Murrieta Valley
+boys	190	548	5th Place Match	1	F	7-0	Stephen	Wisniewski	Banning	Nathaniel	Garcia	Monache
+boys	215	179	Champ. Round 1	0	F	6-0	Lewis	Goff	Lutheran  (Orange County)	Brenden	Noehl	Shadow Ridge
+boys	215	180	Champ. Round 1	0	D	3-0	Ethan	Zuniga	Excelsior Charter	Romel	Calabitin	Monache
+boys	215	181	Champ. Round 1	0	F	3-0	Tyrus	Zavala	Lakeside	Mohammed	Farha	Liberty (Winchester)
+boys	215	182	Champ. Round 1	0	F	2-0	Martin	Tarango	Sultana High Shcool	Eros	Castaneda	Yucca Valley
+boys	215	183	Champ. Round 1	0	F	3-0	Angel	Aguirre	Citrus Hill	Jayden	Khov	Ramona  (Riverside)
+boys	215	184	Champ. Round 1	0	F	3-0	Jackson	Malone	Ripon	Colson	Stewart	Shadow Ridge
+boys	215	185	Champ. Round 1	0	D	13-9	Christian	Garcia	Norte Vista	Alexander	Orona	Banning
+boys	215	358	Quarterfinal	0	F	3-0	Lewis	Goff	Lutheran  (Orange County)	Ethan	Zuniga	Excelsior Charter
+boys	215	359	Quarterfinal	0	F	2-0	Martin	Tarango	Sultana High Shcool	Tyrus	Zavala	Lakeside
+boys	215	360	Quarterfinal	0	F	12-6	Jackson	Malone	Ripon	Angel	Aguirre	Citrus Hill
+boys	215	361	Quarterfinal	0	F	4-0	Juan	Lopez	Murrieta Valley	Christian	Garcia	Norte Vista
+boys	215	362	Cons. Round 1	1	T	23-6	Brenden	Noehl	Shadow Ridge	Romel	Calabitin	Monache
+boys	215	363	Cons. Round 1	1	D	10-5	Eros	Castaneda	Yucca Valley	Mohammed	Farha	Liberty (Winchester)
+boys	215	364	Cons. Round 1	1	F	9-1	Colson	Stewart	Shadow Ridge	Jayden	Khov	Ramona  (Riverside)
+boys	215	421	Cons. Round 2	1	F	12-2	Brenden	Noehl	Shadow Ridge	Christian	Garcia	Norte Vista
+boys	215	422	Cons. Round 2	1	F	8-3	Eros	Castaneda	Yucca Valley	Angel	Aguirre	Citrus Hill
+boys	215	423	Cons. Round 2	1	D	1-0	Tyrus	Zavala	Lakeside	Colson	Stewart	Shadow Ridge
+boys	215	424	Cons. Round 2	1	F	3-0	Ethan	Zuniga	Excelsior Charter	Alexander	Orona	Banning
+boys	215	477	Semifinal	0	F	8-1	Lewis	Goff	Lutheran  (Orange County)	Martin	Tarango	Sultana High Shcool
+boys	215	478	Semifinal	0	F	7-4	Jackson	Malone	Ripon	Juan	Lopez	Murrieta Valley
+boys	215	479	Cons. Round 3	1	T	17-0	Brenden	Noehl	Shadow Ridge	Eros	Castaneda	Yucca Valley
+boys	215	480	Cons. Round 3	1	D	6-2	Tyrus	Zavala	Lakeside	Ethan	Zuniga	Excelsior Charter
+boys	215	509	Cons. Semi	1	D	5-4	Martin	Tarango	Sultana High Shcool	Brenden	Noehl	Shadow Ridge
+boys	215	510	Cons. Semi	1	F	3-0	Juan	Lopez	Murrieta Valley	Tyrus	Zavala	Lakeside
+boys	215	549	1st Place Match	0	F	10-1	Lewis	Goff	Lutheran  (Orange County)	Jackson	Malone	Ripon
+boys	215	550	3rd Place Match	1	D	7-0	Martin	Tarango	Sultana High Shcool	Juan	Lopez	Murrieta Valley
+boys	215	551	5th Place Match	1	M	11-2	Brenden	Noehl	Shadow Ridge	Tyrus	Zavala	Lakeside
+boys	285	73	Champ. Round 1	0	D	10-7	Tana	Ofisa	Banning	Lorenzo	Valdez Serrato	Carter
+boys	285	74	Champ. Round 1	0	F	2-3	Izaiah	Reyes	Elsinore	Jason	Soto	Sultana High Shcool
+boys	285	75	Champ. Round 1	0	INJ	0-0	Christopher	Jurado	Rancho Mirage	Garrett	Hines	Lutheran  (Orange County)
+boys	285	76	Champ. Round 1	0	F	3-0	Andy	Perez	Citrus Hill	Julian	Basulto	Sultana High Shcool
+boys	285	77	Champ. Round 1	0	F	0-0	Ruben	Teran	Yucca Valley	Christian	Jones	Shadow Ridge
+boys	285	186	Champ. Round 2	0	F	7-0	Armando	Alvarado	Lakeside	Truman	Robinson	San Diego
+boys	285	187	Champ. Round 2	0	F	14-6	Tana	Ofisa	Banning	Aiden	Iniguez	Liberty (Winchester)
+boys	285	188	Champ. Round 2	0	F	3-0	Izaiah	Reyes	Elsinore	Evan	Garcia	Shadow Hills
+boys	285	189	Champ. Round 2	0	F	9-1	Ricardo	Talavera	Norco	Austin	Bond	Monache
+boys	285	190	Champ. Round 2	0	F	7-1	Christopher	Jurado	Rancho Mirage	Kingston	Decker	Banning
+boys	285	191	Champ. Round 2	0	D	2-0	Kaden	Thompson	Murrieta Valley	Andy	Perez	Citrus Hill
+boys	285	192	Champ. Round 2	0	F	3-0	Ruben	Teran	Yucca Valley	James	Huff	Banning
+boys	285	193	Champ. Round 2	0	F	5-8	Christian	Kirkpatrick	Bishop Gorman HS	Kekoa	Bradley	Murrieta Mesa
+boys	285	259	Cons. Round 2	1	D	4-3	Lorenzo	Valdez Serrato	Carter	James	Huff	Banning
+boys	285	260	Cons. Round 2	1	F	4-3	Jason	Soto	Sultana High Shcool	Andy	Perez	Citrus Hill
+boys	285	261	Cons. Round 2	1	MF	0-0	Austin	Bond	Monache	Garrett	Hines	Lutheran  (Orange County)
+boys	285	262	Cons. Round 2	1	F	5-1	Evan	Garcia	Shadow Hills	Julian	Basulto	Sultana High Shcool
+boys	285	263	Cons. Round 2	1	F	3-3	Aiden	Iniguez	Liberty (Winchester)	Christian	Jones	Shadow Ridge
+boys	285	365	Quarterfinal	0	F	7-0	Armando	Alvarado	Lakeside	Tana	Ofisa	Banning
+boys	285	366	Quarterfinal	0	F	7-6	Ricardo	Talavera	Norco	Izaiah	Reyes	Elsinore
+boys	285	367	Quarterfinal	0	D	4-1	Kaden	Thompson	Murrieta Valley	Christopher	Jurado	Rancho Mirage
+boys	285	368	Quarterfinal	0	F	0-3	Christian	Kirkpatrick	Bishop Gorman HS	Ruben	Teran	Yucca Valley
+boys	285	369	Cons. Round 3	1	F	6-0	Kekoa	Bradley	Murrieta Mesa	Lorenzo	Valdez Serrato	Carter
+boys	285	370	Cons. Round 3	1	F	7-7	Kingston	Decker	Banning	Jason	Soto	Sultana High Shcool
+boys	285	371	Cons. Round 3	1	F	7-0	Austin	Bond	Monache	Evan	Garcia	Shadow Hills
+boys	285	372	Cons. Round 3	1	F	0-6	Truman	Robinson	San Diego	Aiden	Iniguez	Liberty (Winchester)
+boys	285	425	Cons. Round 4	1	FF	0-0	Kekoa	Bradley	Murrieta Mesa	Christopher	Jurado	Rancho Mirage
+boys	285	426	Cons. Round 4	1	M	10-0	Kingston	Decker	Banning	Ruben	Teran	Yucca Valley
+boys	285	427	Cons. Round 4	1	F	10-0	Tana	Ofisa	Banning	Austin	Bond	Monache
+boys	285	428	Cons. Round 4	1	F	1-3	Izaiah	Reyes	Elsinore	Truman	Robinson	San Diego
+boys	285	481	Semifinal	0	M	12-1	Armando	Alvarado	Lakeside	Ricardo	Talavera	Norco
+boys	285	482	Semifinal	0	F	7-0	Christian	Kirkpatrick	Bishop Gorman HS	Kaden	Thompson	Murrieta Valley
+boys	285	483	Cons. Round 5	1	F	7-0	Kekoa	Bradley	Murrieta Mesa	Kingston	Decker	Banning
+boys	285	484	Cons. Round 5	1	F	9-6	Tana	Ofisa	Banning	Izaiah	Reyes	Elsinore
+boys	285	511	Cons. Semi	1	F	11-1	Kekoa	Bradley	Murrieta Mesa	Ricardo	Talavera	Norco
+boys	285	512	Cons. Semi	1	D	6-2	Tana	Ofisa	Banning	Kaden	Thompson	Murrieta Valley
+boys	285	552	1st Place Match	0	F	3-0	Armando	Alvarado	Lakeside	Christian	Kirkpatrick	Bishop Gorman HS
+boys	285	553	3rd Place Match	1	F	10-7	Kekoa	Bradley	Murrieta Mesa	Tana	Ofisa	Banning
+boys	285	554	5th Place Match	1	F	2-0	Ricardo	Talavera	Norco	Kaden	Thompson	Murrieta Valley
